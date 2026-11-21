@@ -99,7 +99,7 @@ function render() {
   if (!l) { $('#main').innerHTML = '<h2>Nothing to review here.</h2>'; return; }
   const vis = visible();
   const cands = l.takes.map((t) => `<tr class="cand ${t.take === st.cand ? 'cur' : ''} ${t.fresh ? '' : 'stale'}" data-take="${t.take}">
-      <td>${t.take === l.selected ? '<b>selected</b>' : ''}</td><td>${t.at.slice(0, 16).replace('T', ' ')}</td><td>${t.dur.toFixed(1)} s</td>
+      <td>${t.take === st.cand ? '🎧 listening' : ''}</td><td>${t.take === l.selected ? (l.approved ? '<b>✓ approved, in game</b>' : '<b>in game</b>') : ''}</td><td>${t.at.slice(0, 16).replace('T', ' ')}</td><td>${t.dur.toFixed(1)} s</td>
       <td>${t.fresh ? '' : 'older tags'}</td><td>${t.check ? (t.check.ok ? 'check ok' : `<span class="bad">${esc(t.check.reason)} — “${esc(t.check.asr)}”</span>`) : ''}</td></tr>`).join('');
   $('#main').innerHTML = `
     <header><b>${String(l.room).padStart(3, '0')} ${esc(room?.name)}</b><span>line ${vis.indexOf(l) + 1} of ${vis.length} · scene ${esc(l.scene)}</span>
@@ -132,7 +132,8 @@ function render() {
       <textarea id="ed">${esc(l.correction || '')}</textarea><button class="primary" onclick="act('/api/note', { note: $('#ed').value })">Save note</button>
       <button onclick="st.mode=null;render()">Cancel</button>` : ''}
     <h3>Takes</h3><table>${cands || '<tr><td>No takes yet.</td></tr>'}</table>
-    <p class="note">Takes play as the game will play them (with the cave reverb). Click a take to listen to it; Approve uses the highlighted one.</p>`;
+    <p class="note"><b>in game</b> = the take the game uses now (picked automatically until you approve one). 🎧 = the take you are listening to; <b>A</b> approves it.
+      Click a take to listen to it. Takes play as the game will play them (with the cave reverb). A line can get extra takes when a neighbouring line in its scene is regenerated.</p>`;
   document.querySelectorAll('tr.cand').forEach((tr) => (tr.onclick = () => { st.cand = tr.dataset.take; render(); play('en'); }));
   if (st.mode) $('#ed').focus();
 }
