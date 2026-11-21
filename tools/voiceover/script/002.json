@@ -214,9 +214,9 @@
       "speaker": "small",
       "cz": "Teď na nic nesahej, jen se dívej. Ukážeme ti, co bys s námi neměl dělat a co dělat umíme.",
       "text": "For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
-      "tagged": "[rapidly] For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
+      "tagged": "[friendly] For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
       "czSec": 6.69,
-      "note": "Czech: even, no pauses. Locked 6.69 s and the longest text for its time: fast"
+      "note": "Czech: even, no pauses. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },
     "help2": {
       "speaker": "big",
@@ -246,17 +246,17 @@
       "speaker": "small",
       "cz": "Především bychom na sebe neměli házet předměty.",
       "text": "First of all, we shouldn't drop things on each other.",
-      "tagged": "[briskly] First of all, we shouldn't drop things on each other.",
+      "tagged": "[calmly] First of all, we shouldn't drop things on each other.",
       "czSec": 3.49,
-      "note": "Czech: quiet, even. Locked 3.49 s: brisk"
+      "note": "Czech: quiet, even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help6": {
       "speaker": "small",
       "cz": "Stejně tak nesmíme podklesnout pod předmětem, který neseme - spadnul by na nás.",
       "text": "We also can't swim downwards when carrying an object, because it would fall on us.",
-      "tagged": "[briskly] We also can't swim downwards when carrying an object, because it would fall on us.",
+      "tagged": "[explaining] We also can't swim downwards when carrying an object, because it would fall on us.",
       "czSec": 5.41,
-      "note": "Czech: even, a short pause. Locked 5.41 s: brisk"
+      "note": "Czech: even, a short pause. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help7": {
       "speaker": "big",
@@ -286,25 +286,25 @@
       "speaker": "small",
       "cz": "Některé předměty mají takový tvar, že bych je mohla zároveň držet i posouvat - ale to také nesmím.",
       "text": "Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
-      "tagged": "[rapidly] Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
+      "tagged": "[a little quicker] Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
       "czSec": 6.48,
-      "note": "Czech: fast (rate z +1.3). Locked 6.48 s for a long line: fast"
+      "note": "Czech: fast (rate z +1.3), so a slight lift in pace, not a rush. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },
     "help11": {
       "speaker": "big",
       "cz": "Znovu nahrajeme pozici klávesou F3.",
       "text": "Again, we load a saved game by pressing the F3 key.",
-      "tagged": "[briskly] Again, we load a saved game by pressing the F3 key.",
+      "tagged": "[firmly] Again, we load a saved game by pressing the F3 key.",
       "czSec": 3.65,
-      "note": "Czech: loud, slow. Locked 3.65 s: brisk"
+      "note": "Czech: loud, slow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help12": {
       "speaker": "small",
       "cz": "Nesmíme ani přihazovat předměty na hromádku, kterou někdo z nás drží.",
       "text": "We also can't drop additional objects on a pile that one of us is carrying.",
-      "tagged": "[briskly] We also can't drop additional objects on a pile that one of us is carrying.",
+      "tagged": "[calmly] We also can't drop additional objects on a pile that one of us is carrying.",
       "czSec": 5.09,
-      "note": "Czech: quiet, narrow. Locked 5.09 s: brisk"
+      "note": "Czech: quiet, narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help13": {
       "speaker": "small",
@@ -318,17 +318,17 @@
       "speaker": "big",
       "cz": "Naposledy jsme nahráli pozici. Teď ti ukážeme, co dělat umíme.",
       "text": "We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
-      "tagged": "[briskly] We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
+      "tagged": "[matter-of-fact] We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
       "czSec": 5.32,
-      "note": "Czech: pause between the sentences. Locked 5.32 s for a long line: brisk"
+      "note": "Czech: pause between the sentences. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help15": {
       "speaker": "small",
       "cz": "Předmět můžeme vždy zvedat a zase pouštět.",
       "text": "We can always pick up objects and then let them fall.",
-      "tagged": "[briskly] We can always pick up objects and then let them fall.",
+      "tagged": "[softly] We can always pick up objects and then let them fall.",
       "czSec": 3.18,
-      "note": "Czech: quiet (z -1.5), narrow. Locked 3.18 s: brisk"
+      "note": "Czech: quiet (z -1.5), narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help16": {
       "speaker": "small",
@@ -342,9 +342,9 @@
       "speaker": "small",
       "cz": "... a dokonce ho na sebe pouštět.",
       "text": "... and even let it drop on each other in this case.",
-      "tagged": "[rapid-fire] and even let it drop on each other in this case.",
+      "tagged": "[lively] ... and even let it drop on each other in this case.",
       "czSec": 2.04,
-      "note": "Czech: fast (rate z +1.4), wide range; continues help16. Locked 2.04 s for 52 characters: the leading '...' is dropped from the tags to save the pause; [rapidly] gave 2.41-2.50 s (limit 2.35 s)"
+      "note": "Czech: fast (rate z +1.4), wide range; continues help16, so the leading ... stays. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
     },
     "help18": {
       "speaker": "small",
@@ -358,25 +358,25 @@
       "speaker": "small",
       "cz": "Také můžeme posouvat předmět po jiném předmětu, který držíme, ne však přímo po zádech.",
       "text": "We can also push one object along the top of another object which we are supporting, but we can't move the object that is directly on our back.",
-      "tagged": "[rapid-fire] We can also push one object along the top of another object which we are supporting but we can't move the object that is directly on our back.",
+      "tagged": "[explaining] We can also push one object along the top of another object which we are supporting, but we can't move the object that is directly on our back.",
       "czSec": 6.29,
-      "note": "Czech: wide range. Locked 6.29 s for a long line: fast; [rapidly] gave 7.37-7.80 s (limit 7.23 s), so a faster tag and no comma pause"
+      "note": "Czech: wide range. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
     },
     "help20": {
       "speaker": "big",
       "cz": "Můžeme také pod předmětem volně proplouvat a předávat si jej.",
       "text": "We can also swim freely under an object which we are supporting and pass it to the other fish.",
-      "tagged": "[briskly] We can also swim freely under an object which we are supporting and pass it to the other fish.",
+      "tagged": "[matter-of-fact] We can also swim freely under an object which we are supporting and pass it to the other fish.",
       "czSec": 5.02,
-      "note": "Czech: even. Locked 5.02 s for a long line: brisk"
+      "note": "Czech: even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help21": {
       "speaker": "small",
       "cz": "A pokud předmět hned spadne, můžeme ho jedna z druhé shodit.",
       "text": "And we can push objects off of each other's back, as long as the object falls down immediately.",
-      "tagged": "[rapidly] And we can push objects off of each other's back, as long as the object falls down immediately.",
+      "tagged": "[animated] And we can push objects off of each other's back, as long as the object falls down immediately.",
       "czSec": 4.46,
-      "note": "Czech: very wide range (24 st). Locked 4.46 s for a long line: fast"
+      "note": "Czech: very wide range (24 st). 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },
     "help22": {
       "speaker": "big",
