@@ -94,6 +94,7 @@ describe('voice-over speech check', () => {
     expect(matchesText('Humans call it a backspace key.', 'Humans call it a backspace key. Whatever.').ok).toBe(false);
     expect(matchesText('use the space bar to switch fish.', 'Use the spacebar to switch fish.').ok).toBe(true);
     expect(matchesText("Whatever. It was funnier in Czech. We'll go.", 'Whatever, it was funnier in check. Will go.').ok).toBe(true);
+    expect(matchesText('Altar will deny any knowledge', 'Alter will deny any knowledge').ok).toBe(true);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });
 });
@@ -104,6 +105,8 @@ describe('voice-over length lock (KUFRIK demo lines)', () => {
     expect(lockTooLong(7.4, 6.5)).toBeNull();
     expect(lockTooLong(7.6, 6.5)).toMatch(/too long/);
     expect(lockTooLong(20, undefined)).toBeNull();
+    // the silence padded after a cut take does not have to fit
+    expect(lockTooLong(7.6, 6.5, 0.2)).toBeNull();
   });
   it('pads a shorter line to exactly the locked sample count', () => {
     const built = { data: new Float32Array(1000).fill(0.5), rate: 1000 };

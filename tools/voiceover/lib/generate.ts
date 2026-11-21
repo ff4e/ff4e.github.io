@@ -91,7 +91,7 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
   const metas: TakeMeta[] = [];
   scene.lines.forEach((line, k) => {
     const l = script.lines[line]!;
-    const clip = trimSilence(slice(pcm, at[k]!, at[k + 1]!), 45, 0.04, 0.2);
+    const clip = trimSilence(slice(pcm, at[k]!, at[k + 1]!), 45, CLIP_LEAD, CLIP_TAIL);
     const file = takeAudio(room, line, take);
     encode(clip, file);
     let check: TakeMeta['check'] = null;
@@ -100,7 +100,7 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
       const m = matchesText(plain(l.tagged), asr);
       check = m.reason ? { asr, ok: m.ok, reason: m.reason } : { asr, ok: m.ok };
     }
-    const tooLong = lockTooLong(seconds(clip), l.lockSec);
+    const tooLong = lockTooLong(seconds(clip), l.lockSec, CLIP_TAIL);
     if (tooLong) check = { asr: check?.asr ?? '', ok: false, reason: tooLong };
     const meta: TakeMeta = {
       take, line, scene: scene.id, recipe: lineRecipe(cast, script, line), model: cast.model, speaker: l.speaker,
@@ -117,10 +117,18 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
 
 const round = (x: number): number => Math.round(x * 100) / 100;
 
-/** A locked line can be sped up by at most LOCK_SLACK to fit; beyond that the take is rejected. */
-export function lockTooLong(dur: number, lockSec: number | undefined): string | null {
-  if (lockSec === undefined || dur <= lockSec * LOCK_SLACK) return null;
-  return `too long for its locked ${lockSec.toFixed(2)} s (${dur.toFixed(2)} s)`;
+/** Silence a cut take keeps before and after the speech. */
+const CLIP_LEAD = 0.04;
+const CLIP_TAIL = 0.2;
+
+/**
+ * A locked line can be sped up by at most LOCK_SLACK to fit; beyond that the take is rejected.
+ * `pad` is the silence the clip was given after its speech: `build` replaces it with the reverb
+ * tail, so it does not have to fit.
+ */
+export function lockTooLong(dur: number, lockSec: number | undefined, pad = 0): string | null {
+  if (lockSec === undefined || dur - pad <= lockSec * LOCK_SLACK) return null;
+  return `too long for its locked ${lockSec.toFixed(2)} s (${(dur - pad).toFixed(2)} s without its end silence)`;
 }
 
 export interface GenerateOptions { lines?: ReadonlySet<string>; speaker?: string; maxAttempts: number; dryRun: boolean }

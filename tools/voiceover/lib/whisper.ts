@@ -42,7 +42,7 @@ export function words(path: string): Array<{ a: number; e: number; w: string }> 
 }
 
 // Whisper spells some words differently from the script; these are the same sound.
-const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", ooops: 'oops', oooh: 'oh' };
+const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", ooops: 'oops', oooh: 'oh', alter: 'altar' };
 export const normWord = (w: string): string => {
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '');
   return SAME[x] ?? x;

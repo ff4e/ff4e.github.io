@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.219,
+  "creditsPerChar": 0.251,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -21,6 +21,34 @@
       "usedBefore": 3845,
       "usedAfter": 3869,
       "charsSent": 110
+    },
+    {
+      "at": "2026-11-21T21:53:24.442Z",
+      "command": "voice design fdto-boss",
+      "usedBefore": 3869,
+      "usedAfter": 4229,
+      "charsSent": 360
+    },
+    {
+      "at": "2026-11-21T21:56:49.375Z",
+      "command": "generate 2 --max-credits 1400",
+      "usedBefore": 4229,
+      "usedAfter": 5601,
+      "charsSent": 6241
+    },
+    {
+      "at": "2026-11-21T21:58:51.353Z",
+      "command": "generate 2 --attempts 1 --max-credits 185",
+      "usedBefore": 5601,
+      "usedAfter": 5749,
+      "charsSent": 670
+    },
+    {
+      "at": "2026-11-21T22:00:30.291Z",
+      "command": "generate 2 --attempts 1 --max-credits 200",
+      "usedBefore": 5749,
+      "usedAfter": 5898,
+      "charsSent": 678
     }
   ]
 }

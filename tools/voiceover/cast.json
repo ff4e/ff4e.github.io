@@ -43,6 +43,17 @@
       "generatedVoiceId": "iT6hbX2SlrpmI7qzQOab",
       "voiceId": "iT6hbX2SlrpmI7qzQOab",
       "note": "Pilot 2026-11-21: ~64 Hz median (Czech ~83 Hz)."
+    },
+    "fdto-boss": {
+      "version": 1,
+      "name": "FF4E fdto-boss",
+      "description": "A mature man in his fifties with a clear, crisp, fairly high, bright baritone voice; not deep, not gravelly. An authoritative secret-agency chief recording a mission briefing: brisk, precise and grave, with a dry tongue-in-cheek gravity, as if every absurd detail were a matter of national security. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "Good evening, agents. What you are about to hear is classified at the very highest level. Three days ago, a submarine full of rubber ducks vanished without a trace. We have reason to believe it was no accident. Your orders are simple: find the ducks, find out who took them, and tell no one. As always, should you be caught, this agency has never heard of you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 4242,
+      "generatedVoiceId": "4sEbYVtKU9xduULbvOht",
+      "voiceId": "4sEbYVtKU9xduULbvOht",
+      "note": "2026-11-21: Czech KD narrator ~205 Hz median (176-269; the quiet last line 131), range ~11 st, ~5 syl/s; formants point to a man with a raised announcer pitch. Previews of seed 4242: 114 / 113 / 121 Hz (range 15 / 20 / 17.5 st); picked #2, the highest and closest. One design run only: it cost ~360 credits."
     }
   }
 }
