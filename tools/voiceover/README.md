@@ -1,0 +1,89 @@
+# English voice-over pipeline
+
+An optional English voice track for the game, made with ElevenLabs **Eleven v4** and new designed voices.
+The Czech recordings stay the default and are never changed.
+
+**No Czech audio is ever uploaded.** The original actors did not consent to cloning, so the pipeline only sends
+text: the English lines with audio tags, and voice descriptions. The Czech lines are only measured locally, to help
+write the tags.
+
+## The idea: decisions are committed, audio is derived
+
+| committed (small, reviewed) | what it holds |
+|---|---|
+| `cast.json` | one entry per character: voice description, design text and seed, the chosen design preview, the account voice id, and a **version**. Also the model, the dialogue settings and the cave reverb |
+| `script/NNN.json` | per line: speaker, Czech and English text, the **tagged** English that is sent, and a note on why. The lines are grouped into **scenes** in play order, with the room script's delays |
+| `selected/NNN.json` | which take of each line the game uses |
+| `ledger.json` | credits spent per run, and the measured credits per character |
+
+Everything generated (scene audio, per-line takes, builds) lives in `cache/` (gitignored).
+
+Every take remembers its line's **recipe**: the model, the character's voice version, the dialogue settings and that
+line's tagged text. When one of these changes, the selected take becomes **stale**, and only those lines are made
+again. Partner lines in a scene are not part of the recipe, so re-voicing the big fish never invalidates a small-fish
+take you already chose.
+
+## Setup (once per machine)
+
+1. ElevenLabs API key: either `export ELEVENLABS_API_KEY=…`, or put it in `~/.config/elevenlabs/api_key` (`chmod 600`).
+   It is never printed or written anywhere.
+2. Local speech check: `brew install whisper-cpp` and the model:
+   `curl -L -o ~/.cache/whisper-cpp/ggml-small.en.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.en.bin`
+   (488 MB; or set `VO_WHISPER_MODEL`). Without it, takes are not checked.
+3. `ffmpeg` and `zip` on the PATH.
+
+## Everyday commands (`npm run vo -- …`)
+
+| | |
+|---|---|
+| `status [room…]` | what is ok / missing / stale / failing / waiting for a retake, and what generating it would cost. Spends nothing |
+| `generate [room…]` | makes what is needed, then cuts, checks and auto-selects. `--line a,b`, `--speaker small`, `--dry-run`, `--max-credits N` (default 1500 per run), `--attempts N` (default 3) |
+| `review` | http://localhost:8125: Czech beside the selected take and every candidate. **use this** selects a take; **ask for retake** flags a line |
+| `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
+| `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/`. **Keep this archive.** |
+
+## Fixing a bad line, any time later
+
+1. Flag it: on the review page (**ask for retake**), or with `npm run vo -- retake 1st-v-takdobre --note "says Okay twice"`.
+2. `npm run vo -- generate 1`. A retake in a long scene sends only the line and its neighbours, so it costs a fraction of the scene.
+3. Listen in `review` and choose a take. Then `build`, commit `selected/`, and re-export.
+
+If the same fault keeps coming back, the **tag** is usually the cause. Edit `tagged` in `script/NNN.json`. The line turns
+stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quietly] Okay.` came out as "Okay. Okay." in
+5 of 6 takes; `[sighs] Okay.` was right the first time.
+
+## Changing a character's voice
+
+1. `npm run vo -- voice design small --description "…" --text "100-1000 characters in character" [--seed N]` gives
+   3 previews, with their pitch. You can listen to them in `review` under *Voice designs*.
+2. `npm run vo -- voice pick small <run> <n> --replace` creates the voice and bumps the version. `--replace` deletes the old
+   account voice to free its slot; cast.json keeps its history.
+3. `npm run vo -- status` lists the stale lines and the cost (room 001's small fish: 15 lines, ~430 credits).
+   `generate --speaker small` remakes them, then review, build and commit.
+
+## Voice slots
+
+The account holds a limited number of custom voices: 3 on pay-as-you-go, 10 on Starter, 30 on Creator, 160 on Pro.
+`voice drop <speaker>` frees a slot. Before generating, `generate` (or `voice ensure`) recreates any missing voice from
+its design preview. Recreating gives the same voice, so it does not bump the version and makes no line stale.
+If ElevenLabs ever expires a design preview, design again with the stored description and seed.
+
+## Adding a room
+
+1. `npm run vo -- init 4` writes `script/004.json` from the room's FFT: English lines only, one scene per line.
+   Lines with no English subtitle (grunts, songs) keep the Czech sound.
+2. Group the lines into scenes in play order and copy the delays from `src/rooms/<room>.ts` (`addm`/`addv` delay in 80 ms
+   ticks; a queued `set` adds its delay + 1). Keep scenes to about 4-6 lines: the service's timestamps drift late in long
+   scenes. Cuts snap to real pauses, or to Whisper word timings where one fish interrupts the other.
+3. `npm run vo -- measure 4` prints each Czech line's pitch, range, loudness, speed and pauses, relative to the same
+   speaker. Write `tagged` from that, the text and the scene. Keep the words; only add tags, punctuation and CAPS.
+4. Add new characters to cast.json with `voice design` / `voice pick`.
+5. `status`, `generate`, `review`, `build`, `export`.
+
+## Known limits
+
+- Generation is not deterministic, and ElevenLabs keeps changing the model. A line remade months later may sound slightly
+  different from its neighbours. For a big change, remake the character's whole set.
+- The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: listen in `review`.
+- Not done yet: packing the built lines into English `.ffs2` room packages, and the game's voice-language switch with
+  per-language line lengths (`delka`). See `tools/stage-voices.ts` for the packing it would mirror.

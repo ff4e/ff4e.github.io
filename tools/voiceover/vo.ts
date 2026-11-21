@@ -1,0 +1,193 @@
+/**
+ * English voice-over pipeline — see tools/voiceover/README.md for the workflow.
+ *
+ *   npm run vo -- status [room…]                     what is missing / stale / failing, and what it would cost
+ *   npm run vo -- generate [room…] [--line id,…] [--speaker s] [--max-credits n] [--dry-run]
+ *   npm run vo -- retake <line> [--note "…"] [--now]  ask for a new take of a line (a bug fix)
+ *   npm run vo -- select <line> <take>
+ *   npm run vo -- review [--port n]                   listen and decide in the browser
+ *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
+ *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
+ *   npm run vo -- voice list | ensure [speaker…] | drop <speaker>
+ *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
+ *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
+ *   npm run vo -- init <room>                         script skeleton from the room's FFT
+ *   npm run vo -- measure <room>                      Czech delivery measurements, for writing tags
+ */
+import { existsSync } from 'node:fs';
+import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
+import { roomByNumber } from '../../src/data/roomTable.js';
+import { buildRoom, exportSelected, ingamePreview } from './lib/build.js';
+import { addSpeakerZ, fftEntries, measureLine } from './lib/czech.js';
+import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
+import { generateRoom, plannedScenes, roomLines } from './lib/generate.js';
+import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
+import { serve } from './lib/review.js';
+import type { RoomScript } from './lib/types.js';
+import { designVoice, dropVoice, ensureVoices, pickVoice } from './lib/voices.js';
+import { whisperAvailable } from './lib/whisper.js';
+
+const argv = process.argv.slice(2);
+const flags = new Map<string, string>();
+const pos: string[] = [];
+for (let i = 0; i < argv.length; i++) {
+  const a = argv[i]!;
+  if (a.startsWith('--')) {
+    const next = argv[i + 1];
+    if (next !== undefined && !next.startsWith('--')) { flags.set(a.slice(2), next); i++; } else flags.set(a.slice(2), 'true');
+  } else pos.push(a);
+}
+const [cmd, ...rest] = pos;
+const rooms = (xs: string[]): number[] => (xs.length ? xs.map(Number) : scriptedRooms());
+
+function roomOfLine(line: string): number {
+  const r = scriptedRooms().find((room) => line in loadScript(room).lines);
+  if (r === undefined) throw new Error(`no script has line ${line}`);
+  return r;
+}
+
+async function status(rs: number[]): Promise<void> {
+  let total = 0;
+  for (const room of rs) {
+    const script = loadScript(room);
+    const info = roomLines(room, undefined, script);
+    const need = new Set(info.filter((i) => i.needs).map((i) => i.line));
+    const retakeOnly = new Set(info.filter((i) => i.state === 'retake').map((i) => i.line));
+    const chars = plannedScenes(script, need, retakeOnly).reduce((a, p) => a + p.chars, 0);
+    total += chars;
+    const counts = new Map<string, number>();
+    for (const i of info) counts.set(i.state, (counts.get(i.state) ?? 0) + 1);
+    console.log(`${String(room).padStart(3, '0')} ${script.name}: ${[...counts].map(([k, v]) => `${v} ${k}`).join(', ')}` +
+      (chars ? ` — generate ~${Math.ceil(chars * creditRate())} credits` : ''));
+    for (const i of info.filter((x) => x.state !== 'ok')) {
+      const why = loadSelected(room)[i.line]?.retake?.note;
+      console.log(`    ${i.line.padEnd(24)} ${i.state}${why ? ` — "${why}"` : ''}${i.needs ? '' : ' (a take is ready: choose it in vo review)'}`);
+    }
+  }
+  if (rs.length > 1) console.log(`total to generate: ~${Math.ceil(total * creditRate())} credits`);
+}
+
+async function generate(rs: number[]): Promise<void> {
+  const dry = flags.has('dry-run');
+  if (!whisperAvailable()) console.log('warning: whisper.cpp not found — takes will not be checked (brew install whisper-cpp; see README)');
+  const budget = dry ? null : new Budget(argv.join(' '), Number(flags.get('max-credits') ?? 1500));
+  await budget?.open();
+  const lines = flags.get('line') ? new Set(flags.get('line')!.split(',')) : undefined;
+  const left: string[] = [];
+  try {
+    for (const room of rs) {
+      console.log(`room ${room}`);
+      left.push(...await generateRoom(room, budget, {
+        ...(lines ? { lines } : {}), ...(flags.get('speaker') ? { speaker: flags.get('speaker')! } : {}),
+        maxAttempts: Number(flags.get('attempts') ?? 3), dryRun: dry,
+      }));
+    }
+  } finally {
+    const spent = await budget?.close();
+    if (spent !== undefined) console.log(`credits used: ${spent}`);
+  }
+  if (left.length) console.log(`${dry ? 'would generate' : 'still unresolved'}: ${left.join(', ')}`);
+}
+
+function init(room: number): void {
+  if (existsSync(scriptPath(room))) throw new Error(`${scriptPath(room)} exists — edit it instead`);
+  const desc = roomByNumber(room);
+  if (!desc) throw new Error(`no room ${room}`);
+  const script: RoomScript = { room, name: desc.jmeno, lines: {}, scenes: [] };
+  for (const e of fftEntries(room)) {
+    if (!e.en.text.trim()) continue; // grunts, songs, effects: the Czech sound stays
+    const who = e.name.split('-')[1]!;
+    const text = vectorSubtitleText(e.en.text).replace(/\u2019/g, "'").replace(/\u2026/g, '...').trim();
+    script.lines[e.name] = {
+      speaker: who === 'm' ? 'small' : who === 'v' ? 'big' : `${String(room).padStart(3, '0')}-${who}`,
+      cz: vectorSubtitleText(e.cz.text).trim(), text, tagged: text, czSec: Math.round((e.delka / 22050) * 100) / 100,
+    };
+    script.scenes.push({ id: e.name, lines: [e.name] });
+  }
+  saveScript(script);
+  console.log(`wrote ${scriptPath(room)}: ${Object.keys(script.lines).length} lines, one scene each.
+Next: group the lines into scenes in play order (with delays from src/rooms/*.ts), write the tags, add any new speaker to cast.json.`);
+}
+
+function measure(room: number): void {
+  const script = loadScript(room);
+  const rows = Object.entries(script.lines).map(([line, l]) => ({ ...measureLine(room, line, l.cz), speaker: l.speaker }));
+  addSpeakerZ(rows);
+  for (const r of rows) {
+    console.log(`${r.line.padEnd(24)} ${String(r.sec).padStart(5)}s f0 ${String(r.f0).padStart(4)} Hz (z ${r.z?.f0 ?? '-'}) range ${r.rangeSt} st (z ${r.z?.range ?? '-'})`
+      + ` loud z ${r.z?.db ?? '-'} rate ${r.sylPerSec} syl/s (z ${r.z?.rate ?? '-'}) pauses ${JSON.stringify(r.pauses)}`);
+  }
+}
+
+async function voice(sub: string | undefined, args: string[]): Promise<void> {
+  if (sub === 'list') {
+    const cast = loadCast();
+    const acc = await accountVoices();
+    const sub_ = await subscription();
+    console.log(`account: ${acc.length}/${sub_.voice_limit} custom voices`);
+    for (const v of acc) {
+      const who = Object.entries(cast.voices).find(([, c]) => c.voiceId === v.voice_id)?.[0];
+      console.log(`  ${v.name.padEnd(34)} ${who ? `= cast "${who}"` : '(not in cast.json)'}`);
+    }
+    for (const [sp, c] of Object.entries(cast.voices)) if (!acc.some((v) => v.voice_id === c.voiceId)) console.log(`  cast "${sp}" v${c.version}: not on the account (vo voice ensure ${sp})`);
+  } else if (sub === 'ensure') {
+    const cast = loadCast();
+    await ensureVoices(cast, args.length ? args : Object.keys(cast.voices));
+  } else if (sub === 'drop') {
+    await dropVoice(args[0]!);
+  } else if (sub === 'design') {
+    const b = new Budget(`voice design ${args[0]}`, Number(flags.get('max-credits') ?? 500));
+    await b.open();
+    const seed = Number(flags.get('seed') ?? Math.floor(Math.random() * 1_000_000));
+    await designVoice(args[0]!, flags.get('description') ?? '', flags.get('text') ?? '', seed, b);
+    await b.close();
+    console.log('Listen in vo review (Voice designs), then: vo voice pick <speaker> <run> <n> [--replace]');
+  } else if (sub === 'pick') {
+    const v = await pickVoice(args[0]!, args[1]!, Number(args[2]), flags.has('replace'));
+    console.log(`"${args[0]}" is now version ${v.version}. vo status shows the lines to re-record.`);
+  } else throw new Error('vo voice list|ensure|drop|design|pick');
+}
+
+async function main(): Promise<void> {
+  switch (cmd) {
+    case 'status': return status(rooms(rest));
+    case 'generate': return generate(rooms(rest));
+    case 'retake': {
+      const line = rest[0]!;
+      const room = roomOfLine(line);
+      const sel = loadSelected(room);
+      sel[line] = { ...(sel[line] ?? { take: '', recipe: '' }), retake: { note: flags.get('note') ?? '', at: new Date().toISOString() } };
+      saveSelected(room, sel);
+      console.log(`retake requested for ${line}`);
+      if (flags.has('now')) { flags.set('line', line); return generate([room]); }
+      return;
+    }
+    case 'select': {
+      const [line, take] = rest;
+      const room = roomOfLine(line!);
+      const t = roomLines(room).find((i) => i.line === line)?.takes.find((x) => x.take === take);
+      if (!t) throw new Error(`no take ${take} for ${line}`);
+      const sel = loadSelected(room);
+      sel[line!] = { take: t.take, recipe: t.recipe };
+      return saveSelected(room, sel);
+    }
+    case 'review': return serve(Number(flags.get('port') ?? 8125));
+    case 'build':
+      for (const room of rooms(rest)) {
+        const r = buildRoom(room);
+        console.log(`room ${room}: built ${r.built} lines${r.skipped.length ? `, skipped ${r.skipped.join(', ')}` : ''}`);
+        for (const lang of ['en', 'cz'] as const) { const f = ingamePreview(room, lang); if (f) console.log(`  ${f}`); }
+      }
+      return;
+    case 'export': console.log(exportSelected(rooms(rest))); return;
+    case 'voice': return voice(rest[0], rest.slice(1));
+    case 'init': return init(Number(rest[0]));
+    case 'measure': return measure(Number(rest[0]));
+    default: console.log('usage: see the header of tools/voiceover/vo.ts or tools/voiceover/README.md');
+  }
+}
+
+// Piping into `head` closes stdout early; that is not an error.
+process.stdout.on('error', (e: NodeJS.ErrnoException) => { if (e.code === 'EPIPE') process.exit(0); });
+
+main().catch((e: unknown) => { console.error((e as Error).message ?? e); process.exit(1); });

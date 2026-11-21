@@ -1,0 +1,98 @@
+import { describe, expect, it } from 'vitest';
+import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
+import { plannedScenes } from '../tools/voiceover/lib/generate.js';
+import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
+import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
+import { matchesText } from '../tools/voiceover/lib/whisper.js';
+
+const voice = (voiceId: string) => ({
+  version: 1, name: voiceId, description: '', designText: '', designModel: 'm', designSeed: null, generatedVoiceId: 'g', voiceId,
+});
+const cast = (): Cast => ({
+  model: 'eleven_v4', dialogue: { stability: 0.4, similarity: 0.75 },
+  post: { rt60: 1.5, wet: 0.4, endTrimDb: 40, fadeMs: 60 },
+  voices: { big: voice('B'), small: voice('S') },
+});
+const script = (): RoomScript => ({
+  room: 1, name: 'T',
+  lines: {
+    a: { speaker: 'big', cz: '', text: 'Hi.', tagged: '[calm] Hi.', czSec: 1 },
+    b: { speaker: 'small', cz: '', text: 'Hey.', tagged: '[cheeky] Hey.', czSec: 1 },
+    c: { speaker: 'big', cz: '', text: 'Bye.', tagged: 'Bye.', czSec: 1 },
+  },
+  scenes: [{ id: 's1', lines: ['a', 'b'] }, { id: 's2', lines: ['b', 'c'] }],
+});
+const recipes = (c: Cast, s: RoomScript) => Object.fromEntries(Object.keys(s.lines).map((l) => [l, lineRecipe(c, s, l)]));
+
+describe('voice-over recipes decide exactly what is stale', () => {
+  it('a tag edit changes only that line', () => {
+    const c = cast(), s = script(), before = recipes(c, s);
+    s.lines.a!.tagged = '[angry] Hi.';
+    const after = recipes(c, s);
+    expect([after.a !== before.a, after.b === before.b, after.c === before.c]).toEqual([true, true, true]);
+  });
+  it('a new voice version changes only that character, a recreated voice id changes nothing', () => {
+    const c = cast(), s = script(), before = recipes(c, s);
+    c.voices.small!.voiceId = 'S2';
+    expect(recipes(c, s)).toEqual(before);
+    c.voices.big!.version = 2;
+    const after = recipes(c, s);
+    expect([after.a !== before.a, after.b === before.b, after.c !== before.c]).toEqual([true, true, true]);
+  });
+});
+
+describe('voice-over line state', () => {
+  const take = (t: string, recipe: string, createdAt: string, ok = true): TakeMeta => ({
+    take: t, line: 'a', scene: 's1', recipe, model: 'm', speaker: 'big', voiceVersion: 1, voiceId: 'B',
+    settings: { stability: 0.4, similarity: 0.75 }, seed: 1, tagged: '', createdAt, cut: [0, 1], dur: 1,
+    check: { asr: '', ok },
+  });
+  it('moves from stale to ok only through a take with the current recipe', () => {
+    expect(lineState({ take: 't1', recipe: 'old' }, 'new', [take('t1', 'old', '1')])).toBe('stale');
+    expect(needsGeneration('stale', 'new', [take('t1', 'old', '1')])).toBe(true);
+    expect(needsGeneration('stale', 'new', [take('t1', 'old', '1'), take('t2', 'new', '2')])).toBe(false);
+    expect(lineState({ take: 't1', recipe: 'r' }, 'r', [take('t1', 'r', '1', false)])).toBe('failing');
+  });
+  it('a retake waits for a take newer than the request, then for a person', () => {
+    const sel = { take: 't1', recipe: 'r', retake: { note: 'says it twice', at: '2026-05-01' } };
+    expect(lineState(sel, 'r', [take('t1', 'r', '2026-01-01')])).toBe('retake');
+    expect(needsGeneration('retake', 'r', [take('t1', 'r', '2026-01-01')])).toBe(true);
+    expect(lineState(sel, 'r', [take('t1', 'r', '2026-01-01'), take('t2', 'r', '2026-06-01')])).toBe('retake-ready');
+  });
+  it('a line in two scenes is generated once', () => {
+    expect(plannedScenes(script(), new Set(['b'])).map((p) => p.scene.id)).toEqual(['s1']);
+    expect(plannedScenes(script(), new Set(['a', 'c'])).map((p) => p.scene.id)).toEqual(['s1', 's2']);
+  });
+  it('a retake in a long scene sends only the line and its neighbours', () => {
+    const s = script();
+    s.scenes = [{ id: 'long', lines: ['a', 'b', 'c', 'a2'] }];
+    s.lines.a2 = { ...s.lines.a!, tagged: 'Again.' };
+    expect(plannedScenes(s, new Set(['c']), new Set(['c'])).map((p) => p.scene.lines)).toEqual([['b', 'c', 'a2']]);
+    expect(plannedScenes(s, new Set(['c'])).map((p) => p.scene.lines)).toEqual([['a', 'b', 'c', 'a2']]);
+  });
+});
+
+describe('voice-over scene cutting', () => {
+  it('moves a drifted boundary to the real pause near it', () => {
+    expect(pauseCut(10.0, [[3, 3.5], [10.4, 10.8], [20, 21]])).toBeCloseTo(10.6);
+    expect(pauseCut(10.0, [[3, 3.5]])).toBeNull();
+  });
+  it('cuts an interruption after the previous line\'s last word, keeping a sigh with the next line', () => {
+    const w = [{ a: 31, e: 32.3, w: 'us' }, { a: 32.31, e: 33.04, w: 'or' }, { a: 33.15, e: 33.6, w: 'oh' }];
+    expect(wordCut(32.42, 'or', w)).toBeCloseTo(33.09);
+    // No pause within 0.8 s of the reported 32.42 (the nearest is 1.5 s later), so word timings decide.
+    const b = boundaries([32.42], [[33.9, 34.2]], ['or'], () => w);
+    expect(b[0]!.how).toBe('words');
+    expect(b[0]!.at).toBeCloseTo(33.09);
+  });
+});
+
+describe('voice-over speech check', () => {
+  it('fails a repeated line and a leaked next line, passes spelling variants', () => {
+    expect(matchesText('Okay.', 'Okay. Okay.').ok).toBe(false);
+    expect(matchesText('Humans call it a backspace key.', 'Humans call it a backspace key. Whatever.').ok).toBe(false);
+    expect(matchesText('use the space bar to switch fish.', 'Use the spacebar to switch fish.').ok).toBe(true);
+    expect(matchesText("Whatever. It was funnier in Czech. We'll go.", 'Whatever, it was funnier in check. Will go.').ok).toBe(true);
+    expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
+  });
+});

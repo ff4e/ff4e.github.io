@@ -1,0 +1,171 @@
+{
+  "1st-m-backspace": {
+    "take": "e3adf86be5",
+    "recipe": "004a456fe8d4",
+    "auto": true
+  },
+  "1st-m-cotobylo": {
+    "take": "2b1a02d4c0",
+    "recipe": "6413f381ece0",
+    "auto": true
+  },
+  "1st-m-diky": {
+    "take": "0d2b4b3998",
+    "recipe": "82be24932590",
+    "auto": true
+  },
+  "1st-m-hej": {
+    "take": "bffeff0ba0",
+    "recipe": "817a59646f74",
+    "auto": true
+  },
+  "1st-m-hmmm": {
+    "take": "932edc4fc4",
+    "recipe": "8a087d0d162c",
+    "auto": true
+  },
+  "1st-m-navod2": {
+    "take": "5205bda085",
+    "recipe": "aea905da59aa",
+    "auto": true
+  },
+  "1st-m-navod4": {
+    "take": "5205bda085",
+    "recipe": "3a9e1fbb7daa",
+    "auto": true
+  },
+  "1st-m-navod6": {
+    "take": "5205bda085",
+    "recipe": "cf656fe1fa5e",
+    "auto": true
+  },
+  "1st-m-navod8": {
+    "take": "5205bda085",
+    "recipe": "ee0eedda62cd",
+    "auto": true
+  },
+  "1st-m-nechtoho": {
+    "take": "5205bda085",
+    "recipe": "2c36820b5a3e",
+    "auto": true
+  },
+  "1st-m-nepohnu": {
+    "take": "932edc4fc4",
+    "recipe": "51eb1c9f15de",
+    "auto": true
+  },
+  "1st-m-neprojedu": {
+    "take": "932edc4fc4",
+    "recipe": "a319e152c71c",
+    "auto": true
+  },
+  "1st-m-pockej": {
+    "take": "2b1a02d4c0",
+    "recipe": "2b38ed4e672a",
+    "auto": true
+  },
+  "1st-m-pokud": {
+    "take": "e3adf86be5",
+    "recipe": "b6cd26a176f3",
+    "auto": true
+  },
+  "1st-m-proc": {
+    "take": "bffeff0ba0",
+    "recipe": "bc598f3a8c51",
+    "auto": true
+  },
+  "1st-v-chyba": {
+    "take": "82f1113724",
+    "recipe": "d8cfc43a878e",
+    "auto": true
+  },
+  "1st-v-davej": {
+    "take": "5205bda085",
+    "recipe": "db8352ce469d",
+    "auto": true
+  },
+  "1st-v-jedno": {
+    "take": "e3adf86be5",
+    "recipe": "b6b54db3dd60",
+    "auto": true
+  },
+  "1st-v-najit": {
+    "take": "e3adf86be5",
+    "recipe": "8b6a110a2879",
+    "auto": true
+  },
+  "1st-v-navod1": {
+    "take": "5205bda085",
+    "recipe": "f7ac19900d73",
+    "auto": true
+  },
+  "1st-v-navod3": {
+    "take": "5205bda085",
+    "recipe": "5c8e981c9041",
+    "auto": true
+  },
+  "1st-v-navod5": {
+    "take": "5205bda085",
+    "recipe": "b14e0b468286",
+    "auto": true
+  },
+  "1st-v-navod7": {
+    "take": "5205bda085",
+    "recipe": "c6afb2532bac",
+    "auto": true
+  },
+  "1st-v-nedostanu": {
+    "take": "82f1113724",
+    "recipe": "3175b859799a",
+    "auto": true
+  },
+  "1st-v-nemuzu": {
+    "take": "b801ce2c36",
+    "recipe": "c399d8652123",
+    "auto": true
+  },
+  "1st-v-netusim": {
+    "take": "2b1a02d4c0",
+    "recipe": "c71944f4225b",
+    "auto": true
+  },
+  "1st-v-posunout": {
+    "take": "b801ce2c36",
+    "recipe": "e5bec7ba19fb",
+    "auto": true
+  },
+  "1st-v-pribral": {
+    "take": "b801ce2c36",
+    "recipe": "753d235fca4f",
+    "auto": true
+  },
+  "1st-v-stiskni": {
+    "take": "82f1113724",
+    "recipe": "732ac2c0b172",
+    "auto": true
+  },
+  "1st-v-takdobre": {
+    "take": "bbe9307b06",
+    "recipe": "b98c2afc2d40"
+  },
+  "1st-v-takukaz": {
+    "take": "932edc4fc4",
+    "recipe": "da0f21190b9c",
+    "auto": true
+  },
+  "1st-v-ven": {
+    "take": "2b1a02d4c0",
+    "recipe": "f29fa1f9623e",
+    "auto": true
+  },
+  "1st-v-znovu": {
+    "take": "e3adf86be5",
+    "recipe": "99723ee081a8",
+    "auto": true
+  },
+  "1st-x-ocel": {
+    "take": "cb96c86118",
+    "recipe": "5601afae2358",
+    "auto": true
+  }
+}

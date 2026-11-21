@@ -1,0 +1,26 @@
+{
+  "creditsPerChar": 0.219,
+  "runs": [
+    {
+      "at": "2026-11-21T21:21:17.844Z",
+      "command": "generate 1 --max-credits 300 (first run of the pipeline: 7 lines)",
+      "usedBefore": 3626,
+      "usedAfter": 3761,
+      "charsSent": 614
+    },
+    {
+      "at": "2026-11-21T21:23:13.758Z",
+      "command": "generate 1 --max-credits 100",
+      "usedBefore": 3761,
+      "usedAfter": 3845,
+      "charsSent": 387
+    },
+    {
+      "at": "2026-11-21T21:23:46.407Z",
+      "command": "generate 1 --max-credits 100",
+      "usedBefore": 3845,
+      "usedAfter": 3869,
+      "charsSent": 110
+    }
+  ]
+}

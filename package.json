@@ -47,6 +47,7 @@
     "build-room-algo": "node tools/build-room-algo.mjs",
     "build-room-contest": "node tools/build-room-contest.mjs",
     "studio": "node tools/studio/server.mjs",
+    "vo": "tsx tools/voiceover/vo.ts",
     "crop-help": "tsx tools/crop-help-diagrams.ts"
   },
   "devDependencies": {

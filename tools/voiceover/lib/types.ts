@@ -1,0 +1,126 @@
+/**
+ * Shared types and file locations for the English voice-over pipeline.
+ *
+ * The split that the whole tool rests on: what a person DECIDES is committed beside this file
+ * (cast.json, script/NNN.json, selected/NNN.json, ledger.json); everything ElevenLabs or ffmpeg
+ * PRODUCES lives in cache/ (gitignored) and can be regenerated from the committed files. The
+ * selected takes are the one exception — speech generation is not deterministic, so a lost
+ * cache cannot reproduce them bit-exactly. `vo export` archives them for that reason.
+ */
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+export const VO_DIR = dirname(dirname(fileURLToPath(import.meta.url)));
+export const REPO_DIR = join(VO_DIR, '..', '..');
+export const CACHE_DIR = process.env.VO_CACHE_DIR ?? join(VO_DIR, 'cache');
+export const SCRIPT_DIR = join(VO_DIR, 'script');
+export const SELECTED_DIR = join(VO_DIR, 'selected');
+export const CAST_FILE = join(VO_DIR, 'cast.json');
+export const LEDGER_FILE = join(VO_DIR, 'ledger.json');
+
+/** Post-processing applied by `vo build` (the Czech recordings carry a cave-like room sound). */
+export interface PostSpec {
+  /** Reverb decay time of the synthetic impulse response, seconds. */
+  rt60: number;
+  /** Reverb level added to the dry signal. */
+  wet: number;
+  /** The file ends where it falls this many dB under its peak — measured on the Czech lines. */
+  endTrimDb: number;
+  fadeMs: number;
+}
+
+export interface VoiceSpec {
+  /** Bump to re-voice the character: every line recorded with an older version turns stale. */
+  version: number;
+  /** Account voice name. */
+  name: string;
+  /** Voice Design prompt and preview text of the chosen design. */
+  description: string;
+  designText: string;
+  designModel: string;
+  designSeed: number | null;
+  /** The chosen preview. While ElevenLabs keeps it, it recreates the very same voice (`vo voice ensure`). */
+  generatedVoiceId: string;
+  /** The voice on the account now. It may change when the voice is recreated; the version does not. */
+  voiceId: string;
+  /** Per-character override of the post-processing. */
+  post?: Partial<PostSpec>;
+  note?: string;
+  history?: Array<Omit<VoiceSpec, 'history'> & { retired: string }>;
+}
+
+export interface Cast {
+  /** Speech model. Changing it makes every line stale. */
+  model: string;
+  /** Text to Dialogue settings for every scene. */
+  dialogue: { stability: number; similarity: number };
+  post: PostSpec;
+  voices: Record<string, VoiceSpec>;
+}
+
+export interface ScriptLine {
+  /** Key into cast.voices. */
+  speaker: string;
+  /** Czech subtitle, for reference. */
+  cz: string;
+  /** The English line as spoken (the FFT subtitle, with the font's ` mapped to '). */
+  text: string;
+  /** What is sent: `text` with audio tags, punctuation and CAPS emphasis added; the words stay the same. */
+  tagged: string;
+  /** Length of the Czech recording, seconds. */
+  czSec: number;
+  /** Why the tags are what they are (Czech delivery, scene). */
+  note?: string;
+}
+
+export interface Scene {
+  id: string;
+  /** Line ids in play order. A line may appear in more than one scene. */
+  lines: string[];
+  /** Delay before each line in 80 ms game ticks, copied from the room script (for the in-game preview). */
+  delays?: number[];
+  /** Where the delays come from. */
+  source?: string;
+}
+
+export interface RoomScript {
+  room: number;
+  name: string;
+  lines: Record<string, ScriptLine>;
+  scenes: Scene[];
+}
+
+export interface Selection {
+  /** Chosen take id (see takeId in recipe.ts). */
+  take: string;
+  /** Recipe hash of the line when the take was generated; differs from the current one = stale. */
+  recipe: string;
+  /** Picked by the pipeline (first take that passed the check), not by a person. */
+  auto?: boolean;
+  /** Set by `vo retake`: a person wants a new take of this line. */
+  retake?: { note: string; at: string };
+}
+
+/** Metadata of one generated take of one line (cache/NNN/takes/<line>/<take>.json). */
+export interface TakeMeta {
+  take: string;
+  line: string;
+  scene: string;
+  recipe: string;
+  model: string;
+  speaker: string;
+  voiceVersion: number;
+  voiceId: string;
+  settings: Cast['dialogue'];
+  seed: number;
+  tagged: string;
+  createdAt: string;
+  /** Seconds in the scene audio the line was cut from. */
+  cut: [number, number];
+  dur: number;
+  check: { asr: string; ok: boolean; reason?: string } | null;
+  source?: string;
+}
+
+export const roomId = (room: number): string => String(room).padStart(3, '0');
+export const roomCache = (room: number): string => join(CACHE_DIR, roomId(room));

@@ -1,0 +1,48 @@
+{
+  "model": "eleven_v4",
+  "dialogue": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "post": {
+    "rt60": 1.5,
+    "wet": 0.4,
+    "endTrimDb": 40,
+    "fadeMs": 60
+  },
+  "voices": {
+    "big": {
+      "version": 1,
+      "name": "FF4E big fish (pilot)",
+      "description": "A man in his thirties with a clear, natural, mid-range male voice, warm and a little raspy; not deep, no vocal fry. Calm, unhurried and dry, with a laconic deadpan sense of humour; a little world-weary but good-natured. Natural, relaxed, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "I have no idea. We should go and have a look outside. Darn it, I can't get through. I must have gained some weight.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "Nsahzr8Mt2b6MILw1Dhv",
+      "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+      "note": "Pilot 2026-11-21: ~100 Hz median (Czech ~118 Hz)."
+    },
+    "small": {
+      "version": 1,
+      "name": "FF4E small fish (pilot)",
+      "description": "A young woman in her twenties with a bright, clear, fairly high voice. Quick, lively and cheeky, with a playful sarcastic streak and lots of natural pitch movement. Spontaneous, expressive, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "What was that? Hey, wait for me, I'm going with you! Oh, stop it. Humans call it a backspace key. Wow, you moved it! I could never do that! Thanks, now I can go with you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "note": "Pilot 2026-11-21: ~292-298 Hz median (Czech ~270 Hz). A lower v2 (~220 Hz) was tried and rejected: \"I like the previous small fish voice\"."
+    },
+    "steel-cylinder": {
+      "version": 1,
+      "name": "FF4E steel cylinder (pilot)",
+      "description": "A huge older man with an extremely deep, low, rumbling basso profundo voice, booming and resonant. Slow, pompous and self-important, savouring every word with smug, mock-menacing pride, like a pantomime villain. Theatrical but natural. Received Pronunciation British accent. Clean, close-miked studio recording.",
+      "designText": "I am a heavy steel cylinder. It is not easy to move me around. Such a tiny fish has simply no chance.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "iT6hbX2SlrpmI7qzQOab",
+      "voiceId": "iT6hbX2SlrpmI7qzQOab",
+      "note": "Pilot 2026-11-21: ~64 Hz median (Czech ~83 Hz)."
+    }
+  }
+}

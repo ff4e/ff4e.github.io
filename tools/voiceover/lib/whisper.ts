@@ -1,0 +1,60 @@
+/**
+ * Local speech check with whisper.cpp (`brew install whisper-cpp` + a ggml model, default
+ * ~/.cache/whisper-cpp/ggml-small.en.bin, override with VO_WHISPER_MODEL). Nothing leaves the machine.
+ *
+ * It catches the failures the pilot actually hit: a repeated line ("Okay. Okay."), the NEXT
+ * line's text spoken after this one, a word lost at a cut, and a tag read out loud. It cannot
+ * judge acting — that is what the review page is for.
+ */
+import { execFileSync, spawnSync } from 'node:child_process';
+import { existsSync, mkdtempSync, rmSync } from 'node:fs';
+import { homedir, tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const MODEL = process.env.VO_WHISPER_MODEL ?? join(homedir(), '.cache', 'whisper-cpp', 'ggml-small.en.bin');
+
+export function whisperAvailable(): boolean {
+  return existsSync(MODEL) && spawnSync('whisper-cli', ['--help']).status === 0;
+}
+
+function run(path: string, extra: string[]): string {
+  const dir = mkdtempSync(join(tmpdir(), 'vo-asr-'));
+  try {
+    const wav = join(dir, 'a.wav');
+    execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', path, '-ar', '16000', '-ac', '1', wav]);
+    return execFileSync('whisper-cli', ['-m', MODEL, '-f', wav, '-np', '-l', 'en', ...extra], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+export const transcribe = (path: string): string => run(path, ['-nt']).split(/\s+/).join(' ').trim();
+
+/** Word timings, for cutting where there is no pause (one speaker interrupting the other). */
+export function words(path: string): Array<{ a: number; e: number; w: string }> {
+  const out: Array<{ a: number; e: number; w: string }> = [];
+  const ts = (s: string): number => s.split(':').reduce((acc, p) => acc * 60 + Number(p), 0);
+  for (const m of run(path, ['-ml', '1', '-sow']).matchAll(/\[(\S+) --> (\S+)\]\s+(\S.*)/g)) {
+    const w = normWord(m[3]!);
+    if (w) out.push({ a: ts(m[1]!), e: ts(m[2]!), w });
+  }
+  return out;
+}
+
+// Whisper spells some words differently from the script; these are the same sound.
+const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", ooops: 'oops', oooh: 'oh' };
+export const normWord = (w: string): string => {
+  const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '');
+  return SAME[x] ?? x;
+};
+const words_ = (s: string): string[] => s.replace(/-/g, ' ').split(/\s+/).map(normWord).filter(Boolean);
+
+/** Does the transcript say the line — no more, no less? Word-for-word, ignoring spaces inside words ("spacebar"). */
+export function matchesText(expected: string, heard: string): { ok: boolean; reason?: string } {
+  const e = words_(expected);
+  const h = words_(heard);
+  if (e.join('') === h.join('')) return { ok: true };
+  if (h.length > e.length) return { ok: false, reason: `extra words: ${h.filter((w) => !e.includes(w)).join(' ') || 'repeated text'}` };
+  const missing = e.filter((w) => !h.includes(w));
+  return { ok: false, reason: missing.length ? `missing: ${missing.join(' ')}` : 'different words' };
+}

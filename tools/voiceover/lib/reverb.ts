@@ -1,0 +1,126 @@
+/**
+ * The Czech recordings carry the sound of a cave-like room; the game adds no effect at playback
+ * (there is no reverb anywhere in src/). The English is generated dry, so `vo build` convolves it
+ * with a synthetic impulse response and ends each file the way the Czech files end.
+ *
+ * Measured on room 001: after the last syllable the Czech falls 20 dB in ~520 ms, the dry
+ * English in ~170 ms; RT60 1.5 s at wet 0.4 brings the English to ~545 ms. The Czech files keep
+ * ~0.95 s of tail and stop at ~-40 dB — ending later would stretch every in-game pause, because
+ * the game waits for a line's sound to finish before the scripted delay starts.
+ */
+import type { Pcm } from './audio.js';
+import type { PostSpec } from './types.js';
+
+function mulberry32(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Decaying noise that darkens as it decays, an 18 ms pre-delay and four early reflections off rock walls. */
+export function impulseResponse(rt60: number, rate: number, seed = 7): Float64Array {
+  const rnd = mulberry32(seed);
+  const n = Math.round(rate * rt60 * 1.2);
+  const noise = new Float64Array(n);
+  for (let i = 0; i < n; i += 2) {
+    const r = Math.sqrt(-2 * Math.log(rnd() + 1e-12));
+    const th = 2 * Math.PI * rnd();
+    noise[i] = r * Math.cos(th);
+    if (i + 1 < n) noise[i + 1] = r * Math.sin(th);
+  }
+  const ir = new Float64Array(n);
+  const pre = Math.round(0.018 * rate);
+  for (let i = pre; i < n; i++) {
+    const j = i - pre;
+    const t = j / rate;
+    let lp = 0;
+    for (let k = -4; k < 4; k++) lp += noise[Math.min(n - 1, Math.max(0, j + k))]!;
+    const w = Math.min(1, t / (rt60 * 0.5));
+    ir[i] = ((1 - w) * noise[j]! + w * (lp / 8) * 2) * Math.exp((-6.91 * t) / rt60);
+  }
+  for (const [d, g] of [[0.011, 0.5], [0.023, -0.35], [0.037, 0.3], [0.052, 0.2]] as const) ir[Math.round(d * rate)]! += g;
+  let e = 0;
+  for (const v of ir) e += v * v;
+  const s = 1 / Math.sqrt(e);
+  for (let i = 0; i < n; i++) ir[i]! *= s;
+  return ir;
+}
+
+function fft(re: Float64Array, im: Float64Array, inverse: boolean): void {
+  const n = re.length;
+  for (let i = 1, j = 0; i < n; i++) {
+    let bit = n >> 1;
+    for (; j & bit; bit >>= 1) j ^= bit;
+    j ^= bit;
+    if (i < j) {
+      let t = re[i]!; re[i] = re[j]!; re[j] = t;
+      t = im[i]!; im[i] = im[j]!; im[j] = t;
+    }
+  }
+  for (let len = 2; len <= n; len <<= 1) {
+    const half = len >> 1;
+    const ang = ((inverse ? 2 : -2) * Math.PI) / len;
+    const cosT = new Float64Array(half), sinT = new Float64Array(half);
+    for (let k = 0; k < half; k++) { cosT[k] = Math.cos(ang * k); sinT[k] = Math.sin(ang * k); }
+    for (let i = 0; i < n; i += len) {
+      for (let k = 0; k < half; k++) {
+        const a = i + k, b = a + half;
+        const cr = cosT[k]!, ci = sinT[k]!;
+        const xr = re[b]! * cr - im[b]! * ci;
+        const xi = re[b]! * ci + im[b]! * cr;
+        re[b] = re[a]! - xr; im[b] = im[a]! - xi;
+        re[a] = re[a]! + xr; im[a] = im[a]! + xi;
+      }
+    }
+  }
+  if (inverse) for (let i = 0; i < n; i++) { re[i] = re[i]! / n; im[i] = im[i]! / n; }
+}
+
+export function convolve(x: Float32Array, h: Float64Array): Float64Array {
+  const len = x.length + h.length - 1;
+  let n = 1;
+  while (n < len) n <<= 1;
+  const ar = new Float64Array(n), ai = new Float64Array(n), br = new Float64Array(n), bi = new Float64Array(n);
+  ar.set(x);
+  br.set(h);
+  fft(ar, ai, false);
+  fft(br, bi, false);
+  for (let i = 0; i < n; i++) {
+    const r = ar[i]! * br[i]! - ai[i]! * bi[i]!;
+    ai[i] = ar[i]! * bi[i]! + ai[i]! * br[i]!;
+    ar[i] = r;
+  }
+  fft(ar, ai, true);
+  return ar.subarray(0, len);
+}
+
+/** Dry + wet reverb, then end the file like the Czech ones (`endTrimDb` under the peak, short fade). */
+export function applyPost(pcm: Pcm, post: PostSpec): Pcm {
+  const wet = convolve(pcm.data, impulseResponse(post.rt60, pcm.rate));
+  const out = new Float64Array(wet.length);
+  for (let i = 0; i < wet.length; i++) out[i] = (pcm.data[i] ?? 0) + post.wet * wet[i]!;
+  const fr = Math.round(0.01 * pcm.rate);
+  let peak = 0;
+  const rms = new Float64Array(Math.ceil(out.length / fr));
+  for (let f = 0; f < rms.length; f++) {
+    let s = 0;
+    for (let i = f * fr; i < Math.min(out.length, (f + 1) * fr); i++) s += out[i]! ** 2;
+    rms[f] = Math.sqrt(s / fr);
+    peak = Math.max(peak, rms[f]!);
+  }
+  let last = rms.length - 1;
+  while (last > 0 && rms[last]! < peak * 10 ** (-post.endTrimDb / 20)) last--;
+  const fade = Math.round((post.fadeMs / 1000) * pcm.rate);
+  const end = Math.min(out.length, (last + 1) * fr + fade);
+  const res = new Float32Array(end);
+  let max = 0;
+  for (let i = 0; i < end; i++) max = Math.max(max, Math.abs(out[i]!));
+  const g = max > 0.97 ? 0.97 / max : 1;
+  for (let i = 0; i < end; i++) res[i] = out[i]! * g * (i >= end - fade ? (end - i) / fade : 1);
+  return { data: res, rate: pcm.rate };
+}
