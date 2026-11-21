@@ -33,6 +33,8 @@ tools/studio/cache/
 # (cast.json, script/, selected/ ARE committed). The selected raw takes are not bit-exactly
 # reproducible, so archive them with `npm run vo -- export` rather than relying on this cache.
 tools/voiceover/cache/
+# English room packages for the temporary ?voice=en switch (`npm run vo -- pack`) — local only, not shipped.
+public/data/Sound/en/
 
 # Upscaler experiment galleries: side-by-side comparison sheets used to CHOOSE the
 # models (room-matrix, map-contest, …). ~430 MB of derived PNGs — the generators

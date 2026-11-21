@@ -23,6 +23,7 @@ import { enhancedArtActive, graphics } from './renderSettings.js';
 import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
+import { englishVoicesRequested, fetchEnglishVoices, withVoiceLengths } from '../audio/voiceLanguage.js';
 import { parseFfr } from '../data/ffr.js';
 import { parseFft } from '../data/fft.js';
 import {
@@ -447,8 +448,18 @@ export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Ar
     // net::ERR_CACHE_WRITE_FAILURE.
     void pending.catch(() => {}).then(() => voiceLoads.delete(nnn));
   }
-  const buf = await pending;
+  let buf = await pending;
   if (curNum !== num) return;
+  // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
+  if (englishVoicesRequested()) {
+    const en = await fetchEnglishVoices(nnn);
+    if (curNum !== num) return;
+    if (en) {
+      buf = en.body;
+      fftBytes = withVoiceLengths(fftBytes, en.lengths);
+      setFftEntries(parseFft(fftBytes));
+    }
+  }
   // Decoded first, installed second, with the room test in between — because installing a
   // staged package decodes all of it (AudioEngine.prepare) and that is 50-100 ms in which
   // the player can enter a DIFFERENT room. Before the voices were compressed the install

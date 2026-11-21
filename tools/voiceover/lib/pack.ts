@@ -1,0 +1,69 @@
+/**
+ * `vo pack`: an English voice package per room, for the game's temporary `?voice=en` switch
+ * (src/audio/voiceLanguage.ts). Written to public/data/Sound/en/ (gitignored — not shipped).
+ *
+ *  - NNN.ffs2  the room's package in the staged format: the built English line where one is
+ *              selected, the original Czech segment for every other sound (grunts, effects,
+ *              lines not voiced yet), so the room never goes silent.
+ *  - NNN.json  English lengths in 22050 Hz samples, patched into the room's FFT `delka` by
+ *              the game, because the game times every line by that length.
+ *
+ * Segments are encoded like tools/stage-voices.ts encodes the Czech: AAC 48 kbps mono in MP4,
+ * 22050 Hz, no metadata, moov first.
+ */
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { buildFfs2, parseFfs2 } from '../../../src/audio/ffs2.js';
+import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
+import { decode } from './audio.js';
+import { builtLine, buildRoom } from './build.js';
+import { fftEntries } from './czech.js';
+import { loadSelected } from './store.js';
+import { REPO_DIR, roomId } from './types.js';
+
+export const PACK_DIR = join(REPO_DIR, 'public', 'data', 'Sound', 'en');
+
+function aac(src: string, tmp: string): Uint8Array {
+  const out = join(tmp, 'seg.m4a');
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', src, '-ar', String(FFS_SAMPLE_RATE), '-ac', '1', '-c:a', 'aac', '-b:a', '48k',
+    '-map_metadata', '-1', '-fflags', '+bitexact', '-flags:a', '+bitexact', '-movflags', '+faststart', out]);
+  const bytes = new Uint8Array(readFileSync(out));
+  rmSync(out, { force: true });
+  return bytes;
+}
+
+export function packRoom(room: number): { english: number; czech: number; file: string } {
+  buildRoom(room);
+  const nnn = roomId(room);
+  const czech = new Uint8Array(readFileSync(join(REPO_DIR, 'public', 'data', 'Sound', `${nnn}.ffs2`)));
+  const index = parseFfs2(czech);
+  const sel = loadSelected(room);
+  const tmp = mkdtempSync(join(tmpdir(), 'vo-pack-'));
+  const segments: Array<{ zvuk: number; body: Uint8Array }> = [];
+  const lengths: Record<string, number> = {};
+  let english = 0;
+  try {
+    for (const e of fftEntries(room)) {
+      if (e.delka <= 0) continue;
+      const built = builtLine(room, e.name);
+      if (sel[e.name] && existsSync(built)) {
+        segments.push({ zvuk: e.zvuk, body: aac(built, tmp) });
+        lengths[e.name] = decode(built, FFS_SAMPLE_RATE).data.length;
+        english++;
+        continue;
+      }
+      const seg = index.segments.get(e.zvuk);
+      if (!seg) throw new Error(`${nnn}.ffs2 has no segment for ${e.name}`);
+      segments.push({ zvuk: e.zvuk, body: czech.slice(seg.offset, seg.offset + seg.length) });
+    }
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+  mkdirSync(PACK_DIR, { recursive: true });
+  const file = join(PACK_DIR, `${nnn}.ffs2`);
+  writeFileSync(file, buildFfs2(FFS_SAMPLE_RATE, segments));
+  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify(lengths, null, 1) + '\n');
+  return { english, czech: segments.length - english, file };
+}

@@ -41,6 +41,7 @@ take you already chose.
 | `studio` | http://localhost:8125: go through the lines one by one and approve them or ask for a correction (below) |
 | `corrections [room…]` | the notes you left in the studio, with each line's current tags, for the next tag edit |
 | `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
+| `pack [room…]` | English room packages for the game's temporary `?voice=en` switch (below) |
 | `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/`. **Keep this archive.** |
 
 ## The studio: approve line by line
@@ -100,6 +101,16 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 4. Add new characters to cast.json with `voice design` / `voice pick`.
 5. `status`, `generate`, `studio`, `build`, `export`.
 
+## Hearing it in the game (temporary)
+
+1. `npm run vo -- pack` builds `public/data/Sound/en/NNN.ffs2` for every room that has a script. Lines without English
+   keep their Czech sound. It also writes `NNN.json` with the English lengths. Both are gitignored, local only.
+2. `npm run dev`, and open the printed URL with `?voice=en`, e.g. `http://127.0.0.1:5199/?voice=en`.
+
+Rooms with a package speak English; every other room stays Czech. The game times lines by their length, so the English
+lengths are patched into a copy of the room's FFT (`src/audio/voiceLanguage.ts`). Without the parameter nothing changes.
+Re-run `pack` after approving or regenerating lines. This is a dev switch until the game gets a real voice-language setting.
+
 ## Line length
 
 English lines keep their natural length, even where the Czech is shorter. The game waits for a line's sound to finish
@@ -115,5 +126,5 @@ built files give the difference. That is a game change, not something the audio 
 - Generation is not deterministic, and ElevenLabs keeps changing the model. A line remade months later may sound slightly
   different from its neighbours. For a big change, remake the character's whole set.
 - The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
-- Not done yet: packing the built lines into English `.ffs2` room packages, and the game's voice-language switch with
-  per-language line lengths (`delka`). See `tools/stage-voices.ts` for the packing it would mirror.
+- Not done yet: a real voice-language setting in the game (today only `?voice=en`), shipping the English packages, and
+  the English-specific demo holds for KUFRIK.

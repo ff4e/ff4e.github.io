@@ -8,6 +8,7 @@
  *   npm run vo -- studio [--port n] [--per-action n] [--account-cap n]   approve lines one by one, ask for corrections
  *   npm run vo -- corrections [room…]                notes left in the studio, for the next tag edit
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
+ *   npm run vo -- pack [room…]                        English room packages for the game's ?voice=en switch (public/data/Sound/en, not committed)
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
  *   npm run vo -- voice list | ensure [speaker…] | drop <speaker>
  *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
@@ -25,6 +26,7 @@ import { generateRoom, plannedScenes, roomLines } from './lib/generate.js';
 import { isApproved } from './lib/recipe.js';
 import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
 import { studio } from './lib/studio.js';
+import { packRoom } from './lib/pack.js';
 import type { RoomScript } from './lib/types.js';
 import { designVoice, dropVoice, ensureVoices, pickVoice } from './lib/voices.js';
 import { whisperAvailable } from './lib/whisper.js';
@@ -192,6 +194,13 @@ async function main(): Promise<void> {
         console.log(`room ${room}: built ${r.built} lines${r.skipped.length ? `, skipped ${r.skipped.join(', ')}` : ''}`);
         for (const lang of ['en', 'cz'] as const) { const f = ingamePreview(room, lang); if (f) console.log(`  ${f}`); }
       }
+      return;
+    case 'pack':
+      for (const room of rooms(rest)) {
+        const r = packRoom(room);
+        console.log(`room ${room}: ${r.english} English lines, ${r.czech} Czech sounds kept -> ${r.file}`);
+      }
+      console.log('Play with ?voice=en on the game URL (npm run dev).');
       return;
     case 'export': console.log(exportSelected(rooms(rest))); return;
     case 'voice': return voice(rest[0], rest.slice(1));
