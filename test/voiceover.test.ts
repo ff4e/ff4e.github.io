@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
-import { plannedScenes } from '../tools/voiceover/lib/generate.js';
+import { fitToLock } from '../tools/voiceover/lib/build.js';
+import { lockTooLong, plannedScenes } from '../tools/voiceover/lib/generate.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
@@ -94,5 +95,20 @@ describe('voice-over speech check', () => {
     expect(matchesText('use the space bar to switch fish.', 'Use the spacebar to switch fish.').ok).toBe(true);
     expect(matchesText("Whatever. It was funnier in Czech. We'll go.", 'Whatever, it was funnier in check. Will go.').ok).toBe(true);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
+  });
+});
+
+describe('voice-over length lock (KUFRIK demo lines)', () => {
+  it('rejects a take that would need more than 15 % speed-up', () => {
+    expect(lockTooLong(6.0, 6.5)).toBeNull();
+    expect(lockTooLong(7.4, 6.5)).toBeNull();
+    expect(lockTooLong(7.6, 6.5)).toMatch(/too long/);
+    expect(lockTooLong(20, undefined)).toBeNull();
+  });
+  it('pads a shorter line to exactly the locked sample count', () => {
+    const built = { data: new Float32Array(1000).fill(0.5), rate: 1000 };
+    const out = fitToLock('unused.mp3', built, 2.5, (x) => x);
+    expect(out.data.length).toBe(2500);
+    expect([out.data[999], out.data[1000], out.data[2499]]).toEqual([0.5, 0, 0]);
   });
 });

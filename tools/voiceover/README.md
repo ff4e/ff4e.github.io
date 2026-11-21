@@ -80,6 +80,15 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 4. Add new characters to cast.json with `voice design` / `voice pick`.
 5. `status`, `generate`, `review`, `build`, `export`.
 
+## Lines locked to the Czech length
+
+Some lines must keep their Czech length because something else is timed against it. Example: KUFRIK's automatic demo
+replays `help.cap`, a recorded input stream paced against `help1`-`help23`. Set `"lockSec"` on such a line in
+`script/NNN.json` (`init` does not set it; the room script tells you when it matters).
+- A take longer than 1.15x the lock fails its check, so `generate` retries it. If it keeps failing, write a tighter
+  delivery tag (e.g. `[briskly]`) or shorten the text.
+- `build` speeds the take up just enough to fit (pitch kept) and pads or cuts it to the exact sample count.
+
 ## Known limits
 
 - Generation is not deterministic, and ElevenLabs keeps changing the model. A line remade months later may sound slightly

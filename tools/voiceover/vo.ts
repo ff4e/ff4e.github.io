@@ -96,10 +96,12 @@ function init(room: number): void {
   const script: RoomScript = { room, name: desc.jmeno, lines: {}, scenes: [] };
   for (const e of fftEntries(room)) {
     if (!e.en.text.trim()) continue; // grunts, songs, effects: the Czech sound stays
-    const who = e.name.split('-')[1]!;
+    // "<prefix>-<m|v|x…>-<name>"; names outside that pattern (KD-uvod, help1) get a placeholder from their prefix.
+    const parts = e.name.split('-');
+    const who = parts.length >= 3 && parts[1]!.length === 1 ? parts[1]! : `@${parts[0]!.replace(/\d+$/, '')}`;
     const text = vectorSubtitleText(e.en.text).replace(/\u2019/g, "'").replace(/\u2026/g, '...').trim();
     script.lines[e.name] = {
-      speaker: who === 'm' ? 'small' : who === 'v' ? 'big' : `${String(room).padStart(3, '0')}-${who}`,
+      speaker: who === 'm' ? 'small' : who === 'v' ? 'big' : `${String(room).padStart(3, '0')}-${who.replace('@', '')}`,
       cz: vectorSubtitleText(e.cz.text).trim(), text, tagged: text, czSec: Math.round((e.delka / 22050) * 100) / 100,
     };
     script.scenes.push({ id: e.name, lines: [e.name] });
