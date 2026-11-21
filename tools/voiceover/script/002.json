@@ -216,7 +216,6 @@
       "text": "For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
       "tagged": "[rapidly] For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
       "czSec": 6.69,
-      "lockSec": 6.69,
       "note": "Czech: even, no pauses. Locked 6.69 s and the longest text for its time: fast"
     },
     "help2": {
@@ -225,7 +224,6 @@
       "text": "Before entering the workshop, let's save the game - just press the F2 key.",
       "tagged": "[matter-of-fact] Before entering the workshop, let's save the game - just press the F2 key.",
       "czSec": 6.55,
-      "lockSec": 6.55,
       "note": "Czech: slow (rate z -1.1), pause before the key. Locked; plenty of time"
     },
     "help3": {
@@ -234,7 +232,6 @@
       "text": "First we'll show you what can hurt us.",
       "tagged": "[cheerfully] First we'll show you what can hurt us.",
       "czSec": 3.23,
-      "lockSec": 3.23,
       "note": "Czech: wide range (19 st): a cheerful announcement. Locked; enough time"
     },
     "help4": {
@@ -243,7 +240,6 @@
       "text": "I'll volunteer to be the dummy.",
       "tagged": "[gallantly] I'll volunteer to be the dummy.",
       "czSec": 2.29,
-      "lockSec": 2.29,
       "note": "Czech: very high for him (z +2.2), loud: mock-heroic. Locked 2.29 s"
     },
     "help5": {
@@ -252,7 +248,6 @@
       "text": "First of all, we shouldn't drop things on each other.",
       "tagged": "[briskly] First of all, we shouldn't drop things on each other.",
       "czSec": 3.49,
-      "lockSec": 3.49,
       "note": "Czech: quiet, even. Locked 3.49 s: brisk"
     },
     "help6": {
@@ -261,7 +256,6 @@
       "text": "We also can't swim downwards when carrying an object, because it would fall on us.",
       "tagged": "[briskly] We also can't swim downwards when carrying an object, because it would fall on us.",
       "czSec": 5.41,
-      "lockSec": 5.41,
       "note": "Czech: even, a short pause. Locked 5.41 s: brisk"
     },
     "help7": {
@@ -270,7 +264,6 @@
       "text": "Now we'll start again - or we can load the saved game by pressing the F3 key.",
       "tagged": "[matter-of-fact] Now we'll start again - or we can load the saved game by pressing the F3 key.",
       "czSec": 6.34,
-      "lockSec": 6.34,
       "note": "Czech: louder, pause at the dash. Locked; enough time"
     },
     "help8": {
@@ -279,7 +272,6 @@
       "text": "And now we're back where we last saved the game.",
       "tagged": "[matter-of-fact] And now we're back where we last saved the game.",
       "czSec": 3.45,
-      "lockSec": 3.45,
       "note": "Czech: narrow range, slower. Locked 3.45 s"
     },
     "help9": {
@@ -288,7 +280,6 @@
       "text": "Another thing we must not do is push objects along our back.",
       "tagged": "[warning] Another thing we must NOT do is push objects along our back.",
       "czSec": 5.09,
-      "lockSec": 5.09,
       "note": "Czech: wide range (20 st): a warning. Locked; enough time"
     },
     "help10": {
@@ -297,7 +288,6 @@
       "text": "Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
       "tagged": "[rapidly] Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
       "czSec": 6.48,
-      "lockSec": 6.48,
       "note": "Czech: fast (rate z +1.3). Locked 6.48 s for a long line: fast"
     },
     "help11": {
@@ -306,7 +296,6 @@
       "text": "Again, we load a saved game by pressing the F3 key.",
       "tagged": "[briskly] Again, we load a saved game by pressing the F3 key.",
       "czSec": 3.65,
-      "lockSec": 3.65,
       "note": "Czech: loud, slow. Locked 3.65 s: brisk"
     },
     "help12": {
@@ -315,7 +304,6 @@
       "text": "We also can't drop additional objects on a pile that one of us is carrying.",
       "tagged": "[briskly] We also can't drop additional objects on a pile that one of us is carrying.",
       "czSec": 5.09,
-      "lockSec": 5.09,
       "note": "Czech: quiet, narrow. Locked 5.09 s: brisk"
     },
     "help13": {
@@ -324,7 +312,6 @@
       "text": "And unlike my bigger partner, I can't move or even carry steel objects.",
       "tagged": "[pouting] And unlike my bigger partner, I can't move or even carry steel objects.",
       "czSec": 7.22,
-      "lockSec": 7.22,
       "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time"
     },
     "help14": {
@@ -333,7 +320,6 @@
       "text": "We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
       "tagged": "[briskly] We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
       "czSec": 5.32,
-      "lockSec": 5.32,
       "note": "Czech: pause between the sentences. Locked 5.32 s for a long line: brisk"
     },
     "help15": {
@@ -342,7 +328,6 @@
       "text": "We can always pick up objects and then let them fall.",
       "tagged": "[briskly] We can always pick up objects and then let them fall.",
       "czSec": 3.18,
-      "lockSec": 3.18,
       "note": "Czech: quiet (z -1.5), narrow. Locked 3.18 s: brisk"
     },
     "help16": {
@@ -351,7 +336,6 @@
       "text": "We can push an object along each other's back only if the object will then be pushed onto another support...",
       "tagged": "[explaining] We can push an object along each other's back only if the object will then be pushed onto another support...",
       "czSec": 7.76,
-      "lockSec": 7.76,
       "note": "Czech: very wide range (25 st), trails off into help17. Locked; enough time"
     },
     "help17": {
@@ -360,7 +344,6 @@
       "text": "... and even let it drop on each other in this case.",
       "tagged": "[rapid-fire] and even let it drop on each other in this case.",
       "czSec": 2.04,
-      "lockSec": 2.04,
       "note": "Czech: fast (rate z +1.4), wide range; continues help16. Locked 2.04 s for 52 characters: the leading '...' is dropped from the tags to save the pause; [rapidly] gave 2.41-2.50 s (limit 2.35 s)"
     },
     "help18": {
@@ -369,7 +352,6 @@
       "text": "I can even do this alone... I can swim down under it... or put it on this ledge.",
       "tagged": "[playfully] I can even do this alone, I can swim down under it, or put it on this ledge.",
       "czSec": 5.64,
-      "lockSec": 5.64,
       "note": "Czech: high (z +1.9), no pauses: the '...' are commas in the tags. Locked 5.64 s"
     },
     "help19": {
@@ -378,7 +360,6 @@
       "text": "We can also push one object along the top of another object which we are supporting, but we can't move the object that is directly on our back.",
       "tagged": "[rapid-fire] We can also push one object along the top of another object which we are supporting but we can't move the object that is directly on our back.",
       "czSec": 6.29,
-      "lockSec": 6.29,
       "note": "Czech: wide range. Locked 6.29 s for a long line: fast; [rapidly] gave 7.37-7.80 s (limit 7.23 s), so a faster tag and no comma pause"
     },
     "help20": {
@@ -387,7 +368,6 @@
       "text": "We can also swim freely under an object which we are supporting and pass it to the other fish.",
       "tagged": "[briskly] We can also swim freely under an object which we are supporting and pass it to the other fish.",
       "czSec": 5.02,
-      "lockSec": 5.02,
       "note": "Czech: even. Locked 5.02 s for a long line: brisk"
     },
     "help21": {
@@ -396,7 +376,6 @@
       "text": "And we can push objects off of each other's back, as long as the object falls down immediately.",
       "tagged": "[rapidly] And we can push objects off of each other's back, as long as the object falls down immediately.",
       "czSec": 4.46,
-      "lockSec": 4.46,
       "note": "Czech: very wide range (24 st). Locked 4.46 s for a long line: fast"
     },
     "help22": {
@@ -405,7 +384,6 @@
       "text": "That's about it for the rules. If you want to know more, press F1 and read the help section.",
       "tagged": "[dryly] That's about it for the rules. If you want to know more, press F1 and read the help section.",
       "czSec": 8.5,
-      "lockSec": 8.5,
       "note": "Czech: slow (rate z -1.1), pauses. Locked; plenty of time"
     },
     "help23": {
@@ -414,7 +392,6 @@
       "text": "In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
       "tagged": "[summing up] In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
       "czSec": 11.7,
-      "lockSec": 11.7,
       "note": "Czech: even, a pause at each comma. Locked 11.7 s; enough time"
     }
   },

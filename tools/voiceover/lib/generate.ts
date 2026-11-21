@@ -13,7 +13,7 @@ import { boundaries } from './cut.js';
 import { dialogue, type Budget } from './eleven.js';
 import { lineRecipe, lineState, needsGeneration, sceneSeed, takeId, type LineState } from './recipe.js';
 import { loadCast, loadScript, loadSelected, loadTakes, saveSelected, saveTake, takeAudio, writeJson } from './store.js';
-import { LOCK_SLACK, roomCache, type Cast, type RoomScript, type Scene, type TakeMeta } from './types.js';
+import { roomCache, type Cast, type RoomScript, type Scene, type TakeMeta } from './types.js';
 import { ensureVoices } from './voices.js';
 import { matchesText, normWord, transcribe, whisperAvailable, words } from './whisper.js';
 
@@ -100,8 +100,6 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
       const m = matchesText(plain(l.tagged), asr);
       check = m.reason ? { asr, ok: m.ok, reason: m.reason } : { asr, ok: m.ok };
     }
-    const tooLong = lockTooLong(seconds(clip), l.lockSec, CLIP_TAIL);
-    if (tooLong) check = { asr: check?.asr ?? '', ok: false, reason: tooLong };
     const meta: TakeMeta = {
       take, line, scene: scene.id, recipe: lineRecipe(cast, script, line), model: cast.model, speaker: l.speaker,
       voiceVersion: cast.voices[l.speaker]!.version, voiceId: cast.voices[l.speaker]!.voiceId, settings: cast.dialogue,
@@ -120,16 +118,6 @@ const round = (x: number): number => Math.round(x * 100) / 100;
 /** Silence a cut take keeps before and after the speech. */
 const CLIP_LEAD = 0.04;
 const CLIP_TAIL = 0.2;
-
-/**
- * A locked line can be sped up by at most LOCK_SLACK to fit; beyond that the take is rejected.
- * `pad` is the silence the clip was given after its speech: `build` replaces it with the reverb
- * tail, so it does not have to fit.
- */
-export function lockTooLong(dur: number, lockSec: number | undefined, pad = 0): string | null {
-  if (lockSec === undefined || dur - pad <= lockSec * LOCK_SLACK) return null;
-  return `too long for its locked ${lockSec.toFixed(2)} s (${(dur - pad).toFixed(2)} s without its end silence)`;
-}
 
 export interface GenerateOptions { lines?: ReadonlySet<string>; speaker?: string; maxAttempts: number; dryRun: boolean }
 

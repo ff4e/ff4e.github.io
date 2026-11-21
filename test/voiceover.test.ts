@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
-import { fitToLock } from '../tools/voiceover/lib/build.js';
-import { lockTooLong, plannedScenes } from '../tools/voiceover/lib/generate.js';
+import { plannedScenes } from '../tools/voiceover/lib/generate.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
@@ -101,19 +100,3 @@ describe('voice-over speech check', () => {
   });
 });
 
-describe('voice-over length lock (KUFRIK demo lines)', () => {
-  it('rejects a take that would need more than 15 % speed-up', () => {
-    expect(lockTooLong(6.0, 6.5)).toBeNull();
-    expect(lockTooLong(7.4, 6.5)).toBeNull();
-    expect(lockTooLong(7.6, 6.5)).toMatch(/too long/);
-    expect(lockTooLong(20, undefined)).toBeNull();
-    // the silence padded after a cut take does not have to fit
-    expect(lockTooLong(7.6, 6.5, 0.2)).toBeNull();
-  });
-  it('pads a shorter line to exactly the locked sample count', () => {
-    const built = { data: new Float32Array(1000).fill(0.5), rate: 1000 };
-    const out = fitToLock('unused.mp3', built, 2.5, (x) => x);
-    expect(out.data.length).toBe(2500);
-    expect([out.data[999], out.data[1000], out.data[2499]]).toEqual([0.5, 0, 0]);
-  });
-});

@@ -71,16 +71,7 @@ export interface ScriptLine {
   czSec: number;
   /** Why the tags are what they are (Czech delivery, scene). */
   note?: string;
-  /**
-   * The built line must last exactly this long (seconds): the game paces something else against
-   * the Czech length — KUFRIK's demo replays help.cap, a recorded input stream, against help1-23.
-   * A take more than LOCK_SLACK longer fails its check; `build` speeds it up or pads it to fit.
-   */
-  lockSec?: number;
 }
-
-/** How much longer than its locked length a take may be; build speeds it up by at most this. */
-export const LOCK_SLACK = 1.15;
 
 export interface Scene {
   id: string;
