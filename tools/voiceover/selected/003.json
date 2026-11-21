@@ -1,0 +1,157 @@
+{
+  "pra-m-chytit": {
+    "take": "279f3d617c",
+    "recipe": "58ccf4284790",
+    "auto": true
+  },
+  "pra-m-jakudelat": {
+    "take": "3593f043c6",
+    "recipe": "097afa748e61",
+    "auto": true
+  },
+  "pra-m-kniha": {
+    "take": "3593f043c6",
+    "recipe": "2aeb2b54d2d5",
+    "auto": true
+  },
+  "pra-m-nepohnu": {
+    "take": "2485275c57",
+    "recipe": "163b598d02fd",
+    "auto": true
+  },
+  "pra-m-neradit": {
+    "take": "0966566eba",
+    "recipe": "1171a34ae8f3",
+    "auto": true
+  },
+  "pra-m-pravidla": {
+    "take": "20a08a3bc6",
+    "recipe": "60dcefeeedf2",
+    "auto": true
+  },
+  "pra-m-prisun": {
+    "take": "0bd7f6cd0f",
+    "recipe": "ae196fbf0027",
+    "auto": true
+  },
+  "pra-m-pustis": {
+    "take": "956df8517c",
+    "recipe": "f9e0b4be2d06",
+    "auto": true
+  },
+  "pra-m-reseni": {
+    "take": "7bbc419247",
+    "recipe": "0f5fef9d59fc",
+    "auto": true
+  },
+  "pra-m-restart": {
+    "take": "e1c88a609a",
+    "recipe": "be3ff99f5c25",
+    "auto": true
+  },
+  "pra-m-stava": {
+    "take": "e1c88a609a",
+    "recipe": "d340ee734b01",
+    "auto": true
+  },
+  "pra-m-strach": {
+    "take": "6abe6f4068",
+    "recipe": "4f3ef8b5aecb",
+    "auto": true
+  },
+  "pra-m-uvazovat": {
+    "take": "956df8517c",
+    "recipe": "5ddd847a3eca",
+    "auto": true
+  },
+  "pra-m-vyrazit": {
+    "take": "0bd7f6cd0f",
+    "recipe": "4af11c1a49c2",
+    "auto": true
+  },
+  "pra-m-znovu": {
+    "take": "4e21d902e1",
+    "recipe": "f399f0538452",
+    "auto": true
+  },
+  "pra-m-zpatky": {
+    "take": "2485275c57",
+    "recipe": "cd78133c23ce",
+    "auto": true
+  },
+  "pra-v-dobrynapad": {
+    "take": "0bd7f6cd0f",
+    "recipe": "b5918bef48cb",
+    "auto": true
+  },
+  "pra-v-dopredu": {
+    "take": "e1c88a609a",
+    "recipe": "3744f839b1f4",
+    "auto": true
+  },
+  "pra-v-klesnout": {
+    "take": "20a08a3bc6",
+    "recipe": "93ea8f547453",
+    "auto": true
+  },
+  "pra-v-nahore": {
+    "take": "20a08a3bc6",
+    "recipe": "d5d7e0b3bf3e",
+    "auto": true
+  },
+  "pra-v-nezapomen": {
+    "take": "3593f043c6",
+    "recipe": "2598b887bdc7",
+    "auto": true
+  },
+  "pra-v-objet": {
+    "take": "bc8132be37",
+    "recipe": "9c7f6301c7f3",
+    "auto": true
+  },
+  "pra-v-prekvapit": {
+    "take": "956df8517c",
+    "recipe": "a88b3c87f33d",
+    "auto": true
+  },
+  "pra-v-problem": {
+    "take": "7bbc419247",
+    "recipe": "03e9c54b0a99",
+    "auto": true
+  },
+  "pra-v-schvalne": {
+    "take": "4e21d902e1",
+    "recipe": "fca9399a34bb",
+    "auto": true
+  },
+  "pra-v-spatne": {
+    "take": "279f3d617c",
+    "recipe": "4849e18fe8cf",
+    "auto": true
+  },
+  "pra-v-ukladani": {
+    "take": "7bbc419247",
+    "recipe": "385336e73e45",
+    "auto": true
+  },
+  "pra-v-valec": {
+    "take": "3593f043c6",
+    "recipe": "ddedd64b6f33",
+    "auto": true
+  },
+  "pra-v-vzit": {
+    "take": "0bd7f6cd0f",
+    "recipe": "a09bc851c0ac",
+    "auto": true
+  },
+  "pra-v-zapeklita": {
+    "take": "0bd7f6cd0f",
+    "recipe": "8142b64a3cff",
+    "auto": true
+  },
+  "pra-v-zavazis": {
+    "take": "956df8517c",
+    "recipe": "534ad38d115d",
+    "auto": true
+  }
+}
