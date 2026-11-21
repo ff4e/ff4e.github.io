@@ -63,6 +63,9 @@ export function lineState(sel: Selection | undefined, recipe: string, takes: rea
   return 'ok';
 }
 
+/** Approved by a person, and still the take and recipe that were approved. */
+export const isApproved = (sel: Selection | undefined, recipe: string): boolean => !!sel?.approved && sel.recipe === recipe;
+
 /** Lines that need a new generation: no usable take with the current recipe exists. */
 export function needsGeneration(state: LineState, recipe: string, takes: readonly TakeMeta[]): boolean {
   if (state === 'ok' || state === 'retake-ready') return false;

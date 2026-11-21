@@ -97,8 +97,15 @@ export interface Selection {
   recipe: string;
   /** Picked by the pipeline (first take that passed the check), not by a person. */
   auto?: boolean;
-  /** Set by `vo retake`: a person wants a new take of this line. */
+  /** Set by `vo retake` or the studio: a person wants a new take of this line. */
   retake?: { note: string; at: string };
+  /** A person listened in the studio and approved this take. Void once the recipe changes. */
+  approved?: string;
+  /**
+   * A person's note on what is wrong ("too cheerful, she is annoyed here"), for whoever edits the
+   * tags next (`vo corrections` lists them). Unlike `retake`, it asks for no generation by itself.
+   */
+  correction?: { note: string; at: string };
 }
 
 /** Metadata of one generated take of one line (cache/NNN/takes/<line>/<take>.json). */

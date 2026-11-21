@@ -156,7 +156,8 @@ function autoSelect(room: number, info: readonly LineInfo[], opt: GenerateOption
     if (!['missing', 'stale', 'failing'].includes(i.state)) continue;
     const t = [...i.takes].reverse().find((x) => x.recipe === i.recipe && x.check?.ok !== false);
     if (t) {
-      sel[i.line] = { take: t.take, recipe: t.recipe, auto: true };
+      const keep = sel[i.line]?.correction;
+      sel[i.line] = { take: t.take, recipe: t.recipe, auto: true, ...(keep ? { correction: keep } : {}) };
       changed = true;
     }
   }

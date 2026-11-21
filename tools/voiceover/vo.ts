@@ -5,7 +5,8 @@
  *   npm run vo -- generate [room…] [--line id,…] [--speaker s] [--max-credits n] [--dry-run]
  *   npm run vo -- retake <line> [--note "…"] [--now]  ask for a new take of a line (a bug fix)
  *   npm run vo -- select <line> <take>
- *   npm run vo -- review [--port n]                   listen and decide in the browser
+ *   npm run vo -- studio [--port n] [--per-action n] [--account-cap n]   approve lines one by one, ask for corrections
+ *   npm run vo -- corrections [room…]                notes left in the studio, for the next tag edit
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
  *   npm run vo -- voice list | ensure [speaker…] | drop <speaker>
@@ -21,8 +22,9 @@ import { buildRoom, exportSelected, ingamePreview } from './lib/build.js';
 import { addSpeakerZ, fftEntries, measureLine } from './lib/czech.js';
 import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
 import { generateRoom, plannedScenes, roomLines } from './lib/generate.js';
+import { isApproved } from './lib/recipe.js';
 import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
-import { serve } from './lib/review.js';
+import { studio } from './lib/studio.js';
 import type { RoomScript } from './lib/types.js';
 import { designVoice, dropVoice, ensureVoices, pickVoice } from './lib/voices.js';
 import { whisperAvailable } from './lib/whisper.js';
@@ -57,11 +59,13 @@ async function status(rs: number[]): Promise<void> {
     total += chars;
     const counts = new Map<string, number>();
     for (const i of info) counts.set(i.state, (counts.get(i.state) ?? 0) + 1);
-    console.log(`${String(room).padStart(3, '0')} ${script.name}: ${[...counts].map(([k, v]) => `${v} ${k}`).join(', ')}` +
+    const sel = loadSelected(room);
+    const approved = info.filter((i) => isApproved(sel[i.line], i.recipe)).length;
+    console.log(`${String(room).padStart(3, '0')} ${script.name}: ${[...counts].map(([k, v]) => `${v} ${k}`).join(', ')}; ${approved}/${info.length} approved` +
       (chars ? ` — generate ~${Math.ceil(chars * creditRate())} credits` : ''));
     for (const i of info.filter((x) => x.state !== 'ok')) {
       const why = loadSelected(room)[i.line]?.retake?.note;
-      console.log(`    ${i.line.padEnd(24)} ${i.state}${why ? ` — "${why}"` : ''}${i.needs ? '' : ' (a take is ready: choose it in vo review)'}`);
+      console.log(`    ${i.line.padEnd(24)} ${i.state}${why ? ` — "${why}"` : ''}${i.needs ? '' : ' (a take is ready: choose it in vo studio)'}`);
     }
   }
   if (rs.length > 1) console.log(`total to generate: ~${Math.ceil(total * creditRate())} credits`);
@@ -143,7 +147,7 @@ async function voice(sub: string | undefined, args: string[]): Promise<void> {
     const seed = Number(flags.get('seed') ?? Math.floor(Math.random() * 1_000_000));
     await designVoice(args[0]!, flags.get('description') ?? '', flags.get('text') ?? '', seed, b);
     await b.close();
-    console.log('Listen in vo review (Voice designs), then: vo voice pick <speaker> <run> <n> [--replace]');
+    console.log('Listen to the three preview files above, then: vo voice pick <speaker> <run> <n> [--replace]');
   } else if (sub === 'pick') {
     const v = await pickVoice(args[0]!, args[1]!, Number(args[2]), flags.has('replace'));
     console.log(`"${args[0]}" is now version ${v.version}. vo status shows the lines to re-record.`);
@@ -173,7 +177,15 @@ async function main(): Promise<void> {
       sel[line!] = { take: t.take, recipe: t.recipe };
       return saveSelected(room, sel);
     }
-    case 'review': return serve(Number(flags.get('port') ?? 8125));
+    case 'studio': return studio(Number(flags.get('port') ?? 8125), Number(flags.get('per-action') ?? 200), Number(flags.get('account-cap') ?? 8000));
+    case 'corrections':
+      for (const room of rooms(rest)) {
+        const script = loadScript(room);
+        for (const [line, s] of Object.entries(loadSelected(room))) {
+          if (s.correction) console.log(`${line}\n  note:   ${s.correction.note}\n  tagged: ${script.lines[line]?.tagged}\n  czech:  ${script.lines[line]?.cz}\n  why:    ${script.lines[line]?.note ?? ''}`);
+        }
+      }
+      return;
     case 'build':
       for (const room of rooms(rest)) {
         const r = buildRoom(room);

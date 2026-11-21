@@ -38,15 +38,35 @@ take you already chose.
 |---|---|
 | `status [room…]` | what is ok / missing / stale / failing / waiting for a retake, and what generating it would cost. Spends nothing |
 | `generate [room…]` | makes what is needed, then cuts, checks and auto-selects. `--line a,b`, `--speaker small`, `--dry-run`, `--max-credits N` (default 1500 per run), `--attempts N` (default 3) |
-| `review` | http://localhost:8125: Czech beside the selected take and every candidate. **use this** selects a take; **ask for retake** flags a line |
+| `studio` | http://localhost:8125: go through the lines one by one and approve them or ask for a correction (below) |
+| `corrections [room…]` | the notes you left in the studio, with each line's current tags, for the next tag edit |
 | `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
 | `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/`. **Keep this archive.** |
 
+## The studio: approve line by line
+
+`npm run vo -- studio`, then open http://localhost:8125. Pick a room. The list hides approved lines. For each line you
+see the Czech and English text, the tags and why they were chosen. Use C to hear the Czech, Space for the English and B
+for both, one after the other. The English plays as the game will play it, with the cave reverb.
+
+| key | action |
+|---|---|
+| **A** | approve the highlighted take, then go to the next line |
+| **T** | another take: same tags, a new generation of the line with its neighbours (~10-60 credits, 10-60 s) |
+| **E** | edit tags: change only tags, punctuation and CAPS (the words are checked), save, and it regenerates |
+| **N** | note for later ("annoyed, not cheerful"): costs nothing. `vo corrections` lists the notes for whoever rewrites the tags |
+| ← → | previous / next line. Click a take in the table to listen to it and highlight it |
+
+An approval belongs to a take and its recipe: if the tags, the voice or the model change later, the line drops out of
+"approved" and comes back to the studio. Generating is capped per action (`--per-action`, default 200) and by the
+account's total usage (`--account-cap`, default 8000).
+
 ## Fixing a bad line, any time later
 
-1. Flag it: on the review page (**ask for retake**), or with `npm run vo -- retake 1st-v-takdobre --note "says Okay twice"`.
+In the studio: **T** (another take) or **E** (edit tags), then approve the take you like. Without the studio:
+1. `npm run vo -- retake 1st-v-takdobre --note "says Okay twice"`.
 2. `npm run vo -- generate 1`. A retake in a long scene sends only the line and its neighbours, so it costs a fraction of the scene.
-3. Listen in `review` and choose a take. Then `build`, commit `selected/`, and re-export.
+3. Choose the take in the studio. Then `build`, commit `selected/`, and re-export.
 
 If the same fault keeps coming back, the **tag** is usually the cause. Edit `tagged` in `script/NNN.json`. The line turns
 stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quietly] Okay.` came out as "Okay. Okay." in
@@ -55,11 +75,11 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 ## Changing a character's voice
 
 1. `npm run vo -- voice design small --description "…" --text "100-1000 characters in character" [--seed N]` gives
-   3 previews, with their pitch. You can listen to them in `review` under *Voice designs*.
+   3 previews, with their pitch. Listen to the printed preview files.
 2. `npm run vo -- voice pick small <run> <n> --replace` creates the voice and bumps the version. `--replace` deletes the old
    account voice to free its slot; cast.json keeps its history.
 3. `npm run vo -- status` lists the stale lines and the cost (room 001's small fish: 15 lines, ~430 credits).
-   `generate --speaker small` remakes them, then review, build and commit.
+   `generate --speaker small` remakes them; approve them in the studio, then build and commit.
 
 ## Voice slots
 
@@ -78,7 +98,7 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 3. `npm run vo -- measure 4` prints each Czech line's pitch, range, loudness, speed and pauses, relative to the same
    speaker. Write `tagged` from that, the text and the scene. Keep the words; only add tags, punctuation and CAPS.
 4. Add new characters to cast.json with `voice design` / `voice pick`.
-5. `status`, `generate`, `review`, `build`, `export`.
+5. `status`, `generate`, `studio`, `build`, `export`.
 
 ## Line length
 
@@ -94,6 +114,6 @@ built files give the difference. That is a game change, not something the audio 
 
 - Generation is not deterministic, and ElevenLabs keeps changing the model. A line remade months later may sound slightly
   different from its neighbours. For a big change, remake the character's whole set.
-- The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: listen in `review`.
+- The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
 - Not done yet: packing the built lines into English `.ffs2` room packages, and the game's voice-language switch with
   per-language line lengths (`delka`). See `tools/stage-voices.ts` for the packing it would mirror.

@@ -1,0 +1,158 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Voice-over studio</title>
+<!-- Served by `npm run vo -- studio` (tools/voiceover/lib/studio.ts). One line at a time: listen, approve or ask for a correction. -->
+<style>
+  body { font: 15px -apple-system, sans-serif; margin: 0; display: flex; height: 100vh; color: #222; }
+  #side { width: 290px; overflow: auto; border-right: 1px solid #ddd; background: #fafafa; font-size: 13px; }
+  #side div.l { padding: 4px 8px; cursor: pointer; border-bottom: 1px solid #eee; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #side div.l.cur { background: #dbe8ff; }
+  #main { flex: 1; overflow: auto; padding: 18px 26px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; background: #bbb; }
+  .dot.ok { background: #2a9d3a; } .dot.todo { background: #e0a100; } .dot.fix { background: #d33; }
+  header { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+  .who { font-weight: 600; } .who.small { color: #d06000; } .who.big { color: #1856b5; }
+  .cz { color: #666; font-style: italic; font-size: 16px; } .en { font-size: 22px; margin: 6px 0; }
+  .tags { font-family: ui-monospace, monospace; background: #fff6e5; color: #7a3e00; padding: 6px 8px; border-radius: 4px; }
+  .note { color: #777; font-size: 13px; margin-top: 6px; }
+  .flag { padding: 6px 10px; border-radius: 4px; margin: 8px 0; }
+  .flag.retake { background: #fde9b8; } .flag.corr { background: #fbe0e0; } .flag.ok { background: #d9f2d9; }
+  button { font-size: 14px; padding: 7px 12px; margin: 3px 4px 3px 0; border-radius: 6px; border: 1px solid #bbb; background: #fff; cursor: pointer; }
+  button.primary { background: #2a9d3a; color: #fff; border-color: #2a9d3a; } kbd { font-size: 11px; color: #888; }
+  table { border-collapse: collapse; margin: 10px 0; width: 100%; } td { padding: 5px 8px; border-bottom: 1px solid #eee; font-size: 13px; }
+  tr.cand { cursor: pointer; } tr.cand.cur { background: #dbe8ff; } tr.stale { opacity: .5; } .bad { color: #b00; }
+  textarea { width: 100%; font: 14px ui-monospace, monospace; height: 60px; }
+  #busy { display: none; position: fixed; inset: 0; background: rgba(255,255,255,.75); font-size: 20px; align-items: center; justify-content: center; }
+</style>
+<div id="side"></div>
+<div id="main"></div>
+<div id="busy">Generating… (10–60 s)</div>
+<audio id="player"></audio>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const st = { rooms: [], room: null, lines: [], i: 0, cand: null, onlyTodo: true, mode: null };
+const player = $('#player');
+
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: 'POST', body: JSON.stringify(body) } : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+const status = (l) => (l.approved ? 'ok' : l.correction || l.retake ? 'fix' : 'todo');
+const visible = () => st.lines.filter((l) => !st.onlyTodo || !l.approved || l === st.lines[st.i]);
+
+async function loadRooms() { st.rooms = await api('/api/rooms'); }
+async function loadLines(keepLine) {
+  const r = await api('/api/lines?room=' + st.room);
+  st.lines = r.lines;
+  const k = keepLine ? st.lines.findIndex((l) => l.line === keepLine) : st.lines.findIndex((l) => !l.approved);
+  st.i = Math.max(0, k);
+  pickCand();
+  render();
+}
+function pickCand() {
+  const l = st.lines[st.i];
+  if (!l) return;
+  const newest = l.takes.find((t) => t.fresh);
+  // A pending retake shows the newest take; otherwise the selected one.
+  st.cand = (l.retake && newest ? newest.take : null) || l.selected || newest?.take || null;
+}
+function go(d) {
+  const vis = visible();
+  const k = vis.indexOf(st.lines[st.i]);
+  const n = vis[Math.min(vis.length - 1, Math.max(0, k + d))];
+  if (n) { st.i = st.lines.indexOf(n); st.mode = null; pickCand(); render(); }
+}
+function play(which, then) {
+  const l = st.lines[st.i];
+  const src = which === 'cz' ? `/audio/cz?room=${l.room}&line=${l.line}` : `/audio/take?room=${l.room}&line=${l.line}&take=${st.cand}`;
+  if (which !== 'cz' && !st.cand) return;
+  player.src = src;
+  player.onended = then || null;
+  player.play();
+}
+async function act(path, body, generating) {
+  if (generating) $('#busy').style.display = 'flex';
+  try {
+    const r = await api(path, { room: st.room, line: st.lines[st.i].line, ...body });
+    if (r.credits !== undefined) console.log('credits', r.credits);
+  } catch (e) { alert(e.message); }
+  $('#busy').style.display = 'none';
+  const line = st.lines[st.i].line;
+  await loadRooms();
+  await loadLines(line);
+}
+
+function render() {
+  const room = st.rooms.find((r) => r.room === st.room);
+  $('#side').innerHTML = `<div style="padding:8px"><select id="room">${st.rooms.map((r) =>
+    `<option value="${r.room}" ${r.room === st.room ? 'selected' : ''}>${String(r.room).padStart(3, '0')} ${esc(r.name)} — ${r.approved}/${r.total}</option>`).join('')}</select>
+    <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label></div>` +
+    visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}"><span class="dot ${status(l)}"></span>${esc(l.text)}</div>`).join('');
+  $('#room').onchange = (e) => { st.room = Number(e.target.value); loadLines(); };
+  $('#todo').onchange = (e) => { st.onlyTodo = e.target.checked; render(); };
+  document.querySelectorAll('#side div.l').forEach((d) => (d.onclick = () => { st.i = st.lines.findIndex((l) => l.line === d.dataset.line); st.mode = null; pickCand(); render(); }));
+
+  const l = st.lines[st.i];
+  if (!l) { $('#main').innerHTML = '<h2>Nothing to review here.</h2>'; return; }
+  const vis = visible();
+  const cands = l.takes.map((t) => `<tr class="cand ${t.take === st.cand ? 'cur' : ''} ${t.fresh ? '' : 'stale'}" data-take="${t.take}">
+      <td>${t.take === l.selected ? '<b>selected</b>' : ''}</td><td>${t.at.slice(0, 16).replace('T', ' ')}</td><td>${t.dur.toFixed(1)} s</td>
+      <td>${t.fresh ? '' : 'older tags'}</td><td>${t.check ? (t.check.ok ? 'check ok' : `<span class="bad">${esc(t.check.reason)} — “${esc(t.check.asr)}”</span>`) : ''}</td></tr>`).join('');
+  $('#main').innerHTML = `
+    <header><b>${String(l.room).padStart(3, '0')} ${esc(room?.name)}</b><span>line ${vis.indexOf(l) + 1} of ${vis.length} · scene ${esc(l.scene)}</span>
+      <span>${room?.approved}/${room?.total} approved</span></header>
+    <div class="who ${esc(l.speaker)}">${esc(l.speaker)} · <code>${esc(l.line)}</code> · Czech ${l.czSec} s</div>
+    <div class="cz">${esc(l.cz)}</div>
+    <div class="en">${esc(l.text)}</div>
+    <div class="tags">${esc(l.tagged)}</div>
+    <div class="note">${esc(l.note)}</div>
+    ${l.approved ? '<div class="flag ok">Approved.</div>' : ''}
+    ${l.retake ? `<div class="flag retake">Waiting for your choice: ${esc(l.retake)}</div>` : ''}
+    ${l.correction ? `<div class="flag corr">Note for the next tag edit: ${esc(l.correction)}</div>` : ''}
+    <div>
+      <button onclick="play('cz')">▶ Czech <kbd>C</kbd></button>
+      <button onclick="play('en')">▶ English <kbd>Space</kbd></button>
+      <button onclick="play('cz', () => setTimeout(() => play('en'), 400))">▶ Czech, then English <kbd>B</kbd></button>
+    </div>
+    <div>
+      <button class="primary" onclick="approve()">✓ Approve this take <kbd>A</kbd></button>
+      <button onclick="act('/api/another', {}, true)">↻ Another take <kbd>T</kbd></button>
+      <button onclick="st.mode='tags';render()">✎ Edit tags <kbd>E</kbd></button>
+      <button onclick="st.mode='note';render()">✉ Note for later <kbd>N</kbd></button>
+      ${l.approved ? '<button onclick="act(\'/api/unapprove\', {})">Unapprove</button>' : ''}
+      <button onclick="go(-1)">← <kbd>←</kbd></button><button onclick="go(1)">→ <kbd>→</kbd></button>
+    </div>
+    ${st.mode === 'tags' ? `<p>Change only tags, punctuation and CAPS; the words must stay. Saving regenerates this line (with its neighbours for context).</p>
+      <textarea id="ed">${esc(l.tagged)}</textarea><button class="primary" onclick="act('/api/tags', { tagged: $('#ed').value }, true)">Save and regenerate</button>
+      <button onclick="st.mode=null;render()">Cancel</button>` : ''}
+    ${st.mode === 'note' ? `<p>What is wrong? (e.g. "she is annoyed, not cheerful", "too fast"). Saved for the next tag edit; costs nothing.</p>
+      <textarea id="ed">${esc(l.correction || '')}</textarea><button class="primary" onclick="act('/api/note', { note: $('#ed').value })">Save note</button>
+      <button onclick="st.mode=null;render()">Cancel</button>` : ''}
+    <h3>Takes</h3><table>${cands || '<tr><td>No takes yet.</td></tr>'}</table>
+    <p class="note">Takes play as the game will play them (with the cave reverb). Click a take to listen to it; Approve uses the highlighted one.</p>`;
+  document.querySelectorAll('tr.cand').forEach((tr) => (tr.onclick = () => { st.cand = tr.dataset.take; render(); play('en'); }));
+  if (st.mode) $('#ed').focus();
+}
+async function approve() {
+  if (!st.cand) return;
+  await act('/api/approve', { take: st.cand });
+  go(1);
+}
+document.addEventListener('keydown', (e) => {
+  if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT' || e.metaKey || e.ctrlKey) return;
+  const k = e.key.toLowerCase();
+  if (k === ' ') { e.preventDefault(); play('en'); }
+  else if (k === 'c') play('cz');
+  else if (k === 'b') play('cz', () => setTimeout(() => play('en'), 400));
+  else if (k === 'a') approve();
+  else if (k === 't') act('/api/another', {}, true);
+  else if (k === 'e') { st.mode = 'tags'; render(); e.preventDefault(); }
+  else if (k === 'n') { st.mode = 'note'; render(); e.preventDefault(); }
+  else if (k === 'arrowright') go(1);
+  else if (k === 'arrowleft') go(-1);
+});
+(async () => { await loadRooms(); st.room = st.rooms[0]?.room; if (st.room) await loadLines(); })();
+</script>

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
 import { plannedScenes } from '../tools/voiceover/lib/generate.js';
+import { spokenWords } from '../tools/voiceover/lib/studio.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
@@ -100,3 +101,12 @@ describe('voice-over speech check', () => {
   });
 });
 
+
+describe('voice-over studio tag edits', () => {
+  it('allow tags, punctuation and CAPS, but not different words', () => {
+    const was = '[calm, unbothered, dry] I have no idea.';
+    expect(spokenWords('[bored] I have NO idea...')).toBe(spokenWords(was));
+    expect(spokenWords('[bored] I have NO clue.')).not.toBe(spokenWords(was));
+    expect(spokenWords('I`m going')).toBe(spokenWords("I'm going!"));
+  });
+});
