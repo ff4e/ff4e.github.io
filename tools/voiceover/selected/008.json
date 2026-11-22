@@ -1,0 +1,57 @@
+{
+  "wc-m-coze": {
+    "take": "d21b4fb354",
+    "recipe": "68b0a4f291ab",
+    "auto": true
+  },
+  "wc-m-hrbitov": {
+    "take": "62cbde4a2b",
+    "recipe": "640689c6906b",
+    "auto": true
+  },
+  "wc-m-nevis": {
+    "take": "62cbde4a2b",
+    "recipe": "a18d175b74b8",
+    "auto": true
+  },
+  "wc-m-prasecinky": {
+    "take": "c094fa5bda",
+    "recipe": "477a37ca4fda",
+    "auto": true
+  },
+  "wc-m-sochar": {
+    "take": "d21b4fb354",
+    "recipe": "4907873ce35f",
+    "auto": true
+  },
+  "wc-m-vlezt": {
+    "take": "9d65272cfd",
+    "recipe": "b7df4ddd3125",
+    "auto": true
+  },
+  "wc-v-coze": {
+    "take": "62cbde4a2b",
+    "recipe": "b59961ee5ef6",
+    "auto": true
+  },
+  "wc-v-hygiena": {
+    "take": "c094fa5bda",
+    "recipe": "65e8ff28af55",
+    "auto": true
+  },
+  "wc-v-neznas": {
+    "take": "d21b4fb354",
+    "recipe": "4ff9d31bfee5",
+    "auto": true
+  },
+  "wc-v-oblibene": {
+    "take": "d21b4fb354",
+    "recipe": "0ff7b70fe95c",
+    "auto": true
+  },
+  "wc-v-zmatek": {
+    "take": "d21b4fb354",
+    "recipe": "d56599a1ede8",
+    "auto": true
+  }
+}

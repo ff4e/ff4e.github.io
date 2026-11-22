@@ -1,0 +1,150 @@
+{
+  "room": 8,
+  "name": "WC",
+  "lines": {
+    "wc-v-oblibene": {
+      "speaker": "big",
+      "cz": "WC je oblíbeným Davidovým místem.",
+      "text": "Toilet is David's favorite place.",
+      "tagged": "[dryly] Toilet is David's favorite place.",
+      "czSec": 3.53,
+      "note": "Czech: wide range (14.6 st, z +1.7), slightly loud: a dry in-joke"
+    },
+    "wc-m-coze": {
+      "speaker": "small",
+      "cz": "Cože?",
+      "text": "What?",
+      "tagged": "[puzzled] What?",
+      "czSec": 1.16,
+      "note": "Czech: low (z -1.8), very quiet (z -2.2), very slow: a baffled, half-swallowed \"what?\""
+    },
+    "wc-v-neznas": {
+      "speaker": "big",
+      "cz": "Ty neznáš Davida? To je grafik, který na téhle hře pracoval!",
+      "text": "You don't know David? It's one of the artists who worked on this game.",
+      "tagged": "[matter-of-fact] You don't know David? It's one of the artists who worked on this game.",
+      "czSec": 4.78,
+      "note": "Czech: low (z -1.2), narrow (z -1.2), brisk: matter-of-fact"
+    },
+    "wc-m-sochar": {
+      "speaker": "small",
+      "cz": "David nebyl žádný malíř. David byl sochař. Davidova socha je jednou z nejznámějších renesančních památek.",
+      "text": "David was no graphic artist. He was a sculpturer. His sculptures are one of the best-known Renaissance artifacts.",
+      "tagged": "[correcting him] David was no graphic artist. He was a sculpturer. His sculptures are one of the best-known Renaissance artifacts.",
+      "czSec": 8.13,
+      "note": "Czech: widest range (24 st, z +2), two short pauses: a lively, know-it-all correction"
+    },
+    "wc-v-zmatek": {
+      "speaker": "big",
+      "cz": "Máš v tom nějaký zmatek.",
+      "text": "You've got it all wrong.",
+      "tagged": "[dryly] You've got it all wrong.",
+      "czSec": 2.43,
+      "note": "Czech: slightly high, even: a dry put-down"
+    },
+    "wc-m-prasecinky": {
+      "speaker": "small",
+      "cz": "Já jsem ti říkala, že zrovna my splachovací záchod nepotřebujeme. A ještě tu visí ty tvoje prasečinky.",
+      "text": "Didn't I tell you, that WE don't need a flushing toilet? And decorated with your smut, too!",
+      "tagged": "[a little reproachful] Didn't I tell you, that WE don't need a flushing toilet? And decorated with your smut, too!",
+      "czSec": 7.55,
+      "note": "Czech: high (z +1.5), louder, 0.62 s pause before the second sentence: reproachful"
+    },
+    "wc-v-hygiena": {
+      "speaker": "big",
+      "cz": "Splachovací záchod je hygieničtější a pod vodou i ekologičtější.",
+      "text": "The flushing toilet is more hygienical and when under water even more ecological.",
+      "tagged": "[defensively] The flushing toilet is more hygienical and when under water even more ecological.",
+      "czSec": 5.13,
+      "note": "Czech: high for him (z +1.3), louder, fast (rate z +1.3): a quick defence"
+    },
+    "wc-m-vlezt": {
+      "speaker": "small",
+      "cz": "Ještě, že nemusím vlézt přímo do mísy.",
+      "text": "Luckily, I needn't climb inside.",
+      "tagged": "[relieved] Luckily, I needn't climb inside.",
+      "czSec": 3.04,
+      "note": "Czech: average, even: mild relief"
+    },
+    "wc-m-hrbitov": {
+      "speaker": "small",
+      "cz": "Necítím se tady dobře. Připadám si jako na hřbitově.",
+      "text": "I don't feel very well here. I feel like in the cemetery.",
+      "tagged": "[uneasy] I don't feel very well here. I feel like in the cemetery.",
+      "czSec": 4.32,
+      "note": "Czech: brisk, 0.5 s pause between the sentences: uneasy"
+    },
+    "wc-v-coze": {
+      "speaker": "big",
+      "cz": "Cože?",
+      "text": "What do you mean?",
+      "tagged": "[puzzled] What do you mean?",
+      "czSec": 1.33,
+      "note": "Czech: low (z -1.1), quiet (z -1.9), very slow: a puzzled question"
+    },
+    "wc-m-nevis": {
+      "speaker": "small",
+      "cz": "Copak nevíš, kde končí svůj život spousta akvarijních rybiček?",
+      "text": "Don't you know where so many aquarium fish end their life?",
+      "tagged": "[darkly] Don't you know where so many aquarium fish end their life?",
+      "czSec": 4.01,
+      "note": "Czech: narrow (3 st, z -1), brisk: a flat, grim hint"
+    }
+  },
+  "scenes": [
+    {
+      "id": "david",
+      "lines": [
+        "wc-v-oblibene",
+        "wc-m-coze",
+        "wc-v-neznas",
+        "wc-m-sochar",
+        "wc-v-zmatek"
+      ],
+      "delays": [
+        0,
+        0,
+        5,
+        5,
+        10
+      ],
+      "source": "src/rooms/wc.ts — conversation 3, only as the later talk (room_druha, 500-1500 ticks in): addv(0, oblibene), addm(0, coze), addv(5, neznas), addm(5, sochar), addv(10, zmatek)"
+    },
+    {
+      "id": "prasecinky",
+      "lines": [
+        "wc-m-prasecinky",
+        "wc-v-hygiena"
+      ],
+      "delays": [
+        0,
+        5
+      ],
+      "source": "src/rooms/wc.ts — conversation 1: the opening talk (room_uvod) on visit 1 and on half the later visits, else possibly the later talk (room_druha): addm(0, prasecinky), addv(random(10), hygiena)"
+    },
+    {
+      "id": "hrbitov",
+      "lines": [
+        "wc-m-hrbitov",
+        "wc-v-coze",
+        "wc-m-nevis"
+      ],
+      "delays": [
+        0,
+        2,
+        10
+      ],
+      "source": "src/rooms/wc.ts — conversation 2: the opening talk (room_uvod) on half the later visits, else possibly the later talk (room_druha): addm(0, hrbitov), addv(random(5), coze), addm(random(10)+5, nevis)"
+    },
+    {
+      "id": "vlezt",
+      "lines": [
+        "wc-m-vlezt"
+      ],
+      "delays": [
+        25
+      ],
+      "source": "src/rooms/wc.ts — room_omise: small fish down at y>=19: addm(10+random(30)), alone"
+    }
+  ]
+}
