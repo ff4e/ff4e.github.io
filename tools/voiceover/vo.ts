@@ -16,6 +16,7 @@
  *   npm run vo -- init <room>                         script skeleton from the room's FFT
  *   npm run vo -- measure <room>                      Czech delivery measurements, for writing tags
  */
+import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
 import { roomByNumber } from '../../src/data/roomTable.js';
@@ -30,6 +31,16 @@ import { packRoom } from './lib/pack.js';
 import type { RoomScript } from './lib/types.js';
 import { designVoice, dropVoice, ensureVoices, pickVoice } from './lib/voices.js';
 import { whisperAvailable } from './lib/whisper.js';
+
+// ffmpeg and whisper-cli usually live in Homebrew's bin, which a shell started without a login
+// profile (after a reboot, from an app) may not have on PATH — and then every audio step fails.
+for (const dir of ['/opt/homebrew/bin', '/usr/local/bin']) {
+  if (existsSync(dir) && !(process.env.PATH ?? '').split(':').includes(dir)) process.env.PATH = `${process.env.PATH ?? ''}:${dir}`;
+}
+if (spawnSync('ffmpeg', ['-version']).status !== 0) {
+  console.error('ffmpeg not found on PATH — install it (brew install ffmpeg); every audio step needs it.');
+  process.exit(1);
+}
 
 const argv = process.argv.slice(2);
 const flags = new Map<string, string>();
