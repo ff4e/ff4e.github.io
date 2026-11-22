@@ -1,0 +1,108 @@
+{
+  "room": 5,
+  "name": "SCHODY",
+  "lines": {
+    "sch-m-spadlo": {
+      "speaker": "small",
+      "cz": "Co nám to sem zase spadlo?",
+      "text": "Something fell here again.",
+      "tagged": "[slightly weary] Something fell here again.",
+      "czSec": 2.16,
+      "note": "Czech: average pitch, narrowish, brisk: a weary \"not again\" (a question in Czech)"
+    },
+    "sch-v-lastura": {
+      "speaker": "big",
+      "cz": "Nějaká lastura. Asi ji budem muset vystrkat nahoru.",
+      "text": "It's some kind of shell. We'll probably have to push it upstairs again.",
+      "tagged": "[matter-of-fact] It's some kind of shell. We'll probably have to push it upstairs again.",
+      "czSec": 4.57,
+      "note": "Czech: brisk, 0.74 s pause after \"Nějaká lastura\": a plain look, then the practical conclusion (only two big-fish lines, no z-scores)"
+    },
+    "sch-v-setkani": {
+      "speaker": "big",
+      "cz": "Setkání lastury s květináčem. To je skoro jako setkání žehličky s šicím strojem na operačním stole.",
+      "text": "I can see it now: 'Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
+      "tagged": "[deadpan] I can see it now: 'Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
+      "czSec": 8.41,
+      "note": "Czech: higher than his other line, 0.64 s pause after the title: a dry, absurd joke"
+    },
+    "sch-m-moc0": {
+      "speaker": "small",
+      "cz": "Nějak jsem se do toho moc zabrala.",
+      "text": "I'm sorry, I got a bit carried away.",
+      "tagged": "[a little embarrassed] I'm sorry, I got a bit carried away.",
+      "czSec": 2.74,
+      "note": "Czech: low for her (z -1.4), wide range (z +1.6), louder: caught overdoing it"
+    },
+    "sch-m-moc1": {
+      "speaker": "small",
+      "cz": "Na chvíli jsem se zamyslela.",
+      "text": "Sorry, I was momentarily distracted.",
+      "tagged": "Sorry, I was momentarily distracted.",
+      "czSec": 2.32,
+      "note": "Czech: flattest (1.8 st), plain: a flat excuse, untagged"
+    },
+    "sch-m-moc2": {
+      "speaker": "small",
+      "cz": "Kam to vlastně strkám?",
+      "text": "Where I am going with this shell?",
+      "tagged": "[puzzled, to herself] Where I am going with this shell?",
+      "czSec": 2.33,
+      "note": "Czech: high (z +1.4), quiet (z -1.4), slowest (rate z -1.7): wondering aloud"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "sch-m-spadlo",
+        "sch-v-lastura"
+      ],
+      "delays": [
+        15,
+        15
+      ],
+      "source": "src/rooms/schody.ts — room_uvod: visit 1 spadlo only, visit 2 both, later a random one of: spadlo, both, lastura, nothing; each at random(30)"
+    },
+    {
+      "id": "setkani",
+      "lines": [
+        "sch-v-setkani"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/schody.ts — room_setk: the shell at (10,14) by the flowerpot: addv(random(40))"
+    },
+    {
+      "id": "moc0",
+      "lines": [
+        "sch-m-moc0"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/schody.ts — room_prehnala: the shell pushed too far right: addm(random(40), moc + random(3)); one of three"
+    },
+    {
+      "id": "moc1",
+      "lines": [
+        "sch-m-moc1"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/schody.ts — room_prehnala: the second random moc variant"
+    },
+    {
+      "id": "moc2",
+      "lines": [
+        "sch-m-moc2"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/schody.ts — room_prehnala: the third random moc variant"
+    }
+  ]
+}

@@ -47,7 +47,8 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // the FFT's own spellings (room 4): said as the ordinary word or name
   shipwrecks: 'shipwrecs', complete: 'compleate', danakin: 'daniken', sharkarella: 'sharkerella' };
 export const normWord = (w: string): string => {
-  const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '');
+  // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
+  const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');
   return SAME[x] ?? x;
 };
 const words_ = (s: string): string[] => s.replace(/-/g, ' ').split(/\s+/).map(normWord).filter(Boolean);

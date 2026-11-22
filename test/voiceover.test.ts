@@ -98,6 +98,7 @@ describe('voice-over speech check', () => {
     expect(matchesText('This is a steel. Think faaar ahead. Shhhh.', 'This is a steal! Think far ahead. Shh!').ok).toBe(true);
     expect(matchesText('These shipwrecs grow. Outreaching Daniken. Sharkerella. That Compleate Dictionary.',
       'These shipwrecks grow. Outreaching Danakin. SharkaRella. That complete dictionary.').ok).toBe(true);
+    expect(matchesText("I can see it now: 'Shell Meets Flowerpot'. That's it.", 'I can see it now. Shell meets flower pot. That\'s it.').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });
