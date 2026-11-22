@@ -1,0 +1,87 @@
+{
+  "uts-m-batyskaf": {
+    "take": "51ce34c71a",
+    "recipe": "c9974dbf2078",
+    "auto": true
+  },
+  "uts-m-chudak": {
+    "take": "800bb67bfa",
+    "recipe": "3716092d2adf",
+    "auto": true
+  },
+  "uts-m-lastura": {
+    "take": "8cd6c45a10",
+    "recipe": "58d507529094",
+    "auto": true
+  },
+  "uts-m-matrace": {
+    "take": "ef569f0167",
+    "recipe": "6b4015236208",
+    "auto": true
+  },
+  "uts-m-nezvedneme": {
+    "take": "d668a736ae",
+    "recipe": "a6a2cc5db527",
+    "auto": true
+  },
+  "uts-m-otresy": {
+    "take": "497bc76d3b",
+    "recipe": "051a374812d8",
+    "auto": true
+  },
+  "uts-m-snek": {
+    "take": "2631b0d5fd",
+    "recipe": "c8382fcf73ba",
+    "auto": true
+  },
+  "uts-m-tvorove": {
+    "take": "51ce34c71a",
+    "recipe": "760d6a9c3c73",
+    "auto": true
+  },
+  "uts-m-zelvy": {
+    "take": "51ce34c71a",
+    "recipe": "ed9bc527b518",
+    "auto": true
+  },
+  "uts-m-zivocich": {
+    "take": "51ce34c71a",
+    "recipe": "f93be9208ef1",
+    "auto": true
+  },
+  "uts-v-konecne": {
+    "take": "800bb67bfa",
+    "recipe": "6ce05063b8cc",
+    "auto": true
+  },
+  "uts-v-koraly": {
+    "take": "51ce34c71a",
+    "recipe": "df8c72f33b8c",
+    "auto": true
+  },
+  "uts-v-mikroskop": {
+    "take": "51ce34c71a",
+    "recipe": "e5aae9fed457",
+    "auto": true
+  },
+  "uts-v-poradi": {
+    "take": "8df8499b6d",
+    "recipe": "3745c2ef7ec2",
+    "auto": true
+  },
+  "uts-v-projet0": {
+    "take": "497bc76d3b",
+    "recipe": "1a57a348ef80",
+    "auto": true
+  },
+  "uts-v-projet1": {
+    "take": "1f1ee20d78",
+    "recipe": "fad17da3ba64",
+    "auto": true
+  },
+  "uts-v-sam": {
+    "take": "c311981411",
+    "recipe": "fb36707dd62f",
+    "auto": true
+  }
+}

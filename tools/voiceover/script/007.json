@@ -1,0 +1,258 @@
+{
+  "room": 7,
+  "name": "UTES",
+  "lines": {
+    "uts-m-otresy": {
+      "speaker": "small",
+      "cz": "Probůh, to otřesy způsobily zával!",
+      "text": "My goodness, the impact created cave-in!",
+      "tagged": "[dismayed] My goodness... the impact created cave-in!",
+      "czSec": 4.46,
+      "note": "Czech: slow (rate z -1.4), 0.85 s pause after \"Probůh\": dismayed at the blocked passage"
+    },
+    "uts-v-projet0": {
+      "speaker": "big",
+      "cz": "Nemůžu kolem toho závalu projet, musíme zkusit jiný východ.",
+      "text": "I can't go through this cave-in, we have to find another exit.",
+      "tagged": "I can't go through this cave-in, we have to find another exit.",
+      "czSec": 4.9,
+      "note": "Czech: narrow (z -0.9), even, a short pause: a plain observation, untagged"
+    },
+    "uts-v-projet1": {
+      "speaker": "big",
+      "cz": "Tudy to asi nepůjde.",
+      "text": "This is not the way.",
+      "tagged": "[dryly] This is not the way.",
+      "czSec": 2.18,
+      "note": "Czech: low (z -1.6), average otherwise: a dry aside"
+    },
+    "uts-v-sam": {
+      "speaker": "big",
+      "cz": "Sám to tady asi nezvládnu.",
+      "text": "I won't make it alone.",
+      "tagged": "[calling out] I won't make it alone.",
+      "czSec": 2.33,
+      "note": "Czech: high for him (z +1.8), flattest (z -1.5), loud (z +2): called out after her as she leaves"
+    },
+    "uts-m-lastura": {
+      "speaker": "small",
+      "cz": "Asi jsem měla tu lasturu nejdřív zvednout.",
+      "text": "I probably should have had lifted that shell first.",
+      "tagged": "[annoyed with herself] I probably should have had lifted that shell first.",
+      "czSec": 3.05,
+      "note": "Czech: wide range (27 st, z +1.6), loud (z +1.9): annoyed at her own mistake"
+    },
+    "uts-v-poradi": {
+      "speaker": "big",
+      "cz": "Možná bude potřeba vyměnit pořadí těch předmětů.",
+      "text": "Maybe we would have to switch these objects.",
+      "tagged": "[thoughtfully] Maybe we would have to switch these objects.",
+      "czSec": 3.6,
+      "note": "Czech: average, brisk: a considered hint"
+    },
+    "uts-m-matrace": {
+      "speaker": "small",
+      "cz": "Matrace. To nejlepší, co pod vodou seženete.",
+      "text": "Mattress. The best thing you can get under water.",
+      "tagged": "[wryly] Mattress. The best thing you can get under water.",
+      "czSec": 4.16,
+      "note": "Czech: low (z -1.2), quiet (z -1.4), wide range, pause after \"Matrace\": a wry advert-style quip"
+    },
+    "uts-m-snek": {
+      "speaker": "small",
+      "cz": "Teď můžeme shodit šneka na tu matraci.",
+      "text": "Now we can drop the snail on the mattress.",
+      "tagged": "[eagerly] Now we can drop the snail on the mattress.",
+      "czSec": 2.61,
+      "note": "Czech: fast (rate z +1.5), narrow: eager, quick"
+    },
+    "uts-m-nezvedneme": {
+      "speaker": "small",
+      "cz": "Odtam toho šneka už asi nezvedneme.",
+      "text": "It will be difficult to pick up that snail from there.",
+      "tagged": "[ruefully] It will be difficult to pick up that snail from there.",
+      "czSec": 2.82,
+      "note": "Czech: narrow (z -1.1), quiet, fast: a rueful aside"
+    },
+    "uts-v-konecne": {
+      "speaker": "big",
+      "cz": "Konečně je tam.",
+      "text": "Finally, it's there.",
+      "tagged": "[with relief] Finally, it's there.",
+      "czSec": 1.85,
+      "note": "Czech: low, wide range (z +1.8), slowest (rate z -2.2): a drawn-out, relieved \"finally\""
+    },
+    "uts-m-chudak": {
+      "speaker": "small",
+      "cz": "Chudáček šneček...",
+      "text": "The poor snail...",
+      "tagged": "[sympathetically] The poor snail...",
+      "czSec": 2.1,
+      "note": "Czech: very high (z +2.1), loud, slow (rate z -1.9): pitying"
+    },
+    "uts-v-koraly": {
+      "speaker": "big",
+      "cz": "Měli bychom se podívat do korálových útesů.",
+      "text": "We should search the coral reefs.",
+      "tagged": "We should search the coral reefs.",
+      "czSec": 3.36,
+      "note": "Czech: average, a little quiet, brisk: a plain suggestion, untagged"
+    },
+    "uts-m-tvorove": {
+      "speaker": "small",
+      "cz": "Tam bude jistě spousta živých tvorů ke zkoumání.",
+      "text": "There are going to be many interesting beings to investigate there.",
+      "tagged": "There are going to be many interesting beings to investigate there.",
+      "czSec": 3.4,
+      "note": "Czech: lowish, narrow (z -1.2): flat, untagged"
+    },
+    "uts-v-mikroskop": {
+      "speaker": "big",
+      "cz": "Nejsou korály náhodou zkoumatelné jen pod mikroskopem?",
+      "text": "Don't we need a microscope to investigate corals?",
+      "tagged": "[doubtfully] Don't we need a microscope to investigate corals?",
+      "czSec": 4.23,
+      "note": "Czech: quiet (z -1.1), average otherwise: a doubtful question"
+    },
+    "uts-m-zivocich": {
+      "speaker": "small",
+      "cz": "No, jsou malé. Ale mohou tam být i jiní živočichové.",
+      "text": "Yes, they are small. But there can be other life forms.",
+      "tagged": "[conceding] Yes, they are small. But there can be other life forms.",
+      "czSec": 4.06,
+      "note": "Czech: average, a short pause after \"No, jsou malé\": concedes, then insists"
+    },
+    "uts-m-zelvy": {
+      "speaker": "small",
+      "cz": "Třeba korálové želvy.",
+      "text": "Coral turtles, for example.",
+      "tagged": "[slyly] Coral turtles, for example.",
+      "czSec": 2.29,
+      "note": "Czech: low (z -1.4), slightly quiet: a sly made-up example"
+    },
+    "uts-m-batyskaf": {
+      "speaker": "small",
+      "cz": "A navíc mi něco říká, že mikroskop je v jednom batyskafu.",
+      "text": "And moreover I have a suspicion that microscope is in one bathyscaph.",
+      "tagged": "[knowingly] And moreover I have a suspicion that microscope is in one bathyscaph.",
+      "czSec": 4.62,
+      "note": "Czech: wide range (z +1.1), a short pause: a knowing hint at a later level"
+    }
+  },
+  "scenes": [
+    {
+      "id": "cave-in",
+      "lines": [
+        "uts-m-otresy",
+        "uts-v-projet0"
+      ],
+      "delays": [
+        4,
+        25
+      ],
+      "source": "src/rooms/utes.ts — room_mzaval: small fish past x=43 facing right: addm(4, otresy); room_vzaval: big fish there: addv(2, projet0 or projet1); separate triggers, gap 25"
+    },
+    {
+      "id": "projet1",
+      "lines": [
+        "uts-v-projet1"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/utes.ts — room_vzaval: the other variant (likelier on later visits), alone"
+    },
+    {
+      "id": "corals",
+      "lines": [
+        "uts-v-koraly",
+        "uts-m-tvorove",
+        "uts-v-mikroskop",
+        "uts-m-zivocich",
+        "uts-m-zelvy",
+        "uts-m-batyskaf"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/rooms/utes.ts — room_rozhovor (500-1000+ ticks in): addv/addm(10) each; tvorove, the mikroskop branch, zelvy and batyskaf are each random on later visits"
+    },
+    {
+      "id": "lastura",
+      "lines": [
+        "uts-m-lastura"
+      ],
+      "delays": [
+        11
+      ],
+      "source": "src/rooms/utes.ts — room_lastu: the shell dropped at the left with the big fish there: addm(11), alone"
+    },
+    {
+      "id": "matrace",
+      "lines": [
+        "uts-m-matrace"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/utes.ts — room_matr: small fish next to the mattress: addm(7), alone"
+    },
+    {
+      "id": "snek",
+      "lines": [
+        "uts-m-snek"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/utes.ts — room_snm: mattress at x=37 with a snail above it: addm(0), alone"
+    },
+    {
+      "id": "nezvedneme",
+      "lines": [
+        "uts-m-nezvedneme"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/utes.ts — room_nezv: a snail fell to y=13: addm(2), alone"
+    },
+    {
+      "id": "door",
+      "lines": [
+        "uts-v-konecne",
+        "uts-m-chudak"
+      ],
+      "delays": [
+        6,
+        7
+      ],
+      "source": "src/rooms/utes.ts — room_uz: the door pushed past a snail: addv(6, konecne), then usually addm(7, chudak); chudak also comes alone (addm 5) when a snail is moved, 1% per tick"
+    },
+    {
+      "id": "poradi",
+      "lines": [
+        "uts-v-poradi"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/utes.ts — room_pomv: both snails stacked on the mattress twice: addv(5), alone"
+    },
+    {
+      "id": "sam",
+      "lines": [
+        "uts-v-sam"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/utes.ts — room_nezvladnu: small fish out, the shell at x=11: addv(20), alone"
+    }
+  ]
+}
