@@ -102,9 +102,9 @@
       "speaker": "small",
       "cz": "Ale jen pokud jsi přesvědčen, že řešení je správné.",
       "text": "But only if you are sure of your solution.",
-      "tagged": "[quietly] But only if you are sure of your solution.",
+      "tagged": "[explaining] But only if you are sure of your solution.",
       "czSec": 3.9,
-      "note": "Czech: very quiet (z -2), low, narrow: a caveat added under her breath"
+      "note": "Czech: very quiet (z -2), low, narrow: a caveat added under her breath | 2026-11-22 studio: tags \"[quietly] But only if you are sure of your solution.\" -> \"[explaining] But only if you are sure of your solution.\""
     },
     "pra-v-ukladani": {
       "speaker": "big",

@@ -6,9 +6,9 @@
       "speaker": "small",
       "cz": "Co to bylo?",
       "text": "What was that?",
-      "tagged": "[startled, alarmed] What was that?",
+      "tagged": "[startled] What was that?",
       "czSec": 1.58,
-      "note": "Czech: high pitch (z +1.1), loud, narrow range, rising end: a startled question"
+      "note": "Czech: high pitch (z +1.1), loud, narrow range, rising end: a startled question | 2026-11-21 studio: tags \"[startled, alarmed] What was that?\" -> \"[startled] What was that?\" | 2026-11-21 studio: tags \"[startled] What was that?\" -> \"[startled] What was that?\""
     },
     "1st-v-netusim": {
       "speaker": "big",
@@ -30,17 +30,17 @@
       "speaker": "small",
       "cz": "Počkej na mě, jdu s tebou!",
       "text": "Wait! I'm going with you.",
-      "tagged": "[calling after him, eager] Wait! I'm going with you!",
+      "tagged": "[urgent] Wait! I'm going with you!",
       "czSec": 2.64,
-      "note": "Czech: starts +5 st high and drops, wide range 19 st, slower: calling out after him"
+      "note": "Czech: starts +5 st high and drops, wide range 19 st, slower: calling out after him | 2026-11-21 studio: tags \"[calling after him, eager] Wait! I'm going with you!\" -> \"[calling after him] Wait! I'm going with you!\" | 2026-11-21 studio: tags \"[calling after him] Wait! I'm going with you!\" -> \"[urgent] Wait! I'm going with you!\""
     },
     "1st-m-proc": {
       "speaker": "small",
       "cz": "Proč se nic neděje?",
       "text": "Why isn't anything happening?",
-      "tagged": "[impatient, puzzled] Why isn't ANYTHING happening?",
+      "tagged": "[puzzled] Why isn't ANYTHING happening?",
       "czSec": 1.99,
-      "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored"
+      "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored | 2026-11-21 studio: tags \"[impatient, puzzled] Why isn't ANYTHING happening?\" -> \"[puzzled] Why isn't ANYTHING happening?\""
     },
     "1st-m-hej": {
       "speaker": "small",

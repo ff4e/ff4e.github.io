@@ -70,9 +70,9 @@
       "speaker": "fdto-boss",
       "cz": "A také nezapomeňte najít svatý grál.",
       "text": "And don't forget to find the holy grail.",
-      "tagged": "[as an afterthought] AND don't forget to find the holy grail.",
+      "tagged": "[stern] AND don't forget to find the holy grail.",
       "czSec": 3.76,
-      "note": "Czech: highest (z +1.7), narrowest range (z -2), slow: a throwaway afterthought. \"[offhand] And don't\" lost the \"And\" in 3/3 takes, \"And...\" came out as \"Eh\": AND in caps"
+      "note": "Czech: highest (z +1.7), narrowest range (z -2), slow: a throwaway afterthought. \"[offhand] And don't\" lost the \"And\" in 3/3 takes, \"And...\" came out as \"Eh\": AND in caps | 2026-11-21 studio: tags \"[as an afterthought] AND don't forget to find the holy grail.\" -> \"[stern] AND don't forget to find the holy grail.\" | 2026-11-21 studio: tags \"[stern] AND don't forget to find the holy grail.\" -> \"[stern] AND don't forget to find the holy grail.\""
     },
     "KD-zaver": {
       "speaker": "fdto-boss",
@@ -126,9 +126,9 @@
       "speaker": "big",
       "cz": "Tak, a teď už se do toho konečně pustíme.",
       "text": "So, now we can finally get started.",
-      "tagged": "[quietly] So, now we can FINALLY get started.",
+      "tagged": "[upbeat] So, now we can FINALLY get started.",
       "czSec": 2.98,
-      "note": "Czech: very quiet (z -2.2), fast: relieved, half to himself"
+      "note": "Czech: very quiet (z -2.2), fast: relieved, half to himself | 2026-11-21 studio: tags \"[quietly] So, now we can FINALLY get started.\" -> \"[enthusiastic] So, now we can FINALLY get started.\" | 2026-11-21 studio: tags \"[enthusiastic] So, now we can FINALLY get started.\" -> \"[upbeat] So, now we can FINALLY get started.\""
     },
     "kuf-m-ven": {
       "speaker": "small",
@@ -182,9 +182,9 @@
       "speaker": "small",
       "cz": "Pojď, vezmeme hráče do dílny a ukážeme mu pravidla bezpečnosti práce.",
       "text": "Come on, let's take the player into the workshop and show him the work safety regulations.",
-      "tagged": "[eagerly] Come on, let's take the player into the workshop and show him the work safety regulations.",
+      "tagged": "[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.",
       "czSec": 5.02,
-      "note": "Czech: loud (z +1.4), quick: keen to move on"
+      "note": "Czech: loud (z +1.4), quick: keen to move on | 2026-11-22 studio: tags \"[eagerly] Come on, let's take the player into the workshop and show him the work safety regulations.\" -> \"[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.\""
     },
     "kuf-v-napad": {
       "speaker": "big",
@@ -310,9 +310,9 @@
       "speaker": "small",
       "cz": "A já, na rozdíl od většího kamaráda, nejen že nepohnu s ocelovými předměty, ale nesmím je ani držet.",
       "text": "And unlike my bigger partner, I can't move or even carry steel objects.",
-      "tagged": "[pouting] And unlike my bigger partner, I can't move or even carry steel objects.",
+      "tagged": "[explaining] And unlike my bigger partner, I can't move or even carry steel objects.",
       "czSec": 7.22,
-      "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time"
+      "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time | 2026-11-22 studio: tags \"[pouting] And unlike my bigger partner, I can't move or even carry steel objects.\" -> \"[explaining] And unlike my bigger partner, I can't move or even carry steel objects.\""
     },
     "help14": {
       "speaker": "big",
@@ -326,9 +326,9 @@
       "speaker": "small",
       "cz": "Předmět můžeme vždy zvedat a zase pouštět.",
       "text": "We can always pick up objects and then let them fall.",
-      "tagged": "[softly] We can always pick up objects and then let them fall.",
+      "tagged": "[explaining] We can always pick up objects and then let them fall.",
       "czSec": 3.18,
-      "note": "Czech: quiet (z -1.5), narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+      "note": "Czech: quiet (z -1.5), narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock. | 2026-11-22 studio: tags \"[softly] We can always pick up objects and then let them fall.\" -> \"[explaining] We can always pick up objects and then let them fall.\""
     },
     "help16": {
       "speaker": "small",
