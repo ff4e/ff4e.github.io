@@ -96,6 +96,8 @@ describe('voice-over speech check', () => {
     expect(matchesText("Whatever. It was funnier in Czech. We'll go.", 'Whatever, it was funnier in check. Will go.').ok).toBe(true);
     expect(matchesText('Altar will deny any knowledge', 'Alter will deny any knowledge').ok).toBe(true);
     expect(matchesText('This is a steel. Think faaar ahead. Shhhh.', 'This is a steal! Think far ahead. Shh!').ok).toBe(true);
+    expect(matchesText('These shipwrecs grow. Outreaching Daniken. Sharkerella. That Compleate Dictionary.',
+      'These shipwrecks grow. Outreaching Danakin. SharkaRella. That complete dictionary.').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });

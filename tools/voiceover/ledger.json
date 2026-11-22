@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.239,
+  "creditsPerChar": 0.236,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -84,6 +84,104 @@
       "usedBefore": 6694,
       "usedAfter": 7175,
       "charsSent": 2189
+    },
+    {
+      "at": "2026-11-21T23:38:52.438Z",
+      "command": "studio 001 1st-m-cotobylo",
+      "usedBefore": 7175,
+      "usedAfter": 7189,
+      "charsSent": 64
+    },
+    {
+      "at": "2026-11-21T23:40:00.296Z",
+      "command": "studio 001 1st-m-cotobylo",
+      "usedBefore": 7189,
+      "usedAfter": 7203,
+      "charsSent": 64
+    },
+    {
+      "at": "2026-11-21T23:42:49.940Z",
+      "command": "studio 001 1st-m-pockej",
+      "usedBefore": 7203,
+      "usedAfter": 7225,
+      "charsSent": 99
+    },
+    {
+      "at": "2026-11-21T23:46:44.886Z",
+      "command": "studio 001 1st-m-pockej",
+      "usedBefore": 7225,
+      "usedAfter": 7244,
+      "charsSent": 88
+    },
+    {
+      "at": "2026-11-21T23:47:35.475Z",
+      "command": "studio 001 1st-m-proc",
+      "usedBefore": 7225,
+      "usedAfter": 7263,
+      "charsSent": 85
+    },
+    {
+      "at": "2026-11-21T23:55:01.512Z",
+      "command": "studio 002 KD-gral",
+      "usedBefore": 7263,
+      "usedAfter": 7319,
+      "charsSent": 257
+    },
+    {
+      "at": "2026-11-21T23:55:23.678Z",
+      "command": "studio 002 KD-gral",
+      "usedBefore": 7263,
+      "usedAfter": 7319,
+      "charsSent": 257
+    },
+    {
+      "at": "2026-11-21T23:58:07.284Z",
+      "command": "studio 002 kuf-v-dotoho",
+      "usedBefore": 7375,
+      "usedAfter": 7416,
+      "charsSent": 188
+    },
+    {
+      "at": "2026-11-21T23:59:14.233Z",
+      "command": "studio 002 kuf-v-dotoho",
+      "usedBefore": 7416,
+      "usedAfter": 7456,
+      "charsSent": 182
+    },
+    {
+      "at": "2026-11-22T00:00:48.239Z",
+      "command": "studio 002 kuf-m-dodilny",
+      "usedBefore": 7456,
+      "usedAfter": 7483,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-11-22T00:21:01.146Z",
+      "command": "studio 002 help13",
+      "usedBefore": 7483,
+      "usedAfter": 7527,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-11-22T00:21:58.670Z",
+      "command": "studio 002 help15",
+      "usedBefore": 7527,
+      "usedAfter": 7594,
+      "charsSent": 304
+    },
+    {
+      "at": "2026-11-22T00:26:11.660Z",
+      "command": "studio 003 pra-m-reseni",
+      "usedBefore": 7594,
+      "usedAfter": 7633,
+      "charsSent": 176
+    },
+    {
+      "at": "2026-11-22T00:34:16.370Z",
+      "command": "generate 4 --max-credits 800 --attempts 1",
+      "usedBefore": 7633,
+      "usedAfter": 8025,
+      "charsSent": 1779
     }
   ]
 }
