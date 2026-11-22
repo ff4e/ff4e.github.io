@@ -189,6 +189,13 @@
       "usedBefore": 8025,
       "usedAfter": 8174,
       "charsSent": 674
+    },
+    {
+      "at": "2026-11-22T00:38:06.173Z",
+      "command": "generate 6 --max-credits 800",
+      "usedBefore": 8174,
+      "usedAfter": 8347,
+      "charsSent": 782
     }
   ]
 }
