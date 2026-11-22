@@ -2,31 +2,31 @@
   "sch-m-moc0": {
     "take": "06dce48dbd",
     "recipe": "3e49b2815a92",
-    "auto": true
+    "approved": "2026-11-22T16:23:30.063Z"
   },
   "sch-m-moc1": {
     "take": "e38a9c6f18",
     "recipe": "74b413830f03",
-    "auto": true
+    "approved": "2026-11-22T16:23:35.050Z"
   },
   "sch-m-moc2": {
     "take": "60a56f65c3",
     "recipe": "bb21345b7bb9",
-    "auto": true
+    "approved": "2026-11-22T16:23:40.278Z"
   },
   "sch-m-spadlo": {
     "take": "f4e8092673",
     "recipe": "a5efc87198fc",
-    "auto": true
+    "approved": "2026-11-22T16:23:00.266Z"
   },
   "sch-v-lastura": {
     "take": "f4e8092673",
     "recipe": "476616c9c2a8",
-    "auto": true
+    "approved": "2026-11-22T16:23:05.979Z"
   },
   "sch-v-setkani": {
     "take": "7abe92d5c6",
     "recipe": "ed5946bed6ab",
-    "auto": true
+    "approved": "2026-11-22T16:23:19.976Z"
   }
 }

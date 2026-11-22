@@ -2,181 +2,181 @@
   "vrak-m-cteni0": {
     "take": "09dab87339",
     "recipe": "542d93f640d7",
-    "auto": true
+    "approved": "2026-11-22T16:22:01.424Z"
   },
   "vrak-m-cteni1": {
     "take": "18c906d1e5",
     "recipe": "306fccbec394",
-    "auto": true
+    "approved": "2026-11-22T16:22:09.158Z"
   },
   "vrak-m-cteni2": {
     "take": "72ccaa57dc",
     "recipe": "789e4a772680",
-    "auto": true
+    "approved": "2026-11-22T16:22:17.600Z"
   },
   "vrak-m-knihy0": {
     "take": "adda920cc1",
     "recipe": "a85d8491b904",
-    "auto": true
+    "approved": "2026-11-22T16:20:28.380Z"
   },
   "vrak-m-knihy1": {
     "take": "adda920cc1",
     "recipe": "3d2e5759a669",
-    "auto": true
+    "approved": "2026-11-22T16:20:36.854Z"
   },
   "vrak-m-knihy2": {
     "take": "adda920cc1",
     "recipe": "b9d7aa08745c",
-    "auto": true
+    "approved": "2026-11-22T16:20:40.798Z"
   },
   "vrak-m-knihy3": {
     "take": "a94a312466",
     "recipe": "c43415a27426",
-    "auto": true
+    "approved": "2026-11-22T16:20:57.658Z"
   },
   "vrak-m-knihy4": {
     "take": "a94a312466",
     "recipe": "1cbbfbd992bb",
-    "auto": true
+    "approved": "2026-11-22T16:21:00.929Z"
   },
   "vrak-m-knihy5": {
     "take": "a94a312466",
     "recipe": "baf745b28ac6",
-    "auto": true
+    "approved": "2026-11-22T16:21:04.506Z"
   },
   "vrak-m-knihy6": {
     "take": "f0728e0ea5",
     "recipe": "24c02e6e87c4",
-    "auto": true
+    "approved": "2026-11-22T16:21:10.258Z"
   },
   "vrak-m-kupovat0": {
     "take": "adda920cc1",
     "recipe": "274f20dbcbd5",
-    "auto": true
+    "approved": "2026-11-22T16:20:14.933Z"
   },
   "vrak-m-kupovat1": {
     "take": "a94a312466",
     "recipe": "49812686cc0c",
-    "auto": true
+    "approved": "2026-11-22T16:20:54.599Z"
   },
   "vrak-m-naco": {
     "take": "a94a312466",
     "recipe": "b43fa84a67bb",
-    "auto": true
+    "approved": "2026-11-22T16:20:19.468Z"
   },
   "vrak-m-ocel": {
     "take": "7803b2ba8a",
     "recipe": "4b7afdbdfae7",
-    "auto": true
+    "approved": "2026-11-22T16:22:44.950Z"
   },
   "vrak-m-ostnatec": {
     "take": "01c90fbfa2",
     "recipe": "98adf7c2efc0",
-    "auto": true
+    "approved": "2026-11-22T16:22:21.300Z"
   },
   "vrak-m-pohadky": {
     "take": "c55032c08e",
     "recipe": "8be09dfd39ef",
-    "auto": true
+    "approved": "2026-11-22T16:21:33.225Z"
   },
   "vrak-m-predmety": {
     "take": "ee3844ff62",
     "recipe": "02b51b75d3da",
-    "auto": true
+    "approved": "2026-11-22T16:21:55.470Z"
   },
   "vrak-m-restart": {
     "take": "7803b2ba8a",
     "recipe": "83669190d08c",
-    "auto": true
+    "approved": "2026-11-22T16:22:49.502Z"
   },
   "vrak-m-vrak0": {
     "take": "cc654ede09",
     "recipe": "e13522bc68d0",
-    "auto": true
+    "approved": "2026-11-22T16:18:46.001Z"
   },
   "vrak-m-vrak1": {
     "take": "7d83299357",
     "recipe": "e8fd651bc40b",
-    "auto": true
+    "approved": "2026-11-22T16:18:54.589Z"
   },
   "vrak-m-vrak2": {
     "take": "eb35843ad5",
     "recipe": "da455024d3b0",
-    "auto": true
+    "approved": "2026-11-22T16:19:07.243Z"
   },
   "vrak-m-zivocich": {
     "take": "0b20bebd7a",
     "recipe": "4a7473fb74c9",
-    "auto": true
+    "approved": "2026-11-22T16:22:27.549Z"
   },
   "vrak-v-knihy0": {
     "take": "f0728e0ea5",
     "recipe": "755d3b89361d",
-    "auto": true
+    "approved": "2026-11-22T16:21:19.177Z"
   },
   "vrak-v-knihy1": {
     "take": "f0728e0ea5",
     "recipe": "0e6a046db241",
-    "auto": true
+    "approved": "2026-11-22T16:21:21.953Z"
   },
   "vrak-v-knihy2": {
     "take": "f0728e0ea5",
     "recipe": "6d3e80724b09",
-    "auto": true
+    "approved": "2026-11-22T16:21:25.229Z"
   },
   "vrak-v-knihy3": {
     "take": "c55032c08e",
     "recipe": "64c3b818ce46",
-    "auto": true
+    "approved": "2026-11-22T16:21:37.912Z"
   },
   "vrak-v-knihy4": {
     "take": "c55032c08e",
     "recipe": "c0a1621adf48",
-    "auto": true
+    "approved": "2026-11-22T16:21:41.871Z"
   },
   "vrak-v-nevejdu0": {
-    "take": "adda920cc1",
-    "recipe": "dd7e85e33106",
-    "auto": true
+    "take": "bf2368754a",
+    "recipe": "b522dfea41c7",
+    "approved": "2026-11-22T16:20:06.320Z"
   },
   "vrak-v-nevejdu1": {
     "take": "a94a312466",
     "recipe": "53fd2e7676bb",
-    "auto": true
+    "approved": "2026-11-22T16:20:47.000Z"
   },
   "vrak-v-policky": {
     "take": "ee3844ff62",
     "recipe": "a84bc041eb99",
-    "auto": true
+    "approved": "2026-11-22T16:21:49.163Z"
   },
   "vrak-v-potvurka": {
     "take": "b79c9b66e6",
     "recipe": "e4c456ae1c35",
-    "auto": true
+    "approved": "2026-11-22T16:22:33.390Z"
   },
   "vrak-v-snek": {
     "take": "7803b2ba8a",
     "recipe": "bd37424beb5a",
-    "auto": true
+    "approved": "2026-11-22T16:22:36.662Z"
   },
   "vrak-v-vraky0": {
     "take": "cc654ede09",
     "recipe": "94946587c72e",
-    "auto": true
+    "approved": "2026-11-22T16:18:40.918Z"
   },
   "vrak-v-vraky1": {
     "take": "7d83299357",
     "recipe": "8bbae59f4076",
-    "auto": true
+    "approved": "2026-11-22T16:18:50.239Z"
   },
   "vrak-v-vraky2": {
     "take": "eb35843ad5",
     "recipe": "d6690a537f5c",
-    "auto": true
+    "approved": "2026-11-22T16:19:02.667Z"
   },
   "vrak-v-vyhodit": {
     "take": "c55032c08e",
     "recipe": "0a39a5d3eb30",
-    "auto": true
+    "approved": "2026-11-22T16:21:14.962Z"
   }
 }

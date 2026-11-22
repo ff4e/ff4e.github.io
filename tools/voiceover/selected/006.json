@@ -2,66 +2,66 @@
   "kos-m-uklid0": {
     "take": "593c3c0b2e",
     "recipe": "cba8877e930d",
-    "auto": true
+    "approved": "2026-11-22T16:24:02.151Z"
   },
   "kos-m-uklid1": {
     "take": "cc101c4eb3",
     "recipe": "6da840dc6e00",
-    "auto": true
+    "approved": "2026-11-22T16:24:11.404Z"
   },
   "kos-m-uklid2": {
     "take": "6304cb2a94",
     "recipe": "e47a8d8026b1",
-    "auto": true
+    "approved": "2026-11-22T16:24:20.126Z"
   },
   "kos-m-zamet0": {
     "take": "890655391e",
     "recipe": "6f4250be885e",
-    "auto": true
+    "approved": "2026-11-22T16:24:45.567Z"
   },
   "kos-m-zamet1": {
     "take": "e0ae43fb34",
     "recipe": "02b2abcb076f",
-    "auto": true
+    "approved": "2026-11-22T16:24:49.287Z"
   },
   "kos-m-zamet2": {
     "take": "1fa627ab7b",
     "recipe": "530f02508c52",
-    "auto": true
+    "approved": "2026-11-22T16:24:53.945Z"
   },
   "kos-m-zamet3": {
     "take": "e0ae43fb34",
     "recipe": "0472a99029e9",
-    "auto": true
+    "approved": "2026-11-22T16:24:58.280Z"
   },
   "kos-v-koste0": {
     "take": "43b53b4d5f",
     "recipe": "f4fba3111993",
-    "auto": true
+    "approved": "2026-11-22T16:24:30.350Z"
   },
   "kos-v-koste1": {
     "take": "5056037de5",
     "recipe": "8de4b05b9e41",
-    "auto": true
+    "approved": "2026-11-22T16:24:34.017Z"
   },
   "kos-v-koste2": {
     "take": "40488e73fc",
     "recipe": "8238aa6daed5",
-    "auto": true
+    "approved": "2026-11-22T16:24:40.317Z"
   },
   "kos-v-poradek0": {
     "take": "593c3c0b2e",
     "recipe": "5ff4b817d83f",
-    "auto": true
+    "approved": "2026-11-22T16:24:05.701Z"
   },
   "kos-v-poradek1": {
     "take": "cc101c4eb3",
     "recipe": "113b82c67eef",
-    "auto": true
+    "approved": "2026-11-22T16:24:15.835Z"
   },
   "kos-v-poradek2": {
     "take": "6304cb2a94",
     "recipe": "5be535111f2b",
-    "auto": true
+    "approved": "2026-11-22T16:24:24.170Z"
   }
 }

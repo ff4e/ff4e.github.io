@@ -210,6 +210,13 @@
       "usedBefore": 8778,
       "usedAfter": 9027,
       "charsSent": 1135
+    },
+    {
+      "at": "2026-11-22T16:20:00.395Z",
+      "command": "studio 004 vrak-v-nevejdu0",
+      "usedBefore": 9027,
+      "usedAfter": 9044,
+      "charsSent": 79
     }
   ]
 }

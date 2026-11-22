@@ -190,9 +190,9 @@
       "speaker": "big",
       "cz": "Sem se neschovám.",
       "text": "I can't hide myself here.",
-      "tagged": "[quietly] I can't hide myself here.",
+      "tagged": "I can't hide myself here.",
       "czSec": 1.78,
-      "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself"
+      "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself | 2026-11-22 studio: tags \"[quietly] I can't hide myself here.\" -> \"I can't hide myself here.\""
     },
     "vrak-v-nevejdu1": {
       "speaker": "big",

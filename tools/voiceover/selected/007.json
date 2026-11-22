@@ -2,86 +2,86 @@
   "uts-m-batyskaf": {
     "take": "51ce34c71a",
     "recipe": "c9974dbf2078",
-    "auto": true
+    "approved": "2026-11-22T16:26:07.671Z"
   },
   "uts-m-chudak": {
     "take": "800bb67bfa",
     "recipe": "3716092d2adf",
-    "auto": true
+    "approved": "2026-11-22T16:26:44.588Z"
   },
   "uts-m-lastura": {
     "take": "8cd6c45a10",
     "recipe": "58d507529094",
-    "auto": true
+    "approved": "2026-11-22T16:26:14.031Z"
   },
   "uts-m-matrace": {
     "take": "ef569f0167",
     "recipe": "6b4015236208",
-    "auto": true
+    "approved": "2026-11-22T16:26:19.816Z"
   },
   "uts-m-nezvedneme": {
     "take": "d668a736ae",
     "recipe": "a6a2cc5db527",
-    "auto": true
+    "approved": "2026-11-22T16:26:35.311Z"
   },
   "uts-m-otresy": {
     "take": "497bc76d3b",
     "recipe": "051a374812d8",
-    "auto": true
+    "approved": "2026-11-22T16:25:18.382Z"
   },
   "uts-m-snek": {
     "take": "2631b0d5fd",
     "recipe": "c8382fcf73ba",
-    "auto": true
+    "approved": "2026-11-22T16:26:29.225Z"
   },
   "uts-m-tvorove": {
     "take": "51ce34c71a",
     "recipe": "760d6a9c3c73",
-    "auto": true
+    "approved": "2026-11-22T16:25:45.651Z"
   },
   "uts-m-zelvy": {
     "take": "51ce34c71a",
     "recipe": "ed9bc527b518",
-    "auto": true
+    "approved": "2026-11-22T16:26:01.056Z"
   },
   "uts-m-zivocich": {
     "take": "51ce34c71a",
     "recipe": "f93be9208ef1",
-    "auto": true
+    "approved": "2026-11-22T16:25:57.247Z"
   },
   "uts-v-konecne": {
     "take": "800bb67bfa",
     "recipe": "6ce05063b8cc",
-    "auto": true
+    "approved": "2026-11-22T16:26:41.129Z"
   },
   "uts-v-koraly": {
     "take": "51ce34c71a",
     "recipe": "df8c72f33b8c",
-    "auto": true
+    "approved": "2026-11-22T16:25:38.639Z"
   },
   "uts-v-mikroskop": {
     "take": "51ce34c71a",
     "recipe": "e5aae9fed457",
-    "auto": true
+    "approved": "2026-11-22T16:25:51.246Z"
   },
   "uts-v-poradi": {
     "take": "8df8499b6d",
     "recipe": "3745c2ef7ec2",
-    "auto": true
+    "approved": "2026-11-22T16:26:49.507Z"
   },
   "uts-v-projet0": {
     "take": "497bc76d3b",
     "recipe": "1a57a348ef80",
-    "auto": true
+    "approved": "2026-11-22T16:25:24.757Z"
   },
   "uts-v-projet1": {
     "take": "1f1ee20d78",
     "recipe": "fad17da3ba64",
-    "auto": true
+    "approved": "2026-11-22T16:25:33.268Z"
   },
   "uts-v-sam": {
     "take": "c311981411",
     "recipe": "fb36707dd62f",
-    "auto": true
+    "approved": "2026-11-22T16:26:53.352Z"
   }
 }
