@@ -42,6 +42,7 @@ tools/room-compare/
 tools/map-matrix/
 tools/map-contest/
 tools/fish-outline/
+tools/fish-gallery/
 .DS_Store
 
 # The briefcase cutscene's materialised animation frames (285 PNGs, ~19 MB).

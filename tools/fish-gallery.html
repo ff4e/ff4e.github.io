@@ -1,0 +1,97 @@
+<!doctype html>
+<!-- Template for tools/build-fish-gallery.mjs, which inlines the data and writes tools/fish-gallery/index.html. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fish upscale gallery</title>
+<style>
+  body { margin: 0; font: 13px/1.4 system-ui, sans-serif; background: #15181d; color: #ddd; }
+  header { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+    padding: 8px 14px; background: #20252c; border-bottom: 1px solid #333; }
+  header label { display: flex; gap: 5px; align-items: center; }
+  select, input { font: inherit; }
+  h2 { margin: 22px 14px 6px; font-size: 14px; font-weight: 600; }
+  h2 small { color: #888; font-weight: 400; margin-left: 8px; }
+  .grid { display: flex; flex-wrap: wrap; gap: 10px; padding: 0 14px; }
+  figure { margin: 0; padding: 6px; border: 1px solid #333; border-radius: 4px; background: #1b1f25; }
+  figure.hidden { display: none; }
+  figcaption { font-size: 12px; margin-bottom: 4px; }
+  figcaption b { color: #8cf; font-weight: 500; margin-right: 6px; }
+  figcaption i { color: #888; display: block; font-style: normal; }
+  .tile { display: block; }
+  .bg-water .tile { background: linear-gradient(#2a4a66, #1d3550); }
+  .bg-black .tile { background: #000; }
+  .bg-white .tile { background: #fff; }
+  .bg-checker .tile { background: repeating-conic-gradient(#888 0 25%, #bbb 0 50%) 0 0 / 16px 16px; }
+  .pixelated img { image-rendering: pixelated; }
+  #cands { display: flex; flex-wrap: wrap; gap: 4px 10px; padding: 6px 14px; background: #1b1f25; border-bottom: 1px solid #333; }
+</style>
+</head>
+<body class="bg-water">
+<header>
+  <label>Frame <select id="frame"></select></label>
+  <label>Zoom <select id="zoom"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+  <label><input type="checkbox" id="pixelated"> pixelated zoom</label>
+  <label>Background <select id="bg"><option>water</option><option>black</option><option>white</option><option>checker</option></select></label>
+  <label><input type="checkbox" id="animate"> animate sequence</label>
+</header>
+<div id="cands"></div>
+<main id="main"></main>
+<script>
+const DATA = /*DATA*/null;
+const $ = (id) => document.getElementById(id);
+const frameSel = $('frame');
+const seqs = [...new Set(DATA.frames.map((f) => f.seq))];
+frameSel.innerHTML = '<option value="*">all frames</option>'
+  + seqs.map((s) => `<option value="seq:${s}">sequence: ${s}</option>`).join('')
+  + DATA.frames.map((f) => `<option value="${f.id}">${f.id}</option>`).join('');
+frameSel.value = 'small-talkA';
+
+const shown = new Set(DATA.candidates.map((c) => c.id));
+$('cands').innerHTML = DATA.candidates.map((c) =>
+  `<label><input type="checkbox" data-c="${c.id}" checked> ${c.label}</label>`).join('');
+$('cands').addEventListener('change', (e) => {
+  const id = e.target.dataset.c;
+  if (e.target.checked) shown.add(id); else shown.delete(id);
+  document.querySelectorAll(`figure[data-c="${id}"]`).forEach((f) => f.classList.toggle('hidden', !e.target.checked));
+});
+
+function render() {
+  const sel = frameSel.value, zoom = Number($('zoom').value);
+  const frames = sel === '*' ? DATA.frames
+    : sel.startsWith('seq:') ? DATA.frames.filter((f) => f.seq === sel.slice(4))
+    : DATA.frames.filter((f) => f.id === sel);
+  $('main').innerHTML = frames.map((f) => {
+    const w = (f.size === 'small' ? 45 : 60) * DATA.scale * zoom, h = (f.size === 'small' ? 15 : 30) * DATA.scale * zoom;
+    const tiles = DATA.candidates.map((c) => {
+      if (c.id === 'redraw' && !DATA.redrawn.includes(f.id)) return '';
+      return `<figure data-c="${c.id}" class="${shown.has(c.id) ? '' : 'hidden'}">
+        <figcaption><b>${c.group}</b>${c.label}${c.note ? `<i>${c.note}</i>` : ''}</figcaption>
+        <img class="tile" data-c="${c.id}" data-f="${f.id}" src="img/${c.id}/${f.id}.png" width="${w}" height="${h}" alt="">
+      </figure>`;
+    }).join('');
+    return `<h2>${f.id}<small>${f.label}</small></h2><div class="grid">${tiles}</div>`;
+  }).join('');
+}
+let tick = 0;
+setInterval(() => {
+  if (!$('animate').checked) return;
+  tick++;
+  document.querySelectorAll('img.tile').forEach((img) => {
+    const f = DATA.frames.find((x) => x.id === img.dataset.f);
+    const seq = DATA.frames.filter((x) => x.seq === f.seq);
+    const c = img.dataset.c;
+    const avail = c === 'redraw' ? seq.filter((x) => DATA.redrawn.includes(x.id)) : seq;
+    if (!avail.length) return;
+    img.src = `img/${c}/${avail[tick % avail.length].id}.png`;
+  });
+}, 250);
+$('animate').addEventListener('change', () => { if (!$('animate').checked) render(); });
+frameSel.addEventListener('change', render);
+$('zoom').addEventListener('change', render);
+$('pixelated').addEventListener('change', (e) => document.body.classList.toggle('pixelated', e.target.checked));
+$('bg').addEventListener('change', (e) => { document.body.className = document.body.className.replace(/bg-\w+/, `bg-${e.target.value}`); });
+render();
+</script>
+</body>
+</html>
