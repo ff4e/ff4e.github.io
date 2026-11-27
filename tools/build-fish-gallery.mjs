@@ -29,7 +29,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  MODEL_BY_ID, requireBins, generateVariant, buildSprite, decodePngRgba, encodePngRgba, smoothEdges, SCALE,
+  MODEL_BY_ID, requireBins, generateVariant, buildSprite, decodePngRgba, encodePngRgba, SCALE,
 } from './studio/lib/upscale.mjs';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
@@ -134,36 +134,94 @@ function rimColour(src) {
   const dark = edge.slice(0, Math.max(1, Math.round(edge.length / 3)));
   return [0, 1, 2].map((c) => Math.round(dark.reduce((s, p) => s + p[c], 0) / dark.length));
 }
-/** Normalise the silhouette's outline to a uniform `width` px over `inPng`: dark
- *  outline pixels deeper than `width` (within a narrow band, so eyes and other inner
- *  detail survive) take the nearby fill colour, then a rim of exactly `width` px is
- *  drawn in the SOURCE's own outline colour. */
-function addRim(inPng, srcPng, outPng, width) {
-  const im = decodePngRgba(inPng), { w, h } = im;
-  // The AI's matte edge is ragged; smooth it first (Studio's own edge smoother, at
-  // the contours.json strength) so the rim follows a clean curve.
-  const rgba = smoothEdges(im.rgba, w, h, 1.75, 1);
-  const colour = rimColour(decodePngRgba(srcPng));
-  const N = w * h, band = width + 2 * SCALE;
-  const outside = new Uint8Array(N);
-  for (let i = 0; i < N; i++) outside[i] = rgba[i * 4 + 3] < 128 ? 1 : 0;
-  const d = edt(outside, w, h);
-  const luma = (i) => 0.299 * rgba[i * 4] + 0.587 * rgba[i * 4 + 1] + 0.114 * rgba[i * 4 + 2];
-  // Excess outline: dark, inside the band, beyond the target width. Refill it by
-  // growing the neighbouring fill colours inwards, one pixel ring per pass.
-  const known = new Uint8Array(N), todo = [];
-  for (let i = 0; i < N; i++) {
-    if (outside[i]) continue;
-    if (d[i] >= width && d[i] < band && luma(i) < 70) todo.push(i); else known[i] = 1;
+/** Gaussian blur of a float field, separable, edge-clamped. */
+function blurField(f, w, h, sigma) {
+  const r = Math.ceil(3 * sigma), k = [];
+  let sum = 0;
+  for (let i = -r; i <= r; i++) { const v = Math.exp(-(i * i) / (2 * sigma * sigma)); k.push(v); sum += v; }
+  for (let i = 0; i < k.length; i++) k[i] /= sum;
+  const t = new Float64Array(w * h), o = new Float64Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let v = 0;
+    for (let i = -r; i <= r; i++) v += f[y * w + Math.min(w - 1, Math.max(0, x + i))] * k[i + r];
+    t[y * w + x] = v;
   }
-  for (let pass = 0; pass < band && todo.length; pass++) {
-    const next = [];
-    const snap = known.slice();
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let v = 0;
+    for (let i = -r; i <= r; i++) v += t[Math.min(h - 1, Math.max(0, y + i)) * w + x] * k[i + r];
+    o[y * w + x] = v;
+  }
+  return o;
+}
+/**
+ * The silhouette as a smooth signed distance (upscaled px, positive inside), built
+ * from the SOURCE's own binary alpha rather than from any model's guess at it. xBR
+ * redraws the pixel staircase as diagonals but, unlike a blur, keeps the one-pixel
+ * gaps between fins open; a light blur of the resulting distance field then only
+ * anti-aliases the edge.
+ */
+function smoothSilhouette(src, scale, sigma) {
+  // Pad with transparency first: a fish touching its frame edge (the nose, the belly)
+  // must get an outline there too, so outside the canvas counts as outside.
+  const P = 2, pw = src.w + 2 * P, ph = src.h + 2 * P;
+  const tmp = mkdtempSync(join(tmpdir(), 'fishsil-'));
+  try {
+    const m = new Uint8Array(pw * ph * 4);
+    for (let y = 0; y < ph; y++) for (let x = 0; x < pw; x++) {
+      const sx = x - P, sy = y - P, o = (y * pw + x) * 4;
+      const on = sx >= 0 && sy >= 0 && sx < src.w && sy < src.h && src.rgba[(sy * src.w + sx) * 4 + 3] >= 128;
+      m[o] = m[o + 1] = m[o + 2] = on ? 255 : 0; m[o + 3] = 255;
+    }
+    const inP = join(tmp, 'm.png'), outP = join(tmp, 'mx.png');
+    encodePngRgba(m, pw, ph, inP);
+    ffScale(`xbr=${scale}`)(inP, outP);
+    const big = decodePngRgba(outP), W = big.w, H = big.h, N = W * H;
+    const inside = new Uint8Array(N), outside = new Uint8Array(N);
+    for (let i = 0; i < N; i++) { const on = big.rgba[i * 4] >= 128; inside[i] = on ? 1 : 0; outside[i] = on ? 0 : 1; }
+    const dOut = edt(outside, W, H), dIn = edt(inside, W, H), sd = new Float64Array(N);
+    for (let i = 0; i < N; i++) sd[i] = inside[i] ? dOut[i] - 0.5 : -(dIn[i] - 0.5);
+    const b = blurField(sd, W, H, sigma);
+    const w = src.w * scale, h = src.h * scale, o = new Float64Array(w * h), off = P * scale;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) o[y * w + x] = b[(y + off) * W + x + off];
+    return o;
+  } finally { rmSync(tmp, { recursive: true, force: true }); }
+}
+/**
+ * Rebuild a candidate's OUTER outline: the silhouette comes from smoothSilhouette,
+ * the model's own outer dark band is refilled with the neighbouring fill colour, and
+ * a stroke of exactly `width` px is drawn along the new edge. Inner lines (fins, face)
+ * are left as the model drew them. `ink` is 'model' (the model's own line colour, so
+ * outer and inner lines match) or 'source' (the original art's olive outline).
+ */
+function restroke(inPng, srcPng, outPng, { width, ink = 'model', refill = true, sigma = 1.5 }) {
+  const im = decodePngRgba(inPng), { w, h, rgba } = im;
+  const src = decodePngRgba(srcPng);
+  const sd = smoothSilhouette(src, w / src.w, sigma);
+  const N = w * h, band = width + 2.5 * SCALE;
+  const luma = (i) => 0.299 * rgba[i * 4] + 0.587 * rgba[i * 4 + 1] + 0.114 * rgba[i * 4 + 2];
+  let colour;
+  if (ink === 'source') colour = rimColour(src);
+  else {
+    const dark = [];
+    for (let i = 0; i < N; i++) if (sd[i] > width && luma(i) < 45) dark.push(i);
+    colour = dark.length
+      ? [0, 1, 2].map((c) => Math.round(dark.reduce((s, i) => s + rgba[i * 4 + c], 0) / dark.length))
+      : [16, 16, 16];
+  }
+  // Excess outer outline: dark, within the band, beyond the stroke. Refill it by
+  // growing the neighbouring fill colours outwards from the interior, ring by ring.
+  const known = new Uint8Array(N);
+  let todo = [];
+  for (let i = 0; i < N; i++) {
+    if (sd[i] < width - 1 || (refill && sd[i] < band && luma(i) < 70)) todo.push(i); else known[i] = 1;
+  }
+  for (let pass = 0; pass < 4 * band && todo.length; pass++) {
+    const next = [], snap = known.slice();
     for (const i of todo) {
       const x = i % w;
       let r = 0, g = 0, b = 0, n = 0;
       for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, i - w, i + w]) {
-        if (j < 0 || j >= N || !snap[j] || outside[j] || d[j] < width) continue;
+        if (j < 0 || j >= N || !snap[j]) continue;
         r += rgba[j * 4]; g += rgba[j * 4 + 1]; b += rgba[j * 4 + 2]; n++;
       }
       if (!n) { next.push(i); continue; }
@@ -171,14 +229,63 @@ function addRim(inPng, srcPng, outPng, width) {
       known[i] = 1;
     }
     if (next.length === todo.length) break;
-    todo.length = 0; todo.push(...next);
+    todo = next;
   }
   for (let i = 0; i < N; i++) {
-    if (outside[i]) continue;
-    const c = Math.min(1, Math.max(0, width + 0.5 - d[i]));
+    const c = Math.min(1, Math.max(0, width + 0.5 - sd[i]));
     for (let k = 0; k < 3; k++) rgba[i * 4 + k] = Math.round(colour[k] * c + rgba[i * 4 + k] * (1 - c));
+    rgba[i * 4 + 3] = Math.round(Math.min(1, Math.max(0, sd[i] + 0.5)) * 255);
   }
   encodePngRgba(rgba, w, h, outPng);
+}
+
+/**
+ * Remove the source's OUTER outline at 1×: dark pixels touching transparency (or the
+ * frame edge), plus the inner layer of a 2-px outline, take the colour of the fill
+ * they border. The model then paints fill right up to the silhouette and restroke()
+ * draws the outline itself, at one width. Inner lines stay for the model to draw.
+ */
+function stripOutline(srcPng, dstPng) {
+  const { rgba, w, h } = decodePngRgba(srcPng), N = w * h;
+  const op = (x, y) => x >= 0 && y >= 0 && x < w && y < h && rgba[(y * w + x) * 4 + 3] >= 128;
+  const dark = (i) => 0.299 * rgba[i * 4] + 0.587 * rgba[i * 4 + 1] + 0.114 * rgba[i * 4 + 2] < 70;
+  const strip = new Uint8Array(N);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = y * w + x;
+    if (!op(x, y) || !dark(i)) continue;
+    for (let dy = -1; dy <= 1 && !strip[i]; dy++) for (let dx = -1; dx <= 1; dx++) if (!op(x + dx, y + dy)) { strip[i] = 1; break; }
+  }
+  const ring1 = strip.slice();
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = y * w + x;
+    if (strip[i] || !op(x, y) || !dark(i)) continue;
+    const n4 = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+    const byRing = n4.some(([dx, dy]) => op(x + dx, y + dy) && ring1[(y + dy) * w + x + dx]);
+    const byFill = n4.some(([dx, dy]) => op(x + dx, y + dy) && !dark((y + dy) * w + x + dx));
+    if (byRing && byFill) strip[i] = 2;
+  }
+  // Grow fill colours into the stripped pixels, ring by ring.
+  let todo = [];
+  const known = new Uint8Array(N);
+  for (let i = 0; i < N; i++) if (strip[i]) todo.push(i); else if (rgba[i * 4 + 3] >= 128) known[i] = 1;
+  while (todo.length) {
+    const next = [], snap = known.slice();
+    for (const i of todo) {
+      const x = i % w, y = (i - x) / w;
+      let r = 0, g = 0, b = 0, n = 0;
+      for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]) {
+        const xx = x + dx, yy = y + dy, j = yy * w + xx;
+        if (xx < 0 || yy < 0 || xx >= w || yy >= h || !snap[j]) continue;
+        r += rgba[j * 4]; g += rgba[j * 4 + 1]; b += rgba[j * 4 + 2]; n++;
+      }
+      if (!n) { next.push(i); continue; }
+      rgba[i * 4] = Math.round(r / n); rgba[i * 4 + 1] = Math.round(g / n); rgba[i * 4 + 2] = Math.round(b / n);
+      known[i] = 1;
+    }
+    if (next.length === todo.length) break;   // an outline-only island: leave it dark
+    todo = next;
+  }
+  encodePngRgba(rgba, w, h, dstPng);
 }
 
 // ---- backends ---------------------------------------------------------------
@@ -215,7 +322,6 @@ const ffScale = (filter) => (inPng, outPng) =>
 const matte = (id, scaler) => (src, dst) => buildSprite(src, dst, { id, run: scaler }, bins, SCALE);
 const model = (id) => (src, dst) => generateVariant(src, dst, MODEL_BY_ID[id], true, bins, SCALE);
 const outOf = (cand, frame) => join(OUT, 'img', cand, `${frame}.png`);
-const RIM = 1.25 * SCALE;
 
 const CANDIDATES = [
   { id: 'nn', label: 'Nearest ×4 (source pixels)', group: 'reference', make: model('orig') },
@@ -237,15 +343,25 @@ const CANDIDATES = [
     make: (src, dst, f) => run('vector', env.VTRACER_PY, [VECTOR, outOf('xbr', f), dst]) },
   { id: 'vector_cugan', label: 'vtracer splines (over Real-CUGAN)', group: 'vector', ok: has(env.VTRACER_PY), after: ['cugan_c'],
     make: (src, dst, f) => run('vector', env.VTRACER_PY, [VECTOR, outOf('cugan_c', f), dst]) },
-  { id: 'cugan_rim', label: 'Real-CUGAN + uniform outline', group: 'uniform outline', after: ['cugan_c'],
-    note: 'source outline colour, 1.25 source px wide',
-    make: (src, dst, f) => addRim(outOf('cugan_c', f), src, dst, RIM) },
-  { id: 'apisr_rim', label: 'APISR + uniform outline', group: 'uniform outline', after: ['apisr'],
-    make: (src, dst, f) => addRim(outOf('apisr', f), src, dst, RIM) },
-  { id: 'xbr_rim', label: 'xBR + uniform outline', group: 'uniform outline', after: ['xbr'],
-    make: (src, dst, f) => addRim(outOf('xbr', f), src, dst, RIM) },
-  { id: 'vector_cugan_rim', label: 'vtracer (Real-CUGAN) + uniform outline', group: 'uniform outline', after: ['vector_cugan'],
-    make: (src, dst, f) => addRim(outOf('vector_cugan', f), src, dst, RIM) },
+  { id: 'as_smooth', label: 'AnimeSharp, smooth edge', group: 'AnimeSharp outline', after: ['animesharp'],
+    note: 'source silhouette, model band kept, 4 px stroke',
+    make: (src, dst, f) => restroke(outOf('animesharp', f), src, dst, { width: 4, refill: false }) },
+  { id: 'as_stripped', label: 'AnimeSharp on outline-stripped source', group: 'AnimeSharp outline', ok: has(env.ANIMESHARP_PTH) && has(env.TORCH_PY),
+    note: 'intermediate: the model never sees the outer outline',
+    make: (src, dst, f) => {
+      const s1 = join(OUT, 'stripped', `${f}.png`);
+      mkdirSync(dirname(s1), { recursive: true });
+      stripOutline(src, s1);
+      CANDIDATES.find((c) => c.id === 'animesharp').make(s1, dst);
+    } },
+  { id: 'as_clean4', label: 'AnimeSharp, stripped + even 4 px outline', group: 'AnimeSharp outline', after: ['as_stripped'],
+    make: (src, dst, f) => restroke(outOf('as_stripped', f), src, dst, { width: 4, refill: false }) },
+  { id: 'as_clean6', label: 'AnimeSharp, stripped + even 6 px outline', group: 'AnimeSharp outline', after: ['as_stripped'],
+    make: (src, dst, f) => restroke(outOf('as_stripped', f), src, dst, { width: 6, refill: false }) },
+  { id: 'as_clean_olive', label: 'AnimeSharp, stripped + even 5 px source-colour outline', group: 'AnimeSharp outline', after: ['as_stripped'],
+    make: (src, dst, f) => restroke(outOf('as_stripped', f), src, dst, { width: 5, refill: false, ink: 'source' }) },
+  { id: 'cugan_rim', label: 'Real-CUGAN, even 5 px outline', group: 'uniform outline', after: ['cugan_c'],
+    make: (src, dst, f) => restroke(outOf('cugan_c', f), src, dst, { width: 5 }) },
   { id: 'redraw', label: 'Generative redraw', group: 'redraw', redraw: true },
 ];
 
