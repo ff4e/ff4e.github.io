@@ -712,9 +712,15 @@ export async function runMenuSmoke(target: NativeAiScreen): Promise<number> {
       [0.3, 0.8, 'a'], // its tap, the thumb high: the centre
       [1, 0, 'a'], // a click with the d-pad exactly at an edge: that edge
       [0, 0, ''], // lifted
-      [0, -0.6, '', 1], // a controller whose y points down: its own Up says so
+      [0, -0.6, '', 1], // one sample whose Up contradicts its y (read between GameController's two stores)...
+      [0, -0.6, '', 1, 1], // ...read again, and again, as a click and a pause in the samples do: one sample still
+      [0, -0.6, '', 1, 1],
+      [0, -0.6, ''], // ...then consistent again: no flip, y down
+      [0, -0.6, '', 1], // a controller whose y points down: its own Up says so, reading after reading
+      [0, -0.6, '', 1],
+      [0, -0.6, '', 1],
     ]);
-    const [high, , , , tapHigh, edgeA, liftedTp, flipped] = tp.steps;
+    const [high, , , , tapHigh, edgeA, liftedTp, race, , reread, afterRace, , , flipped] = tp.steps;
     const codes = (i: number): string => tp.steps[i]!.codes.join(' ');
     check(tp.remote && tp.kind === 'touchpad' && !!high!.touch && near(high!.touch[0], 0.2) && near(high!.touch[1], -0.8),
       `the phone's remote is a remote of the touchpad kind (${tp.remote}, ${tp.kind}), its touch from GameController with y down (${JSON.stringify(high!.touch?.map((v) => +v.toFixed(3)))})`);
@@ -724,6 +730,10 @@ export async function runMenuSmoke(target: NativeAiScreen): Promise<number> {
       `its tap is the centre wherever the thumb is, exactly an edge is that edge (${tapHigh!.codes.join(' ')}; ${edgeA!.codes.join(' ')})`);
     check(liftedTp!.touch === null && !!flipped!.touch && near(flipped!.touch[1], -0.6),
       `lifted it reads none; a controller whose own Up is a negative y reads up (${JSON.stringify(flipped!.touch)})`);
+    check(!!race!.touch && near(race!.touch[1], 0.6) && !!reread!.touch && near(reread!.touch[1], 0.6) && !!afterRace!.touch && near(afterRace!.touch[1], 0.6),
+      `one sample whose direction buttons contradict its axis flips nothing, read three times (TestFlight tvOS build 9: a fast swipe turning back): ${JSON.stringify(race!.touch)}, ${JSON.stringify(reread!.touch)}, then ${JSON.stringify(afterRace!.touch)}`);
+    check(race!.touch!.length === 3 && reread!.touch!.length === 3 && reread!.touch![2] === race!.touch![2] && afterRace!.touch![2]! > race!.touch![2]!,
+      `the touchpad's reading carries its sample's time, the same when the sample is read again (${race!.touch![2]}, ${reread!.touch![2]}, ${afterRace!.touch![2]})`);
     // Off tvOS a pad with neither Y nor a right stick is a pad (SDL's Nintendo Switch Online
     // NES and Famicom pads): its d-pad moves the fish, never a touchpad's ignored presses.
     const nes = tp.nesPad;
@@ -751,6 +761,33 @@ export async function runMenuSmoke(target: NativeAiScreen): Promise<number> {
       rest();
       check(moves() > pre && engine!.active === fishP && logged('after the thumb swiped'),
         `the phone: a swipe ending in its tap moves the active fish (${pre} → ${moves()}) and does not switch it`);
+      await back0();
+      // A fast swipe whose last samples run back toward the centre as the finger leaves the
+      // glass (TestFlight tvOS build 9): the turn is held back, the lift drops it, and the
+      // fish never walks back. A turn the thumb stays on still turns the held move.
+      const backName = { right: 'left', left: 'right', up: 'down', down: 'up' }[name]!;
+      clock += 400;
+      pre = moves();
+      for (const f of [-0.6, 0.1, 0.8, 0.5, 0.2]) {
+        thumbAt = [v[0]! * f + 0.05, v[1]! * f + 0.05];
+        steps(1);
+      }
+      thumbAt = null;
+      steps(1);
+      rest();
+      check(moves() > pre && logged('reversal ignored: release decay') && !logged(`swipe holds ${backName}`),
+        `the phone: a fast swipe's samples running back as it lifts turn nothing (${pre} → ${moves()} moves; ${logged('reversal ignored') ? 'ignored' : 'not ignored'})`);
+      await back0();
+      clock += 400;
+      for (const f of [-0.6, 0.1, 0.8, 0.8, 0.8, 0.2, -0.3, -0.3, -0.3, -0.3]) {
+        thumbAt = [v[0]! * f + 0.05, v[1]! * f + 0.05];
+        steps(1);
+      }
+      check(logged('reversal confirmed') && logged(`(was ${name})`) || logged(`swipe ${backName} not taken`),
+        'the phone: a swipe turned back with the thumb staying down turns the held move');
+      thumbAt = null;
+      steps(1);
+      rest();
       await back0();
       clock += 400;
       thumbAt = [0.3, -0.5];

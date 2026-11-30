@@ -36,7 +36,9 @@
  * thumb swiped (`SwipeTracker.stepped`) is a swipe's end too in a room — a swipe never
  * switches fish — and so is one after it merely travelled (`travelled`) anywhere on a touchpad
  * remote (the iPhone's Apple TV Remote, whose select is a tap: `__native.remoteKind`); any
- * other click lets go of a held swipe and is a click.
+ * other click lets go of a held swipe and is a click. On that remote a swipe's turn also waits
+ * until the thumb has stayed on it (`settleTurns`), so the samples it sends as a fast swipe
+ * lifts never turn the swipe back; the tracker logs what it held back, confirmed or ignored.
  *
  * Each event goes to the screen up when it arrives — one can change the screen. A release
  * off the room always reaches the map's router, the intro included: a direction held while
@@ -323,7 +325,7 @@ function mapKey(down: boolean, code: string): void {
 
 // ── The remote's swipes ─────────────────────────────────────────────────────────────
 
-const swipes = new SwipeTracker();
+const swipes = new SwipeTracker((line) => __native.inputLog(line));
 const SWIPE_CODE: Readonly<Record<SwipeDir, string>> = {
   up: 'RemoteSwipeUp', down: 'RemoteSwipeDown', left: 'RemoteSwipeLeft', right: 'RemoteSwipeRight',
 };
@@ -543,7 +545,7 @@ export function inputFrame(now: number): void {
     if (topMenu()?.kind === 'options') menuAct('back'); // the Options the hold's press opened
     toggleInputOverlay();
   }
-  for (const dir of swipes.feed(__native.remoteTouch(), now)) {
+  for (const dir of swipes.feed(__native.remoteTouch(), now, __native.remoteKind() === 'touchpad')) {
     routeEvent(`+${SWIPE_CODE[dir]}`, now);
     routeEvent(`-${SWIPE_CODE[dir]}`, now);
   }

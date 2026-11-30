@@ -99,6 +99,8 @@ static void attach(GCController *c) {
  * touch is read here: v = x, y (GameController's: y up), up, down, left, right. The first such
  * remote a thumb is on, else the first; false when there is none.
  */
+static double touchpad_event; /* `tvos_touchpad_event` */
+
 bool tvos_touchpad(float v[6]) {
   bool any = false;
   @autoreleasepool { /* every frame, and nothing else drains this thread's pool */
@@ -109,13 +111,26 @@ bool tvos_touchpad(float v[6]) {
       const float x = d.xAxis.value, y = d.yAxis.value;
       if (!any || x != 0 || y != 0) {
         v[0] = x, v[1] = y, v[2] = d.up.value, v[3] = d.down.value, v[4] = d.left.value, v[5] = d.right.value;
+        touchpad_event = c.physicalInputProfile.lastEventTimestamp;
       }
       any = true;
       if (x != 0 || y != 0) break;
     }
   }
-  if (!any) memset(v, 0, 6 * sizeof *v);
+  if (!any) {
+    memset(v, 0, 6 * sizeof *v);
+    touchpad_event = 0;
+  }
   return any;
+}
+
+/*
+ * When the controller `tvos_touchpad` last read had its last event, in GameController's own
+ * clock (GCPhysicalInputProfile.lastEventTimestamp, s): for the input trace (main.c), where
+ * two readings with the same time are one sample read twice, and a new time a new sample.
+ */
+double tvos_touchpad_event(void) {
+  return touchpad_event;
 }
 
 void tvos_remote_init(void) {
