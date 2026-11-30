@@ -1517,19 +1517,26 @@ static RemoteKind remote_kind(SDL_Gamepad *g) {
   return SDL_GamepadHasButton(g, SDL_GAMEPAD_BUTTON_DPAD_UP) ? REMOTE_RING : REMOTE_SURFACE;
 }
 
-/* The menu smoke's GameController reading for a touchpad remote, with no Apple TV (`n_remoteTouchpadProbe`). */
+/* The menu smoke's GameController reading for a touchpad remote, with no Apple TV (`n_remoteTouchpadProbe`), and its event time. */
 static float probe_gc[6];
 static bool probe_gc_on;
+static double probe_event;
+/* When the sample `touchpad_read` last read came, s, in GameController's clock (or the probe's); 0 unknown. */
+static double tp_event;
 
 /* A touchpad remote's d-pad as GameController reads it: x, y (up), then up, down, left, right's values. */
 static bool touchpad_read(float v[6]) {
   if (probe_gc_on) {
     SDL_memcpy(v, probe_gc, sizeof probe_gc);
+    tp_event = probe_event;
     return true;
   }
 #ifdef SDL_PLATFORM_TVOS
-  return tvos_touchpad(v);
+  const bool any = tvos_touchpad(v);
+  tp_event = tvos_touchpad_event();
+  return any;
 #else
+  tp_event = 0;
   SDL_memset(v, 0, 6 * sizeof *v);
   return false;
 #endif
@@ -1548,10 +1555,16 @@ static bool touchpad_read(float v[6]) {
  * — a fast swipe crossing the centre in one sample — pairs the new x with the old side's
  * button, and one such reading mirrored every swipe after it, a swipe turning back halfway
  * included. A controller whose axis really is the other way round says so on every reading
- * a thumb is off the centre.
+ * a thumb is off the centre. Only a new SAMPLE votes — its event time changed (`tp_event`) —
+ * not the same one read again: a frame reads it once for the touch, and again for each
+ * click (`remote_button`), and a pause in the phone's samples re-reads one every frame.
+ *
+ * So a controller whose y really is the other way round reads mirrored for its first two
+ * samples with a thumb off the centre, once, after it connects.
  */
 static int tp_xsign = 1, tp_ysign = -1;
-static int tp_xvotes, tp_yvotes; /* readings in a row whose buttons contradict the sign */
+static int tp_xvotes, tp_yvotes; /* samples in a row whose buttons contradict the sign */
+static double tp_voted = -1;     /* the event time of the last sample that voted */
 #define TP_SIGN_READS 3
 
 static int to_units(float f) {
@@ -1582,7 +1595,9 @@ static void touchpad_thumb(int *ax, int *ay, float gc[6]) {
   else if ((gc[2] > T && gc[1] > T) || (gc[3] > T && gc[1] < -T)) ys = -1;
   if ((gc[5] > T && gc[0] > T) || (gc[4] > T && gc[0] < -T)) xs = 1;
   else if ((gc[5] > T && gc[0] < -T) || (gc[4] > T && gc[0] > T)) xs = -1;
-  const bool fx = tp_vote(xs, &tp_xsign, &tp_xvotes, "x", gc), fy = tp_vote(ys, &tp_ysign, &tp_yvotes, "y", gc);
+  const bool fresh = tp_event == 0 || tp_event != tp_voted;
+  if (fresh) tp_voted = tp_event;
+  const bool fx = fresh && tp_vote(xs, &tp_xsign, &tp_xvotes, "x", gc), fy = fresh && tp_vote(ys, &tp_ysign, &tp_yvotes, "y", gc);
   if (fx || fy)
     input_log("touchpad signs from its direction buttons: x %+d, y %+d (GameController's y is up: -1)", tp_xsign, tp_ysign);
   *ax = to_units((float)tp_xsign * gc[0]);
@@ -1714,8 +1729,9 @@ static void remote_menu_drain(void) {
 
 /*
  * [x, y]: where the thumb is on the remote's touch surface, -1..1 across and down (the left
- * stick's raw axes, `remote_axis`, or a touchpad's GameController d-pad, `touchpad_thumb`), or
- * null when nothing touches it — a lifted thumb reads exactly (0, 0) — or there is no remote.
+ * stick's raw axes, `remote_axis`, or a touchpad's GameController d-pad, `touchpad_thumb`,
+ * then its sample's event time in ms when known, [x, y, ms]: remoteSwipe.ts tells a new sample
+ * from the same one read again by it), or null when nothing touches it — a lifted thumb reads exactly (0, 0) — or there is no remote.
  * With tvOS's absolute values (above) it is a position; native/js/remoteSwipe.ts makes swipes
  * of its travel. While the remote in use reads lifted, a thumb on another remote makes that
  * one the remote in use. Each changed reading is traced (`input_trace`), a touchpad's with
@@ -1730,6 +1746,7 @@ static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValu
   int ax, ay;
   float gc[6];
   remote_thumb(remote, remote_k, &ax, &ay, gc);
+  double event = remote_k == REMOTE_TOUCHPAD ? tp_event : 0;
   for (int i = 0; ax == 0 && ay == 0 && !remote_click && i < nremotes; i++) {
     if (remotes[i] == remote) continue;
     int bx, by;
@@ -1740,6 +1757,7 @@ static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValu
     ax = bx;
     ay = by;
     SDL_memcpy(gc, bgc, sizeof gc);
+    event = remote_k == REMOTE_TOUCHPAD ? tp_event : 0;
   }
   if ((ax != 0 || ay != 0) != touching) {
     touching = !touching;
@@ -1749,11 +1767,6 @@ static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValu
   if (ax != 0 || ay != 0) on_ax = ax, on_ay = ay;
   if (ax != last_ax || ay != last_ay) {
     if (remote_k == REMOTE_TOUCHPAD) {
-#ifdef SDL_PLATFORM_TVOS
-      const double event = probe_gc_on ? 0 : tvos_touchpad_event();
-#else
-      const double event = 0;
-#endif
       input_trace("touch %s %+.3f %+.3f (GameController x %+.3f y %+.3f, up %.2f down %.2f left %.2f right %.2f; event %.4f s)",
                   REMOTE_KIND[remote_k], ax / 32767.0, ay / 32767.0, gc[0], gc[1], gc[2], gc[3], gc[4], gc[5], event);
     } else
@@ -1765,6 +1778,7 @@ static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValu
   JSValue a = JS_NewArray(ctx);
   JS_SetPropertyUint32(ctx, a, 0, JS_NewFloat64(ctx, ax / 32767.0));
   JS_SetPropertyUint32(ctx, a, 1, JS_NewFloat64(ctx, ay / 32767.0));
+  if (event > 0) JS_SetPropertyUint32(ctx, a, 2, JS_NewFloat64(ctx, event * 1000)); /* the sample's time, ms (remoteSwipe.ts) */
   return a;
 }
 
@@ -1911,7 +1925,7 @@ static void gamepad_added(SDL_JoystickID which) {
   if (is_r && nremotes < MAX_REMOTES) {
     remotes[nremotes] = g;
     remote_kinds[nremotes++] = k;
-    if (k == REMOTE_TOUCHPAD) tp_xsign = 1, tp_ysign = -1, tp_xvotes = tp_yvotes = 0;
+    if (k == REMOTE_TOUCHPAD) tp_xsign = 1, tp_ysign = -1, tp_xvotes = tp_yvotes = 0, tp_voted = -1;
     if (!remote) remote = g, remote_k = k;
     role = remote == g ? "the remote in use" : "a remote";
   } else if (!is_r && !pad) {
@@ -2019,8 +2033,9 @@ static JSValue nes_pad_probe(JSContext *ctx) {
  * micro gamepad mapped as SDL maps one that is not a Siri Remote — buttons in GameController's
  * element order, "Button A", "Button Menu", "Button X", "Direction Pad Down/Left/Right/Up" —
  * named without "Remote", connected through `gamepad_added`. argv[0] is a list of steps
- * [gcX, gcY, button, yDown]: GameController's d-pad (y up; its direction buttons' values
- * follow, the other way round when yDown), then an SDL button ("a", "dpup", "dpdown",
+ * [gcX, gcY, button, yDown, stale]: GameController's d-pad (y up; its direction buttons' values
+ * follow, the other way round when yDown; a new sample 16 ms after the last, or with stale the
+ * last one read again), then an SDL button ("a", "dpup", "dpdown",
  * "dpleft", "dpright"; "" none) pressed and released through `gamepad_button`. Returns
  * {remote, kind, steps: [{touch, codes}], nesPad}: what `remoteTouch` read and what the host
  * sent; `nesPad` is a virtual pad mapped as SDL maps a Nintendo Switch Online NES pad (no Y, no
@@ -2043,6 +2058,7 @@ static JSValue n_remoteTouchpadProbe(JSContext *ctx, JSValueConst self, int argc
     return JS_ThrowTypeError(ctx, "remoteTouchpadProbe: %s", SDL_GetError());
   }
   probe_as_tv = true;
+  probe_event = 1;
   gamepad_added(id);
   probe_as_tv = false;
   JSValue out = JS_NewObject(ctx), steps = JS_NewArray(ctx);
@@ -2057,16 +2073,17 @@ static JSValue n_remoteTouchpadProbe(JSContext *ctx, JSValueConst self, int argc
   for (int64_t i = 0; i < n; i++) {
     JSValue st = JS_GetPropertyUint32(ctx, argv[0], (uint32_t)i);
     JSValue vx = JS_GetPropertyUint32(ctx, st, 0), vy = JS_GetPropertyUint32(ctx, st, 1);
-    JSValue vb = JS_GetPropertyUint32(ctx, st, 2), vd = JS_GetPropertyUint32(ctx, st, 3);
+    JSValue vb = JS_GetPropertyUint32(ctx, st, 2), vd = JS_GetPropertyUint32(ctx, st, 3), vs = JS_GetPropertyUint32(ctx, st, 4);
     double x = 0, y = 0;
     JS_ToFloat64(ctx, &x, vx);
     JS_ToFloat64(ctx, &y, vy);
-    const bool ydown = JS_ToBool(ctx, vd) > 0;
+    const bool ydown = JS_ToBool(ctx, vd) > 0, stale = JS_ToBool(ctx, vs) > 0;
     const char *bn = JS_ToCString(ctx, vb);
     const float fx = (float)x, fy = (float)y, uy = ydown ? -fy : fy;
     const float gc[6] = {fx, fy, uy > 0 ? uy : 0, uy < 0 ? -uy : 0, fx < 0 ? -fx : 0, fx > 0 ? fx : 0};
     SDL_memcpy(probe_gc, gc, sizeof gc);
     probe_gc_on = true;
+    if (!stale) probe_event += 0.016;
     const int from = evq_n;
     JSValue r = JS_NewObject(ctx);
     JS_SetPropertyStr(ctx, r, "touch", n_remoteTouch(ctx, self, 0, NULL));
@@ -2089,6 +2106,7 @@ static JSValue n_remoteTouchpadProbe(JSContext *ctx, JSValueConst self, int argc
     JS_FreeValue(ctx, vy);
     JS_FreeValue(ctx, vb);
     JS_FreeValue(ctx, vd);
+    JS_FreeValue(ctx, vs);
     JS_FreeValue(ctx, st);
   }
   JS_SetPropertyStr(ctx, out, "steps", steps);

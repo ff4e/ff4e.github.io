@@ -158,9 +158,10 @@ export interface NativeApi {
   /**
    * Where the thumb is on the Siri Remote's touch surface, `[x, y]` in -1..1 (right, down),
    * or null when nothing touches it, no remote is connected, or headless
-   * (native/host/main.c, `n_remoteTouch`). Read by `remoteSwipe.ts` through `uiInput.ts`.
+   * (native/host/main.c, `n_remoteTouch`); a touchpad remote's adds its sample's event time,
+   * ms, when the host knows it. Read by `remoteSwipe.ts` through `uiInput.ts`.
    */
-  remoteTouch(): [number, number] | null;
+  remoteTouch(): [number, number] | [number, number, number] | null;
   /**
    * What kind of remote is in use (native/host/main.c, `remote_kind`): `ring` (a Siri Remote
    * with a click ring), `surface` (the 1st-generation one, clickable anywhere), `touchpad` (a
@@ -175,13 +176,14 @@ export interface NativeApi {
    * `steps` — `[gcX, gcY, button, yDown?]`: GameController's d-pad reading (y up) and then an SDL
    * button (a, dpup, dpdown, dpleft, dpright) pressed and released, or '' for none. Returns
    * whether it was taken as a remote, its kind, and per step what `remoteTouch` read and the
-   * input events the host sent; `yDown` makes the d-pad's direction buttons say its y points down;
+   * input events the host sent; `yDown` makes the d-pad's direction buttons say its y points down,
+   * `stale` reads the last sample again (no new event time);
    * and `nesPad`, a pad without Y or a right stick connected as on a Mac. Headless only.
    */
-  remoteTouchpadProbe(steps: [number, number, string, number?][]): {
+  remoteTouchpadProbe(steps: [number, number, string, number?, number?][]): {
     remote: boolean;
     kind: string | null;
-    steps: { touch: [number, number] | null; codes: string[] }[];
+    steps: { touch: [number, number] | [number, number, number] | null; codes: string[] }[];
     /** A Nintendo Switch Online NES pad, as SDL maps one, on a Mac: a pad, its d-pad's Up `+PadUp -PadUp`. */
     nesPad: { remote: boolean; codes: string[] } | null;
   };

@@ -41,15 +41,26 @@
  * `digitizerTouchUp:…` and `-[_GCAppleTVRemoteControllerProfile setDpad:x:y:…]`, read in the
  * tvOS 26.5 runtime) — so whatever ran back came in the samples themselves as the finger left
  * the glass: a tail toward the centre, a rebound, a burst, in the few frames before the lift
- * (which of them, only a device's trace says: `input_trace`, native/host/main.c). A turn read from those is no turn the thumb meant, and
- * nothing in GameController's micro gamepad tells the two apart (no touch state, no
- * velocity: GCMicroGamepad.h). Time does: a thumb that means to turn stays on the surface,
- * and a tail ends in a lift within a few frames. So a turn — a `STEP` back from the furthest
- * or a `STEP` across — is held back until the thumb has stayed `TURN_CONFIRM_MS` since it
- * began, and is no longer closing in on the centre faster than `DECAY_SPEED` (where a decay
- * heads); a lift before then drops it ("reversal ignored: release decay"), and so does the
- * thumb going back on toward its furthest. Steps on along the swipe are never held back.
- * The Siri Remote reads a lifted thumb as (0, 0) at once and is not affected.
+ * (which of them, only a device's trace says: `input_trace`, native/host/main.c). A turn
+ * read from those is no turn the thumb meant, and nothing in GameController's micro gamepad
+ * tells the two apart (no touch state, no velocity: GCMicroGamepad.h). Time and the centre
+ * do: a thumb that means to turn stays on the surface, or goes past the centre, and a tail
+ * heads for (0, 0) and ends in a lift within a few frames. So a turn — a `STEP` back from
+ * the furthest or a `STEP` across — is held back, its samples kept, and counts — the kept
+ * samples replayed, so it steps exactly as it would have at once — when:
+ *   - the thumb has stayed `TURN_CONFIRM_MS` since the turn began and is no longer closing
+ *     in on the centre faster than `DECAY_SPEED` (where a decay heads), the speed taken
+ *     between DISTINCT samples (the host's event time, `pos[2]`; else a changed position),
+ *     so a pause in the phone's stream, or a long frame, reads as no stop;
+ *   - or the thumb lifts, or goes back on toward its furthest, having turned on the far side
+ *     of the centre (`CROSS` past it, the turn's way: a turn back across the centre, or one
+ *     on the other half heading out) or gone two `STEP`s back from the furthest — moving
+ *     away from (0, 0), what a decay toward it never does;
+ *   - or the thumb goes back on having left its furthest `TURN_CONFIRM_MS` before (in the
+ *     samples' time): a slow drag back, not a tail.
+ * Else a lift drops it ("reversal ignored: release decay"), and so does the thumb going back
+ * on. Steps on along the swipe are never held back. The Siri Remote reads a lifted thumb as
+ * (0, 0) at once and is not affected.
  */
 
 export type SwipeDir = 'up' | 'down' | 'left' | 'right';
@@ -80,6 +91,26 @@ export const TURN_CONFIRM_MS = 150;
  * turned stops or goes past it.
  */
 export const DECAY_SPEED = 1;
+/** Past the centre by this much, the way a turn goes, a decay toward the centre never is. */
+export const CROSS = 0.1;
+
+/** Where the thumb is (x right, y down), and the host's time for that sample, ms, when it has one. */
+export type TouchSample = readonly [number, number] | readonly [number, number, number];
+
+/** A turn held back: its way, the way it turns from, and what it has seen since it began. */
+interface PendingTurn {
+  dir: SwipeDir;
+  from: SwipeDir;
+  /** When it began (frame time), and when the thumb left the swipe's furthest (its samples' time). */
+  since: number;
+  farAt: number;
+  /** The swipe's furthest along `from`. */
+  far: number;
+  /** Its samples, in order: replayed when it counts. */
+  samples: [number, number][];
+  /** What a sample did that a decay never does (`shows`), for the log; null while none has. */
+  shown: string | null;
+}
 
 export class SwipeTracker {
   /** Where travel is measured from; null while nothing touches (or a click is held). */
@@ -97,10 +128,14 @@ export class SwipeTracker {
   private movedAt: number | null = null;
   /** Has this touch made a step (or a stand-in swipe, `swiped`)? */
   private steppedTouch = false;
-  /** A turn held back (`settleTurns`): its way, the way it turns from, and when it began. */
-  private pending: { dir: SwipeDir; from: SwipeDir; since: number } | null = null;
-  /** The thumb's last position and when, for how fast it closes in on the centre. */
-  private prev: { pos: [number, number]; at: number } | null = null;
+  /** A turn held back (`settleTurns`). */
+  private pending: PendingTurn | null = null;
+  /** The thumb's last distinct sample and its time, for how fast it closes in on the centre. */
+  private prev: { pos: [number, number]; at: number; sample: number | undefined } | null = null;
+  /** How fast the thumb closed in on the centre between its last two distinct samples, units/s. */
+  private closing = 0;
+  /** When the swipe last reached further its way (a step, or a new furthest): its sample's time. */
+  private farAt = 0;
 
   /** `log`: where a held-back turn's fate is told (uiInput.ts: the input log). */
   constructor(private readonly log: (line: string) => void = () => {}) {}
@@ -133,62 +168,103 @@ export class SwipeTracker {
   /**
    * The thumb at `pos` (x right, y down; null when lifted) at time `now`: the steps its
    * travel since the last call makes, in order. `settleTurns` (a touchpad remote): a turn
-   * waits until the thumb has stayed on it (`TURN_CONFIRM_MS`).
+   * waits until the thumb shows it meant it (above); `pos[2]` is the sample's own time, ms.
    */
-  feed(pos: readonly [number, number] | null, now: number, settleTurns = false): SwipeDir[] {
+  feed(pos: TouchSample | null, now: number, settleTurns = false): SwipeDir[] {
     this.thumb = !!pos && (Math.abs(pos[0]) > LIFTED || Math.abs(pos[1]) > LIFTED);
     if (!pos || !this.thumb) {
       const p = this.pending;
-      if (p) {
+      let out: SwipeDir[] = [];
+      if (p?.shown) {
+        out = this.replay(p);
+        this.log(`${turnName(p)} counted at the lift: ${p.dir} after ${p.from}, the thumb ${p.shown}`);
+        if (out.length) this.swiped(out[out.length - 1]!, now);
+      } else if (p) {
         this.log(`${turnName(p)} ignored: release decay (${p.dir} after ${p.from}; the thumb lifted ${Math.round(now - p.since)} ms after it began, at ${where(this.prev?.pos)})`);
       }
       this.pending = null;
       this.prev = null;
+      this.closing = 0;
       this.anchor = null;
       this.reach = null;
       this.landed = null;
       this.moved = false;
       this.steppedTouch = false;
-      return [];
+      return out;
     }
-    const prev = this.prev;
-    this.prev = { pos: [pos[0], pos[1]], at: now };
+    const xy: [number, number] = [pos[0], pos[1]];
+    this.sampled(xy, now, pos[2]);
     if (this.moved) this.movedAt = now;
     if (this.pressed) return [];
-    if (!this.landed) this.landed = [pos[0], pos[1]];
-    else if (!this.moved && Math.max(Math.abs(pos[0] - this.landed[0]), Math.abs(pos[1] - this.landed[1])) >= TAP_SLOP) {
+    if (!this.landed) this.landed = [xy[0], xy[1]];
+    else if (!this.moved && Math.max(Math.abs(xy[0] - this.landed[0]), Math.abs(xy[1] - this.landed[1])) >= TAP_SLOP) {
       this.moved = true;
       this.movedAt = now;
     }
     if (!this.anchor) {
-      this.anchor = [pos[0], pos[1]];
+      this.anchor = [xy[0], xy[1]];
       return [];
     }
     const was = settleTurns && this.reach ? { anchor: [this.anchor[0], this.anchor[1]] as [number, number], reach: { ...this.reach } } : null;
-    const out = this.advance(pos);
+    const restore = (): void => {
+      this.anchor = was!.anchor;
+      this.reach = was!.reach;
+    };
+    const reached = this.reach && { ...this.reach };
+    let out = this.advance(xy);
+    const further = (): void => {
+      const r = this.reach;
+      if (r && (!reached || r.dir !== reached.dir || r.far > reached.far)) this.farAt = this.prev!.at;
+    };
     if (was && out.length && out[0] !== was.reach.dir) {
-      // A turn, on a touchpad: it counts once the thumb has stayed on it; until then the
-      // swipe stands as it was, its furthest included, and the next position is weighed again.
+      // A turn, on a touchpad: until it counts the swipe stands as it was, its furthest
+      // included, and each next position is weighed again against it.
       let p = this.pending;
       if (!p) {
-        p = this.pending = { dir: out[0]!, from: was.reach.dir, since: now };
-        this.log(`${turnName(p)} held back: ${p.dir} after ${p.from} at ${where(pos)}, ${(was.reach.far - along(was.reach.dir, pos)).toFixed(2)} back from the furthest; a touchpad's turn counts once the thumb stays ${TURN_CONFIRM_MS} ms`);
+        p = this.pending = { dir: out[0]!, from: was.reach.dir, since: now, farAt: this.farAt, far: was.reach.far, samples: [], shown: null };
+        this.log(`${turnName(p)} held back: ${p.dir} after ${p.from} at ${where(xy)}, ${(p.far - along(p.from, xy)).toFixed(2)} back from the furthest; a touchpad's turn counts once the thumb stays ${TURN_CONFIRM_MS} ms`);
       } else p.dir = out[0]!;
-      const closing = !!prev && now > prev.at && ((norm(prev.pos) - norm(pos)) * 1000) / (now - prev.at) > DECAY_SPEED;
-      if (now - p.since < TURN_CONFIRM_MS || closing) {
-        this.anchor = was.anchor;
-        this.reach = was.reach;
-        return [];
-      }
-      this.log(`${turnName(p)} confirmed: ${p.dir} after ${p.from}, the thumb stayed ${Math.round(now - p.since)} ms (at ${where(pos)})`);
+      const lastKept = p.samples[p.samples.length - 1];
+      if (!lastKept || lastKept[0] !== xy[0] || lastKept[1] !== xy[1]) p.samples.push(xy);
+      p.shown ??= shows(p, xy);
+      restore();
+      if (now - p.since < TURN_CONFIRM_MS || this.closing > DECAY_SPEED) return [];
+      out = this.replay(p);
+      this.log(`${turnName(p)} confirmed: ${p.dir} after ${p.from}, the thumb stayed ${Math.round(now - p.since)} ms (at ${where(xy)})`);
       this.pending = null;
     } else if (this.pending && was) {
       const p = this.pending;
-      this.log(`${turnName(p)} dropped: the thumb went back on ${p.from} (at ${where(pos)})`);
+      // A slow way back, then on again: a drag, not a tail. In the samples' own time: a pause in them is no stay.
+      const stood = this.prev!.at - p.farAt >= TURN_CONFIRM_MS;
+      if (p.shown || stood) {
+        // It was a turn after all: count it, then this position from where it left the swipe.
+        restore();
+        out = [...this.replay(p), ...this.advance(xy)];
+        this.log(`${turnName(p)} counted: ${p.dir} after ${p.from}, the thumb ${p.shown ?? `left its furthest ${Math.round(this.prev!.at - p.farAt)} ms`} before it went back on (at ${where(xy)})`);
+      } else this.log(`${turnName(p)} dropped: the thumb went back on ${p.from} (at ${where(xy)})`);
       this.pending = null;
     }
+    further();
     if (out.length) this.swiped(out[out.length - 1]!, now);
     return out;
+  }
+
+  /**
+   * A position read: is it a new sample — a new time from the host, or without one a changed
+   * position — and if so how fast the thumb closed in on the centre since the last one.
+   */
+  private sampled(pos: [number, number], now: number, sample: number | undefined): void {
+    const p = this.prev;
+    if (p && (sample !== undefined ? sample === p.sample : pos[0] === p.pos[0] && pos[1] === p.pos[1])) return; // the same sample, read again
+    const at = sample ?? now;
+    const comparable = !!p && (p.sample === undefined) === (sample === undefined) && at > p.at;
+    this.closing = comparable ? ((norm(p!.pos) - norm(pos)) * 1000) / (at - p!.at) : 0;
+    this.prev = { pos, at, sample };
+  }
+
+  /** A held-back turn counts: its samples, replayed from the swipe as it stood. */
+  private replay(p: PendingTurn): SwipeDir[] {
+    return p.samples.flatMap((s) => this.advance(s));
   }
 
   /** The steps from the anchor to `pos`, and a turn back from the furthest: moves the anchor and the reach. */
@@ -266,6 +342,8 @@ export class SwipeTracker {
     this.steppedTouch = false;
     this.pending = null;
     this.prev = null;
+    this.closing = 0;
+    this.farAt = 0;
   }
 }
 
@@ -274,6 +352,17 @@ const BACK: Readonly<Record<SwipeDir, SwipeDir>> = { up: 'down', down: 'up', lef
 /** How far `pos` is along `dir`'s way (x right, y down). */
 const along = (dir: SwipeDir, pos: readonly [number, number]): number =>
   dir === 'right' ? pos[0] : dir === 'left' ? -pos[0] : dir === 'down' ? pos[1] : -pos[1];
+
+/**
+ * What a decay toward (0, 0) never does, if `pos` does it — turned on the far side of the
+ * centre, `CROSS` past it the turn's way (so heading away from it), or gone two `STEP`s back
+ * from the swipe's furthest — said for the log; else null.
+ */
+function shows(p: PendingTurn, pos: readonly [number, number]): string | null {
+  if (along(p.dir, pos) >= CROSS) return `turned ${p.dir} past the centre (at ${where(pos)})`;
+  if (p.far - along(p.from, pos) >= 2 * STEP) return `went ${(p.far - along(p.from, pos)).toFixed(2)} back (at ${where(pos)})`;
+  return null;
+}
 
 /** How far `pos` is from the centre. */
 const norm = (pos: readonly [number, number]): number => Math.hypot(pos[0], pos[1]);

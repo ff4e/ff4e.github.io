@@ -425,4 +425,93 @@ describe('remote swipes', () => {
       expect(log.some((l) => l.startsWith('reversal dropped: a click'))).toBe(true);
     });
   });
+  describe("the iPhone's Apple TV Remote: what a decay never does counts, and only new samples tell speed (review of #235)", () => {
+    /** Every step of `samples`, a frame (16 ms) apart: as a Siri Remote (at once), and as a touchpad (held back). */
+    const both = (samples: readonly Sample[]): { main: SwipeDir[]; touchpad: SwipeDir[]; log: string[] } => {
+      const log: string[] = [];
+      return {
+        main: play(new SwipeTracker(), samples).steps,
+        touchpad: play(new SwipeTracker((l) => log.push(l)), samples, 0, true).steps,
+        log,
+      };
+    };
+
+    it('A: right across the centre, then left across it, lifting at once: the left counts at the lift', () => {
+      const { main, touchpad, log } = both([null, ...line([-0.8, 0.05], [0.8, 0.05], 4), ...line([0.8, 0.05], [-0.8, 0.05], 5).slice(1), null]);
+      expect(main).toEqual(['right', 'right', 'right', 'left', 'left', 'left']);
+      expect(touchpad).toEqual(main);
+      expect(log.some((l) => l.startsWith('reversal counted at the lift') && l.includes('past the centre'))).toBe(true);
+    });
+
+    it('A2: the same, resting 32 ms at the end before the lift', () => {
+      const { main, touchpad } = both([null, ...line([-0.8, 0.05], [0.8, 0.05], 4), ...line([0.8, 0.05], [-0.8, 0.05], 5).slice(1), [-0.8, 0.05], [-0.8, 0.05], null]);
+      expect(touchpad).toEqual(main);
+      expect(touchpad.slice(-3)).toEqual(['left', 'left', 'left']);
+    });
+
+    it('a turn across (right, then down past the centre) lifting at once counts too', () => {
+      const { main, touchpad } = both([null, ...line([-0.6, -0.5], [0.4, -0.5], 4), ...line([0.4, -0.5], [0.4, 0.6], 4).slice(1), null]);
+      expect(main.slice(-2)).toEqual(['down', 'down']);
+      expect(touchpad).toEqual(main);
+    });
+
+    it('D: right to 0.8, a 240 ms slide left to 0.1, then back right: right, left, right', () => {
+      const go = line([-0.7, 0], [0.8, 0], 5), slide = line([0.8, 0], [0.1, 0], 16).slice(1);
+      const { main, touchpad } = both([null, ...go, ...slide, ...line([0.1, 0], [0.8, 0], 5).slice(1), null]);
+      expect(main.slice(-2)).toEqual(['left', 'right']);
+      expect(touchpad).toEqual(main);
+      // ...and when the way back jumps straight to within a STEP of the furthest, the slide
+      // stood long enough: it counts as it goes back on.
+      const jump = both([null, ...go, ...slide, [0.5, 0], [0.8, 0], null]);
+      expect(jump.main.slice(-2)).toEqual(['left', 'right']);
+      expect(jump.touchpad).toEqual(jump.main);
+      expect(jump.log.some((l) => l.startsWith('reversal counted:') && l.includes('before it went back on'))).toBe(true);
+    });
+
+    it('the decay and rebound traces still turn nothing', () => {
+      const flick: Sample[] = [[-0.6, 0.02], [0.2, 0.03], [0.92, 0.03]];
+      for (const tail of [[[0.6, 0.02], [0.3, 0.02], [0.1, 0.01]], [[1, 0.03], [0.35, 0.02], [0.3, 0.02]]] as Sample[][]) {
+        expect(both([null, ...flick, ...tail, null]).touchpad).toEqual(['right', 'right', 'right']);
+      }
+    });
+
+    /** Feed `[x, y, sample ms]` (null: a lift) at the given frame times. */
+    const timed = (tr: SwipeTracker, frames: readonly [Sample | readonly [number, number, number], number][]): SwipeDir[] =>
+      frames.flatMap(([s, t]) => tr.feed(s, t, true));
+
+    it('C: a pause in the phone\'s samples after the tail — the same sample read again for 12 frames — is no stop', () => {
+      const frames: [readonly [number, number, number] | null, number][] = [
+        [[-0.6, 0.02, 1000], 0], [[0.2, 0.03, 1016], 16], [[0.92, 0.03, 1032], 32],
+        [[0.6, 0.02, 1048], 48], [[0.25, 0.02, 1064], 64],
+        ...Array.from({ length: 12 }, (_, i) => [[0.25, 0.02, 1064], 80 + i * 16] as [readonly [number, number, number], number]),
+        [null, 80 + 12 * 16],
+      ];
+      const log: string[] = [];
+      expect(timed(new SwipeTracker((l) => log.push(l)), frames)).toEqual(['right', 'right', 'right']);
+      expect(log.some((l) => l.startsWith('reversal ignored: release decay'))).toBe(true);
+      // Without the host's times, the same position read again is the same sample too.
+      expect(timed(new SwipeTracker(), frames.map(([s, t]) => [s && [s[0], s[1]], t] as [Sample, number]))).toEqual(['right', 'right', 'right']);
+    });
+
+    it('a single frame longer than TURN_CONFIRM_MS between the tail and the lift is no stop', () => {
+      const frames: [readonly [number, number, number] | null, number][] = [
+        [[-0.6, 0.02, 1000], 0], [[0.2, 0.03, 1016], 16], [[0.92, 0.03, 1032], 32],
+        [[0.6, 0.02, 1048], 48], [[0.25, 0.02, 1064], 64],
+        [[0.25, 0.02, 1064], 64 + TURN_CONFIRM_MS + 50],
+        [null, 64 + TURN_CONFIRM_MS + 66],
+      ];
+      expect(timed(new SwipeTracker(), frames)).toEqual(['right', 'right', 'right']);
+    });
+
+    it('a thumb that turned and then rests so still that no new sample comes still turns', () => {
+      // The way back slows to a stop, then the phone sends nothing: the frames' time counts.
+      const back = line([0.8, 0], [0.25, 0], 12).slice(1);
+      const frames: [readonly [number, number, number] | null, number][] = [
+        ...line([-0.7, 0], [0.8, 0], 5).map((s, i) => [[s![0], s![1], 1000 + i * 16], i * 16] as [readonly [number, number, number], number]),
+        ...back.map((_, i) => [[0.25 + 0.55 * 0.6 ** (i + 1), 0, 1080 + i * 40], 80 + i * 40] as [readonly [number, number, number], number]),
+        ...Array.from({ length: 12 }, (_, i) => [[0.25 + 0.55 * 0.6 ** back.length, 0, 1080 + (back.length - 1) * 40], 520 + i * 16] as [readonly [number, number, number], number]),
+      ];
+      expect(timed(new SwipeTracker(), frames).slice(-1)).toEqual(['left']);
+    });
+  });
 });
