@@ -1111,7 +1111,15 @@ device's unified log, subsystem `io.github.ff4e.fishfillets4ever`, category `inp
 (`input_log` in `main.c`, `tvos_log` in `platform_tvos.m`). Only presses and changes are
 logged there — except, to the unified log alone, every changed reading of the touch surface
 while a thumb is on it (`input_trace`: `touch touchpad +0.120 -0.640 (GameController x …,
-up … down …)`), so a log shows which way a swipe went and what the remote reported. To read it: on a Mac paired with the Apple TV (Xcode → Window →
+up … down …; event 1234.5678 s)`, the event time being GameController's for the controller's
+last sample, so two lines with the same time are one sample read twice), so a log shows which
+way a swipe went and what the remote reported. The lift is `touch off (last at …)`. On the
+iPhone's Apple TV Remote a swipe's turn waits until the thumb stays on it
+(`native/js/remoteSwipe.ts`): `reversal left held back: …`, then `reversal confirmed: …`, or
+`reversal ignored: release decay (…; the thumb lifted 48 ms after it began, at …)` when the
+samples that ran back came as the finger left the glass, or `reversal dropped: …` (`turn …`
+for a turn across). `touchpad y sign contradicted …` / `… sign kept …` is one reading whose
+direction buttons disagreed with the axis, which no longer flips the sign. To read it: on a Mac paired with the Apple TV (Xcode → Window →
 Devices and Simulators), open Console.app, pick the Apple TV under Devices, press Start, and
 filter on `subsystem:io.github.ff4e.fishfillets4ever category:input` (or search `input`); with
 Xcode attached to a run the lines are in its console as well. Without a Mac at hand, the same

@@ -44,6 +44,7 @@ void tvos_log(const char *line);              /* platform_tvos.m: the unified lo
 int tvos_ui_events(void *uiwindow, int set);  /* platform_tvos.m: controllerUserInteractionEnabled */
 void tvos_audio_init(void);                   /* platform_tvos.m: the audio session's notices */
 bool tvos_touchpad(float v[6]);               /* platform_tvos.m: a touchpad remote's d-pad, from GameController */
+double tvos_touchpad_event(void);             /* platform_tvos.m: when that reading's controller last had an event, s */
 #endif
 
 /* ── state ─────────────────────────────────────────────────────────────────────── */
@@ -1540,11 +1541,37 @@ static bool touchpad_read(float v[6]) {
  * buttons say otherwise: `up` (or `down`) pressed with the y axis the other way round flips it,
  * and the same for x, logged when it changes. The Siri Remote's sign is its SDL mapping's
  * (`remote_axis`). Reset when a touchpad remote connects.
+ *
+ * A flip takes `TP_SIGN_READS` readings in a row that say so, not one: GameController stores
+ * an axis's value before its two direction buttons' (`-[GCControllerAxisInput _setValue:queue:]`,
+ * tvOS 26.5), and the six values here are read one by one, so a reading taken between the two
+ * — a fast swipe crossing the centre in one sample — pairs the new x with the old side's
+ * button, and one such reading mirrored every swipe after it, a swipe turning back halfway
+ * included. A controller whose axis really is the other way round says so on every reading
+ * a thumb is off the centre.
  */
 static int tp_xsign = 1, tp_ysign = -1;
+static int tp_xvotes, tp_yvotes; /* readings in a row whose buttons contradict the sign */
+#define TP_SIGN_READS 3
 
 static int to_units(float f) {
   return (int)SDL_lroundf((f > 1 ? 1 : f < -1 ? -1 : f) * 32767);
+}
+
+/* `*votes` readings in a row have said the sign is `said`, not `*sign`: the flip, once there are enough. */
+static bool tp_vote(int said, int *sign, int *votes, const char *axis, const float gc[6]) {
+  if (said == *sign) {
+    if (*votes) input_log("touchpad %s sign kept: its direction buttons contradicted the axis for %d reading(s) only", axis, *votes);
+    *votes = 0;
+    return false;
+  }
+  if (!*votes)
+    input_log("touchpad %s sign contradicted (x %+.3f y %+.3f, up %.2f down %.2f left %.2f right %.2f): a flip takes %d readings in a row",
+              axis, gc[0], gc[1], gc[2], gc[3], gc[4], gc[5], TP_SIGN_READS);
+  if (++*votes < TP_SIGN_READS) return false;
+  *votes = 0;
+  *sign = said;
+  return true;
 }
 
 static void touchpad_thumb(int *ax, int *ay, float gc[6]) {
@@ -1555,13 +1582,11 @@ static void touchpad_thumb(int *ax, int *ay, float gc[6]) {
   else if ((gc[2] > T && gc[1] > T) || (gc[3] > T && gc[1] < -T)) ys = -1;
   if ((gc[5] > T && gc[0] > T) || (gc[4] > T && gc[0] < -T)) xs = 1;
   else if ((gc[5] > T && gc[0] < -T) || (gc[4] > T && gc[0] > T)) xs = -1;
-  if (xs != tp_xsign || ys != tp_ysign) {
-    input_log("touchpad signs from its direction buttons: x %+d, y %+d (GameController's y is up: -1)", xs, ys);
-    tp_xsign = xs;
-    tp_ysign = ys;
-  }
-  *ax = to_units((float)xs * gc[0]);
-  *ay = to_units((float)ys * gc[1]);
+  const bool fx = tp_vote(xs, &tp_xsign, &tp_xvotes, "x", gc), fy = tp_vote(ys, &tp_ysign, &tp_yvotes, "y", gc);
+  if (fx || fy)
+    input_log("touchpad signs from its direction buttons: x %+d, y %+d (GameController's y is up: -1)", tp_xsign, tp_ysign);
+  *ax = to_units((float)tp_xsign * gc[0]);
+  *ay = to_units((float)tp_ysign * gc[1]);
 }
 
 /* Where the thumb is on `g` (of kind `k`), in SDL's units, x right and y down: (0, 0) lifted. */
@@ -1694,11 +1719,13 @@ static void remote_menu_drain(void) {
  * With tvOS's absolute values (above) it is a position; native/js/remoteSwipe.ts makes swipes
  * of its travel. While the remote in use reads lifted, a thumb on another remote makes that
  * one the remote in use. Each changed reading is traced (`input_trace`), a touchpad's with
- * GameController's own values, so a device's log shows what the surface reported.
+ * GameController's own values and, on tvOS, the time of the controller's last event (its
+ * clock, s: a reading whose time did not move is no new sample), so a device's log shows what
+ * the surface reported, frame by frame; the lift ("touch off") says where the thumb last was.
  */
 static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv) {
   static bool touching;
-  static int last_ax, last_ay;
+  static int last_ax, last_ay, on_ax, on_ay; /* on_: the last reading with a thumb */
   if (!remote) return JS_NULL;
   int ax, ay;
   float gc[6];
@@ -1717,13 +1744,19 @@ static JSValue n_remoteTouch(JSContext *ctx, JSValueConst self, int argc, JSValu
   if ((ax != 0 || ay != 0) != touching) {
     touching = !touching;
     if (touching) input_log("touch on at %.2f, %.2f (%s)", ax / 32767.0, ay / 32767.0, REMOTE_KIND[remote_k]);
-    else input_log("touch off");
+    else input_log("touch off (last at %+.2f, %+.2f)", on_ax / 32767.0, on_ay / 32767.0);
   }
+  if (ax != 0 || ay != 0) on_ax = ax, on_ay = ay;
   if (ax != last_ax || ay != last_ay) {
-    if (remote_k == REMOTE_TOUCHPAD)
-      input_trace("touch %s %+.3f %+.3f (GameController x %+.3f y %+.3f, up %.2f down %.2f left %.2f right %.2f)",
-                  REMOTE_KIND[remote_k], ax / 32767.0, ay / 32767.0, gc[0], gc[1], gc[2], gc[3], gc[4], gc[5]);
-    else
+    if (remote_k == REMOTE_TOUCHPAD) {
+#ifdef SDL_PLATFORM_TVOS
+      const double event = probe_gc_on ? 0 : tvos_touchpad_event();
+#else
+      const double event = 0;
+#endif
+      input_trace("touch %s %+.3f %+.3f (GameController x %+.3f y %+.3f, up %.2f down %.2f left %.2f right %.2f; event %.4f s)",
+                  REMOTE_KIND[remote_k], ax / 32767.0, ay / 32767.0, gc[0], gc[1], gc[2], gc[3], gc[4], gc[5], event);
+    } else
       input_trace("touch %s %+.3f %+.3f (raw %d, %d)", REMOTE_KIND[remote_k], ax / 32767.0, ay / 32767.0, ax, ay);
     last_ax = ax;
     last_ay = ay;
@@ -1878,7 +1911,7 @@ static void gamepad_added(SDL_JoystickID which) {
   if (is_r && nremotes < MAX_REMOTES) {
     remotes[nremotes] = g;
     remote_kinds[nremotes++] = k;
-    if (k == REMOTE_TOUCHPAD) tp_xsign = 1, tp_ysign = -1;
+    if (k == REMOTE_TOUCHPAD) tp_xsign = 1, tp_ysign = -1, tp_xvotes = tp_yvotes = 0;
     if (!remote) remote = g, remote_k = k;
     role = remote == g ? "the remote in use" : "a remote";
   } else if (!is_r && !pad) {
