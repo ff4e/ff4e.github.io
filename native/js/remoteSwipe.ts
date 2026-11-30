@@ -57,7 +57,7 @@
  *     on the other half heading out) or gone two `STEP`s back from the furthest — moving
  *     away from (0, 0), what a decay toward it never does;
  *   - or the thumb goes back on having left its furthest `TURN_CONFIRM_MS` before (in the
- *     samples' time): a slow drag back, not a tail.
+ *     samples' time; a thumb resting near it has not left it): a slow drag back, not a tail.
  * Else a lift drops it ("reversal ignored: release decay"), and so does the thumb going back
  * on. Steps on along the swipe are never held back. The Siri Remote reads a lifted thumb as
  * (0, 0) at once and is not affected.
@@ -134,7 +134,10 @@ export class SwipeTracker {
   private prev: { pos: [number, number]; at: number; sample: number | undefined } | null = null;
   /** How fast the thumb closed in on the centre between its last two distinct samples, units/s. */
   private closing = 0;
-  /** When the swipe last reached further its way (a step, or a new furthest): its sample's time. */
+  /**
+   * When the thumb was last at the swipe's furthest — a step, a new furthest, or within
+   * `TAP_SLOP` of it, a thumb resting there included — its sample's time: when it LEFT it.
+   */
   private farAt = 0;
 
   /** `log`: where a held-back turn's fate is told (uiInput.ts: the input log). */
@@ -214,7 +217,7 @@ export class SwipeTracker {
     let out = this.advance(xy);
     const further = (): void => {
       const r = this.reach;
-      if (r && (!reached || r.dir !== reached.dir || r.far > reached.far)) this.farAt = this.prev!.at;
+      if (r && (!reached || r.dir !== reached.dir || r.far > reached.far || r.far - along(r.dir, xy) < TAP_SLOP)) this.farAt = this.prev!.at;
     };
     if (was && out.length && out[0] !== was.reach.dir) {
       // A turn, on a touchpad: until it counts the swipe stands as it was, its furthest

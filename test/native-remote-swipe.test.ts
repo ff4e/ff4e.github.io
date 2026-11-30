@@ -468,6 +468,26 @@ describe('remote swipes', () => {
       expect(jump.log.some((l) => l.startsWith('reversal counted:') && l.includes('before it went back on'))).toBe(true);
     });
 
+    it.each([
+      ['R-rebound', [[0.35, 0.02], [0.7, 0.02]]],
+      ['R-burst', [[0.3, 0.02], [0.95, 0.02]]],
+    ] as [string, Sample[]][])('%s: a swipe that rests at its end, then a tail that runs back a STEP and comes back on, turns nothing (re-review of #235)', (_, tail) => {
+      // Resting at the furthest is not leaving it: the slow-drag rule counts from where the
+      // thumb left it, so a rest does not make the tail that follows a drag.
+      const go = line([-0.6, 0.02], [0.9, 0.02], 4);
+      const restEnd: Sample[] = Array.from({ length: 20 }, (_, i) => [i % 2 ? 0.88 : 0.89, 0.02] as const);
+      {
+        const trace: Sample[] = [null, ...go, ...restEnd, ...tail, null];
+        const { touchpad, log } = both(trace);
+        expect(touchpad.every((d) => d === 'right')).toBe(true);
+        expect(log.some((l) => l.startsWith('reversal dropped: the thumb went back on'))).toBe(true);
+        // ...the same with the host's sample times.
+        const tr = new SwipeTracker();
+        const steps = trace.flatMap((s, i) => tr.feed(s && [s[0], s[1], 5000 + i * 16], i * 16, true));
+        expect(steps.every((d) => d === 'right')).toBe(true);
+      }
+    });
+
     it('the decay and rebound traces still turn nothing', () => {
       const flick: Sample[] = [[-0.6, 0.02], [0.2, 0.03], [0.92, 0.03]];
       for (const tail of [[[0.6, 0.02], [0.3, 0.02], [0.1, 0.01]], [[1, 0.03], [0.35, 0.02], [0.3, 0.02]]] as Sample[][]) {
