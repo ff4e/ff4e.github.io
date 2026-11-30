@@ -2,7 +2,9 @@
  * The "AnimeSharp inside Real-CUGAN outline" recipe, picked in the fish comparison
  * (tools/build-fish-gallery.mjs): 4x-AnimeSharp draws the fill and inner lines, Real-CUGAN
  * (cugan_c, the Studio default) the outer outline and the silhouette. Both inputs are
- * full ×SCALE upscales of the SAME source frame; transplantOutline() merges them.
+ * full ×SCALE upscales of the SAME source frame; transplantOutline() merges them, and
+ * recipeUpscale() runs the whole thing at any scale. It ships as the `ai` tier's
+ * whole-fish sprites (tools/studio/build-ai.mjs buildFish).
  *
  * AnimeSharp runs through spandrel + torch, so it needs (missing → animeSharpRaw throws):
  *   ANIMESHARP_PTH    4x-AnimeSharp.pth
@@ -10,10 +12,10 @@
  *   TORCH_PYTHONPATH  optional extra PYTHONPATH (e.g. a --target dir holding spandrel)
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { decodePngRgba, encodePngRgba } from './upscale.mjs';
+import { MODEL_BY_ID, decodePngRgba, encodePngRgba, generateVariantAt } from './upscale.mjs';
 
 const RUNNER = `
 import sys, numpy as np, torch, spandrel
@@ -154,3 +156,29 @@ export function transplantOutline(fillPng, linePng, srcPng, outPng, { margin = 1
   encodePngRgba(out, w, h, outPng);
 }
 
+/** AnimeSharp as a Studio model spec: a ×4-only network, run through the matte pipeline. */
+export const ANIMESHARP_SPEC = { id: 'animesharp', label: '4x-AnimeSharp', run: animeSharpRaw };
+/** Bump when the recipe's output changes, so build stamps and caches keyed on it miss. */
+export const RECIPE_ID = 'as-in-cugan-v1';
+
+/**
+ * The whole recipe for one sprite with alpha: Real-CUGAN conservative and AnimeSharp
+ * each upscale the SAME `srcPng` to exactly `scale`× through the Studio's own sprite
+ * pipeline (generateVariantAt: colour and matte separately), then transplantOutline
+ * merges them. At ×4 this is byte-for-byte the pipeline the fish gallery compared. Any
+ * other scale takes the Studio's rule for a model that cannot reach it natively: chain
+ * its own passes past the target (AnimeSharp ×4·×4, Real-CUGAN its 2/3/4 steps) and
+ * area-resample down — so both inputs land on the same grid before the merge, which is
+ * scale-generic (it reads the ratio off the source).
+ */
+export function recipeUpscale(srcPng, dstPng, scale, bins) {
+  const work = mkdtempSync(join(tmpdir(), 'recipe-'));
+  try {
+    const line = join(work, 'line.png'), fill = join(work, 'fill.png');
+    generateVariantAt(srcPng, line, MODEL_BY_ID.cugan_c, true, bins, scale);
+    generateVariantAt(srcPng, fill, ANIMESHARP_SPEC, true, bins, scale);
+    transplantOutline(fill, line, srcPng, dstPng);
+  } finally {
+    rmSync(work, { recursive: true, force: true });
+  }
+}

@@ -1,11 +1,12 @@
 // Fish upscale comparison gallery.
 //
-// The shipped AI fish (public/enhanced-ai/_fish/x4) upscale every BODY and every HEAD
-// overlay separately, then the runtime stacks them — so a talking/blinking fish shows a
-// seam where the head layer's box ends. Every candidate here upscales the COMPOSED frame
-// (body + head) instead, then compares scalers on it:
+// The AI fish used to upscale every BODY and every HEAD overlay separately, then stack
+// them at runtime — so a talking/blinking fish showed a seam where the head layer's box
+// ended. Every candidate here upscales the COMPOSED frame (body + head) instead, then
+// compares scalers on it. The winner ("AnimeSharp inside Real-CUGAN outline") is what now
+// ships, as whole-fish sprites (tools/studio/lib/wholeFish.mjs):
 //
-//   reference  NN ×4, and today's shipped per-layer art stacked the way the game stacks it
+//   reference  NN ×4, and the shipped whole-fish frame
 //   neural     Real-CUGAN (today's model), APISR, Real-ESRGAN anime models, waifu2x, AnimeSharp
 //   pixel-art  ffmpeg xBR / hqx
 //   vector     vtracer over the xBR result, rendered with resvg
@@ -32,6 +33,7 @@ import {
   MODEL_BY_ID, requireBins, generateVariant, buildSprite, decodePngRgba, encodePngRgba, SCALE,
 } from './studio/lib/upscale.mjs';
 import { animeSharpRaw, transplantOutline } from './studio/lib/outlineTransplant.mjs';
+import { composeFrame, wholeFishName } from './studio/lib/wholeFish.mjs';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const OUT = join(root, 'tools', 'fish-gallery');
@@ -71,24 +73,6 @@ const run = (label, cmd, args, opts = {}) => {
   if (r.status !== 0) throw new Error(`${label}: exit ${r.status} ${String(r.stderr || '').slice(-300)}`);
 };
 
-function over(dst, src) {
-  for (let i = 0; i < dst.length; i += 4) {
-    const a = src[i + 3] / 255;
-    if (!a) continue;
-    const da = dst[i + 3] / 255, oa = a + da * (1 - a);
-    for (let c = 0; c < 3; c++) dst[i + c] = Math.round((src[i + c] * a + dst[i + c] * da * (1 - a)) / oa);
-    dst[i + 3] = Math.round(oa * 255);
-  }
-  return dst;
-}
-
-/** Stack `head` over `body` (both in `dir`, ext `ext`) → PNG. */
-function compose(dir, size, body, head, ext, dst) {
-  const b = decodePngRgba(join(dir, size, 'right', `${body}.${ext}`));
-  if (head) over(b.rgba, decodePngRgba(join(dir, size, 'right', `${head}.${ext}`)).rgba);
-  encodePngRgba(b.rgba, b.w, b.h, dst);
-}
-
 // ---- backends ---------------------------------------------------------------
 const env = process.env;
 const bins = requireBins();
@@ -114,7 +98,7 @@ const outOf = (cand, frame) => join(OUT, 'img', cand, `${frame}.png`);
 
 const CANDIDATES = [
   { id: 'nn', label: 'Nearest ×4 (source pixels)', group: 'reference', make: model('orig') },
-  { id: 'shipped', label: 'Shipped today (per-layer Real-CUGAN)', group: 'reference', shipped: true },
+  { id: 'shipped', label: 'Shipped (whole-fish recipe)', group: 'reference', shipped: true },
   { id: 'cugan_c', label: 'Real-CUGAN conservative', group: 'neural', note: 'today\u2019s model, but on the composed frame', ok: has(bins.cugan), make: model('cugan_c') },
   { id: 'apisr', label: 'APISR ×4', group: 'neural', ok: has(bins.apisr), make: model('apisr') },
   { id: 'av3', label: 'Real-ESRGAN animevideov3', group: 'neural', ok: has(bins.esrgan), make: model('av3') },
@@ -134,15 +118,12 @@ const CANDIDATES = [
   { id: 'as_cugan_line', label: 'AnimeSharp inside Real-CUGAN outline', group: 'outline transplant', after: ['animesharp', 'cugan_c'],
     note: 'outline + silhouette: Real-CUGAN on the composed frame',
     make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('cugan_c', f), src, dst) },
-  { id: 'as_shipped_line', label: 'AnimeSharp inside shipped outline', group: 'outline transplant', after: ['animesharp'],
-    note: 'outline + silhouette: exactly today’s shipped art',
-    make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('shipped', f), src, dst) },
   { id: 'redraw', label: 'Generative redraw', group: 'redraw', redraw: true },
 ];
 
 // ---- build -----------------------------------------------------------------
 mkdirSync(join(OUT, 'src'), { recursive: true });
-for (const f of FRAMES) compose(SRC, f.size, f.body, f.head, 'png', join(OUT, 'src', `${f.id}.png`));
+for (const f of FRAMES) composeFrame(SRC, f.size, 'right', f.body, f.head, 'png', join(OUT, 'src', `${f.id}.png`));
 
 const skipped = [];
 const available = (id) => CANDIDATES.find((x) => x.id === id)?.ok !== false;
@@ -157,7 +138,10 @@ try {
     for (const f of FRAMES) {
       const dst = outOf(c.id, f.id);
       if (!FORCE && existsSync(dst)) continue;
-      if (c.shipped) compose(SHIPPED, f.size, f.body, f.head, 'webp', dst);
+      if (c.shipped) {
+        const shipped = decodePngRgba(join(SHIPPED, f.size, 'right', `${wholeFishName(f.body, f.head)}.webp`));
+        encodePngRgba(shipped.rgba, shipped.w, shipped.h, dst);
+      }
       else c.make(join(OUT, 'src', `${f.id}.png`), dst, f.id);
       n++;
     }

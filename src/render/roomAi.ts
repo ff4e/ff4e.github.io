@@ -481,6 +481,15 @@ async function bmpShared(url: string): Promise<ImageBitmap> {
  */
 export const aiFishKey = (shipped: string): string => shipped.replace(/\.webp$/i, '.png');
 
+/**
+ * The key a WHOLE-FISH frame is stored under: a body with its head overlay already
+ * composed in, upscaled as one picture (tools/studio/lib/wholeFish.mjs, which names the
+ * shipped file the same way). A frame with no head is just the body. Exported so the
+ * test resolves the shipped set through the renderer's own rule.
+ */
+export const aiWholeFishKey = (bodyFile: string, headFile?: string): string =>
+  headFile ? `${bodyFile.replace(/\.png$/i, '')}__${headFile}` : bodyFile;
+
 /** Where a shipped fish frame lives, given the per-scale set directory. */
 export const aiFishUrl = (dir: string, size: 'small' | 'big', facing: 'left' | 'right', file: string): string =>
   `${dir}${size}/${facing}/${file}`;
@@ -1116,7 +1125,7 @@ export class AiRoom {
     return cv;
   }
 
-  /** A fish's AI body (+ optional head overlay) at its slid hi-res position. */
+  /** A fish's AI whole-fish sprite (body with its head composed in) at its slid hi-res position. */
   private drawFish(t: AiTarget, room: Room, which: 'little' | 'big', x0: number, y0: number, frame: FishFrame, item: Item): void {
     const venku = which === 'little' ? room.venku.little : room.venku.big;
     if (venku) return;                    // exited: gone
@@ -1125,13 +1134,13 @@ export class AiRoom {
     if (!alive && !dead) return;          // fully gone
     const size = which === 'little' ? 'small' : 'big';
     const facingRight = which === 'little' ? room.facingRight.little : room.facingRight.big;
-    const set = this.fish[size][facingRight ? 'right' : 'left'];
     if (dead) {
       // Crushed: the eroding skeleton (KresliK). The enhanced source has no
       // FISH_BODY_FILE entry for TL_KOSTRA and simply falls back to the classic
       // renderer for this, but the staged fish set DOES ship body_skeleton_00, so
       // the AI tier can dissolve it at full resolution instead of drawing nothing.
-      const skel = set.get(SKELETON_FILE);
+      // The one frame that ships in both facings: disintegrate() cannot mirror.
+      const skel = this.fish[size][facingRight ? 'right' : 'left'].get(SKELETON_FILE);
       if (!skel) return;
       const rozpad = Math.min(which === 'big' ? room.rozpad.big : room.rozpad.little, 255);
       t.disintegrate(skel, x0, y0, this.scale, rozpad);
@@ -1150,13 +1159,15 @@ export class AiRoom {
       if (cv) t.blit(cv, x0, y0, facingRight);
       return;
     }
-    const body = set.get(bodyFile);
-    if (!body) return;
-    t.blit(body, x0, y0, false);
-    if (frame.headFrame > 0) {
-      const headFile = FISH_HEAD_FILE[frame.headFrame];
-      const head = headFile ? set.get(headFile) : undefined;
-      if (head) t.blit(head, x0, y0, false);
-    }
+    // One whole-fish sprite: the head is composed into the body before upscaling, so
+    // there is no layer seam. Only the right-facing set ships (the FFNG left frames are
+    // its exact mirror), so a left-facing fish is the right sprite mirrored in its box.
+    // A head with no FFNG art (xicht 9/10) is unmapped and shows the body's own face, as
+    // the enhanced tier does.
+    const headFile = frame.headFrame > 0 ? FISH_HEAD_FILE[frame.headFrame] : undefined;
+    const right = this.fish[size].right;
+    const sprite = right.get(aiWholeFishKey(bodyFile, headFile)) ?? right.get(bodyFile);
+    if (!sprite) return;
+    t.blit(sprite, x0, y0, !facingRight);
   }
 }
