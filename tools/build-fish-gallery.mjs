@@ -110,13 +110,13 @@ function chamfer(seed, w, h) {
 /**
  * The OUTER outline of a rendered fish: near-black pixels reachable from the outside
  * (transparency, or the frame border — the fish touches its frame where it pushes and
- * holds things) through other near-black pixels, no deeper than `depth` px. Inner lines
- * that join the outline are included only up to that depth.
+ * holds things) through other near-black pixels, restricted to pixels whose `limit` is
+ * ≤ `depth`.
  */
-function outerBand(rgba, opaque, edgeDist, w, h, depth) {
+function outerBand(rgba, opaque, limit, w, h, depth) {
   const N = w * h, band = new Uint8Array(N), stack = [];
-  const dark = (i) => Math.max(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]) < 70;
-  const ok = (i) => opaque[i] && !band[i] && dark(i) && edgeDist[i] <= depth;
+  const dark = (i) => Math.max(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]) < 45;
+  const ok = (i) => opaque[i] && !band[i] && dark(i) && limit[i] <= depth;
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const i = y * w + x;
     if (!opaque[i]) continue;
@@ -133,28 +133,60 @@ function outerBand(rgba, opaque, edgeDist, w, h, depth) {
   return band;
 }
 /**
- * AnimeSharp's fill and inner lines inside Real-CUGAN's outline and silhouette. The
- * replaced region is the union of BOTH models' outer bands (so neither model's thicker
- * band survives inside the other's), feathered by `feather` px; alpha is Real-CUGAN's.
+ * Where the ORIGINAL art has its outer outline, at 1×: near-black pixels 8-adjacent to the
+ * outside (transparency or the frame edge), plus the inner layer of a 2-px outline (a
+ * dark pixel touching both that ring and the fill). Inner lines that meet the outline
+ * contribute at most that one pixel.
  */
-function transplantOutline(fillPng, linePng, outPng, { depth = 4 * SCALE, feather = 2 } = {}) {
-  const A = decodePngRgba(fillPng), C = decodePngRgba(linePng), { w, h } = C, N = w * h;
-  const opaque = new Uint8Array(N), edgeSeed = new Uint8Array(N);
-  for (let i = 0; i < N; i++) opaque[i] = C.rgba[i * 4 + 3] >= 128 ? 1 : 0;
+function sourceOutline(src) {
+  const { rgba, w, h } = src, N = w * h;
+  const op = (x, y) => x >= 0 && y >= 0 && x < w && y < h && rgba[(y * w + x) * 4 + 3] >= 128;
+  // The original outline is near-black in both fish; dark reds (the small fish's lips,
+  // which touch the frame edge) and dark blues are shading, not outline.
+  const dark = (i) => Math.max(rgba[i * 4], rgba[i * 4 + 1], rgba[i * 4 + 2]) < 40;
+  const n8 = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]];
+  const ring = new Uint8Array(N);
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
     const i = y * w + x;
-    edgeSeed[i] = !opaque[i] || x === 0 || y === 0 || x === w - 1 || y === h - 1 ? 1 : 0;
+    if (op(x, y) && dark(i) && n8.some(([dx, dy]) => !op(x + dx, y + dy))) ring[i] = 1;
   }
-  const edgeDist = chamfer(edgeSeed, w, h);
-  const bandC = outerBand(C.rgba, opaque, edgeDist, w, h, depth);
-  const bandA = outerBand(A.rgba, opaque, edgeDist, w, h, depth);
+  const out = ring.slice();
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = y * w + x;
+    if (ring[i] || !op(x, y) || !dark(i)) continue;
+    const byRing = n8.some(([dx, dy]) => op(x + dx, y + dy) && ring[(y + dy) * w + x + dx]);
+    const byFill = n8.some(([dx, dy]) => op(x + dx, y + dy) && !dark((y + dy) * w + x + dx));
+    if (byRing && byFill) out[i] = 2;
+  }
+  return out;
+}
+/**
+ * AnimeSharp's fill and inner lines inside Real-CUGAN's outline and silhouette.
+ * Replaced = the outer dark band of EITHER model (so neither keeps a thicker band
+ * inside the other's), but only within the original art's own outline footprint
+ * (sourceOutline, ×scale, grown by `margin` px) — so dark inner lines and shading that
+ * touch the outline stay AnimeSharp's. Feathered by `feather` px; alpha is Real-CUGAN's.
+ */
+function transplantOutline(fillPng, linePng, srcPng, outPng, { margin = 1, feather = 1 } = {}) {
+  const A = decodePngRgba(fillPng), C = decodePngRgba(linePng), { w, h } = C, N = w * h;
+  const src = decodePngRgba(srcPng), k = w / src.w, so = sourceOutline(src);
+  const opaque = new Uint8Array(N), foot = new Uint8Array(N);
+  for (let i = 0; i < N; i++) opaque[i] = C.rgba[i * 4 + 3] >= 128 ? 1 : 0;
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    foot[y * w + x] = so[Math.floor(y / k) * src.w + Math.floor(x / k)] ? 1 : 0;
+  }
+  const dFoot = chamfer(foot, w, h);
+  const allowed = new Float32Array(N);
+  for (let i = 0; i < N; i++) allowed[i] = dFoot[i] <= margin ? 0 : 1;
+  const bandC = outerBand(C.rgba, opaque, allowed, w, h, 0);
+  const bandA = outerBand(A.rgba, opaque, allowed, w, h, 0);
   const replace = new Uint8Array(N);
   for (let i = 0; i < N; i++) replace[i] = !opaque[i] || bandC[i] || bandA[i] ? 1 : 0;
   const dR = chamfer(replace, w, h);
   const out = new Uint8Array(N * 4);
   for (let i = 0; i < N; i++) {
-    const k = Math.max(0, Math.min(1, 1 - dR[i] / (feather + 1)));
-    for (let c = 0; c < 3; c++) out[i * 4 + c] = Math.round(C.rgba[i * 4 + c] * k + A.rgba[i * 4 + c] * (1 - k));
+    const t = Math.max(0, Math.min(1, 1 - dR[i] / (feather + 1)));
+    for (let c = 0; c < 3; c++) out[i * 4 + c] = Math.round(C.rgba[i * 4 + c] * t + A.rgba[i * 4 + c] * (1 - t));
     out[i * 4 + 3] = C.rgba[i * 4 + 3];
   }
   encodePngRgba(out, w, h, outPng);
@@ -217,10 +249,10 @@ const CANDIDATES = [
     make: (src, dst, f) => run('vector', env.VTRACER_PY, [VECTOR, outOf('cugan_c', f), dst]) },
   { id: 'as_cugan_line', label: 'AnimeSharp inside Real-CUGAN outline', group: 'outline transplant', after: ['animesharp', 'cugan_c'],
     note: 'outline + silhouette: Real-CUGAN on the composed frame',
-    make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('cugan_c', f), dst) },
+    make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('cugan_c', f), src, dst) },
   { id: 'as_shipped_line', label: 'AnimeSharp inside shipped outline', group: 'outline transplant', after: ['animesharp'],
     note: 'outline + silhouette: exactly today’s shipped art',
-    make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('shipped', f), dst) },
+    make: (src, dst, f) => transplantOutline(outOf('animesharp', f), outOf('shipped', f), src, dst) },
   { id: 'redraw', label: 'Generative redraw', group: 'redraw', redraw: true },
 ];
 
