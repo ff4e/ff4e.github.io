@@ -84,12 +84,25 @@ export const FISH_BODY_FILE: Record<number, string> = {
   20: 'body_talk_00.png', 21: 'body_talk_01.png', 22: 'body_talk_02.png',
 };
 
-/** Port Hlavy head-frame index -> FFNG head overlay file (HL_TLACI/MRK/MLUVI). */
+/**
+ * Port Hlavy head-frame index -> FFNG head overlay file (HL_TLACI/MRK/MLUVI, plus the
+ * room-set faces `xicht`: NCP's smile is 4 for the little fish and 6 for the big one,
+ * ODPADKY pulls random 0..hl_max faces on the big one).
+ *
+ * 3/4/7/8 were identified by matching every classic FFR head (both sizes) against every
+ * FFNG overlay over the head split: each matched one file at a mean error of 13–17/255
+ * per channel, against 25+ for the runner-up. 9 and 10 have no FFNG counterpart (best
+ * match 21–35, a different face) and stay unmapped, so the body's own face shows.
+ */
 export const FISH_HEAD_FILE: Record<number, string> = {
   1: 'head_pushing.png',
   2: 'head_blink.png',
+  3: 'head_shock.png',
+  4: 'head_smile.png',
   5: 'head_talking_01.png',
   6: 'head_talking_02.png',
+  7: 'head_scowl_00.png',
+  8: 'head_scowl_01.png',
 };
 
 /** Clamp an animation-frame index into a frame array's bounds. */
