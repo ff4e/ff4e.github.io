@@ -53,6 +53,20 @@ export function wholeFishFrames() {
   return out;
 }
 
+/**
+ * Pixels retouched in the 1× picture the UPSCALER sees, never in the staged art the
+ * enhanced tier draws. Keyed `<size>/<frame name>` (right-facing), each entry
+ * `[x, y, grey]`. Keep this to cases where the model visibly invents detail.
+ *
+ * small/body_turn_01, the fish facing the player: the right eye's pupil is drawn dark
+ * grey (0x39/0x21/0x32) where the left eye's is black, and AnimeSharp breaks that grey
+ * into stray strokes across the eye. Darkening it to the left pupil's black gives a
+ * clean pupil between the two whites, like the left eye.
+ */
+export const SOURCE_TOUCHUPS = {
+  'small/body_turn_01': [[18, 4, 0], [18, 5, 0], [19, 5, 0], [18, 6, 0x10]],
+};
+
 /** Straight-alpha source-over, in place on `dst` — the stacking the game does at 1×. */
 export function over(dst, src) {
   for (let i = 0; i < dst.length; i += 4) {
@@ -68,10 +82,16 @@ export function over(dst, src) {
 /**
  * Compose `body` (+ `head`) from `<dir>/<size>/<facing>/<name>.<ext>` → PNG at `dst`.
  * Returns a hash of the composed pixels, so a cache keys on what was actually upscaled.
+ * `touchups` (SOURCE_TOUCHUPS) applies to right-facing frames only.
  */
-export function composeFrame(dir, size, facing, body, head, ext, dst) {
+export function composeFrame(dir, size, facing, body, head, ext, dst, touchups = null) {
   const b = decodePngRgba(join(dir, size, facing, `${body}.${ext}`));
   if (head) over(b.rgba, decodePngRgba(join(dir, size, facing, `${head}.${ext}`)).rgba);
+  const fix = facing === 'right' ? touchups?.[`${size}/${wholeFishName(body, head)}`] : null;
+  for (const [x, y, v] of fix ?? []) {
+    const i = (y * b.w + x) * 4;
+    b.rgba[i] = b.rgba[i + 1] = b.rgba[i + 2] = v;
+  }
   if (dst) encodePngRgba(b.rgba, b.w, b.h, dst);
   return createHash('md5').update(`${b.w}x${b.h}:`).update(b.rgba).digest('hex');
 }

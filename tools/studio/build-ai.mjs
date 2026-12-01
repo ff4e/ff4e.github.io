@@ -73,7 +73,7 @@ import {
   MAX_SCALE, scaleForRoomSize, variantName,
 } from './lib/upscale.mjs';
 import { RECIPE_ID, recipeUpscale } from './lib/outlineTransplant.mjs';
-import { SKELETON, composeFrame, mirrorPng, wholeFishFrames } from './lib/wholeFish.mjs';
+import { SKELETON, SOURCE_TOUCHUPS, composeFrame, mirrorPng, wholeFishFrames } from './lib/wholeFish.mjs';
 
 const studioDir = dirname(fileURLToPath(import.meta.url));
 const root = join(studioDir, '..', '..');
@@ -623,7 +623,7 @@ function buildFish(_byRoom, report) {
         manifest[size] = { left: [`${SKELETON}.webp`], right: [] };
         for (const f of frames) {
           const srcPng = join(work, `${size}-${f.name}.png`);
-          const hash = composeFrame(srcDir, size, 'right', f.body, f.head, 'png', srcPng);
+          const hash = composeFrame(srcDir, size, 'right', f.body, f.head, 'png', srcPng, SOURCE_TOUCHUPS);
           const cached = join(cacheDir, `fish-${hash}`, `${RECIPE_ID}@${scale}.png`);
           const outs = [`${size}/right/${f.name}.webp`];
           if (f.name === SKELETON) outs.push(`${size}/left/${f.name}.webp`);
