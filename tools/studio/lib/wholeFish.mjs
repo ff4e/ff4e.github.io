@@ -62,9 +62,19 @@ export function wholeFishFrames() {
  * grey (0x39/0x21/0x32) where the left eye's is black, and AnimeSharp breaks that grey
  * into stray strokes across the eye. Darkening it to the left pupil's black gives a
  * clean pupil between the two whites, like the left eye.
+ *
+ * small/body_talk_00..02, turned to its partner (identical eyes in all three): the pupil
+ * and the white below it carry mid-grey dither (0x34/0x47/0x66), which AnimeSharp draws
+ * as a grey streak through the pupil and a dark line across the white. The pupil is set
+ * to its own darkest grey and the white to one light grey.
  */
+const TALK_EYE = [[31, 5, 0x1f], [31, 6, 0x1f], [32, 6, 0x1f],
+  [33, 5, 0xd8], [34, 5, 0xd8], [35, 5, 0xd8], [33, 6, 0xd8], [34, 6, 0xd8], [35, 4, 0xe0]];
 export const SOURCE_TOUCHUPS = {
   'small/body_turn_01': [[18, 4, 0], [18, 5, 0], [19, 5, 0], [18, 6, 0x10]],
+  'small/body_talk_00': TALK_EYE,
+  'small/body_talk_01': TALK_EYE,
+  'small/body_talk_02': TALK_EYE,
 };
 
 /** Straight-alpha source-over, in place on `dst` — the stacking the game does at 1×. */
