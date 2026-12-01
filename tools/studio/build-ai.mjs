@@ -50,16 +50,20 @@
  * Usage:
  *   node tools/studio/build-ai.mjs PRVNI [ROOM…]   # specific rooms
  *   node tools/studio/build-ai.mjs --all           # every room (+ fish)
- *   node tools/studio/build-ai.mjs --fish          # shared fish set only
+ *   node tools/studio/build-ai.mjs --fish          # shared fish set only (whole-fish
+ *                                                  #   sprites, see buildFish; needs AnimeSharp)
  *   node tools/studio/build-ai.mjs --menu          # menu / world-map art only
  *                                                  #   (public/data/Menu/*_ai.webp|png)
  *   [--force] [--dry-run]
  *
  * Env: REALESRGAN_NCNN / REALCUGAN_NCNN / APISR_CLI (only needed if something
- * must be generated on demand), STUDIO_DEFAULT_MODEL (default cugan_c).
+ * must be generated on demand), STUDIO_DEFAULT_MODEL (default cugan_c), and for a fish
+ * frame that is not cached yet ANIMESHARP_PTH / TORCH_PY [/ TORCH_PYTHONPATH] (see
+ * lib/outlineTransplant.mjs).
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, readdirSync, statSync, renameSync, rmSync, openSync, readSync, closeSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync, readdirSync, statSync, renameSync, rmSync, openSync, readSync, closeSync, mkdtempSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
@@ -68,6 +72,8 @@ import {
   decodePngRgba, encodePngRgba, thinOutline, stretchToBBox, smoothEdges, generateVariantAt, layerPadFor, LAYER_PAD, SCALE,
   MAX_SCALE, scaleForRoomSize, variantName,
 } from './lib/upscale.mjs';
+import { RECIPE_ID, recipeUpscale } from './lib/outlineTransplant.mjs';
+import { SKELETON, SOURCE_TOUCHUPS, composeFrame, mirrorPng, wholeFishFrames } from './lib/wholeFish.mjs';
 
 const studioDir = dirname(fileURLToPath(import.meta.url));
 const root = join(studioDir, '..', '..');
@@ -579,11 +585,22 @@ const MENU_ASSETS = [
 const WEBP_Q = String(process.env.WEBP_Q || 92);
 
 /**
- * The shared fish set. Rooms now render at DIFFERENT scales, and the fish are drawn
- * into the room's own ×S composite, so the set must exist at every scale in use —
- * one subdir per scale (_fish/x4, x5, …). Cheap: the whole set is ~2.8 MB at ×4.
+ * The shared fish set: WHOLE-FISH sprites (tools/studio/lib/wholeFish.mjs). Every
+ * body+head combination is composed at 1× and upscaled as one picture with the fish
+ * recipe (outlineTransplant.mjs recipeUpscale: AnimeSharp's fill inside Real-CUGAN's
+ * outline), right-facing only; the runtime mirrors on draw. Studio per-picture picks do
+ * not apply — the fish indexed there are the separate layers, which no longer ship.
+ *
+ * Rooms can render at DIFFERENT scales, and the fish are drawn into the room's own ×S
+ * composite, so the set exists at every scale in use (_fish/x4, x5, …).
+ *
+ * The recipe output is cached under tools/studio/cache/fish-<hash of the composed
+ * pixels>/<recipe>@<scale>.png, and each file's stamp records that hash, the recipe and
+ * the cached variant's size+mtime — so a rebuild only redoes what changed. A missing
+ * backend (AnimeSharp needs ANIMESHARP_PTH + TORCH_PY) fails the target: substituting
+ * another model would silently ship a different fish.
  */
-function buildFish(byRoom, report) {
+function buildFish(_byRoom, report) {
   const srcDir = join(srcRoot, '_fish');
   if (!existsSync(srcDir)) { console.error('  ! no source art for _fish'); return false; }
   // Scales come from EVERY indexed room, not just the ones being built: the fish set is
@@ -592,42 +609,77 @@ function buildFish(byRoom, report) {
   // the stale-set cleanup below deleted every x<N> directory and wrote nothing back.
   const rooms = Object.keys(index.rooms).filter((r) => !roomSkip.has(r));
   const scales = [...new Set(rooms.map(roomScale))].sort();
-  const files = listPngs(srcDir);
-  const covered = byRoom.get('_fish') || new Map();
-  let wrote = 0, skipped = 0;
-  for (const scale of scales) {
-    const dstDir = join(outRoot, '_fish', `x${scale}`);
-    const stampFile = join(dstDir, '.build-stamp.json');
-    const prev = existsSync(stampFile) ? JSON.parse(readFileSync(stampFile, 'utf8')) : {};
-    const next = {};
-    for (const rel of files) {
-      const srcAbs = join(srcDir, rel);
-      let hash = covered.get(rel), alpha;
-      if (hash && index.pictures[hash]) alpha = index.pictures[hash].alpha;
-      else { hash = hashFile(srcAbs); alpha = true; report.unindexed++; }
-      const out = webpName(rel);
-      const outAbs = join(dstDir, out);
-      const want = stampFor(hash, alpha, selections[hash] || defaultModelId, scale);
-      if (!FORCE && existsSync(outAbs) && prev[out] === want) { next[out] = prev[out]; skipped++; continue; }
-      next[out] = emit(srcAbs, outAbs, hash, alpha, report, scale);
-      wrote++;
-    }
-    if (!DRY) {
-      mkdirSync(dstDir, { recursive: true });
-      const mf = join(srcDir, 'manifest.json');
-      if (existsSync(mf)) {
-        // Same shape as the source manifest, with the shipped WebP names.
-        const m = JSON.parse(readFileSync(mf, 'utf8'));
-        for (const size of Object.keys(m)) for (const facing of Object.keys(m[size] || {})) {
-          m[size][facing] = (m[size][facing] || []).map(webpName);
+  const frames = wholeFishFrames();
+  const work = mkdtempSync(join(tmpdir(), 'wholefish-'));
+  let wrote = 0, skipped = 0, failed = 0;
+  try {
+    for (const scale of scales) {
+      const dstDir = join(outRoot, '_fish', `x${scale}`);
+      const stampFile = join(dstDir, '.build-stamp.json');
+      const prev = existsSync(stampFile) ? JSON.parse(readFileSync(stampFile, 'utf8')) : {};
+      const next = {};
+      const manifest = {};
+      for (const size of ['small', 'big']) {
+        manifest[size] = { left: [`${SKELETON}.webp`], right: [] };
+        for (const f of frames) {
+          const srcPng = join(work, `${size}-${f.name}.png`);
+          const hash = composeFrame(srcDir, size, 'right', f.body, f.head, 'png', srcPng, SOURCE_TOUCHUPS);
+          const cached = join(cacheDir, `fish-${hash}`, `${RECIPE_ID}@${scale}.png`);
+          const outs = [`${size}/right/${f.name}.webp`];
+          if (f.name === SKELETON) outs.push(`${size}/left/${f.name}.webp`);
+          manifest[size].right.push(`${f.name}.webp`);
+          const want = fishStamp(hash, cached, scale);
+          if (!FORCE && outs.every((o) => existsSync(join(dstDir, o)) && prev[o] === want)) {
+            for (const o of outs) next[o] = want;
+            skipped += outs.length;
+            continue;
+          }
+          if (DRY) { report.generated++; for (const o of outs) next[o] = want; wrote += outs.length; continue; }
+          try {
+            if (!existsSync(cached)) {
+              mkdirSync(dirname(cached), { recursive: true });
+              const tmp = `${cached}.build.png`;
+              recipeUpscale(srcPng, tmp, scale, getBins());
+              renameSync(tmp, cached);   // atomic publish into the Studio cache
+              report.generated++;
+            }
+            assertScaled(srcPng, cached, null, scale);
+            mkdirSync(join(dstDir, size, 'right'), { recursive: true });
+            toWebp(cached, join(dstDir, outs[0]));
+            if (outs[1]) {
+              const mirrored = join(work, `${size}-${f.name}-left.png`);
+              mirrorPng(cached, mirrored);
+              mkdirSync(join(dstDir, size, 'left'), { recursive: true });
+              toWebp(mirrored, join(dstDir, outs[1]));
+            }
+            const stamp = fishStamp(hash, cached, scale);
+            for (const o of outs) next[o] = stamp;
+            wrote += outs.length;
+          } catch (e) {
+            // Leave the stamp unset so the next build retries this frame.
+            console.error(`  ! _fish x${scale} ${size}/${f.name}: ${String(e.message || e).slice(0, 200)}`);
+            failed++;
+          }
         }
-        writeFileSync(join(dstDir, 'manifest.json'), JSON.stringify(m));
       }
-      writeFileSync(stampFile, JSON.stringify(next));
+      if (!DRY) {
+        mkdirSync(dstDir, { recursive: true });
+        writeFileSync(join(dstDir, 'manifest.json'), JSON.stringify(manifest));
+        writeFileSync(stampFile, JSON.stringify(next));
+        // The per-layer set this replaces (every left/ frame but the skeleton, every
+        // head_* overlay) would otherwise ship as dead weight the runtime never loads.
+        if (!failed) {
+          for (const rel of listFiles(dstDir)) {
+            if (rel.endsWith('.webp') && !(rel in next)) rmSync(join(dstDir, rel), { force: true });
+          }
+        }
+      }
     }
+  } finally {
+    rmSync(work, { recursive: true, force: true });
   }
-  // A pre-adaptive build left the set loose in _fish/ — clear it so only x<N>/ remain.
   if (!DRY) {
+    // A pre-adaptive build left the set loose in _fish/ — clear it so only x<N>/ remain.
     for (const f of listPngs(join(outRoot, '_fish'))) {
       if (!/^x\d+\//.test(f)) rmSync(join(outRoot, '_fish', f), { force: true });
     }
@@ -642,8 +694,27 @@ function buildFish(byRoom, report) {
       }
     }
   }
-  console.log(`  _fish: ${wrote} written, ${skipped} unchanged (scales ${scales.map((s) => 'x' + s).join(', ')})`);
-  return true;
+  console.log(`  _fish: ${wrote} written, ${skipped} unchanged${failed ? `, ${failed} FAILED` : ''} (${frames.length} whole-fish frames per size, recipe ${RECIPE_ID}, scales ${scales.map((s) => 'x' + s).join(', ')})`);
+  return failed === 0;
+}
+
+/** A whole-fish file's stamp: composed pixels, recipe, scale, cached variant, encoder. */
+function fishStamp(hash, cached, scale) {
+  let v = '-';
+  try { const st = statSync(cached); v = `${st.size}-${Math.round(st.mtimeMs)}`; } catch { /* not cached yet */ }
+  return `${hash}:${RECIPE_ID}:x${scale}:${v}:q${WEBP_Q}`;
+}
+
+/** Every file under `dir`, as dir-relative paths. */
+function listFiles(dir, pre = '') {
+  let out = [];
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir)) {
+    const fp = join(dir, f);
+    if (statSync(fp).isDirectory()) out = out.concat(listFiles(fp, `${pre}${f}/`));
+    else out.push(pre + f);
+  }
+  return out;
 }
 
 function buildMenu(byRoom, report) {
