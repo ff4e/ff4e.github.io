@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.453,
+  "creditsPerChar": 0.458,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1001,6 +1001,27 @@
       "usedBefore": 26895,
       "usedAfter": 27263,
       "charsSent": 835
+    },
+    {
+      "at": "2026-12-04T22:32:15.579Z",
+      "command": "generate 25 --max-credits 3000",
+      "usedBefore": 27263,
+      "usedAfter": 27605,
+      "charsSent": 774
+    },
+    {
+      "at": "2026-12-04T22:32:42.446Z",
+      "command": "generate 25 --line pyr-v-druha --attempts 2 --max-credits 400",
+      "usedBefore": 27263,
+      "usedAfter": 27713,
+      "charsSent": 244
+    },
+    {
+      "at": "2026-12-04T22:33:15.757Z",
+      "command": "generate 25 --line pyr-v-druha --attempts 2 --max-credits 500",
+      "usedBefore": 27713,
+      "usedAfter": 27768,
+      "charsSent": 125
     }
   ]
 }
