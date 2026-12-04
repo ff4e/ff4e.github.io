@@ -59,21 +59,21 @@
       "note": "Czech: low (z -1.4), fast (z +1.7): dry"
     },
     "ves-hs-hrajeme": {
-      "speaker": "jukebox-head",
+      "speaker": "city-ruler",
       "cz": "Hrajeme vám pro potěšení!",
       "text": "Now listen to the bit of music!",
       "tagged": "[cheerfully] Now listen to the bit of music!",
       "czSec": 2.81,
-      "note": "Czech: ~120 Hz, a showman's announcement"
+      "note": "Czech: ~120 Hz, a showman's announcement | 2026-12-04: user: \"jukebox-head should have the same voice as city-ruler\" — spoken by city-ruler."
     },
     "ves-hs-papa": {
-      "speaker": "jukebox-head",
+      "speaker": "city-ruler",
       "cz": "Pa pada pa pápa pa pada pa pá...",
       "text": "Pa pada pa paaapa pa pada pa paaa...",
       "tagged": "[singing] Pa pada pa paaapa pa pada pa paaa...",
       "czSec": 13.17,
       "unchecked": "a scat song, nonsense syllables",
-      "note": "Czech: 13 s sung (~123 Hz) with three short breaths: the farewell song"
+      "note": "Czech: 13 s sung (~123 Hz) with three short breaths: the farewell song | 2026-12-04: user: \"jukebox-head should have the same voice as city-ruler\" — spoken by city-ruler."
     }
   },
   "scenes": [
