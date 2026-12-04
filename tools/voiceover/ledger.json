@@ -1113,6 +1113,20 @@
       "usedBefore": 34175,
       "usedAfter": 35287,
       "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:28:32.673Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 35791,
+      "usedAfter": 35976,
+      "charsSent": 420
+    },
+    {
+      "at": "2026-12-04T23:28:55.718Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 35976,
+      "usedAfter": 36058,
+      "charsSent": 186
     }
   ]
 }

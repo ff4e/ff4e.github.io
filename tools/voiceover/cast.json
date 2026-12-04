@@ -611,7 +611,11 @@
       "generatedVoiceId": "Y6q39dKIuW2Xbj9PvGhD",
       "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
       "history": [],
-      "note": "2026-12-04: rooms 20 (ZDVIZ1) and 28 (ZDVIZ2) — the old man (dedek) of the city's elevator houses: in room 20 he hoots like a would-be ghost for attention (zd1-x-huhu*), in room 28 he shoos the crowding fish away and threatens to scream (zd2-x-*). The same role in both rooms' scripts (dedek, subtitle colour l) and an overlapping Czech pitch, so one voice. Czech: room 20 ~214-315 Hz, slow wailing; room 28 ~200-350 Hz, shrill, cracking, half unvoiced. Previews of seed 2001: 272 / 166 / 298 Hz; picked #0, the closest to the Czech (~250-290) and lively; #2 dropped a word, #1 far too low and slow. One design run (~330 credits)."
+      "note": "2026-12-04: rooms 20 (ZDVIZ1) and 28 (ZDVIZ2) — the old man (dedek) of the city's elevator houses: in room 20 he hoots like a would-be ghost for attention (zd1-x-huhu*), in room 28 he shoos the crowding fish away and threatens to scream (zd2-x-*). The same role in both rooms' scripts (dedek, subtitle colour l) and an overlapping Czech pitch, so one voice. Czech: room 20 ~214-315 Hz, slow wailing; room 28 ~200-350 Hz, shrill, cracking, half unvoiced. Previews of seed 2001: 272 / 166 / 298 Hz; picked #0, the closest to the Czech (~250-290) and lively; #2 dropped a word, #1 far too low and slow. One design run (~330 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T23:24:24.663Z"
+      }
     },
     "city-ruler": {
       "version": 5,
