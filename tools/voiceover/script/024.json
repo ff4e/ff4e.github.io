@@ -87,113 +87,113 @@
       "speaker": "city-ruler",
       "cz": "Nejjednodušší by bylo",
       "text": "It would be easiest if you",
-      "tagged": "[proclaiming helpfully] It would be easiest if you",
+      "tagged": "[proclaiming helpfully, slowly, savoring every word] It would be easiest if you",
       "czSec": 2.66,
-      "note": "Czech: low for him (z -2.1), loud: a helpful start | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: low for him (z -2.1), loud: a helpful start | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod1": {
       "speaker": "city-ruler",
       "cz": "Určitě by pomohlo",
       "text": "You would be better off if you",
-      "tagged": "[proclaiming helpfully] You would be better off if you",
+      "tagged": "[proclaiming helpfully, slowly, savoring every word] You would be better off if you",
       "czSec": 2.75,
-      "note": "Czech: slow (z -1.3), quiet: helpful | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: slow (z -1.3), quiet: helpful | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod2": {
       "speaker": "city-ruler",
       "cz": "Možná by nebylo špatné",
       "text": "It would help you if you",
-      "tagged": "[proclaiming kindly] It would help you if you",
+      "tagged": "[proclaiming kindly, slowly, savoring every word] It would help you if you",
       "czSec": 3.13,
-      "note": "Czech: low (z -1.7), slow, loud: kind | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: low (z -1.7), slow, loud: kind | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod3": {
       "speaker": "city-ruler",
       "cz": "Mám takový nápad. Co zkusit",
       "text": "I have an idea. What if you",
-      "tagged": "[proclaiming brightly] I have an idea. What if you",
+      "tagged": "[proclaiming brightly, slowly, savoring every word] I have an idea. What if you",
       "czSec": 4.3,
-      "note": "Czech: high (z +1.2), slowest (z -2.1), 0.35 s pause: bright | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: high (z +1.2), slowest (z -2.1), 0.35 s pause: bright | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod4": {
       "speaker": "city-ruler",
       "cz": "Promiňte, že vám do toho mluvím, ale co takhle",
       "text": "Sorry to interrupt, but what if you",
-      "tagged": "[proclaiming politely] Sorry to interrupt, but what if you",
+      "tagged": "[proclaiming politely, slowly, savoring every word] Sorry to interrupt, but what if you",
       "czSec": 5.6,
-      "note": "Czech: slow, two short pauses: polite | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: slow, two short pauses: polite | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec0": {
       "speaker": "city-ruler",
       "cz": "vybourat nějakou tu zeď.",
       "text": "demolish some wall.",
-      "tagged": "[proclaiming] demolish some wall.",
+      "tagged": "[proclaiming, slowly, savoring every word] demolish some wall.",
       "czSec": 3.48,
-      "note": "Czech: narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec1": {
       "speaker": "city-ruler",
       "cz": "vylomit pár kamenů ze zdi a ucpat ty díry.",
       "text": "break off few stones from the wall and plug the holes with them.",
-      "tagged": "[proclaiming] break off few stones from the wall and plug the holes with them.",
+      "tagged": "[proclaiming, slowly, savoring every word] break off few stones from the wall and plug the holes with them.",
       "czSec": 5.63,
-      "note": "Czech: a huge range (23 st): untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: a huge range (23 st): untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec2": {
       "speaker": "city-ruler",
       "cz": "něčím ucpat ty díry, aby vám tam nezapadla ta zahnutá ocel.",
       "text": "plug those holes with something so that that hooked steel wouldn't get stuck there.",
-      "tagged": "[proclaiming] plug those holes with something so that that hooked steel wouldn't get stuck there.",
+      "tagged": "[proclaiming, slowly, savoring every word] plug those holes with something so that that hooked steel wouldn't get stuck there.",
       "czSec": 6.92,
-      "note": "Czech: loud, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: loud, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec3": {
       "speaker": "city-ruler",
       "cz": "rozbít ten sloupek u východu.",
       "text": "smash that pillar by the exit.",
-      "tagged": "[proclaiming] smash that pillar by the exit.",
+      "tagged": "[proclaiming, slowly, savoring every word] smash that pillar by the exit.",
       "czSec": 3.75,
-      "note": "Czech: high, narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: high, narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec4": {
       "speaker": "city-ruler",
       "cz": "uříznout kus té zahnuté oceli.",
       "text": "saw off some of that hooked steel.",
-      "tagged": "[proclaiming] saw off some of that hooked steel.",
+      "tagged": "[proclaiming, slowly, savoring every word] saw off some of that hooked steel.",
       "czSec": 4.12,
-      "note": "Czech: loud, narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: loud, narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec5": {
       "speaker": "city-ruler",
       "cz": "nějak ty předměty přeskládat, abyste mohly odjet z místnosti.",
       "text": "rearrange the objects so that you can swim out.",
-      "tagged": "[proclaiming] rearrange the objects so that you can swim out.",
+      "tagged": "[proclaiming, slowly, savoring every word] rearrange the objects so that you can swim out.",
       "czSec": 6.06,
-      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec6": {
       "speaker": "city-ruler",
       "cz": "celé to nějak vyřešit a pustit se do dalších místností.",
       "text": "solve it somehow and get to the next level.",
-      "tagged": "[proclaiming] solve it somehow and get to the next level.",
+      "tagged": "[proclaiming, slowly, savoring every word] solve it somehow and get to the next level.",
       "czSec": 6.21,
-      "note": "Czech: quiet, a wider range: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: quiet, a wider range: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec7": {
       "speaker": "city-ruler",
       "cz": "opravdu pořádně se nad tím zamyslet.",
       "text": "start to think about it really hard.",
-      "tagged": "[proclaiming] start to think about it really hard.",
+      "tagged": "[proclaiming, slowly, savoring every word] start to think about it really hard.",
       "czSec": 4.19,
-      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec8": {
       "speaker": "city-ruler",
       "cz": "nějak zkusit odjet tou dírou nalevo.",
       "text": "swim out through that hole on the left.",
-      "tagged": "[proclaiming] swim out through that hole on the left.",
+      "tagged": "[proclaiming, slowly, savoring every word] swim out through that hole on the left.",
       "czSec": 4.46,
-      "note": "Czech: average: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery."
+      "note": "Czech: average: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     }
   },
   "scenes": [

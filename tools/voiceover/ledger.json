@@ -1127,6 +1127,27 @@
       "usedBefore": 35976,
       "usedAfter": 36058,
       "charsSent": 186
+    },
+    {
+      "at": "2026-12-04T23:31:50.041Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36171,
+      "charsSent": 256
+    },
+    {
+      "at": "2026-12-04T23:32:05.208Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36156,
+      "charsSent": 222
+    },
+    {
+      "at": "2026-12-04T23:32:19.017Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36153,
+      "charsSent": 215
     }
   ]
 }
