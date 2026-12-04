@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.46,
+  "creditsPerChar": 0.464,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1098,6 +1098,20 @@
       "command": "city-ruler lower",
       "usedBefore": 31699,
       "usedAfter": 32559,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:19:59.911Z",
+      "command": "city-ruler deeper, crisper",
+      "usedBefore": 33063,
+      "usedAfter": 34175,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:21:48.614Z",
+      "command": "city-ruler deeper (2)",
+      "usedBefore": 34175,
+      "usedAfter": 35287,
       "charsSent": 2000
     }
   ]
