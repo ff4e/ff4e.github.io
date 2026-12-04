@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.421,
+  "creditsPerChar": 0.422,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -756,6 +756,13 @@
       "usedBefore": 16141,
       "usedAfter": 16168,
       "charsSent": 61
+    },
+    {
+      "at": "2026-12-04T21:06:42.677Z",
+      "command": "generate 13 15 17 --max-credits 3000",
+      "usedBefore": 16213,
+      "usedAfter": 17858,
+      "charsSent": 3737
     }
   ]
 }

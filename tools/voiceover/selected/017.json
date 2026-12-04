@@ -1,211 +1,212 @@
 {
   "dr-1-achjo": {
-    "take": "c4ecbbfd8e",
-    "recipe": "ee7a073f61c0",
+    "take": "84bdc67c40",
+    "recipe": "56b25f4f27cb",
     "auto": true
   },
   "dr-1-aztambudem": {
-    "take": "f83e3a590e",
-    "recipe": "345d74eb2db2",
+    "take": "0cc757bad2",
+    "recipe": "9f4f9833faa8",
     "auto": true
   },
   "dr-1-bojovnik": {
-    "take": "8926df7724",
-    "recipe": "8c3d58eebdaf",
+    "take": "ccb1e8b759",
+    "recipe": "3f3e5ded28be",
     "auto": true
   },
   "dr-1-chechtajici": {
-    "take": "614682f84a",
-    "recipe": "9f95fbf72397",
+    "take": "3f095f57e6",
+    "recipe": "8aa7119dc100",
     "auto": true
   },
   "dr-1-pockej": {
-    "take": "d8d4853805",
-    "recipe": "f011b9db2f54",
+    "take": "3599a8435b",
+    "recipe": "90b6ad195ef3",
     "auto": true
   },
   "dr-1-procja": {
-    "take": "dd1bf613b3",
-    "recipe": "64010eaedc0f",
+    "take": "13939f8997",
+    "recipe": "60ff9328feef",
     "auto": true
   },
   "dr-1-trpelivost": {
-    "take": "d8d4853805",
-    "recipe": "498d85325ee2",
+    "take": "3599a8435b",
+    "recipe": "7566463a56ca",
     "auto": true
   },
   "dr-2-netrva": {
-    "take": "d8d4853805",
-    "recipe": "976351737875",
+    "take": "3599a8435b",
+    "recipe": "5da048bb4e04",
     "auto": true
   },
   "dr-2-odskocit": {
-    "take": "d8d4853805",
-    "recipe": "424aebbea284",
+    "take": "3599a8435b",
+    "recipe": "ab02ca4105d0",
     "auto": true
   },
   "dr-2-urcite": {
-    "take": "8926df7724",
-    "recipe": "4a475ad18ce8",
+    "take": "ccb1e8b759",
+    "recipe": "e27c288bd7bf",
     "auto": true
   },
   "dr-2-uzbudeme1": {
-    "take": "f83e3a590e",
-    "recipe": "a6b37274a656",
+    "take": "0cc757bad2",
+    "recipe": "802b5eedafb0",
     "auto": true
   },
   "dr-2-uzbudeme2": {
-    "take": "f83e3a590e",
-    "recipe": "d94e48330658",
+    "take": "0cc757bad2",
+    "recipe": "918d5a36a54a",
     "auto": true
   },
   "dr-3-chlap": {
-    "take": "0a0f65dc80",
-    "recipe": "d43373f75ab9",
+    "take": "8fdeec1520",
+    "recipe": "482173721de9",
     "auto": true
   },
   "dr-3-cojeto": {
-    "take": "30d7749285",
-    "recipe": "d2b0c37b1150",
+    "take": "25ce1cd695",
+    "recipe": "66ec9a42eeb0",
     "auto": true
   },
   "dr-3-mladez": {
-    "take": "0a0f65dc80",
-    "recipe": "cb9f9cf72460",
+    "take": "8fdeec1520",
+    "recipe": "e24067d7a31a",
     "auto": true
   },
   "dr-3-mladi": {
-    "take": "0a0f65dc80",
-    "recipe": "6a78b490bd5a",
+    "take": "8fdeec1520",
+    "recipe": "5d07887939fe",
     "auto": true
   },
   "dr-3-nemel": {
-    "take": "30d7749285",
-    "recipe": "b1be50a9452f",
+    "take": "25ce1cd695",
+    "recipe": "759380f9fafb",
     "auto": true
   },
   "dr-3-nesmysl": {
-    "take": "30d7749285",
-    "recipe": "a3fa082b72d6",
+    "take": "25ce1cd695",
+    "recipe": "7643db66d51d",
     "auto": true
   },
   "dr-3-radeji": {
-    "take": "a5a44c29e8",
-    "recipe": "ea36056f9116",
+    "take": "9d5e5c03b7",
+    "recipe": "cde754e5e35e",
     "auto": true
   },
   "dr-3-samozrejme": {
-    "take": "02c3c8015b",
-    "recipe": "14dcbc530377",
+    "take": "889635507e",
+    "recipe": "30980ed0df1d",
     "auto": true
   },
   "dr-3-spravny": {
-    "take": "a5a44c29e8",
-    "recipe": "25464b5ad871",
+    "take": "9d5e5c03b7",
+    "recipe": "0fa311775009",
     "auto": true
   },
   "dr-3-stakovou": {
-    "take": "397e5e695e",
-    "recipe": "e7ebefefe919",
+    "take": "732fa8773b",
+    "recipe": "52aa4459ec72",
     "auto": true
   },
   "dr-4-budu": {
-    "take": "02c3c8015b",
-    "recipe": "86f442736709",
+    "take": "889635507e",
+    "recipe": "3c3dfc8c9450",
     "auto": true
   },
   "dr-4-copy": {
-    "take": "a5a44c29e8",
-    "recipe": "1bcda5e2158d",
+    "take": "9d5e5c03b7",
+    "recipe": "8a145f0fa2d2",
     "auto": true
   },
   "dr-4-erik": {
-    "take": "30d7749285",
-    "recipe": "e96c08769450",
+    "take": "25ce1cd695",
+    "recipe": "2a8536a99249",
     "auto": true
   },
   "dr-4-hmmm": {
-    "take": "02c3c8015b",
-    "recipe": "25df02910a0c",
+    "take": "889635507e",
+    "recipe": "4b94368e4c66",
     "auto": true
   },
   "dr-4-magazin": {
-    "take": "30d7749285",
-    "recipe": "b94763582002",
+    "take": "25ce1cd695",
+    "recipe": "142e7d4fdcc5",
     "auto": true
   },
   "dr-4-moderni": {
-    "take": "a5a44c29e8",
-    "recipe": "d65defc111d6",
+    "take": "9d5e5c03b7",
+    "recipe": "c736bc627dc5",
     "auto": true
   },
   "dr-4-myslis": {
-    "take": "02c3c8015b",
-    "recipe": "de771786b990",
+    "take": "889635507e",
+    "recipe": "b115f7ecc291",
     "auto": true
   },
   "dr-4-ne": {
-    "take": "02c3c8015b",
-    "recipe": "9fb45d1aa777",
+    "take": "889635507e",
+    "recipe": "87d3840b1893",
     "auto": true
   },
   "dr-4-stejne": {
-    "take": "0a0f65dc80",
-    "recipe": "2f6575b43617",
+    "take": "8fdeec1520",
+    "recipe": "ce9c356c0d63",
     "auto": true
   },
   "dr-4-taky": {
-    "take": "30d7749285",
-    "recipe": "9aa1ec1809a6",
+    "take": "25ce1cd695",
+    "recipe": "be0833fbee43",
     "auto": true
   },
   "dr-5-srab1": {
-    "take": "c4ecbbfd8e",
-    "recipe": "2d07398d3be9",
+    "take": "84bdc67c40",
+    "recipe": "44305779966b",
     "auto": true
   },
   "dr-5-srab2": {
-    "take": "c4ecbbfd8e",
-    "recipe": "7fea425143f2",
+    "take": "84bdc67c40",
+    "recipe": "b227271ea360",
     "auto": true
   },
   "dr-5-srab3": {
-    "take": "c4ecbbfd8e",
-    "recipe": "98fc43c6a638",
+    "take": "84bdc67c40",
+    "recipe": "2ad7ff8a3fa2",
     "auto": true
   },
   "dr-5-srab4": {
-    "take": "798533c0e1",
-    "recipe": "23740a3e5ef3",
+    "take": "f775c35c53",
+    "recipe": "073b21ca16fb",
     "auto": true
   },
   "dr-5-srab5": {
-    "take": "798533c0e1",
-    "recipe": "f7e1e530d09a",
+    "take": "f775c35c53",
+    "recipe": "2112040f734a",
     "auto": true
   },
   "dr-6-checheche": {
-    "take": "614682f84a",
-    "recipe": "bdce8e8d116a",
+    "take": "3f095f57e6",
+    "recipe": "fe3219fb23ac",
     "auto": true
   },
   "dr-8-aaa": {
-    "take": "042494a269",
-    "recipe": "c61909257051"
+    "take": "3f095f57e6",
+    "recipe": "d736203eb5ef",
+    "auto": true
   },
   "dr-8-nenechas": {
-    "take": "614682f84a",
-    "recipe": "2593b22f6c57",
+    "take": "3f095f57e6",
+    "recipe": "5d9cdcca443c",
     "auto": true
   },
   "dr-8-ztichni1": {
-    "take": "dd1bf613b3",
-    "recipe": "6e551400ffd4",
+    "take": "13939f8997",
+    "recipe": "ffe0b0be0cc7",
     "auto": true
   },
   "dr-8-ztichni2": {
-    "take": "614682f84a",
-    "recipe": "5692cc479754",
+    "take": "3f095f57e6",
+    "recipe": "3b657c7a76b1",
     "auto": true
   },
   "dr-m-nedycha": {

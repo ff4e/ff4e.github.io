@@ -66,9 +66,16 @@ export const normWord = (w: string): string => {
 const words_ = (s: string): string[] => s.replace(/-/g, ' ').split(/\s+/).map(normWord).filter(Boolean);
 
 /** Does the transcript say the line — no more, no less? Word-for-word, ignoring spaces inside words ("spacebar"). */
+/**
+ * Non-words a rough, characterful delivery adds on its own (a grunt before "A warrior with braids").
+ * Dropped from what was heard when the line itself does not contain them; anything that is a real
+ * word ("oh", "no") still counts, so a repeated or leaked line still fails.
+ */
+const GRUNTS: ReadonlySet<string> = new Set(['hmm', 'hm', 'huh', 'heh', 'pfft', 'pff', 'ugh', 'uh', 'um', 'eh', 'mm', 'hmph', 'tsk', 'pah']);
+
 export function matchesText(expected: string, heard: string): { ok: boolean; reason?: string } {
   const e = words_(expected);
-  const h = words_(heard);
+  const h = words_(heard).filter((w) => !GRUNTS.has(w) || e.includes(w));
   if (e.join('') === h.join('')) return { ok: true };
   if (h.length > e.length) return { ok: false, reason: `extra words: ${h.filter((w) => !e.includes(w)).join(' ') || 'repeated text'}` };
   const missing = e.filter((w) => !h.includes(w));

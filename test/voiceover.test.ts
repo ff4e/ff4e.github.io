@@ -95,6 +95,9 @@ describe('voice-over speech check', () => {
     expect(matchesText('use the space bar to switch fish.', 'Use the spacebar to switch fish.').ok).toBe(true);
     expect(matchesText("Whatever. It was funnier in Czech. We'll go.", 'Whatever, it was funnier in check. Will go.').ok).toBe(true);
     expect(matchesText('Altar will deny any knowledge', 'Alter will deny any knowledge').ok).toBe(true);
+    expect(matchesText("A warrior with braids. It's unheard of!", "Pfft! A warrior with braids! It's unheard of!").ok).toBe(true);
+    expect(matchesText('Oh, no!', 'Ugh, oh no!').ok).toBe(true);
+    expect(matchesText('Okay.', 'Hmm. Okay. Okay.').ok).toBe(false);
     expect(matchesText('This is a steel. Think faaar ahead. Shhhh.', 'This is a steal! Think far ahead. Shh!').ok).toBe(true);
     expect(matchesText('These shipwrecs grow. Outreaching Daniken. Sharkerella. That Compleate Dictionary.',
       'These shipwrecks grow. Outreaching Danakin. SharkaRella. That complete dictionary.').ok).toBe(true);
