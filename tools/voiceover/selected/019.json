@@ -1,0 +1,147 @@
+{
+  "lod-m-bohove": {
+    "take": "8d813575a1",
+    "recipe": "46c146c38ecb",
+    "auto": true
+  },
+  "lod-m-co": {
+    "take": "99f4c13d89",
+    "recipe": "af1ba13006a7",
+    "auto": true
+  },
+  "lod-m-costim": {
+    "take": "99f4c13d89",
+    "recipe": "1d317d9212f7",
+    "auto": true
+  },
+  "lod-m-hrac": {
+    "take": "b932bf5723",
+    "recipe": "c1e65fbf1b7f",
+    "auto": true
+  },
+  "lod-m-jednoho": {
+    "take": "b932bf5723",
+    "recipe": "be876ac6433d",
+    "auto": true
+  },
+  "lod-m-micek": {
+    "take": "a22f14591b",
+    "recipe": "70ac5377d4e3",
+    "auto": true
+  },
+  "lod-m-modry": {
+    "take": "999450027d",
+    "recipe": "06e69ea62c67",
+    "auto": true
+  },
+  "lod-m-oba": {
+    "take": "99f4c13d89",
+    "recipe": "cef411381c1f",
+    "auto": true
+  },
+  "lod-m-ozizlana": {
+    "take": "6f2325b738",
+    "recipe": "9dcf75159974",
+    "auto": true
+  },
+  "lod-m-palka": {
+    "take": "1a5f5035a6",
+    "recipe": "d2df45c24d4c",
+    "auto": true
+  },
+  "lod-m-pravda0": {
+    "take": "f296a5a614",
+    "recipe": "66841caf2d0e",
+    "auto": true
+  },
+  "lod-m-pravda1": {
+    "take": "3f880276f3",
+    "recipe": "bbe2af37f014",
+    "auto": true
+  },
+  "lod-m-pravda2": {
+    "take": "87ff315c48",
+    "recipe": "63b270faeec3",
+    "auto": true
+  },
+  "lod-m-vyznam": {
+    "take": "a22f14591b",
+    "recipe": "5adf663945e3",
+    "auto": true
+  },
+  "lod-m-zluty": {
+    "take": "b932bf5723",
+    "recipe": "59f661cca03e",
+    "auto": true
+  },
+  "lod-v-cvok": {
+    "take": "99f4c13d89",
+    "recipe": "53e8210e8872",
+    "auto": true
+  },
+  "lod-v-golf": {
+    "take": "b932bf5723",
+    "recipe": "a5708766792d",
+    "auto": true
+  },
+  "lod-v-hrac": {
+    "take": "999450027d",
+    "recipe": "eb6c55f67873",
+    "auto": true
+  },
+  "lod-v-hravost": {
+    "take": "1a5f5035a6",
+    "recipe": "188805ab4ac6",
+    "auto": true
+  },
+  "lod-v-hul": {
+    "take": "6f2325b738",
+    "recipe": "0f619871362d",
+    "auto": true
+  },
+  "lod-v-internovat": {
+    "take": "99f4c13d89",
+    "recipe": "efeaf0818b68",
+    "auto": true
+  },
+  "lod-v-kdovi": {
+    "take": "a22f14591b",
+    "recipe": "038ae4ac2445",
+    "auto": true
+  },
+  "lod-v-koho": {
+    "take": "999450027d",
+    "recipe": "0baa6f793aad",
+    "auto": true
+  },
+  "lod-v-modry": {
+    "take": "b932bf5723",
+    "recipe": "bd816a2f0f0b",
+    "auto": true
+  },
+  "lod-v-rozliseni": {
+    "take": "a22f14591b",
+    "recipe": "61e3465a461e",
+    "auto": true
+  },
+  "lod-v-silenost0": {
+    "take": "f296a5a614",
+    "recipe": "12e2dd22d893",
+    "auto": true
+  },
+  "lod-v-silenost1": {
+    "take": "3f880276f3",
+    "recipe": "b606ca01b0ec",
+    "auto": true
+  },
+  "lod-v-silenost2": {
+    "take": "87ff315c48",
+    "recipe": "194305a38cd4",
+    "auto": true
+  },
+  "lod-v-zluty": {
+    "take": "999450027d",
+    "recipe": "f4c90849e336",
+    "auto": true
+  }
+}

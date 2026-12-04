@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.445,
+  "creditsPerChar": 0.452,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -882,6 +882,55 @@
       "usedBefore": 21331,
       "usedAfter": 21619,
       "charsSent": 273
+    },
+    {
+      "at": "2026-12-04T22:11:01.411Z",
+      "command": "voice design god-honest",
+      "usedBefore": 21701,
+      "usedAfter": 21990,
+      "charsSent": 289
+    },
+    {
+      "at": "2026-12-04T22:11:47.239Z",
+      "command": "voice design god-cheater",
+      "usedBefore": 21990,
+      "usedAfter": 22318,
+      "charsSent": 328
+    },
+    {
+      "at": "2026-12-04T22:12:37.525Z",
+      "command": "voice studio: samples god-honest",
+      "usedBefore": 22318,
+      "usedAfter": 22362,
+      "charsSent": 102
+    },
+    {
+      "at": "2026-12-04T22:12:55.926Z",
+      "command": "voice studio: samples god-cheater",
+      "usedBefore": 22318,
+      "usedAfter": 22385,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T22:14:24.452Z",
+      "command": "generate 19 --max-credits 3000",
+      "usedBefore": 22385,
+      "usedAfter": 23418,
+      "charsSent": 2354
+    },
+    {
+      "at": "2026-12-04T22:15:18.112Z",
+      "command": "generate 19 --line lod-v-micky --attempts 2 --max-credits 800",
+      "usedBefore": 23456,
+      "usedAfter": 23756,
+      "charsSent": 680
+    },
+    {
+      "at": "2026-12-04T22:16:10.223Z",
+      "command": "generate 19 --line lod-v-micky --attempts 2 --max-credits 800",
+      "usedBefore": 23456,
+      "usedAfter": 23900,
+      "charsSent": 656
     }
   ]
 }
