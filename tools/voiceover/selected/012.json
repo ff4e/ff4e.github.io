@@ -1,0 +1,127 @@
+{
+  "pot-m-dik": {
+    "take": "1980c4fb93",
+    "recipe": "8fe98a7b1a28",
+    "auto": true
+  },
+  "pot-m-dovn": {
+    "take": "cb73b8ffae",
+    "recipe": "fa1081067da1",
+    "auto": true
+  },
+  "pot-m-hnil": {
+    "take": "25b14dfd8e",
+    "recipe": "ce25a2a6b7bd",
+    "auto": true
+  },
+  "pot-m-klob": {
+    "take": "7380773e84",
+    "recipe": "1fe052bb6139",
+    "auto": true
+  },
+  "pot-m-moc": {
+    "take": "a627b1c61f",
+    "recipe": "58cd9bb785e4",
+    "auto": true
+  },
+  "pot-m-nezb": {
+    "take": "6e9f62e512",
+    "recipe": "145eca03974e",
+    "auto": true
+  },
+  "pot-m-pujc": {
+    "take": "cca838070e",
+    "recipe": "ddb6a616ea9f",
+    "auto": true
+  },
+  "pot-m-soud": {
+    "take": "1980c4fb93",
+    "recipe": "9af1f63f608a",
+    "auto": true
+  },
+  "pot-m-velik": {
+    "take": "c9b0c15cba",
+    "recipe": "391aaa7c2b50",
+    "auto": true
+  },
+  "pot-m-vidis": {
+    "take": "2662a2991d",
+    "recipe": "6096b59842df",
+    "auto": true
+  },
+  "pot-m-zatuch": {
+    "take": "5afa11d508",
+    "recipe": "f927764324fb",
+    "auto": true
+  },
+  "pot-m-zima": {
+    "take": "34450a7c8b",
+    "recipe": "5791f9ac53a1",
+    "auto": true
+  },
+  "pot-v-cepic": {
+    "take": "7380773e84",
+    "recipe": "5142e9d51d72",
+    "auto": true
+  },
+  "pot-v-hlave": {
+    "take": "34450a7c8b",
+    "recipe": "76b4b651f931",
+    "auto": true
+  },
+  "pot-v-jmeno": {
+    "take": "1980c4fb93",
+    "recipe": "23851b191d42",
+    "auto": true
+  },
+  "pot-v-kras": {
+    "take": "c9b0c15cba",
+    "recipe": "0d44586d392d",
+    "auto": true
+  },
+  "pot-v-leda": {
+    "take": "cca838070e",
+    "recipe": "59a8506722e1",
+    "auto": true
+  },
+  "pot-v-lod": {
+    "take": "1980c4fb93",
+    "recipe": "6cf6a0841e54",
+    "auto": true
+  },
+  "pot-v-nehnu": {
+    "take": "6e9f62e512",
+    "recipe": "ae5cdb92fe02",
+    "auto": true
+  },
+  "pot-v-nikdo": {
+    "take": "a419f07cd9",
+    "recipe": "da1204411a05",
+    "auto": true
+  },
+  "pot-v-plav": {
+    "take": "a627b1c61f",
+    "recipe": "5111c0a99c0e",
+    "auto": true
+  },
+  "pot-v-ponur": {
+    "take": "25b14dfd8e",
+    "recipe": "732959ca3941",
+    "auto": true
+  },
+  "pot-v-slus": {
+    "take": "1980c4fb93",
+    "recipe": "e018d89d1d20",
+    "auto": true
+  },
+  "pot-v-trub": {
+    "take": "cb73b8ffae",
+    "recipe": "6e8e39ff53a1",
+    "auto": true
+  },
+  "pot-v-vidim": {
+    "take": "2662a2991d",
+    "recipe": "268ee68555c0",
+    "auto": true
+  }
+}
