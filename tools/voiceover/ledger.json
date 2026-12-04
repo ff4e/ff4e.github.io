@@ -1050,6 +1050,34 @@
       "usedBefore": 28294,
       "usedAfter": 28450,
       "charsSent": 356
+    },
+    {
+      "at": "2026-12-04T22:39:34.183Z",
+      "command": "generate 27 --max-credits 3000",
+      "usedBefore": 28489,
+      "usedAfter": 29434,
+      "charsSent": 2151
+    },
+    {
+      "at": "2026-12-04T22:40:12.957Z",
+      "command": "generate 27 --line sec-m-krab,sec-v-normalni1 --attempts 2 --max-credits 800",
+      "usedBefore": 29434,
+      "usedAfter": 29668,
+      "charsSent": 528
+    },
+    {
+      "at": "2026-12-04T22:41:21.544Z",
+      "command": "generate 27 --line sec-v-normalni1 --attempts 2 --max-credits 500",
+      "usedBefore": 29668,
+      "usedAfter": 29758,
+      "charsSent": 206
+    },
+    {
+      "at": "2026-12-04T22:41:36.602Z",
+      "command": "generate 27 --max-credits 50",
+      "usedBefore": 29668,
+      "usedAfter": 29803,
+      "charsSent": 103
     }
   ]
 }
