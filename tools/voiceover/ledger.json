@@ -504,6 +504,13 @@
       "usedBefore": 12317,
       "usedAfter": 12465,
       "charsSent": 338
+    },
+    {
+      "at": "2026-12-04T16:13:55.646Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 12465,
+      "usedAfter": 12538,
+      "charsSent": 166
     }
   ]
 }

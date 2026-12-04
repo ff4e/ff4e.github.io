@@ -87,7 +87,7 @@ async function act(path, body, generating) {
 
 function render() {
   const room = st.rooms.find((r) => r.room === st.room);
-  $('#side').innerHTML = `<div style="padding:8px"><select id="room">${st.rooms.map((r) =>
+  $('#side').innerHTML = `<div style="padding:8px"><b>Lines</b> · <a href="/voices">Voices</a><br><select id="room">${st.rooms.map((r) =>
     `<option value="${r.room}" ${r.room === st.room ? 'selected' : ''}>${String(r.room).padStart(3, '0')} ${esc(r.name)} — ${r.approved}/${r.total}</option>`).join('')}</select>
     <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label></div>` +
     visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}"><span class="dot ${status(l)}"></span>${esc(l.text)}</div>`).join('');
@@ -110,6 +110,7 @@ function render() {
     <div class="tags">${esc(l.tagged)}</div>
     <div class="note">${esc(l.note)}</div>
     ${l.approved ? '<div class="flag ok">Approved.</div>' : ''}
+    ${l.voiceApproved ? '' : `<div class="flag corr">The voice of <b>${esc(l.speaker)}</b> is not approved yet. Review it on the <a href="/voices#${esc(l.speaker)}">Voices</a> page first; new takes of this line wait for that.</div>`}
     ${l.retake ? `<div class="flag retake">Waiting for your choice: ${esc(l.retake)}</div>` : ''}
     ${l.correction ? `<div class="flag corr">Note for the next tag edit: ${esc(l.correction)}</div>` : ''}
     <div>

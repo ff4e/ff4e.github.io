@@ -44,6 +44,32 @@ take you already chose.
 | `pack [room…]` | English room packages for the game's temporary `?voice=en` switch (below) |
 | `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/`. **Keep this archive.** |
 
+## New characters: approve the voice first
+
+A character's lines are generated only after a person has approved its voice. `generate` and the studio hold back
+every scene that contains an unapproved voice, and `status` lists what is waiting.
+
+1. Design it: `vo voice design <speaker> …`, then `vo voice pick <speaker> <run> <n>` (see "Changing a character's voice").
+2. In the studio, open **Voices** (http://localhost:8125/voices). For each character you'll see:
+   - a few of its lines by the Czech actor;
+   - samples of the new voice speaking the character's own lines. These are its existing takes, or **Make samples**
+     generates up to 3 (~10–40 credits);
+   - the design previews.
+3. Then choose one:
+
+| key | action |
+|---|---|
+| **A** | approve the voice; its lines can now be generated |
+| **N** | a note on what should change ("older", "less cartoonish"); free, and the next design uses it |
+| **D** | design three new previews from an edited description and text; **use this one** makes a preview the voice |
+
+Approval belongs to a version. A newly picked design (version + 1) must be heard and approved again, and its lines
+turn stale.
+
+A character can also keep its 1998 Czech recording: `vo voice original <speaker> --reason "…"`. Its lines are never
+generated, the scenes it appears in are sent without them, and `pack` keeps the Czech sound. The parrot and the elk
+(room 11) are like this, at the user's request.
+
 ## The studio: approve line by line
 
 `npm run vo -- studio`, then open http://localhost:8125. Pick a room. The list hides approved lines. For each line you

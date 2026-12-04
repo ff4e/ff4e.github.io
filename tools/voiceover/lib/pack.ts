@@ -20,7 +20,7 @@ import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
 import { fftEntries } from './czech.js';
-import { loadSelected } from './store.js';
+import { loadCast, loadScript, loadSelected } from './store.js';
 import { REPO_DIR, roomId } from './types.js';
 
 export const PACK_DIR = join(REPO_DIR, 'public', 'data', 'Sound', 'en');
@@ -40,18 +40,25 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   const czech = new Uint8Array(readFileSync(join(REPO_DIR, 'public', 'data', 'Sound', `${nnn}.ffs2`)));
   const index = parseFfs2(czech);
   const sel = loadSelected(room);
+  const cast = loadCast();
+  const script = loadScript(room);
+  // Characters that keep their 1998 recording (cast.json `original`) are packed in Czech.
+  const english = (name: string): boolean => {
+    const l = script.lines[name];
+    return !!l && !cast.voices[l.speaker]?.original;
+  };
   const tmp = mkdtempSync(join(tmpdir(), 'vo-pack-'));
   const segments: Array<{ zvuk: number; body: Uint8Array }> = [];
   const lengths: Record<string, number> = {};
-  let english = 0;
+  let englishCount = 0;
   try {
     for (const e of fftEntries(room)) {
       if (e.delka <= 0) continue;
       const built = builtLine(room, e.name);
-      if (sel[e.name] && existsSync(built)) {
+      if (english(e.name) && sel[e.name] && existsSync(built)) {
         segments.push({ zvuk: e.zvuk, body: aac(built, tmp) });
         lengths[e.name] = decode(built, FFS_SAMPLE_RATE).data.length;
-        english++;
+        englishCount++;
         continue;
       }
       const seg = index.segments.get(e.zvuk);
@@ -65,5 +72,5 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   const file = join(PACK_DIR, `${nnn}.ffs2`);
   writeFileSync(file, buildFfs2(FFS_SAMPLE_RATE, segments));
   writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify(lengths, null, 1) + '\n');
-  return { english, czech: segments.length - english, file };
+  return { english: englishCount, czech: segments.length - englishCount, file };
 }

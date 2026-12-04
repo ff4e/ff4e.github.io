@@ -18,7 +18,8 @@ import { decode, encode } from './audio.js';
 import { czechWav } from './czech.js';
 import { Budget, subscription } from './eleven.js';
 import { generateRoom, plain, roomLines } from './generate.js';
-import { isApproved } from './recipe.js';
+import { isApproved, isVoiceApproved } from './recipe.js';
+import { voiceRoutes } from './voiceStudio.js';
 import { applyPost } from './reverb.js';
 import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, takeAudio } from './store.js';
 import { roomCache, roomId } from './types.js';
@@ -44,14 +45,15 @@ function heard(room: number, line: string, take: string): string {
 function lines(room: number): unknown[] {
   const script = loadScript(room);
   const sel = loadSelected(room);
+  const cast = loadCast();
   const info = new Map(roomLines(room).map((i) => [i.line, i]));
-  const order = [...new Set(script.scenes.flatMap((s) => s.lines))];
+  const order = [...new Set(script.scenes.flatMap((s) => s.lines))].filter((l) => info.get(l)?.state !== 'original');
   return order.map((line) => {
     const l = script.lines[line]!;
     const i = info.get(line)!;
     const s = sel[line];
     return {
-      room, line, speaker: l.speaker, cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec,
+      room, line, speaker: l.speaker, voiceApproved: isVoiceApproved(cast.voices[l.speaker]), cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec,
       scene: script.scenes.find((x) => x.lines.includes(line))!.id,
       state: i.state, approved: isApproved(s, i.recipe), selected: s?.take ?? null,
       retake: s?.retake?.note ?? null, correction: s?.correction?.note ?? null,
@@ -62,7 +64,7 @@ function lines(room: number): unknown[] {
   });
 }
 
-let busy: string | null = null;
+const lock: { busy: string | null } = { busy: null };
 
 async function regenerate(room: number, line: string, perAction: number, accountCap: number): Promise<number> {
   const used = (await subscription()).character_count;
@@ -98,6 +100,7 @@ export function studio(port: number, perAction: number, accountCap: number): voi
     const known = (room: number, line: string): boolean => scriptedRooms().includes(room) && line in loadScript(room).lines;
     void (async () => {
       try {
+        if (await voiceRoutes(u, req, res, (c, b) => json(res, c, b), (f) => file(res, f), { perAction, accountCap, lock })) return;
         if (req.method === 'GET') {
           if (u.pathname === '/') {
             res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
@@ -106,12 +109,12 @@ export function studio(port: number, perAction: number, accountCap: number): voi
           if (u.pathname === '/api/rooms') {
             return json(res, 200, scriptedRooms().map((room) => {
               const sel = loadSelected(room);
-              const info = roomLines(room);
+              const info = roomLines(room).filter((i) => i.state !== 'original');
               return { room, name: loadScript(room).name, total: info.length,
                 approved: info.filter((i) => isApproved(sel[i.line], i.recipe)).length };
             }));
           }
-          if (u.pathname === '/api/lines') return json(res, 200, { busy, lines: lines(Number(q('room'))) });
+          if (u.pathname === '/api/lines') return json(res, 200, { busy: lock.busy, lines: lines(Number(q('room'))) });
           const room = Number(q('room'));
           const line = q('line');
           if (!known(room, line)) return json(res, 404, { error: 'unknown line' });
@@ -147,7 +150,9 @@ export function studio(port: number, perAction: number, accountCap: number): voi
             break;
           case '/api/another':
           case '/api/tags': {
-            if (busy) return json(res, 409, { error: `busy: ${busy}` });
+            if (lock.busy) return json(res, 409, { error: `busy: ${lock.busy}` });
+            const sp = loadScript(b.room).lines[b.line]!.speaker;
+            if (!isVoiceApproved(loadCast().voices[sp])) return json(res, 400, { error: `the voice of "${sp}" is not approved yet — approve or change it on the Voices page first` });
             if (u.pathname === '/api/tags') {
               const script = loadScript(b.room);
               const l = script.lines[b.line]!;
@@ -160,12 +165,12 @@ export function studio(port: number, perAction: number, accountCap: number): voi
             sel[b.line] = { ...(cur ?? { take: '', recipe: '' }), retake: { note: u.pathname === '/api/tags' ? 'tags edited in the studio' : 'another take (studio)', at: now } };
             delete sel[b.line]!.approved;
             saveSelected(b.room, sel);
-            busy = `generating ${b.line}`;
+            lock.busy = `generating ${b.line}`;
             try {
               const credits = await regenerate(b.room, b.line, perAction, accountCap);
               return json(res, 200, { ok: true, credits });
             } finally {
-              busy = null;
+              lock.busy = null;
             }
           }
           default:

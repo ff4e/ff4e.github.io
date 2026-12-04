@@ -28,6 +28,7 @@ export function buildRoom(room: number): { built: number; skipped: string[] } {
   const skipped: string[] = [];
   let built = 0;
   for (const [line, l] of Object.entries(script.lines)) {
+    if (cast.voices[l.speaker]?.original) continue; // keeps its Czech recording
     const s = sel[line];
     const src = s && takeAudio(room, line, s.take);
     if (!s || !src || !existsSync(src)) {

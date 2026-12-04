@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
-import { plannedScenes, speechCheck } from '../tools/voiceover/lib/generate.js';
+import { generationPlan, plannedScenes, speechCheck } from '../tools/voiceover/lib/generate.js';
 import { spokenWords } from '../tools/voiceover/lib/studio.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
@@ -126,5 +126,37 @@ describe('voice-over studio tag edits', () => {
     expect(spokenWords('[bored] I have NO idea...')).toBe(spokenWords(was));
     expect(spokenWords('[bored] I have NO clue.')).not.toBe(spokenWords(was));
     expect(spokenWords('I`m going')).toBe(spokenWords("I'm going!"));
+  });
+});
+
+describe('voice-over voice approval gate', () => {
+  const withNpc = (): { c: Cast; s: RoomScript } => {
+    const c = cast();
+    c.voices.big!.approved = { version: 1, at: 'x' };
+    c.voices.small!.approved = { version: 1, at: 'x' };
+    c.voices.elk = { ...voice('E'), original: 'keeps the Czech recording' };
+    c.voices.viking = voice('V');
+    const s = script();
+    s.lines.e = { speaker: 'elk', cz: '', text: 'Da.', tagged: 'Da.', czSec: 1 };
+    s.lines.v = { speaker: 'viking', cz: '', text: 'Row!', tagged: 'Row!', czSec: 1 };
+    s.scenes = [{ id: 'fish', lines: ['a', 'e', 'b'] }, { id: 'ship', lines: ['c', 'v'] }];
+    return { c, s };
+  };
+  it('sends scenes without the characters that keep their Czech recording', () => {
+    const { c, s } = withNpc();
+    const { plan, waiting } = generationPlan(c, s, new Set(['a', 'b', 'e']));
+    expect(plan.map((p) => p.scene.lines)).toEqual([['a', 'b']]);
+    expect(waiting.size).toBe(0);
+  });
+  it('holds back a scene until every voice in it is approved, for the current version only', () => {
+    const { c, s } = withNpc();
+    let r = generationPlan(c, s, new Set(['c', 'v']));
+    expect(r.plan).toEqual([]);
+    expect([...r.waiting.keys()]).toEqual(['viking']);
+    c.voices.viking!.approved = { version: 1, at: 'x' };
+    r = generationPlan(c, s, new Set(['c', 'v']));
+    expect(r.plan.map((p) => p.scene.id)).toEqual(['ship']);
+    c.voices.viking!.version = 2; // a new design must be heard again
+    expect(generationPlan(c, s, new Set(['c', 'v'])).plan).toEqual([]);
   });
 });

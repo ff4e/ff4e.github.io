@@ -1,54 +1,4 @@
 {
-  "deu-l-ja": {
-    "take": "a15684ec4b",
-    "recipe": "cd11e8f7f59e",
-    "auto": true
-  },
-  "deu-l-los": {
-    "take": "28ef74b86f",
-    "recipe": "a58c4d9b4440",
-    "auto": true
-  },
-  "deu-l-los0": {
-    "take": "5baa209df9",
-    "recipe": "24b1ac6a830d",
-    "auto": true
-  },
-  "deu-l-los1": {
-    "take": "4e925ef37c",
-    "recipe": "a6fc18ae49df",
-    "auto": true
-  },
-  "deu-l-necital": {
-    "take": "68eef1c226",
-    "recipe": "ecc545923413",
-    "auto": true
-  },
-  "deu-l-nesmotrel": {
-    "take": "a15684ec4b",
-    "recipe": "fa07a2a8bbbf",
-    "auto": true
-  },
-  "deu-l-neznaju": {
-    "take": "a15684ec4b",
-    "recipe": "3bf3dc96e683",
-    "auto": true
-  },
-  "deu-l-pozalsta": {
-    "take": "409f448a49",
-    "recipe": "3837b323cfb7",
-    "auto": true
-  },
-  "deu-l-tovarisci": {
-    "take": "68eef1c226",
-    "recipe": "d4d39e3f8d01",
-    "auto": true
-  },
-  "deu-l-zivjot": {
-    "take": "68eef1c226",
-    "recipe": "23b0f05c2be8",
-    "auto": true
-  },
   "deu-m-bojovat": {
     "take": "977f40f2c9",
     "recipe": "9ee74ef6ee52",
@@ -62,51 +12,6 @@
   "deu-m-zvlastni": {
     "take": "28ef74b86f",
     "recipe": "05fc92b03139",
-    "auto": true
-  },
-  "deu-p-jawohl": {
-    "take": "87992255a2",
-    "recipe": "ddfc9993091b",
-    "auto": true
-  },
-  "deu-p-los": {
-    "take": "4e925ef37c",
-    "recipe": "d32b878c1538",
-    "auto": true
-  },
-  "deu-p-ordnung": {
-    "take": "8046682a60",
-    "recipe": "649288efce08",
-    "auto": true
-  },
-  "deu-p-schnell": {
-    "take": "409f448a49",
-    "recipe": "060eed9eb682",
-    "auto": true
-  },
-  "deu-p-skoll": {
-    "take": "8046682a60",
-    "recipe": "1c435a5cc1b7",
-    "auto": true
-  },
-  "deu-p-stimmt": {
-    "take": "87992255a2",
-    "recipe": "92f7e6265921",
-    "auto": true
-  },
-  "deu-p-streng": {
-    "take": "8046682a60",
-    "recipe": "a7bb30a6e9d5",
-    "auto": true
-  },
-  "deu-p-trinken0": {
-    "take": "87992255a2",
-    "recipe": "018c82f99b3e",
-    "auto": true
-  },
-  "deu-p-trinken1": {
-    "take": "8046682a60",
-    "recipe": "5aaafdc4953a",
     "auto": true
   },
   "deu-v-losa": {

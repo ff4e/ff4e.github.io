@@ -39,7 +39,7 @@ export function sceneSeed(room: number, sceneId: string, attempt: number): numbe
   return (parseInt(sha({ room, sceneId }).slice(0, 7), 16) % 1_000_000) + attempt;
 }
 
-export type LineState = 'ok' | 'missing' | 'stale' | 'failing' | 'retake' | 'retake-ready';
+export type LineState = 'ok' | 'missing' | 'stale' | 'failing' | 'retake' | 'retake-ready' | 'original';
 
 /**
  * State of one line given its selection and the takes in the cache.
@@ -49,6 +49,7 @@ export type LineState = 'ok' | 'missing' | 'stale' | 'failing' | 'retake' | 'ret
  *  failing      the selected take failed the speech check
  *  retake       a person asked for a new take and none newer exists yet
  *  retake-ready new takes exist since the request; waiting for a person to choose
+ *  original     the character keeps its 1998 Czech recording (set by roomLines from cast.json)
  */
 export function lineState(sel: Selection | undefined, recipe: string, takes: readonly TakeMeta[]): LineState {
   if (sel?.retake) {
@@ -62,6 +63,10 @@ export function lineState(sel: Selection | undefined, recipe: string, takes: rea
   if (t.check && !t.check.ok) return 'failing';
   return 'ok';
 }
+
+/** A person approved this version of the character's voice. */
+export const isVoiceApproved = (v: { version: number; approved?: { version: number } } | undefined): boolean =>
+  !!v && v.approved?.version === v.version;
 
 /** Approved by a person, and still the take and recipe that were approved. */
 export const isApproved = (sel: Selection | undefined, recipe: string): boolean => !!sel?.approved && sel.recipe === recipe;

@@ -20,7 +20,11 @@
       "designSeed": null,
       "generatedVoiceId": "Nsahzr8Mt2b6MILw1Dhv",
       "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
-      "note": "Pilot 2026-11-21: ~100 Hz median (Czech ~118 Hz)."
+      "note": "Pilot 2026-11-21: ~100 Hz median (Czech ~118 Hz).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:14.920Z"
+      }
     },
     "small": {
       "version": 1,
@@ -31,7 +35,11 @@
       "designSeed": null,
       "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
       "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
-      "note": "Pilot 2026-11-21: ~292-298 Hz median (Czech ~270 Hz). A lower v2 (~220 Hz) was tried and rejected: \"I like the previous small fish voice\"."
+      "note": "Pilot 2026-11-21: ~292-298 Hz median (Czech ~270 Hz). A lower v2 (~220 Hz) was tried and rejected: \"I like the previous small fish voice\".",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.266Z"
+      }
     },
     "steel-cylinder": {
       "version": 1,
@@ -42,7 +50,11 @@
       "designSeed": null,
       "generatedVoiceId": "iT6hbX2SlrpmI7qzQOab",
       "voiceId": "iT6hbX2SlrpmI7qzQOab",
-      "note": "Pilot 2026-11-21: ~64 Hz median (Czech ~83 Hz)."
+      "note": "Pilot 2026-11-21: ~64 Hz median (Czech ~83 Hz).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.860Z"
+      }
     },
     "fdto-boss": {
       "version": 1,
@@ -53,7 +65,11 @@
       "designSeed": 4242,
       "generatedVoiceId": "4sEbYVtKU9xduULbvOht",
       "voiceId": "4sEbYVtKU9xduULbvOht",
-      "note": "2026-11-21: Czech KD narrator ~205 Hz median (176-269; the quiet last line 131), range ~11 st, ~5 syl/s; formants point to a man with a raised announcer pitch. Previews of seed 4242: 114 / 113 / 121 Hz (range 15 / 20 / 17.5 st); picked #2, the highest and closest. One design run only: it cost ~360 credits."
+      "note": "2026-11-21: Czech KD narrator ~205 Hz median (176-269; the quiet last line 131), range ~11 st, ~5 syl/s; formants point to a man with a raised announcer pitch. Previews of seed 4242: 114 / 113 / 121 Hz (range 15 / 20 / 17.5 st); picked #2, the highest and closest. One design run only: it cost ~360 credits.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.565Z"
+      }
     },
     "torpedo-bay": {
       "version": 1,
@@ -77,7 +93,8 @@
       "generatedVoiceId": "yZjNDjq0NLlLaFeN4xS6",
       "voiceId": "yZjNDjq0NLlLaFeN4xS6",
       "note": "2026-12-04: room 11 (DEUTSCHE) — the U-boat's parrot (papouch), a German orderly barking orders and serving tea; all lines German. Czech: raspy and mostly unvoiced (the pitch tracker finds voice only on a few lines: ~133-212 Hz), clipped. German accent because the lines are German. Previews of seed 1101: 302 / 253 / 302 Hz; picked #1, the lowest and the only one Whisper heard as a foreign language rather than English-like gibberish. One design run (153 credits).",
-      "history": []
+      "history": [],
+      "original": "user, 2026-12-04: the German-speaking parrot stays with the original voice"
     },
     "elk": {
       "version": 1,
@@ -89,7 +106,8 @@
       "generatedVoiceId": "c1mROkVZyiclPUvUQhoc",
       "voiceId": "c1mROkVZyiclPUvUQhoc",
       "note": "2026-12-04: room 11 (DEUTSCHE) — the Russian elk (loos) mumbling transliterated Russian: I know nothing, long live the Soviet Union, a speech to the comrades. Czech: ~150-170 Hz typical (103-195), very slow (1.3-2.3 syl/s), mumbled, solemn in the slogans. Strong Russian accent because the lines are Russian. Previews of seed 1102: 150 / 232 / 115 Hz; picked #0, the Czech pitch and slow (19 s for the text). One design run (175 credits).",
-      "history": []
+      "history": [],
+      "original": "user, 2026-12-04: the Russian elk stays with the original voice"
     },
     "band-keys": {
       "version": 1,

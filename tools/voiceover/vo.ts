@@ -10,7 +10,8 @@
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
  *   npm run vo -- pack [room…]                        English room packages for the game's ?voice=en switch (public/data/Sound/en, not committed)
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
- *   npm run vo -- voice list | ensure [speaker…] | drop <speaker>
+ *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker>
+ *   npm run vo -- voice original <speaker> --reason "…"   keep the character's Czech recording (no --reason: undo)
  *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
  *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
  *   npm run vo -- init <room>                         script skeleton from the room's FFT
@@ -23,9 +24,9 @@ import { roomByNumber } from '../../src/data/roomTable.js';
 import { buildRoom, exportSelected, ingamePreview } from './lib/build.js';
 import { addSpeakerZ, fftEntries, measureLine } from './lib/czech.js';
 import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
-import { generateRoom, plannedScenes, roomLines } from './lib/generate.js';
-import { isApproved } from './lib/recipe.js';
-import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
+import { generateRoom, generationPlan, roomLines } from './lib/generate.js';
+import { isApproved, isVoiceApproved } from './lib/recipe.js';
+import { loadCast, loadScript, loadSelected, saveCast, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
 import { studio } from './lib/studio.js';
 import { packRoom } from './lib/pack.js';
 import type { RoomScript } from './lib/types.js';
@@ -63,25 +64,35 @@ function roomOfLine(line: string): number {
 
 async function status(rs: number[]): Promise<void> {
   let total = 0;
+  const cast = loadCast();
+  const waitingAll = new Map<string, number>();
   for (const room of rs) {
     const script = loadScript(room);
-    const info = roomLines(room, undefined, script);
+    const info = roomLines(room, cast, script);
     const need = new Set(info.filter((i) => i.needs).map((i) => i.line));
     const retakeOnly = new Set(info.filter((i) => i.state === 'retake').map((i) => i.line));
-    const chars = plannedScenes(script, need, retakeOnly).reduce((a, p) => a + p.chars, 0);
+    const { plan, waiting } = generationPlan(cast, script, need, retakeOnly);
+    const chars = plan.reduce((a, p) => a + p.chars, 0);
     total += chars;
     const counts = new Map<string, number>();
     for (const i of info) counts.set(i.state, (counts.get(i.state) ?? 0) + 1);
     const sel = loadSelected(room);
-    const approved = info.filter((i) => isApproved(sel[i.line], i.recipe)).length;
-    console.log(`${String(room).padStart(3, '0')} ${script.name}: ${[...counts].map(([k, v]) => `${v} ${k}`).join(', ')}; ${approved}/${info.length} approved` +
+    const voiced = info.filter((i) => i.state !== 'original');
+    const approved = voiced.filter((i) => isApproved(sel[i.line], i.recipe)).length;
+    console.log(`${String(room).padStart(3, '0')} ${script.name}: ${[...counts].map(([k, v]) => `${v} ${k}`).join(', ')}; ${approved}/${voiced.length} approved` +
       (chars ? ` — generate ~${Math.ceil(chars * creditRate())} credits` : ''));
-    for (const i of info.filter((x) => x.state !== 'ok')) {
-      const why = loadSelected(room)[i.line]?.retake?.note;
-      console.log(`    ${i.line.padEnd(24)} ${i.state}${why ? ` — "${why}"` : ''}${i.needs ? '' : ' (a take is ready: choose it in vo studio)'}`);
+    for (const [sp, ls] of waiting) waitingAll.set(sp, (waitingAll.get(sp) ?? 0) + new Set(ls).size);
+    for (const i of info.filter((x) => x.state !== 'ok' && x.state !== 'original')) {
+      const why = sel[i.line]?.retake?.note;
+      const sp = script.lines[i.line]!.speaker;
+      const wait = waiting.has(sp) ? ` (waiting for "${sp}" voice approval)` : '';
+      console.log(`    ${i.line.padEnd(24)} ${i.state}${why ? ` — "${why}"` : ''}${i.needs ? wait : ' (a take is ready: choose it in vo studio)'}`);
     }
   }
-  if (rs.length > 1) console.log(`total to generate: ~${Math.ceil(total * creditRate())} credits`);
+  const unapproved = Object.entries(cast.voices).filter(([, v]) => !v.original && !isVoiceApproved(v)).map(([k]) => k);
+  if (unapproved.length) console.log(`voices not approved yet (vo studio → Voices): ${unapproved.join(', ')}`);
+  for (const [sp, n] of waitingAll) console.log(`  ${n} line(s) wait for "${sp}"`);
+  if (rs.length > 1) console.log(`total to generate now: ~${Math.ceil(total * creditRate())} credits`);
 }
 
 async function generate(rs: number[]): Promise<void> {
@@ -152,6 +163,22 @@ async function voice(sub: string | undefined, args: string[]): Promise<void> {
   } else if (sub === 'ensure') {
     const cast = loadCast();
     await ensureVoices(cast, args.length ? args : Object.keys(cast.voices));
+  } else if (sub === 'approve') {
+    const cast = loadCast();
+    const v = cast.voices[args[0]!];
+    if (!v) throw new Error(`no voice "${args[0]}"`);
+    v.approved = { version: v.version, at: new Date().toISOString() };
+    saveCast(cast);
+    console.log(`"${args[0]}" v${v.version} approved; its lines can be generated.`);
+  } else if (sub === 'original') {
+    const cast = loadCast();
+    const v = cast.voices[args[0]!];
+    if (!v) throw new Error(`no voice "${args[0]}"`);
+    const reason = flags.get('reason');
+    if (reason) v.original = reason;
+    else delete v.original;
+    saveCast(cast);
+    console.log(reason ? `"${args[0]}" keeps its Czech recording.` : `"${args[0]}" is voiced in English again.`);
   } else if (sub === 'drop') {
     await dropVoice(args[0]!);
   } else if (sub === 'design') {

@@ -46,6 +46,19 @@ export interface VoiceSpec {
   /** Per-character override of the post-processing. */
   post?: Partial<PostSpec>;
   note?: string;
+  /**
+   * A person listened to this voice (design previews and samples of its own lines) and accepted
+   * it. Only valid for the version it names: a new design must be heard again. Lines of a
+   * character are generated only once its voice is approved (`vo voice …`, the voice studio).
+   */
+  approved?: { version: number; at: string };
+  /** What a person wants changed about the voice, from the voice studio, for the next design. */
+  feedback?: { note: string; at: string };
+  /**
+   * The character keeps its 1998 Czech recordings (why, in words). Its lines are never generated,
+   * built or packed, and the scenes it appears in are sent without them.
+   */
+  original?: string;
   history?: Array<Omit<VoiceSpec, 'history'> & { retired: string }>;
 }
 

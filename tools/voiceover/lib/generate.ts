@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import { decode, encode, envelopeDb, quietRuns, seconds, slice, trimSilence } from './audio.js';
 import { boundaries } from './cut.js';
 import { dialogue, type Budget } from './eleven.js';
-import { lineRecipe, lineState, needsGeneration, sceneSeed, takeId, type LineState } from './recipe.js';
+import { isVoiceApproved, lineRecipe, lineState, needsGeneration, sceneSeed, takeId, type LineState } from './recipe.js';
 import { loadCast, loadScript, loadSelected, loadTakes, saveSelected, saveTake, takeAudio, writeJson } from './store.js';
 import { roomCache, type Cast, type RoomScript, type Scene, type ScriptLine, type TakeMeta } from './types.js';
 import { ensureVoices } from './voices.js';
@@ -27,6 +27,7 @@ export function roomLines(room: number, cast = loadCast(), script = loadScript(r
   return Object.keys(script.lines).map((line) => {
     const recipe = lineRecipe(cast, script, line);
     const takes = loadTakes(room, line);
+    if (cast.voices[script.lines[line]!.speaker]?.original) return { line, state: 'original' as const, recipe, takes, needs: false };
     const state = lineState(sel[line], recipe, takes);
     return { line, state, recipe, takes, needs: needsGeneration(state, recipe, takes) };
   });
@@ -58,6 +59,32 @@ export function plannedScenes(script: RoomScript, need: ReadonlySet<string>, ret
   }
   for (const l of left) add({ id: `solo-${l}`, lines: [l] });
   return out;
+}
+
+/**
+ * What can be sent now. Lines of characters that keep their Czech recording are taken out of
+ * every scene. A scene that still contains a character whose voice nobody has approved yet is
+ * held back whole — its lines wait until the voice is approved in the voice studio, so no
+ * credits go to lines in a voice that may still change.
+ */
+export function generationPlan(cast: Cast, script: RoomScript, need: ReadonlySet<string>, retakeOnly: ReadonlySet<string> = new Set()):
+  { plan: Array<{ scene: Scene; chars: number }>; waiting: Map<string, string[]> } {
+  const original = (l: string): boolean => !!cast.voices[script.lines[l]!.speaker]?.original;
+  const filtered: RoomScript = {
+    ...script,
+    scenes: script.scenes.map((sc) => ({ ...sc, lines: sc.lines.filter((l) => !original(l)) })).filter((sc) => sc.lines.length),
+  };
+  const plan: Array<{ scene: Scene; chars: number }> = [];
+  const waiting = new Map<string, string[]>();
+  for (const p of plannedScenes(filtered, new Set([...need].filter((l) => !original(l))), retakeOnly)) {
+    const unapproved = [...new Set(p.scene.lines.map((l) => script.lines[l]!.speaker))].filter((sp) => !isVoiceApproved(cast.voices[sp]));
+    if (!unapproved.length) {
+      plan.push(p);
+      continue;
+    }
+    for (const sp of unapproved) waiting.set(sp, [...(waiting.get(sp) ?? []), ...p.scene.lines.filter((l) => need.has(l))]);
+  }
+  return { plan, waiting };
 }
 
 const sceneFiles = (room: number, scene: string): string[] => {
@@ -135,7 +162,8 @@ export async function generateRoom(room: number, budget: Budget | null, opt: Gen
   autoSelect(room, info, opt);
   if (!need.size) return [];
   const retakeOnly = new Set(info.filter((i) => i.state === 'retake').map((i) => i.line));
-  const plan = plannedScenes(script, need, retakeOnly);
+  const { plan, waiting } = generationPlan(cast, script, need, retakeOnly);
+  for (const [sp, ls] of waiting) console.log(`  waiting for voice approval of "${sp}" (vo voice studio): ${[...new Set(ls)].join(', ')}`);
   for (const p of plan) console.log(`  scene ${p.scene.id}: ${p.scene.lines.length} lines, ${p.chars} chars -> needed for ${p.scene.lines.filter((l) => need.has(l)).join(', ')}`);
   if (opt.dryRun || !budget) return [...need];
   await ensureVoices(cast, [...new Set(plan.flatMap((p) => p.scene.lines.map((l) => script.lines[l]!.speaker)))]);
