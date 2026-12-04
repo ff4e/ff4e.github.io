@@ -614,14 +614,14 @@
       "note": "2026-12-04: rooms 20 (ZDVIZ1) and 28 (ZDVIZ2) — the old man (dedek) of the city's elevator houses: in room 20 he hoots like a would-be ghost for attention (zd1-x-huhu*), in room 28 he shoos the crowding fish away and threatens to scream (zd2-x-*). The same role in both rooms' scripts (dedek, subtitle colour l) and an overlapping Czech pitch, so one voice. Czech: room 20 ~214-315 Hz, slow wailing; room 28 ~200-350 Hz, shrill, cracking, half unvoiced. Previews of seed 2001: 272 / 166 / 298 Hz; picked #0, the closest to the Czech (~250-290) and lively; #2 dropped a word, #1 far too low and slow. One design run (~330 credits)."
     },
     "city-ruler": {
-      "version": 2,
+      "version": 3,
       "name": "FF4E city-ruler",
-      "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person with a natural, present-day conversational voice, slightly nasal, a little higher than an ordinary baritone. Smug, self-satisfied and absolutely sure everything is under control, with a petty bureaucrat's fussiness. Speaks like a real person in the room: no announcer or broadcaster tone, no old-fashioned radio or newsreel cadence, no loudspeaker or public-address sound, no vintage microphone. Characterful and natural, not a polished voice actor. Neutral American accent. Modern, clean, close recording.",
+      "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person with a natural, present-day conversational voice: a LOW, full baritone, clearly deeper than an ordinary male voice, not nasal, not high. Smug, self-satisfied and absolutely sure everything is under control, with a petty bureaucrat's fussiness. Speaks like a real person in the room: no announcer or broadcaster tone, no old-fashioned radio or newsreel cadence, no loudspeaker or public-address sound. Characterful and natural, not a polished voice actor. Neutral American accent. Modern, clean, close recording.",
       "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 3302,
-      "generatedVoiceId": "B6yjBUNKbdenjKA6cv4i",
-      "voiceId": "B6yjBUNKbdenjKA6cv4i",
+      "designSeed": 3401,
+      "generatedVoiceId": "1ONvBcngHlpHk8PtNODW",
+      "voiceId": "1ONvBcngHlpHk8PtNODW",
       "history": [
         {
           "version": 1,
@@ -634,9 +634,21 @@
           "voiceId": "9MKMqucwYGREiDmteiaZ",
           "note": "2026-12-04: rooms 21 (VITEJTE1) and 24 (DIRY) — the giant stone head of the sunken city's ruler (vladce), still reading out municipal announcements (vit-hs-*) and, in DIRY, two-part hints (dir-hs-*); the same character and face machine in both rooms. He also plays both parties of the sword advert (vit-hs-reklama1-5; the Czech uses the same actor, 127-172 Hz). Czech: ~131-143 Hz in VITEJTE1, ~146-170 in DIRY, narrow range (5-9 st), slowish (3-4 syl/s): an official PA announcer. Previews of seed 2101: 163 / 149 / 119 Hz (range 15 / 11 / 31 st); picked #1, the closest pitch and the narrowest, most announcer-like range. One design run (~440 credits).",
           "retired": "2026-12-04T23:00:17.827Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E city-ruler",
+          "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person with a natural, present-day conversational voice, slightly nasal, a little higher than an ordinary baritone. Smug, self-satisfied and absolutely sure everything is under control, with a petty bureaucrat's fussiness. Speaks like a real person in the room: no announcer or broadcaster tone, no old-fashioned radio or newsreel cadence, no loudspeaker or public-address sound, no vintage microphone. Characterful and natural, not a polished voice actor. Neutral American accent. Modern, clean, close recording.",
+          "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 3302,
+          "generatedVoiceId": "B6yjBUNKbdenjKA6cv4i",
+          "voiceId": "B6yjBUNKbdenjKA6cv4i",
+          "note": "2026-12-04 redesign after the user's review (\"city-ruler sounds too much like 60' radio voice\"; and the jukebox head now uses this voice too): no announcer/PA wording; a pompous ruler talking in person. In use: 2026-12-04225913-s3302 #0 162 Hz; alternative with samples: 2026-12-04225913-s3302 #1 168 Hz. ",
+          "retired": "2026-12-04T23:04:37.695Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"city-ruler sounds too much like 60' radio voice\"; and the jukebox head now uses this voice too): no announcer/PA wording; a pompous ruler talking in person. In use: 2026-12-04225913-s3302 #0 162 Hz; alternative with samples: 2026-12-04225913-s3302 #1 168 Hz. "
+      "note": "2026-12-04: v3, lower after the user's review (\"i think we need to put the voice lower\"; v2 was ~162 Hz): in use 2026-12-04230314-s3401 #0 125 Hz; alternative with samples 2026-12-04230332-s3402 #0 139 Hz. "
     }
   }
 }

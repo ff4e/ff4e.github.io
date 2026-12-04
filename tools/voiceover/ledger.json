@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.461,
+  "creditsPerChar": 0.46,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1091,6 +1091,13 @@
       "command": "redesign city-ruler (not a 60s radio voice)",
       "usedBefore": 30335,
       "usedAfter": 31195,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:04:34.248Z",
+      "command": "city-ruler lower",
+      "usedBefore": 31699,
+      "usedAfter": 32559,
       "charsSent": 2000
     }
   ]
