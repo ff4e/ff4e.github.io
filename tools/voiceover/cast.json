@@ -676,7 +676,11 @@
           "retired": "2026-12-04T23:21:52.299Z"
         }
       ],
-      "note": "2026-12-05: v5: depth first, crispness only in the diction (v4 at 134 Hz was higher than wanted). In use 2026-12-04232045-s3602 #0 96 Hz (range 15 st); other deep preview with samples: 2026-12-04232026-s3601 #2 109 Hz. "
+      "note": "2026-12-05: v5: depth first, crispness only in the diction (v4 at 134 Hz was higher than wanted). In use 2026-12-04232045-s3602 #0 96 Hz (range 15 st); other deep preview with samples: 2026-12-04232026-s3601 #2 109 Hz. ",
+      "approved": {
+        "version": 5,
+        "at": "2026-12-04T23:35:56.839Z"
+      }
     }
   }
 }
