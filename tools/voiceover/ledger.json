@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.274,
+  "creditsPerChar": 0.301,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -266,6 +266,62 @@
       "usedBefore": 1654,
       "usedAfter": 2122,
       "charsSent": 1064
+    },
+    {
+      "at": "2026-12-04T14:16:54.418Z",
+      "command": "voice design band-keys",
+      "usedBefore": 2122,
+      "usedAfter": 2269,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T14:17:45.994Z",
+      "command": "voice design band-keys2",
+      "usedBefore": 2269,
+      "usedAfter": 2392,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T14:18:44.669Z",
+      "command": "voice design band-whistler",
+      "usedBefore": 2392,
+      "usedAfter": 2392,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-04T14:19:51.994Z",
+      "command": "voice design band-keys2",
+      "usedBefore": 2503,
+      "usedAfter": 2626,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T14:20:43.703Z",
+      "command": "voice design band-bassist",
+      "usedBefore": 2626,
+      "usedAfter": 2774,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:21:30.483Z",
+      "command": "voice design band-singer",
+      "usedBefore": 2774,
+      "usedAfter": 2912,
+      "charsSent": 138
+    },
+    {
+      "at": "2026-12-04T14:22:39.838Z",
+      "command": "voice design band-keys",
+      "usedBefore": 2912,
+      "usedAfter": 3059,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T14:25:10.836Z",
+      "command": "generate 13 --max-credits 3000",
+      "usedBefore": 3059,
+      "usedAfter": 3703,
+      "charsSent": 1461
     }
   ]
 }

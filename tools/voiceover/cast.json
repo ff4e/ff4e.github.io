@@ -90,6 +90,66 @@
       "voiceId": "c1mROkVZyiclPUvUQhoc",
       "note": "2026-12-04: room 11 (DEUTSCHE) — the Russian elk (loos) mumbling transliterated Russian: I know nothing, long live the Soviet Union, a speech to the comrades. Czech: ~150-170 Hz typical (103-195), very slow (1.3-2.3 syl/s), mumbled, solemn in the slogans. Strong Russian accent because the lines are Russian. Previews of seed 1102: 150 / 232 / 115 Hz; picked #0, the Czech pitch and slow (19 s for the text). One design run (175 credits).",
       "history": []
+    },
+    "band-keys": {
+      "version": 1,
+      "name": "FF4E band-keys",
+      "description": "A thin, wiry man in his thirties with a high, reedy, slightly nasal tenor voice; definitely not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: slow, flat and plaintive, mildly put out, complaining without much energy. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "The music stopped. Again. They stopped playing up there, I tell you. How are we supposed to play without the music? It's always the same with them.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1311,
+      "generatedVoiceId": "laz24WVaZX8tioQimCLe",
+      "voiceId": "laz24WVaZX8tioQimCLe",
+      "note": "2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
+      "history": []
+    },
+    "band-keys2": {
+      "version": 1,
+      "name": "FF4E band-keys2",
+      "description": "A man in his thirties with a fairly high, light, slightly husky tenor voice; not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: weary and long-suffering, groaning at yet another interruption. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "Oh, no. Not again. Again? Every single time. We were just getting into it, and now this. Oh, no, no, no. Not again, please.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1312,
+      "generatedVoiceId": "rrQYZvwZmU25aNnrER2s",
+      "voiceId": "rrQYZvwZmU25aNnrER2s",
+      "note": "2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
+      "history": []
+    },
+    "band-whistler": {
+      "version": 1,
+      "name": "FF4E band-whistler",
+      "description": "A man in his fifties with a low-mid, soft, slightly mumbling baritone voice. The whistler in a band of drowned Viking musicians who have sat in their sunken longship for centuries: phlegmatic, slow and a little dozy, as if just woken up. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1303,
+      "generatedVoiceId": "MSKRnH2cqPKmIlknQHic",
+      "voiceId": "MSKRnH2cqPKmIlknQHic",
+      "note": "2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
+      "history": []
+    },
+    "band-bassist": {
+      "version": 1,
+      "name": "FF4E band-bassist",
+      "description": "A big, heavy man in his fifties with a very deep, dark, gravelly bass voice. The bass player in a band of drowned Viking musicians who have sat in their sunken longship for centuries: monotone, slow and grumbling, with a dry, sullen irritation. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1304,
+      "generatedVoiceId": "yGwsRYeKFfiDgeE15xxX",
+      "voiceId": "yGwsRYeKFfiDgeE15xxX",
+      "note": "2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
+      "history": []
+    },
+    "band-singer": {
+      "version": 1,
+      "name": "FF4E band-singer",
+      "description": "A hearty man in his forties with a warm, resonant, mid-range baritone voice. The frontman of a band of drowned Viking musicians who have sat in their sunken longship for centuries: upbeat, unflappable and encouraging, a cheerful bandleader rallying his lads. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "Take it easy, boys. Never mind that, we can sing it ourselves, just like in the old times! Come on, lads, one more time, all together now!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1305,
+      "generatedVoiceId": "XbxggypkLl2Eqy6QsgtV",
+      "voiceId": "XbxggypkLl2Eqy6QsgtV",
+      "note": "2026-12-04: room 13 (DRAKAR1) — the band's frontman (hlavni, d1-5), who rallies the lads when the music stops (Olaf solo!). Czech ~120 Hz, warm, encouraging. Previews of seed 1305: 153 / 142 / 187 Hz; picked #1, the closest. One design run (138 credits).",
+      "history": []
     }
   }
 }

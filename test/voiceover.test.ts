@@ -101,6 +101,7 @@ describe('voice-over speech check', () => {
     expect(matchesText("I can see it now: 'Shell Meets Flowerpot'. That's it.", 'I can see it now. Shell meets flower pot. That\'s it.').ok).toBe(true);
     expect(matchesText('The impact created cave-in! It is in one bathyscaph.', 'The impact created Kaven! It is in one bath-a-scaph.').ok).toBe(true);
     expect(matchesText('And a beatiful one, too.', 'And a beautiful one, too.').ok).toBe(true);
+    expect(matchesText("Sure, it's a drakkar.", "Sure, it's a Drakar.").ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });
