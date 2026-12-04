@@ -1,4 +1,14 @@
 {
+  "ves-hs-hrajeme": {
+    "take": "f033f65e8d",
+    "recipe": "d735e76202ea",
+    "auto": true
+  },
+  "ves-hs-papa": {
+    "take": "d2e4abf0e1",
+    "recipe": "a280e7d3cbf9",
+    "auto": true
+  },
   "ves-m-dik": {
     "take": "1de03ca4a4",
     "recipe": "d05695957a17",

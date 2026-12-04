@@ -1,4 +1,114 @@
 {
+  "vit-hs-demoni0": {
+    "take": "554a80e67b",
+    "recipe": "c8413c0541ae",
+    "auto": true
+  },
+  "vit-hs-dite0": {
+    "take": "48f7998275",
+    "recipe": "27757d2be409",
+    "auto": true
+  },
+  "vit-hs-jidelna1": {
+    "take": "168e86af12",
+    "recipe": "1f2385011fca",
+    "auto": true
+  },
+  "vit-hs-jidelna2": {
+    "take": "168e86af12",
+    "recipe": "6704689e9867",
+    "auto": true
+  },
+  "vit-hs-kacir": {
+    "take": "0e1820958a",
+    "recipe": "6d8cc4ddfcb2",
+    "auto": true
+  },
+  "vit-hs-klid1": {
+    "take": "b41dbda299",
+    "recipe": "a7f4906272e0",
+    "auto": true
+  },
+  "vit-hs-klid2": {
+    "take": "b41dbda299",
+    "recipe": "0f7e91841962",
+    "auto": true
+  },
+  "vit-hs-klid3": {
+    "take": "b41dbda299",
+    "recipe": "2a7ce495880b",
+    "auto": true
+  },
+  "vit-hs-klid4": {
+    "take": "b41dbda299",
+    "recipe": "9ad4862227b4",
+    "auto": true
+  },
+  "vit-hs-lod0": {
+    "take": "d8faca2664",
+    "recipe": "8ef2f02758ed",
+    "auto": true
+  },
+  "vit-hs-pojis0": {
+    "take": "f0f5ff37aa",
+    "recipe": "3c89ffd0f55d",
+    "auto": true
+  },
+  "vit-hs-reklama1": {
+    "take": "80b654f9bd",
+    "recipe": "786ad1f6b08b",
+    "auto": true
+  },
+  "vit-hs-reklama2": {
+    "take": "80b654f9bd",
+    "recipe": "1eb395a45d8b",
+    "auto": true
+  },
+  "vit-hs-reklama3": {
+    "take": "80b654f9bd",
+    "recipe": "fa26ea8d2dd8",
+    "auto": true
+  },
+  "vit-hs-reklama4": {
+    "take": "80b654f9bd",
+    "recipe": "d21d98e849a4",
+    "auto": true
+  },
+  "vit-hs-reklama5": {
+    "take": "80b654f9bd",
+    "recipe": "2e3bc2ec8a7d",
+    "auto": true
+  },
+  "vit-hs-soud0": {
+    "take": "bd3342a5bf",
+    "recipe": "3ea4a4d02949",
+    "auto": true
+  },
+  "vit-hs-vitejteA": {
+    "take": "e9a5c0b366",
+    "recipe": "f81bf8d7304d",
+    "auto": true
+  },
+  "vit-hs-vitejteB": {
+    "take": "e9a5c0b366",
+    "recipe": "e8a32ee78435",
+    "auto": true
+  },
+  "vit-hs-vitejteC": {
+    "take": "e9a5c0b366",
+    "recipe": "102d577af7f0",
+    "auto": true
+  },
+  "vit-hs-vitejteD": {
+    "take": "e9a5c0b366",
+    "recipe": "8201d30c775b",
+    "auto": true
+  },
+  "vit-hs-vodovod0": {
+    "take": "ff3de7d2f3",
+    "recipe": "448503100bbb",
+    "auto": true
+  },
   "vit-m-hlava": {
     "take": "1ad72b6f66",
     "recipe": "414f01c83c35",

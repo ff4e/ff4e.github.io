@@ -1,4 +1,194 @@
 {
+  "b1-dobre": {
+    "take": "5575b4986d",
+    "recipe": "4895ecbe29a2",
+    "auto": true
+  },
+  "b1-nepodvadim": {
+    "take": "16b44d900e",
+    "recipe": "3464ec59697d",
+    "auto": true
+  },
+  "b1-potop1": {
+    "take": "47bf148c24",
+    "recipe": "9c2a9294b3eb",
+    "auto": true
+  },
+  "b1-potop2": {
+    "take": "33d48b4235",
+    "recipe": "e80285db6a52",
+    "auto": true
+  },
+  "b1-potop3": {
+    "take": "16b44d900e",
+    "recipe": "7050a3ca353b",
+    "auto": true
+  },
+  "b1-spletl": {
+    "take": "43ad7f1451",
+    "recipe": "1e4901211d13",
+    "auto": true
+  },
+  "b1-voda1": {
+    "take": "ae6eb35ffb",
+    "recipe": "4f835a510dd8",
+    "auto": true
+  },
+  "b1-voda2": {
+    "take": "4640c79a2d",
+    "recipe": "33b70a13d05b",
+    "auto": true
+  },
+  "b1-voda3": {
+    "take": "33d48b4235",
+    "recipe": "1bb53f865326",
+    "auto": true
+  },
+  "b1-voda4": {
+    "take": "31dad58d80",
+    "recipe": "4f835a510dd8",
+    "auto": true
+  },
+  "b1-voda5": {
+    "take": "47bf148c24",
+    "recipe": "33e945412a6f",
+    "auto": true
+  },
+  "b1-vyhral": {
+    "take": "f054ea967d",
+    "recipe": "36547fc95762",
+    "auto": true
+  },
+  "b1-zacinam": {
+    "take": "f054ea967d",
+    "recipe": "76d236e056ee",
+    "auto": true
+  },
+  "b1-zasah1": {
+    "take": "ae6eb35ffb",
+    "recipe": "437417403e24",
+    "auto": true
+  },
+  "b1-zasah2": {
+    "take": "43ad7f1451",
+    "recipe": "b754c5268423",
+    "auto": true
+  },
+  "b1-zasah3": {
+    "take": "33d48b4235",
+    "recipe": "e4dbbb558178",
+    "auto": true
+  },
+  "b1-zasah4": {
+    "take": "31dad58d80",
+    "recipe": "f90533d8e092",
+    "auto": true
+  },
+  "b1-znovu": {
+    "take": "f054ea967d",
+    "recipe": "e9c4150946b6",
+    "auto": true
+  },
+  "b2-dobre": {
+    "take": "f054ea967d",
+    "recipe": "21d432c0d338",
+    "auto": true
+  },
+  "b2-nemuze": {
+    "take": "47bf148c24",
+    "recipe": "9fa666dcae8d",
+    "auto": true
+  },
+  "b2-podvadis": {
+    "take": "16b44d900e",
+    "recipe": "d3d6ac187f2c",
+    "auto": true
+  },
+  "b2-potop1": {
+    "take": "4640c79a2d",
+    "recipe": "7afc273712d6",
+    "auto": true
+  },
+  "b2-potop2": {
+    "take": "33d48b4235",
+    "recipe": "6dd2ac4f9c08",
+    "auto": true
+  },
+  "b2-potop3": {
+    "take": "31dad58d80",
+    "recipe": "0e8caad301b2",
+    "auto": true
+  },
+  "b2-rikal1": {
+    "take": "6c4e79e86d",
+    "recipe": "a4056ff2705e",
+    "auto": true
+  },
+  "b2-rikal2": {
+    "take": "6c4e79e86d",
+    "recipe": "1e70aa9077a5",
+    "auto": true
+  },
+  "b2-spatne": {
+    "take": "16b44d900e",
+    "recipe": "2811f15ebda7",
+    "auto": true
+  },
+  "b2-voda1": {
+    "take": "6c4e79e86d",
+    "recipe": "6a34beaafcc8",
+    "auto": true
+  },
+  "b2-voda2": {
+    "take": "ae6eb35ffb",
+    "recipe": "6a34beaafcc8",
+    "auto": true
+  },
+  "b2-voda3": {
+    "take": "4640c79a2d",
+    "recipe": "c170c5c034c5",
+    "auto": true
+  },
+  "b2-voda4": {
+    "take": "a91b23f970",
+    "recipe": "c170c5c034c5",
+    "auto": true
+  },
+  "b2-voda5": {
+    "take": "31dad58d80",
+    "recipe": "a87828525fb8",
+    "auto": true
+  },
+  "b2-vyhral": {
+    "take": "5575b4986d",
+    "recipe": "2973414ec287",
+    "auto": true
+  },
+  "b2-zasah1": {
+    "take": "ae6eb35ffb",
+    "recipe": "aada46960687",
+    "auto": true
+  },
+  "b2-zasah2": {
+    "take": "4640c79a2d",
+    "recipe": "0ac633747cb1",
+    "auto": true
+  },
+  "b2-zasah3": {
+    "take": "33d48b4235",
+    "recipe": "86bcb484f386",
+    "auto": true
+  },
+  "b2-zasah4": {
+    "take": "31dad58d80",
+    "recipe": "489152725e93",
+    "auto": true
+  },
+  "b2-znovu": {
+    "take": "5575b4986d",
+    "recipe": "0960904c31ac",
+    "auto": true
+  },
   "lod-m-bohove": {
     "take": "8d813575a1",
     "recipe": "46c146c38ecb",

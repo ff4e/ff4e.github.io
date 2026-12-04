@@ -98,6 +98,9 @@ describe('voice-over speech check', () => {
     expect(matchesText("A warrior with braids. It's unheard of!", "Pfft! A warrior with braids! It's unheard of!").ok).toBe(true);
     expect(matchesText('Oh, no!', 'Ugh, oh no!').ok).toBe(true);
     expect(matchesText('Okay.', 'Hmm. Okay. Okay.').ok).toBe(false);
+    expect(matchesText('The ship from Lemury has now docked at pier #5.', 'The ship from Lemary has now docked at pier number five.').ok).toBe(true);
+    expect(matchesText('I won, you sissy!', 'I won, you city!').ok).toBe(true);
+    expect(matchesText('Help!', 'AHHH! HELP!').ok).toBe(true);
     expect(matchesText('This is a steel. Think faaar ahead. Shhhh.', 'This is a steal! Think far ahead. Shh!').ok).toBe(true);
     expect(matchesText('These shipwrecs grow. Outreaching Daniken. Sharkerella. That Compleate Dictionary.',
       'These shipwrecks grow. Outreaching Danakin. SharkaRella. That complete dictionary.').ok).toBe(true);

@@ -48,5 +48,65 @@
     "take": "a773f67682",
     "recipe": "738fda2f75ad",
     "auto": true
+  },
+  "zd2-x-fuj": {
+    "take": "ed1ec993dc",
+    "recipe": "e01c137a16fb",
+    "auto": true
+  },
+  "zd2-x-hus0": {
+    "take": "04c019d273",
+    "recipe": "a42db035d022",
+    "auto": true
+  },
+  "zd2-x-hus1": {
+    "take": "04c019d273",
+    "recipe": "49b09b28fe06",
+    "auto": true
+  },
+  "zd2-x-kricet": {
+    "take": "04c019d273",
+    "recipe": "29173880ec7a",
+    "auto": true
+  },
+  "zd2-x-krik0": {
+    "take": "6d97a25b3f",
+    "recipe": "42ed512ec952",
+    "auto": true
+  },
+  "zd2-x-krik1": {
+    "take": "073e29021e",
+    "recipe": "b68ebcfb11fc",
+    "auto": true
+  },
+  "zd2-x-nechme": {
+    "take": "ed1ec993dc",
+    "recipe": "8606abf9d348",
+    "auto": true
+  },
+  "zd2-x-nechteme": {
+    "take": "ed1ec993dc",
+    "recipe": "a837b7e3afba",
+    "auto": true
+  },
+  "zd2-x-necurat": {
+    "take": "0bee6b2bb9",
+    "recipe": "56c1508bc048",
+    "auto": true
+  },
+  "zd2-x-neklast": {
+    "take": "0bee6b2bb9",
+    "recipe": "8e75fb0439ad",
+    "auto": true
+  },
+  "zd2-x-pokoj": {
+    "take": "ed1ec993dc",
+    "recipe": "5eacc2fbe869",
+    "auto": true
+  },
+  "zd2-x-ritual": {
+    "take": "6d97a25b3f",
+    "recipe": "08a5665683ca",
+    "auto": true
   }
 }

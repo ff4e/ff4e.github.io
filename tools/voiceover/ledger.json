@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.464,
+  "creditsPerChar": 0.462,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1148,6 +1148,27 @@
       "usedBefore": 36058,
       "usedAfter": 36153,
       "charsSent": 215
+    },
+    {
+      "at": "2026-12-04T23:42:46.420Z",
+      "command": "generate 19 20 21 24 26 28 --max-credits 4000",
+      "usedBefore": 36364,
+      "usedAfter": 39141,
+      "charsSent": 6305
+    },
+    {
+      "at": "2026-12-04T23:46:02.803Z",
+      "command": "generate 19 20 21 24 26 28 --max-credits 2500",
+      "usedBefore": 39141,
+      "usedAfter": 40234,
+      "charsSent": 2483
+    },
+    {
+      "at": "2026-12-04T23:48:33.730Z",
+      "command": "generate 26 28 --max-credits 1000",
+      "usedBefore": 40234,
+      "usedAfter": 40526,
+      "charsSent": 669
     }
   ]
 }

@@ -58,5 +58,35 @@
     "take": "6cc6f38c84",
     "recipe": "08b25b5fa4f0",
     "auto": true
+  },
+  "zd1-x-huhu1": {
+    "take": "5ab2da8df8",
+    "recipe": "ac5a6700863e",
+    "auto": true
+  },
+  "zd1-x-huhu2": {
+    "take": "5ab2da8df8",
+    "recipe": "9d5c19aa05f8",
+    "auto": true
+  },
+  "zd1-x-huhu3": {
+    "take": "5ab2da8df8",
+    "recipe": "355a0a427d5d",
+    "auto": true
+  },
+  "zd1-x-huhu4": {
+    "take": "5bc28b8f48",
+    "recipe": "c9e4c7cbb7c2",
+    "auto": true
+  },
+  "zd1-x-huhu5": {
+    "take": "5bc28b8f48",
+    "recipe": "4f252b4f051d",
+    "auto": true
+  },
+  "zd1-x-huhu6": {
+    "take": "5bc28b8f48",
+    "recipe": "d5ef6816df6f",
+    "auto": true
   }
 }

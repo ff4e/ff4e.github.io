@@ -27,8 +27,10 @@ export async function api<T>(method: string, path: string, body?: unknown): Prom
     const init: RequestInit = { method, headers: { 'xi-api-key': apiKey(), 'Content-Type': 'application/json' } };
     if (body !== undefined) init.body = JSON.stringify(body);
     const res = await fetch(API + path, init);
-    if (res.status === 429 && attempt < 5) {
-      await sleep(4000 * (attempt + 1)); // the usage endpoint rate-limits quickly; back off rather than fail
+    // The usage endpoint rate-limits quickly, and the API has brief 5xx outages: back off rather than fail
+    // a long generate run halfway (a GET is always safe to repeat; a POST only when nothing was charged, i.e. 5xx).
+    if ((res.status === 429 || res.status >= 500) && attempt < 5) {
+      await sleep(4000 * (attempt + 1));
       continue;
     }
     const text = await res.text();

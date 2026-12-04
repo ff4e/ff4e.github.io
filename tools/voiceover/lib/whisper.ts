@@ -64,12 +64,19 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   "nonsense's": 'nonsenses',
   // room 26: a drawn-out "Oh, noo..."
   noo: 'no' };
+// rooms 19 and 21: names and shouted calls as Whisper writes them
+Object.assign(SAME as Record<string, string>, {
+  lemary: 'lemury', lemure: 'lemury', demicles: 'demikuls', fisherman: 'fishermen', "dragon's": 'dragons',
+  shank: 'sank', city: 'sissy',
+  one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
+});
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');
   return SAME[x] ?? x;
 };
-const words_ = (s: string): string[] => s.replace(/-/g, ' ').split(/\s+/).map(normWord).filter(Boolean);
+// "pier #5" is read "pier number five"
+const words_ = (s: string): string[] => s.replace(/-/g, ' ').replace(/#\s*(?=\d)/g, 'number ').split(/\s+/).map(normWord).filter(Boolean);
 
 /** Does the transcript say the line — no more, no less? Word-for-word, ignoring spaces inside words ("spacebar"). */
 /**
@@ -77,7 +84,7 @@ const words_ = (s: string): string[] => s.replace(/-/g, ' ').split(/\s+/).map(no
  * Dropped from what was heard when the line itself does not contain them; anything that is a real
  * word ("oh", "no") still counts, so a repeated or leaked line still fails.
  */
-const GRUNTS: ReadonlySet<string> = new Set(['hmm', 'hm', 'huh', 'heh', 'pfft', 'pff', 'ugh', 'uh', 'um', 'eh', 'mm', 'hmph', 'tsk', 'pah']);
+const GRUNTS: ReadonlySet<string> = new Set(['ah', 'hmm', 'hm', 'huh', 'heh', 'pfft', 'pff', 'ugh', 'uh', 'um', 'eh', 'mm', 'hmph', 'tsk', 'pah']);
 
 export function matchesText(expected: string, heard: string): { ok: boolean; reason?: string } {
   const e = words_(expected);
