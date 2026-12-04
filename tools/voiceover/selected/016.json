@@ -1,0 +1,82 @@
+{
+  "sv-m-doscasu": {
+    "take": "f00d7985fd",
+    "recipe": "d2d975bde4f7",
+    "auto": true
+  },
+  "sv-m-kecy": {
+    "take": "fa8cec291c",
+    "recipe": "2f7465ddeed9",
+    "auto": true
+  },
+  "sv-m-munice": {
+    "take": "86c3b06c86",
+    "recipe": "95d33baa3937",
+    "auto": true
+  },
+  "sv-m-pomohli": {
+    "take": "081e3e2596",
+    "recipe": "3adf48a42819",
+    "auto": true
+  },
+  "sv-m-pravdepodob": {
+    "take": "e3effc6e00",
+    "recipe": "17a86123ab60",
+    "auto": true
+  },
+  "sv-m-tank": {
+    "take": "4a63aad7a4",
+    "recipe": "8f683349284d",
+    "auto": true
+  },
+  "sv-m-utecha": {
+    "take": "081e3e2596",
+    "recipe": "b158e612ab6c",
+    "auto": true
+  },
+  "sv-m-ven": {
+    "take": "426921c8c3",
+    "recipe": "cda905b8b857",
+    "auto": true
+  },
+  "sv-v-bezsneku": {
+    "take": "5a17697338",
+    "recipe": "effa39a609c2",
+    "auto": true
+  },
+  "sv-v-chtel": {
+    "take": "f00d7985fd",
+    "recipe": "29dbeddeea46",
+    "auto": true
+  },
+  "sv-v-nevim": {
+    "take": "86c3b06c86",
+    "recipe": "bf36ebcdaf7a",
+    "auto": true
+  },
+  "sv-v-obojzivelny": {
+    "take": "4a63aad7a4",
+    "recipe": "a30441962272",
+    "auto": true
+  },
+  "sv-v-potopena": {
+    "take": "e3effc6e00",
+    "recipe": "57636775b359",
+    "auto": true
+  },
+  "sv-v-proc": {
+    "take": "4a63aad7a4",
+    "recipe": "387c4c3745e2",
+    "auto": true
+  },
+  "sv-v-ucpat": {
+    "take": "426921c8c3",
+    "recipe": "b4928fc074a5",
+    "auto": true
+  },
+  "sv-v-zebrik": {
+    "take": "426921c8c3",
+    "recipe": "de95bafdd731",
+    "auto": true
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "room": 16,
+  "name": "SVATBA",
+  "lines": {
+    "sv-m-pomohli": {
+      "speaker": "small",
+      "cz": "To jsme si pomohli. Z batyskafu do tanku, to je jako ze sítě do podběráku.",
+      "text": "This is some improvement. From bathyscaph to tank, this is like from line to the net.",
+      "tagged": "[sarcastically] This is some improvement. From bathyscaph to tank, this is like from line to the net.",
+      "czSec": 5.92,
+      "note": "Czech: wide range (z +1), a pause: sarcastic"
+    },
+    "sv-v-bezsneku": {
+      "speaker": "big",
+      "cz": "Aspoň tu nejsou žádní přeochotní šneci.",
+      "text": "At least, there are no oh-so-obliging snails here.",
+      "tagged": "[dryly] At least, there are no oh-so-obliging snails here.",
+      "czSec": 3.24,
+      "note": "Czech: mid, plain: a dry look on the bright side (the bathyscaph's snail)"
+    },
+    "sv-m-utecha": {
+      "speaker": "small",
+      "cz": "To je jen slabá útěcha.",
+      "text": "This is but little consolation.",
+      "tagged": "[flatly] This is but little consolation.",
+      "czSec": 2.22,
+      "note": "Czech: high, very narrow range (z -1.9), loud: flat"
+    },
+    "sv-v-chtel": {
+      "speaker": "big",
+      "cz": "Vlasntě jsem si vždycky chtěl prohlédnout tank zevnitř.",
+      "text": "Thinking about it, I always wanted to see the tank from within.",
+      "tagged": "[thoughtfully] Thinking about it, I always wanted to see the tank from within.",
+      "czSec": 3.41,
+      "note": "Czech: his lowest (z -2.1), quiet (z -1.6), wide range: musing"
+    },
+    "sv-m-doscasu": {
+      "speaker": "small",
+      "cz": "Na to teď budeš mít času víc než dost.",
+      "text": "It seems you will have plenty of opportunity to do this.",
+      "tagged": "[wryly] It seems you will have plenty of opportunity to do this.",
+      "czSec": 2.68,
+      "note": "Czech: wide range, fastish: wry"
+    },
+    "sv-m-tank": {
+      "speaker": "small",
+      "cz": "Jak se asi dostal ten tank do moře?",
+      "text": "How did this tank got into the sea?",
+      "tagged": "[curious] How did this tank got into the sea?",
+      "czSec": 3.09,
+      "note": "Czech: very high (z +1.8), quiet (z -1.8), slow: wondering"
+    },
+    "sv-v-obojzivelny": {
+      "speaker": "big",
+      "cz": "Možná to byl obojživelný tank.",
+      "text": "Maybe it was an amphibious tank.",
+      "tagged": "[helpfully] Maybe it was an amphibious tank.",
+      "czSec": 2.41,
+      "note": "Czech: loud (z +1.8), wide range (z +1.8): offering an answer"
+    },
+    "sv-m-kecy": {
+      "speaker": "small",
+      "cz": "Mořský obojživelný tank? Úplně to vidím před sebou: za bezměsíčné noci se k pobřeží omývanému vlnami šírého oceánu blíží les šnorchlů... a na písečné pláže vyjíždějí první obrněnci... konsternovaní obránci nechápavě hledají loď, která je tu vysadila...",
+      "text": "Sea amphibious tank? Just imagine: On the moonless night, the uncomprehending defenders bewilderedly watch the forest of snorkels emerging from the surf, searching in vain for the landing craft...",
+      "tagged": "[mocking] Sea amphibious tank? [dramatic] Just imagine: On the moonless night, the uncomprehending defenders bewilderedly watch... the forest of snorkels emerging from the surf, searching in vain for the landing craft...",
+      "czSec": 19.25,
+      "note": "Czech: loud (z +1.2), fast, five pauses (19 s): mocks his idea with a mock-epic war scene. A dramatic pause after watch: six takes were heard as \"watched the\" (with the line as a prompt Whisper hears \"watch\", so the join is ambiguous); WATCH in capitals did not help"
+    },
+    "sv-v-proc": {
+      "speaker": "big",
+      "cz": "Tak proč se ptáš, když jsi tak chytrá?!",
+      "text": "So why are you asking, if you are so darned clever?!",
+      "tagged": "[a little irritated] So why are you asking, if you are so darned clever?!",
+      "czSec": 2.88,
+      "note": "Czech: low, narrow range (z -1.6), slow (z -1.8): a sulky grumble"
+    },
+    "sv-v-potopena": {
+      "speaker": "big",
+      "cz": "Možná je tu potopená výsadková loď.",
+      "text": "Maybe, there is sunken landing craft nearby.",
+      "tagged": "Maybe, there is sunken landing craft nearby.",
+      "czSec": 2.77,
+      "note": "Czech: fast (z +1.5), plain: no tag"
+    },
+    "sv-m-pravdepodob": {
+      "speaker": "small",
+      "cz": "To je pravděpodobné.",
+      "text": "It is possible.",
+      "tagged": "[grudgingly] It is possible.",
+      "czSec": 1.67,
+      "note": "Czech: low (z -1.8), quiet, fast: grudging"
+    },
+    "sv-m-munice": {
+      "speaker": "small",
+      "cz": "Myslíš, že ta munice je ještě funkční?",
+      "text": "Do you think that this ammunition could harm us?",
+      "tagged": "[a little worried] Do you think that this ammunition could harm us?",
+      "czSec": 2.74,
+      "note": "Czech: wide range: worried"
+    },
+    "sv-v-nevim": {
+      "speaker": "big",
+      "cz": "Nevím. Každopádně se od ní budu držet radši dál.",
+      "text": "I don't know. But surely, I'll try to keep my distance from it.",
+      "tagged": "[warily] I don't know. But surely, I'll try to keep my distance from it.",
+      "czSec": 4.23,
+      "note": "Czech: loud (z +1.1), a pause after Nevím: wary"
+    },
+    "sv-v-zebrik": {
+      "speaker": "big",
+      "cz": "Myslím, že budeme potřebovat ten žebřík.",
+      "text": "I think we are going to need that ladder.",
+      "tagged": "I think we are going to need that ladder.",
+      "czSec": 2.86,
+      "note": "Czech: highish, plain: no tag"
+    },
+    "sv-m-ven": {
+      "speaker": "small",
+      "cz": "Abychom po něm vylezli ven? Vždyť máme jen ploutve.",
+      "text": "To climb out? But we have only fins.",
+      "tagged": "[doubtful] To climb out? But we have only fins.",
+      "czSec": 4.2,
+      "note": "Czech: narrow range, slow, a pause: doubtful"
+    },
+    "sv-v-ucpat": {
+      "speaker": "big",
+      "cz": "Abychom s ním ucpali tu díru.",
+      "text": "No. To plug that hole.",
+      "tagged": "[dryly] No. To plug that hole.",
+      "czSec": 2.46,
+      "note": "Czech: plain, narrow range: dry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-1",
+      "lines": [
+        "sv-m-pomohli",
+        "sv-v-bezsneku",
+        "sv-m-utecha"
+      ],
+      "delays": [
+        10,
+        10,
+        5
+      ],
+      "source": "src/rooms/svatba.ts — intro on the first attempt: addm(10, pomohli) (later 30%), addv(5+random(10), bezsneku), addm(5, utecha)"
+    },
+    {
+      "id": "intro-2",
+      "lines": [
+        "sv-v-chtel",
+        "sv-m-doscasu"
+      ],
+      "delays": [
+        65,
+        5
+      ],
+      "source": "src/rooms/svatba.ts — intro on the second attempt: addv(30+random(70), chtel), addm(5, doscasu)"
+    },
+    {
+      "id": "tank-a",
+      "lines": [
+        "sv-m-tank",
+        "sv-v-obojzivelny",
+        "sv-m-kecy",
+        "sv-v-proc"
+      ],
+      "delays": [
+        30,
+        5,
+        5,
+        0
+      ],
+      "source": "src/rooms/svatba.ts — room_otanku (1000-2000 ticks per attempt): addm(30, tank), addv(5, obojzivelny), addm(5, kecy), addv(0, proc), …"
+    },
+    {
+      "id": "tank-b",
+      "lines": [
+        "sv-v-potopena",
+        "sv-m-pravdepodob"
+      ],
+      "delays": [
+        40,
+        5
+      ],
+      "source": "src/rooms/svatba.ts — …the same sequence continues: addv(random(40)+20, potopena), addm(5, pravdepodob) (split off: kecy is long)"
+    },
+    {
+      "id": "ammo",
+      "lines": [
+        "sv-m-munice",
+        "sv-v-nevim"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/svatba.ts — the small fish near the ammunition (10%): addm(random(20), munice), addv(5, nevim)"
+    },
+    {
+      "id": "ladder",
+      "lines": [
+        "sv-v-zebrik",
+        "sv-m-ven",
+        "sv-v-ucpat"
+      ],
+      "delays": [
+        10,
+        6,
+        4
+      ],
+      "source": "src/rooms/svatba.ts — the big fish near the ladder (10%): addv(10, zebrik), addm(6, ven), addv(4, ucpat)"
+    }
+  ]
+}

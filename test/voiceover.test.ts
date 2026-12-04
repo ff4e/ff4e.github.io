@@ -104,6 +104,7 @@ describe('voice-over speech check', () => {
     expect(matchesText("Sure, it's a drakkar.", "Sure, it's a Drakar.").ok).toBe(true);
     expect(matchesText('A wreck of civilian airplane Atlantobus.', 'A wreck of civilian airplane Atlanta bus.').ok).toBe(true);
     expect(matchesText("I can't here you. Oh no, not know, Kato. Clouseau speaking.", "I can't hear you. Oh no, not no, Kato. Cluso speaking.").ok).toBe(true);
+    expect(matchesText('From bathyscaph to tank. Sea amphibious tank?', 'From bathyscap to tank. See amphibious tank?').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });
