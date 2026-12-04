@@ -79,6 +79,17 @@ static SDL_Mutex *lock;
 static SDL_AudioStream *stream;
 static float master = 1.0f;
 static float bus_gain[NBUS] = {1, 1, 1};
+/*
+ * A fixed trim per bus (effect, voice, music), under the Options levels. On Apple TV the
+ * music is 3 dB quieter: on a TV it came out too loud against the speech (TestFlight builds
+ * 10-11). Effects, voices, the focus tick and the movies' tracks keep their level. The
+ * Options music slider still works on top of it. Elsewhere every trim is 1.
+ */
+#ifdef SDL_PLATFORM_TVOS
+static const float bus_trim[NBUS] = {1, 1, 0.7079458f /* -3 dB */};
+#else
+static const float bus_trim[NBUS] = {1, 1, 1};
+#endif
 static bool paused;
 static bool suspended; /* the app is in the background (audio_suspend): held, as paused is */
 static int64_t clock_frames;
@@ -164,7 +175,7 @@ static void mix(float *out, int n) {
   for (int k = 0; k < MAX_VOICES; k++) {
     Voice *v = &voices[k];
     if (!v->id) continue;
-    const float g = v->gain * bus_gain[v->bus] * master;
+    const float g = v->gain * bus_gain[v->bus] * bus_trim[v->bus] * master;
     const float *src = v->buf->pcm;
     int64_t pos = v->pos;
     int i = 0;
@@ -209,26 +220,9 @@ static void SDLCALL feed(void *user, SDL_AudioStream *s, int additional, int tot
 }
 
 /* A stream on the default output, of this generation, running. */
-/*
- * What every output stream is turned down by, after the mix. On Apple TV, -6 dB: the 1998
- * sounds play close to full scale, while TV apps and films are mastered far quieter, so the
- * game came out noticeably louder than the rest of the TV (TestFlight build 10). It is
- * applied to the device streams only — the mixer, its clock, its clamp and everything the
- * gates capture are untouched — and to the movie's track too, so a film keeps its level
- * against the game. The Options sliders still work on top of it. Elsewhere it is 1.
- */
-#ifdef SDL_PLATFORM_TVOS
-#define OUTPUT_TRIM 0.5011872f /* -6 dB */
-#else
-#define OUTPUT_TRIM 1.0f
-#endif
-
 static SDL_AudioStream *open_stream(const SDL_AudioSpec *spec, SDL_AudioStreamCallback cb) {
   SDL_AudioStream *s = SDL_OpenAudioDeviceStream(SDL_AUDIO_DEVICE_DEFAULT_PLAYBACK, spec, cb, (void *)(uintptr_t)gen);
-  if (s) {
-    SDL_SetAudioStreamGain(s, OUTPUT_TRIM);
-    SDL_ResumeAudioStreamDevice(s);
-  }
+  if (s) SDL_ResumeAudioStreamDevice(s);
   return s;
 }
 
@@ -336,7 +330,6 @@ bool audio_movie_play(float *pcm, int64_t frames, int channels, int rate, char *
      was opened with SDL_OpenAudioDeviceStream, whose bindings SDL does not let change. */
   const SDL_AudioSpec spec = {SDL_AUDIO_F32, channels, rate};
   mstream = SDL_OpenAudioDeviceStream(SDL_AUDIO_DEVICE_DEFAULT_PLAYBACK, &spec, feed_movie, (void *)(uintptr_t)gen);
-  if (mstream) SDL_SetAudioStreamGain(mstream, OUTPUT_TRIM);
   if (!mstream || !SDL_ResumeAudioStreamDevice(mstream)) {
     SDL_snprintf(err, errlen, "cannot open the movie's audio stream: %s", SDL_GetError());
     audio_movie_stop();

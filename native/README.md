@@ -436,13 +436,11 @@ supplies only the `AudioBackend` under it (`native/js/sdlAudioBackend.ts`, hande
   voice advances one sample per frame, a loop point is a sample index, and a buffer lasts
   exactly `frames / 22050` s, which is what `audioBackend.ts` requires of `duration`. Voices
   have a gain; buses (effect, voice, music) have the Options levels — the browser's persisted
-  settings, which the native Options sliders change live — then `MASTER_GAIN`. A loop plays
+  settings, which the native Options sliders change live — then `MASTER_GAIN`. On Apple TV
+  the music bus is also trimmed 3 dB (`bus_trim` in `audio.c`), as it came out too loud
+  against the speech on a TV; effects, voices and the movies keep their level. A loop plays
   `[0, loopEnd)` once, then `[loopStart, loopEnd)` for ever, with Web Audio's rules for
-  out-of-range points. The mix is clamped to ±1, as an audio destination clips. On Apple TV
-  every output stream (the mixer's and the movie's) is then turned down 6 dB (`OUTPUT_TRIM`
-  in `audio.c`): the 1998 sounds play near full scale and came out louder than the rest of
-  the TV. It is after the mix, so the clock, the clamp and everything the gates capture are
-  unchanged.
+  out-of-range points. The mix is clamped to ±1, as an audio destination clips.
 - **The one resampling** — 22050 Hz to the device's rate — is SDL's audio stream, on SDL's
   audio thread, in the SDL version `CMakeLists.txt` pins: deterministic for a given device
   rate. It is not Chromium's (which interpolates each source linearly), and nothing the game
