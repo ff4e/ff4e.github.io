@@ -1,0 +1,82 @@
+{
+  "ufo-m-moc": {
+    "take": "a95a6adde8",
+    "recipe": "cd4b0221ad99",
+    "auto": true
+  },
+  "ufo-m-ne": {
+    "take": "760654389c",
+    "recipe": "d8d18431a873",
+    "auto": true
+  },
+  "ufo-m-nevim": {
+    "take": "42edebba6a",
+    "recipe": "04cc2e319def",
+    "auto": true
+  },
+  "ufo-m-osmy": {
+    "take": "aa7a8ee47e",
+    "recipe": "e930cbb5a8bf",
+    "auto": true
+  },
+  "ufo-m-tady": {
+    "take": "371092ebba",
+    "recipe": "1fdf1c6c8eef",
+    "auto": true
+  },
+  "ufo-m-tajemstvi": {
+    "take": "42edebba6a",
+    "recipe": "9f3ba8a99317",
+    "auto": true
+  },
+  "ufo-m-valce": {
+    "take": "760654389c",
+    "recipe": "97276a97c94e",
+    "auto": true
+  },
+  "ufo-m-vidim": {
+    "take": "1cdcba4841",
+    "recipe": "5f3a391a973d",
+    "auto": true
+  },
+  "ufo-m-zvlastni": {
+    "take": "1cdcba4841",
+    "recipe": "c10c1c64f4fd",
+    "auto": true
+  },
+  "ufo-v-dovnitr": {
+    "take": "371092ebba",
+    "recipe": "04508170e44b",
+    "auto": true
+  },
+  "ufo-v-hur": {
+    "take": "a95a6adde8",
+    "recipe": "de4a5bed6ea9",
+    "auto": true
+  },
+  "ufo-v-rikam": {
+    "take": "1cdcba4841",
+    "recipe": "87c354fb9c0a",
+    "auto": true
+  },
+  "ufo-v-vpredu": {
+    "take": "760654389c",
+    "recipe": "03565868ac44",
+    "auto": true
+  },
+  "ufo-v-zjistit0": {
+    "take": "371092ebba",
+    "recipe": "9646aa52995b",
+    "auto": true
+  },
+  "ufo-v-zjistit1": {
+    "take": "42edebba6a",
+    "recipe": "689b7422c7e5",
+    "auto": true
+  },
+  "ufo-v-znicilo": {
+    "take": "aa7a8ee47e",
+    "recipe": "62ec93f1c28f",
+    "auto": true
+  }
+}
