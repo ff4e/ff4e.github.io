@@ -1,0 +1,52 @@
+{
+  "zd2-m-dalsi": {
+    "take": "4b4c3f49cf",
+    "recipe": "12835bea73f0",
+    "auto": true
+  },
+  "zd2-m-douf": {
+    "take": "944662954d",
+    "recipe": "96e3633b7c37",
+    "auto": true
+  },
+  "zd2-m-lebka": {
+    "take": "7041abadd7",
+    "recipe": "f11941ed9396",
+    "auto": true
+  },
+  "zd2-m-nevid0": {
+    "take": "fe1b6afd23",
+    "recipe": "f0fa561f316d",
+    "auto": true
+  },
+  "zd2-m-nevid1": {
+    "take": "a773f67682",
+    "recipe": "3823dbc78675",
+    "auto": true
+  },
+  "zd2-v-haml": {
+    "take": "7041abadd7",
+    "recipe": "db9ae44be1e7",
+    "auto": true
+  },
+  "zd2-v-odlis0": {
+    "take": "33564de8dd",
+    "recipe": "de9dba0fe48a",
+    "auto": true
+  },
+  "zd2-v-odlis1": {
+    "take": "4b4c3f49cf",
+    "recipe": "c0fe849f7d77",
+    "auto": true
+  },
+  "zd2-v-symbol": {
+    "take": "944662954d",
+    "recipe": "ddf304d928e3",
+    "auto": true
+  },
+  "zd2-v-vlevo": {
+    "take": "a773f67682",
+    "recipe": "738fda2f75ad",
+    "auto": true
+  }
+}
