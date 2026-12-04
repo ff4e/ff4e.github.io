@@ -296,7 +296,11 @@
           "retired": "2026-12-04T21:27:43.618Z"
         }
       ],
-      "note": "2026-12-04: v3 after the user's review (\"too similar to the big fish; find a different colour of the voice\"): thin, breathy, slightly nasal reedy timbre instead of the big fish's warm, raspy mid-range; picked 2026-12-04212702-s2801 #1 at 155 Hz (big fish ~100 Hz, v2 was 106 Hz). "
+      "note": "2026-12-04: v3 after the user's review (\"too similar to the big fish; find a different colour of the voice\"): thin, breathy, slightly nasal reedy timbre instead of the big fish's warm, raspy mid-range; picked 2026-12-04212702-s2801 #1 at 155 Hz (big fish ~100 Hz, v2 was 106 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:29:02.854Z"
+      }
     },
     "snail-brother": {
       "version": 1,
