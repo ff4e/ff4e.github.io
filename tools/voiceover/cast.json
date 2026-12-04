@@ -81,7 +81,11 @@
       "generatedVoiceId": "vK28pyAKfHq2AGAtCb6m",
       "voiceId": "vK28pyAKfHq2AGAtCb6m",
       "note": "2026-12-04: room 9 (ZRC) — the submarine's automatic announcement when the torpedo charge is seated (zr-x-nabito, outside the dialogue queue). Czech ~111 Hz median, narrow range (8 st), slow and even (3.1 syl/s): a man's machine-like announcement. Previews of seed 909 (pitch tracked 60-300 Hz): 97 / 86 / 99 Hz; #0 dropped a word, #1 the lowest and slowest; picked #2, the closest to the Czech pitch. Neutral American: the Czech is a neutral announcer. One design run (138 credits).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:02:49.154Z"
+      }
     },
     "parrot": {
       "version": 1,
@@ -136,7 +140,11 @@
           "retired": "2026-12-04T20:42:45.329Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~220 Hz, picked 2026-12-04204217-s2600 #2 at 227 Hz. 2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~220 Hz, picked 2026-12-04204217-s2600 #2 at 227 Hz. 2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:50.951Z"
+      }
     },
     "band-keys2": {
       "version": 2,
@@ -161,7 +169,11 @@
           "retired": "2026-12-04T20:43:48.192Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-. Více groteskní.\"): target ~220 Hz, picked 2026-12-04204305-s2601 #1 at 212 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-. Více groteskní.\"): target ~220 Hz, picked 2026-12-04204305-s2601 #1 at 212 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:52.272Z"
+      }
     },
     "band-whistler": {
       "version": 3,
@@ -198,7 +210,11 @@
           "retired": "2026-12-04T20:56:40.002Z"
         }
       ],
-      "note": "2026-12-04: switched to #0 (73 Hz) of the same run — the user asked for a deeper voice than v1 (96 Hz). "
+      "note": "2026-12-04: switched to #0 (73 Hz) of the same run — the user asked for a deeper voice than v1 (96 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:02:53.691Z"
+      }
     },
     "band-bassist": {
       "version": 3,
@@ -235,7 +251,11 @@
           "retired": "2026-12-04T20:57:48.012Z"
         }
       ],
-      "note": "2026-12-04: third design run, picked the deepest preview 2026-12-04205659-s2701 #1 at 77 Hz (Czech ~87 Hz; v1 was 64 Hz, the first redesign 100 Hz). "
+      "note": "2026-12-04: third design run, picked the deepest preview 2026-12-04205659-s2701 #1 at 77 Hz (Czech ~87 Hz; v1 was 64 Hz, the first redesign 100 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:02:55.289Z"
+      }
     },
     "snail": {
       "version": 2,
@@ -260,7 +280,11 @@
           "retired": "2026-12-04T20:41:43.570Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:58.281Z"
+      }
     },
     "snail-brother": {
       "version": 1,
@@ -272,7 +296,11 @@
       "generatedVoiceId": "KpYsyrztg30i3X4TCbQJ",
       "voiceId": "KpYsyrztg30i3X4TCbQJ",
       "note": "2026-12-04: room 15 (BATYSKAF) — the snail's brother on the phone (bat-p-0..5: Hello? Are you there, brother? The snail Escargot speaking). Czech: telephone band-limited (weak lows and highs), ~115-199 Hz (median ~145), wide range. The description asks for an old telephone receiver for the same reason. Neutral American. Previews of seed 1502: 200 / 174 / 152 Hz; picked #2, the closest. One design run (~150 credits).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:02:59.689Z"
+      }
     },
     "clouseau": {
       "version": 1,
@@ -284,7 +312,11 @@
       "generatedVoiceId": "BbvjK8WEctLhx1OiLzJG",
       "voiceId": "BbvjK8WEctLhx1OiLzJG",
       "note": "2026-12-04: room 15 (BATYSKAF) — a wrong number (bat-p-zhov0): Chief Inspector Clouseau from the Pink Panther, attacked by Kato mid-sentence. One line, but clearly not the snail's brother, so his own voice. Czech: over the telephone, ~174 Hz (stable across pitch ranges), very fast. A light French accent for the character. Seed 1503 previews tracked 245-315 Hz (unstable over the telephone filter); second run (seed 1513, mid-range): 208 / 245 / 253 Hz; picked #0, the closest and the most stable across pitch-tracker ranges. Two design runs (~300 credits).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:01.452Z"
+      }
     },
     "answering-machine": {
       "version": 1,
@@ -296,7 +328,11 @@
       "generatedVoiceId": "pSeGuye3QAA1ybFJCiGv",
       "voiceId": "pSeGuye3QAA1ybFJCiGv",
       "note": "2026-12-04: room 15 (BATYSKAF) — the Roundfish family's answering machine (bat-p-zhov1), the other gag call. One line, a different person from the snail's brother. Czech: over the telephone, ~132 Hz, slow (2.5 syl/s) with long pauses, stiff. Neutral American. Previews of seed 1504: 121 / 134 / 132 Hz; picked #1 (#2 lost its last words in the preview). One design run (~145 credits).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:03.094Z"
+      }
     },
     "viking-chief": {
       "version": 2,
@@ -321,7 +357,11 @@
           "retired": "2026-12-04T20:48:45.857Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:56.953Z"
+      }
     },
     "viking-impatient": {
       "version": 2,
@@ -346,7 +386,11 @@
           "retired": "2026-12-04T20:49:48.592Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~240 Hz, picked 2026-12-04204907-s2605 #1 at 253 Hz. 2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~240 Hz, picked 2026-12-04204907-s2605 #1 at 253 Hz. 2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:04.567Z"
+      }
     },
     "viking-elder": {
       "version": 2,
@@ -371,7 +415,11 @@
           "retired": "2026-12-04T20:51:07.832Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~95 Hz, picked 2026-12-04205013-s2606 #1 at 100 Hz. 2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~95 Hz, picked 2026-12-04205013-s2606 #1 at 100 Hz. 2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:06.250Z"
+      }
     },
     "viking-youngster": {
       "version": 2,
@@ -396,7 +444,11 @@
           "retired": "2026-12-04T20:51:54.751Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~165 Hz, picked 2026-12-04205129-s2607 #2 at 165 Hz. 2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~165 Hz, picked 2026-12-04205129-s2607 #2 at 165 Hz. 2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:07.619Z"
+      }
     },
     "viking-coward": {
       "version": 2,
@@ -421,7 +473,11 @@
           "retired": "2026-12-04T20:52:50.617Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:08.983Z"
+      }
     },
     "viking-laugher": {
       "version": 2,
@@ -446,7 +502,11 @@
           "retired": "2026-12-04T20:54:38.572Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Tohle by mělo znít jako takovej groteskní smích.\"): target ~230 Hz, picked 2026-12-04205342-s2659 #0 at 251 Hz. 2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Tohle by mělo znít jako takovej groteskní smích.\"): target ~230 Hz, picked 2026-12-04205342-s2659 #0 at 251 Hz. 2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:10.259Z"
+      }
     },
     "viking-grump": {
       "version": 2,
@@ -471,7 +531,11 @@
           "retired": "2026-12-04T20:55:50.870Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits)."
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:11.541Z"
+      }
     },
     "dragon-head": {
       "version": 1,
@@ -483,7 +547,11 @@
       "generatedVoiceId": "xKo5o4PYpP7nTl9Gcgcp",
       "voiceId": "xKo5o4PYpP7nTl9Gcgcp",
       "note": "2026-12-04: room 17 (DRAKAR) — the longship's dragon figurehead (dr1-x-erik), answering the big fish's guesses about the ship's owner. Czech ~85 Hz, monotone (3 st), very fast (6.8 syl/s). Previews of seed 1708: 77 / 77 / 78 Hz (range 6.6 / 8.7 / 10 st); picked #0, the flattest and the fastest. One design run (~168 credits).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:12.704Z"
+      }
     }
   }
 }
