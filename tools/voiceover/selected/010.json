@@ -1,0 +1,62 @@
+{
+  "pt1-m-kostlivec": {
+    "take": "4b2997c677",
+    "recipe": "99456dc5f410",
+    "auto": true
+  },
+  "pt1-m-nemuzu": {
+    "take": "ccfdd31390",
+    "recipe": "9457605f1f83",
+    "auto": true
+  },
+  "pt1-m-parnicek": {
+    "take": "4b2997c677",
+    "recipe": "77ff8abaaf9c",
+    "auto": true
+  },
+  "pt1-m-predtucha": {
+    "take": "4b2997c677",
+    "recipe": "7385e68fea5f",
+    "auto": true
+  },
+  "pt1-m-vylezt0": {
+    "take": "ae712acfe7",
+    "recipe": "76937fabb34b",
+    "auto": true
+  },
+  "pt1-m-vylezt1": {
+    "take": "8d819ca848",
+    "recipe": "6ce4cffc9fdf",
+    "auto": true
+  },
+  "pt1-m-vylezt2": {
+    "take": "77a6a291f6",
+    "recipe": "b56ab5dc060c",
+    "auto": true
+  },
+  "pt1-v-pozor": {
+    "take": "346d00e084",
+    "recipe": "07c9e78147f7",
+    "auto": true
+  },
+  "pt1-v-predtucha": {
+    "take": "4b2997c677",
+    "recipe": "77f20e10d2df",
+    "auto": true
+  },
+  "pt1-v-pryc0": {
+    "take": "ae712acfe7",
+    "recipe": "6f7320f70c26",
+    "auto": true
+  },
+  "pt1-v-pryc1": {
+    "take": "8d819ca848",
+    "recipe": "f1d00eb4e2bf",
+    "auto": true
+  },
+  "pt1-v-valec": {
+    "take": "ccfdd31390",
+    "recipe": "80fb160be85c",
+    "auto": true
+  }
+}
