@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.25,
+  "creditsPerChar": 0.267,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -238,6 +238,27 @@
       "usedBefore": 531,
       "usedAfter": 846,
       "charsSent": 719
+    },
+    {
+      "at": "2026-12-04T14:09:29.416Z",
+      "command": "voice design parrot",
+      "usedBefore": 846,
+      "usedAfter": 999,
+      "charsSent": 153
+    },
+    {
+      "at": "2026-12-04T14:10:27.095Z",
+      "command": "voice design elk",
+      "usedBefore": 999,
+      "usedAfter": 1174,
+      "charsSent": 175
+    },
+    {
+      "at": "2026-12-04T14:12:53.681Z",
+      "command": "generate 11 --max-credits 3000",
+      "usedBefore": 1174,
+      "usedAfter": 1654,
+      "charsSent": 1091
     }
   ]
 }

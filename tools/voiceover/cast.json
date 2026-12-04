@@ -66,6 +66,30 @@
       "voiceId": "vK28pyAKfHq2AGAtCb6m",
       "note": "2026-12-04: room 9 (ZRC) — the submarine's automatic announcement when the torpedo charge is seated (zr-x-nabito, outside the dialogue queue). Czech ~111 Hz median, narrow range (8 st), slow and even (3.1 syl/s): a man's machine-like announcement. Previews of seed 909 (pitch tracked 60-300 Hz): 97 / 86 / 99 Hz; #0 dropped a word, #1 the lowest and slowest; picked #2, the closest to the Czech pitch. Neutral American: the Czech is a neutral announcer. One design run (138 credits).",
       "history": []
+    },
+    "parrot": {
+      "version": 1,
+      "name": "FF4E parrot",
+      "description": "A middle-aged man playing a parrot that served as an orderly on a German U-boat: a scratchy, raspy, slightly nasal tenor voice with a hint of a bird's squawk. Clipped, brisk and eager to please, with comic military zeal; obsequious when offering tea. Native German speaker with a natural German accent. Characterful but natural, not cartoonish. Clean, close-miked studio recording.",
+      "designText": "Jawohl, mein Herr! Sofort, mein Herr! Der Tee ist fertig, Herr Kapitän. Alles in Ordnung! Schnell, schnell, wir haben keine Zeit! Zum Wohl, meine Herren!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1101,
+      "generatedVoiceId": "yZjNDjq0NLlLaFeN4xS6",
+      "voiceId": "yZjNDjq0NLlLaFeN4xS6",
+      "note": "2026-12-04: room 11 (DEUTSCHE) — the U-boat's parrot (papouch), a German orderly barking orders and serving tea; all lines German. Czech: raspy and mostly unvoiced (the pitch tracker finds voice only on a few lines: ~133-212 Hz), clipped. German accent because the lines are German. Previews of seed 1101: 302 / 253 / 302 Hz; picked #1, the lowest and the only one Whisper heard as a foreign language rather than English-like gibberish. One design run (153 credits).",
+      "history": []
+    },
+    "elk": {
+      "version": 1,
+      "name": "FF4E elk",
+      "description": "A big, slow, middle-aged man playing a Russian elk: a mid-range, warm, slightly hoarse and chesty baritone, not very deep. Ponderous, drowsy and a little dim, mumbling to himself, then suddenly solemn and pompous like an old Soviet party orator. Native Russian speaker with a strong Russian accent. Characterful but natural, not cartoonish. Clean, close-miked studio recording.",
+      "designText": "Ya los... Ya nichevo nye znayu. Ya nichevo nye videl. Pozhalsta, izvinitye, tovarishchi. Zdes ochen kholodno i temno... Da zdravstvuyet rodina! Dorogiye druzya, ya prosto los.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1102,
+      "generatedVoiceId": "c1mROkVZyiclPUvUQhoc",
+      "voiceId": "c1mROkVZyiclPUvUQhoc",
+      "note": "2026-12-04: room 11 (DEUTSCHE) — the Russian elk (loos) mumbling transliterated Russian: I know nothing, long live the Soviet Union, a speech to the comrades. Czech: ~150-170 Hz typical (103-195), very slow (1.3-2.3 syl/s), mumbled, solemn in the slogans. Strong Russian accent because the lines are Russian. Previews of seed 1102: 150 / 232 / 115 Hz; picked #0, the Czech pitch and slow (19 s for the text). One design run (175 credits).",
+      "history": []
     }
   }
 }

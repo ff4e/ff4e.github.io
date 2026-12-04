@@ -71,6 +71,12 @@ export interface ScriptLine {
   czSec: number;
   /** Why the tags are what they are (Czech delivery, scene). */
   note?: string;
+  /**
+   * Why the English speech check cannot judge this line (German, transliterated Russian, a laugh,
+   * a stutter). Its takes are still transcribed for the record but never fail on the words, so a
+   * person has to listen to them in the studio.
+   */
+  unchecked?: string;
 }
 
 export interface Scene {

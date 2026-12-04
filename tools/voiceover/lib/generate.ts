@@ -13,7 +13,7 @@ import { boundaries } from './cut.js';
 import { dialogue, type Budget } from './eleven.js';
 import { lineRecipe, lineState, needsGeneration, sceneSeed, takeId, type LineState } from './recipe.js';
 import { loadCast, loadScript, loadSelected, loadTakes, saveSelected, saveTake, takeAudio, writeJson } from './store.js';
-import { roomCache, type Cast, type RoomScript, type Scene, type TakeMeta } from './types.js';
+import { roomCache, type Cast, type RoomScript, type Scene, type ScriptLine, type TakeMeta } from './types.js';
 import { ensureVoices } from './voices.js';
 import { matchesText, normWord, transcribe, whisperAvailable, words } from './whisper.js';
 
@@ -95,11 +95,7 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
     const file = takeAudio(room, line, take);
     encode(clip, file);
     let check: TakeMeta['check'] = null;
-    if (whisperAvailable()) {
-      const asr = transcribe(file);
-      const m = matchesText(plain(l.tagged), asr);
-      check = m.reason ? { asr, ok: m.ok, reason: m.reason } : { asr, ok: m.ok };
-    }
+    if (whisperAvailable()) check = speechCheck(l, transcribe(file));
     const meta: TakeMeta = {
       take, line, scene: scene.id, recipe: lineRecipe(cast, script, line), model: cast.model, speaker: l.speaker,
       voiceVersion: cast.voices[l.speaker]!.version, voiceId: cast.voices[l.speaker]!.voiceId, settings: cast.dialogue,
@@ -108,9 +104,16 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
     saveTake(room, meta);
     metas.push(meta);
     const how = k > 0 ? ` cut:${cuts[k - 1]!.how}` : '';
-    console.log(`    ${line.padEnd(22)} ${meta.dur.toFixed(2)}s${how} ${check ? (check.ok ? 'ok' : `FAIL (${check.reason}): "${check.asr}"`) : 'unchecked'}`);
+    console.log(`    ${line.padEnd(22)} ${meta.dur.toFixed(2)}s${how} ${check ? (check.ok ? (check.reason ? `unchecked: "${check.asr}"` : 'ok') : `FAIL (${check.reason}): "${check.asr}"`) : 'unchecked'}`);
   });
   return metas;
+}
+
+/** The check of one take: its words against the line, unless the line says the English check cannot hear it. */
+export function speechCheck(line: ScriptLine, asr: string): NonNullable<TakeMeta['check']> {
+  if (line.unchecked) return { asr, ok: true, reason: `not checked: ${line.unchecked}` };
+  const m = matchesText(plain(line.tagged), asr);
+  return m.reason ? { asr, ok: m.ok, reason: m.reason } : { asr, ok: m.ok };
 }
 
 const round = (x: number): number => Math.round(x * 100) / 100;

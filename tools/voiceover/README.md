@@ -126,5 +126,7 @@ built files give the difference. That is a game change, not something the audio 
 - Generation is not deterministic, and ElevenLabs keeps changing the model. A line remade months later may sound slightly
   different from its neighbours. For a big change, remake the character's whole set.
 - The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
+- The check is English only. A line it cannot hear (German, transliterated Russian, a laugh, a stutter) gets `unchecked`
+  with the reason in `script/NNN.json`: its takes are still transcribed, but never fail on the words, so listen to them.
 - Not done yet: a real voice-language setting in the game (today only `?voice=en`), shipping the English packages, and
   the English-specific demo holds for KUFRIK.

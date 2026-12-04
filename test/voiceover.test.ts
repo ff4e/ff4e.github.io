@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { boundaries, pauseCut, wordCut } from '../tools/voiceover/lib/cut.js';
-import { plannedScenes } from '../tools/voiceover/lib/generate.js';
+import { plannedScenes, speechCheck } from '../tools/voiceover/lib/generate.js';
 import { spokenWords } from '../tools/voiceover/lib/studio.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
@@ -102,6 +102,13 @@ describe('voice-over speech check', () => {
     expect(matchesText('The impact created cave-in! It is in one bathyscaph.', 'The impact created Kaven! It is in one bath-a-scaph.').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
+  });
+
+  it('does not fail a line the English check cannot hear, but keeps what it heard', () => {
+    const line = { speaker: 'parrot', cz: '', text: 'Jawohl, mein Herr!', tagged: '[barking] Jawohl, mein Herr!', czSec: 1 };
+    expect(speechCheck(line, 'Yeah, Walmart, Hare!').ok).toBe(false);
+    expect(speechCheck({ ...line, unchecked: 'German' }, 'Yeah, Walmart, Hare!'))
+      .toEqual({ asr: 'Yeah, Walmart, Hare!', ok: true, reason: 'not checked: German' });
   });
 });
 
