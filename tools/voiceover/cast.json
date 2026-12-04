@@ -592,6 +592,18 @@
       "voiceId": "09hbkgmacU5Fp8ogMwRK",
       "history": [],
       "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits)."
+    },
+    "elevator-old-man": {
+      "version": 1,
+      "name": "FF4E elevator-old-man",
+      "description": "An old man in his seventies with a high, thin, reedy and crackly voice that keeps breaking into a wavering falsetto, clearly higher than an ordinary man's voice; not warm, not deep, not raspy-low. A lonely, cranky old man living in the elevator houses of a sunken city: in one he hoots and wails like a would-be ghost to get the visitors' attention; in another he is shrill and jumpy, shooing away the fish who crowd him and threatening to scream. A plain, characterful old man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Hoo, hooooo, hoooo... I'm over heeeere... Hoooo, if you want, I'll tell you how to solve all the levels... Hooo, I know why the city sank! Why isn't anyone paying attention to me? Hush, hush! Don't come near! I'll scream if you touch me. Help! Leave me alone and get lost! Yuck, don't nibble me! I'll initiate a dark ritual!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2001,
+      "generatedVoiceId": "Y6q39dKIuW2Xbj9PvGhD",
+      "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+      "history": [],
+      "note": "2026-12-04: rooms 20 (ZDVIZ1) and 28 (ZDVIZ2) — the old man (dedek) of the city's elevator houses: in room 20 he hoots like a would-be ghost for attention (zd1-x-huhu*), in room 28 he shoos the crowding fish away and threatens to scream (zd2-x-*). The same role in both rooms' scripts (dedek, subtitle colour l) and an overlapping Czech pitch, so one voice. Czech: room 20 ~214-315 Hz, slow wailing; room 28 ~200-350 Hz, shrill, cracking, half unvoiced. Previews of seed 2001: 272 / 166 / 298 Hz; picked #0, the closest to the Czech (~250-290) and lively; #2 dropped a word, #1 far too low and slow. One design run (~330 credits)."
     }
   }
 }

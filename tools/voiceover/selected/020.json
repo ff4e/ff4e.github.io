@@ -1,0 +1,62 @@
+{
+  "zd1-m-cesta": {
+    "take": "a41ae3a1f7",
+    "recipe": "ef22453bd513",
+    "auto": true
+  },
+  "zd1-m-dolu": {
+    "take": "5d72721158",
+    "recipe": "fadba0458079",
+    "auto": true
+  },
+  "zd1-m-last": {
+    "take": "6cc6f38c84",
+    "recipe": "6e7f9ae9bd92",
+    "auto": true
+  },
+  "zd1-m-poved": {
+    "take": "bccbbe658a",
+    "recipe": "625aac810ea9",
+    "auto": true
+  },
+  "zd1-m-slap": {
+    "take": "0b06cb8d0c",
+    "recipe": "9662bf8a4c49",
+    "auto": true
+  },
+  "zd1-m-stejne": {
+    "take": "a140ca90f3",
+    "recipe": "fc3163dc90af",
+    "auto": true
+  },
+  "zd1-m-tlac": {
+    "take": "ca330c987a",
+    "recipe": "e1a5a38a1218",
+    "auto": true
+  },
+  "zd1-v-civil": {
+    "take": "5d72721158",
+    "recipe": "5e190e9dd293",
+    "auto": true
+  },
+  "zd1-v-krecek": {
+    "take": "0b06cb8d0c",
+    "recipe": "ed7cc688fbb9",
+    "auto": true
+  },
+  "zd1-v-lebka": {
+    "take": "a140ca90f3",
+    "recipe": "6d7f5e639dc1",
+    "auto": true
+  },
+  "zd1-v-styd": {
+    "take": "bccbbe658a",
+    "recipe": "f193cb843024",
+    "auto": true
+  },
+  "zd1-v-talis": {
+    "take": "6cc6f38c84",
+    "recipe": "08b25b5fa4f0",
+    "auto": true
+  }
+}

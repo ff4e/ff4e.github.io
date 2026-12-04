@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.452,
+  "creditsPerChar": 0.455,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -931,6 +931,27 @@
       "usedBefore": 23456,
       "usedAfter": 23900,
       "charsSent": 656
+    },
+    {
+      "at": "2026-12-04T22:18:42.882Z",
+      "command": "voice design elevator-old-man",
+      "usedBefore": 24044,
+      "usedAfter": 24368,
+      "charsSent": 324
+    },
+    {
+      "at": "2026-12-04T22:19:17.014Z",
+      "command": "voice studio: samples elevator-old-man",
+      "usedBefore": 24368,
+      "usedAfter": 24453,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-04T22:20:00.730Z",
+      "command": "generate 20 --max-credits 3000",
+      "usedBefore": 24368,
+      "usedAfter": 24711,
+      "charsSent": 779
     }
   ]
 }
