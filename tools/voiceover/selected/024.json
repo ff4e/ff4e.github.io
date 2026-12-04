@@ -1,0 +1,52 @@
+{
+  "dir-m-rada0": {
+    "take": "932491aa71",
+    "recipe": "cc61decf4958",
+    "auto": true
+  },
+  "dir-m-rada1": {
+    "take": "932491aa71",
+    "recipe": "cca7d5e76c95",
+    "auto": true
+  },
+  "dir-m-rada2": {
+    "take": "932491aa71",
+    "recipe": "7ae16d9c8d6f",
+    "auto": true
+  },
+  "dir-m-rada3": {
+    "take": "3a3cf57473",
+    "recipe": "6b4b6f0057c3",
+    "auto": true
+  },
+  "dir-m-rada4": {
+    "take": "3a3cf57473",
+    "recipe": "cb4d51623979",
+    "auto": true
+  },
+  "dir-v-rada0": {
+    "take": "932491aa71",
+    "recipe": "8097ee3c0557",
+    "auto": true
+  },
+  "dir-v-rada1": {
+    "take": "932491aa71",
+    "recipe": "701f4ca67acf",
+    "auto": true
+  },
+  "dir-v-rada2": {
+    "take": "3a3cf57473",
+    "recipe": "b0eff59eceaa",
+    "auto": true
+  },
+  "dir-v-rada3": {
+    "take": "3a3cf57473",
+    "recipe": "0576f5e4e58e",
+    "auto": true
+  },
+  "dir-v-rada4": {
+    "take": "826c459139",
+    "recipe": "6cef20814356",
+    "auto": true
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "room": 24,
+  "name": "DIRY",
+  "lines": {
+    "dir-m-rada0": {
+      "speaker": "small",
+      "cz": "Nech si ty rady.",
+      "text": "Stuff yourself with your advice.",
+      "tagged": "[annoyed] Stuff yourself with your advice.",
+      "czSec": 3.23,
+      "note": "Czech: average, narrow: annoyed"
+    },
+    "dir-m-rada1": {
+      "speaker": "small",
+      "cz": "To víme i bez tebe.",
+      "text": "We know that very well.",
+      "tagged": "[impatiently] We know that very well.",
+      "czSec": 2,
+      "note": "Czech: high (z +1.3), loud: impatient"
+    },
+    "dir-m-rada2": {
+      "speaker": "small",
+      "cz": "Běž se vycpat.",
+      "text": "Get lost.",
+      "tagged": "[muttering] Get lost.",
+      "czSec": 1.52,
+      "note": "Czech: low (z -1.2), quiet (z -1.8): muttered"
+    },
+    "dir-m-rada3": {
+      "speaker": "small",
+      "cz": "Pomalu mi dochází trpělivost.",
+      "text": "My patience is running out.",
+      "tagged": "[irritated] My patience is running out.",
+      "czSec": 2.38,
+      "note": "Czech: fast (z +1.5), a wide range: irritated"
+    },
+    "dir-m-rada4": {
+      "speaker": "small",
+      "cz": "Grrr... asi ji brzy něčím majznu.",
+      "text": "Arrgh... I'll smash it to pieces.",
+      "tagged": "[fuming] Arrgh... I'll smash it to pieces.",
+      "czSec": 3.29,
+      "note": "Czech: high, a huge range (31 st), slow: a growl, then a threat",
+      "unchecked": "a growl before the words (Whisper drops it or writes Ugh)"
+    },
+    "dir-v-rada0": {
+      "speaker": "big",
+      "cz": "Nevšímej si jí, ať si tlachá.",
+      "text": "Ignore it, let it talk.",
+      "tagged": "[calmly] Ignore it, let it talk.",
+      "czSec": 3.01,
+      "note": "Czech: quiet (z -1.8), slow: calm"
+    },
+    "dir-v-rada1": {
+      "speaker": "big",
+      "cz": "Nech nás v klidu přemýšlet.",
+      "text": "Let us think.",
+      "tagged": "[firmly] Let us think.",
+      "czSec": 2.41,
+      "note": "Czech: high for him (z +1.2), narrow, loud: firm"
+    },
+    "dir-v-rada2": {
+      "speaker": "big",
+      "cz": "To jsi nám zase poradila.",
+      "text": "This was some advice, again.",
+      "tagged": "[dryly] This was some advice, again.",
+      "czSec": 2.61,
+      "note": "Czech: fast (z +1.5), loud: dry sarcasm"
+    },
+    "dir-v-rada3": {
+      "speaker": "big",
+      "cz": "Ach jo, škoda že nemám uši. Zacpal bych si je.",
+      "text": "I am sorry I have no ears. I could plug them.",
+      "tagged": "[sighs] I am sorry I have no ears. I could plug them.",
+      "czSec": 3.89,
+      "note": "Czech: average: a weary sigh"
+    },
+    "dir-v-rada4": {
+      "speaker": "big",
+      "cz": "Už těch jejích nesmyslů mám po krk.",
+      "text": "I am fed up to my gills with its nonsenses.",
+      "tagged": "[exasperated] I am fed up to my gills with its nonsenses.",
+      "czSec": 2.8,
+      "note": "Czech: high for him (z +1.2), narrow: exasperated"
+    },
+    "dir-hs-uvod0": {
+      "speaker": "city-ruler",
+      "cz": "Nejjednodušší by bylo",
+      "text": "It would be easiest if you",
+      "tagged": "[helpfully] It would be easiest if you",
+      "czSec": 2.66,
+      "note": "Czech: low for him (z -2.1), loud: a helpful start"
+    },
+    "dir-hs-uvod1": {
+      "speaker": "city-ruler",
+      "cz": "Určitě by pomohlo",
+      "text": "You would be better off if you",
+      "tagged": "[helpfully] You would be better off if you",
+      "czSec": 2.75,
+      "note": "Czech: slow (z -1.3), quiet: helpful"
+    },
+    "dir-hs-uvod2": {
+      "speaker": "city-ruler",
+      "cz": "Možná by nebylo špatné",
+      "text": "It would help you if you",
+      "tagged": "[kindly] It would help you if you",
+      "czSec": 3.13,
+      "note": "Czech: low (z -1.7), slow, loud: kind"
+    },
+    "dir-hs-uvod3": {
+      "speaker": "city-ruler",
+      "cz": "Mám takový nápad. Co zkusit",
+      "text": "I have an idea. What if you",
+      "tagged": "[brightly] I have an idea. What if you",
+      "czSec": 4.3,
+      "note": "Czech: high (z +1.2), slowest (z -2.1), 0.35 s pause: bright"
+    },
+    "dir-hs-uvod4": {
+      "speaker": "city-ruler",
+      "cz": "Promiňte, že vám do toho mluvím, ale co takhle",
+      "text": "Sorry to interrupt, but what if you",
+      "tagged": "[politely] Sorry to interrupt, but what if you",
+      "czSec": 5.6,
+      "note": "Czech: slow, two short pauses: polite"
+    },
+    "dir-hs-konec0": {
+      "speaker": "city-ruler",
+      "cz": "vybourat nějakou tu zeď.",
+      "text": "demolish some wall.",
+      "tagged": "demolish some wall.",
+      "czSec": 3.48,
+      "note": "Czech: narrow: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec1": {
+      "speaker": "city-ruler",
+      "cz": "vylomit pár kamenů ze zdi a ucpat ty díry.",
+      "text": "break off few stones from the wall and plug the holes with them.",
+      "tagged": "break off few stones from the wall and plug the holes with them.",
+      "czSec": 5.63,
+      "note": "Czech: a huge range (23 st): untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec2": {
+      "speaker": "city-ruler",
+      "cz": "něčím ucpat ty díry, aby vám tam nezapadla ta zahnutá ocel.",
+      "text": "plug those holes with something so that that hooked steel wouldn't get stuck there.",
+      "tagged": "plug those holes with something so that that hooked steel wouldn't get stuck there.",
+      "czSec": 6.92,
+      "note": "Czech: loud, brisk: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec3": {
+      "speaker": "city-ruler",
+      "cz": "rozbít ten sloupek u východu.",
+      "text": "smash that pillar by the exit.",
+      "tagged": "smash that pillar by the exit.",
+      "czSec": 3.75,
+      "note": "Czech: high, narrow: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec4": {
+      "speaker": "city-ruler",
+      "cz": "uříznout kus té zahnuté oceli.",
+      "text": "saw off some of that hooked steel.",
+      "tagged": "saw off some of that hooked steel.",
+      "czSec": 4.12,
+      "note": "Czech: loud, narrow: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec5": {
+      "speaker": "city-ruler",
+      "cz": "nějak ty předměty přeskládat, abyste mohly odjet z místnosti.",
+      "text": "rearrange the objects so that you can swim out.",
+      "tagged": "rearrange the objects so that you can swim out.",
+      "czSec": 6.06,
+      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec6": {
+      "speaker": "city-ruler",
+      "cz": "celé to nějak vyřešit a pustit se do dalších místností.",
+      "text": "solve it somehow and get to the next level.",
+      "tagged": "solve it somehow and get to the next level.",
+      "czSec": 6.21,
+      "note": "Czech: quiet, a wider range: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec7": {
+      "speaker": "city-ruler",
+      "cz": "opravdu pořádně se nad tím zamyslet.",
+      "text": "start to think about it really hard.",
+      "tagged": "start to think about it really hard.",
+      "czSec": 4.19,
+      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence"
+    },
+    "dir-hs-konec8": {
+      "speaker": "city-ruler",
+      "cz": "nějak zkusit odjet tou dírou nalevo.",
+      "text": "swim out through that hole on the left.",
+      "tagged": "swim out through that hole on the left.",
+      "czSec": 4.46,
+      "note": "Czech: average: untagged: it continues the uvod line's sentence"
+    }
+  },
+  "scenes": [
+    {
+      "id": "replies-early",
+      "lines": [
+        "dir-m-rada0",
+        "dir-v-rada0",
+        "dir-m-rada1",
+        "dir-v-rada1",
+        "dir-m-rada2"
+      ],
+      "delays": [
+        5,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source": "src/rooms/diry.ts — a fish's reply after a hint: adddel(random(10)), then addm/addv(0, rada + (random(count+1)-1)), the index growing with the number of hints; separate hints (gap 25 nominal)"
+    },
+    {
+      "id": "replies-late",
+      "lines": [
+        "dir-v-rada2",
+        "dir-m-rada3",
+        "dir-v-rada3",
+        "dir-m-rada4",
+        "dir-v-rada4"
+      ],
+      "delays": [
+        5,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source": "src/rooms/diry.ts — the later replies (random(6) from the fifth hint); separate hints"
+    },
+    {
+      "id": "hints-a",
+      "lines": [
+        "dir-hs-uvod0",
+        "dir-hs-konec0",
+        "dir-hs-uvod1",
+        "dir-hs-konec1"
+      ],
+      "delays": [
+        20,
+        0,
+        300,
+        0
+      ],
+      "source": "src/rooms/diry.ts — the ruler's two-part hint (after (random(200)+100)*(count+2) quiet ticks): addd(20, uvod + random(4), never twice in a row: then 4), addd(0, konec + one of 9 not used yet); the next hint is hundreds of ticks later"
+    },
+    {
+      "id": "hints-b",
+      "lines": [
+        "dir-hs-uvod2",
+        "dir-hs-konec2",
+        "dir-hs-uvod3",
+        "dir-hs-konec3"
+      ],
+      "delays": [
+        20,
+        0,
+        300,
+        0
+      ],
+      "source": "src/rooms/diry.ts — the ruler's two-part hint (after (random(200)+100)*(count+2) quiet ticks): addd(20, uvod + random(4), never twice in a row: then 4), addd(0, konec + one of 9 not used yet); the next hint is hundreds of ticks later"
+    },
+    {
+      "id": "hints-c",
+      "lines": [
+        "dir-hs-uvod4",
+        "dir-hs-konec4",
+        "dir-hs-uvod0",
+        "dir-hs-konec5"
+      ],
+      "delays": [
+        20,
+        0,
+        300,
+        0
+      ],
+      "source": "src/rooms/diry.ts — the ruler's two-part hint (after (random(200)+100)*(count+2) quiet ticks): addd(20, uvod + random(4), never twice in a row: then 4), addd(0, konec + one of 9 not used yet); the next hint is hundreds of ticks later"
+    },
+    {
+      "id": "hints-d",
+      "lines": [
+        "dir-hs-uvod1",
+        "dir-hs-konec6",
+        "dir-hs-uvod2",
+        "dir-hs-konec7"
+      ],
+      "delays": [
+        20,
+        0,
+        300,
+        0
+      ],
+      "source": "src/rooms/diry.ts — the ruler's two-part hint (after (random(200)+100)*(count+2) quiet ticks): addd(20, uvod + random(4), never twice in a row: then 4), addd(0, konec + one of 9 not used yet); the next hint is hundreds of ticks later"
+    },
+    {
+      "id": "hints-e",
+      "lines": [
+        "dir-hs-uvod3",
+        "dir-hs-konec8"
+      ],
+      "delays": [
+        20,
+        0
+      ],
+      "source": "src/rooms/diry.ts — the ruler's two-part hint (after (random(200)+100)*(count+2) quiet ticks): addd(20, uvod + random(4), never twice in a row: then 4), addd(0, konec + one of 9 not used yet); the next hint is hundreds of ticks later"
+    }
+  ]
+}
