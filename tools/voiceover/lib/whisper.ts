@@ -49,13 +49,15 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // room 7: an article-less "cave-in" heard as one word, and "bathyscaph" heard as "bath-a-scaph" (compared joined)
   kaven: 'cavein', caven: 'cavein', bathyscaph: 'bathascaph',
   // room 12: the FFT's "beatiful"; room 13: the Czech spelling of drakkar
-  beautiful: 'beatiful', drakar: 'drakkar',
+  beautiful: 'beatiful', drakar: 'drakkar', drakars: 'drakkars',
   // room 14: the plane "Atlantobus" heard as "Atlanta bus" (compared joined)
   atlanta: 'atlanto',
   // room 15: the FFT's homophone typos "I can't here you" and "not know" (for now), said as written; and a name
   hear: 'here', know: 'no', cluso: 'clouseau',
   // room 16: bathyscaph written without its h, and the homophone "see" for "sea"
-  bathyscap: 'bathascaph', see: 'sea' };
+  bathyscap: 'bathascaph', see: 'sea',
+  // room 17: Norse names and a drawn-out sigh as Whisper writes them, and "aunt" said the American way
+  dracars: 'drakkars', erik: 'eric', leaf: 'leif', snore: 'snorr', ant: 'aunt', ahhh: 'ah' };
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');

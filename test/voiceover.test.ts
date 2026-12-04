@@ -101,10 +101,12 @@ describe('voice-over speech check', () => {
     expect(matchesText("I can see it now: 'Shell Meets Flowerpot'. That's it.", 'I can see it now. Shell meets flower pot. That\'s it.').ok).toBe(true);
     expect(matchesText('The impact created cave-in! It is in one bathyscaph.', 'The impact created Kaven! It is in one bath-a-scaph.').ok).toBe(true);
     expect(matchesText('And a beatiful one, too.', 'And a beautiful one, too.').ok).toBe(true);
-    expect(matchesText("Sure, it's a drakkar.", "Sure, it's a Drakar.").ok).toBe(true);
+    expect(matchesText("Sure, it's a drakkar. The earliest drakkars.", "Sure, it's a Drakar. The earliest drakars.").ok).toBe(true);
     expect(matchesText('A wreck of civilian airplane Atlantobus.', 'A wreck of civilian airplane Atlanta bus.').ok).toBe(true);
     expect(matchesText("I can't here you. Oh no, not know, Kato. Clouseau speaking.", "I can't hear you. Oh no, not no, Kato. Cluso speaking.").ok).toBe(true);
     expect(matchesText('From bathyscaph to tank. Sea amphibious tank?', 'From bathyscap to tank. See amphibious tank?').ok).toBe(true);
+    expect(matchesText('Ahhh, the earliest drakkars of Eric. The great-uncle of Leif, the aunt of Snorr.',
+      'Ah, the earliest Dracars of Erik. The great uncle of Leaf, the ant of Snore.').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });

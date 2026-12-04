@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.339,
+  "creditsPerChar": 0.371,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -392,6 +392,90 @@
       "usedBefore": 7032,
       "usedAfter": 7200,
       "charsSent": 382
+    },
+    {
+      "at": "2026-12-04T14:42:19.604Z",
+      "command": "voice design viking-chief",
+      "usedBefore": 7200,
+      "usedAfter": 7350,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T14:43:19.246Z",
+      "command": "voice design viking-impatient",
+      "usedBefore": 7350,
+      "usedAfter": 7493,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-04T14:44:20.590Z",
+      "command": "voice design viking-elder",
+      "usedBefore": 7493,
+      "usedAfter": 7639,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T14:45:23.118Z",
+      "command": "voice design viking-youngster",
+      "usedBefore": 7639,
+      "usedAfter": 7639,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T14:46:34.395Z",
+      "command": "voice design viking-coward",
+      "usedBefore": 7785,
+      "usedAfter": 7785,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:46:59.427Z",
+      "command": "voice design viking-laugher",
+      "usedBefore": 7785,
+      "usedAfter": 8073,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T14:47:52.163Z",
+      "command": "voice design viking-grump",
+      "usedBefore": 8073,
+      "usedAfter": 8221,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:48:51.681Z",
+      "command": "voice design dragon-head",
+      "usedBefore": 8221,
+      "usedAfter": 8221,
+      "charsSent": 168
+    },
+    {
+      "at": "2026-12-04T14:49:26.471Z",
+      "command": "voice design viking-laugher",
+      "usedBefore": 8221,
+      "usedAfter": 8529,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T14:55:31.248Z",
+      "command": "generate 17 --max-credits 5000",
+      "usedBefore": 8529,
+      "usedAfter": 10780,
+      "charsSent": 5114
+    },
+    {
+      "at": "2026-12-04T14:56:56.488Z",
+      "command": "generate 17 --max-credits 2000",
+      "usedBefore": 10780,
+      "usedAfter": 11457,
+      "charsSent": 1538
+    },
+    {
+      "at": "2026-12-04T14:57:47.628Z",
+      "command": "generate 17 --max-credits 800 --attempts 2",
+      "usedBefore": 11457,
+      "usedAfter": 11637,
+      "charsSent": 409
     }
   ]
 }
