@@ -1,0 +1,62 @@
+{
+  "pt2-m-hrac": {
+    "take": "5f6e8d98dc",
+    "recipe": "c42a3c35ee80",
+    "auto": true
+  },
+  "pt2-m-parnik": {
+    "take": "5f6e8d98dc",
+    "recipe": "a5ce38366b1d",
+    "auto": true
+  },
+  "pt2-m-piknik0": {
+    "take": "ecaceede39",
+    "recipe": "c4194caa8710",
+    "auto": true
+  },
+  "pt2-m-piknik1": {
+    "take": "6bca8e8c6d",
+    "recipe": "939e8e3b2e0d",
+    "auto": true
+  },
+  "pt2-m-piknik2": {
+    "take": "a34c66484c",
+    "recipe": "01758086f6f2",
+    "auto": true
+  },
+  "pt2-m-piknik3": {
+    "take": "a34c66484c",
+    "recipe": "5762eef310ef",
+    "auto": true
+  },
+  "pt2-v-minule0": {
+    "take": "f6cf32e862",
+    "recipe": "fac867830971",
+    "auto": true
+  },
+  "pt2-v-minule1": {
+    "take": "f6cf32e862",
+    "recipe": "e2593d06f44c",
+    "auto": true
+  },
+  "pt2-v-nemohou0": {
+    "take": "ecaceede39",
+    "recipe": "85aa9d4a20de",
+    "auto": true
+  },
+  "pt2-v-nemohou1": {
+    "take": "6bca8e8c6d",
+    "recipe": "76f0d6b161ac",
+    "auto": true
+  },
+  "pt2-v-unaveni1": {
+    "take": "6bca8e8c6d",
+    "recipe": "d3e384444777",
+    "auto": true
+  },
+  "pt2-v-zmena": {
+    "take": "5f6e8d98dc",
+    "recipe": "3dbe382d118b",
+    "auto": true
+  }
+}

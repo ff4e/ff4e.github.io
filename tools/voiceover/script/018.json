@@ -1,0 +1,178 @@
+{
+  "room": 18,
+  "name": "PARTY2",
+  "lines": {
+    "pt2-m-parnik": {
+      "speaker": "small",
+      "cz": "Zase ten přízračný parník.",
+      "text": "That ghostly boat, again.",
+      "tagged": "[uneasy] That ghostly boat, again.",
+      "czSec": 2.89,
+      "note": "Czech: high (z +1.3), very slow (z -2), narrow range: uneasy to see it again"
+    },
+    "pt2-v-zmena": {
+      "speaker": "big",
+      "cz": "Vidíš? Něco se změnilo, zatímco jsme byli pryč. Říkám ti, že nás někdo pozoruje.",
+      "text": "Can you see it? Something has changed while we were away. I tell you, somebody is watching us.",
+      "tagged": "[suspicious] Can you see it? Something has changed while we were away. I tell you, somebody is watching us.",
+      "czSec": 6.92,
+      "note": "Czech: highish, two pauses: suspicious"
+    },
+    "pt2-m-hrac": {
+      "speaker": "small",
+      "cz": "Co se na nás pořád díváš? Nevidíš, že nás to znervózňuje?",
+      "text": "Why do you keep looking at us? Can't you see it makes us nervous?",
+      "tagged": "[a little annoyed] Why do you keep looking at us? Can't you see it makes us nervous?",
+      "czSec": 5.29,
+      "note": "Czech: loudest of hers (z +1.9), high, a pause: she turns to the player"
+    },
+    "pt2-m-piknik0": {
+      "speaker": "small",
+      "cz": "Koukám, že ten jejich piknik už pomalu končí.",
+      "text": "It looks like their picnic is coming to an end.",
+      "tagged": "It looks like their picnic is coming to an end.",
+      "czSec": 3.88,
+      "note": "Czech: low-ish, narrow range: plain, no tag"
+    },
+    "pt2-m-piknik1": {
+      "speaker": "small",
+      "cz": "Už mají po pikniku.",
+      "text": "The picnic is over.",
+      "tagged": "[dryly] The picnic is over.",
+      "czSec": 1.93,
+      "note": "Czech: low (z -1.2), quiet, wide range (z +1.4): dry"
+    },
+    "pt2-m-piknik2": {
+      "speaker": "small",
+      "cz": "Tohle tu zbylo po pikniku.",
+      "text": "That's all that is left from the picnic.",
+      "tagged": "That's all that is left from the picnic.",
+      "czSec": 2.35,
+      "note": "Czech: mid, fastish: plain, no tag"
+    },
+    "pt2-m-piknik3": {
+      "speaker": "small",
+      "cz": "Měli tu takový piknik u dna.",
+      "text": "They have had a kind of picnic by the bottom.",
+      "tagged": "They have had a kind of picnic by the bottom.",
+      "czSec": 2.57,
+      "note": "Czech: flat (2.6 st, z -1.4): no tag"
+    },
+    "pt2-v-unaveni0": {
+      "speaker": "big",
+      "cz": "Zdá se, že ti výletníci jsou poněkud společensky unaveni.",
+      "text": "I think that those party-goers are little bit tired.",
+      "tagged": "[deadpan] I think that those party-goers are little bit tired.",
+      "czSec": 4.55,
+      "note": "Czech: quiet (z -1.4), narrow range (z -1.6): a deadpan euphemism for the skeletons. UNRESOLVED: in all 11 takes the model fixed the FFT's grammar to \"are a little bit\" (also with LITTLE in capitals and with \"little-bit\" hyphenated), so no take is selected and the game keeps the Czech line"
+    },
+    "pt2-v-unaveni1": {
+      "speaker": "big",
+      "cz": "Ti už mají opravdu dost.",
+      "text": "Yes, they have had enough.",
+      "tagged": "[dryly] Yes, they have had enough.",
+      "czSec": 2.09,
+      "note": "Czech: wide range (z +1.8): dry"
+    },
+    "pt2-v-nemohou0": {
+      "speaker": "big",
+      "cz": "Myslím, že ti už nemají náladu nějak nám ublížit.",
+      "text": "I think they cannot think about harming us now.",
+      "tagged": "[reassuring] I think they cannot think about harming us now.",
+      "czSec": 4.3,
+      "note": "Czech: loud (z +1.2), slowish: reassuring"
+    },
+    "pt2-v-nemohou1": {
+      "speaker": "big",
+      "cz": "Myslím, že ti už nám nic udělat nemohou.",
+      "text": "I think they are quite harmless now.",
+      "tagged": "[dryly] I think they are quite harmless now.",
+      "czSec": 3.33,
+      "note": "Czech: loud, narrow range: dry"
+    },
+    "pt2-v-minule0": {
+      "speaker": "big",
+      "cz": "To nebude tak jednoduché jako minule.",
+      "text": "It won't be that easy like the last time.",
+      "tagged": "[a little grim] It won't be that easy like the last time.",
+      "czSec": 2.54,
+      "note": "Czech: his lowest (z -2.1), very fast (z +2.3), loud: grim"
+    },
+    "pt2-v-minule1": {
+      "speaker": "big",
+      "cz": "Zdá se, že to bude trochu složitější.",
+      "text": "It seems it's going to be more difficult this time.",
+      "tagged": "[thoughtfully] It seems it's going to be more difficult this time.",
+      "czSec": 2.71,
+      "note": "Czech: high for him (z +1.1): thinking ahead"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "pt2-m-parnik",
+        "pt2-v-zmena",
+        "pt2-m-hrac"
+      ],
+      "delays": [
+        15,
+        25,
+        6
+      ],
+      "source": "src/rooms/party2.ts — room_uvod: adddel(10+random(10)), addm(0, parnik), addv(random(30)+10, zmena), then (third choice) addset(busy.little) and addm(5, hrac): she turns to the player"
+    },
+    {
+      "id": "picnic-a",
+      "lines": [
+        "pt2-m-piknik0",
+        "pt2-v-unaveni0",
+        "pt2-v-nemohou0"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/party2.ts — with both windows shut, a 50-100 tick countdown before each: addm(20, piknik + random(4)), then addv(20, unaveni + random(2)), then addv(20, nemohou + random(2)) (gaps 25 nominal)"
+    },
+    {
+      "id": "picnic-b",
+      "lines": [
+        "pt2-m-piknik1",
+        "pt2-v-unaveni1",
+        "pt2-v-nemohou1"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/party2.ts — the same chain with the other variants"
+    },
+    {
+      "id": "picnic-c",
+      "lines": [
+        "pt2-m-piknik2",
+        "pt2-m-piknik3"
+      ],
+      "delays": [
+        20,
+        25
+      ],
+      "source": "src/rooms/party2.ts — the other two piknik variants (alternatives, one per visit)"
+    },
+    {
+      "id": "harder",
+      "lines": [
+        "pt2-v-minule0",
+        "pt2-v-minule1"
+      ],
+      "delays": [
+        20,
+        25
+      ],
+      "source": "src/rooms/party2.ts — room_otezkosti: once the steel tube is pushed to x >= 23: addv(20, minule + random(2)) (alternatives, one per visit)"
+    }
+  ]
+}
