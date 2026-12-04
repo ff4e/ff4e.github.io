@@ -1,0 +1,82 @@
+{
+  "zr-m-komu": {
+    "take": "25a53428fd",
+    "recipe": "e1d30206adba",
+    "auto": true
+  },
+  "zr-m-nepovykuj": {
+    "take": "1449fa8b2e",
+    "recipe": "792c8da4b8b2",
+    "auto": true
+  },
+  "zr-m-nervi": {
+    "take": "6632d952eb",
+    "recipe": "0a652d0a0af5",
+    "auto": true
+  },
+  "zr-m-obliceje": {
+    "take": "e7e4497c0a",
+    "recipe": "dbc9dc36bee0",
+    "auto": true
+  },
+  "zr-m-pockej": {
+    "take": "0f3cd628a7",
+    "recipe": "1b4acc1bb1f1",
+    "auto": true
+  },
+  "zr-m-prestan": {
+    "take": "e7e4497c0a",
+    "recipe": "05430aab2857",
+    "auto": true
+  },
+  "zr-m-tadyjsem": {
+    "take": "36afd70dd1",
+    "recipe": "643e71b75168",
+    "auto": true
+  },
+  "zr-m-takfajn": {
+    "take": "cc2ad4fb86",
+    "recipe": "d0b2dffa8845",
+    "auto": true
+  },
+  "zr-m-tojeon": {
+    "take": "dcb56ffa10",
+    "recipe": "2f09f9a5a1ee",
+    "auto": true
+  },
+  "zr-v-halo": {
+    "take": "1449fa8b2e",
+    "recipe": "07d150c054d8",
+    "auto": true
+  },
+  "zr-v-hej": {
+    "take": "6632d952eb",
+    "recipe": "00b0ebae3704",
+    "auto": true
+  },
+  "zr-v-jetunekdo": {
+    "take": "36afd70dd1",
+    "recipe": "e4562029fe03",
+    "auto": true
+  },
+  "zr-v-nevim": {
+    "take": "25a53428fd",
+    "recipe": "3cc73d86015b",
+    "auto": true
+  },
+  "zr-v-opatrne": {
+    "take": "16c857c2c3",
+    "recipe": "f19563a5f8fd",
+    "auto": true
+  },
+  "zr-v-vzdyt": {
+    "take": "16c857c2c3",
+    "recipe": "4e6b40be6392",
+    "auto": true
+  },
+  "zr-x-nabito": {
+    "take": "d3a3e8df65",
+    "recipe": "9a78fad31206",
+    "auto": true
+  }
+}

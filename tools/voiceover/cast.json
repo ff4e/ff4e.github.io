@@ -54,6 +54,18 @@
       "generatedVoiceId": "4sEbYVtKU9xduULbvOht",
       "voiceId": "4sEbYVtKU9xduULbvOht",
       "note": "2026-11-21: Czech KD narrator ~205 Hz median (176-269; the quiet last line 131), range ~11 st, ~5 syl/s; formants point to a man with a raised announcer pitch. Previews of seed 4242: 114 / 113 / 121 Hz (range 15 / 20 / 17.5 st); picked #2, the highest and closest. One design run only: it cost ~360 credits."
+    },
+    "torpedo-bay": {
+      "version": 1,
+      "name": "FF4E torpedo-bay",
+      "description": "A man in his forties with a low-mid, even, clear voice: the automated announcement system of an old military submarine. Flat, measured and mechanical, every word evenly spaced, no emotion at all, like a recorded status message over a ship's intercom. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "First torpedo bay loaded. Second torpedo bay loaded. Pressure stable. Periscope depth reached. All systems ready. Awaiting firing command.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 909,
+      "generatedVoiceId": "vK28pyAKfHq2AGAtCb6m",
+      "voiceId": "vK28pyAKfHq2AGAtCb6m",
+      "note": "2026-12-04: room 9 (ZRC) — the submarine's automatic announcement when the torpedo charge is seated (zr-x-nabito, outside the dialogue queue). Czech ~111 Hz median, narrow range (8 st), slow and even (3.1 syl/s): a man's machine-like announcement. Previews of seed 909 (pitch tracked 60-300 Hz): 97 / 86 / 99 Hz; #0 dropped a word, #1 the lowest and slowest; picked #2, the closest to the Czech pitch. Neutral American: the Czech is a neutral announcer. One design run (138 credits).",
+      "history": []
     }
   }
 }

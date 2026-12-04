@@ -1,0 +1,248 @@
+{
+  "room": 9,
+  "name": "ZRC",
+  "lines": {
+    "zr-x-nabito": {
+      "speaker": "torpedo-bay",
+      "cz": "PRVNÍ NÁBOJOVÁ KOMORA NABITA…",
+      "text": "FIRST TORPEDO BAY LOADED...",
+      "tagged": "[flat, mechanical] First torpedo bay loaded...",
+      "czSec": 4.13,
+      "note": "Czech: the submarine's automatic announcement when the charge is seated; low (111 Hz), narrow range, slow and even. The FFT's capitals mark a machine voice; sent in normal case so it is not shouted"
+    },
+    "zr-m-obliceje": {
+      "speaker": "small",
+      "cz": "Nedělej na sebe obličeje a pomoz mi.",
+      "text": "Stop making faces and come help me.",
+      "tagged": "[a little impatient] Stop making faces and come help me.",
+      "czSec": 2.89,
+      "note": "Czech: low for her (z -1.8), fast (z +1.3): losing patience with him at the mirror"
+    },
+    "zr-m-prestan": {
+      "speaker": "small",
+      "cz": "Přestaň se prohlížet v zrcadle a radši něco dělej.",
+      "text": "Stop looking at yourself in the mirror and make yourself useful.",
+      "tagged": "[dryly] Stop looking at yourself in the mirror and make yourself useful.",
+      "czSec": 3.67,
+      "note": "Czech: narrow range, a little quiet: a dry telling-off"
+    },
+    "zr-m-takfajn": {
+      "speaker": "small",
+      "cz": "Tak fajn, on si odjede - a co já?",
+      "text": "That's great! He just goes on his merry little way, but what about me?",
+      "tagged": "[sarcastically] That's great! He just goes on his merry little way, but what about me?",
+      "czSec": 3.31,
+      "note": "Czech: narrow range (z -1.4), slowish: sarcastic after he swims out"
+    },
+    "zr-m-tojeon": {
+      "speaker": "small",
+      "cz": "To je celej on. Nechat mě v bryndě…",
+      "text": "As usual. He just leaves me behind.",
+      "tagged": "[resigned] As usual. He just leaves me behind.",
+      "czSec": 3.19,
+      "note": "Czech: wide range (z +1.4), slowish, quiet: a resigned complaint"
+    },
+    "zr-m-pockej": {
+      "speaker": "small",
+      "cz": "Počkej, a co já? Já chci taky ven!",
+      "text": "Wait! What about me? I want to get out of here, too!",
+      "tagged": "[plaintively] Wait! What about me? I want to get out of here, too!",
+      "czSec": 4.2,
+      "note": "Czech: high (z +1.3), quiet, slow: calling after him, plaintive"
+    },
+    "zr-v-hej": {
+      "speaker": "big",
+      "cz": "Hej, jsi tam dole?",
+      "text": "Hey, is anybody down there?",
+      "tagged": "[calling out] Hey, is anybody down there?",
+      "czSec": 3.19,
+      "note": "Czech: high for him (z +1.1), loud, slow, a pause after Hej: calling down into the submarine"
+    },
+    "zr-v-halo": {
+      "speaker": "big",
+      "cz": "Haló, slyšíš mě tam uvnitř?",
+      "text": "Hello, can you hear me in there?",
+      "tagged": "[calling out] Hello, can you hear me in there?",
+      "czSec": 3.54,
+      "note": "Czech: high for him (z +1.1), loud, narrow range: calling into the hull"
+    },
+    "zr-v-jetunekdo": {
+      "speaker": "big",
+      "cz": "Je tu někdóóó?",
+      "text": "Is anybody here?",
+      "tagged": "[calling out] Is anybody here?",
+      "czSec": 2.04,
+      "note": "Czech: high, loud, the last word drawn out (někdóóó): calling out"
+    },
+    "zr-m-nervi": {
+      "speaker": "small",
+      "cz": "Neřvi a radši mi nějak pomoz ven.",
+      "text": "Stop shouting and just get me out of here.",
+      "tagged": "[a little annoyed] Stop shouting and just get me out of here.",
+      "czSec": 2.79,
+      "note": "Czech: loudest of hers (z +1.5), low: annoyed by his shouting"
+    },
+    "zr-m-nepovykuj": {
+      "speaker": "small",
+      "cz": "Nech toho povykování a dostaň mě odsud.",
+      "text": "Stop your screaming and help me get out of here.",
+      "tagged": "[annoyed] Stop your screaming and help me get out of here.",
+      "czSec": 2.96,
+      "note": "Czech: high (z +1.6), loud, fast (z +1.4): annoyed"
+    },
+    "zr-m-tadyjsem": {
+      "speaker": "small",
+      "cz": "Tady jsem. Nemůžu se dostat ven.",
+      "text": "Here I am. I can't get out.",
+      "tagged": "[a little helpless] Here I am. I can't get out.",
+      "czSec": 3.62,
+      "note": "Czech: wide range (z +1.3), slow (z -1.1): stuck and a little helpless"
+    },
+    "zr-m-komu": {
+      "speaker": "small",
+      "cz": "Komu můžou patřit ty oči?",
+      "text": "Whose eyes are those?",
+      "tagged": "[curious] Whose eyes are those?",
+      "czSec": 2.29,
+      "note": "Czech: wide range, fast: curious about the eyes in the periscope"
+    },
+    "zr-v-nevim": {
+      "speaker": "big",
+      "cz": "Nevím, snad ten periskop vede do jiné dimenze…",
+      "text": "I don't know. Maybe the periscope is connected to some other dimension.",
+      "tagged": "[thoughtfully] I don't know. Maybe the periscope is connected to some other dimension.",
+      "czSec": 4.11,
+      "note": "Czech: fast (z +1.7), wide range, a pause after Nevím: musing"
+    },
+    "zr-v-opatrne": {
+      "speaker": "big",
+      "cz": "Opatrně…",
+      "text": "Careful...",
+      "tagged": "[quietly] Careful...",
+      "czSec": 1.34,
+      "note": "Czech: low (z -1.1), quiet: a quiet warning"
+    },
+    "zr-v-vzdyt": {
+      "speaker": "big",
+      "cz": "Vždyť jsem ti to říkal!",
+      "text": "Don't say I didn't warn you!",
+      "tagged": "[dryly] Don't say I didn't warn you!",
+      "czSec": 2.09,
+      "note": "Czech: low, quiet, wide range: dry told-you-so"
+    }
+  },
+  "scenes": [
+    {
+      "id": "shout-a",
+      "lines": [
+        "zr-v-hej",
+        "zr-m-nervi"
+      ],
+      "delays": [
+        3,
+        9
+      ],
+      "source": "src/rooms/zrc.ts — room_hulakat countdown (random(30) + 10 per attempt) while both fish are inside: addv(3, one of hej/halo/jetunekdo), addm(9, one of nervi/nepovykuj/tadyjsem), each picked at random"
+    },
+    {
+      "id": "shout-b",
+      "lines": [
+        "zr-v-halo",
+        "zr-m-nepovykuj"
+      ],
+      "delays": [
+        3,
+        9
+      ],
+      "source": "src/rooms/zrc.ts — room_hulakat: the second of the random shout/answer pairs"
+    },
+    {
+      "id": "shout-c",
+      "lines": [
+        "zr-v-jetunekdo",
+        "zr-m-tadyjsem"
+      ],
+      "delays": [
+        3,
+        9
+      ],
+      "source": "src/rooms/zrc.ts — room_hulakat: the third of the random shout/answer pairs"
+    },
+    {
+      "id": "eyes",
+      "lines": [
+        "zr-m-komu",
+        "zr-v-nevim"
+      ],
+      "delays": [
+        5,
+        10
+      ],
+      "source": "src/rooms/zrc.ts — once the periscope curtain reaches phase 7 (50%): addm(5, komu), addv(10, nevim)"
+    },
+    {
+      "id": "mirror",
+      "lines": [
+        "zr-m-obliceje",
+        "zr-m-prestan"
+      ],
+      "delays": [
+        0,
+        25
+      ],
+      "source": "src/rooms/zrc.ts — malar_trpelivost runs out while the big fish pulls faces at the mirror: addm(0, obliceje or prestan, 50/50); the patience resets to random(600) + 100, so the second is a later, separate trigger (gap 25 nominal)"
+    },
+    {
+      "id": "careful",
+      "lines": [
+        "zr-v-opatrne",
+        "zr-v-vzdyt"
+      ],
+      "delays": [
+        1,
+        25
+      ],
+      "source": "src/rooms/zrc.ts — addv(1, opatrne) when the small fish faces left at x=9 next to the bottle; addv(3, vzdyt) only if she then dies at x=8 (player-triggered gap 25)"
+    },
+    {
+      "id": "left-a",
+      "lines": [
+        "zr-m-takfajn"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/zrc.ts — room_odjel: the big fish swims out while the small one is alive: addm(10, one of takfajn/tojeon/pockej) at random"
+    },
+    {
+      "id": "left-b",
+      "lines": [
+        "zr-m-tojeon"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/zrc.ts — room_odjel: the second random variant"
+    },
+    {
+      "id": "left-c",
+      "lines": [
+        "zr-m-pockej"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/zrc.ts — room_odjel: the third random variant"
+    },
+    {
+      "id": "torpedo",
+      "lines": [
+        "zr-x-nabito"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zrc.ts — talkNow('zr-x-nabito', 201) when the charge is seated at (12,8): the submarine speaks immediately, outside the dialogue queue"
+    }
+  ]
+}

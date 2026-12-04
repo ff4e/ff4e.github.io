@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.233,
+  "creditsPerChar": 0.244,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -217,6 +217,20 @@
       "usedBefore": 9027,
       "usedAfter": 9044,
       "charsSent": 79
+    },
+    {
+      "at": "2026-12-04T14:02:58.562Z",
+      "command": "voice design torpedo-bay",
+      "usedBefore": 0,
+      "usedAfter": 138,
+      "charsSent": 138
+    },
+    {
+      "at": "2026-12-04T14:04:56.987Z",
+      "command": "generate 9 --max-credits 3000",
+      "usedBefore": 138,
+      "usedAfter": 531,
+      "charsSent": 894
     }
   ]
 }
