@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.305,
+  "creditsPerChar": 0.327,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -329,6 +329,48 @@
       "usedBefore": 3703,
       "usedAfter": 4066,
       "charsSent": 826
+    },
+    {
+      "at": "2026-12-04T14:29:11.145Z",
+      "command": "voice design snail",
+      "usedBefore": 4066,
+      "usedAfter": 4066,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T14:29:39.120Z",
+      "command": "voice design snail-brother",
+      "usedBefore": 4066,
+      "usedAfter": 4374,
+      "charsSent": 149
+    },
+    {
+      "at": "2026-12-04T14:30:37.964Z",
+      "command": "voice design clouseau",
+      "usedBefore": 4374,
+      "usedAfter": 4526,
+      "charsSent": 152
+    },
+    {
+      "at": "2026-12-04T14:31:36.094Z",
+      "command": "voice design answering-machine",
+      "usedBefore": 4526,
+      "usedAfter": 4670,
+      "charsSent": 144
+    },
+    {
+      "at": "2026-12-04T14:32:44.085Z",
+      "command": "voice design clouseau",
+      "usedBefore": 4670,
+      "usedAfter": 4822,
+      "charsSent": 152
+    },
+    {
+      "at": "2026-12-04T14:36:00.381Z",
+      "command": "generate 15 --max-credits 3000",
+      "usedBefore": 4822,
+      "usedAfter": 5559,
+      "charsSent": 1670
     }
   ]
 }

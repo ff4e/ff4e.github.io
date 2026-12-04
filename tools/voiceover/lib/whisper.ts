@@ -51,7 +51,9 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // room 12: the FFT's "beatiful"; room 13: the Czech spelling of drakkar
   beautiful: 'beatiful', drakar: 'drakkar',
   // room 14: the plane "Atlantobus" heard as "Atlanta bus" (compared joined)
-  atlanta: 'atlanto' };
+  atlanta: 'atlanto',
+  // room 15: the FFT's homophone typos "I can't here you" and "not know" (for now), said as written; and a name
+  hear: 'here', know: 'no', cluso: 'clouseau' };
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');

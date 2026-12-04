@@ -1,0 +1,112 @@
+{
+  "bat-m-mikro": {
+    "take": "97353c8a20",
+    "recipe": "f7d9efe42bc8",
+    "auto": true
+  },
+  "bat-m-sluch": {
+    "take": "8855612441",
+    "recipe": "fb3b774c3c8b",
+    "auto": true
+  },
+  "bat-m-tohle": {
+    "take": "f14b95e04e",
+    "recipe": "e538660fcf2f",
+    "auto": true
+  },
+  "bat-p-0": {
+    "take": "eefdb47d80",
+    "recipe": "dbf19dd87a29",
+    "auto": true
+  },
+  "bat-p-1": {
+    "take": "eefdb47d80",
+    "recipe": "606f7208cb44",
+    "auto": true
+  },
+  "bat-p-2": {
+    "take": "109ce7c35f",
+    "recipe": "95ebee3f2a78",
+    "auto": true
+  },
+  "bat-p-3": {
+    "take": "d9f904be32",
+    "recipe": "e569ebfc1f88",
+    "auto": true
+  },
+  "bat-p-4": {
+    "take": "39f1061cfd",
+    "recipe": "79aa0b5313e8",
+    "auto": true
+  },
+  "bat-p-5": {
+    "take": "39f1061cfd",
+    "recipe": "9a763e988021",
+    "auto": true
+  },
+  "bat-p-zhov0": {
+    "take": "d7230e26f4",
+    "recipe": "d1c8827230f3",
+    "auto": true
+  },
+  "bat-p-zhov1": {
+    "take": "dc7cfde33b",
+    "recipe": "9b7f08aa7c9d",
+    "auto": true
+  },
+  "bat-s-prome0": {
+    "take": "02919442ad",
+    "recipe": "640647b1b6f6",
+    "auto": true
+  },
+  "bat-s-prome1": {
+    "take": "e2174b5a90",
+    "recipe": "0f7dff9466d0",
+    "auto": true
+  },
+  "bat-s-prome2": {
+    "take": "0da84ba040",
+    "recipe": "e13a0659d891",
+    "auto": true
+  },
+  "bat-s-snek0": {
+    "take": "449fe1a5c5",
+    "recipe": "1bc972ddaaaf",
+    "auto": true
+  },
+  "bat-s-snek1": {
+    "take": "449fe1a5c5",
+    "recipe": "27ae2b48e737",
+    "auto": true
+  },
+  "bat-s-snek2": {
+    "take": "3230e0f1af",
+    "recipe": "c82f9e457e3a",
+    "auto": true
+  },
+  "bat-s-snek3": {
+    "take": "3230e0f1af",
+    "recipe": "509aaa6158f8",
+    "auto": true
+  },
+  "bat-v-klid": {
+    "take": "52c5f642b8",
+    "recipe": "ba3095631d90",
+    "auto": true
+  },
+  "bat-v-vyp": {
+    "take": "52c5f642b8",
+    "recipe": "2ecb19651f8c",
+    "auto": true
+  },
+  "bat-v-zved0": {
+    "take": "02919442ad",
+    "recipe": "f22c46f3c7ce",
+    "auto": true
+  },
+  "bat-v-zved1": {
+    "take": "e2174b5a90",
+    "recipe": "297afbe58de2",
+    "auto": true
+  }
+}
