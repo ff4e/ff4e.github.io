@@ -579,7 +579,11 @@
       "generatedVoiceId": "5LcAO6WyBt7t6MOI3s9e",
       "voiceId": "5LcAO6WyBt7t6MOI3s9e",
       "history": [],
-      "note": "2026-12-04: room 19 (LODE) — buh1, the honest one of the two gods playing Battleship on a cloud (b1-*: Miss / Hit / Sank, I won you sissy, I don't cheat). Czech ~100 Hz (voiced medians 98-132; up to 166 when indignant), drawn-out, slow calls (1.2-2.5 s for one word). An old, hollow, booming timbre to keep him apart from the big fish at the same pitch. Previews of seed 1901: 104 / 93 / 102 Hz (all slow, 33-36 s); picked #0, the closest to the Czech pitch and the widest range (22 st); #2 garbled a phrase. One design run (~300 credits)."
+      "note": "2026-12-04: room 19 (LODE) — buh1, the honest one of the two gods playing Battleship on a cloud (b1-*: Miss / Hit / Sank, I won you sissy, I don't cheat). Czech ~100 Hz (voiced medians 98-132; up to 166 when indignant), drawn-out, slow calls (1.2-2.5 s for one word). An old, hollow, booming timbre to keep him apart from the big fish at the same pitch. Previews of seed 1901: 104 / 93 / 102 Hz (all slow, 33-36 s); picked #0, the closest to the Czech pitch and the widest range (22 st); #2 garbled a phrase. One design run (~300 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T22:47:57.150Z"
+      }
     },
     "god-cheater": {
       "version": 1,
@@ -591,7 +595,11 @@
       "generatedVoiceId": "09hbkgmacU5Fp8ogMwRK",
       "voiceId": "09hbkgmacU5Fp8ogMwRK",
       "history": [],
-      "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits)."
+      "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T22:47:54.819Z"
+      }
     },
     "elevator-old-man": {
       "version": 1,
