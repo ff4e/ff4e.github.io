@@ -57,7 +57,9 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // room 16: bathyscaph written without its h, and the homophone "see" for "sea"
   bathyscap: 'bathascaph', see: 'sea',
   // room 17: Norse names and a drawn-out sigh as Whisper writes them, and "aunt" said the American way
-  dracars: 'drakkars', erik: 'eric', leaf: 'leif', snore: 'snorr', ant: 'aunt', ahhh: 'ah' };
+  dracars: 'drakkars', erik: 'eric', leaf: 'leif', snore: 'snorr', ant: 'aunt', ahhh: 'ah',
+  // room 23: the FFT's "Feidios'" (Phidias), and its possessive said "Feidios's" as one word
+  phaedeos: 'feidios', phaediosis: 'feidios' };
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');

@@ -1,0 +1,67 @@
+{
+  "sl-m-nelibila": {
+    "take": "0f10d13798",
+    "recipe": "d6dfba1d8d73",
+    "auto": true
+  },
+  "sl-m-sedi": {
+    "take": "0a0744d147",
+    "recipe": "d6dc8c349e67",
+    "auto": true
+  },
+  "sl-m-tehdy": {
+    "take": "0a0744d147",
+    "recipe": "20c047579909",
+    "auto": true
+  },
+  "sl-m-trvat": {
+    "take": "7d6bb3eb86",
+    "recipe": "f17dddc06a44",
+    "auto": true
+  },
+  "sl-m-velkolepe": {
+    "take": "7d6bb3eb86",
+    "recipe": "802763a6176f",
+    "auto": true
+  },
+  "sl-v-barbarka": {
+    "take": "0f10d13798",
+    "recipe": "5f8303ba5611",
+    "auto": true
+  },
+  "sl-v-feidios": {
+    "take": "0a0744d147",
+    "recipe": "0fa9f0edc4ff",
+    "auto": true
+  },
+  "sl-v-nechme": {
+    "take": "095cd9ad32",
+    "recipe": "65ce889af93e",
+    "auto": true
+  },
+  "sl-v-opatrne": {
+    "take": "2682412769",
+    "recipe": "cbb7553905c6",
+    "auto": true
+  },
+  "sl-v-pust": {
+    "take": "2682412769",
+    "recipe": "cb099beebf70",
+    "auto": true
+  },
+  "sl-v-skoda": {
+    "take": "2682412769",
+    "recipe": "c20ffc63bea8",
+    "auto": true
+  },
+  "sl-v-stopa": {
+    "take": "7d6bb3eb86",
+    "recipe": "90508384d09a",
+    "auto": true
+  },
+  "sl-v-vkapse": {
+    "take": "7d6bb3eb86",
+    "recipe": "34259b9ca3f0",
+    "auto": true
+  }
+}

@@ -110,6 +110,8 @@ describe('voice-over speech check', () => {
     expect(matchesText('From bathyscaph to tank. Sea amphibious tank?', 'From bathyscap to tank. See amphibious tank?').ok).toBe(true);
     expect(matchesText('Ahhh, the earliest drakkars of Eric. The great-uncle of Leif, the aunt of Snorr.',
       'Ah, the earliest Dracars of Erik. The great uncle of Leaf, the ant of Snore.').ok).toBe(true);
+    expect(matchesText("It's a copy of Feidios' Zeus.", "It's a copy of Phaedeos' Zeus.").ok).toBe(true);
+    expect(matchesText("It's a copy of Feidios' Zeus.", "It's a copy of Phaediosis Zeus.").ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });
