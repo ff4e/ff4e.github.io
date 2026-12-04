@@ -78,7 +78,9 @@ function render() {
     const inUse = p.generatedVoiceId === v.generatedVoiceId;
     return `<button onclick="play('/audio/voice?kind=preview&speaker=${v.key}&run=${d.run}&k=${p.k}')">▶ #${p.k}</button>
       <span class="${inUse ? 'inuse' : ''}">${p.f0 ?? '?'} Hz${inUse ? ' · in use' : ''}</span>
-      ${inUse || v.original ? '' : `<button onclick="useIt('${d.run}', ${p.k})">use this one</button>`}`;
+      ${inUse || v.original ? '' : `<button onclick="useIt('${d.run}', ${p.k})">use this one</button>`}
+      ${(p.samples || []).length ? `<div style="margin:2px 0 6px 20px">samples of #${p.k}: ` + p.samples.map((x) =>
+        `<button title="${esc(x.text)}" onclick="play('/audio/voice?kind=candidate&speaker=${v.key}&run=${d.run}&k=${p.k}&line=${x.line}')">▶ ${esc(x.text.slice(0, 40))}${x.text.length > 40 ? '…' : ''}</button>`).join(' ') + '</div>' : ''}`;
   }).join(' ') + '</div>').join('') || '<p class="note">No design previews on this machine.</p>';
 
   $('#main').innerHTML = `

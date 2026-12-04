@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.424,
+  "creditsPerChar": 0.445,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -798,6 +798,90 @@
       "usedBefore": 18272,
       "usedAfter": 18447,
       "charsSent": 394
+    },
+    {
+      "at": "2026-12-04T21:50:58.895Z",
+      "command": "grotesque candidate viking-chief",
+      "usedBefore": 18447,
+      "usedAfter": 18662,
+      "charsSent": 364
+    },
+    {
+      "at": "2026-12-04T21:51:51.082Z",
+      "command": "grotesque candidate band-keys",
+      "usedBefore": 18662,
+      "usedAfter": 18838,
+      "charsSent": 250
+    },
+    {
+      "at": "2026-12-04T21:52:46.909Z",
+      "command": "grotesque candidate band-keys2",
+      "usedBefore": 18838,
+      "usedAfter": 19084,
+      "charsSent": 308
+    },
+    {
+      "at": "2026-12-04T21:53:41.199Z",
+      "command": "grotesque candidate band-whistler",
+      "usedBefore": 19156,
+      "usedAfter": 19378,
+      "charsSent": 270
+    },
+    {
+      "at": "2026-12-04T21:54:47.717Z",
+      "command": "grotesque candidate band-bassist",
+      "usedBefore": 19378,
+      "usedAfter": 19740,
+      "charsSent": 399
+    },
+    {
+      "at": "2026-12-04T21:55:39.464Z",
+      "command": "grotesque candidate viking-chief",
+      "usedBefore": 19740,
+      "usedAfter": 20040,
+      "charsSent": 514
+    },
+    {
+      "at": "2026-12-04T21:56:38.526Z",
+      "command": "grotesque candidate viking-impatient",
+      "usedBefore": 20040,
+      "usedAfter": 20354,
+      "charsSent": 319
+    },
+    {
+      "at": "2026-12-04T21:57:40.594Z",
+      "command": "grotesque candidate viking-elder",
+      "usedBefore": 20354,
+      "usedAfter": 20500,
+      "charsSent": 350
+    },
+    {
+      "at": "2026-12-04T21:58:39.495Z",
+      "command": "grotesque candidate viking-youngster",
+      "usedBefore": 20589,
+      "usedAfter": 20991,
+      "charsSent": 542
+    },
+    {
+      "at": "2026-12-04T21:59:33.952Z",
+      "command": "grotesque candidate viking-coward",
+      "usedBefore": 20991,
+      "usedAfter": 21331,
+      "charsSent": 396
+    },
+    {
+      "at": "2026-12-04T22:00:36.390Z",
+      "command": "grotesque candidate viking-laugher",
+      "usedBefore": 21331,
+      "usedAfter": 21358,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-12-04T22:01:22.084Z",
+      "command": "grotesque candidate viking-grump",
+      "usedBefore": 21331,
+      "usedAfter": 21619,
+      "charsSent": 273
     }
   ]
 }

@@ -10,12 +10,12 @@
  *  - design again     three new previews from an edited description; "use this one" makes it the
  *                     voice (version + 1: its lines turn stale and need approval again)
  */
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { decode, encode } from './audio.js';
-import { Budget, dialogue, subscription } from './eleven.js';
+import { Budget, createVoice, deleteVoice, dialogue, subscription } from './eleven.js';
 import { lineRecipe, isVoiceApproved } from './recipe.js';
 import { applyPost } from './reverb.js';
 import { loadCast, loadScript, loadSelected, loadTakes, readJson, saveCast, scriptedRooms, takeAudio, writeJson } from './store.js';
@@ -45,13 +45,27 @@ function linesOf(speaker: string): Array<{ room: number; line: string; cz: strin
   return out;
 }
 
-interface Design { run: string; description: string; previews: Array<{ k: number; generatedVoiceId: string; f0: number | null }> }
+interface Design {
+  run: string; description: string;
+  previews: Array<{ k: number; generatedVoiceId: string; f0: number | null; samples?: Array<{ line: string; text: string }> }>;
+}
+
+/** Samples of a design preview that is not the voice yet (see makeCandidateSamples). */
+const candidateDir = (speaker: string, run: string, k: number): string => join(voiceDir(speaker), run, `samples-${k}`);
 
 function designs(speaker: string): Design[] {
   const dir = voiceDir(speaker);
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((r) => existsSync(join(dir, r, 'design.json'))).sort().reverse()
-    .map((run) => ({ run, ...readJson<Omit<Design, 'run'>>(join(dir, run, 'design.json')) }));
+    .map((run) => {
+      const d = { run, ...readJson<Omit<Design, 'run'>>(join(dir, run, 'design.json')) };
+      for (const p of d.previews) {
+        const cd = candidateDir(speaker, run, p.k);
+        if (existsSync(cd)) p.samples = readdirSync(cd).filter((f) => f.endsWith('.json')).sort()
+          .map((f) => readJson<{ line: string; text: string }>(join(cd, f))).map((m) => ({ line: m.line, text: m.text }));
+      }
+      return d;
+    });
 }
 
 /** Samples of the current version: its existing selected takes first, then generated samples. */
@@ -105,6 +119,32 @@ async function makeSamples(speaker: string, budget: Budget): Promise<number> {
     const r = await budget.spend(l.tagged.length, () => dialogue([{ text: l.tagged, voice_id: cast.voices[speaker]!.voiceId }], cast.model, cast.dialogue, 1));
     writeFileSync(join(dir, `${l.line}.mp3`), r.audio);
     writeJson(join(dir, `${l.line}.json`), { room: l.room, line: l.line, text: l.text, tagged: l.tagged, version: v.version, at: new Date().toISOString() });
+  }
+  return todo.length;
+}
+
+/**
+ * Samples of a design PREVIEW before anyone switches to it: a throwaway account voice is created
+ * from the preview, speaks a few of the character's lines, and is deleted again (one voice slot,
+ * briefly). "use this one" later copies these samples to the new version.
+ */
+export async function makeCandidateSamples(speaker: string, run: string, k: number, budget: Budget, count = SAMPLES_PER_VOICE): Promise<number> {
+  const cast = loadCast();
+  const d = readJson<{ description: string; previews: Array<{ k: number; generatedVoiceId: string }> }>(join(voiceDir(speaker), run, 'design.json'));
+  const p = d.previews.find((x) => x.k === k);
+  if (!p) throw new Error(`no preview ${k} in ${run}`);
+  const todo = linesOf(speaker).sort((a, b) => b.text.length - a.text.length).slice(0, count);
+  const dir = candidateDir(speaker, run, k);
+  mkdirSync(dir, { recursive: true });
+  const voiceId = await createVoice(`FF4E candidate ${speaker}`, d.description, p.generatedVoiceId);
+  try {
+    for (const l of todo) {
+      const r = await budget.spend(l.tagged.length, () => dialogue([{ text: l.tagged, voice_id: voiceId }], cast.model, cast.dialogue, 1));
+      writeFileSync(join(dir, `${l.line}.mp3`), r.audio);
+      writeJson(join(dir, `${l.line}.json`), { room: l.room, line: l.line, text: l.text, tagged: l.tagged, at: new Date().toISOString() });
+    }
+  } finally {
+    await deleteVoice(voiceId);
   }
   return todo.length;
 }
@@ -163,6 +203,13 @@ export async function voiceRoutes(u: URL, req: IncomingMessage, res: ServerRespo
         if (!SAFE.test(line)) return send(400, { error: 'bad sample' }), true;
         const f = join(sampleDir(speaker, loadCast().voices[speaker]!.version), `${line}.mp3`);
         sendFile(existsSync(f) ? heard(f, speaker) : f);
+      } else if (q('kind') === 'candidate') {
+        const run = q('run');
+        const k = q('k');
+        const line = q('line');
+        if (!SAFE.test(run) || !/^\d$/.test(k) || !SAFE.test(line)) return send(400, { error: 'bad candidate' }), true;
+        const f = join(candidateDir(speaker, run, Number(k)), `${line}.mp3`);
+        sendFile(existsSync(f) ? heard(f, speaker) : f);
       } else send(400, { error: 'bad kind' });
     } else send(404, { error: 'unknown' });
     return true;
@@ -210,6 +257,13 @@ export async function voiceRoutes(u: URL, req: IncomingMessage, res: ServerRespo
       opts.lock.busy = `switching ${b.speaker}`;
       try {
         const spec = await pickVoice(b.speaker, b.run, b.k!, true);
+        // The preview's samples, if it has any, become the new version's samples.
+        const cd = candidateDir(b.speaker, b.run, b.k!);
+        if (existsSync(cd)) {
+          const dst = sampleDir(b.speaker, spec.version);
+          mkdirSync(dst, { recursive: true });
+          for (const f of readdirSync(cd).filter((x) => !x.endsWith('.heard.mp3'))) cpSync(join(cd, f), join(dst, f));
+        }
         return send(200, { ok: true, version: spec.version }), true;
       } finally {
         opts.lock.busy = null;
