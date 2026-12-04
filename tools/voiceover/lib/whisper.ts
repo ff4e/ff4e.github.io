@@ -61,7 +61,9 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // room 23: the FFT's "Feidios'" (Phidias), and its possessive said "Feidios's" as one word
   phaedeos: 'feidios', phaediosis: 'feidios',
   // room 24: the FFT's plural "nonsenses", heard as a possessive
-  "nonsense's": 'nonsenses' };
+  "nonsense's": 'nonsenses',
+  // room 26: a drawn-out "Oh, noo..."
+  noo: 'no' };
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
   const x = w.toLowerCase().replace(/[’`]/g, "'").replace(/[^a-z0-9']/g, '').replace(/^'+|'+$/g, '');

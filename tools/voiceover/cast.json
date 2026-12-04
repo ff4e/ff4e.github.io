@@ -616,6 +616,18 @@
       "voiceId": "9MKMqucwYGREiDmteiaZ",
       "history": [],
       "note": "2026-12-04: rooms 21 (VITEJTE1) and 24 (DIRY) — the giant stone head of the sunken city's ruler (vladce), still reading out municipal announcements (vit-hs-*) and, in DIRY, two-part hints (dir-hs-*); the same character and face machine in both rooms. He also plays both parties of the sword advert (vit-hs-reklama1-5; the Czech uses the same actor, 127-172 Hz). Czech: ~131-143 Hz in VITEJTE1, ~146-170 in DIRY, narrow range (5-9 st), slowish (3-4 syl/s): an official PA announcer. Previews of seed 2101: 163 / 149 / 119 Hz (range 15 / 11 / 31 st); picked #1, the closest pitch and the narrowest, most announcer-like range. One design run (~440 credits)."
+    },
+    "jukebox-head": {
+      "version": 1,
+      "name": "FF4E jukebox-head",
+      "description": "A man in his forties with a smooth, oily, slightly husky lounge-singer baritone, mid-range, not deep and not high; not warm-raspy, not nasal. The singing stone head of an old jukebox in a sunken village, like the crooner of a cheap village dance band at a wedding: a cheesy, smarmy showman who announces his number and then croons nonsense scat syllables with great feeling. Characterful and natural, a plain pub singer, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Now listen to the bit of music! Pa pada pa paaapa, pa pada pa paaa... Thank you, thank you! You are a wonderful audience. And now something for the ladies at the back. Pa pada pa paaapa, pa pada pa paaa... Don't go anywhere, we play until the last fish goes home!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2611,
+      "generatedVoiceId": "8btdiRWkFJ2S41e3tPRu",
+      "voiceId": "8btdiRWkFJ2S41e3tPRu",
+      "history": [],
+      "note": "2026-12-04: room 26 (VES) — the singing stone head of the village jukebox (hlava): announces the show (ves-hs-hrajeme) and sings the scat farewell once the amplifiers are smashed (ves-hs-papa, 13 s, unchecked). Czech ~120 Hz, sung ~123 Hz. Run 1 (seed 2601, a nasal tenor-baritone): 162 / 148 / 197 Hz; #1 the closest, but at the city ruler's pitch with a similar nasal colour. Run 2 (seed 2611, an oily, slightly husky lounge-singer baritone): 193 / 204 / 142 Hz; picked #2, the closest to the Czech, the only preview that clearly sang the scat (Whisper heard it), and a different timbre from the ruler. Two design runs (~600 credits)."
     }
   }
 }

@@ -114,6 +114,7 @@ describe('voice-over speech check', () => {
     expect(matchesText("It's a copy of Feidios' Zeus.", "It's a copy of Phaediosis Zeus.").ok).toBe(true);
     expect(matchesText('I am fed up to my gills with its nonsenses.', "I am fed up to my gills with its nonsense's.").ok).toBe(true);
     expect(matchesText('I am fed up to my gills with its nonsenses.', 'I am fed up to my gills with its nonsense.').ok).toBe(false);
+    expect(matchesText('Oh, noo...', 'Oh no!').ok).toBe(true);
     expect(matchesText('Shhhh. Too many hints.', 'Shh! Shh! Too many hints.').ok).toBe(false);
     expect(matchesText('Darn it, I can\'t get through.', 'Darn it, I get through.').reason).toBe("missing: can't");
   });

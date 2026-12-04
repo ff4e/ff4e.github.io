@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.458,
+  "creditsPerChar": 0.462,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1022,6 +1022,34 @@
       "usedBefore": 27713,
       "usedAfter": 27768,
       "charsSent": 125
+    },
+    {
+      "at": "2026-12-04T22:34:47.656Z",
+      "command": "voice design jukebox-head",
+      "usedBefore": 27768,
+      "usedAfter": 28031,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-04T22:35:47.888Z",
+      "command": "voice design jukebox-head",
+      "usedBefore": 28031,
+      "usedAfter": 28294,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-04T22:36:21.811Z",
+      "command": "voice studio: samples jukebox-head",
+      "usedBefore": 28294,
+      "usedAfter": 28333,
+      "charsSent": 90
+    },
+    {
+      "at": "2026-12-04T22:36:52.356Z",
+      "command": "generate 26 --max-credits 3000",
+      "usedBefore": 28294,
+      "usedAfter": 28450,
+      "charsSent": 356
     }
   ]
 }

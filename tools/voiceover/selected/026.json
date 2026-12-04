@@ -1,0 +1,37 @@
+{
+  "ves-m-dik": {
+    "take": "1de03ca4a4",
+    "recipe": "d05695957a17",
+    "auto": true
+  },
+  "ves-m-krab": {
+    "take": "7de4737f4d",
+    "recipe": "31410c3f1923",
+    "auto": true
+  },
+  "ves-m-uz": {
+    "take": "254f2dd376",
+    "recipe": "4e04051465eb",
+    "auto": true
+  },
+  "ves-v-pokoj": {
+    "take": "254f2dd376",
+    "recipe": "a10f88def45f",
+    "auto": true
+  },
+  "ves-v-stejne": {
+    "take": "1de03ca4a4",
+    "recipe": "1a465b4f0472",
+    "auto": true
+  },
+  "ves-v-veci": {
+    "take": "7de4737f4d",
+    "recipe": "3a124e69cf22",
+    "auto": true
+  },
+  "ves-v-vyp": {
+    "take": "7de4737f4d",
+    "recipe": "99c76d25526d",
+    "auto": true
+  }
+}
