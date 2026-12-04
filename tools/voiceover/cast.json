@@ -110,76 +110,157 @@
       "original": "user, 2026-12-04: the Russian elk stays with the original voice"
     },
     "band-keys": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E band-keys",
-      "description": "A thin, wiry man in his thirties with a high, reedy, slightly nasal tenor voice; definitely not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: slow, flat and plaintive, mildly put out, complaining without much energy. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A young man of about twenty with a high, raspy, scratchy voice, clearly high-pitched, not deep. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. One of a band of drowned Viking musicians in their sunken longship: complaining without much energy that the music has stopped. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "The music stopped. Again. They stopped playing up there, I tell you. How are we supposed to play without the music? It's always the same with them.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1311,
-      "generatedVoiceId": "laz24WVaZX8tioQimCLe",
-      "voiceId": "laz24WVaZX8tioQimCLe",
-      "note": "2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
-      "history": []
+      "designSeed": 2600,
+      "generatedVoiceId": "G1OZEDVGnLTdsBKjKCo6",
+      "voiceId": "G1OZEDVGnLTdsBKjKCo6",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-keys",
+          "description": "A thin, wiry man in his thirties with a high, reedy, slightly nasal tenor voice; definitely not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: slow, flat and plaintive, mildly put out, complaining without much energy. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "The music stopped. Again. They stopped playing up there, I tell you. How are we supposed to play without the music? It's always the same with them.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1311,
+          "generatedVoiceId": "laz24WVaZX8tioQimCLe",
+          "voiceId": "laz24WVaZX8tioQimCLe",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
+          "feedback": {
+            "note": "more higher rattling and slightly hoarse voice",
+            "at": "2026-12-04T19:57:30.902Z"
+          },
+          "retired": "2026-12-04T20:42:45.329Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~220 Hz, picked 2026-12-04204217-s2600 #2 at 227 Hz. 2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits)."
     },
     "band-keys2": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E band-keys2",
-      "description": "A man in his thirties with a fairly high, light, slightly husky tenor voice; not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: weary and long-suffering, groaning at yet another interruption. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A young man of about twenty with a high, raspy, squawky voice, clearly high-pitched, slightly grotesque and comical in a dim-witted way. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. One of a band of drowned Viking musicians in their sunken longship: groaning at yet another interruption. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "Oh, no. Not again. Again? Every single time. We were just getting into it, and now this. Oh, no, no, no. Not again, please.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1312,
-      "generatedVoiceId": "rrQYZvwZmU25aNnrER2s",
-      "voiceId": "rrQYZvwZmU25aNnrER2s",
-      "note": "2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
-      "history": []
+      "designSeed": 2601,
+      "generatedVoiceId": "uEbe5uGpj2VYKB4bbH2o",
+      "voiceId": "uEbe5uGpj2VYKB4bbH2o",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-keys2",
+          "description": "A man in his thirties with a fairly high, light, slightly husky tenor voice; not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: weary and long-suffering, groaning at yet another interruption. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Oh, no. Not again. Again? Every single time. We were just getting into it, and now this. Oh, no, no, no. Not again, please.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1312,
+          "generatedVoiceId": "rrQYZvwZmU25aNnrER2s",
+          "voiceId": "rrQYZvwZmU25aNnrER2s",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
+          "retired": "2026-12-04T20:43:48.192Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-. Více groteskní.\"): target ~220 Hz, picked 2026-12-04204305-s2601 #1 at 212 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits)."
     },
     "band-whistler": {
-      "version": 1,
+      "version": 3,
       "name": "FF4E band-whistler",
-      "description": "A man in his fifties with a low-mid, soft, slightly mumbling baritone voice. The whistler in a band of drowned Viking musicians who have sat in their sunken longship for centuries: phlegmatic, slow and a little dozy, as if just woken up. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A man in his fifties with a deep, low, slightly mumbling voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The whistler in a band of drowned Viking musicians: phlegmatic, slow and dozy, as if just woken up. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1303,
-      "generatedVoiceId": "MSKRnH2cqPKmIlknQHic",
-      "voiceId": "MSKRnH2cqPKmIlknQHic",
-      "note": "2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
-      "history": []
+      "designSeed": 2602,
+      "generatedVoiceId": "14wWPIFMpknCn6zxCXrp",
+      "voiceId": "14wWPIFMpknCn6zxCXrp",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-whistler",
+          "description": "A man in his fifties with a low-mid, soft, slightly mumbling baritone voice. The whistler in a band of drowned Viking musicians who have sat in their sunken longship for centuries: phlegmatic, slow and a little dozy, as if just woken up. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1303,
+          "generatedVoiceId": "MSKRnH2cqPKmIlknQHic",
+          "voiceId": "MSKRnH2cqPKmIlknQHic",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
+          "retired": "2026-12-04T20:44:48.014Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E band-whistler",
+          "description": "A man in his fifties with a deep, low, slightly mumbling voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The whistler in a band of drowned Viking musicians: phlegmatic, slow and dozy, as if just woken up. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+          "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2602,
+          "generatedVoiceId": "lkIpL5fBmynuqSYx7C1k",
+          "voiceId": "lkIpL5fBmynuqSYx7C1k",
+          "note": "2026-12-04 redesign after the user's review (\"Spíše hlubší hlas by to měl být.\"): target ~85 Hz, picked 2026-12-04204407-s2602 #2 at 96 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
+          "retired": "2026-12-04T20:56:40.002Z"
+        }
+      ],
+      "note": "2026-12-04: switched to #0 (73 Hz) of the same run — the user asked for a deeper voice than v1 (96 Hz). "
     },
     "band-bassist": {
-      "version": 1,
+      "version": 3,
       "name": "FF4E band-bassist",
-      "description": "A big, heavy man in his fifties with a very deep, dark, gravelly bass voice. The bass player in a band of drowned Viking musicians who have sat in their sunken longship for centuries: monotone, slow and grumbling, with a dry, sullen irritation. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A huge, heavy man in his fifties with an extremely deep, low, rumbling bass voice, the lowest voice in the band, gravelly and slow. A plain, simple-minded man like a regular at a village tavern: rough and unpolished, nothing trained or theatrical. The bass player in a band of drowned Viking musicians: monotone, slow and grumbling. Slightly rough, natural recording. Neutral American accent.",
       "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1304,
-      "generatedVoiceId": "yGwsRYeKFfiDgeE15xxX",
-      "voiceId": "yGwsRYeKFfiDgeE15xxX",
-      "note": "2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
-      "history": []
-    },
-    "band-singer": {
-      "version": 1,
-      "name": "FF4E band-singer",
-      "description": "A hearty man in his forties with a warm, resonant, mid-range baritone voice. The frontman of a band of drowned Viking musicians who have sat in their sunken longship for centuries: upbeat, unflappable and encouraging, a cheerful bandleader rallying his lads. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
-      "designText": "Take it easy, boys. Never mind that, we can sing it ourselves, just like in the old times! Come on, lads, one more time, all together now!",
-      "designModel": "eleven_ttv_v3",
-      "designSeed": 1305,
-      "generatedVoiceId": "XbxggypkLl2Eqy6QsgtV",
-      "voiceId": "XbxggypkLl2Eqy6QsgtV",
-      "note": "2026-12-04: room 13 (DRAKAR1) — the band's frontman (hlavni, d1-5), who rallies the lads when the music stops (Olaf solo!). Czech ~120 Hz, warm, encouraging. Previews of seed 1305: 153 / 142 / 187 Hz; picked #1, the closest. One design run (138 credits).",
-      "history": []
+      "designSeed": 2701,
+      "generatedVoiceId": "Oj3WoABsL1nULbkPcdEF",
+      "voiceId": "Oj3WoABsL1nULbkPcdEF",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-bassist",
+          "description": "A big, heavy man in his fifties with a very deep, dark, gravelly bass voice. The bass player in a band of drowned Viking musicians who have sat in their sunken longship for centuries: monotone, slow and grumbling, with a dry, sullen irritation. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1304,
+          "generatedVoiceId": "yGwsRYeKFfiDgeE15xxX",
+          "voiceId": "yGwsRYeKFfiDgeE15xxX",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
+          "retired": "2026-12-04T20:46:42.701Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E band-bassist",
+          "description": "A big, heavy man in his fifties with a very deep, gravelly bass voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The bass player in a band of drowned Viking musicians: monotone, slow and grumbling. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+          "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2653,
+          "generatedVoiceId": "b5rYLZpqztuOdVluB5Mo",
+          "voiceId": "b5rYLZpqztuOdVluB5Mo",
+          "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~72 Hz, picked 2026-12-04204600-s2653 #1 at 100 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
+          "retired": "2026-12-04T20:57:48.012Z"
+        }
+      ],
+      "note": "2026-12-04: third design run, picked the deepest preview 2026-12-04205659-s2701 #1 at 77 Hz (Czech ~87 Hz; v1 was 64 Hz, the first redesign 100 Hz). "
     },
     "snail": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E snail",
-      "description": "A gentle middle-aged man with a soft, mid-low, even baritone voice. A very polite, timid and self-effacing snail who lives in a bathyscaph: apologetic and mild, a little monotonous, always worried that he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A shy, introverted middle-aged man with a soft, quiet, slightly hesitant voice, mid-low. A very polite, timid snail who lives in a bathyscaph: withdrawn and bashful, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
       "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1501,
-      "generatedVoiceId": "61p8sm2iGjecxvbDyZJG",
-      "voiceId": "61p8sm2iGjecxvbDyZJG",
-      "note": "2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
-      "history": []
+      "designSeed": 2611,
+      "generatedVoiceId": "UmKfc6TZV4YZgcOd73Sq",
+      "voiceId": "UmKfc6TZV4YZgcOd73Sq",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E snail",
+          "description": "A gentle middle-aged man with a soft, mid-low, even baritone voice. A very polite, timid and self-effacing snail who lives in a bathyscaph: apologetic and mild, a little monotonous, always worried that he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1501,
+          "generatedVoiceId": "61p8sm2iGjecxvbDyZJG",
+          "voiceId": "61p8sm2iGjecxvbDyZJG",
+          "note": "2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
+          "retired": "2026-12-04T20:41:43.570Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits)."
     },
     "snail-brother": {
       "version": 1,
@@ -218,88 +299,179 @@
       "history": []
     },
     "viking-chief": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-chief",
-      "description": "A man in his fifties with a mid-range, slightly rough baritone voice. The chieftain of a drowned Viking longship crew still rowing to Valhalla after centuries: gruff and authoritative, long-suffering, increasingly weary and exasperated with his useless crew. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A burly man in his fifties with a gruff, rough, mid-range baritone voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The chieftain of a drowned Viking longship crew still rowing to Valhalla: bossy, long-suffering and exasperated with his useless crew, but also a hearty, cheerful bandleader when he rallies his lads. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "Patience, men. Patience is the sign of a true warrior. I'll tell you when we get there. Now row! Why, oh why did I have to get a ship full of cowards?",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1701,
-      "generatedVoiceId": "swKBG4raIgTLY2b71RKT",
-      "voiceId": "swKBG4raIgTLY2b71RKT",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits).",
-      "history": []
+      "designSeed": 2604,
+      "generatedVoiceId": "C7faZCZh2bySSz1q7CDT",
+      "voiceId": "C7faZCZh2bySSz1q7CDT",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-chief",
+          "description": "A man in his fifties with a mid-range, slightly rough baritone voice. The chieftain of a drowned Viking longship crew still rowing to Valhalla after centuries: gruff and authoritative, long-suffering, increasingly weary and exasperated with his useless crew. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Patience, men. Patience is the sign of a true warrior. I'll tell you when we get there. Now row! Why, oh why did I have to get a ship full of cowards?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1701,
+          "generatedVoiceId": "swKBG4raIgTLY2b71RKT",
+          "voiceId": "swKBG4raIgTLY2b71RKT",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits).",
+          "retired": "2026-12-04T20:48:45.857Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits)."
     },
     "viking-impatient": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-impatient",
-      "description": "A man in his thirties with a hoarse, raspy, scratchy tenor voice, a little breathy. A Viking oarsman in a drowned crew still rowing to Valhalla: impatient and whiny like a child in the back seat, forever asking whether they are there yet. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A young man of about twenty with a high, raspy, scratchy voice, clearly high-pitched. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A Viking oarsman in a drowned crew still rowing to Valhalla: impatient and whiny like a child in the back seat, forever asking whether they are there yet. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "Chief? Chief! Are we there yet? Is it much further to Valhalla? I'm getting tired of rowing. Can we stop for a bit? Chief? Are we nearly there?",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1702,
-      "generatedVoiceId": "axuGAMiTJZl8fr3MqUa9",
-      "voiceId": "axuGAMiTJZl8fr3MqUa9",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits).",
-      "history": []
+      "designSeed": 2605,
+      "generatedVoiceId": "3OVQ5nEr181Mp1SKtCeF",
+      "voiceId": "3OVQ5nEr181Mp1SKtCeF",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-impatient",
+          "description": "A man in his thirties with a hoarse, raspy, scratchy tenor voice, a little breathy. A Viking oarsman in a drowned crew still rowing to Valhalla: impatient and whiny like a child in the back seat, forever asking whether they are there yet. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Chief? Chief! Are we there yet? Is it much further to Valhalla? I'm getting tired of rowing. Can we stop for a bit? Chief? Are we nearly there?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1702,
+          "generatedVoiceId": "axuGAMiTJZl8fr3MqUa9",
+          "voiceId": "axuGAMiTJZl8fr3MqUa9",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits).",
+          "retired": "2026-12-04T20:49:48.592Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~240 Hz, picked 2026-12-04204907-s2605 #1 at 253 Hz. 2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits)."
     },
     "viking-elder": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-elder",
-      "description": "An old man in his sixties with a low, dry, gravelly baritone voice. A conservative veteran warrior in a drowned Viking longship crew: stern, disapproving and set in his ways, grumbling about today's youth. Slow and firm. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "An old man in his sixties with a low, dry, gravelly voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A grumpy old veteran in a drowned Viking longship crew: stern and set in his ways, grumbling about today's youth. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "In my day, a real Viking had a proper beard and no nonsense. Braids, indeed! Young people today have no respect for tradition. Mark my words, lad.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1703,
-      "generatedVoiceId": "mlSEUtSNOcpTeO2vk2yh",
-      "voiceId": "mlSEUtSNOcpTeO2vk2yh",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits).",
-      "history": []
+      "designSeed": 2606,
+      "generatedVoiceId": "F7ukH8Cx9PErYMpXLzjx",
+      "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-elder",
+          "description": "An old man in his sixties with a low, dry, gravelly baritone voice. A conservative veteran warrior in a drowned Viking longship crew: stern, disapproving and set in his ways, grumbling about today's youth. Slow and firm. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "In my day, a real Viking had a proper beard and no nonsense. Braids, indeed! Young people today have no respect for tradition. Mark my words, lad.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1703,
+          "generatedVoiceId": "mlSEUtSNOcpTeO2vk2yh",
+          "voiceId": "mlSEUtSNOcpTeO2vk2yh",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits).",
+          "retired": "2026-12-04T20:51:07.832Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~95 Hz, picked 2026-12-04205013-s2606 #1 at 100 Hz. 2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits)."
     },
     "viking-youngster": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-youngster",
-      "description": "A young man around twenty with a light, fairly high, youthful voice with lots of pitch movement, who stutters heavily on first consonants. A vain, fashion-conscious young Viking in a drowned longship crew: earnest, eager and a little defensive. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A young man around twenty with a light, fairly high voice with lots of pitch movement, who stutters on first consonants. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A vain young Viking in a drowned longship crew who follows the latest fashion: earnest, eager and a little defensive. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "B-but I'm c-cool! Everybody's w-wearing b-braids n-now. It's in all the m-m-magazines. Y-you just d-don't get it. I'll th-think about the b-beard.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1704,
-      "generatedVoiceId": "oh3qvpzquL2C0hEwOUld",
-      "voiceId": "oh3qvpzquL2C0hEwOUld",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits).",
-      "history": []
+      "designSeed": 2607,
+      "generatedVoiceId": "WKlapyPAsurxKdfUOohs",
+      "voiceId": "WKlapyPAsurxKdfUOohs",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-youngster",
+          "description": "A young man around twenty with a light, fairly high, youthful voice with lots of pitch movement, who stutters heavily on first consonants. A vain, fashion-conscious young Viking in a drowned longship crew: earnest, eager and a little defensive. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "B-but I'm c-cool! Everybody's w-wearing b-braids n-now. It's in all the m-m-magazines. Y-you just d-don't get it. I'll th-think about the b-beard.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1704,
+          "generatedVoiceId": "oh3qvpzquL2C0hEwOUld",
+          "voiceId": "oh3qvpzquL2C0hEwOUld",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits).",
+          "retired": "2026-12-04T20:51:54.751Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~165 Hz, picked 2026-12-04205129-s2607 #2 at 165 Hz. 2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits)."
     },
     "viking-coward": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-coward",
-      "description": "A man in his thirties with a high, thin, wavering tenor voice with lots of pitch movement. The coward of a drowned Viking longship crew: timid and anxious, peeking out from cover to ask in a small, trembling voice whether the fighting is over. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A man in his thirties with a high, thin, wavering voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The coward of a drowned Viking longship crew: timid, peeking out from cover to ask in a small, trembling voice whether the fighting is over. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "Is it over? Are they gone? Is it safe to come out now? I wasn't hiding, I was guarding the back. Are we still fighting? Is it over yet? Really over?",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1705,
-      "generatedVoiceId": "uE2frEKhOcMls6TEXmZA",
-      "voiceId": "uE2frEKhOcMls6TEXmZA",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits).",
-      "history": []
+      "designSeed": 2608,
+      "generatedVoiceId": "CUNlV8Y69GsAgBtHv1t4",
+      "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-coward",
+          "description": "A man in his thirties with a high, thin, wavering tenor voice with lots of pitch movement. The coward of a drowned Viking longship crew: timid and anxious, peeking out from cover to ask in a small, trembling voice whether the fighting is over. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Is it over? Are they gone? Is it safe to come out now? I wasn't hiding, I was guarding the back. Are we still fighting? Is it over yet? Really over?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1705,
+          "generatedVoiceId": "uE2frEKhOcMls6TEXmZA",
+          "voiceId": "uE2frEKhOcMls6TEXmZA",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits).",
+          "retired": "2026-12-04T20:52:50.617Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits)."
     },
     "viking-laugher": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-laugher",
-      "description": "A man in his thirties with a mid-range male voice, not high, slightly nasal and wheezy. The dim-witted joker of a drowned Viking longship crew, who bursts into long fits of helpless, silly giggling and cackling at someone else's misfortune. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A dim-witted man in his thirties with a nasal, wheezy voice and a grotesque, braying, snorting cackle. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The village idiot of a drowned Viking longship crew, bursting into long, silly, grotesque fits of giggling and snorting at someone else's misfortune. Comical and grotesque. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "He-he-he-he! Ha-ha! Oh, that's a good one! Eh-heh-heh-heh! Did you see that? He-he-he! I can't stop, I just can't! Eh-eh-eh-eh-eh! Ha-ha-ha!",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1716,
-      "generatedVoiceId": "56EJUSjdLF4EIhFhtSIg",
-      "voiceId": "56EJUSjdLF4EIhFhtSIg",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits).",
-      "history": []
+      "designSeed": 2659,
+      "generatedVoiceId": "rzvZsK0uz1TMlcVHNdsC",
+      "voiceId": "rzvZsK0uz1TMlcVHNdsC",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-laugher",
+          "description": "A man in his thirties with a mid-range male voice, not high, slightly nasal and wheezy. The dim-witted joker of a drowned Viking longship crew, who bursts into long fits of helpless, silly giggling and cackling at someone else's misfortune. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "He-he-he-he! Ha-ha! Oh, that's a good one! Eh-heh-heh-heh! Did you see that? He-he-he! I can't stop, I just can't! Eh-eh-eh-eh-eh! Ha-ha-ha!",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1716,
+          "generatedVoiceId": "56EJUSjdLF4EIhFhtSIg",
+          "voiceId": "56EJUSjdLF4EIhFhtSIg",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits).",
+          "retired": "2026-12-04T20:54:38.572Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Tohle by mělo znít jako takovej groteskní smích.\"): target ~230 Hz, picked 2026-12-04205342-s2659 #0 at 251 Hz. 2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits)."
     },
     "viking-grump": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E viking-grump",
-      "description": "A big man in his forties with a hoarse, gravelly, growling voice, mostly hissed through clenched teeth. The short-tempered oarsman of a drowned Viking longship crew, losing his patience with the sniggering man next to him: gruff, menacing and irritated. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "description": "A big man in his forties with a hoarse, gravelly, growling voice, hissed through clenched teeth. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The short-tempered oarsman of a drowned Viking longship crew, losing his patience with the sniggering man next to him. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
       "designText": "Shut up! Will you shut up already? I'm warning you. One more snigger and you'll be sorry. So you're not going to shut up, are you? Right. That's it.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 1707,
-      "generatedVoiceId": "jQBg7xZsfTSJcpPqwnMU",
-      "voiceId": "jQBg7xZsfTSJcpPqwnMU",
-      "note": "2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits).",
-      "history": []
+      "designSeed": 2610,
+      "generatedVoiceId": "IAllyrUo9i6tki4j7069",
+      "voiceId": "IAllyrUo9i6tki4j7069",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-grump",
+          "description": "A big man in his forties with a hoarse, gravelly, growling voice, mostly hissed through clenched teeth. The short-tempered oarsman of a drowned Viking longship crew, losing his patience with the sniggering man next to him: gruff, menacing and irritated. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Shut up! Will you shut up already? I'm warning you. One more snigger and you'll be sorry. So you're not going to shut up, are you? Right. That's it.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1707,
+          "generatedVoiceId": "jQBg7xZsfTSJcpPqwnMU",
+          "voiceId": "jQBg7xZsfTSJcpPqwnMU",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits).",
+          "retired": "2026-12-04T20:55:50.870Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits)."
     },
     "dragon-head": {
       "version": 1,

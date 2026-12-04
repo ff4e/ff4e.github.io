@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.383,
+  "creditsPerChar": 0.421,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -511,6 +511,251 @@
       "usedBefore": 12465,
       "usedAfter": 12538,
       "charsSent": 166
+    },
+    {
+      "at": "2026-12-04T19:51:47.603Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12538,
+      "usedAfter": 12685,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T19:58:29.424Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12685,
+      "usedAfter": 12685,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:01:28.673Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12832,
+      "usedAfter": 12979,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:03:54.436Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12979,
+      "usedAfter": 13126,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:41:39.681Z",
+      "command": "redesign snail",
+      "usedBefore": 13126,
+      "usedAfter": 13285,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T20:42:01.784Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 13285,
+      "usedAfter": 13358,
+      "charsSent": 166
+    },
+    {
+      "at": "2026-12-04T20:42:41.337Z",
+      "command": "redesign band-keys",
+      "usedBefore": 13285,
+      "usedAfter": 13505,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:43:04.009Z",
+      "command": "voice studio: samples band-keys",
+      "usedBefore": 13505,
+      "usedAfter": 13550,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:43:45.011Z",
+      "command": "redesign band-keys2",
+      "usedBefore": 13505,
+      "usedAfter": 13673,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T20:44:06.143Z",
+      "command": "voice studio: samples band-keys2",
+      "usedBefore": 13673,
+      "usedAfter": 13700,
+      "charsSent": 62
+    },
+    {
+      "at": "2026-12-04T20:44:44.870Z",
+      "command": "redesign band-whistler",
+      "usedBefore": 13673,
+      "usedAfter": 13784,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-04T20:45:05.629Z",
+      "command": "voice studio: samples band-whistler",
+      "usedBefore": 13811,
+      "usedAfter": 13832,
+      "charsSent": 48
+    },
+    {
+      "at": "2026-12-04T20:45:59.079Z",
+      "command": "redesign band-bassist",
+      "usedBefore": 13811,
+      "usedAfter": 13980,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:46:38.674Z",
+      "command": "redesign band-bassist",
+      "usedBefore": 13980,
+      "usedAfter": 14128,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:47:01.510Z",
+      "command": "voice studio: samples band-bassist",
+      "usedBefore": 14128,
+      "usedAfter": 14173,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:47:47.819Z",
+      "command": "redesign viking-chief",
+      "usedBefore": 14128,
+      "usedAfter": 14278,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T20:48:40.833Z",
+      "command": "redesign viking-chief",
+      "usedBefore": 14323,
+      "usedAfter": 14323,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T20:49:06.207Z",
+      "command": "voice studio: samples viking-chief",
+      "usedBefore": 14473,
+      "usedAfter": 14567,
+      "charsSent": 214
+    },
+    {
+      "at": "2026-12-04T20:49:42.672Z",
+      "command": "redesign viking-impatient",
+      "usedBefore": 14473,
+      "usedAfter": 14616,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-04T20:50:07.944Z",
+      "command": "voice studio: samples viking-impatient",
+      "usedBefore": 14710,
+      "usedAfter": 14787,
+      "charsSent": 176
+    },
+    {
+      "at": "2026-12-04T20:51:03.441Z",
+      "command": "redesign viking-elder",
+      "usedBefore": 14710,
+      "usedAfter": 14933,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T20:51:28.000Z",
+      "command": "voice studio: samples viking-elder",
+      "usedBefore": 14933,
+      "usedAfter": 15022,
+      "charsSent": 204
+    },
+    {
+      "at": "2026-12-04T20:51:51.410Z",
+      "command": "redesign viking-youngster",
+      "usedBefore": 14933,
+      "usedAfter": 15079,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T20:52:20.044Z",
+      "command": "voice studio: samples viking-youngster",
+      "usedBefore": 15168,
+      "usedAfter": 15278,
+      "charsSent": 250
+    },
+    {
+      "at": "2026-12-04T20:52:46.944Z",
+      "command": "redesign viking-coward",
+      "usedBefore": 15168,
+      "usedAfter": 15278,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:53:13.963Z",
+      "command": "voice studio: samples viking-coward",
+      "usedBefore": 15278,
+      "usedAfter": 15322,
+      "charsSent": 100
+    },
+    {
+      "at": "2026-12-04T20:53:41.650Z",
+      "command": "redesign viking-laugher",
+      "usedBefore": 15278,
+      "usedAfter": 15610,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T20:54:34.660Z",
+      "command": "redesign viking-laugher",
+      "usedBefore": 15610,
+      "usedAfter": 15610,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T20:54:52.407Z",
+      "command": "voice studio: samples viking-laugher",
+      "usedBefore": 15610,
+      "usedAfter": 15769,
+      "charsSent": 43
+    },
+    {
+      "at": "2026-12-04T20:55:46.125Z",
+      "command": "redesign viking-grump",
+      "usedBefore": 15769,
+      "usedAfter": 15917,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:56:09.708Z",
+      "command": "voice studio: samples viking-grump",
+      "usedBefore": 15917,
+      "usedAfter": 15972,
+      "charsSent": 125
+    },
+    {
+      "at": "2026-12-04T20:56:58.535Z",
+      "command": "voice studio: samples band-whistler",
+      "usedBefore": 15972,
+      "usedAfter": 15993,
+      "charsSent": 48
+    },
+    {
+      "at": "2026-12-04T20:57:44.742Z",
+      "command": "redesign band-bassist (deeper)",
+      "usedBefore": 15972,
+      "usedAfter": 16141,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:58:05.710Z",
+      "command": "voice studio: samples band-bassist",
+      "usedBefore": 16141,
+      "usedAfter": 16186,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:58:37.640Z",
+      "command": "voice studio: samples viking-laugher",
+      "usedBefore": 16141,
+      "usedAfter": 16168,
+      "charsSent": 61
     }
   ]
 }

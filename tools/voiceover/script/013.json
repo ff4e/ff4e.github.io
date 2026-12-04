@@ -139,28 +139,28 @@
       "note": "Czech: monotone, plain: no tag"
     },
     "d1-5-nevadi0": {
-      "speaker": "band-singer",
+      "speaker": "viking-chief",
       "cz": "Nevadí, chapci. Olaf sólo!",
       "text": "Take it easy, boys. Solo for Olaf!",
       "tagged": "[cheerfully] Take it easy, boys. Solo for Olaf!",
       "czSec": 4.06,
-      "note": "Czech: loud (z +1), slow: a cheerful announcement"
+      "note": "Czech: loud (z +1), slow: a cheerful announcement | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
     },
     "d1-5-nevadi1": {
-      "speaker": "band-singer",
+      "speaker": "viking-chief",
       "cz": "Nevadí, chapci. Zazpíváme si sami!",
       "text": "Never mind that, boys. We can sing ourself!",
       "tagged": "[reassuring] Never mind that, boys. We can sing ourself!",
       "czSec": 4.18,
-      "note": "Czech: quiet (z -1.4), a pause: reassuring the band"
+      "note": "Czech: quiet (z -1.4), a pause: reassuring the band | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
     },
     "d1-5-nevadi2": {
-      "speaker": "band-singer",
+      "speaker": "viking-chief",
       "cz": "To nevadí. Zazpíváme si sami, jako za mlada!",
       "text": "Never mind, boys. We can sing ourself, like in the old times!",
       "tagged": "[warmly] Never mind, boys. We can sing ourself, like in the old times!",
       "czSec": 5.11,
-      "note": "Czech: low for him (z -1.4), narrow range, fastish, a pause: warm, nostalgic"
+      "note": "Czech: low for him (z -1.4), narrow range, fastish, a pause: warm, nostalgic | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
     }
   },
   "scenes": [
