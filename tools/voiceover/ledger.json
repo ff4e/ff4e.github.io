@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.455,
+  "creditsPerChar": 0.454,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -952,6 +952,34 @@
       "usedBefore": 24368,
       "usedAfter": 24711,
       "charsSent": 779
+    },
+    {
+      "at": "2026-12-04T22:21:35.423Z",
+      "command": "voice design city-ruler",
+      "usedBefore": 24634,
+      "usedAfter": 24796,
+      "charsSent": 430
+    },
+    {
+      "at": "2026-12-04T22:23:34.223Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 25226,
+      "usedAfter": 25401,
+      "charsSent": 396
+    },
+    {
+      "at": "2026-12-04T22:23:59.432Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 25401,
+      "usedAfter": 25478,
+      "charsSent": 174
+    },
+    {
+      "at": "2026-12-04T22:24:44.018Z",
+      "command": "generate 21 --max-credits 3000",
+      "usedBefore": 25401,
+      "usedAfter": 25778,
+      "charsSent": 856
     }
   ]
 }

@@ -1,0 +1,82 @@
+{
+  "vit-m-hlava": {
+    "take": "1ad72b6f66",
+    "recipe": "414f01c83c35",
+    "auto": true
+  },
+  "vit-m-jak": {
+    "take": "41cd243858",
+    "recipe": "a22ea150d1fd",
+    "auto": true
+  },
+  "vit-m-jakze": {
+    "take": "e76ab0286c",
+    "recipe": "d181343a3f5d",
+    "auto": true
+  },
+  "vit-m-nebo": {
+    "take": "144b1a6ca4",
+    "recipe": "093490a5350f",
+    "auto": true
+  },
+  "vit-m-nechutne": {
+    "take": "e76ab0286c",
+    "recipe": "5fded8e676c2",
+    "auto": true
+  },
+  "vit-m-nezkusime": {
+    "take": "9f0c8ebb9c",
+    "recipe": "8320a05fe1e7",
+    "auto": true
+  },
+  "vit-m-tak": {
+    "take": "c22765db73",
+    "recipe": "4c07a95a8603",
+    "auto": true
+  },
+  "vit-m-vecnost": {
+    "take": "41cd243858",
+    "recipe": "8216a2ec461e",
+    "auto": true
+  },
+  "vit-v-automat": {
+    "take": "144b1a6ca4",
+    "recipe": "ec94c85cecef",
+    "auto": true
+  },
+  "vit-v-hlava": {
+    "take": "1ad72b6f66",
+    "recipe": "32ef7658e666",
+    "auto": true
+  },
+  "vit-v-krabi": {
+    "take": "c22765db73",
+    "recipe": "ff9f4ee463da",
+    "auto": true
+  },
+  "vit-v-nevsimla": {
+    "take": "1ad72b6f66",
+    "recipe": "aac843d163a0",
+    "auto": true
+  },
+  "vit-v-noa": {
+    "take": "41cd243858",
+    "recipe": "3e87bcf360d5",
+    "auto": true
+  },
+  "vit-v-pockej": {
+    "take": "c22765db73",
+    "recipe": "61fe2278545b",
+    "auto": true
+  },
+  "vit-v-proc": {
+    "take": "9f0c8ebb9c",
+    "recipe": "3bfc252f4968",
+    "auto": true
+  },
+  "vit-v-vazne": {
+    "take": "e76ab0286c",
+    "recipe": "27902af0d97e",
+    "auto": true
+  }
+}
