@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.422,
+  "creditsPerChar": 0.424,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -763,6 +763,34 @@
       "usedBefore": 16213,
       "usedAfter": 17858,
       "charsSent": 3737
+    },
+    {
+      "at": "2026-12-04T21:10:39.695Z",
+      "command": "studio 013 dr-m-musela",
+      "usedBefore": 17858,
+      "usedAfter": 17953,
+      "charsSent": 216
+    },
+    {
+      "at": "2026-12-04T21:26:45.525Z",
+      "command": "generate 15 --line bat-p-zhov1 --max-credits 200",
+      "usedBefore": 17953,
+      "usedAfter": 18040,
+      "charsSent": 197
+    },
+    {
+      "at": "2026-12-04T21:27:40.425Z",
+      "command": "redesign snail (different timbre)",
+      "usedBefore": 18040,
+      "usedAfter": 18199,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T21:28:02.268Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 18199,
+      "usedAfter": 18272,
+      "charsSent": 166
     }
   ]
 }

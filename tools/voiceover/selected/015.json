@@ -2,56 +2,56 @@
   "bat-m-mikro": {
     "take": "97353c8a20",
     "recipe": "f7d9efe42bc8",
-    "auto": true
+    "approved": "2026-12-04T21:20:39.271Z"
   },
   "bat-m-sluch": {
     "take": "8855612441",
     "recipe": "fb3b774c3c8b",
-    "auto": true
+    "approved": "2026-12-04T21:20:46.655Z"
   },
   "bat-m-tohle": {
     "take": "f14b95e04e",
     "recipe": "e538660fcf2f",
-    "auto": true
+    "approved": "2026-12-04T21:20:33.073Z"
   },
   "bat-p-0": {
     "take": "eefdb47d80",
     "recipe": "dbf19dd87a29",
-    "auto": true
+    "approved": "2026-12-04T21:23:11.222Z"
   },
   "bat-p-1": {
     "take": "eefdb47d80",
     "recipe": "606f7208cb44",
-    "auto": true
+    "approved": "2026-12-04T21:23:43.770Z"
   },
   "bat-p-2": {
     "take": "109ce7c35f",
     "recipe": "95ebee3f2a78",
-    "auto": true
+    "approved": "2026-12-04T21:23:18.238Z"
   },
   "bat-p-3": {
     "take": "d9f904be32",
     "recipe": "e569ebfc1f88",
-    "auto": true
+    "approved": "2026-12-04T21:23:31.687Z"
   },
   "bat-p-4": {
     "take": "39f1061cfd",
     "recipe": "79aa0b5313e8",
-    "auto": true
+    "approved": "2026-12-04T21:23:23.971Z"
   },
   "bat-p-5": {
     "take": "39f1061cfd",
     "recipe": "9a763e988021",
-    "auto": true
+    "approved": "2026-12-04T21:23:38.037Z"
   },
   "bat-p-zhov0": {
     "take": "d7230e26f4",
     "recipe": "d1c8827230f3",
-    "auto": true
+    "approved": "2026-12-04T21:24:05.706Z"
   },
   "bat-p-zhov1": {
-    "take": "dc7cfde33b",
-    "recipe": "9b7f08aa7c9d",
+    "take": "4f5e879f6c",
+    "recipe": "6976eaf96ba7",
     "auto": true
   },
   "bat-s-prome0": {
@@ -92,21 +92,21 @@
   "bat-v-klid": {
     "take": "52c5f642b8",
     "recipe": "ba3095631d90",
-    "auto": true
+    "approved": "2026-12-04T21:22:34.188Z"
   },
   "bat-v-vyp": {
     "take": "52c5f642b8",
     "recipe": "2ecb19651f8c",
-    "auto": true
+    "approved": "2026-12-04T21:22:24.037Z"
   },
   "bat-v-zved0": {
     "take": "02919442ad",
     "recipe": "f22c46f3c7ce",
-    "auto": true
+    "approved": "2026-12-04T21:21:49.655Z"
   },
   "bat-v-zved1": {
     "take": "e2174b5a90",
     "recipe": "297afbe58de2",
-    "auto": true
+    "approved": "2026-12-04T21:22:11.473Z"
   }
 }

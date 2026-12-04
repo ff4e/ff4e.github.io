@@ -22,9 +22,9 @@
       "speaker": "small",
       "cz": "Musela se potopit hrozně rychle. Veslaři ještě sedí na svých místech.",
       "text": "She must have sunk fast. The oarsmen are still in their places.",
-      "tagged": "[hushed] She must have sunk fast. The oarsmen are still in their places.",
+      "tagged": "She must have sunk fast. The oarsmen are still in their places.",
       "czSec": 4.9,
-      "note": "Czech: narrow range (z -1.4), quiet, fast, a pause: hushed"
+      "note": "Czech: narrow range (z -1.4), quiet, fast, a pause: hushed | 2026-12-04 studio: tags \"[hushed] She must have sunk fast. The oarsmen are still in their places.\" -> \"She must have sunk fast. The oarsmen are still in their places.\""
     },
     "dr-v-mozna": {
       "speaker": "big",

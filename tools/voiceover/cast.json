@@ -258,14 +258,14 @@
       }
     },
     "snail": {
-      "version": 2,
+      "version": 3,
       "name": "FF4E snail",
-      "description": "A shy, introverted middle-aged man with a soft, quiet, slightly hesitant voice, mid-low. A very polite, timid snail who lives in a bathyscaph: withdrawn and bashful, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
+      "description": "An older, slight man in his sixties with a thin, light, breathy and slightly nasal reedy voice with a gentle quaver, clearly higher and softer than an ordinary baritone; not warm, not raspy, not deep. A shy, introverted, very polite snail who lives in a bathyscaph: bashful and withdrawn, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
       "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 2611,
-      "generatedVoiceId": "UmKfc6TZV4YZgcOd73Sq",
-      "voiceId": "UmKfc6TZV4YZgcOd73Sq",
+      "designSeed": 2801,
+      "generatedVoiceId": "cGyhbCoUbfK9hfVir7UQ",
+      "voiceId": "cGyhbCoUbfK9hfVir7UQ",
       "history": [
         {
           "version": 1,
@@ -278,13 +278,25 @@
           "voiceId": "61p8sm2iGjecxvbDyZJG",
           "note": "2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
           "retired": "2026-12-04T20:41:43.570Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E snail",
+          "description": "A shy, introverted middle-aged man with a soft, quiet, slightly hesitant voice, mid-low. A very polite, timid snail who lives in a bathyscaph: withdrawn and bashful, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
+          "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2611,
+          "generatedVoiceId": "UmKfc6TZV4YZgcOd73Sq",
+          "voiceId": "UmKfc6TZV4YZgcOd73Sq",
+          "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
+          "approved": {
+            "version": 2,
+            "at": "2026-12-04T21:02:58.281Z"
+          },
+          "retired": "2026-12-04T21:27:43.618Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
-      "approved": {
-        "version": 2,
-        "at": "2026-12-04T21:02:58.281Z"
-      }
+      "note": "2026-12-04: v3 after the user's review (\"too similar to the big fish; find a different colour of the voice\"): thin, breathy, slightly nasal reedy timbre instead of the big fish's warm, raspy mid-range; picked 2026-12-04212702-s2801 #1 at 155 Hz (big fish ~100 Hz, v2 was 106 Hz). "
     },
     "snail-brother": {
       "version": 1,

@@ -173,10 +173,10 @@
     "bat-p-zhov1": {
       "speaker": "answering-machine",
       "cz": "Dobrý den. Dovolali jste se na číslo 02 21913271. Z rodiny Okružáků nikdo není doma. Dokonce ani velkej brácha Eduard. Jestli chcete, můžete nám zanechat vzkaz, až pípne signál. Co je s tím signálem?",
-      "text": "Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. What happened?",
-      "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. [puzzled] What happened?",
+      "text": "Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. What happened to the beep?",
+      "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. [puzzled] What happened to the beep?",
       "czSec": 30.09,
-      "note": "Czech (over the phone): ~132 Hz, slow (2.5 syl/s) with long pauses: a stiff recorded greeting, then puzzled when no beep comes"
+      "note": "Czech (over the phone): ~132 Hz, slow (2.5 syl/s) with long pauses: a stiff recorded greeting, then puzzled when no beep comes | 2026-12-04: user changed the English: \"What happened?\" -> \"What happened to the beep?\" (the FFT subtitle still says \"What happened?\")."
     }
   },
   "scenes": [
