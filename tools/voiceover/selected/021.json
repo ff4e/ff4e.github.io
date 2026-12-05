@@ -2,191 +2,191 @@
   "vit-hs-demoni0": {
     "take": "554a80e67b",
     "recipe": "c8413c0541ae",
-    "auto": true
+    "approved": "2026-12-04T23:56:19.065Z"
   },
   "vit-hs-dite0": {
     "take": "48f7998275",
     "recipe": "27757d2be409",
-    "auto": true
+    "approved": "2026-12-04T23:56:11.606Z"
   },
   "vit-hs-jidelna1": {
     "take": "168e86af12",
     "recipe": "1f2385011fca",
-    "auto": true
+    "approved": "2026-12-04T23:55:31.553Z"
   },
   "vit-hs-jidelna2": {
     "take": "168e86af12",
     "recipe": "6704689e9867",
-    "auto": true
+    "approved": "2026-12-04T23:55:36.061Z"
   },
   "vit-hs-kacir": {
     "take": "0e1820958a",
     "recipe": "6d8cc4ddfcb2",
-    "auto": true
+    "approved": "2026-12-04T23:56:24.108Z"
   },
   "vit-hs-klid1": {
     "take": "b41dbda299",
     "recipe": "a7f4906272e0",
-    "auto": true
+    "approved": "2026-12-04T23:53:45.253Z"
   },
   "vit-hs-klid2": {
     "take": "b41dbda299",
     "recipe": "0f7e91841962",
-    "auto": true
+    "approved": "2026-12-04T23:53:52.017Z"
   },
   "vit-hs-klid3": {
     "take": "b41dbda299",
     "recipe": "2a7ce495880b",
-    "auto": true
+    "approved": "2026-12-04T23:53:58.881Z"
   },
   "vit-hs-klid4": {
     "take": "b41dbda299",
     "recipe": "9ad4862227b4",
-    "auto": true
+    "approved": "2026-12-04T23:54:03.969Z"
   },
   "vit-hs-lod0": {
     "take": "d8faca2664",
     "recipe": "8ef2f02758ed",
-    "auto": true
+    "approved": "2026-12-04T23:55:43.958Z"
   },
   "vit-hs-pojis0": {
     "take": "f0f5ff37aa",
     "recipe": "3c89ffd0f55d",
-    "auto": true
+    "approved": "2026-12-04T23:55:51.813Z"
   },
   "vit-hs-reklama1": {
-    "take": "80b654f9bd",
-    "recipe": "786ad1f6b08b",
+    "take": "6d8b7890f0",
+    "recipe": "7413b8dc6092",
     "auto": true
   },
   "vit-hs-reklama2": {
-    "take": "80b654f9bd",
-    "recipe": "1eb395a45d8b",
+    "take": "6d8b7890f0",
+    "recipe": "c914bd63537e",
     "auto": true
   },
   "vit-hs-reklama3": {
-    "take": "80b654f9bd",
-    "recipe": "fa26ea8d2dd8",
+    "take": "6d8b7890f0",
+    "recipe": "fd1a5fdb242f",
     "auto": true
   },
   "vit-hs-reklama4": {
-    "take": "80b654f9bd",
-    "recipe": "d21d98e849a4",
+    "take": "6d8b7890f0",
+    "recipe": "6bf18b7b7935",
     "auto": true
   },
   "vit-hs-reklama5": {
-    "take": "80b654f9bd",
-    "recipe": "2e3bc2ec8a7d",
+    "take": "6d8b7890f0",
+    "recipe": "555c0f2ecfe9",
     "auto": true
   },
   "vit-hs-soud0": {
     "take": "bd3342a5bf",
     "recipe": "3ea4a4d02949",
-    "auto": true
+    "approved": "2026-12-04T23:55:55.935Z"
   },
   "vit-hs-vitejteA": {
     "take": "e9a5c0b366",
     "recipe": "f81bf8d7304d",
-    "auto": true
+    "approved": "2026-12-04T23:52:54.369Z"
   },
   "vit-hs-vitejteB": {
     "take": "e9a5c0b366",
     "recipe": "e8a32ee78435",
-    "auto": true
+    "approved": "2026-12-04T23:53:09.674Z"
   },
   "vit-hs-vitejteC": {
     "take": "e9a5c0b366",
     "recipe": "102d577af7f0",
-    "auto": true
+    "approved": "2026-12-04T23:53:19.183Z"
   },
   "vit-hs-vitejteD": {
     "take": "e9a5c0b366",
     "recipe": "8201d30c775b",
-    "auto": true
+    "approved": "2026-12-04T23:53:29.962Z"
   },
   "vit-hs-vodovod0": {
     "take": "ff3de7d2f3",
     "recipe": "448503100bbb",
-    "auto": true
+    "approved": "2026-12-04T23:55:59.183Z"
   },
   "vit-m-hlava": {
     "take": "1ad72b6f66",
     "recipe": "414f01c83c35",
-    "auto": true
+    "approved": "2026-12-04T23:51:49.244Z"
   },
   "vit-m-jak": {
     "take": "41cd243858",
     "recipe": "a22ea150d1fd",
-    "auto": true
+    "approved": "2026-12-04T23:52:39.361Z"
   },
   "vit-m-jakze": {
     "take": "e76ab0286c",
     "recipe": "d181343a3f5d",
-    "auto": true
+    "approved": "2026-12-04T23:50:37.847Z"
   },
   "vit-m-nebo": {
     "take": "144b1a6ca4",
     "recipe": "093490a5350f",
-    "auto": true
+    "approved": "2026-12-04T23:51:13.220Z"
   },
   "vit-m-nechutne": {
     "take": "e76ab0286c",
     "recipe": "5fded8e676c2",
-    "auto": true
+    "approved": "2026-12-04T23:50:50.564Z"
   },
   "vit-m-nezkusime": {
     "take": "9f0c8ebb9c",
     "recipe": "8320a05fe1e7",
-    "auto": true
+    "approved": "2026-12-04T23:51:22.165Z"
   },
   "vit-m-tak": {
     "take": "c22765db73",
     "recipe": "4c07a95a8603",
-    "auto": true
+    "approved": "2026-12-04T23:52:12.792Z"
   },
   "vit-m-vecnost": {
     "take": "41cd243858",
     "recipe": "8216a2ec461e",
-    "auto": true
+    "approved": "2026-12-04T23:52:27.622Z"
   },
   "vit-v-automat": {
     "take": "144b1a6ca4",
     "recipe": "ec94c85cecef",
-    "auto": true
+    "approved": "2026-12-04T23:51:03.222Z"
   },
   "vit-v-hlava": {
     "take": "1ad72b6f66",
     "recipe": "32ef7658e666",
-    "auto": true
+    "approved": "2026-12-04T23:51:56.900Z"
   },
   "vit-v-krabi": {
     "take": "c22765db73",
     "recipe": "ff9f4ee463da",
-    "auto": true
+    "approved": "2026-12-04T23:52:08.221Z"
   },
   "vit-v-nevsimla": {
     "take": "1ad72b6f66",
     "recipe": "aac843d163a0",
-    "auto": true
+    "approved": "2026-12-04T23:51:42.021Z"
   },
   "vit-v-noa": {
     "take": "41cd243858",
     "recipe": "3e87bcf360d5",
-    "auto": true
+    "approved": "2026-12-04T23:52:30.424Z"
   },
   "vit-v-pockej": {
     "take": "c22765db73",
     "recipe": "61fe2278545b",
-    "auto": true
+    "approved": "2026-12-04T23:52:20.526Z"
   },
   "vit-v-proc": {
     "take": "9f0c8ebb9c",
     "recipe": "3bfc252f4968",
-    "auto": true
+    "approved": "2026-12-04T23:51:32.669Z"
   },
   "vit-v-vazne": {
     "take": "e76ab0286c",
     "recipe": "27902af0d97e",
-    "auto": true
+    "approved": "2026-12-04T23:50:45.424Z"
   }
 }
