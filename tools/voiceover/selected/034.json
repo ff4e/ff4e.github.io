@@ -1,0 +1,162 @@
+{
+  "kor-m-avlada": {
+    "take": "b16504e9cf",
+    "recipe": "3eef1c4515a8",
+    "auto": true
+  },
+  "kor-m-bizarni": {
+    "take": "888cc0183c",
+    "recipe": "dbc8b933c520",
+    "auto": true
+  },
+  "kor-m-budesmuset": {
+    "take": "c61474005d",
+    "recipe": "48e581553309",
+    "auto": true
+  },
+  "kor-m-dusi": {
+    "take": "e199ada3e6",
+    "recipe": "eb3efc382ebc",
+    "auto": true
+  },
+  "kor-m-hraje": {
+    "take": "f44f894604",
+    "recipe": "184a2e61dd20",
+    "auto": true
+  },
+  "kor-m-jinou": {
+    "take": "926dfa70e5",
+    "recipe": "5682a4ac1c1c",
+    "auto": true
+  },
+  "kor-m-lezekrkem": {
+    "take": "34c7b2dc71",
+    "recipe": "3579575f6519",
+    "auto": true
+  },
+  "kor-m-nachob": {
+    "take": "a0eed20745",
+    "recipe": "f73b1f0db123",
+    "auto": true
+  },
+  "kor-m-neniono": {
+    "take": "61a7a6ff41",
+    "recipe": "7e456a5f3314",
+    "auto": true
+  },
+  "kor-m-neprehani": {
+    "take": "986553e345",
+    "recipe": "c4801c29d5a7",
+    "auto": true
+  },
+  "kor-m-pocit": {
+    "take": "447e0dbd66",
+    "recipe": "64c1cc248921",
+    "auto": true
+  },
+  "kor-m-podivej": {
+    "take": "b16504e9cf",
+    "recipe": "83f7ffc82654",
+    "auto": true
+  },
+  "kor-m-pokud": {
+    "take": "b16504e9cf",
+    "recipe": "e7f6097332e9",
+    "auto": true
+  },
+  "kor-m-tovis": {
+    "take": "84b592f2ba",
+    "recipe": "d804501b2f11",
+    "auto": true
+  },
+  "kor-m-tudiru": {
+    "take": "61a7a6ff41",
+    "recipe": "0e1d9841fde0",
+    "auto": true
+  },
+  "kor-m-vsimlsis": {
+    "take": "84b592f2ba",
+    "recipe": "ca3f86e6287a",
+    "auto": true
+  },
+  "kor-m-vzdyt": {
+    "take": "0306a034a1",
+    "recipe": "390d19c1422e",
+    "auto": true
+  },
+  "kor-v-avidelas": {
+    "take": "84b592f2ba",
+    "recipe": "d53d850a15f5",
+    "auto": true
+  },
+  "kor-v-bermudy": {
+    "take": "888cc0183c",
+    "recipe": "dfd016aaf008",
+    "auto": true
+  },
+  "kor-v-inteligentni": {
+    "take": "e199ada3e6",
+    "recipe": "26f870ce65b9",
+    "auto": true
+  },
+  "kor-v-jedovate": {
+    "take": "447e0dbd66",
+    "recipe": "00e06f983d67",
+    "auto": true
+  },
+  "kor-v-juchacka": {
+    "take": "f44f894604",
+    "recipe": "09c5447517df",
+    "auto": true
+  },
+  "kor-v-kostice": {
+    "take": "986553e345",
+    "recipe": "2dd050d3bb3c",
+    "auto": true
+  },
+  "kor-v-lezekrkem": {
+    "take": "926dfa70e5",
+    "recipe": "f86969c7feff",
+    "auto": true
+  },
+  "kor-v-nicje": {
+    "take": "b16504e9cf",
+    "recipe": "3e20d38311e3",
+    "auto": true
+  },
+  "kor-v-odsud": {
+    "take": "c61474005d",
+    "recipe": "423962129be9",
+    "auto": true
+  },
+  "kor-v-odvaz": {
+    "take": "4da5fdf3eb",
+    "recipe": "66ea4430385a",
+    "auto": true
+  },
+  "kor-v-podivej": {
+    "take": "0306a034a1",
+    "recipe": "6fc23ec4b534",
+    "auto": true
+  },
+  "kor-v-shledavam": {
+    "take": "0306a034a1",
+    "recipe": "71f110acb621",
+    "auto": true
+  },
+  "kor-v-spitu": {
+    "take": "b16504e9cf",
+    "recipe": "a094722756c2",
+    "auto": true
+  },
+  "kor-v-treba": {
+    "take": "0306a034a1",
+    "recipe": "e145aafafc64",
+    "auto": true
+  },
+  "kor-v-vali": {
+    "take": "a0eed20745",
+    "recipe": "0acde8ea9e06",
+    "auto": true
+  }
+}

@@ -1,0 +1,440 @@
+{
+  "room": 34,
+  "name": "KORALY",
+  "lines": {
+    "kor-m-podivej": {
+      "speaker": "small",
+      "cz": "Podívej se na všechny ty kraby…",
+      "text": "Look at all these crabs...",
+      "tagged": "[awed] Look at all these crabs...",
+      "czSec": 2.41,
+      "note": "Czech: a little loud, trailing off: awed"
+    },
+    "kor-v-spitu": {
+      "speaker": "big",
+      "cz": "Spí tu tisíce let… ponořeni ve věčnou nečinnost…",
+      "text": "They've been asleep for thousands of years... in eternal stillness...",
+      "tagged": "[solemnly] They've been asleep for thousands of years... in eternal stillness...",
+      "czSec": 4.23,
+      "note": "Czech: low, narrow, quiet (z -1.4), a pause: solemn"
+    },
+    "kor-m-avlada": {
+      "speaker": "small",
+      "cz": "…a vláda to tají.",
+      "text": "...and the government's covering it up.",
+      "tagged": "[conspiratorially] ...and the government's covering it up.",
+      "czSec": 1.93,
+      "note": "Czech: quiet, slow (z -1.4): a conspiracy-theory aside"
+    },
+    "kor-v-nicje": {
+      "speaker": "big",
+      "cz": "…nic je neprobudí z jejich spánku…",
+      "text": "...nothing can wake them up...",
+      "tagged": "[ominously] ...nothing can wake them up...",
+      "czSec": 2.67,
+      "note": "Czech: low, quiet (z -1.7), wide: ominous"
+    },
+    "kor-m-pokud": {
+      "speaker": "small",
+      "cz": "Pokud ovšem neaktivujeme tu chobotnici.",
+      "text": "Unless we activate that octopus.",
+      "tagged": "[mischievously] Unless we activate that octopus.",
+      "czSec": 2.79,
+      "note": "Czech: high, wide (z +1.2), quick: mischievous"
+    },
+    "kor-v-podivej": {
+      "speaker": "big",
+      "cz": "Podívej, všechno je tu tak mrtvé a nehybné.",
+      "text": "Look, everything here is so still and quiet.",
+      "tagged": "[somberly] Look, everything here is so still and quiet.",
+      "czSec": 4.13,
+      "note": "Czech: low, a pause: somber"
+    },
+    "kor-m-vzdyt": {
+      "speaker": "small",
+      "cz": "Vždyť ty sasanky se celkem hýbou.",
+      "text": "But the anemones are moving.",
+      "tagged": "[quietly] But the anemones are moving.",
+      "czSec": 2.57,
+      "note": "Czech: very low (z -1.7), very quiet (z -3.2), narrow: a quiet objection"
+    },
+    "kor-v-treba": {
+      "speaker": "big",
+      "cz": "Třeba jsou to smrtelné křeče.",
+      "text": "Maybe they're in the throes of death.",
+      "tagged": "[darkly] Maybe they're in the throes of death.",
+      "czSec": 2.87,
+      "note": "Czech: low, narrow, quiet, slow (z -2.1): dark"
+    },
+    "kor-v-shledavam": {
+      "speaker": "big",
+      "cz": "Shledávám v tom jistou symboliku.",
+      "text": "I find a certain symbolism in that.",
+      "tagged": "[pensively] I find a certain symbolism in that.",
+      "czSec": 2.86,
+      "note": "Czech: low, quiet: pensive"
+    },
+    "kor-v-bermudy": {
+      "speaker": "big",
+      "cz": "To je zajímavé, tento druh korálu přece roste jen v bermudském trojúhelníku.",
+      "text": "That's interesting. This type of coral normally grows only in the Bermuda Triangle.",
+      "tagged": "[intrigued] That's interesting. This type of coral normally grows only in the Bermuda Triangle.",
+      "czSec": 6.04,
+      "note": "Czech: wide (z +1.6), a pause: intrigued"
+    },
+    "kor-v-inteligentni": {
+      "speaker": "big",
+      "cz": "Víš o tom, že některé druhy korálů jsou skoro tak inteligentní jako ryby?",
+      "text": "Did you know that some types of coral are almost as intelligent as fish?",
+      "tagged": "[knowingly] Did you know that some types of coral are almost as intelligent as fish?",
+      "czSec": 6.39,
+      "note": "Czech: neutral: a fun fact"
+    },
+    "kor-v-jedovate": {
+      "speaker": "big",
+      "cz": "Dej si pozor, většina korálů je jedovatých.",
+      "text": "Be careful, most types of coral are poisonous.",
+      "tagged": "[warning] Be careful, most types of coral are poisonous.",
+      "czSec": 3.72,
+      "note": "Czech: loud (z +1.2), quick (z +1.3): a warning"
+    },
+    "kor-m-dusi": {
+      "speaker": "small",
+      "cz": "Co myslíš, mají korály duši?",
+      "text": "What do you think? Do corals have souls?",
+      "tagged": "[pensively] What do you think? Do corals have souls?",
+      "czSec": 3.08,
+      "note": "Czech: slow (z -1.2): pensive"
+    },
+    "kor-m-pocit": {
+      "speaker": "small",
+      "cz": "Nemáš pocit, že nás ty korály pozorují?",
+      "text": "Do you get the feeling those corals are watching us?",
+      "tagged": "[uneasily] Do you get the feeling those corals are watching us?",
+      "czSec": 3.76,
+      "note": "Czech: low, a very wide range (z +2.1): uneasy"
+    },
+    "kor-m-bizarni": {
+      "speaker": "small",
+      "cz": "Zajímalo by mě, proč mají ty korály tak bizarní tvary.",
+      "text": "I wonder why the coral have such bizarre shapes.",
+      "tagged": "[curiously] I wonder why the coral have such bizarre shapes.",
+      "czSec": 4.97,
+      "note": "Czech: wide (z +1.6), loud: curious"
+    },
+    "kor-v-juchacka": {
+      "speaker": "big",
+      "cz": "To byla juchačka, co?",
+      "text": "That was some number, wasn't it?",
+      "tagged": "[delighted] That was some number, wasn't it?",
+      "czSec": 2.29,
+      "note": "Czech: high for him (z +1.6), loud (z +1.3): delighted"
+    },
+    "kor-m-hraje": {
+      "speaker": "small",
+      "cz": "No, hraje celkem obstojně.",
+      "text": "Yeah, he's a great player.",
+      "tagged": "[approvingly] Yeah, he's a great player.",
+      "czSec": 2.68,
+      "note": "Czech: narrow, slow (z -1.6): approving"
+    },
+    "kor-v-odvaz": {
+      "speaker": "big",
+      "cz": "Docela odvaz, co kdybychom do ní ještě šťouchli?",
+      "text": "That's cool. What if we pushed him again?",
+      "tagged": "[excitedly] That's cool. What if we pushed him again?",
+      "czSec": 3.95,
+      "note": "Czech: a very wide range (z +2.4): excited"
+    },
+    "kor-m-vsimlsis": {
+      "speaker": "small",
+      "cz": "Všiml sis, co dělali ti krabi?",
+      "text": "Did you see what the crabs were doing?",
+      "tagged": "[amused] Did you see what the crabs were doing?",
+      "czSec": 2.32,
+      "note": "Czech: neutral, quick: amused"
+    },
+    "kor-v-avidelas": {
+      "speaker": "big",
+      "cz": "A viděla jsi, jak trsaly ty sasanky?",
+      "text": "And how those anemones were dancing?",
+      "tagged": "[grinning] And how those anemones were dancing?",
+      "czSec": 3.01,
+      "note": "Czech: loud, quick: grinning"
+    },
+    "kor-m-tovis": {
+      "speaker": "small",
+      "cz": "To víš, moc radosti si zde v hlubině asi neužijou.",
+      "text": "Well, they probably don't get much fun down here.",
+      "tagged": "[sympathetically] Well, they probably don't get much fun down here.",
+      "czSec": 4.18,
+      "note": "Czech: narrow (z -1.2), loud: sympathetic"
+    },
+    "kor-v-vali": {
+      "speaker": "big",
+      "cz": "Ta ale válí, co?",
+      "text": "He's good, isn't he?",
+      "tagged": "[impressed] He's good, isn't he?",
+      "czSec": 2.45,
+      "note": "Czech: low, narrow, loud, slow (z -1.8): impressed"
+    },
+    "kor-m-nachob": {
+      "speaker": "small",
+      "cz": "Na chobotnici to celkem ujde…",
+      "text": "Not bad for an octopus...",
+      "tagged": "[grudgingly] Not bad for an octopus...",
+      "czSec": 2.3,
+      "note": "Czech: high (z +2.2), trailing off: grudging praise"
+    },
+    "kor-m-jinou": {
+      "speaker": "small",
+      "cz": "Myslíš, že umí taky nějakou jinou melodii?",
+      "text": "Do you think he knows any other tune?",
+      "tagged": "[pointedly] Do you think he knows any other tune?",
+      "czSec": 3.45,
+      "note": "Czech: high (z +2), loud (z +1.3): pointed"
+    },
+    "kor-m-neprehani": {
+      "speaker": "small",
+      "cz": "Nezdá se ti, že už to přehání?",
+      "text": "Don't you think he's overdoing it?",
+      "tagged": "[irritated] Don't you think he's overdoing it?",
+      "czSec": 2.55,
+      "note": "Czech: low (z -1.3): irritated"
+    },
+    "kor-m-lezekrkem": {
+      "speaker": "small",
+      "cz": "Už mi to leze krkem…",
+      "text": "I'm getting sick of it...",
+      "tagged": "[fed up] I'm getting sick of it...",
+      "czSec": 1.81,
+      "note": "Czech: low, trailing off: fed up"
+    },
+    "kor-v-lezekrkem": {
+      "speaker": "big",
+      "cz": "Už mi to leze krkem…",
+      "text": "I'm sick and tired of it...",
+      "tagged": "[wearily] I'm sick and tired of it...",
+      "czSec": 2.14,
+      "note": "Czech: slow (z -1.2), trailing off: weary"
+    },
+    "kor-v-kostice": {
+      "speaker": "big",
+      "cz": "Už toho mám plný kostice.",
+      "text": "I'm fed up to the gills with this.",
+      "tagged": "[exasperated] I'm fed up to the gills with this.",
+      "czSec": 2.44,
+      "note": "Czech: very high for him (z +2.6), loud: exasperated"
+    },
+    "kor-v-odsud": {
+      "speaker": "big",
+      "cz": "Odsud s tím nepohnu, potřeboval bych se k tomu dostat zleva.",
+      "text": "I can't budge this from here. I'd have to get at it from the left.",
+      "tagged": "[with effort] I can't budge this from here. I'd have to get at it from the left.",
+      "czSec": 4.44,
+      "note": "Czech: quick: straining, then working it out"
+    },
+    "kor-m-budesmuset": {
+      "speaker": "small",
+      "cz": "To ale budeš muset projet támhle mezi těma sasankama.",
+      "text": "Well, you'll have to go between those anemones over there.",
+      "tagged": "[helpfully] Well, you'll have to go between those anemones over there.",
+      "czSec": 3.99,
+      "note": "Czech: wide (z +1.4), quick: helpful"
+    },
+    "kor-m-neniono": {
+      "speaker": "small",
+      "cz": "To není ono…",
+      "text": "That's not what I had in mind...",
+      "tagged": "[disappointed] That's not what I had in mind...",
+      "czSec": 1.43,
+      "note": "Czech: quick, trailing off: disappointed"
+    },
+    "kor-m-tudiru": {
+      "speaker": "small",
+      "cz": "Tu díru by to chtělo předem nějak ucpat.",
+      "text": "We should find a way to plug that hole first.",
+      "tagged": "[decisively] We should find a way to plug that hole first.",
+      "czSec": 2.5,
+      "note": "Czech: very quick (z +2.4): decisive"
+    }
+  },
+  "scenes": [
+    {
+      "id": "still",
+      "lines": [
+        "kor-v-podivej",
+        "kor-m-vzdyt",
+        "kor-v-treba",
+        "kor-v-shledavam"
+      ],
+      "delays": [
+        10,
+        2,
+        6,
+        6
+      ],
+      "source": "src/rooms/koraly.ts — quvod 0/1: addv(10, podivej), addm(2, vzdyt), addv(6, treba). shledavam is in the FFT but no room script plays it; voiced after treba, the line it answers"
+    },
+    {
+      "id": "sleep",
+      "lines": [
+        "kor-m-podivej",
+        "kor-v-spitu",
+        "kor-m-avlada",
+        "kor-v-nicje",
+        "kor-m-pokud"
+      ],
+      "delays": [
+        10,
+        5,
+        2,
+        10,
+        5
+      ],
+      "source": "src/rooms/koraly.ts — quvod 2/3: addm(10, podivej), addv(5, spitu), 40%: addm(2, avlada), addv(10, nicje); quvod 3 (after the octopus has played): addm(5, pokud)"
+    },
+    {
+      "id": "remarks-a",
+      "lines": [
+        "kor-m-dusi",
+        "kor-v-inteligentni"
+      ],
+      "delays": [
+        10,
+        25
+      ],
+      "source": "src/rooms/koraly.ts — qhlaska every 200-800 ticks: one remark each, never twice; separate triggers"
+    },
+    {
+      "id": "remarks-b",
+      "lines": [
+        "kor-m-pocit",
+        "kor-v-jedovate"
+      ],
+      "delays": [
+        10,
+        25
+      ],
+      "source": "src/rooms/koraly.ts — qhlaska: separate triggers"
+    },
+    {
+      "id": "remarks-c",
+      "lines": [
+        "kor-m-bizarni",
+        "kor-v-bermudy"
+      ],
+      "delays": [
+        10,
+        25
+      ],
+      "source": "src/rooms/koraly.ts — qhlaska: separate triggers"
+    },
+    {
+      "id": "octopus-a",
+      "lines": [
+        "kor-v-juchacka",
+        "kor-m-hraje"
+      ],
+      "delays": [
+        6,
+        3
+      ],
+      "source": "src/rooms/koraly.ts — after the octopus plays: addv(6, juchacka or vali), then addm(3, hraje or nachob) or nothing"
+    },
+    {
+      "id": "octopus-b",
+      "lines": [
+        "kor-v-vali",
+        "kor-m-nachob"
+      ],
+      "delays": [
+        6,
+        3
+      ],
+      "source": "src/rooms/koraly.ts — the other pair"
+    },
+    {
+      "id": "octopus-c",
+      "lines": [
+        "kor-v-odvaz"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/koraly.ts — after the octopus plays: addv(0, odvaz)"
+    },
+    {
+      "id": "octopus-d",
+      "lines": [
+        "kor-m-vsimlsis",
+        "kor-v-avidelas",
+        "kor-m-tovis"
+      ],
+      "delays": [
+        6,
+        2,
+        4
+      ],
+      "source": "src/rooms/koraly.ts — after the octopus plays: addm(6, vsimlsis), addv(2, avidelas), addm(4, tovis)"
+    },
+    {
+      "id": "fed-up-a",
+      "lines": [
+        "kor-m-jinou",
+        "kor-v-lezekrkem"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/koraly.ts — the octopus plays once too often: addm(5, jinou or neprehani or lezekrkem) and/or addv(5, lezekrkem or kostice)"
+    },
+    {
+      "id": "fed-up-b",
+      "lines": [
+        "kor-m-neprehani",
+        "kor-v-kostice"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/koraly.ts — the other pair"
+    },
+    {
+      "id": "fed-up-c",
+      "lines": [
+        "kor-m-lezekrkem"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/koraly.ts — the little fish alone"
+    },
+    {
+      "id": "left",
+      "lines": [
+        "kor-v-odsud",
+        "kor-m-budesmuset"
+      ],
+      "delays": [
+        5,
+        8
+      ],
+      "source": "src/rooms/koraly.ts — kreseni: the big fish at the top right: addv(5, odsud), addm(8, budesmuset)"
+    },
+    {
+      "id": "hole",
+      "lines": [
+        "kor-m-neniono",
+        "kor-m-tudiru"
+      ],
+      "delays": [
+        10,
+        20
+      ],
+      "source": "src/rooms/koraly.ts — kreseni 2, an anemone fell in the gap: addm(10, neniono), addm(20, tudiru)"
+    }
+  ]
+}
