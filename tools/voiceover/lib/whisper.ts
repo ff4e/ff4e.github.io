@@ -77,6 +77,8 @@ Object.assign(SAME as Record<string, string>, {
   "they're": 'their', there: 'their',
   // room 31: the snail rhyme's made-up "Shalimuddy", heard as "Shally/Shelly Moody" (compared joined)
   shally: 'shali', shelly: 'shali', moody: 'muddy',
+  // room 38: "a twelve-inch display" written "12-inch"
+  twelve: '12',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.

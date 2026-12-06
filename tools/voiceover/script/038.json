@@ -1,0 +1,320 @@
+{
+  "room": 38,
+  "name": "POCITAC",
+  "lines": {
+    "poc-m-lezt0": {
+      "speaker": "small",
+      "cz": "Kam jsme to zase vlezli?",
+      "text": "That's another fine mess.",
+      "tagged": "[wearily] That's another fine mess.",
+      "czSec": 2.17,
+      "note": "Czech: quiet (z -1.2), wide: weary"
+    },
+    "poc-m-lezt1": {
+      "speaker": "small",
+      "cz": "A co je zase tohle?",
+      "text": "What kind of place is this?",
+      "tagged": "[puzzled] What kind of place is this?",
+      "czSec": 1.93,
+      "note": "Czech: high (z +1.3), quiet: puzzled"
+    },
+    "poc-m-lezt2": {
+      "speaker": "small",
+      "cz": "To je teda místo.",
+      "text": "Wow, what a place.",
+      "tagged": "[dryly] Wow, what a place.",
+      "czSec": 1.67,
+      "note": "Czech: very low (z -2.1), quiet (z -1.6): dry"
+    },
+    "poc-v-kam0": {
+      "speaker": "big",
+      "cz": "Kam tak člověk - chci říci ryba - může vlézt záchodem?",
+      "text": "Where can a man - I mean a fish - end up by climbing through a toilet?",
+      "tagged": "[dryly] Where can a man - I mean a fish - end up by climbing through a toilet?",
+      "czSec": 4.53,
+      "note": "Czech: low (z -1.5), narrow (z -1.6): dry, correcting himself"
+    },
+    "poc-v-kam1": {
+      "speaker": "big",
+      "cz": "Vypadá to na malé úhledné smetiště.",
+      "text": "It looks like a cozy little dump.",
+      "tagged": "[wryly] It looks like a cozy little dump.",
+      "czSec": 3.31,
+      "note": "Czech: a little high: wry"
+    },
+    "poc-v-kam2": {
+      "speaker": "big",
+      "cz": "Podívej, co ty lidi nenaházeli do záchodu.",
+      "text": "Look at the things people have flushed down the toilet.",
+      "tagged": "[amazed] Look at the things people have flushed down the toilet.",
+      "czSec": 3.08,
+      "note": "Czech: high for him (z +2.2), quick (z +1.6): amazed"
+    },
+    "poc-v-kam3": {
+      "speaker": "big",
+      "cz": "Když jsem sem lezl, tak jsem to čekal horší.",
+      "text": "When I was climbing in, I expected worse.",
+      "tagged": "[relieved] When I was climbing in, I expected worse.",
+      "czSec": 3.13,
+      "note": "Czech: loud: relieved"
+    },
+    "poc-v-nenajde": {
+      "speaker": "big",
+      "cz": "Co všechno se na takovém smetišti nenajde.",
+      "text": "You can find many strange things in such a dump.",
+      "tagged": "[musing] You can find many strange things in such a dump.",
+      "czSec": 3.19,
+      "note": "Czech: neutral: musing"
+    },
+    "poc-m-myslis": {
+      "speaker": "small",
+      "cz": "Myslíš, že tohle je ten počítač, o který se tu hraje?",
+      "text": "Do you think this is the computer you can win in this game?",
+      "tagged": "[curiously] Do you think this is the computer you can win in this game?",
+      "czSec": 3.51,
+      "note": "Czech: quiet (z -1.1), quick: curious"
+    },
+    "poc-v-multimed": {
+      "speaker": "big",
+      "cz": "No dovol! Tohle přece není výkoný multimediální počítač. To je XTéčko s dvanáctipalcovým monitorem.",
+      "text": "Surely not! This is no powerful multimedia computer. This is just an XT machine with a twelve-inch display.",
+      "tagged": "[indignantly] Surely not! This is no powerful multimedia computer. This is just an XT machine with a twelve-inch display.",
+      "czSec": 7.71,
+      "note": "Czech: loud: indignant"
+    },
+    "poc-v-vyresil": {
+      "speaker": "big",
+      "cz": "Ten, kdo první vyřeší, chci říci vyřešil, všechny zbývající levely, vyhraje, chci říci vyhrál, počítač s technologií MMX, 3Dfx kartou, spoustou paměti, olbřímím diskem...",
+      "text": "Whoever solves, I mean solved, all the remaining levels first will win, I mean won, an MMX-based machine with a 3Dfx card, plenty of RAM, a huge hard disk...",
+      "tagged": "[pompously] Whoever solves, I mean solved, all the remaining levels first will win, I mean won, an MMX-based machine with a 3Dfx card, plenty of RAM, a huge hard disk...",
+      "czSec": 13.9,
+      "note": "Czech: long, four pauses where he corrects the tense: reading out the contest rules"
+    },
+    "poc-m-kcemu": {
+      "speaker": "small",
+      "cz": "No a k čemu to je? Já třeba znám spoustu her, skroro stejně dobrých, jako je tahle, a ty by klidně běžely i na tomhle XTéčku.",
+      "text": "And what good is it? I know plenty of games almost as good as this one that could easily run on this XT.",
+      "tagged": "[dismissively] And what good is it? I know plenty of games almost as good as this one that could easily run on this XT.",
+      "czSec": 7.94,
+      "note": "Czech: a wide range (z +1.1): dismissive"
+    },
+    "poc-v-pssst": {
+      "speaker": "big",
+      "cz": "Pssst!",
+      "text": "Shhhh!",
+      "tagged": "[whispers] Shhhh!",
+      "czSec": 0.96,
+      "note": "Czech: very quiet (z -3.1), unvoiced: hushing her (no plugging other games). [hushing] made a double \"Shh. Shh.\""
+    },
+    "poc-v-napad": {
+      "speaker": "big",
+      "cz": "Hele, jen takový nápad: Co když je to ten počítač, který máme hledat?",
+      "text": "Hey, just a thought. Could this be the computer we're looking for?",
+      "tagged": "[tentatively] Hey, just a thought. Could this be the computer we're looking for?",
+      "czSec": 6.85,
+      "note": "Czech: wide, two long pauses: tentative"
+    },
+    "poc-m-mohlby": {
+      "speaker": "small",
+      "cz": "To by mohl být on.",
+      "text": "This could be it.",
+      "tagged": "[thoughtfully] This could be it.",
+      "czSec": 1.85,
+      "note": "Czech: loud, slow (z -1.2): thoughtful"
+    },
+    "poc-v-stahni": {
+      "speaker": "big",
+      "cz": "Tak na co čekáme? Stáhni na disketu ta podezřelá data a můžeme jít.",
+      "text": "So what are we waiting for? Put that suspicious data on the diskette and off we go.",
+      "tagged": "[eagerly] So what are we waiting for? Put that suspicious data on the diskette and off we go.",
+      "czSec": 4.98,
+      "note": "Czech: quick, a pause: eager"
+    },
+    "poc-m-ukryta": {
+      "speaker": "small",
+      "cz": "To nebude tak jednoduché. Data v něm budou určitě dobře ukryta. Budu se muset dostat dovnitř.",
+      "text": "It won't be as easy as that. The data are sure to be well hidden. I'll have to get inside.",
+      "tagged": "[knowingly] It won't be as easy as that. The data are sure to be well hidden. I'll have to get inside.",
+      "czSec": 6,
+      "note": "Czech: quick (z +1.6), pauses: knowing"
+    },
+    "poc-v-dira": {
+      "speaker": "big",
+      "cz": "Co tam zkusit vlézt třeba támhletou dírou?",
+      "text": "And what about getting in through that opening?",
+      "tagged": "[helpfully] And what about getting in through that opening?",
+      "czSec": 3.2,
+      "note": "Czech: low, a very wide range (z +2.2): a helpful suggestion"
+    },
+    "poc-m-mechanika": {
+      "speaker": "small",
+      "cz": "To je disketová mechanika.",
+      "text": "That is a floppy disk drive.",
+      "tagged": "[flatly] That is a floppy disk drive.",
+      "czSec": 2.1,
+      "note": "Czech: very narrow (z -2.5), quick (z +1.7), loud: flat"
+    },
+    "poc-m-zezadu": {
+      "speaker": "small",
+      "cz": "Musím se k němu dostat zezadu.",
+      "text": "I have to get to the back of it.",
+      "tagged": "[determined] I have to get to the back of it.",
+      "czSec": 2.39,
+      "note": "Czech: high: determined"
+    },
+    "poc-m-vyvrtka": {
+      "speaker": "small",
+      "cz": "Polož tu vývrtku a pojď mi pomoct.",
+      "text": "Put down that corkscrew and come and help me.",
+      "tagged": "[impatiently] Put down that corkscrew and come and help me.",
+      "czSec": 2.97,
+      "note": "Czech: high (z +1.6), loud, slow: impatient"
+    },
+    "poc-m-kram": {
+      "speaker": "small",
+      "cz": "To je ale odporný krám. Velký, těžký a určitě strašně pomalý.",
+      "text": "Oh my, what a piece of junk. So big, so heavy, and probably painfully slow.",
+      "tagged": "[disgusted] Oh my, what a piece of junk. So big, so heavy, and probably painfully slow.",
+      "czSec": 5.97,
+      "note": "Czech: wide (z +1.3), slow: disgusted"
+    },
+    "poc-v-mono": {
+      "speaker": "big",
+      "cz": "A navíc mono.",
+      "text": "And it's only mono.",
+      "tagged": "[dryly] And it's only mono.",
+      "czSec": 1.57,
+      "note": "Czech: low: dry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "poc-m-lezt0",
+        "poc-v-kam0"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — uvod (chance 200/pokus %): addm(random(10)+5, lezt + random(3)), addv(random(10), kam + random(4))"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "poc-m-lezt1",
+        "poc-v-kam1"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — uvod: another pair"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "poc-m-lezt2",
+        "poc-v-kam2"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — uvod: another pair"
+    },
+    {
+      "id": "intro-d",
+      "lines": [
+        "poc-m-lezt1",
+        "poc-v-kam3"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — uvod: the fourth answer (lezt1 repeated for context)"
+    },
+    {
+      "id": "dump",
+      "lines": [
+        "poc-v-nenajde"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — 60%: addv(5, nenajde)"
+    },
+    {
+      "id": "prize",
+      "lines": [
+        "poc-m-myslis",
+        "poc-v-multimed",
+        "poc-v-vyresil",
+        "poc-m-kcemu",
+        "poc-v-pssst"
+      ],
+      "delays": [
+        30,
+        4,
+        15,
+        10,
+        1
+      ],
+      "source": "src/rooms/pocitac.ts — opocitaci (roompole 1): addm(30, myslis), addv(4, multimed), addv(random(20)+5, vyresil), addm(random(10)+5, kcemu), addv(0, pssst)"
+    },
+    {
+      "id": "data",
+      "lines": [
+        "poc-v-napad",
+        "poc-m-mohlby",
+        "poc-v-stahni",
+        "poc-m-ukryta"
+      ],
+      "delays": [
+        30,
+        15,
+        2,
+        9
+      ],
+      "source": "src/rooms/pocitac.ts — opocitaci (roompole 2): addv(30, napad), addm(5+random(20), mohlby), addv(2, stahni), addm(random(10)+4, ukryta)"
+    },
+    {
+      "id": "inside",
+      "lines": [
+        "poc-v-dira",
+        "poc-m-mechanika",
+        "poc-m-zezadu"
+      ],
+      "delays": [
+        100,
+        5,
+        20
+      ],
+      "source": "src/rooms/pocitac.ts — then one of: addv(random(200)+20, dira), addm(5, mechanika), addm(random(30)+5, zezadu); or zezadu alone; or zezadu first"
+    },
+    {
+      "id": "corkscrew",
+      "lines": [
+        "poc-m-vyvrtka"
+      ],
+      "delays": [
+        4
+      ],
+      "source": "src/rooms/pocitac.ts — the big fish carries the corkscrew: addm(4, vyvrtka)"
+    },
+    {
+      "id": "junk",
+      "lines": [
+        "poc-m-kram",
+        "poc-v-mono"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pocitac.ts — addm(10, kram), addv(5, mono)"
+    }
+  ]
+}

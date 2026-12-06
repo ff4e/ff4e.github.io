@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.455,
+  "creditsPerChar": 0.454,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1316,6 +1316,20 @@
       "usedBefore": 61360,
       "usedAfter": 61413,
       "charsSent": 120
+    },
+    {
+      "at": "2026-12-06T21:46:02.741Z",
+      "command": "generate 38 --max-credits 1500 --attempts 1",
+      "usedBefore": 61413,
+      "usedAfter": 62092,
+      "charsSent": 1544
+    },
+    {
+      "at": "2026-12-06T21:46:32.818Z",
+      "command": "generate 38 --line poc-v-pssst --max-credits 300 --attempts 3",
+      "usedBefore": 62016,
+      "usedAfter": 62076,
+      "charsSent": 136
     }
   ]
 }
