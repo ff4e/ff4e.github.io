@@ -1,0 +1,156 @@
+{
+  "sp-m-costim": {
+    "take": "fe7d28c34c",
+    "recipe": "d8f4660848b7",
+    "auto": true
+  },
+  "sp-m-kalet": {
+    "take": "0586828580",
+    "recipe": "3cea91443533",
+    "auto": true
+  },
+  "sp-m-nechat": {
+    "take": "59a5b562ba",
+    "recipe": "e6af939e13e5",
+    "auto": true
+  },
+  "sp-m-neopatrnost": {
+    "take": "0982d92913",
+    "recipe": "69b013e8d605",
+    "auto": true
+  },
+  "sp-m-no1": {
+    "take": "0982d92913",
+    "recipe": "caf6e3eabd48",
+    "auto": true
+  },
+  "sp-m-potize": {
+    "take": "56ef355633",
+    "recipe": "fc5fce43cb22"
+  },
+  "sp-m-spunt": {
+    "take": "22eb7540bd",
+    "recipe": "6f46942bd53e",
+    "auto": true
+  },
+  "sp-m-taky": {
+    "take": "0586828580",
+    "recipe": "4ea41de171ac",
+    "auto": true
+  },
+  "sp-m-vratit0": {
+    "take": "19f584e972",
+    "recipe": "82aa3d4ffc80",
+    "auto": true
+  },
+  "sp-m-vratit1": {
+    "take": "fe7d28c34c",
+    "recipe": "037e517437ad",
+    "auto": true
+  },
+  "sp-m-vydrz": {
+    "take": "f4e517a63d",
+    "recipe": "8cc461cb23c7",
+    "auto": true
+  },
+  "sp-m-vymluva0": {
+    "take": "22eb7540bd",
+    "recipe": "ec27447fd12a",
+    "auto": true
+  },
+  "sp-m-vymluva1": {
+    "take": "d8d20faa8a",
+    "recipe": "cd52b7ce8b5f",
+    "auto": true
+  },
+  "sp-m-vymluva2": {
+    "take": "9d28981799",
+    "recipe": "ea8b49d65a3e",
+    "auto": true
+  },
+  "sp-m-vymluva3": {
+    "take": "c2432d87d0",
+    "recipe": "747780f94a22",
+    "auto": true
+  },
+  "sp-m-vymluva4": {
+    "take": "120b5dd0b8",
+    "recipe": "729a4724ebdb",
+    "auto": true
+  },
+  "sp-m-vytazeny": {
+    "take": "edf8fa4334",
+    "recipe": "4460ba0087b4",
+    "auto": true
+  },
+  "sp-v-centrala": {
+    "take": "59a5b562ba",
+    "recipe": "6e6ca66658d9",
+    "auto": true
+  },
+  "sp-v-co": {
+    "take": "120b5dd0b8",
+    "recipe": "fcc68eb65d39",
+    "auto": true
+  },
+  "sp-v-dotoho": {
+    "take": "0586828580",
+    "recipe": "2c552f4fd6e2",
+    "auto": true
+  },
+  "sp-v-jedno": {
+    "take": "f4e517a63d",
+    "recipe": "3d90bbd94a2d",
+    "auto": true
+  },
+  "sp-v-kdoby": {
+    "take": "0982d92913",
+    "recipe": "abcf0295625c",
+    "auto": true
+  },
+  "sp-v-nesmysl": {
+    "take": "22eb7540bd",
+    "recipe": "d5ad21fb54fe",
+    "auto": true
+  },
+  "sp-v-no0": {
+    "take": "edf8fa4334",
+    "recipe": "ec66b308a369",
+    "auto": true
+  },
+  "sp-v-pocit": {
+    "take": "0586828580",
+    "recipe": "ce05c7c9a0d7",
+    "auto": true
+  },
+  "sp-v-trapne": {
+    "take": "edf8fa4334",
+    "recipe": "4b3fcf930d34",
+    "auto": true
+  },
+  "sp-v-ven": {
+    "take": "b91fd41d1a",
+    "recipe": "40908cfe6288",
+    "auto": true
+  },
+  "sp-v-vratit0": {
+    "take": "19f584e972",
+    "recipe": "348409d337ce",
+    "auto": true
+  },
+  "sp-v-vratit1": {
+    "take": "fe7d28c34c",
+    "recipe": "b6d05038a6be",
+    "auto": true
+  },
+  "sp-v-vzit": {
+    "take": "0586828580",
+    "recipe": "8d1d89547785",
+    "auto": true
+  },
+  "sp-v-zahynuli": {
+    "take": "edf8fa4334",
+    "recipe": "bced3231e8a4",
+    "auto": true
+  }
+}

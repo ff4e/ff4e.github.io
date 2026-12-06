@@ -73,6 +73,8 @@ Object.assign(SAME as Record<string, string>, {
   favourite: 'favorite', bathyscaphe: 'bathascaph', bathaskaf: 'bathascaph', scaff: 'scaph', eduard: 'edward',
   demilukes: 'demelux', nuthou: 'nuthow',
   one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
+  // room 29: "Their what?" said alone, with nothing to tell Whisper which of the three homophones it is
+  "they're": 'their', there: 'their',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
