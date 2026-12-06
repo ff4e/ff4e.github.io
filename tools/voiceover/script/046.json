@@ -1,0 +1,164 @@
+{
+  "room": 46,
+  "name": "TRUP",
+  "lines": {
+    "tr-m-chlad1": {
+      "speaker": "small",
+      "cz": "Je mi nějak chladno.",
+      "text": "I'm kind of cold.",
+      "tagged": "[plaintively] I'm kind of cold.",
+      "czSec": 1.93,
+      "note": "Czech: narrow, even: plaintive"
+    },
+    "tr-v-jid1": {
+      "speaker": "big",
+      "cz": "Není divu, vždyť tohle je Zimní jídelna.",
+      "text": "No wonder. This is the Winter Mess Hall.",
+      "tagged": "[matter-of-fact] No wonder. This is the Winter Mess Hall.",
+      "czSec": 3.37,
+      "note": "Czech: loud (z +1.1): matter-of-fact"
+    },
+    "tr-m-chlad2": {
+      "speaker": "small",
+      "cz": "Je mi zima.",
+      "text": "I'm cold.",
+      "tagged": "[miserably] I'm cold.",
+      "czSec": 1.6,
+      "note": "Czech: quiet (z -1.1), very narrow: miserable"
+    },
+    "tr-v-jid2": {
+      "speaker": "big",
+      "cz": "To je snad v Zimní jídelně normální, ne?",
+      "text": "Well, what did you expect in a Winter Mess Hall?",
+      "tagged": "[dryly] Well, what did you expect in a Winter Mess Hall?",
+      "czSec": 3.31,
+      "note": "Czech: quiet (z -1.3), wide, slow (z -1.3): dry"
+    },
+    "tr-v-prezil": {
+      "speaker": "big",
+      "cz": "Aspoň že to přežil ten sněhulák.",
+      "text": "At least the snowman has survived.",
+      "tagged": "[bitterly] At least the snowman has survived.",
+      "czSec": 2.81,
+      "note": "The small fish is dead. Czech: low, very narrow (z -1.6): bitter"
+    },
+    "tr-m-cvicit": {
+      "speaker": "small",
+      "cz": "Měl by sis cvičit manipulaci se stoly.",
+      "text": "Maybe you should practice moving the tables.",
+      "tagged": "[reproachfully] Maybe you should practice moving the tables.",
+      "czSec": 3.04,
+      "note": "The big fish is dead. Czech: quick (z +1.6), narrow: reproachful"
+    },
+    "tr-m-ztuhl": {
+      "speaker": "small",
+      "cz": "Všechno je tu tak ztuhlé...",
+      "text": "Everything is so frozen here...",
+      "tagged": "[shivering] Everything is so frozen here...",
+      "czSec": 2.37,
+      "note": "Czech: low (z -1.3), quiet (z -1.4), narrow, trailing off: shivering"
+    },
+    "tr-m-au1": {
+      "speaker": "small",
+      "cz": "Au!",
+      "text": "Ow!",
+      "tagged": "[in pain] Ow!",
+      "czSec": 1.63,
+      "note": "The snowman hits her. Czech: wide (z +1.4), loud, very slow: hurt"
+    },
+    "tr-m-au2": {
+      "speaker": "small",
+      "cz": "Auvajs.",
+      "text": "Ouch!",
+      "tagged": "[yelps] Ouch!",
+      "czSec": 1.54,
+      "note": "Czech: very high (z +1.9), wide, loud: a yelp"
+    },
+    "tr-v-agres": {
+      "speaker": "big",
+      "cz": "Tak agresívního sněhuláka jsem ještě neviděl.",
+      "text": "I've never seen such an aggressive snowman.",
+      "tagged": "[amazed] I've never seen such an aggressive snowman.",
+      "czSec": 3.69,
+      "note": "Czech: high for him (z +1.7), quick (z +1.3): amazed"
+    }
+  },
+  "scenes": [
+    {
+      "id": "cold-a",
+      "lines": [
+        "tr-m-chlad1",
+        "tr-v-jid1"
+      ],
+      "delays": [
+        3,
+        5
+      ],
+      "source": "src/rooms/trup.ts — rozh timer: addm(3, chlad + random(2)+1), addv(5, jid + random(2)+1) (always early, then 1 in 3)"
+    },
+    {
+      "id": "cold-b",
+      "lines": [
+        "tr-m-chlad2",
+        "tr-v-jid2"
+      ],
+      "delays": [
+        3,
+        5
+      ],
+      "source": "src/rooms/trup.ts — the other pair"
+    },
+    {
+      "id": "frozen",
+      "lines": [
+        "tr-m-ztuhl"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/trup.ts — rozh timer, 1 in 5: addm(2, ztuhl)"
+    },
+    {
+      "id": "big-dead",
+      "lines": [
+        "tr-m-cvicit"
+      ],
+      "delays": [
+        11
+      ],
+      "source": "src/rooms/trup.ts — the big fish dead, the snowman high: addm(11, cvicit)"
+    },
+    {
+      "id": "small-dead",
+      "lines": [
+        "tr-v-prezil"
+      ],
+      "delays": [
+        14
+      ],
+      "source": "src/rooms/trup.ts — the small fish dead, the snowman low: addv(14, prezil)"
+    },
+    {
+      "id": "hit-a",
+      "lines": [
+        "tr-m-au1",
+        "tr-v-agres"
+      ],
+      "delays": [
+        2,
+        4
+      ],
+      "source": "src/rooms/trup.ts — the snowman hits: addm(2, au + random(2)+1); after more than 4 hits, odd attempts: addv(4, agres)"
+    },
+    {
+      "id": "hit-b",
+      "lines": [
+        "tr-m-au2"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/trup.ts — the other ow"
+    }
+  ]
+}
