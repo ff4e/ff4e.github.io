@@ -1302,6 +1302,20 @@
       "usedBefore": 60203,
       "usedAfter": 60668,
       "charsSent": 1058
+    },
+    {
+      "at": "2026-12-06T21:43:38.307Z",
+      "command": "generate 37 --max-credits 1500 --attempts 1",
+      "usedBefore": 60674,
+      "usedAfter": 61360,
+      "charsSent": 1559
+    },
+    {
+      "at": "2026-12-06T21:43:58.399Z",
+      "command": "generate 37 --line zel-m-fotky1 --max-credits 200 --attempts 2",
+      "usedBefore": 61360,
+      "usedAfter": 61413,
+      "charsSent": 120
     }
   ]
 }

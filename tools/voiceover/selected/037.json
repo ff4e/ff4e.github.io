@@ -1,0 +1,157 @@
+{
+  "zel-m-cimtoje": {
+    "take": "74131dfe46",
+    "recipe": "9c933a9962f1",
+    "auto": true
+  },
+  "zel-m-coto0": {
+    "take": "74131dfe46",
+    "recipe": "9f867fcea8ea",
+    "auto": true
+  },
+  "zel-m-coto1": {
+    "take": "ba515ef465",
+    "recipe": "b8ed2bc0b43b",
+    "auto": true
+  },
+  "zel-m-coto2": {
+    "take": "4c575dfa3d",
+    "recipe": "c3e98cb4ffa5",
+    "auto": true
+  },
+  "zel-m-fotky0": {
+    "take": "eaa93895ff",
+    "recipe": "e27b9b9d8a0e",
+    "auto": true
+  },
+  "zel-m-fotky1": {
+    "take": "3fe5f6659b",
+    "recipe": "03fa45b48f17",
+    "auto": true
+  },
+  "zel-m-jasne": {
+    "take": "1d00770e94",
+    "recipe": "ed678d337185",
+    "auto": true
+  },
+  "zel-m-jednoduse": {
+    "take": "e8eecd94bc",
+    "recipe": "2f979a9f9ebc",
+    "auto": true
+  },
+  "zel-m-nevim0": {
+    "take": "1b7de87489",
+    "recipe": "3533fe11edb2",
+    "auto": true
+  },
+  "zel-m-nevim1": {
+    "take": "60537b0886",
+    "recipe": "4da7aeff19b9",
+    "auto": true
+  },
+  "zel-m-potvora0": {
+    "take": "692983b36f",
+    "recipe": "61885e2dcfc3",
+    "auto": true
+  },
+  "zel-m-potvora1": {
+    "take": "27daa30fc1",
+    "recipe": "1968236dcef3",
+    "auto": true
+  },
+  "zel-m-priroda": {
+    "take": "a21a63304f",
+    "recipe": "8846c811cdb5",
+    "auto": true
+  },
+  "zel-m-tazelva": {
+    "take": "cb10a206c4",
+    "recipe": "2218e570379d",
+    "auto": true
+  },
+  "zel-v-bizarni": {
+    "take": "a21a63304f",
+    "recipe": "6381807e767b",
+    "auto": true
+  },
+  "zel-v-cosedeje": {
+    "take": "3ec5de2c45",
+    "recipe": "9508ca3ccb3e",
+    "auto": true
+  },
+  "zel-v-coto0": {
+    "take": "3ec5de2c45",
+    "recipe": "4c118baffe7a",
+    "auto": true
+  },
+  "zel-v-coto1": {
+    "take": "60537b0886",
+    "recipe": "b08750b64305",
+    "auto": true
+  },
+  "zel-v-coto2": {
+    "take": "1b7de87489",
+    "recipe": "a7cd48178253",
+    "auto": true
+  },
+  "zel-v-nevim0": {
+    "take": "4c575dfa3d",
+    "recipe": "0ce204d87425",
+    "auto": true
+  },
+  "zel-v-nevim1": {
+    "take": "ba515ef465",
+    "recipe": "4731e1d3ceef",
+    "auto": true
+  },
+  "zel-v-pochyby": {
+    "take": "cb10a206c4",
+    "recipe": "611bc708c9fa",
+    "auto": true
+  },
+  "zel-v-stacit0": {
+    "take": "692983b36f",
+    "recipe": "f35511758e3d",
+    "auto": true
+  },
+  "zel-v-stacit1": {
+    "take": "27daa30fc1",
+    "recipe": "f7aa66593204",
+    "auto": true
+  },
+  "zel-v-tazelva": {
+    "take": "1d00770e94",
+    "recipe": "030d6ac36a9c",
+    "auto": true
+  },
+  "zel-v-tvary": {
+    "take": "e8eecd94bc",
+    "recipe": "69d789f9c59c",
+    "auto": true
+  },
+  "zel-v-ukol": {
+    "take": "b331f43530",
+    "recipe": "586ee6e646b3",
+    "auto": true
+  },
+  "zel-v-zelva0": {
+    "take": "eaa93895ff",
+    "recipe": "f110e5a3c9f9",
+    "auto": true
+  },
+  "zel-v-zelva1": {
+    "take": "a91849e4c1",
+    "recipe": "83b60634cca2",
+    "auto": true
+  },
+  "zel-v-zmistnosti0": {
+    "take": "eaa93895ff",
+    "recipe": "0927e23dcbfc",
+    "auto": true
+  },
+  "zel-v-zmistnosti1": {
+    "take": "eaaed96208",
+    "recipe": "6a7403caa87c",
+    "auto": true
+  }
+}
