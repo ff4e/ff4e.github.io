@@ -681,6 +681,18 @@
         "version": 5,
         "at": "2026-12-04T23:35:56.839Z"
       }
+    },
+    "sleepy-crab": {
+      "version": 1,
+      "name": "FF4E sleepy-crab",
+      "description": "A man in his forties with a high, thin, scratchy and nasal voice, clearly higher than an ordinary man's voice, tight and pinched; not deep, not warm, not booming. A grumpy crab who has just been woken from his nap among the corals: sleepy, irritable and cranky, grumbling at the fish who poke around him, snapping when they touch him, yelping when he tumbles down. Like a cranky neighbor woken in his armchair. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Mmm... who is waking me up? Leave me alone, I am sleeping here! What do you want from me?!? Can't a crab get a little peace and quiet around here? Every time I close my eyes, somebody comes swimming by. Don't touch me! Ouch. Go away. Go on, shoo! I was having such a nice dream.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 3002,
+      "generatedVoiceId": "9lLx4azyl8Jja2x4ksQv",
+      "voiceId": "9lLx4azyl8Jja2x4ksQv",
+      "history": [],
+      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (~560 credits) and three samples (51)."
     }
   }
 }

@@ -1,0 +1,77 @@
+{
+  "re-m-ahoj": {
+    "take": "e738f5a958",
+    "recipe": "f453a827a888",
+    "auto": true
+  },
+  "re-m-libi0": {
+    "take": "5a2e12d3d8",
+    "recipe": "72f655a5eea6",
+    "auto": true
+  },
+  "re-m-libi1": {
+    "take": "0b9841251f",
+    "recipe": "43e07b7de973",
+    "auto": true
+  },
+  "re-m-libi2": {
+    "take": "d018e7c5d8",
+    "recipe": "f3f56feda2ac",
+    "auto": true
+  },
+  "re-m-rozveselit": {
+    "take": "ebf5a10d02",
+    "recipe": "9aed62cc7bbd",
+    "auto": true
+  },
+  "re-m-uzitecny0": {
+    "take": "3b88cf1c88",
+    "recipe": "3b78bd08bba4",
+    "auto": true
+  },
+  "re-m-uzitecny1": {
+    "take": "09ab6ad8e9",
+    "recipe": "5673cd16aaa3",
+    "auto": true
+  },
+  "re-v-koraly0": {
+    "take": "5a2e12d3d8",
+    "recipe": "732e644add81",
+    "auto": true
+  },
+  "re-v-koraly1": {
+    "take": "0b9841251f",
+    "recipe": "e9885bdd8ff2",
+    "auto": true
+  },
+  "re-v-nech": {
+    "take": "09ab6ad8e9",
+    "recipe": "ad7d7bdb5c68",
+    "auto": true
+  },
+  "re-v-nervozni": {
+    "take": "09ab6ad8e9",
+    "recipe": "da4f2958593c",
+    "auto": true
+  },
+  "re-v-nevsimej": {
+    "take": "ebf5a10d02",
+    "recipe": "1cacc5d1faf7",
+    "auto": true
+  },
+  "re-v-obejit": {
+    "take": "3b88cf1c88",
+    "recipe": "1974e210020e",
+    "auto": true
+  },
+  "re-v-ocel": {
+    "take": "1bad1d8e17",
+    "recipe": "032e12960a94",
+    "auto": true
+  },
+  "re-v-pokoj": {
+    "take": "d018e7c5d8",
+    "recipe": "7c589068455c",
+    "auto": true
+  }
+}

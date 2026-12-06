@@ -1,0 +1,282 @@
+{
+  "room": 30,
+  "name": "RECYCLED",
+  "lines": {
+    "re-v-koraly0": {
+      "speaker": "big",
+      "cz": "Tak fialové korály jsem ještě neviděl.",
+      "text": "I have never seen such violet corals.",
+      "tagged": "[amazed] I have never seen such violet corals.",
+      "czSec": 3.62,
+      "note": "Czech: high for him (z +1.9), wide range (z +1.6): amazed"
+    },
+    "re-v-koraly1": {
+      "speaker": "big",
+      "cz": "Nemám rád fialové korály.",
+      "text": "I don't like violet corals.",
+      "tagged": "[grumpily] I don't like violet corals.",
+      "czSec": 2.22,
+      "note": "Czech: low (z -0.8), loud (z +1.4): a grumpy opinion"
+    },
+    "re-m-libi0": {
+      "speaker": "small",
+      "cz": "Líbí se mi fialové korály...",
+      "text": "I love violet corals...",
+      "tagged": "[fondly] I love violet corals...",
+      "czSec": 2.45,
+      "note": "Czech: low for her (z -1.2), loud, trailing off: fond"
+    },
+    "re-m-libi1": {
+      "speaker": "small",
+      "cz": "Mně se celkem líbí.",
+      "text": "They look nice to me.",
+      "tagged": "[cheerfully] They look nice to me.",
+      "czSec": 1.75,
+      "note": "Czech: high (z +1.5), wide, quiet: light and cheerful"
+    },
+    "re-m-libi2": {
+      "speaker": "small",
+      "cz": "Doufám, že v dalších místnostech budou ještě zajímavější korály.",
+      "text": "I hope the next levels have even more interesting corals.",
+      "tagged": "[hopefully] I hope the next levels have even more interesting corals.",
+      "czSec": 3.59,
+      "note": "Czech: low (z -1.3), quick: hopeful"
+    },
+    "re-v-pokoj": {
+      "speaker": "big",
+      "cz": "Dej pokoj.",
+      "text": "God forbid.",
+      "tagged": "[wearily] God forbid.",
+      "czSec": 1.43,
+      "note": "Czech: narrow (z -1.2), slow (z -1.9): weary"
+    },
+    "re-v-ocel": {
+      "speaker": "big",
+      "cz": "Tu ocel budeme muset asi zvednout...",
+      "text": "We will have to lift this steel...",
+      "tagged": "[thoughtfully] We will have to lift this steel...",
+      "czSec": 2.52,
+      "note": "Czech: a little high, trailing off: thinking aloud"
+    },
+    "re-m-ahoj": {
+      "speaker": "small",
+      "cz": "Ahoj, krabe!",
+      "text": "Hi, crab!",
+      "tagged": "[playfully] Hi, crab!",
+      "czSec": 1.53,
+      "note": "Czech: a huge range (z +2.1), quiet (z -1.8), slow: a sing-song, playful greeting"
+    },
+    "re-m-rozveselit": {
+      "speaker": "small",
+      "cz": "Nezkusíme toho kraba trochu rozveselit?",
+      "text": "Shall we try to cheer that crab up a little?",
+      "tagged": "[mischievously] Shall we try to cheer that crab up a little?",
+      "czSec": 2.65,
+      "note": "Czech: a little high: mischievous"
+    },
+    "re-v-nevsimej": {
+      "speaker": "big",
+      "cz": "Nevšímej si ho.",
+      "text": "Ignore it.",
+      "tagged": "[quietly] Ignore it.",
+      "czSec": 1.34,
+      "note": "Czech: very low (z -1.6), narrow, quiet (z -2.1): a muttered aside"
+    },
+    "re-v-nech": {
+      "speaker": "big",
+      "cz": "Nech toho kraba na pokoji.",
+      "text": "Leave that crab alone.",
+      "tagged": "[sternly] Leave that crab alone.",
+      "czSec": 1.72,
+      "note": "Czech: quick (z +1.4): stern"
+    },
+    "re-v-nervozni": {
+      "speaker": "big",
+      "cz": "Nevidíš, jak je nervózní?",
+      "text": "Can't you see how nervous it is?",
+      "tagged": "[reproachfully] Can't you see how nervous it is?",
+      "czSec": 2.19,
+      "note": "Czech: neutral: a reproach"
+    },
+    "re-v-obejit": {
+      "speaker": "big",
+      "cz": "Zkusme se raději obejít bez toho nervózního kraba.",
+      "text": "Let's try to do without that nervous crab.",
+      "tagged": "[firmly] Let's try to do without that nervous crab.",
+      "czSec": 3.26,
+      "note": "Czech: wide, loud, quick: firm"
+    },
+    "re-m-uzitecny0": {
+      "speaker": "small",
+      "cz": "Ten krab by mohl být užitečný.",
+      "text": "That crab could be useful.",
+      "tagged": "[thoughtfully] That crab could be useful.",
+      "czSec": 2.61,
+      "note": "Czech: narrow, loud, slow: thoughtful"
+    },
+    "re-m-uzitecny1": {
+      "speaker": "small",
+      "cz": "S pomocí toho kraba to jistě vyřešíme.",
+      "text": "I'm sure this crab can help us solve it.",
+      "tagged": "[confidently] I'm sure this crab can help us solve it.",
+      "czSec": 2.68,
+      "note": "Czech: quick (z +1.3): confident"
+    },
+    "re-k-budi": {
+      "speaker": "sleepy-crab",
+      "cz": "Kdo mě budí?",
+      "text": "Who is waking me up?",
+      "tagged": "[groggily] Who is waking me up?",
+      "czSec": 1.36,
+      "note": "Czech: ~210 Hz, flat: just woken, groggy"
+    },
+    "re-k-spim": {
+      "speaker": "sleepy-crab",
+      "cz": "Odejděte, já tu spím!",
+      "text": "Leave me alone, I am sleeping here!",
+      "tagged": "[grumpily] Leave me alone, I am sleeping here!",
+      "czSec": 2.4,
+      "note": "Czech: hoarse, unvoiced: grumpy"
+    },
+    "re-k-otravujete": {
+      "speaker": "sleepy-crab",
+      "cz": "Co tady otravujete?!?",
+      "text": "What do you want from me?!?",
+      "tagged": "[irritated] What do you want from me?!?",
+      "czSec": 1.9,
+      "note": "Czech: higher (~225 Hz), wide range, quiet: irritated"
+    },
+    "re-k-nesahej": {
+      "speaker": "sleepy-crab",
+      "cz": "Nesahej na mě!",
+      "text": "Don't touch me!",
+      "tagged": "[snapping] Don't touch me!",
+      "czSec": 1.86,
+      "note": "Czech: hoarse, unvoiced: snapping"
+    },
+    "re-k-au": {
+      "speaker": "sleepy-crab",
+      "cz": "Auvajs.",
+      "text": "Ouch.",
+      "tagged": "[pained] Ouch.",
+      "czSec": 1.31,
+      "note": "Czech: loud, slow, unvoiced: a pained yelp after a fall"
+    }
+  },
+  "scenes": [
+    {
+      "id": "corals-a",
+      "lines": [
+        "re-v-koraly0",
+        "re-m-libi0",
+        "re-v-pokoj"
+      ],
+      "delays": [
+        7,
+        7,
+        7
+      ],
+      "source": "src/rooms/recycled.ts — uvod (every 800-1500 ticks, the crab awake): a random pick of remarks, each addv/addm(3+random(9)); pom1 = 1+4+32 here"
+    },
+    {
+      "id": "corals-b",
+      "lines": [
+        "re-v-koraly1",
+        "re-m-libi1"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/recycled.ts — uvod: pom1 = 2+8"
+    },
+    {
+      "id": "corals-c",
+      "lines": [
+        "re-m-libi2",
+        "re-v-pokoj"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/recycled.ts — uvod: pom1 = 16+32 (pokoj repeated for context)"
+    },
+    {
+      "id": "steel",
+      "lines": [
+        "re-v-ocel"
+      ],
+      "delays": [
+        4
+      ],
+      "source": "src/rooms/recycled.ts — the big fish rests by the steel roller: addv(4, ocel)"
+    },
+    {
+      "id": "hello",
+      "lines": [
+        "re-m-ahoj"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/recycled.ts — the little fish next to the crab: addm(1, ahoj); also addm(5, ahoj) after the crab's budi"
+    },
+    {
+      "id": "crab",
+      "lines": [
+        "re-k-budi",
+        "re-k-spim",
+        "re-k-otravujete",
+        "re-k-nesahej",
+        "re-k-au"
+      ],
+      "delays": [
+        2,
+        5,
+        5,
+        0,
+        0
+      ],
+      "source": "src/rooms/recycled.ts — the crab's lines (addd prior 110), separate triggers: budi when woken, spim/otravujete when the fish loiter, nesahej when pushed, au when it falls"
+    },
+    {
+      "id": "useful-a",
+      "lines": [
+        "re-m-uzitecny0",
+        "re-v-obejit"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/recycled.ts — rozhovor: addm(7, uzitecny + random(2)), odd count: addv(7, obejit)"
+    },
+    {
+      "id": "useful-b",
+      "lines": [
+        "re-m-uzitecny1",
+        "re-v-nech",
+        "re-v-nervozni"
+      ],
+      "delays": [
+        7,
+        6,
+        3
+      ],
+      "source": "src/rooms/recycled.ts — rozhovor, even count: addv(6, nech), addv(3, nervozni)"
+    },
+    {
+      "id": "cheer",
+      "lines": [
+        "re-m-rozveselit",
+        "re-v-nevsimej"
+      ],
+      "delays": [
+        10,
+        7
+      ],
+      "source": "src/rooms/recycled.ts — veselit (the crab has been bothered): addm(10, rozveselit), addv(7, nevsimej)"
+    }
+  ]
+}

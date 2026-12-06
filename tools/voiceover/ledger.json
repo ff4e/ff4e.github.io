@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.452,
+  "creditsPerChar": 0.454,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1211,6 +1211,34 @@
       "usedBefore": 55413,
       "usedAfter": 57138,
       "charsSent": 3913
+    },
+    {
+      "at": "2026-12-06T21:26:45.078Z",
+      "command": "voice design sleepy-crab",
+      "usedBefore": 57138,
+      "usedAfter": 57416,
+      "charsSent": 278
+    },
+    {
+      "at": "2026-12-06T21:27:39.236Z",
+      "command": "voice design sleepy-crab",
+      "usedBefore": 57416,
+      "usedAfter": 57694,
+      "charsSent": 278
+    },
+    {
+      "at": "2026-12-06T21:28:29.977Z",
+      "command": "samples sleepy-crab",
+      "usedBefore": 57694,
+      "usedAfter": 57745,
+      "charsSent": 116
+    },
+    {
+      "at": "2026-12-06T21:29:20.252Z",
+      "command": "generate 30 --max-credits 1500 --attempts 1",
+      "usedBefore": 57745,
+      "usedAfter": 58026,
+      "charsSent": 637
     }
   ]
 }
