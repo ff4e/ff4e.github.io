@@ -1,0 +1,82 @@
+{
+  "room": 39,
+  "name": "NOGROUND",
+  "lines": {
+    "nog-v-zvlastni": {
+      "speaker": "big",
+      "cz": "Tohle je ale zvláštní místnost.",
+      "text": "This is a very strange room.",
+      "tagged": "[wondering] This is a very strange room.",
+      "czSec": 3.11,
+      "note": "Czech: low, loud, slow (z -1.3): wondering"
+    },
+    "nog-m-uvedom0": {
+      "speaker": "small",
+      "cz": "Je třeba si uvědomit, že ta trubka kolem je jen předmět.",
+      "text": "Remember, the steel pipe around us is just an object.",
+      "tagged": "[matter-of-fact] Remember, the steel pipe around us is just an object.",
+      "czSec": 4.18,
+      "note": "Czech: low for her, even: explaining, matter-of-fact"
+    },
+    "nog-m-uvedom1": {
+      "speaker": "small",
+      "cz": "Jsou tu jen čtyři políčka zdi.",
+      "text": "There are only four squares of wall here.",
+      "tagged": "[brightly] There are only four squares of wall here.",
+      "czSec": 2.35,
+      "note": "Czech: high, quick: bright"
+    },
+    "nog-v-smetiste0": {
+      "speaker": "big",
+      "cz": "Tohle smetiště je divný...",
+      "text": "This trash heap is weird...",
+      "tagged": "[puzzled] This trash heap is weird...",
+      "czSec": 2.31,
+      "note": "Czech: very narrow (z -1.3), quiet: puzzled, to himself"
+    },
+    "nog-v-smetiste1": {
+      "speaker": "big",
+      "cz": "Tohle smetiště je stejně ale divný...",
+      "text": "This garbage heap still looks kind of strange...",
+      "tagged": "[baffled] This garbage heap still looks kind of strange...",
+      "czSec": 3.02,
+      "note": "Czech: high for him (z +1.4), wide, quick: baffled"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "nog-v-zvlastni",
+        "nog-m-uvedom0",
+        "nog-m-uvedom1"
+      ],
+      "delays": [
+        25,
+        3,
+        3
+      ],
+      "source": "src/rooms/noground.ts — uvod: addv(10+random(30), zvlastni), then addm(random(5), uvedom0 and/or uvedom1) (case 4 says both)"
+    },
+    {
+      "id": "heap-a",
+      "lines": [
+        "nog-v-smetiste0"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/noground.ts — after the smet countdown: addv(0, smetiste0)"
+    },
+    {
+      "id": "heap-b",
+      "lines": [
+        "nog-v-smetiste1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/noground.ts — or addv(0, smetiste1)"
+    }
+  ]
+}

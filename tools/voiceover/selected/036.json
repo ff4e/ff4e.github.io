@@ -7,7 +7,7 @@
   "jed-m-kulicka": {
     "take": "92f7ed6797",
     "recipe": "2fb64836d456",
-    "auto": true
+    "approved": "2026-12-06T22:02:25.147Z"
   },
   "jed-m-libi": {
     "take": "b06293b449",
@@ -17,7 +17,7 @@
   "jed-m-moc": {
     "take": "e3075ebd20",
     "recipe": "4fbda730d066",
-    "auto": true
+    "approved": "2026-12-06T22:02:14.747Z"
   },
   "jed-m-perlorodka0": {
     "take": "95b7ec2464",
@@ -47,12 +47,12 @@
   "jed-m-trubka": {
     "take": "0a335da7f6",
     "recipe": "2103092a9b42",
-    "auto": true
+    "approved": "2026-12-06T22:02:03.328Z"
   },
   "jed-v-ocet": {
     "take": "e3075ebd20",
     "recipe": "1ea9a05e1303",
-    "auto": true
+    "approved": "2026-12-06T22:02:08.010Z"
   },
   "jed-v-poslani0": {
     "take": "b06293b449",
@@ -72,7 +72,7 @@
   "jed-v-poter": {
     "take": "92f7ed6797",
     "recipe": "8ebf1e763dd4",
-    "auto": true
+    "approved": "2026-12-06T22:02:22.514Z"
   },
   "jed-v-uzivat0": {
     "take": "b6434d967b",
@@ -87,11 +87,11 @@
   "jed-v-vzdelat": {
     "take": "e3075ebd20",
     "recipe": "2252cac7ee1f",
-    "auto": true
+    "approved": "2026-12-06T22:02:18.031Z"
   },
   "jed-x-nedam": {
     "take": "f41d83ec5c",
     "recipe": "01630e6084d4",
-    "auto": true
+    "approved": "2026-12-06T22:01:54.297Z"
   }
 }
