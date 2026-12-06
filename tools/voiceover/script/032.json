@@ -1,0 +1,220 @@
+{
+  "room": 32,
+  "name": "NCP",
+  "lines": {
+    "ncp-m-tesno0": {
+      "speaker": "small",
+      "cz": "Hele, jak mám z toho vylézt?",
+      "text": "Look, how am I supposed to get out of here?",
+      "tagged": "[frustrated] Look, how am I supposed to get out of here?",
+      "czSec": 2.93,
+      "note": "Czech: high (z +1), loud, a pause after Look: frustrated"
+    },
+    "ncp-m-tesno1": {
+      "speaker": "small",
+      "cz": "Je tu celkem těsno.",
+      "text": "It's quite tight in here.",
+      "tagged": "[uncomfortably] It's quite tight in here.",
+      "czSec": 1.86,
+      "note": "Czech: low, quiet: uncomfortable"
+    },
+    "ncp-v-dostala": {
+      "speaker": "big",
+      "cz": "Jak ses tam dostala?",
+      "text": "How did you manage to get there?",
+      "tagged": "[puzzled] How did you manage to get there?",
+      "czSec": 2.1,
+      "note": "Czech: low (z -0.9), narrow: puzzled"
+    },
+    "ncp-v-sasanka": {
+      "speaker": "big",
+      "cz": "Nehrej si se sasankou a pojďme se radši nějak dostat ven.",
+      "text": "Stop playing with the anemone and help me get us out of here.",
+      "tagged": "[impatiently] Stop playing with the anemone and help me get us out of here.",
+      "czSec": 4.34,
+      "note": "Czech: quick (z +1.2), loud: impatient"
+    },
+    "ncp-m-nekoukej": {
+      "speaker": "small",
+      "cz": "Moc nekoukej.",
+      "text": "Don't stare.",
+      "tagged": "[uneasily] Don't stare.",
+      "czSec": 1.6,
+      "note": "Czech: quiet, slow (z -1.1): uneasy, to the staring seahorse"
+    },
+    "ncp-m-komari": {
+      "speaker": "small",
+      "cz": "Tady je ale všude komárů...",
+      "text": "There are so many carols here...",
+      "tagged": "[complaining] There are so many carols here...",
+      "czSec": 2.26,
+      "note": "Czech: quick (z +2.1), trailing off: a grumble (the mosquito/coral pun)"
+    },
+    "ncp-v-ceho": {
+      "speaker": "big",
+      "cz": "Čeho?",
+      "text": "What?",
+      "tagged": "[confused] What?",
+      "czSec": 1.42,
+      "note": "Czech: high for him (z +1.4), slow: confused"
+    },
+    "ncp-m-koraly": {
+      "speaker": "small",
+      "cz": "No korálů, jsi hluchý?",
+      "text": "So many corals. Are you deaf or what?",
+      "tagged": "[annoyed] So many corals. Are you deaf or what?",
+      "czSec": 2.81,
+      "note": "Czech: loud (z +1.4), slow (z -1.2): annoyed"
+    },
+    "ncp-m-tvrdy": {
+      "speaker": "small",
+      "cz": "To je ale tvrdý korál.",
+      "text": "Oh my, this is a hard coral.",
+      "tagged": "[with effort] Oh my, this is a hard coral.",
+      "czSec": 2.08,
+      "note": "Czech: low, narrow: straining at the coral"
+    },
+    "ncp-v-mekky": {
+      "speaker": "big",
+      "cz": "To je ale měkký korál.",
+      "text": "Oh my, this is a soft coral.",
+      "tagged": "[surprised] Oh my, this is a soft coral.",
+      "czSec": 2.33,
+      "note": "Czech: a wide range (z +1.9), loud, quick: surprised"
+    },
+    "ncp-v-tak": {
+      "speaker": "big",
+      "cz": "Tak!",
+      "text": "There!",
+      "tagged": "[satisfied] There!",
+      "czSec": 1.04,
+      "note": "Czech: quiet (z -1.7), slow, unvoiced: a satisfied breath"
+    },
+    "ncp-m-muzes": {
+      "speaker": "small",
+      "cz": "Teď už můžeš ven, ne?",
+      "text": "Now you can get out, can't you?",
+      "tagged": "[sweetly] Now you can get out, can't you?",
+      "czSec": 2.22,
+      "note": "Czech: high (z +1.8), a huge range (z +2.5), quiet (z -1.9): sweet and teasing"
+    },
+    "ncp-v-neprojedu": {
+      "speaker": "big",
+      "cz": "Hmm, tak tudy neprojedu...",
+      "text": "Hmm, I can't get through here...",
+      "tagged": "[thoughtfully] Hmm, I can't get through here...",
+      "czSec": 2.79,
+      "note": "Czech: a little high, slow: thinking it over"
+    },
+    "ncp-m-barvy": {
+      "speaker": "small",
+      "cz": "Miluju barvy...",
+      "text": "I love colors...",
+      "tagged": "[dreamily] I love colors...",
+      "czSec": 1.64,
+      "note": "Czech: low (z -1.3), trailing off: dreamy"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "ncp-m-tesno0",
+        "ncp-v-dostala"
+      ],
+      "delays": [
+        35,
+        4
+      ],
+      "source": "src/rooms/ncp.ts — uvod: addm(20+random(30), tesno0); 30%: addv(random(8), dostala)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "ncp-m-tesno1"
+      ],
+      "delays": [
+        35
+      ],
+      "source": "src/rooms/ncp.ts — uvod: the other opener, which random(1) never picks (faithful); voiced for completeness"
+    },
+    {
+      "id": "anemone",
+      "lines": [
+        "ncp-v-sasanka"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/ncp.ts — the little fish looks at the anemone (20%): addv(random(5), sasanka)"
+    },
+    {
+      "id": "seahorse",
+      "lines": [
+        "ncp-m-nekoukej"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/ncp.ts — the little fish looks at the staring clockwork seahorse: addm(random(5), nekoukej)"
+    },
+    {
+      "id": "coral-pun",
+      "lines": [
+        "ncp-m-komari",
+        "ncp-v-ceho",
+        "ncp-m-koraly"
+      ],
+      "delays": [
+        1,
+        2,
+        2
+      ],
+      "source": "src/rooms/ncp.ts — a coral moved, the little fish active (1 in 5): addm(0, komari), addv(random(3), ceho), addm(random(3), koraly)"
+    },
+    {
+      "id": "coral",
+      "lines": [
+        "ncp-m-tvrdy",
+        "ncp-v-mekky"
+      ],
+      "delays": [
+        1,
+        1
+      ],
+      "source": "src/rooms/ncp.ts — a coral moved: addm(0, tvrdy) if the little fish pushed it, addv(0, mekky) if the big one; alternatives"
+    },
+    {
+      "id": "stuck",
+      "lines": [
+        "ncp-v-neprojedu"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/ncp.ts — the big fish at the narrow spot (10%): addv(random(3), neprojedu)"
+    },
+    {
+      "id": "colors",
+      "lines": [
+        "ncp-m-barvy"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/ncp.ts — rarely: addm(random(10), barvy)"
+    },
+    {
+      "id": "done",
+      "lines": [
+        "ncp-v-tak",
+        "ncp-m-muzes"
+      ],
+      "delays": [
+        2,
+        5
+      ],
+      "source": "src/rooms/ncp.ts — the roller in place: addv(random(3), tak); 80%: addm(random(10), muzes)"
+    }
+  ]
+}
