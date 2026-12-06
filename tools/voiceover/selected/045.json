@@ -1,0 +1,107 @@
+{
+  "k1-m-chobotnice": {
+    "take": "ed5c13c8cc",
+    "recipe": "78b7037cc761",
+    "auto": true
+  },
+  "k1-m-codelas": {
+    "take": "9e95bce257",
+    "recipe": "5196d5c77ae1",
+    "auto": true
+  },
+  "k1-m-copak": {
+    "take": "54caaccee9",
+    "recipe": "fbacc6d17c4f",
+    "auto": true
+  },
+  "k1-m-diky": {
+    "take": "7b6f1a5199",
+    "recipe": "4bc3c00cb38e",
+    "auto": true
+  },
+  "k1-m-fuj": {
+    "take": "e02fd16749",
+    "recipe": "d49d63a0343e",
+    "auto": true
+  },
+  "k1-m-kolebku": {
+    "take": "81cb10bb31",
+    "recipe": "d2c86f690e5c",
+    "auto": true
+  },
+  "k1-m-lebku": {
+    "take": "1124340327",
+    "recipe": "8bd7dfc40972",
+    "auto": true
+  },
+  "k1-m-mysli": {
+    "take": "1124340327",
+    "recipe": "f3594c6e97d1",
+    "auto": true
+  },
+  "k1-m-myslis": {
+    "take": "f84d1635dd",
+    "recipe": "98cc8d502f50",
+    "auto": true
+  },
+  "k1-m-podivin": {
+    "take": "1124340327",
+    "recipe": "419560a79bdd",
+    "auto": true
+  },
+  "k1-m-tospisona": {
+    "take": "bdea963182",
+    "recipe": "2ad22b74132a",
+    "auto": true
+  },
+  "k1-v-bedna": {
+    "take": "f84d1635dd",
+    "recipe": "40501cb4799c",
+    "auto": true
+  },
+  "k1-v-cit": {
+    "take": "81cb10bb31",
+    "recipe": "70f7080e4263",
+    "auto": true
+  },
+  "k1-v-citis": {
+    "take": "81cb10bb31",
+    "recipe": "1cf95099a8f3",
+    "auto": true
+  },
+  "k1-v-jejeho": {
+    "take": "1124340327",
+    "recipe": "e27e7d8d3dbf",
+    "auto": true
+  },
+  "k1-v-kdovi": {
+    "take": "54caaccee9",
+    "recipe": "07766a531d22",
+    "auto": true
+  },
+  "k1-v-opatrne": {
+    "take": "bdea963182",
+    "recipe": "b999e2a44120",
+    "auto": true
+  },
+  "k1-v-patrila": {
+    "take": "ed5c13c8cc",
+    "recipe": "63962219b007",
+    "auto": true
+  },
+  "k1-v-proc": {
+    "take": "1124340327",
+    "recipe": "e2adb0eae995",
+    "auto": true
+  },
+  "k1-v-promin": {
+    "take": "9e95bce257",
+    "recipe": "e5574774cf31",
+    "auto": true
+  },
+  "k1-v-radose": {
+    "take": "7b6f1a5199",
+    "recipe": "b908ad96aca7",
+    "auto": true
+  }
+}

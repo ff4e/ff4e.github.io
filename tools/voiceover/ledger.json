@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.457,
+  "creditsPerChar": 0.459,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1400,6 +1400,34 @@
       "usedBefore": 65591,
       "usedAfter": 66082,
       "charsSent": 323
+    },
+    {
+      "at": "2026-12-06T23:37:41.115Z",
+      "command": "voice design silver-parrot",
+      "usedBefore": 66082,
+      "usedAfter": 66350,
+      "charsSent": 268
+    },
+    {
+      "at": "2026-12-06T23:38:29.302Z",
+      "command": "voice design silver-parrot",
+      "usedBefore": 66350,
+      "usedAfter": 66618,
+      "charsSent": 268
+    },
+    {
+      "at": "2026-12-06T23:40:09.235Z",
+      "command": "voice studio: samples silver-parrot",
+      "usedBefore": 66618,
+      "usedAfter": 66697,
+      "charsSent": 178
+    },
+    {
+      "at": "2026-12-06T23:41:26.554Z",
+      "command": "generate 45 --max-credits 1200",
+      "usedBefore": 66618,
+      "usedAfter": 67244,
+      "charsSent": 1424
     }
   ]
 }

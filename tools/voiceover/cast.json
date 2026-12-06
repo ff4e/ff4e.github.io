@@ -692,7 +692,7 @@
       "generatedVoiceId": "9lLx4azyl8Jja2x4ksQv",
       "voiceId": "9lLx4azyl8Jja2x4ksQv",
       "history": [],
-      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (~560 credits) and three samples (51).",
+      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (536 credits) and three samples (51).",
       "approved": {
         "version": 1,
         "at": "2026-12-06T22:00:17.343Z"
@@ -725,6 +725,18 @@
       "voiceId": "Vu4vljyKwE6KbDf6ZLYo",
       "history": [],
       "note": "2026-12-07: room 43 (SMETAK) — the plump jellyfish (meduza) jogging in place, who snaps at the fish philosophising about her: sm-x-meduza (\"I am jogging to lose weight, you fools!\"). A woman (\"abych zhubla\"). Czech: 185 Hz, slow (2.3 syl/s). Seed 4301: 192 / 227 / 227 Hz; picked #0, the closest to the Czech and word-perfect. One design run (256 credits); she has a single line, so one sample (26)."
+    },
+    "silver-parrot": {
+      "version": 1,
+      "name": "FF4E silver-parrot",
+      "description": "A wiry old man in his sixties with a dry, scratchy, croaking mid-range voice, only a little higher than an ordinary man's voice, often breaking into a harsh, raspy croak; not deep, not warm, not smooth, not falsetto. He plays the rude stuffed parrot of an old pirate captain, Polly, who heckles anyone who comes near: sarcastic, cranky and cheeky, rolling every R like a pirate. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Polly wants a crrracker! Crrruel, crrruel, crrruel Captain Silverrr... Don't push me! You're too fat to make it thrrrough. Trrreasure, you fools... Beat it, sirrr. Leave me alone and get lost! Trrricky prrroblem, isn't it? And it's currrtains forrr you! Ay... caramba!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 4502,
+      "generatedVoiceId": "FQaznowPxvBJG1YbHWwv",
+      "voiceId": "FQaznowPxvBJG1YbHWwv",
+      "history": [],
+      "note": "2026-12-07: room 45 (KAJUTA1) — Polly, the stuffed parrot in the first mate's cabin, who heckles the fish with rolled Rs (\"Crrruel Captain Silverrrr...\", \"Polly wants a crrracker!\"). Not the German orderly parrot of room 11 (\"parrot\", kept in Czech): a different bird speaking English. Czech: a man croaking, mostly unvoiced (the pitch tracker finds voice on 7 of 16 lines, 123-162 Hz), a very wide range (29-37 st). Seed 4501: 276 / 294 / 269 Hz; seed 4502 (\"only a little higher than an ordinary man's voice\", \"not falsetto\"): 302 / 286 / 269 Hz, the shouted design text keeps it high. Picked 4502 #2: the lowest, the widest range (31.8 st, like the Czech) and word-perfect. Two design runs (536 credits); three samples (79). Its rolled-R lines are unchecked."
     }
   }
 }

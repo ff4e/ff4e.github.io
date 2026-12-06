@@ -1,0 +1,524 @@
+{
+  "room": 45,
+  "name": "KAJUTA1",
+  "lines": {
+    "k1-pap-3xkruty": {
+      "speaker": "silver-parrot",
+      "cz": "Krrrutý, krrrutý, krrrutý kapitán Silverrrr…",
+      "text": "Crrruel, crrruel, crrruel Captain Silverrrr...",
+      "tagged": "[croaking] Crrruel, crrruel, crrruel Captain Silverrrr...",
+      "czSec": 4.1,
+      "note": "Parrot. Czech: raspy, mostly unvoiced, very wide (~37 st), slow: a croaked chant",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-karamba": {
+      "speaker": "silver-parrot",
+      "cz": "Oj… karamba!!!",
+      "text": "Ay... caramba!!!",
+      "tagged": "[squawks] Ay... caramba!!!",
+      "czSec": 1.69,
+      "note": "Parrot, when a fish dies. Czech: loud (z +2.2), unvoiced: a squawk",
+      "unchecked": "Spanish (caramba)"
+    },
+    "k1-pap-kruty": {
+      "speaker": "silver-parrot",
+      "cz": "Krrrutý kapitán Silverrrr…",
+      "text": "Crrruel Captain Silverrrr...",
+      "tagged": "[muttering] Crrruel Captain Silverrrr...",
+      "czSec": 2.25,
+      "note": "Parrot. Czech: low, quiet (z -1.3): muttered",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-drahokamy": {
+      "speaker": "silver-parrot",
+      "cz": "Drrrahokamy, trrroubové…",
+      "text": "Trrreasurre, you foools...",
+      "tagged": "[sneering] Trrreasurre, you foools...",
+      "czSec": 1.83,
+      "note": "Parrot, at the chest. Czech: quiet, wide: sneering",
+      "unchecked": "the parrot's rolled Rs and drawn-out vowels, spelled out"
+    },
+    "k1-pap-kruci": {
+      "speaker": "silver-parrot",
+      "cz": "Krrruci!",
+      "text": "Good grrrief!",
+      "tagged": "[grumpily] Good grrrief!",
+      "czSec": 1.16,
+      "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-drahousek": {
+      "speaker": "silver-parrot",
+      "cz": "To si vyprrrošuju, Lóra je pánův drrrahoušek.",
+      "text": "That's rrrrrridiculous! Polly is his masterrr's darrrling.",
+      "tagged": "[indignantly] That's rrrrrridiculous! Polly is his masterrr's darrrling.",
+      "czSec": 3.2,
+      "note": "Parrot, after 'Maybe it belonged to...'. Czech: high (z +1.6), quick (z +1.9): indignant",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-nestrkej": {
+      "speaker": "silver-parrot",
+      "cz": "Nestrrrkej do mě!",
+      "text": "Don't ppppush me!",
+      "tagged": "[angrily] Don't ppppush me!",
+      "czSec": 1.87,
+      "note": "Parrot, pushed. Czech: loud, unvoiced: angry",
+      "unchecked": "the parrot's stuttered P, spelled out"
+    },
+    "k1-pap-noproto": {
+      "speaker": "silver-parrot",
+      "cz": "No prroto!",
+      "text": "That's betterrr!",
+      "tagged": "[smugly] That's betterrr!",
+      "czSec": 1.27,
+      "note": "Parrot, when the fish looks away again. Czech: quiet (z -1.4): smug",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-prcice": {
+      "speaker": "silver-parrot",
+      "cz": "A jste v prrrčicích!",
+      "text": "And it's currrtains forrr you!",
+      "tagged": "[gleefully] And it's currrtains forrr you!",
+      "czSec": 2.03,
+      "note": "Parrot. Czech: loud (z +1.2): gleeful",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-prekazet": {
+      "speaker": "silver-parrot",
+      "cz": "Tady vám budu strrrašně překážet.",
+      "text": "I'm going to be in yourrr way herrre.",
+      "tagged": "[cheekily] I'm going to be in yourrr way herrre.",
+      "czSec": 2.8,
+      "note": "Parrot, in the fish's way. Czech: low, wide: cheeky",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-problem": {
+      "speaker": "silver-parrot",
+      "cz": "Zatrrraceny prrroblém, není-liž prrravda?",
+      "text": "Trrricky prrroblem, isn't it?",
+      "tagged": "[mockingly] Trrricky prrroblem, isn't it?",
+      "czSec": 2.79,
+      "note": "Parrot. Czech: quiet (z -1.3), quick: mocking",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-sakris": {
+      "speaker": "silver-parrot",
+      "cz": "Sákrrriš",
+      "text": "Dang it!",
+      "tagged": "[grumbling] Dang it!",
+      "czSec": 1.38,
+      "note": "Parrot. Czech: very narrow (z -1.8), slow (z -1.5): grumbling"
+    },
+    "k1-pap-sestlustej": {
+      "speaker": "silver-parrot",
+      "cz": "Jseš tlustej, neprrrojedeš…",
+      "text": "You'rrre too fat to make it thrrrrough.",
+      "tagged": "[snidely] You'rrre too fat to make it thrrrrough.",
+      "czSec": 2.22,
+      "note": "Parrot, to the big fish at the gap. Czech: even: snide",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-sucharek": {
+      "speaker": "silver-parrot",
+      "cz": "Lórrra chce suchárrrek!",
+      "text": "Polly wants a crrracker!",
+      "tagged": "[squawks] Polly wants a crrracker!",
+      "czSec": 1.75,
+      "note": "Parrot. Czech: loud, quick: the classic squawk",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-trhnisi": {
+      "speaker": "silver-parrot",
+      "cz": "Trrrhni si…",
+      "text": "Beat it, sirrr...",
+      "tagged": "[rudely] Beat it, sirrr...",
+      "czSec": 1.09,
+      "note": "Parrot. Czech: slow (z -1.3): rude",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-vodprejskni": {
+      "speaker": "silver-parrot",
+      "cz": "Nevotrrravuj a vodprrrejskni!",
+      "text": "Leave me alone and get lost!",
+      "tagged": "[snapping] Leave me alone and get lost!",
+      "czSec": 1.9,
+      "note": "Parrot, stared at. Czech: quick (z +1.3): snapping"
+    },
+    "k1-m-copak": {
+      "speaker": "small",
+      "cz": "Copak je asi uvnitř?",
+      "text": "What could be inside?",
+      "tagged": "[curious] What could be inside?",
+      "czSec": 1.93,
+      "note": "Czech: wide, quick: curious"
+    },
+    "k1-v-kdovi": {
+      "speaker": "big",
+      "cz": "Kdo ví…",
+      "text": "Who knows...",
+      "tagged": "[mysteriously] Who knows...",
+      "czSec": 1.74,
+      "note": "Czech: very wide (z +2.7), loud (z +1.7), very slow: mysterious"
+    },
+    "k1-m-myslis": {
+      "speaker": "small",
+      "cz": "Myslíš, že by to mohl být legendarní Silverův poklad?",
+      "text": "Could this be Silver's legendary treasure?",
+      "tagged": "[eagerly] Could this be Silver's legendary treasure?",
+      "czSec": 3.88,
+      "note": "Czech: narrow (z -1.3), loud: eager"
+    },
+    "k1-v-bedna": {
+      "speaker": "big",
+      "cz": "V tak malé truhle? Kvůli jedné takové bedničce by nás šéf určitě nekontaktoval.",
+      "text": "In such a small chest? Surely the boss wouldn't contact us about one little box.",
+      "tagged": "[skeptically] In such a small chest? Surely the boss wouldn't contact us about one little box.",
+      "czSec": 6.34,
+      "note": "Czech: loud, quick, a pause after the question: skeptical"
+    },
+    "k1-m-fuj": {
+      "speaker": "small",
+      "cz": "Fuj!",
+      "text": "Yuck!",
+      "tagged": "[disgusted] Yuck!",
+      "czSec": 1.61,
+      "note": "Czech: very slow (z -1.9), wide: disgusted"
+    },
+    "k1-m-diky": {
+      "speaker": "small",
+      "cz": "Díky.",
+      "text": "Thanks.",
+      "tagged": "[gratefully] Thanks.",
+      "czSec": 1.24,
+      "note": "Czech: slow, narrow: grateful"
+    },
+    "k1-v-radose": {
+      "speaker": "big",
+      "cz": "Rádo se stalo.",
+      "text": "No problem.",
+      "tagged": "[cheerfully] No problem.",
+      "czSec": 1.94,
+      "note": "Czech: high for him (z +2.3): cheerful"
+    },
+    "k1-m-codelas": {
+      "speaker": "small",
+      "cz": "Co to děláš?!",
+      "text": "What are you doing?!",
+      "tagged": "[alarmed] What are you doing?!",
+      "czSec": 1.84,
+      "note": "Czech: high (z +1.9), loud: alarmed"
+    },
+    "k1-v-promin": {
+      "speaker": "big",
+      "cz": "Promiň, už si dám pozor…",
+      "text": "I'm sorry. I'll be more careful next time.",
+      "tagged": "[sheepishly] I'm sorry. I'll be more careful next time.",
+      "czSec": 2.68,
+      "note": "Czech: even, trailing off: sheepish"
+    },
+    "k1-v-opatrne": {
+      "speaker": "big",
+      "cz": "Opatrně, ať jí neublížíš.",
+      "text": "Be careful! Don't hurt it!",
+      "tagged": "[concerned] Be careful! Don't hurt it!",
+      "czSec": 2.81,
+      "note": "Czech: low, quiet: concerned"
+    },
+    "k1-m-tospisona": {
+      "speaker": "small",
+      "cz": "To spíš ona mně!",
+      "text": "She's more likely to hurt me!",
+      "tagged": "[dryly] She's more likely to hurt me!",
+      "czSec": 1.93,
+      "note": "Czech: very narrow (z -1.4): dry"
+    },
+    "k1-m-chobotnice": {
+      "speaker": "small",
+      "cz": "To je ale chobotnice! Komupak asi patří?",
+      "text": "That's some octopus! I wonder who owns her.",
+      "tagged": "[impressed] That's some octopus! I wonder who owns her.",
+      "czSec": 3.09,
+      "note": "Czech: wide (z +1.3), quick (z +1.3): impressed"
+    },
+    "k1-v-patrila": {
+      "speaker": "big",
+      "cz": "Možná patřila obyvateli této kajuty.",
+      "text": "Maybe it belonged to the person who lived in this cabin.",
+      "tagged": "[matter-of-fact] Maybe it belonged to the person who lived in this cabin.",
+      "czSec": 3.1,
+      "note": "Czech: quick (z +1.7), loud: matter-of-fact"
+    },
+    "k1-m-podivin": {
+      "speaker": "small",
+      "cz": "Ten, kdo tu bydlel, byl asi podivín.",
+      "text": "Whoever lived here sure was weird.",
+      "tagged": "[wryly] Whoever lived here sure was weird.",
+      "czSec": 2.68,
+      "note": "Czech: low for her: wry"
+    },
+    "k1-v-proc": {
+      "speaker": "big",
+      "cz": "Proč?",
+      "text": "Why?",
+      "tagged": "[puzzled] Why?",
+      "czSec": 1.29,
+      "note": "Czech: very quiet (z -2), very slow: puzzled"
+    },
+    "k1-m-lebku": {
+      "speaker": "small",
+      "cz": "Podívej, měl tu lidskou lebku!",
+      "text": "Look, he had a human skull here!",
+      "tagged": "[excitedly] Look, he had a human skull here!",
+      "czSec": 2.58,
+      "note": "Czech: wide: excited"
+    },
+    "k1-v-jejeho": {
+      "speaker": "big",
+      "cz": "Víš, možná je to ta jeho.",
+      "text": "Well, maybe it's his own skull.",
+      "tagged": "[dryly] Well, maybe it's his own skull.",
+      "czSec": 2.55,
+      "note": "Czech: even: dry"
+    },
+    "k1-m-mysli": {
+      "speaker": "small",
+      "cz": "Myslíš?",
+      "text": "You think so?",
+      "tagged": "[uneasily] You think so?",
+      "czSec": 1.1,
+      "note": "Czech: low (z -1.7), very quiet (z -2.8), slow: uneasy"
+    },
+    "k1-v-citis": {
+      "speaker": "big",
+      "cz": "Cítíš tu tíživou atmosféru? Potopený vrak, kostra papouška, lidská lebka, převrácená kolébka…",
+      "text": "Can you sense the oppressive atmosphere? The sunken wreck, the parrot's skeleton, the human skull, and the overturned cradle...",
+      "tagged": "[ominously] Can you sense the oppressive atmosphere? The sunken wreck, the parrot's skeleton, the human skull, and the overturned cradle...",
+      "czSec": 9.15,
+      "note": "Czech: low (z -1.1), quiet, three pauses between the items: ominous"
+    },
+    "k1-m-kolebku": {
+      "speaker": "small",
+      "cz": "Kde vidíš tu kolébku?",
+      "text": "Where do you see the cradle?",
+      "tagged": "[puzzled] Where do you see the cradle?",
+      "czSec": 1.89,
+      "note": "Czech: high (z +1): puzzled"
+    },
+    "k1-v-cit": {
+      "speaker": "big",
+      "cz": "Ach jo, ty nemáš vůbec cit pro poezii…",
+      "text": "Oh, you don't have any feeling for poetry at all...",
+      "tagged": "[sighs] Oh, you don't have any feeling for poetry at all...",
+      "czSec": 4.23,
+      "note": "Czech: low (z -1.1), slow, trailing off: a sigh, disappointed"
+    }
+  },
+  "scenes": [
+    {
+      "id": "chest-a",
+      "lines": [
+        "k1-m-copak",
+        "k1-v-kdovi"
+      ],
+      "delays": [
+        0,
+        3
+      ],
+      "source": "src/rooms/kajuta1.ts — at the chest: addm(0, copak), addv(3, kdovi), then the parrot"
+    },
+    {
+      "id": "chest-parrot",
+      "lines": [
+        "k1-v-kdovi",
+        "k1-pap-drahokamy"
+      ],
+      "delays": [
+        3,
+        6
+      ],
+      "source": "src/rooms/kajuta1.ts — addd(6, drahokamy, 101) (kdovi repeated for context)"
+    },
+    {
+      "id": "chest-b",
+      "lines": [
+        "k1-m-myslis",
+        "k1-v-bedna"
+      ],
+      "delays": [
+        0,
+        5
+      ],
+      "source": "src/rooms/kajuta1.ts — or addm(0, myslis), addv(random(10), bedna)"
+    },
+    {
+      "id": "atmosphere",
+      "lines": [
+        "k1-v-citis",
+        "k1-m-kolebku",
+        "k1-v-cit"
+      ],
+      "delays": [
+        50,
+        1,
+        2
+      ],
+      "source": "src/rooms/kajuta1.ts — atmosf: addv(50, citis), addm(1, kolebku), addv(2, cit)"
+    },
+    {
+      "id": "weirdo",
+      "lines": [
+        "k1-m-podivin",
+        "k1-v-proc",
+        "k1-m-lebku",
+        "k1-v-jejeho",
+        "k1-m-mysli"
+      ],
+      "delays": [
+        20,
+        2,
+        2,
+        2,
+        5
+      ],
+      "source": "src/rooms/kajuta1.ts — podiv: addm(20, podivin), addv(2, proc), addm(2, lebku), addv(2, jejeho), addm(5, mysli) (50%)"
+    },
+    {
+      "id": "thanks",
+      "lines": [
+        "k1-m-diky",
+        "k1-v-radose"
+      ],
+      "delays": [
+        5,
+        3
+      ],
+      "source": "src/rooms/kajuta1.ts — the little fish let through: addm(5, diky), addv(3, radose)"
+    },
+    {
+      "id": "octopus-a",
+      "lines": [
+        "k1-v-opatrne",
+        "k1-m-tospisona"
+      ],
+      "delays": [
+        0,
+        3
+      ],
+      "source": "src/rooms/kajuta1.ts — chob 1: addv(0, opatrne), addm(3, tospisona)"
+    },
+    {
+      "id": "octopus-b",
+      "lines": [
+        "k1-m-chobotnice",
+        "k1-v-patrila"
+      ],
+      "delays": [
+        4,
+        6
+      ],
+      "source": "src/rooms/kajuta1.ts — chob 2: addm(4, chobotnice), addv(6, patrila), then the parrot"
+    },
+    {
+      "id": "octopus-parrot",
+      "lines": [
+        "k1-v-patrila",
+        "k1-pap-drahousek"
+      ],
+      "delays": [
+        6,
+        8
+      ],
+      "source": "src/rooms/kajuta1.ts — addd(8, drahousek, 101) (patrila repeated for context)"
+    },
+    {
+      "id": "shove",
+      "lines": [
+        "k1-m-codelas",
+        "k1-v-promin"
+      ],
+      "delays": [
+        4,
+        3
+      ],
+      "source": "src/rooms/kajuta1.ts — the screen-shove easter egg (gspec 4): addm(4, codelas), addv(3, promin)"
+    },
+    {
+      "id": "skull",
+      "lines": [
+        "k1-m-fuj"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/kajuta1.ts — malar budges the skull: fuj"
+    },
+    {
+      "id": "parrot-death",
+      "lines": [
+        "k1-pap-karamba"
+      ],
+      "delays": [
+        6
+      ],
+      "source": "src/rooms/kajuta1.ts — a fish dies: addd(6, karamba, 101)"
+    },
+    {
+      "id": "parrot-stare",
+      "lines": [
+        "k1-pap-vodprejskni",
+        "k1-pap-noproto"
+      ],
+      "delays": [
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta1.ts — papouch: stared at, addd(0, vodprejskni, 102); looked away again, addd(0, noproto, 101)"
+    },
+    {
+      "id": "parrot-push",
+      "lines": [
+        "k1-pap-nestrkej",
+        "k1-pap-prekazet",
+        "k1-pap-prcice",
+        "k1-pap-sestlustej"
+      ],
+      "delays": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta1.ts — papouch: separate triggers, each addd(0, …, 101): pushed (nestrkej), in the way (prekazet), prcice, the big fish at the gap (sestlustej)"
+    },
+    {
+      "id": "parrot-idle-a",
+      "lines": [
+        "k1-pap-sucharek",
+        "k1-pap-kruty",
+        "k1-pap-3xkruty",
+        "k1-pap-kruci"
+      ],
+      "delays": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta1.ts — papouch idle (1 in 250): one of seven, addd(0, …, 101)"
+    },
+    {
+      "id": "parrot-idle-b",
+      "lines": [
+        "k1-pap-sakris",
+        "k1-pap-trhnisi",
+        "k1-pap-problem"
+      ],
+      "delays": [
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta1.ts — papouch idle: the other three"
+    }
+  ]
+}
