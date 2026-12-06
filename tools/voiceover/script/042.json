@@ -1,0 +1,224 @@
+{
+  "room": 42,
+  "name": "PUCLIK",
+  "lines": {
+    "puc-m-koukej": {
+      "speaker": "small",
+      "cz": "Koukej, co se na takovém smetišti najde.",
+      "text": "Look what you can find in a dump like this.",
+      "tagged": "[amazed] Look what you can find in a dump like this.",
+      "czSec": 3.52,
+      "note": "Czech: loud (z +1.3), a short pause: amazed"
+    },
+    "puc-v-podivej": {
+      "speaker": "big",
+      "cz": "Podívej, co ti lidi všechno nevyhodí.",
+      "text": "Funny what people will throw out.",
+      "tagged": "[wryly] Funny what people will throw out.",
+      "czSec": 2.96,
+      "note": "Czech: high for him, quick: wry"
+    },
+    "puc-v-videl": {
+      "speaker": "big",
+      "cz": "Tu ženskou už jsem někde viděl.",
+      "text": "I am sure I have seen this woman somewhere.",
+      "tagged": "[puzzled] I am sure I have seen this woman somewhere.",
+      "czSec": 2.46,
+      "note": "Czech: high for him (z +1.1): puzzled, trying to remember"
+    },
+    "puc-m-oblicej": {
+      "speaker": "small",
+      "cz": "To se ti jen zdá, je to úplně tuctový obličej.",
+      "text": "You're imagining it. It's a perfectly ordinary face.",
+      "tagged": "[dismissively] You're imagining it. It's a perfectly ordinary face.",
+      "czSec": 3.7,
+      "note": "Czech: very wide (z +1.8), quiet: dismissive"
+    },
+    "puc-m-pld0": {
+      "speaker": "small",
+      "cz": "Podívej na tu věc.",
+      "text": "Look at that thing.",
+      "tagged": "[disgusted] Look at that thing.",
+      "czSec": 1.84,
+      "note": "Czech: very narrow (z -1.3), loud: disgusted"
+    },
+    "puc-m-pld1": {
+      "speaker": "small",
+      "cz": "Podívej se na toho plda. To je ale potvora.",
+      "text": "Look at that pld. What a monster.",
+      "tagged": "[appalled] Look at that pld. What a monster.",
+      "czSec": 3.76,
+      "note": "Czech: high, wide, a pause before the second sentence: appalled"
+    },
+    "puc-m-hele": {
+      "speaker": "small",
+      "cz": "Hele, to je ale nechutnost.",
+      "text": "Oh, my, this is repulsive.",
+      "tagged": "[queasily] Oh, my, this is repulsive.",
+      "czSec": 2.36,
+      "note": "Czech: low, very quiet (z -1.9), narrow: queasy"
+    },
+    "puc-m-slizka": {
+      "speaker": "small",
+      "cz": "Ošklivá, slizká, špinavá a navíc hrozně zavazí.",
+      "text": "Ugly, slimy, dirty... and always in the way.",
+      "tagged": "[with distaste] Ugly, slimy, dirty... and always in the way.",
+      "czSec": 5.25,
+      "note": "Czech: very slow (z -2.5), narrow, loud: every word with distaste"
+    },
+    "puc-v-fuska0": {
+      "speaker": "big",
+      "cz": "To je ale fuška.",
+      "text": "This is hard work.",
+      "tagged": "[straining] This is hard work.",
+      "czSec": 1.97,
+      "note": "Czech: low, very quiet (z -2.1), very narrow: straining"
+    },
+    "puc-v-fuska1": {
+      "speaker": "big",
+      "cz": "Je to poněkud pracné.",
+      "text": "It's quite demanding.",
+      "tagged": "[wearily] It's quite demanding.",
+      "czSec": 2.52,
+      "note": "Czech: low, slow: weary understatement"
+    },
+    "puc-v-fuska2": {
+      "speaker": "big",
+      "cz": "To byla ale hokna.",
+      "text": "It was a lot of work.",
+      "tagged": "[relieved] It was a lot of work.",
+      "czSec": 1.85,
+      "note": "Czech: wide (z +1.3), quick: relieved it's done"
+    },
+    "puc-m-stalo": {
+      "speaker": "small",
+      "cz": "Ale stálo to za to, ne?",
+      "text": "But it paid off, didn't it?",
+      "tagged": "[cheerfully] But it paid off, didn't it?",
+      "czSec": 2.14,
+      "note": "Czech: very high (z +2): cheerful"
+    },
+    "puc-m-obraz": {
+      "speaker": "small",
+      "cz": "Představ si, že by to byl třeba nějaký vzácný obraz a my ho zachránili!",
+      "text": "Just imagine it was some precious painting and we saved it!",
+      "tagged": "[enthusiastically] Just imagine it was some precious painting and we saved it!",
+      "czSec": 5.44,
+      "note": "Czech: quick, a pause after the first half: enthusiastic"
+    },
+    "puc-v-nesmysl": {
+      "speaker": "big",
+      "cz": "Nesmysl!",
+      "text": "What nonsense!",
+      "tagged": "[scoffs] What nonsense!",
+      "czSec": 1.64,
+      "note": "Czech: low, very slow (z -1.8): scoffing"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "puc-m-koukej"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/puclik.ts — uvod: adddel(10+random(20)), then addm(0, koukej)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "puc-v-podivej"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/puclik.ts — uvod: or addv(0, podivej)"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "puc-v-videl",
+        "puc-m-oblicej"
+      ],
+      "delays": [
+        20,
+        10
+      ],
+      "source": "src/rooms/puclik.ts — uvod: or addv(0, videl), addm(10, oblicej)"
+    },
+    {
+      "id": "pld-a",
+      "lines": [
+        "puc-m-pld0",
+        "puc-m-slizka"
+      ],
+      "delays": [
+        10,
+        20
+      ],
+      "source": "src/rooms/puclik.ts — addm(10, pld0 | pld1 | hele), addm(random(30)+5, slizka), then the pld groans (puc-x-pldik, kept in Czech)"
+    },
+    {
+      "id": "pld-b",
+      "lines": [
+        "puc-m-pld1",
+        "puc-m-slizka"
+      ],
+      "delays": [
+        10,
+        20
+      ],
+      "source": "src/rooms/puclik.ts — the second opener (slizka repeated for context)"
+    },
+    {
+      "id": "pld-c",
+      "lines": [
+        "puc-m-hele",
+        "puc-m-slizka"
+      ],
+      "delays": [
+        10,
+        20
+      ],
+      "source": "src/rooms/puclik.ts — the third opener (slizka repeated for context)"
+    },
+    {
+      "id": "work-a",
+      "lines": [
+        "puc-v-fuska0"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/puclik.ts — after many moves: addv(10, fuska + random(2))"
+    },
+    {
+      "id": "work-b",
+      "lines": [
+        "puc-v-fuska1"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/puclik.ts — the other one"
+    },
+    {
+      "id": "done",
+      "lines": [
+        "puc-v-fuska2",
+        "puc-m-stalo",
+        "puc-m-obraz",
+        "puc-v-nesmysl"
+      ],
+      "delays": [
+        5,
+        8,
+        15,
+        25
+      ],
+      "source": "src/rooms/puclik.ts — picture assembled: addv(5, fuska2), addm(random(10)+3, stalo), addm(random(20)+5, obraz), adddel(5), addv(20, nesmysl)"
+    }
+  ]
+}
