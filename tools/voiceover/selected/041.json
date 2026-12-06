@@ -1,0 +1,62 @@
+{
+  "odp-m-blaznis": {
+    "take": "41a27266f8",
+    "recipe": "44bb1f347726",
+    "auto": true
+  },
+  "odp-m-kohout": {
+    "take": "b5efe40816",
+    "recipe": "2a0bf15ce55d",
+    "auto": true
+  },
+  "odp-m-predmet": {
+    "take": "ac4d0fbd12",
+    "recipe": "6cce4bc96941",
+    "auto": true
+  },
+  "odp-m-zda0": {
+    "take": "202407fbc2",
+    "recipe": "7eefa46ffe87",
+    "auto": true
+  },
+  "odp-m-zda1": {
+    "take": "e8101ac4c7",
+    "recipe": "d32705d0a674",
+    "auto": true
+  },
+  "odp-v-coja": {
+    "take": "ac4d0fbd12",
+    "recipe": "3bfc4d85814f",
+    "auto": true
+  },
+  "odp-v-kachna": {
+    "take": "e8101ac4c7",
+    "recipe": "060d31293549",
+    "auto": true
+  },
+  "odp-v-nestacim": {
+    "take": "ac4d0fbd12",
+    "recipe": "48ba81fad353",
+    "auto": true
+  },
+  "odp-v-pohni": {
+    "take": "75d1efc9bf",
+    "recipe": "f8a762670b46",
+    "auto": true
+  },
+  "odp-v-pozadi": {
+    "take": "068bb66b01",
+    "recipe": "e5c576f852d5",
+    "auto": true
+  },
+  "odp-v-snehulak": {
+    "take": "41a27266f8",
+    "recipe": "888ad2c2dcfb",
+    "auto": true
+  },
+  "odp-v-vtip": {
+    "take": "b5efe40816",
+    "recipe": "d7b8cc787641",
+    "auto": true
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "room": 41,
+  "name": "ODPADKY",
+  "lines": {
+    "odp-v-kachna": {
+      "speaker": "big",
+      "cz": "Nezdá se ti, že se ta kachna tváří podezřele?",
+      "text": "Doesn't this duck look suspicious to you?",
+      "tagged": "[suspiciously] Doesn't this duck look suspicious to you?",
+      "czSec": 3.76,
+      "note": "Czech: quiet (z -1.4): suspicious, half to himself"
+    },
+    "odp-m-zda0": {
+      "speaker": "small",
+      "cz": "Zdá se mi, že se tváří pitomě.",
+      "text": "I think it looks dumb.",
+      "tagged": "[flatly] I think it looks dumb.",
+      "czSec": 2.81,
+      "note": "Czech: low (z -1.3), very narrow: flat"
+    },
+    "odp-m-zda1": {
+      "speaker": "small",
+      "cz": "Zdá se mi, že je nafukovací.",
+      "text": "I think it looks inflatable.",
+      "tagged": "[matter-of-fact] I think it looks inflatable.",
+      "czSec": 2.65,
+      "note": "Czech: high (z +1.7), narrow: matter-of-fact"
+    },
+    "odp-v-snehulak": {
+      "speaker": "big",
+      "cz": "Vidíš toho sněhuláka?",
+      "text": "Can you see that snowman?",
+      "tagged": "[excitedly] Can you see that snowman?",
+      "czSec": 2.21,
+      "note": "Czech: high, wide (z +1.9), loud (z +1.5): excited"
+    },
+    "odp-m-blaznis": {
+      "speaker": "small",
+      "cz": "Blázníš? Sněhuláci přeci patří do jídelny.",
+      "text": "Are you crazy? Snowmen belong in the Mess Hall.",
+      "tagged": "[mockingly] Are you crazy? Snowmen belong in the Mess Hall.",
+      "czSec": 3.87,
+      "note": "Czech: very wide (z +1.6), slow: mocking"
+    },
+    "odp-m-kohout": {
+      "speaker": "small",
+      "cz": "Zkus otevřít ten kohoutek!",
+      "text": "Try turning on that tap!",
+      "tagged": "[playfully] Try turning on that tap!",
+      "czSec": 2.15,
+      "note": "Czech: wide, quiet: a playful dare"
+    },
+    "odp-v-vtip": {
+      "speaker": "big",
+      "cz": "To byl zase vtip. Heh, heh.",
+      "text": "Another fine joke. Heh, heh.",
+      "tagged": "[sarcastically] Another fine joke. Heh, heh.",
+      "czSec": 4.27,
+      "note": "Czech: low (z -1.8), quiet, slow (z -1.5), pauses before the heh, heh: sarcastic"
+    },
+    "odp-m-predmet": {
+      "speaker": "small",
+      "cz": "A není tu žádný veselý animovaný předmět.",
+      "text": "And there isn't even a funny animated object here.",
+      "tagged": "[complaining] And there isn't even a funny animated object here.",
+      "czSec": 2.98,
+      "note": "Czech: loud (z +1.8), quick (z +1.9), narrow: complaining"
+    },
+    "odp-v-pozadi": {
+      "speaker": "big",
+      "cz": "Zato se tu krásně vlní pozadí.",
+      "text": "But the background ripples beautifully.",
+      "tagged": "[dryly] But the background ripples beautifully.",
+      "czSec": 2.67,
+      "note": "Czech: narrow (z -1.2): dry"
+    },
+    "odp-v-pohni": {
+      "speaker": "big",
+      "cz": "Tak sebou pohni, ať se dostaneme dál.",
+      "text": "Hurry up so we can get going.",
+      "tagged": "[impatiently] Hurry up so we can get going.",
+      "czSec": 3.1,
+      "note": "Czech: loud: impatient"
+    },
+    "odp-v-coja": {
+      "speaker": "big",
+      "cz": "A co já?",
+      "text": "And what about me?",
+      "tagged": "[offended] And what about me?",
+      "czSec": 1.37,
+      "note": "Czech: high, narrow, slow (z -1.6): offended"
+    },
+    "odp-v-nestacim": {
+      "speaker": "big",
+      "cz": "Já už ti nestačím, nebo co?",
+      "text": "Am I not enough for you now, or what?",
+      "tagged": "[hurt] Am I not enough for you now, or what?",
+      "czSec": 2.43,
+      "note": "Czech: even: hurt, sulking"
+    }
+  },
+  "scenes": [
+    {
+      "id": "animated-a",
+      "lines": [
+        "odp-m-predmet",
+        "odp-v-pozadi"
+      ],
+      "delays": [
+        45,
+        5
+      ],
+      "source": "src/rooms/odpadky.ts — oanim: addm(random(50)+20, predmet), then one of addv(5, pozadi)"
+    },
+    {
+      "id": "animated-b",
+      "lines": [
+        "odp-m-predmet",
+        "odp-v-pohni"
+      ],
+      "delays": [
+        45,
+        5
+      ],
+      "source": "src/rooms/odpadky.ts — or addv(5, pohni) (predmet repeated for context)"
+    },
+    {
+      "id": "animated-c",
+      "lines": [
+        "odp-m-predmet",
+        "odp-v-coja",
+        "odp-v-nestacim"
+      ],
+      "delays": [
+        45,
+        5,
+        28
+      ],
+      "source": "src/rooms/odpadky.ts — or addv(5, coja), adddel(random(20)+15), addv(3, nestacim) (predmet repeated for context)"
+    },
+    {
+      "id": "snowman",
+      "lines": [
+        "odp-v-snehulak",
+        "odp-m-blaznis"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/odpadky.ts — addv(5, snehulak), addm(random(10), blaznis)"
+    },
+    {
+      "id": "tap",
+      "lines": [
+        "odp-m-kohout",
+        "odp-v-vtip"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/odpadky.ts — addm(10, kohout), addv(10, vtip)"
+    },
+    {
+      "id": "duck-a",
+      "lines": [
+        "odp-v-kachna",
+        "odp-m-zda0"
+      ],
+      "delays": [
+        100,
+        5
+      ],
+      "source": "src/rooms/odpadky.ts — addv(100, kachna), addm(5, zda + random(2))"
+    },
+    {
+      "id": "duck-b",
+      "lines": [
+        "odp-v-kachna",
+        "odp-m-zda1"
+      ],
+      "delays": [
+        100,
+        5
+      ],
+      "source": "src/rooms/odpadky.ts — the other answer (kachna repeated for context)"
+    }
+  ]
+}
