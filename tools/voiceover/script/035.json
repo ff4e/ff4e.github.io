@@ -1,0 +1,26 @@
+{
+  "room": 35,
+  "name": "KANKAN",
+  "lines": {
+    "kan-v-proc": {
+      "speaker": "big",
+      "cz": "Proč nehraje?",
+      "text": "Why isn't he playing?",
+      "tagged": "[puzzled] Why isn't he playing?",
+      "czSec": 2.49,
+      "note": "Czech: slow, the only line in the room: puzzled, missing the music"
+    }
+  },
+  "scenes": [
+    {
+      "id": "silence",
+      "lines": [
+        "kan-v-proc"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/kankan.ts — the piano octopus stops between numbers (1.5% per tick): addv(3, proc)"
+    }
+  ]
+}
