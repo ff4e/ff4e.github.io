@@ -120,9 +120,9 @@
     "approved": "2026-12-04T21:41:45.128Z"
   },
   "dr-4-erik": {
-    "take": "25ce1cd695",
-    "recipe": "2a8536a99249",
-    "approved": "2026-12-04T21:42:47.702Z"
+    "take": "f4f64d6c3e",
+    "recipe": "fa205dbf8ee4",
+    "auto": true
   },
   "dr-4-hmmm": {
     "take": "889635507e",
@@ -210,9 +210,9 @@
     "approved": "2026-12-04T21:46:37.204Z"
   },
   "dr-m-nedycha": {
-    "take": "7dbd7fa4a6",
-    "recipe": "5a263661e3dd",
-    "approved": "2026-12-04T21:47:05.195Z"
+    "take": "565ea83d04",
+    "recipe": "f1158f1e9fdb",
+    "auto": true
   },
   "dr-m-podivej": {
     "take": "9eb9fae9bc",
@@ -225,14 +225,14 @@
     "approved": "2026-12-04T21:47:15.904Z"
   },
   "dr-v-nato": {
-    "take": "9eb9fae9bc",
-    "recipe": "59156d0fa656",
-    "approved": "2026-12-04T21:47:26.652Z"
+    "take": "bf1378d410",
+    "recipe": "4f60c8df73a7",
+    "auto": true
   },
   "dr1-m-dlouho": {
-    "take": "67276055af",
-    "recipe": "7361ceb0bd8c",
-    "approved": "2026-12-04T21:37:59.155Z"
+    "take": "8947fdd39a",
+    "recipe": "56b41dd3eaa6",
+    "auto": true
   },
   "dr1-v-harold": {
     "take": "6daf688ce0",
@@ -260,13 +260,13 @@
     "approved": "2026-12-04T21:39:44.800Z"
   },
   "dr1-v-urcite": {
-    "take": "27733fad4f",
-    "recipe": "1993bb3bbd2b",
-    "approved": "2026-12-04T21:38:25.427Z"
+    "take": "8947fdd39a",
+    "recipe": "6ba6efa2a732",
+    "auto": true
   },
   "dr1-x-erik": {
-    "take": "6daf688ce0",
-    "recipe": "120e3ba78764",
-    "approved": "2026-12-04T21:40:05.923Z"
+    "take": "d128ab22fb",
+    "recipe": "0edf10acf3d8",
+    "auto": true
   }
 }

@@ -1,8 +1,8 @@
 {
   "pt1-m-kostlivec": {
-    "take": "4b2997c677",
-    "recipe": "99456dc5f410",
-    "approved": "2026-12-04T21:53:52.917Z"
+    "take": "314ab505c2",
+    "recipe": "e472d8f096be",
+    "auto": true
   },
   "pt1-m-nemuzu": {
     "take": "ccfdd31390",
@@ -10,9 +10,9 @@
     "approved": "2026-12-04T21:54:22.057Z"
   },
   "pt1-m-parnicek": {
-    "take": "4b2997c677",
-    "recipe": "77ff8abaaf9c",
-    "approved": "2026-12-04T21:53:27.284Z"
+    "take": "314ab505c2",
+    "recipe": "9b2fcef87e6a",
+    "auto": true
   },
   "pt1-m-predtucha": {
     "take": "4b2997c677",
@@ -30,9 +30,9 @@
     "approved": "2026-12-04T21:54:04.131Z"
   },
   "pt1-m-vylezt2": {
-    "take": "77a6a291f6",
-    "recipe": "b56ab5dc060c",
-    "approved": "2026-12-04T21:54:13.804Z"
+    "take": "0de2b65450",
+    "recipe": "de44ba51d163",
+    "auto": true
   },
   "pt1-v-pozor": {
     "take": "346d00e084",
@@ -50,9 +50,9 @@
     "approved": "2026-12-04T21:54:00.852Z"
   },
   "pt1-v-pryc1": {
-    "take": "8d819ca848",
-    "recipe": "f1d00eb4e2bf",
-    "approved": "2026-12-04T21:54:10.474Z"
+    "take": "2f4c821e28",
+    "recipe": "1364018029b8",
+    "auto": true
   },
   "pt1-v-valec": {
     "take": "ccfdd31390",

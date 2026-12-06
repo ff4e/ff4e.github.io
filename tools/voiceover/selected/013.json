@@ -1,8 +1,8 @@
 {
   "d1-1-hudba0": {
-    "take": "8380dbb113",
-    "recipe": "cba604f9b74d",
-    "approved": "2026-12-04T21:11:20.399Z"
+    "take": "8cf85e3a9b",
+    "recipe": "666ab863cf43",
+    "auto": true
   },
   "d1-1-hudba1": {
     "take": "490b3c85d0",
@@ -55,9 +55,9 @@
     "approved": "2026-12-04T21:12:09.120Z"
   },
   "d1-4-brb2": {
-    "take": "f4f5f04511",
-    "recipe": "c6d5621fc2e8",
-    "approved": "2026-12-04T21:12:27.875Z"
+    "take": "a834e2e68d",
+    "recipe": "1facd168b8f5",
+    "auto": true
   },
   "d1-5-nevadi0": {
     "take": "8380dbb113",
@@ -65,14 +65,14 @@
     "approved": "2026-12-04T21:11:49.515Z"
   },
   "d1-5-nevadi1": {
-    "take": "490b3c85d0",
-    "recipe": "a92906cacace",
-    "approved": "2026-12-04T21:12:20.392Z"
+    "take": "daae63baf7",
+    "recipe": "c2b326c9c4d8",
+    "auto": true
   },
   "d1-5-nevadi2": {
-    "take": "f4f5f04511",
-    "recipe": "7f5149b05de7",
-    "approved": "2026-12-04T21:12:41.812Z"
+    "take": "a834e2e68d",
+    "recipe": "44257f376a2d",
+    "auto": true
   },
   "dr-m-hruza": {
     "take": "9579a6fcb2",

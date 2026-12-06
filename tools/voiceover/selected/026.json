@@ -1,8 +1,8 @@
 {
   "ves-hs-hrajeme": {
-    "take": "f033f65e8d",
-    "recipe": "d735e76202ea",
-    "approved": "2026-12-05T00:07:26.541Z"
+    "take": "3931f831d2",
+    "recipe": "1bf741807572",
+    "auto": true
   },
   "ves-hs-papa": {
     "take": "d2e4abf0e1",
@@ -10,14 +10,14 @@
     "approved": "2026-12-05T00:07:30.633Z"
   },
   "ves-m-dik": {
-    "take": "1de03ca4a4",
-    "recipe": "d05695957a17",
-    "approved": "2026-12-05T00:06:42.543Z"
+    "take": "d0fabdd301",
+    "recipe": "0b033dc805ec",
+    "auto": true
   },
   "ves-m-krab": {
-    "take": "7de4737f4d",
-    "recipe": "31410c3f1923",
-    "approved": "2026-12-05T00:06:12.887Z"
+    "take": "3e0bea14d3",
+    "recipe": "fb6a07f27b89",
+    "auto": true
   },
   "ves-m-uz": {
     "take": "254f2dd376",
@@ -35,9 +35,9 @@
     "approved": "2026-12-05T00:06:48.040Z"
   },
   "ves-v-veci": {
-    "take": "7de4737f4d",
-    "recipe": "3a124e69cf22",
-    "approved": "2026-12-05T00:06:17.201Z"
+    "take": "3e0bea14d3",
+    "recipe": "4c635d32b649",
+    "auto": true
   },
   "ves-v-vyp": {
     "take": "7de4737f4d",

@@ -25,19 +25,19 @@
     "approved": "2026-12-05T00:16:47.421Z"
   },
   "sl-v-barbarka": {
-    "take": "0f10d13798",
-    "recipe": "5f8303ba5611",
-    "approved": "2026-12-05T00:17:36.213Z"
+    "take": "206601de7c",
+    "recipe": "774bb6ff3d4a",
+    "auto": true
   },
   "sl-v-feidios": {
-    "take": "0a0744d147",
-    "recipe": "0fa9f0edc4ff",
-    "approved": "2026-12-05T00:17:08.695Z"
+    "take": "b0cd31f0f9",
+    "recipe": "a6ee1a8456df",
+    "auto": true
   },
   "sl-v-nechme": {
-    "take": "095cd9ad32",
-    "recipe": "65ce889af93e",
-    "approved": "2026-12-05T00:17:19.484Z"
+    "take": "9a12137bdc",
+    "recipe": "fcc65252e4c8",
+    "auto": true
   },
   "sl-v-opatrne": {
     "take": "2682412769",

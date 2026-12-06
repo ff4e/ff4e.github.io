@@ -1,8 +1,8 @@
 {
   "pra-m-chytit": {
-    "take": "279f3d617c",
-    "recipe": "58ccf4284790",
-    "approved": "2026-11-22T00:25:30.821Z"
+    "take": "2f653193df",
+    "recipe": "fff64a933128",
+    "auto": true
   },
   "pra-m-jakudelat": {
     "take": "3593f043c6",
@@ -10,34 +10,34 @@
     "approved": "2026-11-22T00:27:50.629Z"
   },
   "pra-m-kniha": {
-    "take": "3593f043c6",
-    "recipe": "2aeb2b54d2d5",
-    "approved": "2026-11-22T00:27:40.593Z"
+    "take": "8f04c42066",
+    "recipe": "af1c873cc912",
+    "auto": true
   },
   "pra-m-nepohnu": {
-    "take": "2485275c57",
-    "recipe": "163b598d02fd",
-    "approved": "2026-11-22T00:23:53.348Z"
+    "take": "49b90a41e3",
+    "recipe": "ed015618a38f",
+    "auto": true
   },
   "pra-m-neradit": {
-    "take": "0966566eba",
-    "recipe": "1171a34ae8f3",
-    "approved": "2026-11-22T00:28:14.876Z"
+    "take": "1a9acd0018",
+    "recipe": "a387ca3c849c",
+    "auto": true
   },
   "pra-m-pravidla": {
-    "take": "20a08a3bc6",
-    "recipe": "60dcefeeedf2",
-    "approved": "2026-11-22T00:23:35.499Z"
+    "take": "3a72be2ad0",
+    "recipe": "2976d27bf27b",
+    "auto": true
   },
   "pra-m-prisun": {
-    "take": "0bd7f6cd0f",
-    "recipe": "ae196fbf0027",
-    "approved": "2026-11-22T00:25:25.592Z"
+    "take": "868a785086",
+    "recipe": "a2b861a20de9",
+    "auto": true
   },
   "pra-m-pustis": {
-    "take": "6abe6f4068",
-    "recipe": "f9e0b4be2d06",
-    "approved": "2026-11-22T00:27:15.980Z"
+    "take": "fa1190b6e6",
+    "recipe": "3d426e9d1b12",
+    "auto": true
   },
   "pra-m-reseni": {
     "take": "b7c8739466",
@@ -45,9 +45,9 @@
     "approved": "2026-11-22T00:26:18.228Z"
   },
   "pra-m-restart": {
-    "take": "e1c88a609a",
-    "recipe": "be3ff99f5c25",
-    "approved": "2026-11-22T00:28:28.563Z"
+    "take": "bf654d3d1e",
+    "recipe": "59aab7ec928a",
+    "auto": true
   },
   "pra-m-stava": {
     "take": "e1c88a609a",
@@ -55,9 +55,9 @@
     "approved": "2026-11-22T00:28:19.369Z"
   },
   "pra-m-strach": {
-    "take": "6abe6f4068",
-    "recipe": "4f3ef8b5aecb",
-    "approved": "2026-11-22T00:27:27.613Z"
+    "take": "fa1190b6e6",
+    "recipe": "7c793414342f",
+    "auto": true
   },
   "pra-m-uvazovat": {
     "take": "6abe6f4068",
@@ -75,9 +75,9 @@
     "approved": "2026-11-22T00:28:40.130Z"
   },
   "pra-m-zpatky": {
-    "take": "2485275c57",
-    "recipe": "cd78133c23ce",
-    "approved": "2026-11-22T00:24:00.597Z"
+    "take": "49b90a41e3",
+    "recipe": "f64ee755c1fe",
+    "auto": true
   },
   "pra-v-dobrynapad": {
     "take": "0bd7f6cd0f",
@@ -90,24 +90,24 @@
     "approved": "2026-11-22T00:28:23.787Z"
   },
   "pra-v-klesnout": {
-    "take": "20a08a3bc6",
-    "recipe": "93ea8f547453",
-    "approved": "2026-11-22T00:23:41.874Z"
+    "take": "3a72be2ad0",
+    "recipe": "fe8fdda431ab",
+    "auto": true
   },
   "pra-v-nahore": {
-    "take": "20a08a3bc6",
-    "recipe": "d5d7e0b3bf3e",
-    "approved": "2026-11-22T00:23:46.992Z"
+    "take": "3a72be2ad0",
+    "recipe": "a7b4f285f971",
+    "auto": true
   },
   "pra-v-nezapomen": {
-    "take": "3593f043c6",
-    "recipe": "2598b887bdc7",
-    "approved": "2026-11-22T00:28:01.196Z"
+    "take": "8f04c42066",
+    "recipe": "eadd0a9c97c0",
+    "auto": true
   },
   "pra-v-objet": {
-    "take": "0966566eba",
-    "recipe": "9c7f6301c7f3",
-    "approved": "2026-11-22T00:28:09.665Z"
+    "take": "1a9acd0018",
+    "recipe": "ec6c8a18ea43",
+    "auto": true
   },
   "pra-v-prekvapit": {
     "take": "6abe6f4068",
@@ -115,9 +115,9 @@
     "approved": "2026-11-22T00:27:33.253Z"
   },
   "pra-v-problem": {
-    "take": "b7c8739466",
-    "recipe": "03e9c54b0a99",
-    "approved": "2026-11-22T00:26:28.426Z"
+    "take": "b2b45e5d70",
+    "recipe": "21a70914620b",
+    "auto": true
   },
   "pra-v-schvalne": {
     "take": "4e21d902e1",
@@ -125,14 +125,14 @@
     "approved": "2026-11-22T00:28:33.584Z"
   },
   "pra-v-spatne": {
-    "take": "279f3d617c",
-    "recipe": "4849e18fe8cf",
-    "approved": "2026-11-22T00:25:36.788Z"
+    "take": "2f653193df",
+    "recipe": "0b2853ea8a1c",
+    "auto": true
   },
   "pra-v-ukladani": {
-    "take": "b7c8739466",
-    "recipe": "385336e73e45",
-    "approved": "2026-11-22T00:26:41.314Z"
+    "take": "b2b45e5d70",
+    "recipe": "36a7d0ad0f52",
+    "auto": true
   },
   "pra-v-valec": {
     "take": "3593f043c6",
@@ -140,9 +140,9 @@
     "approved": "2026-11-22T00:27:45.522Z"
   },
   "pra-v-vzit": {
-    "take": "0bd7f6cd0f",
-    "recipe": "a09bc851c0ac",
-    "approved": "2026-11-22T00:25:16.139Z"
+    "take": "868a785086",
+    "recipe": "972ab748d1b7",
+    "auto": true
   },
   "pra-v-zapeklita": {
     "take": "0bd7f6cd0f",
@@ -150,8 +150,8 @@
     "approved": "2026-11-22T00:24:10.381Z"
   },
   "pra-v-zavazis": {
-    "take": "6abe6f4068",
-    "recipe": "534ad38d115d",
-    "approved": "2026-11-22T00:27:21.191Z"
+    "take": "fa1190b6e6",
+    "recipe": "252f82e58323",
+    "auto": true
   }
 }

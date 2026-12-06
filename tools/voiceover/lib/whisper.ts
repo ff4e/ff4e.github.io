@@ -68,6 +68,10 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
 Object.assign(SAME as Record<string, string>, {
   lemary: 'lemury', lemure: 'lemury', demicles: 'demikuls', fisherman: 'fishermen', "dragon's": 'dragons',
   shank: 'sank', city: 'sissy',
+  // the reviewed English (tools/subtitle-review): British spelling, the bathyscaph as Whisper hears it, two names, and
+  // the cut-off "nuthou..." heard as "nut how" (compared joined)
+  favourite: 'favorite', bathyscaphe: 'bathascaph', bathaskaf: 'bathascaph', scaff: 'scaph', eduard: 'edward',
+  demilukes: 'demelux', nuthou: 'nuthow',
   one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
 });
 export const normWord = (w: string): string => {

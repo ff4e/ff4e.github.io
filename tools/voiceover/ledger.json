@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.461,
+  "creditsPerChar": 0.453,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1190,6 +1190,20 @@
       "usedBefore": 40896,
       "usedAfter": 41077,
       "charsSent": 412
+    },
+    {
+      "at": "2026-12-06T20:10:42.578Z",
+      "command": "generate --max-credits 16000",
+      "usedBefore": 41077,
+      "usedAfter": 54847,
+      "charsSent": 32370
+    },
+    {
+      "at": "2026-12-06T20:13:52.591Z",
+      "command": "generate 28 --line zd2-x-hus0 --max-credits 150 --attempts 2",
+      "usedBefore": 55329,
+      "usedAfter": 55413,
+      "charsSent": 190
     }
   ]
 }

@@ -15,9 +15,9 @@
     "approved": "2026-12-04T21:15:42.060Z"
   },
   "pot-m-klob": {
-    "take": "7380773e84",
-    "recipe": "1fe052bb6139",
-    "approved": "2026-12-04T21:14:05.101Z"
+    "take": "ebe06eb8a4",
+    "recipe": "e9e279d243cb",
+    "auto": true
   },
   "pot-m-moc": {
     "take": "a627b1c61f",
@@ -50,9 +50,9 @@
     "approved": "2026-12-04T21:15:18.779Z"
   },
   "pot-m-zatuch": {
-    "take": "5afa11d508",
-    "recipe": "f927764324fb",
-    "approved": "2026-12-04T21:15:03.185Z"
+    "take": "e2560a996b",
+    "recipe": "64910627ef0c",
+    "auto": true
   },
   "pot-m-zima": {
     "take": "34450a7c8b",
@@ -75,9 +75,9 @@
     "approved": "2026-12-04T21:13:58.846Z"
   },
   "pot-v-kras": {
-    "take": "c9b0c15cba",
-    "recipe": "0d44586d392d",
-    "approved": "2026-12-04T21:14:45.222Z"
+    "take": "648e874d61",
+    "recipe": "d83f49f44b46",
+    "auto": true
   },
   "pot-v-leda": {
     "take": "cca838070e",
@@ -110,9 +110,9 @@
     "approved": "2026-12-04T21:15:38.222Z"
   },
   "pot-v-slus": {
-    "take": "1980c4fb93",
-    "recipe": "e018d89d1d20",
-    "approved": "2026-12-04T21:13:45.069Z"
+    "take": "ce8cad736a",
+    "recipe": "47897474da9e",
+    "auto": true
   },
   "pot-v-trub": {
     "take": "cb73b8ffae",

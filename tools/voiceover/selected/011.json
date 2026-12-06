@@ -10,9 +10,9 @@
     "approved": "2026-12-04T21:13:24.674Z"
   },
   "deu-m-zvlastni": {
-    "take": "28ef74b86f",
-    "recipe": "05fc92b03139",
-    "approved": "2026-12-04T21:13:27.164Z"
+    "take": "6b33d59bb6",
+    "recipe": "af0d94b63cda",
+    "auto": true
   },
   "deu-v-losa": {
     "take": "977f40f2c9",
@@ -25,13 +25,13 @@
     "approved": "2026-12-04T21:13:25.540Z"
   },
   "deu-v-radsi": {
-    "take": "409f448a49",
-    "recipe": "e1b21ca2510e",
-    "approved": "2026-12-04T21:13:26.753Z"
+    "take": "6628c7611f",
+    "recipe": "1080e903416c",
+    "auto": true
   },
   "deu-v-slysel": {
-    "take": "28ef74b86f",
-    "recipe": "8854483dd284",
-    "approved": "2026-12-04T21:13:27.681Z"
+    "take": "6b33d59bb6",
+    "recipe": "967c541aaad5",
+    "auto": true
   }
 }

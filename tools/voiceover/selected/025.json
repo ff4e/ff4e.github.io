@@ -5,9 +5,9 @@
     "approved": "2026-12-05T00:13:06.200Z"
   },
   "pyr-m-dest": {
-    "take": "8f91df3b5f",
-    "recipe": "b7c9d165d6ea",
-    "approved": "2026-12-05T00:13:31.916Z"
+    "take": "5c748f6ce2",
+    "recipe": "98127b8eca4b",
+    "auto": true
   },
   "pyr-m-kam": {
     "take": "8ed5854023",
@@ -20,9 +20,9 @@
     "approved": "2026-12-05T00:13:12.728Z"
   },
   "pyr-m-plaz": {
-    "take": "5e37158ff0",
-    "recipe": "19f07571d326",
-    "approved": "2026-12-05T00:13:18.343Z"
+    "take": "13e82394c6",
+    "recipe": "e7c80d55e186",
+    "auto": true
   },
   "pyr-m-zkus": {
     "take": "b4262976b7",
@@ -30,9 +30,9 @@
     "approved": "2026-12-05T00:13:09.804Z"
   },
   "pyr-v-druha": {
-    "take": "fde1c9eaf2",
-    "recipe": "4049808a5f2f",
-    "approved": "2026-12-05T00:13:24.416Z"
+    "take": "13e82394c6",
+    "recipe": "1b6dc8e73448",
+    "auto": true
   },
   "pyr-v-sark": {
     "take": "b4262976b7",

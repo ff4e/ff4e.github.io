@@ -1,42 +1,42 @@
 {
   "let-m-divna": {
-    "take": "7e8c403ecd",
-    "recipe": "2a33c6fd6fa1",
-    "approved": "2026-12-04T21:15:52.101Z"
+    "take": "5d16374e3d",
+    "recipe": "a577cfb710e8",
+    "auto": true
   },
   "let-m-oko": {
-    "take": "26fb976183",
-    "recipe": "b31e651423eb",
-    "approved": "2026-12-04T21:20:00.812Z"
+    "take": "933f1bf845",
+    "recipe": "5d39ba30a2fc",
+    "auto": true
   },
   "let-m-sedadlo": {
-    "take": "b30573d990",
-    "recipe": "3dea05e2c2c3",
-    "approved": "2026-12-04T21:20:10.780Z"
+    "take": "4a6e5c58ec",
+    "recipe": "e3083c6f7aea",
+    "auto": true
   },
   "let-v-budrada": {
-    "take": "b30573d990",
-    "recipe": "d61192b00a74",
-    "approved": "2026-12-04T21:20:22.906Z"
+    "take": "4a6e5c58ec",
+    "recipe": "7dc7beba29f9",
+    "auto": true
   },
   "let-v-oko": {
-    "take": "26fb976183",
-    "recipe": "a48a9ce60be6",
-    "approved": "2026-12-04T21:16:48.486Z"
+    "take": "933f1bf845",
+    "recipe": "ee992397d9bf",
+    "auto": true
   },
   "let-v-vrak0": {
-    "take": "d8a855dbe5",
-    "recipe": "7b3dae0e5974",
-    "approved": "2026-12-04T21:16:06.631Z"
+    "take": "15ffd8fa6a",
+    "recipe": "5a57d141330f",
+    "auto": true
   },
   "let-v-vrak1": {
-    "take": "a044757aeb",
-    "recipe": "0cc3198af83b",
-    "approved": "2026-12-04T21:16:17.701Z"
+    "take": "bae29bdede",
+    "recipe": "31b10ca9a905",
+    "auto": true
   },
   "let-v-vrak2": {
-    "take": "7e8c403ecd",
-    "recipe": "865a0fe2576f",
-    "approved": "2026-12-04T21:16:23.221Z"
+    "take": "5d16374e3d",
+    "recipe": "f8a7fd8e3b50",
+    "auto": true
   }
 }

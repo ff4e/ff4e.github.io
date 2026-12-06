@@ -1,8 +1,8 @@
 {
   "zd2-m-dalsi": {
-    "take": "4b4c3f49cf",
-    "recipe": "12835bea73f0",
-    "approved": "2026-12-05T00:09:51.768Z"
+    "take": "1092e9cafd",
+    "recipe": "ca7927ccc242",
+    "auto": true
   },
   "zd2-m-douf": {
     "take": "944662954d",
@@ -10,9 +10,9 @@
     "approved": "2026-12-05T00:10:25.200Z"
   },
   "zd2-m-lebka": {
-    "take": "7041abadd7",
-    "recipe": "f11941ed9396",
-    "approved": "2026-12-05T00:10:30.734Z"
+    "take": "450ea69839",
+    "recipe": "81e2cfa2b4ca",
+    "auto": true
   },
   "zd2-m-nevid0": {
     "take": "fe1b6afd23",
@@ -20,14 +20,14 @@
     "approved": "2026-12-05T00:10:07.538Z"
   },
   "zd2-m-nevid1": {
-    "take": "a773f67682",
-    "recipe": "3823dbc78675",
-    "approved": "2026-12-05T00:10:14.384Z"
+    "take": "da9bafce28",
+    "recipe": "1f3d5983a182",
+    "auto": true
   },
   "zd2-v-haml": {
-    "take": "7041abadd7",
-    "recipe": "db9ae44be1e7",
-    "approved": "2026-12-05T00:10:33.501Z"
+    "take": "450ea69839",
+    "recipe": "f17c89187e01",
+    "auto": true
   },
   "zd2-v-odlis0": {
     "take": "33564de8dd",
@@ -35,34 +35,33 @@
     "approved": "2026-12-05T00:09:55.492Z"
   },
   "zd2-v-odlis1": {
-    "take": "4b4c3f49cf",
-    "recipe": "c0fe849f7d77",
-    "approved": "2026-12-05T00:09:59.100Z"
+    "take": "1092e9cafd",
+    "recipe": "8398421fe7ee",
+    "auto": true
   },
   "zd2-v-symbol": {
-    "take": "944662954d",
-    "recipe": "ddf304d928e3",
-    "approved": "2026-12-05T00:10:21.323Z"
+    "take": "02e5158070",
+    "recipe": "47d6df38e3a8",
+    "auto": true
   },
   "zd2-v-vlevo": {
-    "take": "a773f67682",
-    "recipe": "738fda2f75ad",
-    "approved": "2026-12-05T00:10:03.644Z"
+    "take": "da9bafce28",
+    "recipe": "f0d541e11440",
+    "auto": true
   },
   "zd2-x-fuj": {
-    "take": "ed1ec993dc",
-    "recipe": "e01c137a16fb",
-    "approved": "2026-12-05T00:12:19.501Z"
+    "take": "6a10a0b43b",
+    "recipe": "0339821a375d",
+    "auto": true
   },
   "zd2-x-hus0": {
-    "take": "04c019d273",
-    "recipe": "a42db035d022",
-    "approved": "2026-12-05T00:10:49.080Z"
+    "take": "2293078840",
+    "recipe": "6ce929afe23b"
   },
   "zd2-x-hus1": {
-    "take": "04c019d273",
-    "recipe": "49b09b28fe06",
-    "approved": "2026-12-05T00:10:56.145Z"
+    "take": "2293078840",
+    "recipe": "8bb619a05b17",
+    "auto": true
   },
   "zd2-x-kricet": {
     "take": "04c019d273",
@@ -90,14 +89,14 @@
     "approved": "2026-12-05T00:11:57.474Z"
   },
   "zd2-x-necurat": {
-    "take": "0bee6b2bb9",
-    "recipe": "56c1508bc048",
-    "approved": "2026-12-05T00:12:33.953Z"
+    "take": "cc5704cc53",
+    "recipe": "3172c8390f5b",
+    "auto": true
   },
   "zd2-x-neklast": {
-    "take": "0bee6b2bb9",
-    "recipe": "8e75fb0439ad",
-    "approved": "2026-12-05T00:12:29.423Z"
+    "take": "cc5704cc53",
+    "recipe": "a6da396e0d0c",
+    "auto": true
   },
   "zd2-x-pokoj": {
     "take": "ed1ec993dc",
@@ -105,8 +104,8 @@
     "approved": "2026-12-05T00:12:11.536Z"
   },
   "zd2-x-ritual": {
-    "take": "6d97a25b3f",
-    "recipe": "08a5665683ca",
-    "approved": "2026-12-05T00:11:51.536Z"
+    "take": "d13394d1ef",
+    "recipe": "cb7ae2b0115c",
+    "auto": true
   }
 }

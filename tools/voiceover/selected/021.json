@@ -1,18 +1,18 @@
 {
   "vit-hs-demoni0": {
-    "take": "554a80e67b",
-    "recipe": "c8413c0541ae",
-    "approved": "2026-12-04T23:56:19.065Z"
+    "take": "823ca1c269",
+    "recipe": "3abe5a141a30",
+    "auto": true
   },
   "vit-hs-dite0": {
-    "take": "48f7998275",
-    "recipe": "27757d2be409",
-    "approved": "2026-12-04T23:56:11.606Z"
+    "take": "0bc5afe842",
+    "recipe": "33b7a5eafdb9",
+    "auto": true
   },
   "vit-hs-jidelna1": {
-    "take": "168e86af12",
-    "recipe": "1f2385011fca",
-    "approved": "2026-12-04T23:55:31.553Z"
+    "take": "87e75150d9",
+    "recipe": "79cbe50a6160",
+    "auto": true
   },
   "vit-hs-jidelna2": {
     "take": "168e86af12",
@@ -20,9 +20,9 @@
     "approved": "2026-12-04T23:55:36.061Z"
   },
   "vit-hs-kacir": {
-    "take": "0e1820958a",
-    "recipe": "6d8cc4ddfcb2",
-    "approved": "2026-12-04T23:56:24.108Z"
+    "take": "0a082ce1cd",
+    "recipe": "7d2d736ccec5",
+    "auto": true
   },
   "vit-hs-klid1": {
     "take": "b41dbda299",
@@ -45,14 +45,14 @@
     "approved": "2026-12-04T23:54:03.969Z"
   },
   "vit-hs-lod0": {
-    "take": "d8faca2664",
-    "recipe": "8ef2f02758ed",
-    "approved": "2026-12-04T23:55:43.958Z"
+    "take": "f9dce71295",
+    "recipe": "8cf1e7102eeb",
+    "auto": true
   },
   "vit-hs-pojis0": {
-    "take": "f0f5ff37aa",
-    "recipe": "3c89ffd0f55d",
-    "approved": "2026-12-04T23:55:51.813Z"
+    "take": "75b8cfbc3c",
+    "recipe": "b45522f93387",
+    "auto": true
   },
   "vit-hs-reklama1": {
     "take": "72bb87c0ad",
@@ -105,9 +105,9 @@
     "approved": "2026-12-04T23:53:29.962Z"
   },
   "vit-hs-vodovod0": {
-    "take": "ff3de7d2f3",
-    "recipe": "448503100bbb",
-    "approved": "2026-12-04T23:55:59.183Z"
+    "take": "06759fbe4d",
+    "recipe": "d7086c0cd824",
+    "auto": true
   },
   "vit-m-hlava": {
     "take": "1ad72b6f66",
@@ -115,9 +115,9 @@
     "approved": "2026-12-04T23:51:49.244Z"
   },
   "vit-m-jak": {
-    "take": "41cd243858",
-    "recipe": "a22ea150d1fd",
-    "approved": "2026-12-04T23:52:39.361Z"
+    "take": "d82d8b992a",
+    "recipe": "a620b312f310",
+    "auto": true
   },
   "vit-m-jakze": {
     "take": "e76ab0286c",
@@ -145,9 +145,9 @@
     "approved": "2026-12-04T23:52:12.792Z"
   },
   "vit-m-vecnost": {
-    "take": "41cd243858",
-    "recipe": "8216a2ec461e",
-    "approved": "2026-12-04T23:52:27.622Z"
+    "take": "d82d8b992a",
+    "recipe": "19b37a655923",
+    "auto": true
   },
   "vit-v-automat": {
     "take": "144b1a6ca4",

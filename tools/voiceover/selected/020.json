@@ -1,7 +1,7 @@
 {
   "zd1-m-cesta": {
-    "take": "a41ae3a1f7",
-    "recipe": "ef22453bd513",
+    "take": "01d817e612",
+    "recipe": "61efdc4c84ca",
     "auto": true
   },
   "zd1-m-dolu": {
@@ -30,13 +30,13 @@
     "auto": true
   },
   "zd1-m-tlac": {
-    "take": "ca330c987a",
-    "recipe": "e1a5a38a1218",
+    "take": "e1cfe17ba0",
+    "recipe": "78085aee8882",
     "auto": true
   },
   "zd1-v-civil": {
-    "take": "5d72721158",
-    "recipe": "5e190e9dd293",
+    "take": "e1cfe17ba0",
+    "recipe": "44e47eca68f8",
     "auto": true
   },
   "zd1-v-krecek": {
@@ -50,13 +50,13 @@
     "auto": true
   },
   "zd1-v-styd": {
-    "take": "bccbbe658a",
-    "recipe": "f193cb843024",
+    "take": "6b14016f5a",
+    "recipe": "f497ed048afa",
     "auto": true
   },
   "zd1-v-talis": {
-    "take": "6cc6f38c84",
-    "recipe": "08b25b5fa4f0",
+    "take": "b0fbe9096c",
+    "recipe": "90b81a26bce9",
     "auto": true
   },
   "zd1-x-huhu1": {

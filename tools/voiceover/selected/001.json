@@ -25,9 +25,9 @@
     "approved": "2026-11-21T23:50:22.985Z"
   },
   "1st-m-navod2": {
-    "take": "5205bda085",
-    "recipe": "aea905da59aa",
-    "approved": "2026-11-21T23:48:40.351Z"
+    "take": "c60667c495",
+    "recipe": "fc259b11f257",
+    "auto": true
   },
   "1st-m-navod4": {
     "take": "5205bda085",
@@ -65,9 +65,9 @@
     "approved": "2026-11-21T23:47:55.516Z"
   },
   "1st-m-pokud": {
-    "take": "e3adf86be5",
-    "recipe": "b6cd26a176f3",
-    "approved": "2026-11-21T23:50:44.899Z"
+    "take": "91a1b276a1",
+    "recipe": "f401ecb1e44c",
+    "auto": true
   },
   "1st-m-proc": {
     "take": "d4a6f2c42f",
@@ -75,9 +75,9 @@
     "approved": "2026-11-21T23:47:49.075Z"
   },
   "1st-v-chyba": {
-    "take": "82f1113724",
-    "recipe": "d8cfc43a878e",
-    "approved": "2026-11-21T23:51:18.043Z"
+    "take": "ecccfae6fb",
+    "recipe": "14839c1164ec",
+    "auto": true
   },
   "1st-v-davej": {
     "take": "5205bda085",
@@ -90,9 +90,9 @@
     "approved": "2026-11-21T23:51:03.619Z"
   },
   "1st-v-najit": {
-    "take": "e3adf86be5",
-    "recipe": "8b6a110a2879",
-    "approved": "2026-11-21T23:51:09.215Z"
+    "take": "91a1b276a1",
+    "recipe": "9b07d5a106b9",
+    "auto": true
   },
   "1st-v-navod1": {
     "take": "5205bda085",
@@ -100,9 +100,9 @@
     "approved": "2026-11-21T23:48:29.642Z"
   },
   "1st-v-navod3": {
-    "take": "5205bda085",
-    "recipe": "5c8e981c9041",
-    "approved": "2026-11-21T23:48:47.221Z"
+    "take": "c60667c495",
+    "recipe": "206f46e42f9d",
+    "auto": true
   },
   "1st-v-navod5": {
     "take": "5205bda085",
@@ -165,8 +165,8 @@
     "approved": "2026-11-21T23:50:51.096Z"
   },
   "1st-x-ocel": {
-    "take": "cb96c86118",
-    "recipe": "5601afae2358",
-    "approved": "2026-11-21T23:51:34.397Z"
+    "take": "ec73a271dd",
+    "recipe": "bbdbae5b3a99",
+    "auto": true
   }
 }

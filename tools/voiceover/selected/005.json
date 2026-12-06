@@ -10,14 +10,14 @@
     "approved": "2026-11-22T16:23:35.050Z"
   },
   "sch-m-moc2": {
-    "take": "60a56f65c3",
-    "recipe": "bb21345b7bb9",
-    "approved": "2026-11-22T16:23:40.278Z"
+    "take": "a8a4071fa7",
+    "recipe": "51ef18e101e6",
+    "auto": true
   },
   "sch-m-spadlo": {
-    "take": "f4e8092673",
-    "recipe": "a5efc87198fc",
-    "approved": "2026-11-22T16:23:00.266Z"
+    "take": "a864d0a1eb",
+    "recipe": "cc449046f137",
+    "auto": true
   },
   "sch-v-lastura": {
     "take": "f4e8092673",
@@ -25,8 +25,8 @@
     "approved": "2026-11-22T16:23:05.979Z"
   },
   "sch-v-setkani": {
-    "take": "7abe92d5c6",
-    "recipe": "ed5946bed6ab",
-    "approved": "2026-11-22T16:23:19.976Z"
+    "take": "788fe42434",
+    "recipe": "10b0467e39a0",
+    "auto": true
   }
 }

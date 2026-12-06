@@ -5,23 +5,23 @@
     "auto": true
   },
   "ufo-m-ne": {
-    "take": "760654389c",
-    "recipe": "d8d18431a873",
+    "take": "5d8d89a6c2",
+    "recipe": "527faa64aa38",
     "auto": true
   },
   "ufo-m-nevim": {
-    "take": "42edebba6a",
-    "recipe": "04cc2e319def",
+    "take": "ef0a47195d",
+    "recipe": "bf1ccc91f52c",
     "auto": true
   },
   "ufo-m-osmy": {
-    "take": "aa7a8ee47e",
-    "recipe": "e930cbb5a8bf",
+    "take": "1e65624f9a",
+    "recipe": "e8cb4e56313c",
     "auto": true
   },
   "ufo-m-tady": {
-    "take": "371092ebba",
-    "recipe": "1fdf1c6c8eef",
+    "take": "7648c34bb2",
+    "recipe": "160b3b907842",
     "auto": true
   },
   "ufo-m-tajemstvi": {
@@ -35,43 +35,43 @@
     "auto": true
   },
   "ufo-m-vidim": {
-    "take": "1cdcba4841",
-    "recipe": "5f3a391a973d",
+    "take": "ba9f009965",
+    "recipe": "c9fc4b054134",
     "auto": true
   },
   "ufo-m-zvlastni": {
-    "take": "1cdcba4841",
-    "recipe": "c10c1c64f4fd",
+    "take": "ba9f009965",
+    "recipe": "69a4d49a7be7",
     "auto": true
   },
   "ufo-v-dovnitr": {
-    "take": "371092ebba",
-    "recipe": "04508170e44b",
+    "take": "7648c34bb2",
+    "recipe": "1c3ce61ca18e",
     "auto": true
   },
   "ufo-v-hur": {
-    "take": "a95a6adde8",
-    "recipe": "de4a5bed6ea9",
+    "take": "5d8d89a6c2",
+    "recipe": "01f534cfdb3c",
     "auto": true
   },
   "ufo-v-rikam": {
-    "take": "1cdcba4841",
-    "recipe": "87c354fb9c0a",
+    "take": "ba9f009965",
+    "recipe": "0284175b6dff",
     "auto": true
   },
   "ufo-v-vpredu": {
-    "take": "760654389c",
-    "recipe": "03565868ac44",
+    "take": "5d8d89a6c2",
+    "recipe": "f917cb3cc36b",
     "auto": true
   },
   "ufo-v-zjistit0": {
-    "take": "371092ebba",
-    "recipe": "9646aa52995b",
+    "take": "7648c34bb2",
+    "recipe": "2aa03b75ea76",
     "auto": true
   },
   "ufo-v-zjistit1": {
-    "take": "42edebba6a",
-    "recipe": "689b7422c7e5",
+    "take": "ef0a47195d",
+    "recipe": "06aed3bb6a7b",
     "auto": true
   },
   "ufo-v-znicilo": {

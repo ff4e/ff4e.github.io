@@ -20,29 +20,29 @@
     "approved": "2026-12-04T21:50:34.549Z"
   },
   "pt2-m-piknik2": {
-    "take": "a34c66484c",
-    "recipe": "01758086f6f2",
-    "approved": "2026-12-04T21:50:47.802Z"
+    "take": "bd53a423c2",
+    "recipe": "f60884f45542",
+    "auto": true
   },
   "pt2-m-piknik3": {
-    "take": "a34c66484c",
-    "recipe": "5762eef310ef",
-    "approved": "2026-12-04T21:50:51.140Z"
+    "take": "bd53a423c2",
+    "recipe": "0d9ed6d5fe93",
+    "auto": true
   },
   "pt2-v-minule0": {
-    "take": "f6cf32e862",
-    "recipe": "fac867830971",
-    "approved": "2026-12-04T21:50:54.314Z"
+    "take": "4d4bbd5059",
+    "recipe": "6ec27577c300",
+    "auto": true
   },
   "pt2-v-minule1": {
-    "take": "f6cf32e862",
-    "recipe": "e2593d06f44c",
-    "approved": "2026-12-04T21:50:57.492Z"
+    "take": "4d4bbd5059",
+    "recipe": "736fa559aa80",
+    "auto": true
   },
   "pt2-v-nemohou0": {
-    "take": "ecaceede39",
-    "recipe": "85aa9d4a20de",
-    "approved": "2026-12-04T21:50:28.941Z"
+    "take": "3bc21ea9a6",
+    "recipe": "58ce4e9f790e",
+    "auto": true
   },
   "pt2-v-nemohou1": {
     "take": "6bca8e8c6d",
@@ -50,9 +50,9 @@
     "approved": "2026-12-04T21:50:44.549Z"
   },
   "pt2-v-unaveni0": {
-    "take": "ecaceede39",
-    "recipe": "317f93885ffd",
-    "approved": "2026-12-04T21:50:20.210Z"
+    "take": "3bc21ea9a6",
+    "recipe": "58fc2a1eea52",
+    "auto": true
   },
   "pt2-v-unaveni1": {
     "take": "6bca8e8c6d",
@@ -60,8 +60,8 @@
     "approved": "2026-12-04T21:50:40.752Z"
   },
   "pt2-v-zmena": {
-    "take": "5f6e8d98dc",
-    "recipe": "3dbe382d118b",
-    "approved": "2026-12-04T21:47:54.247Z"
+    "take": "6ace70eae9",
+    "recipe": "3f0cb97be176",
+    "auto": true
   }
 }

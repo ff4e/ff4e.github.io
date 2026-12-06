@@ -30,9 +30,9 @@
     "approved": "2026-11-22T16:24:53.945Z"
   },
   "kos-m-zamet3": {
-    "take": "e0ae43fb34",
-    "recipe": "0472a99029e9",
-    "approved": "2026-11-22T16:24:58.280Z"
+    "take": "bdc66c64d7",
+    "recipe": "193918b9efb8",
+    "auto": true
   },
   "kos-v-koste0": {
     "take": "43b53b4d5f",
@@ -55,9 +55,9 @@
     "approved": "2026-11-22T16:24:05.701Z"
   },
   "kos-v-poradek1": {
-    "take": "cc101c4eb3",
-    "recipe": "113b82c67eef",
-    "approved": "2026-11-22T16:24:15.835Z"
+    "take": "f6f3f7b06a",
+    "recipe": "863c2f8658cc",
+    "auto": true
   },
   "kos-v-poradek2": {
     "take": "6304cb2a94",
