@@ -1,0 +1,282 @@
+{
+  "room": 31,
+  "name": "BLUDISTE",
+  "lines": {
+    "bl-m-zvlastni0": {
+      "speaker": "small",
+      "cz": "Tohle je zvláštní místnost.",
+      "text": "Now this is a strange room.",
+      "tagged": "[intrigued] Now this is a strange room.",
+      "czSec": 2.52,
+      "note": "Czech: low for her (z -1.1), slow: intrigued"
+    },
+    "bl-v-zvlastni1": {
+      "speaker": "big",
+      "cz": "Toto je velmi neobvyklá místnost.",
+      "text": "This is a very unusual room.",
+      "tagged": "[thoughtfully] This is a very unusual room.",
+      "czSec": 2.35,
+      "note": "Czech: neutral: thoughtful"
+    },
+    "bl-m-funkce": {
+      "speaker": "small",
+      "cz": "Kvůli této místnosti byla zřízena funkce asistenta zástupce vedoucího designu, aby se její autor také dostal do titulků.",
+      "text": "They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
+      "tagged": "[confidingly] They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
+      "czSec": 8.45,
+      "note": "Czech: quick (z +2.1), one breath: confiding a bit of studio gossip"
+    },
+    "bl-v-pozadi": {
+      "speaker": "big",
+      "cz": "Dosti již o pozadí hry a vzhůru do řešení.",
+      "text": "Enough about how the game was made. Let's get to work.",
+      "tagged": "[emphatically] Enough about how the game was made. Let's get to work.",
+      "czSec": 3.55,
+      "note": "Czech: a very wide range (z +2.7): emphatic"
+    },
+    "bl-m-koral0": {
+      "speaker": "small",
+      "cz": "To je velmi divný korál.",
+      "text": "This is a very strange coral.",
+      "tagged": "[puzzled] This is a very strange coral.",
+      "czSec": 2.17,
+      "note": "Czech: low (z -1.3), wide: puzzled"
+    },
+    "bl-v-koral1": {
+      "speaker": "big",
+      "cz": "To je velmi členitý korál.",
+      "text": "This is a very jagged coral.",
+      "tagged": "[impressed] This is a very jagged coral.",
+      "czSec": 2.33,
+      "note": "Czech: high for him (z +2.4), quiet: impressed"
+    },
+    "bl-m-visi": {
+      "speaker": "small",
+      "cz": "A na čem to visí?",
+      "text": "And what's it hanging from?",
+      "tagged": "[curiously] And what's it hanging from?",
+      "czSec": 2.08,
+      "note": "Czech: high (z +2), quiet, slow: curious"
+    },
+    "bl-v-nevim0": {
+      "speaker": "big",
+      "cz": "To nevím. Ale stejně to musíme sundat.",
+      "text": "I don't know. But we have to get it down anyway.",
+      "tagged": "[dryly] I don't know. But we have to get it down anyway.",
+      "czSec": 2.97,
+      "note": "Czech: quick (z +1.4): dry"
+    },
+    "bl-v-nevim1": {
+      "speaker": "big",
+      "cz": "To nevím. A musíme to určitě sundávat?",
+      "text": "I don't know. Do we really have to take it down?",
+      "tagged": "[hesitantly] I don't know. Do we really have to take it down?",
+      "czSec": 3.72,
+      "note": "Czech: low (z -0.9), a pause: hesitant"
+    },
+    "bl-m-tvar": {
+      "speaker": "small",
+      "cz": "Jak mohl ten korál narůst do tak bizarního tvaru?",
+      "text": "How could that coral acquire such a bizarre shape?",
+      "tagged": "[astonished] How could that coral acquire such a bizarre shape?",
+      "czSec": 4.41,
+      "note": "Czech: loud (z +2.1), wide: astonished"
+    },
+    "bl-v-pestovany": {
+      "speaker": "big",
+      "cz": "Je uměle pěstovaný pro hráče logických her.",
+      "text": "It is artificially grown for puzzle game players.",
+      "tagged": "[deadpan] It is artificially grown for puzzle game players.",
+      "czSec": 3.39,
+      "note": "Czech: narrow (z -1.1), quick: deadpan"
+    },
+    "bl-v-proc": {
+      "speaker": "big",
+      "cz": "Proč chceš vlastně ten korál sundávat?",
+      "text": "Why do you want to take that coral down, anyway?",
+      "tagged": "[puzzled] Why do you want to take that coral down, anyway?",
+      "czSec": 3.04,
+      "note": "Czech: low (z -1.1), loud (z +1.9), slow (z -1.7): puzzled"
+    },
+    "bl-m-zeptej": {
+      "speaker": "small",
+      "cz": "To já nevím. Zeptej se hráče.",
+      "text": "I have no idea. Ask the player.",
+      "tagged": "[casually] I have no idea. Ask the player.",
+      "czSec": 3.46,
+      "note": "Czech: slow, a pause: an offhand shrug"
+    },
+    "bl-m-snecku0": {
+      "speaker": "small",
+      "cz": "Šnečku, šnečku, vystrč růžky, dám ti...",
+      "text": "Shalimuddy, shalimuddy, put your horns out...",
+      "tagged": "[sing-song] Shalimuddy, shalimuddy, put your horns out...",
+      "czSec": 3.15,
+      "note": "Czech: slow (z -1.2), narrow: a children's chant to the snail"
+    },
+    "bl-v-dost0": {
+      "speaker": "big",
+      "cz": "Nech toho! Dobře víš, že tady se žádný předmět nepohne, když do něho nestrčíme.",
+      "text": "Stop it! You know perfectly well nothing here moves unless we push it!",
+      "tagged": "[irritated] Stop it! You know perfectly well nothing here moves unless we push it!",
+      "czSec": 6.29,
+      "note": "Czech: a pause after Stop it: irritated"
+    },
+    "bl-m-snecku1": {
+      "speaker": "small",
+      "cz": "Ale zkusit to snad můžu! Šnečku, šnečku...",
+      "text": "But I can try, can't I? Shalimuddy, shalimuddy...",
+      "tagged": "[defiantly] But I can try, can't I? Shalimuddy, shalimuddy...",
+      "czSec": 3.58,
+      "note": "Czech: quiet (z -1.4), a pause before the chant: defiant"
+    },
+    "bl-v-dost1": {
+      "speaker": "big",
+      "cz": "Nech toho!! Když to slyším, vypadávají mi šupiny.",
+      "text": "Stop it! It makes my scales itch!",
+      "tagged": "[exasperated] Stop it! It makes my scales itch!",
+      "czSec": 4.41,
+      "note": "Czech: low (z -1.2), a long pause: exasperated"
+    },
+    "bl-m-snecku2": {
+      "speaker": "small",
+      "cz": "Tak neposlouchej. Šnečku, šnečku, vystrč...",
+      "text": "Don't listen then. Shalimuddy, shalimuddy, put your...",
+      "tagged": "[teasing] Don't listen then. Shalimuddy, shalimuddy, put your...",
+      "czSec": 3.32,
+      "note": "Czech: high (z +1.2), a huge range (z +2.1): teasing"
+    },
+    "bl-v-dost2": {
+      "speaker": "big",
+      "cz": "Nech toho!!! Nebo na tebe ten korál hodím!",
+      "text": "Stop it! Or I'll drop that coral on your head!",
+      "tagged": "[angrily] Stop it! Or I'll drop that coral on your head!",
+      "czSec": 4.16,
+      "note": "Czech: loud (z +1.6), slow, a pause: angry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "bl-m-zvlastni0",
+        "bl-m-funkce",
+        "bl-v-pozadi"
+      ],
+      "delays": [
+        1,
+        10,
+        3
+      ],
+      "source": "src/rooms/bludiste.ts — uvod: addm(0, zvlastni0) or addv(0, zvlastni1); on one of the first two attempts: addm(10, funkce), addv(3, pozadi)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "bl-v-zvlastni1"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/bludiste.ts — uvod: the big fish's opener instead"
+    },
+    {
+      "id": "coral-a",
+      "lines": [
+        "bl-m-koral0",
+        "bl-m-visi",
+        "bl-v-nevim0"
+      ],
+      "delays": [
+        1,
+        8,
+        8
+      ],
+      "source": "src/rooms/bludiste.ts — the coral: addm(0, koral0) or addv(0, koral1); then addm(random(10)+3, visi); addv(random(10)+3, nevim + random(2))"
+    },
+    {
+      "id": "coral-b",
+      "lines": [
+        "bl-v-koral1",
+        "bl-m-visi",
+        "bl-v-nevim1"
+      ],
+      "delays": [
+        1,
+        8,
+        8
+      ],
+      "source": "src/rooms/bludiste.ts — the coral: the other opener and answer (visi repeated for context)"
+    },
+    {
+      "id": "why",
+      "lines": [
+        "bl-v-proc",
+        "bl-m-zeptej"
+      ],
+      "delays": [
+        30,
+        7
+      ],
+      "source": "src/rooms/bludiste.ts — taking the coral down: addv(30, proc), addm(7, zeptej)"
+    },
+    {
+      "id": "shape",
+      "lines": [
+        "bl-m-tvar",
+        "bl-v-pestovany"
+      ],
+      "delays": [
+        50,
+        5
+      ],
+      "source": "src/rooms/bludiste.ts — addm(random(100), tvar), addv(5, pestovany)"
+    },
+    {
+      "id": "rhyme-a",
+      "lines": [
+        "bl-m-snecku0",
+        "bl-v-dost0"
+      ],
+      "delays": [
+        1,
+        1
+      ],
+      "source": "src/rooms/bludiste.ts — rikanka: the little fish looks at the snail and chants (addm 0/0/10), the big fish snaps back at once (addv 0); three escalating rounds. Round one."
+    },
+    {
+      "id": "rhyme-b",
+      "lines": [
+        "bl-v-dost0",
+        "bl-m-snecku1"
+      ],
+      "delays": [
+        1,
+        20
+      ],
+      "source": "src/rooms/bludiste.ts — rikanka: the little fish looks at the snail and chants (addm 0/0/10), the big fish snaps back at once (addv 0); three escalating rounds. Round two: the chant ends the scene, because the big fish cuts in on the trailing chant with no pause to cut at (the cut fell after his \"Stop it!\"); his previous reply is context"
+    },
+    {
+      "id": "rhyme-c",
+      "lines": [
+        "bl-v-dost1",
+        "bl-m-snecku2"
+      ],
+      "delays": [
+        1,
+        20
+      ],
+      "source": "src/rooms/bludiste.ts — rikanka: the little fish looks at the snail and chants (addm 0/0/10), the big fish snaps back at once (addv 0); three escalating rounds. His second reply, and her third chant answering it (same reason)"
+    },
+    {
+      "id": "rhyme-d",
+      "lines": [
+        "bl-v-dost2"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/bludiste.ts — rikanka: the little fish looks at the snail and chants (addm 0/0/10), the big fish snaps back at once (addv 0); three escalating rounds. His last reply, alone (same reason)"
+    }
+  ]
+}

@@ -1239,6 +1239,20 @@
       "usedBefore": 57745,
       "usedAfter": 58026,
       "charsSent": 637
+    },
+    {
+      "at": "2026-12-06T21:30:56.580Z",
+      "command": "generate 31 --max-credits 1500 --attempts 1",
+      "usedBefore": 58026,
+      "usedAfter": 58536,
+      "charsSent": 1159
+    },
+    {
+      "at": "2026-12-06T21:32:03.734Z",
+      "command": "generate 31 --max-credits 600 --attempts 2",
+      "usedBefore": 58536,
+      "usedAfter": 58673,
+      "charsSent": 310
     }
   ]
 }
