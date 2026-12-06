@@ -1,0 +1,232 @@
+{
+  "room": 33,
+  "name": "MIKRO",
+  "lines": {
+    "mik-v-sakra": {
+      "speaker": "big",
+      "cz": "Sakryš, ten šnek tam hrozně zavazí.",
+      "text": "Dang, that snail is blocking the way.",
+      "tagged": "[annoyed] Dang, that snail is blocking the way.",
+      "czSec": 3.76,
+      "note": "Czech: low (z -0.8), slow: annoyed"
+    },
+    "mik-v-projet": {
+      "speaker": "big",
+      "cz": "Teď neprojedu.",
+      "text": "I can't swim through.",
+      "tagged": "[frustrated] I can't swim through.",
+      "czSec": 1.54,
+      "note": "Czech: low, quick: frustrated"
+    },
+    "mik-m-krab": {
+      "speaker": "small",
+      "cz": "Ti krabi jsou nějak ukecaní.",
+      "text": "Those crabs are too talkative.",
+      "tagged": "[wryly] Those crabs are too talkative.",
+      "czSec": 2.24,
+      "note": "Czech: high (z +1.4), narrow: wry"
+    },
+    "mik-m-poust": {
+      "speaker": "small",
+      "cz": "Vůbec nevypadají na poustevníčky.",
+      "text": "They don't look like hermits.",
+      "tagged": "[amused] They don't look like hermits.",
+      "czSec": 2.43,
+      "note": "Czech: a wide range (z +1.4), quick: amused"
+    },
+    "mik-m-tusit": {
+      "speaker": "small",
+      "cz": "Netušila jsem, že krabi poustevníčci mohou být takhle ukecaní.",
+      "text": "I had no idea that hermit crabs could be so talkative.",
+      "tagged": "[thoughtfully] I had no idea that hermit crabs could be so talkative.",
+      "czSec": 4.74,
+      "note": "Czech: low (z -1.3), quiet: thoughtful"
+    },
+    "mik-v-ticho0": {
+      "speaker": "big",
+      "cz": "Ticho tady!",
+      "text": "Shut up!",
+      "tagged": "[shouting] Shut up!",
+      "czSec": 1.9,
+      "note": "Czech: very high for him (z +1.7), loud: a shout"
+    },
+    "mik-v-ticho1": {
+      "speaker": "big",
+      "cz": "Ticho!",
+      "text": "Silence!",
+      "tagged": "[sternly] Silence!",
+      "czSec": 1.55,
+      "note": "Czech: high, loud, slow (z -1.1): stern"
+    },
+    "mik-v-ticho2": {
+      "speaker": "big",
+      "cz": "Tak co je to zase?!",
+      "text": "What is it now?!",
+      "tagged": "[exasperated] What is it now?!",
+      "czSec": 1.88,
+      "note": "Czech: high, loud, quick: exasperated"
+    },
+    "mik-v-proto": {
+      "speaker": "big",
+      "cz": "No proto.",
+      "text": "That's better.",
+      "tagged": "[satisfied] That's better.",
+      "czSec": 1.31,
+      "note": "Czech: low, very narrow (z -1.8), quiet (z -1.5): satisfied"
+    },
+    "mik-v-tak": {
+      "speaker": "big",
+      "cz": "Tak.",
+      "text": "Good.",
+      "tagged": "[quietly] Good.",
+      "czSec": 0.92,
+      "note": "Czech: quiet (z -1.7), unvoiced: a satisfied mutter"
+    },
+    "mik-m-nezlob": {
+      "speaker": "small",
+      "cz": "Už se na ně nezlob.",
+      "text": "Don't be mad at them.",
+      "tagged": "[coaxingly] Don't be mad at them.",
+      "czSec": 1.85,
+      "note": "Czech: high (z +1.4), wide, loud: coaxing"
+    },
+    "mik-m-myslit": {
+      "speaker": "small",
+      "cz": "Teď se v klidu zamyslíme, jak ven.",
+      "text": "Now we can calmly ponder how to get out of here.",
+      "tagged": "[calmly] Now we can calmly ponder how to get out of here.",
+      "czSec": 3.16,
+      "note": "Czech: low (z -1.1), quiet (z -1.9), slow: calm"
+    },
+    "mik-m-proc": {
+      "speaker": "small",
+      "cz": "Bílá rybo, proč máš tak veliké oči?",
+      "text": "White fish, why do you have such big eyes?",
+      "tagged": "[playfully] White fish, why do you have such big eyes?",
+      "czSec": 3.85,
+      "note": "Czech: a pause after the address: playing Little Red Riding Hood"
+    },
+    "mik-v-videt": {
+      "speaker": "big",
+      "cz": "To aby tě lépe viděla.",
+      "text": "The better to see you with.",
+      "tagged": "[slyly] The better to see you with.",
+      "czSec": 2.26,
+      "note": "Czech: a wide range (z +1.4), quick: the wolf's sly answer"
+    },
+    "mik-m-konik": {
+      "speaker": "small",
+      "cz": "Tohohle koníka jsem už někde viděla.",
+      "text": "I've seen this seahorse somewhere before.",
+      "tagged": "[puzzled] I've seen this seahorse somewhere before.",
+      "czSec": 2.43,
+      "note": "Czech: quick (z +1.7), wide: puzzled"
+    }
+  },
+  "scenes": [
+    {
+      "id": "snail-a",
+      "lines": [
+        "mik-v-sakra"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/mikro.ts — the roller stuck behind the snail: addv(0, sakra) or addv(random(4), projet)"
+    },
+    {
+      "id": "snail-b",
+      "lines": [
+        "mik-v-projet"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/mikro.ts — the other line"
+    },
+    {
+      "id": "hush",
+      "lines": [
+        "mik-v-ticho0",
+        "mik-v-ticho1",
+        "mik-v-ticho2"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/mikro.ts — all the crabs chatter: addv(random(5), ticho + random(okriknuti)); each time a crab drowns him out again (okriknuti grows to 3)"
+    },
+    {
+      "id": "after-a",
+      "lines": [
+        "mik-v-proto",
+        "mik-m-nezlob",
+        "mik-m-myslit"
+      ],
+      "delays": [
+        17,
+        8,
+        12
+      ],
+      "source": "src/rooms/mikro.ts — the crabs quiet: addv(10+random(15), proto or tak); after three shouts: addm(random(5), nezlob), addm(5+random(15), myslit)"
+    },
+    {
+      "id": "after-b",
+      "lines": [
+        "mik-v-tak",
+        "mik-m-nezlob"
+      ],
+      "delays": [
+        17,
+        8
+      ],
+      "source": "src/rooms/mikro.ts — the other word (nezlob repeated for context)"
+    },
+    {
+      "id": "crabs-a",
+      "lines": [
+        "mik-m-krab",
+        "mik-m-poust"
+      ],
+      "delays": [
+        27,
+        3
+      ],
+      "source": "src/rooms/mikro.ts — the crabs quiet: addm(20+random(15), krab); 50%: addm(random(6), poust)"
+    },
+    {
+      "id": "crabs-b",
+      "lines": [
+        "mik-m-tusit"
+      ],
+      "delays": [
+        22
+      ],
+      "source": "src/rooms/mikro.ts — addm(10+random(25), tusit)"
+    },
+    {
+      "id": "eyes",
+      "lines": [
+        "mik-m-proc",
+        "mik-v-videt"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/mikro.ts — the little fish by the white fish (10%): addm(random(5), proc), addv(random(5), videt)"
+    },
+    {
+      "id": "seahorse",
+      "lines": [
+        "mik-m-konik"
+      ],
+      "delays": [
+        1
+      ],
+      "source": "src/rooms/mikro.ts — the little fish by the seahorse (rarely): addm(0, konik)"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "mik-m-konik": {
+    "take": "bdd6261a1f",
+    "recipe": "2fa74ba86379",
+    "auto": true
+  },
+  "mik-m-krab": {
+    "take": "116c337523",
+    "recipe": "533395a67b6e",
+    "auto": true
+  },
+  "mik-m-myslit": {
+    "take": "04a8f6d16c",
+    "recipe": "b60e56104edf",
+    "auto": true
+  },
+  "mik-m-nezlob": {
+    "take": "44e69bcabb",
+    "recipe": "45844ae17a79",
+    "auto": true
+  },
+  "mik-m-poust": {
+    "take": "116c337523",
+    "recipe": "97b794d3f22c",
+    "auto": true
+  },
+  "mik-m-proc": {
+    "take": "4d41917c75",
+    "recipe": "2b8042cc080a",
+    "auto": true
+  },
+  "mik-m-tusit": {
+    "take": "bd463641a5",
+    "recipe": "7cf0aaf8e5c2",
+    "auto": true
+  },
+  "mik-v-projet": {
+    "take": "4ee63de4ea",
+    "recipe": "84d25168b3fe",
+    "auto": true
+  },
+  "mik-v-proto": {
+    "take": "04a8f6d16c",
+    "recipe": "fcfe29fd74b8",
+    "auto": true
+  },
+  "mik-v-sakra": {
+    "take": "57877c4382",
+    "recipe": "c2b51b4fa097",
+    "auto": true
+  },
+  "mik-v-tak": {
+    "take": "44e69bcabb",
+    "recipe": "9d0554c986d2",
+    "auto": true
+  },
+  "mik-v-ticho0": {
+    "take": "dbaed69003",
+    "recipe": "66a206bf9dc0",
+    "auto": true
+  },
+  "mik-v-ticho1": {
+    "take": "dbaed69003",
+    "recipe": "74324d338b57",
+    "auto": true
+  },
+  "mik-v-ticho2": {
+    "take": "dbaed69003",
+    "recipe": "b8d384dca758",
+    "auto": true
+  },
+  "mik-v-videt": {
+    "take": "4d41917c75",
+    "recipe": "40987d2b355e",
+    "auto": true
+  }
+}
