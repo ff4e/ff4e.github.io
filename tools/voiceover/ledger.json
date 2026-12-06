@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.455,
+  "creditsPerChar": 0.457,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1386,6 +1386,20 @@
       "usedBefore": 63825,
       "usedAfter": 64659,
       "charsSent": 1891
+    },
+    {
+      "at": "2026-12-06T23:35:01.900Z",
+      "command": "generate 44 --max-credits 2000",
+      "usedBefore": 64685,
+      "usedAfter": 65940,
+      "charsSent": 2856
+    },
+    {
+      "at": "2026-12-06T23:35:44.588Z",
+      "command": "generate 44 --line bar-m-pobit --attempts 1 --max-credits 250",
+      "usedBefore": 65591,
+      "usedAfter": 66082,
+      "charsSent": 323
     }
   ]
 }
