@@ -12,7 +12,7 @@
   "deu-m-zvlastni": {
     "take": "6b33d59bb6",
     "recipe": "af0d94b63cda",
-    "auto": true
+    "approved": "2026-12-06T20:40:26.603Z"
   },
   "deu-v-losa": {
     "take": "977f40f2c9",
@@ -27,11 +27,11 @@
   "deu-v-radsi": {
     "take": "6628c7611f",
     "recipe": "1080e903416c",
-    "auto": true
+    "approved": "2026-12-06T20:40:19.669Z"
   },
   "deu-v-slysel": {
     "take": "6b33d59bb6",
     "recipe": "967c541aaad5",
-    "auto": true
+    "approved": "2026-12-06T20:40:33.141Z"
   }
 }

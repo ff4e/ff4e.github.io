@@ -32,7 +32,7 @@
   "kos-m-zamet3": {
     "take": "bdc66c64d7",
     "recipe": "193918b9efb8",
-    "auto": true
+    "approved": "2026-12-06T20:35:31.696Z"
   },
   "kos-v-koste0": {
     "take": "43b53b4d5f",
@@ -57,7 +57,7 @@
   "kos-v-poradek1": {
     "take": "f6f3f7b06a",
     "recipe": "863c2f8658cc",
-    "auto": true
+    "approved": "2026-12-06T20:35:25.684Z"
   },
   "kos-v-poradek2": {
     "take": "6304cb2a94",

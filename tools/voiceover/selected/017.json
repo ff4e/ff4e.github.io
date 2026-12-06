@@ -122,7 +122,7 @@
   "dr-4-erik": {
     "take": "f4f64d6c3e",
     "recipe": "fa205dbf8ee4",
-    "auto": true
+    "approved": "2026-12-06T20:48:19.166Z"
   },
   "dr-4-hmmm": {
     "take": "889635507e",
@@ -212,7 +212,7 @@
   "dr-m-nedycha": {
     "take": "565ea83d04",
     "recipe": "f1158f1e9fdb",
-    "auto": true
+    "approved": "2026-12-06T20:51:08.992Z"
   },
   "dr-m-podivej": {
     "take": "9eb9fae9bc",
@@ -227,12 +227,12 @@
   "dr-v-nato": {
     "take": "bf1378d410",
     "recipe": "4f60c8df73a7",
-    "auto": true
+    "approved": "2026-12-06T20:51:21.643Z"
   },
   "dr1-m-dlouho": {
     "take": "8947fdd39a",
     "recipe": "56b41dd3eaa6",
-    "auto": true
+    "approved": "2026-12-06T20:46:14.916Z"
   },
   "dr1-v-harold": {
     "take": "6daf688ce0",
@@ -262,11 +262,11 @@
   "dr1-v-urcite": {
     "take": "8947fdd39a",
     "recipe": "6ba6efa2a732",
-    "auto": true
+    "approved": "2026-12-06T20:46:29.438Z"
   },
   "dr1-x-erik": {
     "take": "d128ab22fb",
     "recipe": "0edf10acf3d8",
-    "auto": true
+    "approved": "2026-12-06T20:47:05.799Z"
   }
 }

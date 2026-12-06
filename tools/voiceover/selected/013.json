@@ -2,7 +2,7 @@
   "d1-1-hudba0": {
     "take": "8cf85e3a9b",
     "recipe": "666ab863cf43",
-    "auto": true
+    "approved": "2026-12-06T20:41:06.370Z"
   },
   "d1-1-hudba1": {
     "take": "490b3c85d0",
@@ -57,7 +57,7 @@
   "d1-4-brb2": {
     "take": "a834e2e68d",
     "recipe": "1facd168b8f5",
-    "auto": true
+    "approved": "2026-12-06T20:41:22.891Z"
   },
   "d1-5-nevadi0": {
     "take": "8380dbb113",
@@ -67,12 +67,12 @@
   "d1-5-nevadi1": {
     "take": "daae63baf7",
     "recipe": "c2b326c9c4d8",
-    "auto": true
+    "approved": "2026-12-06T20:41:13.357Z"
   },
   "d1-5-nevadi2": {
     "take": "a834e2e68d",
     "recipe": "44257f376a2d",
-    "auto": true
+    "approved": "2026-12-06T20:41:31.350Z"
   },
   "dr-m-hruza": {
     "take": "9579a6fcb2",

@@ -7,7 +7,7 @@
   "pyr-m-dest": {
     "take": "5c748f6ce2",
     "recipe": "98127b8eca4b",
-    "auto": true
+    "approved": "2026-12-06T21:08:03.578Z"
   },
   "pyr-m-kam": {
     "take": "8ed5854023",
@@ -22,7 +22,7 @@
   "pyr-m-plaz": {
     "take": "13e82394c6",
     "recipe": "e7c80d55e186",
-    "auto": true
+    "approved": "2026-12-06T21:07:56.519Z"
   },
   "pyr-m-zkus": {
     "take": "b4262976b7",
@@ -32,7 +32,7 @@
   "pyr-v-druha": {
     "take": "13e82394c6",
     "recipe": "1b6dc8e73448",
-    "auto": true
+    "approved": "2026-12-06T21:07:59.949Z"
   },
   "pyr-v-sark": {
     "take": "b4262976b7",

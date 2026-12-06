@@ -12,12 +12,12 @@
   "sch-m-moc2": {
     "take": "a8a4071fa7",
     "recipe": "51ef18e101e6",
-    "auto": true
+    "approved": "2026-12-06T20:35:15.080Z"
   },
   "sch-m-spadlo": {
     "take": "a864d0a1eb",
     "recipe": "cc449046f137",
-    "auto": true
+    "approved": "2026-12-06T20:34:47.625Z"
   },
   "sch-v-lastura": {
     "take": "f4e8092673",
@@ -27,6 +27,6 @@
   "sch-v-setkani": {
     "take": "788fe42434",
     "recipe": "10b0467e39a0",
-    "auto": true
+    "approved": "2026-12-06T20:35:09.398Z"
   }
 }

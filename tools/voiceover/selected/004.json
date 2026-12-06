@@ -7,12 +7,12 @@
   "vrak-m-cteni1": {
     "take": "03549523d3",
     "recipe": "c8bd7a8f87fb",
-    "auto": true
+    "approved": "2026-12-06T20:34:06.105Z"
   },
   "vrak-m-cteni2": {
     "take": "3160a377c4",
     "recipe": "639eb4c2c7f7",
-    "auto": true
+    "approved": "2026-12-06T20:34:12.379Z"
   },
   "vrak-m-knihy0": {
     "take": "adda920cc1",
@@ -47,7 +47,7 @@
   "vrak-m-knihy6": {
     "take": "87a543f85e",
     "recipe": "b760c2364666",
-    "auto": true
+    "approved": "2026-12-06T20:33:46.181Z"
   },
   "vrak-m-kupovat0": {
     "take": "adda920cc1",
@@ -57,17 +57,17 @@
   "vrak-m-kupovat1": {
     "take": "e72699689c",
     "recipe": "7837d1fee8af",
-    "auto": true
+    "approved": "2026-12-06T20:33:40.038Z"
   },
   "vrak-m-naco": {
     "take": "e72699689c",
     "recipe": "540ddf29263c",
-    "auto": true
+    "approved": "2026-12-06T20:33:25.822Z"
   },
   "vrak-m-ocel": {
     "take": "12a8c63c2f",
     "recipe": "df74a80404d4",
-    "auto": true
+    "approved": "2026-12-06T20:34:26.342Z"
   },
   "vrak-m-ostnatec": {
     "take": "01c90fbfa2",
@@ -77,17 +77,17 @@
   "vrak-m-pohadky": {
     "take": "87a543f85e",
     "recipe": "32f4a59a123a",
-    "auto": true
+    "approved": "2026-12-06T20:33:52.238Z"
   },
   "vrak-m-predmety": {
     "take": "96a5783be2",
     "recipe": "d65ef5f6ec4a",
-    "auto": true
+    "approved": "2026-12-06T20:33:59.141Z"
   },
   "vrak-m-restart": {
     "take": "12a8c63c2f",
     "recipe": "a2c675d2cb6b",
-    "auto": true
+    "approved": "2026-12-06T20:34:36.165Z"
   },
   "vrak-m-vrak0": {
     "take": "cc654ede09",
@@ -137,7 +137,7 @@
   "vrak-v-nevejdu0": {
     "take": "3fda5c14c7",
     "recipe": "b8c734438f0d",
-    "auto": true
+    "approved": "2026-12-06T20:33:20.296Z"
   },
   "vrak-v-nevejdu1": {
     "take": "a94a312466",
@@ -157,12 +157,12 @@
   "vrak-v-snek": {
     "take": "12a8c63c2f",
     "recipe": "d5ba3729c937",
-    "auto": true
+    "approved": "2026-12-06T20:34:18.677Z"
   },
   "vrak-v-vraky0": {
     "take": "de8076f38f",
     "recipe": "f54929301564",
-    "auto": true
+    "approved": "2026-12-06T20:33:04.837Z"
   },
   "vrak-v-vraky1": {
     "take": "7d83299357",
@@ -172,7 +172,7 @@
   "vrak-v-vraky2": {
     "take": "cb10307761",
     "recipe": "f8a0c773429e",
-    "auto": true
+    "approved": "2026-12-06T20:33:15.712Z"
   },
   "vrak-v-vyhodit": {
     "take": "c55032c08e",

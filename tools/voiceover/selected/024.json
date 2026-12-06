@@ -2,17 +2,17 @@
   "dir-hs-konec0": {
     "take": "5d071a1b21",
     "recipe": "f2b53005a866",
-    "auto": true
+    "approved": "2026-12-06T21:06:20.062Z"
   },
   "dir-hs-konec1": {
     "take": "5d071a1b21",
     "recipe": "b13548dcd772",
-    "auto": true
+    "approved": "2026-12-06T21:06:30.212Z"
   },
   "dir-hs-konec2": {
     "take": "cc5ff5d5f3",
     "recipe": "1dbe48b28196",
-    "auto": true
+    "approved": "2026-12-06T21:06:41.951Z"
   },
   "dir-hs-konec3": {
     "take": "f0c0dd297f",
@@ -37,7 +37,7 @@
   "dir-hs-konec7": {
     "take": "986690507f",
     "recipe": "e9d257915f44",
-    "auto": true
+    "approved": "2026-12-06T21:07:48.746Z"
   },
   "dir-hs-konec8": {
     "take": "b2f1a3c8ab",
@@ -47,17 +47,17 @@
   "dir-hs-uvod0": {
     "take": "5d071a1b21",
     "recipe": "885b5494edc8",
-    "auto": true
+    "approved": "2026-12-06T21:06:15.279Z"
   },
   "dir-hs-uvod1": {
     "take": "986690507f",
     "recipe": "e44485165ced",
-    "auto": true
+    "approved": "2026-12-06T21:06:23.562Z"
   },
   "dir-hs-uvod2": {
     "take": "986690507f",
     "recipe": "2fe0d1b815ab",
-    "auto": true
+    "approved": "2026-12-06T21:06:33.608Z"
   },
   "dir-hs-uvod3": {
     "take": "b2f1a3c8ab",
@@ -72,7 +72,7 @@
   "dir-m-rada0": {
     "take": "3f1bb7737a",
     "recipe": "4e238ef93dfe",
-    "auto": true
+    "approved": "2026-12-06T21:05:51.900Z"
   },
   "dir-m-rada1": {
     "take": "932491aa71",
@@ -107,16 +107,16 @@
   "dir-v-rada2": {
     "take": "1a1e405a9d",
     "recipe": "1eacb789e03c",
-    "auto": true
+    "approved": "2026-12-06T21:05:57.129Z"
   },
   "dir-v-rada3": {
     "take": "1a1e405a9d",
     "recipe": "c6df1be402a3",
-    "auto": true
+    "approved": "2026-12-06T21:06:03.245Z"
   },
   "dir-v-rada4": {
     "take": "1a1e405a9d",
     "recipe": "92e7b1af1d93",
-    "auto": true
+    "approved": "2026-12-06T21:06:08.979Z"
   }
 }

@@ -1,4 +1,29 @@
 {
+  "re-k-au": {
+    "take": "c7639913e3",
+    "recipe": "681b4b7ab3f1",
+    "auto": true
+  },
+  "re-k-budi": {
+    "take": "c7639913e3",
+    "recipe": "abc944988615",
+    "auto": true
+  },
+  "re-k-nesahej": {
+    "take": "c7639913e3",
+    "recipe": "97e8cbf8acc2",
+    "auto": true
+  },
+  "re-k-otravujete": {
+    "take": "c7639913e3",
+    "recipe": "52f3b574e379",
+    "auto": true
+  },
+  "re-k-spim": {
+    "take": "c7639913e3",
+    "recipe": "2d1d4269bc95",
+    "auto": true
+  },
   "re-m-ahoj": {
     "take": "e738f5a958",
     "recipe": "f453a827a888",

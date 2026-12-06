@@ -17,7 +17,7 @@
   "pot-m-klob": {
     "take": "ebe06eb8a4",
     "recipe": "e9e279d243cb",
-    "auto": true
+    "approved": "2026-12-06T20:40:45.612Z"
   },
   "pot-m-moc": {
     "take": "a627b1c61f",
@@ -52,7 +52,7 @@
   "pot-m-zatuch": {
     "take": "e2560a996b",
     "recipe": "64910627ef0c",
-    "auto": true
+    "approved": "2026-12-06T20:40:57.020Z"
   },
   "pot-m-zima": {
     "take": "34450a7c8b",
@@ -77,7 +77,7 @@
   "pot-v-kras": {
     "take": "648e874d61",
     "recipe": "d83f49f44b46",
-    "auto": true
+    "approved": "2026-12-06T20:40:51.395Z"
   },
   "pot-v-leda": {
     "take": "cca838070e",
@@ -112,7 +112,7 @@
   "pot-v-slus": {
     "take": "ce8cad736a",
     "recipe": "47897474da9e",
-    "auto": true
+    "approved": "2026-12-06T20:40:40.436Z"
   },
   "pot-v-trub": {
     "take": "cb73b8ffae",

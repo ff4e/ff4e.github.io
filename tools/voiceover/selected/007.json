@@ -2,7 +2,7 @@
   "uts-m-batyskaf": {
     "take": "ca16eda0e0",
     "recipe": "b0d194e586dd",
-    "auto": true
+    "approved": "2026-12-06T20:36:16.308Z"
   },
   "uts-m-chudak": {
     "take": "800bb67bfa",
@@ -12,12 +12,12 @@
   "uts-m-lastura": {
     "take": "3abb9e9a8c",
     "recipe": "5d2ef2b85dcd",
-    "auto": true
+    "approved": "2026-12-06T20:36:21.492Z"
   },
   "uts-m-matrace": {
     "take": "87bda83905",
     "recipe": "6021f059b88f",
-    "auto": true
+    "approved": "2026-12-06T20:36:27.100Z"
   },
   "uts-m-nezvedneme": {
     "take": "d668a736ae",
@@ -27,7 +27,7 @@
   "uts-m-otresy": {
     "take": "88d196ea2b",
     "recipe": "ec4a3c87431b",
-    "auto": true
+    "approved": "2026-12-06T20:35:52.202Z"
   },
   "uts-m-snek": {
     "take": "2631b0d5fd",
@@ -37,7 +37,7 @@
   "uts-m-tvorove": {
     "take": "ca16eda0e0",
     "recipe": "9b557e9d1c61",
-    "auto": true
+    "approved": "2026-12-06T20:36:03.184Z"
   },
   "uts-m-zelvy": {
     "take": "51ce34c71a",
@@ -47,7 +47,7 @@
   "uts-m-zivocich": {
     "take": "ca16eda0e0",
     "recipe": "ad3a43ad9bbf",
-    "auto": true
+    "approved": "2026-12-06T20:36:09.950Z"
   },
   "uts-v-konecne": {
     "take": "800bb67bfa",
@@ -67,7 +67,7 @@
   "uts-v-poradi": {
     "take": "6a4632db96",
     "recipe": "0972b5a1f8f7",
-    "auto": true
+    "approved": "2026-12-06T20:36:33.741Z"
   },
   "uts-v-projet0": {
     "take": "497bc76d3b",
@@ -77,11 +77,11 @@
   "uts-v-projet1": {
     "take": "a8e52aeba3",
     "recipe": "21901564aef7",
-    "auto": true
+    "approved": "2026-12-06T20:35:57.292Z"
   },
   "uts-v-sam": {
     "take": "dc7cd510eb",
     "recipe": "31c4536342f8",
-    "auto": true
+    "approved": "2026-12-06T20:36:37.798Z"
   }
 }

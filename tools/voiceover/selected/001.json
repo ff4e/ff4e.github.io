@@ -27,7 +27,7 @@
   "1st-m-navod2": {
     "take": "c60667c495",
     "recipe": "fc259b11f257",
-    "auto": true
+    "approved": "2026-12-06T20:18:43.666Z"
   },
   "1st-m-navod4": {
     "take": "5205bda085",
@@ -67,7 +67,7 @@
   "1st-m-pokud": {
     "take": "91a1b276a1",
     "recipe": "f401ecb1e44c",
-    "auto": true
+    "approved": "2026-12-06T20:19:08.450Z"
   },
   "1st-m-proc": {
     "take": "d4a6f2c42f",
@@ -77,7 +77,7 @@
   "1st-v-chyba": {
     "take": "ecccfae6fb",
     "recipe": "14839c1164ec",
-    "auto": true
+    "approved": "2026-12-06T20:19:55.512Z"
   },
   "1st-v-davej": {
     "take": "5205bda085",
@@ -92,7 +92,7 @@
   "1st-v-najit": {
     "take": "91a1b276a1",
     "recipe": "9b07d5a106b9",
-    "auto": true
+    "approved": "2026-12-06T20:19:22.465Z"
   },
   "1st-v-navod1": {
     "take": "5205bda085",
@@ -102,7 +102,7 @@
   "1st-v-navod3": {
     "take": "c60667c495",
     "recipe": "206f46e42f9d",
-    "auto": true
+    "approved": "2026-12-06T20:18:55.314Z"
   },
   "1st-v-navod5": {
     "take": "5205bda085",
@@ -167,6 +167,6 @@
   "1st-x-ocel": {
     "take": "ec73a271dd",
     "recipe": "bbdbae5b3a99",
-    "auto": true
+    "approved": "2026-12-06T20:20:57.630Z"
   }
 }

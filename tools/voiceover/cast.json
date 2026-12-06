@@ -692,7 +692,11 @@
       "generatedVoiceId": "9lLx4azyl8Jja2x4ksQv",
       "voiceId": "9lLx4azyl8Jja2x4ksQv",
       "history": [],
-      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (~560 credits) and three samples (51)."
+      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (~560 credits) and three samples (51).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-06T22:00:17.343Z"
+      }
     },
     "pearl-clam": {
       "version": 1,
@@ -704,7 +708,11 @@
       "generatedVoiceId": "Ty4vglJMVkhhaTXYU0fx",
       "voiceId": "Ty4vglJMVkhhaTXYU0fx",
       "history": [],
-      "note": "2026-12-06: room 36 (JEDNICKY) — the giant clam (perlorodka) who refuses the little fish every pearl with one word, jed-x-nedam (\"Nope.\"). A woman: the little fish calls her \"má drahá přítelkyně\". Czech: 197 Hz, very slow and drawn out. Seed 3601: 195 / 170 / 166 Hz; picked #0, the closest to the Czech and word-perfect. One design run (263 credits); she has a single line, so one sample (6)."
+      "note": "2026-12-06: room 36 (JEDNICKY) — the giant clam (perlorodka) who refuses the little fish every pearl with one word, jed-x-nedam (\"Nope.\"). A woman: the little fish calls her \"má drahá přítelkyně\". Czech: 197 Hz, very slow and drawn out. Seed 3601: 195 / 170 / 166 Hz; picked #0, the closest to the Czech and word-perfect. One design run (263 credits); she has a single line, so one sample (6).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-06T22:00:19.632Z"
+      }
     }
   }
 }
