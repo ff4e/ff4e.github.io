@@ -79,6 +79,8 @@ Object.assign(SAME as Record<string, string>, {
   shally: 'shali', shelly: 'shali', moody: 'muddy',
   // room 38: "a twelve-inch display" written "12-inch"
   twelve: '12',
+  // room 40: a stressed "why TWO?" alone, heard as its homophone
+  too: '2',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
