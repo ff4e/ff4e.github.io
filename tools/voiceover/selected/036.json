@@ -1,0 +1,92 @@
+{
+  "jed-m-flakas": {
+    "take": "ceafac3532",
+    "recipe": "888bcf6277a9",
+    "auto": true
+  },
+  "jed-m-kulicka": {
+    "take": "92f7ed6797",
+    "recipe": "2fb64836d456",
+    "auto": true
+  },
+  "jed-m-libi": {
+    "take": "b06293b449",
+    "recipe": "0e41ba43088d",
+    "auto": true
+  },
+  "jed-m-moc": {
+    "take": "e3075ebd20",
+    "recipe": "4fbda730d066",
+    "auto": true
+  },
+  "jed-m-perlorodka0": {
+    "take": "95b7ec2464",
+    "recipe": "eaaff02cca2a",
+    "auto": true
+  },
+  "jed-m-perlorodka1": {
+    "take": "95b7ec2464",
+    "recipe": "a4d8c8afed51",
+    "auto": true
+  },
+  "jed-m-perlorodka2": {
+    "take": "95b7ec2464",
+    "recipe": "f90e8ce0382d",
+    "auto": true
+  },
+  "jed-m-perly0": {
+    "take": "fb4ca72609",
+    "recipe": "c741be488872",
+    "auto": true
+  },
+  "jed-m-perly1": {
+    "take": "e25d0626df",
+    "recipe": "03a36a9b21c1",
+    "auto": true
+  },
+  "jed-m-trubka": {
+    "take": "0a335da7f6",
+    "recipe": "2103092a9b42",
+    "auto": true
+  },
+  "jed-v-ocet": {
+    "take": "e3075ebd20",
+    "recipe": "1ea9a05e1303",
+    "auto": true
+  },
+  "jed-v-poslani0": {
+    "take": "b06293b449",
+    "recipe": "68441a52b259",
+    "auto": true
+  },
+  "jed-v-poslani1": {
+    "take": "e25d0626df",
+    "recipe": "99ada9065450",
+    "auto": true
+  },
+  "jed-v-poslani2": {
+    "take": "fb4ca72609",
+    "recipe": "509785bfd3cb",
+    "auto": true
+  },
+  "jed-v-poter": {
+    "take": "92f7ed6797",
+    "recipe": "8ebf1e763dd4",
+    "auto": true
+  },
+  "jed-v-uzivat0": {
+    "take": "b6434d967b",
+    "recipe": "7e96ab938b9b",
+    "auto": true
+  },
+  "jed-v-uzivat1": {
+    "take": "ceafac3532",
+    "recipe": "35a9c37074cc",
+    "auto": true
+  },
+  "jed-v-vzdelat": {
+    "take": "e3075ebd20",
+    "recipe": "2252cac7ee1f",
+    "auto": true
+  }
+}

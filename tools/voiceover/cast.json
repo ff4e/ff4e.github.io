@@ -693,6 +693,18 @@
       "voiceId": "9lLx4azyl8Jja2x4ksQv",
       "history": [],
       "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (~560 credits) and three samples (51)."
+    },
+    "pearl-clam": {
+      "version": 1,
+      "name": "FF4E pearl-clam",
+      "description": "A plump middle-aged woman with a low, husky, smoky alto voice, deeper than an ordinary woman's voice, slow and lazy; not bright, not girlish. A huge, lazy and stingy giant clam guarding her pearls: smug and drawling, she turns down every request with a slow, flat, drawn-out refusal, without even looking up. Like a bored, heavy-lidded landlady who won't lend you a thing. A plain, characterful woman, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Nope. Nooope. Not a chance, sweetie. These pearls are mine, every last one of them, and I'm not lending a single one to anybody. One more pearl, she says. Hmm... no. I said nope. Go and find your own clam, darling. Now let me get back to my nap. Nope, nope, nope.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 3601,
+      "generatedVoiceId": "Ty4vglJMVkhhaTXYU0fx",
+      "voiceId": "Ty4vglJMVkhhaTXYU0fx",
+      "history": [],
+      "note": "2026-12-06: room 36 (JEDNICKY) — the giant clam (perlorodka) who refuses the little fish every pearl with one word, jed-x-nedam (\"Nope.\"). A woman: the little fish calls her \"má drahá přítelkyně\". Czech: 197 Hz, very slow and drawn out. Seed 3601: 195 / 170 / 166 Hz; picked #0, the closest to the Czech and word-perfect. One design run (263 credits); she has a single line, so one sample (6)."
     }
   }
 }

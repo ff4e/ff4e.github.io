@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.454,
+  "creditsPerChar": 0.455,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1281,6 +1281,27 @@
       "usedBefore": 59926,
       "usedAfter": 59940,
       "charsSent": 31
+    },
+    {
+      "at": "2026-12-06T21:39:41.780Z",
+      "command": "voice design pearl-clam",
+      "usedBefore": 59940,
+      "usedAfter": 60203,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-06T21:40:08.038Z",
+      "command": "samples pearl-clam",
+      "usedBefore": 60203,
+      "usedAfter": 60209,
+      "charsSent": 14
+    },
+    {
+      "at": "2026-12-06T21:41:09.773Z",
+      "command": "generate 36 --max-credits 1000 --attempts 1",
+      "usedBefore": 60203,
+      "usedAfter": 60668,
+      "charsSent": 1058
     }
   ]
 }
