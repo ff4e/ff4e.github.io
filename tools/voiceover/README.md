@@ -118,7 +118,8 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 ## Adding a room
 
 1. `npm run vo -- init 4` writes `script/004.json` from the room's FFT: English lines only, one scene per line.
-   Lines with no English subtitle (grunts, songs) keep the Czech sound.
+   The English is the reviewed text (`tools/subtitle-review/english.json`, the owner's decision on every 1998 line)
+   where it exists, otherwise the FFT's. Lines with no English subtitle (grunts, songs) keep the Czech sound.
 2. Group the lines into scenes in play order and copy the delays from `src/rooms/<room>.ts` (`addm`/`addv` delay in 80 ms
    ticks; a queued `set` adds its delay + 1). Keep scenes to about 4-6 lines: the service's timestamps drift late in long
    scenes. Cuts snap to real pauses, or to Whisper word timings where one fish interrupts the other.
@@ -126,6 +127,14 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
    speaker. Write `tagged` from that, the text and the scene. Keep the words; only add tags, punctuation and CAPS.
 4. Add new characters to cast.json with `voice design` / `voice pick`.
 5. `status`, `generate`, `studio`, `build`, `export`.
+
+## When the reviewed English changes
+
+`npm run vo -- english [--dry-run]` brings the scripts up to `tools/subtitle-review/english.json`. A line whose tags
+only lead the text keeps them over the new words; a line with tags inside it, CAPS emphasis or a spelled-out
+workaround is listed for a hand edit and left alone. Changed lines go stale, so `generate` re-records them and the
+studio asks for approval again. The game's subtitles still show the FFT text until the review's fixes are applied to
+the FFT files.
 
 ## Hearing it in the game (temporary)
 

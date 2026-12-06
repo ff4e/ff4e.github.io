@@ -5,8 +5,8 @@
     "bat-m-tohle": {
       "speaker": "small",
       "cz": "Tohle vypadá na výzkumnický batyskaf.",
-      "text": "So this is an exploratory bathyscaph.",
-      "tagged": "[interested] So this is an exploratory bathyscaph.",
+      "text": "Looks like a research bathyscaph.",
+      "tagged": "[interested] Looks like a research bathyscaph.",
       "czSec": 2.88,
       "note": "Czech: high (z +1.4), loud, fast: interested"
     },
@@ -21,64 +21,64 @@
     "bat-v-zved0": {
       "speaker": "big",
       "cz": "Nemám to zvednout?",
-      "text": "Shouldn't I lift this?",
-      "tagged": "Shouldn't I lift this?",
+      "text": "Shouldn't I pick it up?",
+      "tagged": "Shouldn't I pick it up?",
       "czSec": 1.8,
       "note": "Czech: narrow range (z -1.3), plain: no tag"
     },
     "bat-v-zved1": {
       "speaker": "big",
       "cz": "Nechceš to zvednout?",
-      "text": "Do you want me to lift this up?",
-      "tagged": "Do you want me to lift this up?",
+      "text": "Don't you want to pick it up?",
+      "tagged": "Don't you want to pick it up?",
       "czSec": 1.97,
       "note": "Czech: mid, plain: no tag"
     },
     "bat-v-vyp": {
       "speaker": "big",
       "cz": "Nemám to vypnout?",
-      "text": "Shouldn't I turn that off?",
-      "tagged": "[a little annoyed] Shouldn't I turn that off?",
+      "text": "Shall I turn that off?",
+      "tagged": "[a little annoyed] Shall I turn that off?",
       "czSec": 1.99,
       "note": "Czech: high for him (z +1.4), loud: the alarm clock is ringing"
     },
     "bat-v-klid": {
       "speaker": "big",
       "cz": "Teď už bude klid.",
-      "text": "Now it will be quiet here.",
-      "tagged": "[with relief] Now it will be quiet here.",
+      "text": "Now for some peace and quiet.",
+      "tagged": "[with relief] Now for some peace and quiet.",
       "czSec": 1.58,
       "note": "Czech: low (z -1.2), quiet (z -1.6), fast: relieved once the alarm stops"
     },
     "bat-m-sluch": {
       "speaker": "small",
       "cz": "Odsud to sluchátko už nedostaneme.",
-      "text": "We can't get the receiver from there.",
-      "tagged": "We can't get the receiver from there.",
+      "text": "We can't get the phone handset out of there now.",
+      "tagged": "We can't get the phone handset out of there now.",
       "czSec": 2.74,
       "note": "Czech: low-ish, quiet, plain: no tag"
     },
     "bat-s-prome0": {
       "speaker": "snail",
       "cz": "To bude asi pro mě...",
-      "text": "This is going to be for me...",
-      "tagged": "[hopefully] This is going to be for me...",
+      "text": "That's probably for me...",
+      "tagged": "[hopefully] That's probably for me...",
       "czSec": 1.62,
       "note": "Czech: fast (z +1.8), wide range (z +1.4): the phone rings, he perks up"
     },
     "bat-s-prome1": {
       "speaker": "snail",
       "cz": "To asi volá můj brácha...",
-      "text": "This is going to be my brother...",
-      "tagged": "[pleased] This is going to be my brother...",
+      "text": "That's probably my brother...",
+      "tagged": "[pleased] That's probably my brother...",
       "czSec": 2.03,
       "note": "Czech: widest range (z +1.7), loudish: pleased"
     },
     "bat-s-prome2": {
       "speaker": "snail",
       "cz": "Mohli byste zvednout ten telefon?",
-      "text": "Could you handle me that call, please?",
-      "tagged": "[politely] Could you handle me that call, please?",
+      "text": "Could you pick up the phone, please?",
+      "tagged": "[politely] Could you pick up the phone, please?",
       "czSec": 2.29,
       "note": "Czech: narrow range, plain: a polite request"
     },
@@ -93,16 +93,16 @@
     "bat-s-snek1": {
       "speaker": "snail",
       "cz": "Opravdu, můžu klidně popolézt. Stačí říct.",
-      "text": "Really, I can easily crawl away. Just say a word.",
-      "tagged": "[apologetically] Really, I can easily crawl away. Just say a word.",
+      "text": "Really, I can easily crawl away. Just say the word.",
+      "tagged": "[apologetically] Really, I can easily crawl away. Just say the word.",
       "czSec": 3.82,
       "note": "Czech: his highest (z +2), a pause: eager to oblige"
     },
     "bat-s-snek2": {
       "speaker": "snail",
       "cz": "Nerad bych nějak překážel.",
-      "text": "I really don't want to be an obstacle.",
-      "tagged": "[timidly] I really don't want to be an obstacle.",
+      "text": "I really don't want to be in the way.",
+      "tagged": "[timidly] I really don't want to be in the way.",
       "czSec": 1.92,
       "note": "Czech: monotone, fastish: timid"
     },
@@ -125,8 +125,8 @@
     "bat-p-1": {
       "speaker": "snail-brother",
       "cz": "Je tam někdo?",
-      "text": "Is somebody there?",
-      "tagged": "[puzzled] Is somebody there?",
+      "text": "Is anybody there?",
+      "tagged": "[puzzled] Is anybody there?",
       "czSec": 1.5,
       "note": "Czech: wide range (z +1.2): puzzled at the silence"
     },
@@ -141,16 +141,16 @@
     "bat-p-3": {
       "speaker": "snail-brother",
       "cz": "Tady šnek Pižla.",
-      "text": "The snail Escargot speaking.",
-      "tagged": "[formally] The snail Escargot speaking.",
+      "text": "Escargot the snail speaking.",
+      "tagged": "[formally] Escargot the snail speaking.",
       "czSec": 1.48,
       "note": "Czech: mid, wide range, quiet: introducing himself"
     },
     "bat-p-4": {
       "speaker": "snail-brother",
       "cz": "Nic neslyším.",
-      "text": "I can't here you.",
-      "tagged": "[puzzled] I can't here you.",
+      "text": "I can't hear you.",
+      "tagged": "[puzzled] I can't hear you.",
       "czSec": 1.56,
       "note": "Czech: high (z +1.4): puzzled by the bad line"
     },
@@ -165,16 +165,16 @@
     "bat-p-zhov0": {
       "speaker": "clouseau",
       "cz": "Haló, tady policejní šéfinspektor Clouseau. Hledám nebezpečné měkkýše, kteří... Kato, teď ne, ty žlutá opice!",
-      "text": "Hello, the chief inspector Clouseau speaking. I am looking for the dangerous shellfish, who... Oh no, not know, Kato, you yellow ape!",
-      "tagged": "[pompously] Hello, the chief inspector Clouseau speaking. I am looking for the dangerous shellfish, who... [flustered] Oh no, not know, Kato, you yellow ape!",
+      "text": "Hello, Chief Inspector Clouseau speaking. I am looking for dangerous shellfish who... Oh no, not now, Kato!",
+      "tagged": "[pompously] Hello, Chief Inspector Clouseau speaking. I am looking for dangerous shellfish who... [flustered] Oh no, not now, Kato!",
       "czSec": 9.2,
       "note": "Czech (over the phone, a wrong number from the Pink Panther): ~174 Hz, very fast (z +2), five short pauses: pompous, then flustered when Kato attacks"
     },
     "bat-p-zhov1": {
       "speaker": "answering-machine",
       "cz": "Dobrý den. Dovolali jste se na číslo 02 21913271. Z rodiny Okružáků nikdo není doma. Dokonce ani velkej brácha Eduard. Jestli chcete, můžete nám zanechat vzkaz, až pípne signál. Co je s tím signálem?",
-      "text": "Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. What happened to the beep?",
-      "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody from the family of Roundfish is presently present. Please, leave the message after the beep. [puzzled] What happened to the beep?",
+      "text": "Hello, you have reached the number 4202-21913271. Nobody in the Roundfish family is home, not even big brother Eduard. Please leave a message after the beep. What happened to the beep?",
+      "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody in the Roundfish family is home, not even big brother Eduard. Please leave a message after the beep. [puzzled] What happened to the beep?",
       "czSec": 30.09,
       "note": "Czech (over the phone): ~132 Hz, slow (2.5 syl/s) with long pauses: a stiff recorded greeting, then puzzled when no beep comes | 2026-12-04: user changed the English: \"What happened?\" -> \"What happened to the beep?\" (the FFT subtitle still says \"What happened?\")."
     }

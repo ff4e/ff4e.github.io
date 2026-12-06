@@ -5,16 +5,16 @@
     "zd1-v-civil": {
       "speaker": "big",
       "cz": "Jaká to byla vyspělá civilizace. Staletí pod vodou a jejich výtahy ještě jezdí.",
-      "text": "What a glorious civilization. So many centuries under water and their elevators still work.",
-      "tagged": "[admiringly] What a glorious civilization. So many centuries under water and their elevators still work.",
+      "text": "What an advanced civilization. So many centuries under water and their elevators still work.",
+      "tagged": "[admiringly] What an advanced civilization. So many centuries under water and their elevators still work.",
       "czSec": 6.5,
       "note": "Czech: fast (z +1.9), 0.73 s pause: admiring"
     },
     "zd1-m-tlac": {
       "speaker": "small",
       "cz": "Zvláště, když zatlačíme.",
-      "text": "Especially, when we push them.",
-      "tagged": "[dryly] Especially, when we push them.",
+      "text": "Especially when we push them.",
+      "tagged": "[dryly] Especially when we push them.",
       "czSec": 2.05,
       "note": "Czech: quiet (z -1.7), narrow: a dry aside"
     },
@@ -37,8 +37,8 @@
     "zd1-v-talis": {
       "speaker": "big",
       "cz": "To je prastarý talisman stavitelů zdviží. Aby jim výtah skvěle Shell.",
-      "text": "It's an age-old talisman for elevator builders who always said 'Build well. Build with Shell'.",
-      "tagged": "[matter-of-fact] It's an age-old talisman for elevator builders who always said 'Build well. Build with Shell'.",
+      "text": "It's an age-old talisman for elevator builders. Their motto? ‘Build well. Build with Shell.'",
+      "tagged": "[matter-of-fact] It's an age-old talisman for elevator builders. Their motto? ‘Build well. Build with Shell.'",
       "czSec": 5.92,
       "note": "Czech: higher for him, wide range, 0.69 s pause before the slogan: a pedantic explanation"
     },
@@ -53,8 +53,8 @@
     "zd1-v-styd": {
       "speaker": "big",
       "cz": "Že se nestydí. Taková zjevná skrytá reklama!",
-      "text": "They should be ashamed of themselves. This is subliminal advertising.",
-      "tagged": "[disapprovingly] They should be ashamed of themselves. This is subliminal advertising.",
+      "text": "They should be ashamed of themselves. This is obvious subliminal advertising!",
+      "tagged": "[disapprovingly] They should be ashamed of themselves. This is obvious subliminal advertising!",
       "czSec": 4.37,
       "note": "Czech: low (z -1.5), narrow, slow: dry disapproval"
     },
@@ -77,8 +77,8 @@
     "zd1-m-cesta": {
       "speaker": "small",
       "cz": "To je ale cesta.",
-      "text": "This is a tough path.",
-      "tagged": "[sighs] This is a tough path.",
+      "text": "What a trek!",
+      "tagged": "[sighs] What a trek!",
       "czSec": 1.82,
       "note": "Czech: high (z +1.5), narrow: a weary remark after many rides"
     },

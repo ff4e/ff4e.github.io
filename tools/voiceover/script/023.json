@@ -37,8 +37,8 @@
     "sl-v-nechme": {
       "speaker": "big",
       "cz": "Nech mě. Kochám se antickou dokonalostí tohoto chrámu.",
-      "text": "Leave me alone. I adore the classic beauty of this temple.",
-      "tagged": "[dreamily] Leave me alone. I adore the classic beauty of this temple.",
+      "text": "Leave me alone. I'm admiring the classic beauty of this temple.",
+      "tagged": "[dreamily] Leave me alone. I'm admiring the classic beauty of this temple.",
       "czSec": 4.88,
       "note": "Czech: low (z -1.3), quiet, 0.47 s pause: lost in admiration"
     },
@@ -53,8 +53,8 @@
     "sl-v-feidios": {
       "speaker": "big",
       "cz": "To je kopie Feidiova Dia. Jeden ze sedmi divů světa.",
-      "text": "It's a copy of Feidios' Zeus. One of the seven wonders of the world.",
-      "tagged": "[enthusiastically] It's a copy of Feidios' Zeus. One of the seven wonders of the world.",
+      "text": "A copy of Phidias' Zeus. One of the Seven Wonders.",
+      "tagged": "[enthusiastically] A copy of Phidias' Zeus. One of the Seven Wonders.",
       "czSec": 2.36,
       "note": "Czech: high, loud (z +1.7), very fast (9 syl/s, z +2.4): an enthusiastic expert"
     },
@@ -93,8 +93,8 @@
     "sl-v-barbarka": {
       "speaker": "big",
       "cz": "Barbarko! Nemůžeš si dát trochu pozor?!",
-      "text": "You barbarian! Can't you be a little bit cautious?!",
-      "tagged": "[appalled] You barbarian! Can't you be a little bit cautious?!",
+      "text": "You barbarian! Can't you be a little more careful?!",
+      "tagged": "[appalled] You barbarian! Can't you be a little more careful?!",
       "czSec": 3.94,
       "note": "Czech: 0.37 s pause, average: appalled after the statue falls on her"
     },

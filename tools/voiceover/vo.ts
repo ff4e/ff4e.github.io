@@ -14,7 +14,8 @@
  *   npm run vo -- voice original <speaker> --reason "…"   keep the character's Czech recording (no --reason: undo)
  *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
  *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
- *   npm run vo -- init <room>                         script skeleton from the room's FFT
+ *   npm run vo -- init <room>                         script skeleton from the room's FFT and the reviewed English
+ *   npm run vo -- english [room…] [--dry-run]         bring scripts up to the reviewed English (tools/subtitle-review/english.json)
  *   npm run vo -- measure <room>                      Czech delivery measurements, for writing tags
  */
 import { spawnSync } from 'node:child_process';
@@ -23,6 +24,7 @@ import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
 import { roomByNumber } from '../../src/data/roomTable.js';
 import { buildRoom, exportSelected, ingamePreview } from './lib/build.js';
 import { addSpeakerZ, fftEntries, measureLine } from './lib/czech.js';
+import { ENGLISH_PATH, retag, reviewedEnglish } from './lib/english.js';
 import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
 import { generateRoom, generationPlan, roomLines } from './lib/generate.js';
 import { isApproved, isVoiceApproved } from './lib/recipe.js';
@@ -123,11 +125,11 @@ function init(room: number): void {
   if (!desc) throw new Error(`no room ${room}`);
   const script: RoomScript = { room, name: desc.jmeno, lines: {}, scenes: [] };
   for (const e of fftEntries(room)) {
-    if (!e.en.text.trim()) continue; // grunts, songs, effects: the Czech sound stays
+    const text = reviewedEnglish(room, e.name) ?? vectorSubtitleText(e.en.text).replace(/\u2019/g, "'").replace(/\u2026/g, '...').trim();
+    if (!text) continue; // grunts, songs, effects: the Czech sound stays
     // "<prefix>-<m|v|x…>-<name>"; names outside that pattern (KD-uvod, help1) get a placeholder from their prefix.
     const parts = e.name.split('-');
     const who = parts.length >= 3 && parts[1]!.length === 1 ? parts[1]! : `@${parts[0]!.replace(/\d+$/, '')}`;
-    const text = vectorSubtitleText(e.en.text).replace(/\u2019/g, "'").replace(/\u2026/g, '...').trim();
     script.lines[e.name] = {
       speaker: who === 'm' ? 'small' : who === 'v' ? 'big' : `${String(room).padStart(3, '0')}-${who.replace('@', '')}`,
       cz: vectorSubtitleText(e.cz.text).trim(), text, tagged: text, czSec: Math.round((e.delka / 22050) * 100) / 100,
@@ -137,6 +139,36 @@ function init(room: number): void {
   saveScript(script);
   console.log(`wrote ${scriptPath(room)}: ${Object.keys(script.lines).length} lines, one scene each.
 Next: group the lines into scenes in play order (with delays from src/rooms/*.ts), write the tags, add any new speaker to cast.json.`);
+}
+
+/**
+ * Bring scripted rooms up to the reviewed English. A line whose tags only lead the text gets the
+ * new words under the same tags; a line with tags inside it, CAPS emphasis or a spelled-out
+ * workaround is listed for a hand edit and left alone. Either way the changed lines go stale, so
+ * `generate` re-records them and the studio asks for approval again.
+ */
+function english(list: number[], dry: boolean): void {
+  if (!existsSync(ENGLISH_PATH)) throw new Error(`${ENGLISH_PATH} is missing`);
+  let changed = 0;
+  const byHand: string[] = [];
+  for (const room of list) {
+    const script = loadScript(room);
+    let n = 0;
+    for (const [id, l] of Object.entries(script.lines)) {
+      const en = reviewedEnglish(room, id);
+      if (en === undefined || en === l.text) continue;
+      const tagged = retag(l.tagged, l.text, en);
+      if (!tagged) { byHand.push(`${id} (room ${room})\n    now: ${l.tagged}\n    new: ${en}`); continue; }
+      l.text = en;
+      l.tagged = tagged;
+      n++;
+    }
+    if (n && !dry) saveScript(script);
+    if (n) console.log(`room ${room}: ${n} lines ${dry ? 'would change' : 'changed'}`);
+    changed += n;
+  }
+  console.log(`${changed} lines ${dry ? 'would change' : 'changed'}${byHand.length ? `; ${byHand.length} need a hand edit (tags inside the line):` : '.'}`);
+  for (const b of byHand) console.log(`  ${b}`);
 }
 
 function measure(room: number): void {
@@ -243,6 +275,7 @@ async function main(): Promise<void> {
     case 'export': console.log(exportSelected(rooms(rest))); return;
     case 'voice': return voice(rest[0], rest.slice(1));
     case 'init': return init(Number(rest[0]));
+    case 'english': return english(rooms(rest), flags.has('dry-run'));
     case 'measure': return measure(Number(rest[0]));
     default: console.log('usage: see the header of tools/voiceover/vo.ts or tools/voiceover/README.md');
   }

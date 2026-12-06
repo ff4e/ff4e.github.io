@@ -13,8 +13,8 @@
     "pt2-v-zmena": {
       "speaker": "big",
       "cz": "Vidíš? Něco se změnilo, zatímco jsme byli pryč. Říkám ti, že nás někdo pozoruje.",
-      "text": "Can you see it? Something has changed while we were away. I tell you, somebody is watching us.",
-      "tagged": "[suspicious] Can you see it? Something has changed while we were away. I tell you, somebody is watching us.",
+      "text": "See? Something changed while we were away. I tell you, somebody is watching us.",
+      "tagged": "[suspicious] See? Something changed while we were away. I tell you, somebody is watching us.",
       "czSec": 6.92,
       "note": "Czech: highish, two pauses: suspicious"
     },
@@ -45,24 +45,24 @@
     "pt2-m-piknik2": {
       "speaker": "small",
       "cz": "Tohle tu zbylo po pikniku.",
-      "text": "That's all that is left from the picnic.",
-      "tagged": "That's all that is left from the picnic.",
+      "text": "That's all that's left of the picnic.",
+      "tagged": "That's all that's left of the picnic.",
       "czSec": 2.35,
       "note": "Czech: mid, fastish: plain, no tag"
     },
     "pt2-m-piknik3": {
       "speaker": "small",
       "cz": "Měli tu takový piknik u dna.",
-      "text": "They have had a kind of picnic by the bottom.",
-      "tagged": "They have had a kind of picnic by the bottom.",
+      "text": "They had a kind of picnic down at the bottom.",
+      "tagged": "They had a kind of picnic down at the bottom.",
       "czSec": 2.57,
       "note": "Czech: flat (2.6 st, z -1.4): no tag"
     },
     "pt2-v-unaveni0": {
       "speaker": "big",
       "cz": "Zdá se, že ti výletníci jsou poněkud společensky unaveni.",
-      "text": "I think that those party-goers are little bit tired.",
-      "tagged": "[deadpan] I think that those party-goers are little bit tired.",
+      "text": "I think those party-goers are a little tired and emotional.",
+      "tagged": "[deadpan] I think those party-goers are a little tired and emotional.",
       "czSec": 4.55,
       "note": "Czech: quiet (z -1.4), narrow range (z -1.6): a deadpan euphemism for the skeletons. UNRESOLVED: in all 11 takes the model fixed the FFT's grammar to \"are a little bit\" (also with LITTLE in capitals and with \"little-bit\" hyphenated), so no take is selected and the game keeps the Czech line"
     },
@@ -77,8 +77,8 @@
     "pt2-v-nemohou0": {
       "speaker": "big",
       "cz": "Myslím, že ti už nemají náladu nějak nám ublížit.",
-      "text": "I think they cannot think about harming us now.",
-      "tagged": "[reassuring] I think they cannot think about harming us now.",
+      "text": "I don't think they feel like harming us now.",
+      "tagged": "[reassuring] I don't think they feel like harming us now.",
       "czSec": 4.3,
       "note": "Czech: loud (z +1.2), slowish: reassuring"
     },
@@ -93,16 +93,16 @@
     "pt2-v-minule0": {
       "speaker": "big",
       "cz": "To nebude tak jednoduché jako minule.",
-      "text": "It won't be that easy like the last time.",
-      "tagged": "[a little grim] It won't be that easy like the last time.",
+      "text": "It won't be as easy as last time.",
+      "tagged": "[a little grim] It won't be as easy as last time.",
       "czSec": 2.54,
       "note": "Czech: his lowest (z -2.1), very fast (z +2.3), loud: grim"
     },
     "pt2-v-minule1": {
       "speaker": "big",
       "cz": "Zdá se, že to bude trochu složitější.",
-      "text": "It seems it's going to be more difficult this time.",
-      "tagged": "[thoughtfully] It seems it's going to be more difficult this time.",
+      "text": "Looks like it's going to be harder this time.",
+      "tagged": "[thoughtfully] Looks like it's going to be harder this time.",
       "czSec": 2.71,
       "note": "Czech: high for him (z +1.1): thinking ahead"
     }

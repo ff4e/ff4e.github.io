@@ -37,8 +37,8 @@
     "kos-v-poradek1": {
       "speaker": "big",
       "cz": "Konečně tu bude pořádek.",
-      "text": "At least things will finally be in order in here.",
-      "tagged": "[pleased] At least things will finally be in order in here.",
+      "text": "At least it'll finally be tidy in here.",
+      "tagged": "[pleased] At least it'll finally be tidy in here.",
       "czSec": 2.25,
       "note": "Czech: high for him (z +1.4), loud (z +1.6), fast: pleased"
     },
@@ -101,8 +101,8 @@
     "kos-m-zamet3": {
       "speaker": "small",
       "cz": "Na uhlák se vykašli a nameť to dolů.",
-      "text": "Forget that bin and just sweep the garbage down.",
-      "tagged": "[dismissively] Forget that bin and just sweep the garbage down.",
+      "text": "Forget that coal bucket and just sweep it all down.",
+      "tagged": "[dismissively] Forget that coal bucket and just sweep it all down.",
       "czSec": 2.86,
       "note": "Czech: low (z -1.2), even: waving the bin away"
     }

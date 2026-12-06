@@ -5,8 +5,8 @@
     "wc-v-oblibene": {
       "speaker": "big",
       "cz": "WC je oblíbeným Davidovým místem.",
-      "text": "Toilet is David's favorite place.",
-      "tagged": "[dryly] Toilet is David's favorite place.",
+      "text": "The toilet is David's favorite place.",
+      "tagged": "[dryly] The toilet is David's favorite place.",
       "czSec": 3.53,
       "note": "Czech: wide range (14.6 st, z +1.7), slightly loud: a dry in-joke"
     },
@@ -21,16 +21,16 @@
     "wc-v-neznas": {
       "speaker": "big",
       "cz": "Ty neznáš Davida? To je grafik, který na téhle hře pracoval!",
-      "text": "You don't know David? It's one of the artists who worked on this game.",
-      "tagged": "[matter-of-fact] You don't know David? It's one of the artists who worked on this game.",
+      "text": "You don't know David? He's one of the artists who worked on this game.",
+      "tagged": "[matter-of-fact] You don't know David? He's one of the artists who worked on this game.",
       "czSec": 4.78,
       "note": "Czech: low (z -1.2), narrow (z -1.2), brisk: matter-of-fact"
     },
     "wc-m-sochar": {
       "speaker": "small",
       "cz": "David nebyl žádný malíř. David byl sochař. Davidova socha je jednou z nejznámějších renesančních památek.",
-      "text": "David was no graphic artist. He was a sculpturer. His sculptures are one of the best-known Renaissance artifacts.",
-      "tagged": "[correcting him] David was no graphic artist. He was a sculpturer. His sculptures are one of the best-known Renaissance artifacts.",
+      "text": "David was no graphic artist. He was a sculptor. His statue is one of the best-known Renaissance artifacts.",
+      "tagged": "[correcting him] David was no graphic artist. He was a sculptor. His statue is one of the best-known Renaissance artifacts.",
       "czSec": 8.13,
       "note": "Czech: widest range (24 st, z +2), two short pauses: a lively, know-it-all correction"
     },
@@ -45,32 +45,32 @@
     "wc-m-prasecinky": {
       "speaker": "small",
       "cz": "Já jsem ti říkala, že zrovna my splachovací záchod nepotřebujeme. A ještě tu visí ty tvoje prasečinky.",
-      "text": "Didn't I tell you, that WE don't need a flushing toilet? And decorated with your smut, too!",
-      "tagged": "[a little reproachful] Didn't I tell you, that WE don't need a flushing toilet? And decorated with your smut, too!",
+      "text": "Didn't I tell you that WE don't need a flushing toilet? And you've hung up your smut, too!",
+      "tagged": "[a little reproachful] Didn't I tell you that WE don't need a flushing toilet? And you've hung up your smut, too!",
       "czSec": 7.55,
       "note": "Czech: high (z +1.5), louder, 0.62 s pause before the second sentence: reproachful"
     },
     "wc-v-hygiena": {
       "speaker": "big",
       "cz": "Splachovací záchod je hygieničtější a pod vodou i ekologičtější.",
-      "text": "The flushing toilet is more hygienical and when under water even more ecological.",
-      "tagged": "[defensively] The flushing toilet is more hygienical and when under water even more ecological.",
+      "text": "A flush toilet is more hygienic, and under water it's better for the environment, too.",
+      "tagged": "[defensively] A flush toilet is more hygienic, and under water it's better for the environment, too.",
       "czSec": 5.13,
       "note": "Czech: high for him (z +1.3), louder, fast (rate z +1.3): a quick defence"
     },
     "wc-m-vlezt": {
       "speaker": "small",
       "cz": "Ještě, že nemusím vlézt přímo do mísy.",
-      "text": "Luckily, I needn't climb inside.",
-      "tagged": "[relieved] Luckily, I needn't climb inside.",
+      "text": "Glad I don't have to get in the bowl.",
+      "tagged": "[relieved] Glad I don't have to get in the bowl.",
       "czSec": 3.04,
       "note": "Czech: average, even: mild relief"
     },
     "wc-m-hrbitov": {
       "speaker": "small",
       "cz": "Necítím se tady dobře. Připadám si jako na hřbitově.",
-      "text": "I don't feel very well here. I feel like in the cemetery.",
-      "tagged": "[uneasy] I don't feel very well here. I feel like in the cemetery.",
+      "text": "I feel uneasy here. It's like being in a cemetery.",
+      "tagged": "[uneasy] I feel uneasy here. It's like being in a cemetery.",
       "czSec": 4.32,
       "note": "Czech: brisk, 0.5 s pause between the sentences: uneasy"
     },
@@ -85,8 +85,8 @@
     "wc-m-nevis": {
       "speaker": "small",
       "cz": "Copak nevíš, kde končí svůj život spousta akvarijních rybiček?",
-      "text": "Don't you know where so many aquarium fish end their life?",
-      "tagged": "[darkly] Don't you know where so many aquarium fish end their life?",
+      "text": "Don't you know where so many aquarium fish end their lives?",
+      "tagged": "[darkly] Don't you know where so many aquarium fish end their lives?",
       "czSec": 4.01,
       "note": "Czech: narrow (3 st, z -1), brisk: a flat, grim hint"
     }

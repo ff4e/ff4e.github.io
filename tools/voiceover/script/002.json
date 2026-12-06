@@ -13,16 +13,16 @@
     "KD-ufo": {
       "speaker": "fdto-boss",
       "cz": "Informátorům naší Fakt Děsně Tajné Organizace se podařilo získat několik amatérských záběrů mimozemského objektu, který se zřítil někam do vaší oblasti. Vaším úkolem, pokud ho přijmete, bude UFO najít a získat informace o principech a konstrukci mezihvězdného pohonu.",
-      "text": "Agents of FDTO - Fish Detective Training Organization - managed to get hold of several amateur snapshots of an extraterrestrial object which has crashed somewhere in your vicinity. Your mission, if you choose to accept it, will be to recover the UFO and acquire all the information you can about the principles and nature of interstellar propulsion.",
-      "tagged": "[crisp, official] Agents of FDTO - Fish Detective Training Organization - managed to get hold of several amateur snapshots of an extraterrestrial object which has crashed somewhere in your vicinity. Your mission, if you choose to accept it, will be to recover the UFO and acquire all the information you can about the principles and nature of interstellar propulsion.",
+      "text": "Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
+      "tagged": "[crisp, official] Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
       "czSec": 19.92,
       "note": "Czech: brisk (rate z +0.9), even pitch: the official part of the briefing"
     },
     "KD-mesto": {
       "speaker": "fdto-boss",
       "cz": "Zároveň zkuste pohnout s našimi starými nevyřešenými případy. Především jsou to nejasnosti kolem potopení dávného mýtického města, shodou okolností v téže oblasti.",
-      "text": "You should also try to close some of our as yet unsolved cases. We are mostly interested in the circumstances surrounding the sinking of the mythical city, by chance in the same area.",
-      "tagged": "[briskly] You should also try to close some of our as yet unsolved cases. We are mostly interested in the circumstances surrounding the sinking of the mythical city, by chance in the same area.",
+      "text": "You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
+      "tagged": "[briskly] You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
       "czSec": 12,
       "note": "Czech: fastest of his lines (rate z +1.5), a little louder: businesslike"
     },
@@ -37,8 +37,8 @@
     "KD-silver": {
       "speaker": "fdto-boss",
       "cz": "Navíc jedna ze ztracených lodí údajně patřila legendárnímu kapitánu Silverovi. Kolem tohoto slavného piráta je stále mnoho nejasností. Nás především zajímá mapa místa, kam zakopal své poklady.",
-      "text": "One of the lost ships is rumored to have belonged to the legendary Captain Silver. There are still many uncertainties surrounding this famous pirate. Most of all we are interested in the map which shows the location of his buried treasure.",
-      "tagged": "[with relish] One of the lost ships is rumored to have belonged to the legendary Captain Silver. There are still many uncertainties surrounding this famous pirate. Most of all we are interested in the map which shows the location of his buried treasure.",
+      "text": "One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
+      "tagged": "[with relish] One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
       "czSec": 14.37,
       "note": "Czech: loud (z +1), fast (rate z +1.3): enjoys the pirate story"
     },
@@ -53,8 +53,8 @@
     "KD-zelva": {
       "speaker": "fdto-boss",
       "cz": "Také je třeba zajistit tajemnou želvu, želvu korálovou, jež uprchla z nápravně výchovné laboratoře FDTO. Není ozbrojena, ale zřejmě má telepatické schopnosti.",
-      "text": "You should also find and detain the mysterious coral turtle. It escaped from the FDTO interrogation facility. It is not armed, but it supposedly has telepathic abilities.",
-      "tagged": "[deadpan] You should also find and detain the mysterious coral turtle. It escaped from the FDTO interrogation facility. It is not armed, but it supposedly has telepathic abilities.",
+      "text": "You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
+      "tagged": "[deadpan] You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
       "czSec": 13.33,
       "note": "Czech: higher (z +0.9), wide range, slower, short pauses: absurd detail read with a straight face"
     },
@@ -77,8 +77,8 @@
     "KD-zaver": {
       "speaker": "fdto-boss",
       "cz": "A jako vždy: Bude-li někdo z vašeho týmu uvězněn či zabit, Altar se od všeho distancuje a místnost bude restartována.",
-      "text": "And as usual: If anyone from your team is injured or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
-      "tagged": "[dryly] And as usual: If anyone from your team is injured or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
+      "text": "And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
+      "tagged": "[dryly] And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
       "czSec": 10.33,
       "note": "Czech: low (z -0.9), quiet (z -1.7), even pauses: the routine disclaimer, dry"
     },
@@ -101,8 +101,8 @@
     "kuf-v-noco": {
       "speaker": "big",
       "cz": "No, co naděláme.",
-      "text": "You know there's nothing we can do about it.",
-      "tagged": "[flatly] You know there's nothing we can do about it.",
+      "text": "Well, there's nothing we can do about it.",
+      "tagged": "[flatly] Well, there's nothing we can do about it.",
       "czSec": 2.02,
       "note": "Czech: low (z -1.4), narrow range (z -1.9), slow: flat, resigned"
     },
@@ -141,8 +141,8 @@
     "kuf-v-ukol": {
       "speaker": "big",
       "cz": "To bude ostatně naším úkolem ve všech místnostech.",
-      "text": "This, by the way, is going to be our task in all the other rooms as well.",
-      "tagged": "[dryly] This, by the way, is going to be our task in ALL the other rooms as well.",
+      "text": "That'll be our task in every other room too, by the way.",
+      "tagged": "[dryly] That'll be our task in EVERY other room too, by the way.",
       "czSec": 3.44,
       "note": "Czech: higher, brisk: a dry aside"
     },
@@ -157,7 +157,7 @@
     "kuf-m-disk": {
       "speaker": "small",
       "cz": "Jak? Disk se zničil.",
-      "text": "How? The disk self-destructed",
+      "text": "How? The disk self-destructed.",
       "tagged": "[sarcastic] How? The disk self-destructed.",
       "czSec": 2.52,
       "note": "Czech: high (z +1.5), very slow (rate z -2.5), quiet: sarcastic"
@@ -181,8 +181,8 @@
     "kuf-m-dodilny": {
       "speaker": "small",
       "cz": "Pojď, vezmeme hráče do dílny a ukážeme mu pravidla bezpečnosti práce.",
-      "text": "Come on, let's take the player into the workshop and show him the work safety regulations.",
-      "tagged": "[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.",
+      "text": "Come on, let's take the player into the workshop and show him the safety rules.",
+      "tagged": "[upbeat] Come on, let's take the player into the workshop and show him the safety rules.",
       "czSec": 5.02,
       "note": "Czech: loud (z +1.4), quick: keen to move on | 2026-11-22 studio: tags \"[eagerly] Come on, let's take the player into the workshop and show him the work safety regulations.\" -> \"[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.\""
     },
@@ -213,16 +213,16 @@
     "help1": {
       "speaker": "small",
       "cz": "Teď na nic nesahej, jen se dívej. Ukážeme ti, co bys s námi neměl dělat a co dělat umíme.",
-      "text": "For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
-      "tagged": "[friendly] For now, don't touch anything, just watch and learn. We'll show you what you should and shouldn't do with us as well as what things we're capable of.",
+      "text": "For now, don't touch anything. Just watch. We'll show you what not to do with us, and what we can do.",
+      "tagged": "[friendly] For now, don't touch anything. Just watch. We'll show you what not to do with us, and what we can do.",
       "czSec": 6.69,
       "note": "Czech: even, no pauses. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },
     "help2": {
       "speaker": "big",
       "cz": "Než vstoupíme do dílny, uložíme si pozici - dělá se to klávesou F2.",
-      "text": "Before entering the workshop, let's save the game - just press the F2 key.",
-      "tagged": "[matter-of-fact] Before entering the workshop, let's save the game - just press the F2 key.",
+      "text": "Before we go into the workshop, let's save the game. Just press F2.",
+      "tagged": "[matter-of-fact] Before we go into the workshop, let's save the game. Just press F2.",
       "czSec": 6.55,
       "note": "Czech: slow (rate z -1.1), pause before the key. Locked; plenty of time"
     },
@@ -261,8 +261,8 @@
     "help7": {
       "speaker": "big",
       "cz": "Nyní začínáme znovu - můžeme však nahrát uloženou pozici klávesou F3.",
-      "text": "Now we'll start again - or we can load the saved game by pressing the F3 key.",
-      "tagged": "[matter-of-fact] Now we'll start again - or we can load the saved game by pressing the F3 key.",
+      "text": "Now we can start again, or press F3 to load the saved game.",
+      "tagged": "[matter-of-fact] Now we can start again, or press F3 to load the saved game.",
       "czSec": 6.34,
       "note": "Czech: louder, pause at the dash. Locked; enough time"
     },
@@ -277,24 +277,24 @@
     "help9": {
       "speaker": "small",
       "cz": "Další věc, kterou nesmíme dělat, je posunovat si předmět po hřbetě.",
-      "text": "Another thing we must not do is push objects along our back.",
-      "tagged": "[warning] Another thing we must NOT do is push objects along our back.",
+      "text": "Another thing we mustn't do is push objects along each other's backs.",
+      "tagged": "[warning] Another thing we mustn't do is push objects along each other's backs.",
       "czSec": 5.09,
       "note": "Czech: wide range (20 st): a warning. Locked; enough time"
     },
     "help10": {
       "speaker": "small",
       "cz": "Některé předměty mají takový tvar, že bych je mohla zároveň držet i posouvat - ale to také nesmím.",
-      "text": "Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
-      "tagged": "[a little quicker] Some objects are shaped in such a way that we could hold them and push them at the same time - but we're not allowed to do this either.",
+      "text": "Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
+      "tagged": "[a little quicker] Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
       "czSec": 6.48,
       "note": "Czech: fast (rate z +1.3), so a slight lift in pace, not a rush. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },
     "help11": {
       "speaker": "big",
       "cz": "Znovu nahrajeme pozici klávesou F3.",
-      "text": "Again, we load a saved game by pressing the F3 key.",
-      "tagged": "[firmly] Again, we load a saved game by pressing the F3 key.",
+      "text": "We'll load the saved game again by pressing the F3 key.",
+      "tagged": "[firmly] We'll load the saved game again by pressing the F3 key.",
       "czSec": 3.65,
       "note": "Czech: loud, slow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
@@ -317,8 +317,8 @@
     "help14": {
       "speaker": "big",
       "cz": "Naposledy jsme nahráli pozici. Teď ti ukážeme, co dělat umíme.",
-      "text": "We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
-      "tagged": "[matter-of-fact] We have loaded our saved game for the last time. Now we'll show you all the things we're capable of.",
+      "text": "That's the last time we'll load our saved game. Now we'll show you what we can do.",
+      "tagged": "[matter-of-fact] That's the last time we'll load our saved game. Now we'll show you what we can do.",
       "czSec": 5.32,
       "note": "Czech: pause between the sentences. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
@@ -333,48 +333,48 @@
     "help16": {
       "speaker": "small",
       "cz": "Pokud se těsně před tím, než by nás měl zamáčknout, někde zachytí, můžeme ho i posouvat jedna po druhé...",
-      "text": "We can push an object along each other's back only if the object will then be pushed onto another support...",
-      "tagged": "[explaining] We can push an object along each other's back only if the object will then be pushed onto another support...",
+      "text": "If something catches the object just before it crushes us, we can push it along each other's backs...",
+      "tagged": "[explaining] If something catches the object just before it crushes us, we can push it along each other's backs...",
       "czSec": 7.76,
       "note": "Czech: very wide range (25 st), trails off into help17. Locked; enough time"
     },
     "help17": {
       "speaker": "small",
       "cz": "... a dokonce ho na sebe pouštět.",
-      "text": "... and even let it drop on each other in this case.",
-      "tagged": "[lively] ... and even let it drop on each other in this case.",
+      "text": "... and even drop it on each other.",
+      "tagged": "[lively] ... and even drop it on each other.",
       "czSec": 2.04,
       "note": "Czech: fast (rate z +1.4), wide range; continues help16, so the leading ... stays. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
     },
     "help18": {
       "speaker": "small",
       "cz": "To mohu udělat i sama... podklesnu pod ním... a nebo jej nasunu támhle na tu polici.",
-      "text": "I can even do this alone... I can swim down under it... or put it on this ledge.",
-      "tagged": "[playfully] I can even do this alone, I can swim down under it, or put it on this ledge.",
+      "text": "I can even do this alone... swim down and let the support catch it... or push it onto that ledge.",
+      "tagged": "[playfully] I can even do this alone... swim down and let the support catch it... or push it onto that ledge.",
       "czSec": 5.64,
       "note": "Czech: high (z +1.9), no pauses: the '...' are commas in the tags. Locked 5.64 s"
     },
     "help19": {
       "speaker": "small",
       "cz": "Také můžeme posouvat předmět po jiném předmětu, který držíme, ne však přímo po zádech.",
-      "text": "We can also push one object along the top of another object which we are supporting, but we can't move the object that is directly on our back.",
-      "tagged": "[explaining] We can also push one object along the top of another object which we are supporting, but we can't move the object that is directly on our back.",
+      "text": "We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
+      "tagged": "[explaining] We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
       "czSec": 6.29,
       "note": "Czech: wide range. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
     },
     "help20": {
       "speaker": "big",
       "cz": "Můžeme také pod předmětem volně proplouvat a předávat si jej.",
-      "text": "We can also swim freely under an object which we are supporting and pass it to the other fish.",
-      "tagged": "[matter-of-fact] We can also swim freely under an object which we are supporting and pass it to the other fish.",
+      "text": "We can also swim freely under an object we're holding and pass it to the other fish.",
+      "tagged": "[matter-of-fact] We can also swim freely under an object we're holding and pass it to the other fish.",
       "czSec": 5.02,
       "note": "Czech: even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
     },
     "help21": {
       "speaker": "small",
       "cz": "A pokud předmět hned spadne, můžeme ho jedna z druhé shodit.",
-      "text": "And we can push objects off of each other's back, as long as the object falls down immediately.",
-      "tagged": "[animated] And we can push objects off of each other's back, as long as the object falls down immediately.",
+      "text": "And we can push an object off the other fish's back, as long as it falls right away.",
+      "tagged": "[animated] And we can push an object off the other fish's back, as long as it falls right away.",
       "czSec": 4.46,
       "note": "Czech: very wide range (24 st). 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
     },

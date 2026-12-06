@@ -5,8 +5,8 @@
     "uts-m-otresy": {
       "speaker": "small",
       "cz": "Probůh, to otřesy způsobily zával!",
-      "text": "My goodness, the impact created cave-in!",
-      "tagged": "[dismayed] My goodness... the impact created cave-in!",
+      "text": "My goodness, the impact caused a cave-in!",
+      "tagged": "[dismayed] My goodness... the impact caused a cave-in!",
       "czSec": 4.46,
       "note": "Czech: slow (rate z -1.4), 0.85 s pause after \"Probůh\": dismayed at the blocked passage"
     },
@@ -21,40 +21,40 @@
     "uts-v-projet1": {
       "speaker": "big",
       "cz": "Tudy to asi nepůjde.",
-      "text": "This is not the way.",
-      "tagged": "[dryly] This is not the way.",
+      "text": "This way looks blocked.",
+      "tagged": "[dryly] This way looks blocked.",
       "czSec": 2.18,
       "note": "Czech: low (z -1.6), average otherwise: a dry aside"
     },
     "uts-v-sam": {
       "speaker": "big",
       "cz": "Sám to tady asi nezvládnu.",
-      "text": "I won't make it alone.",
-      "tagged": "[calling out] I won't make it alone.",
+      "text": "I may need some help here.",
+      "tagged": "[calling out] I may need some help here.",
       "czSec": 2.33,
       "note": "Czech: high for him (z +1.8), flattest (z -1.5), loud (z +2): called out after her as she leaves"
     },
     "uts-m-lastura": {
       "speaker": "small",
       "cz": "Asi jsem měla tu lasturu nejdřív zvednout.",
-      "text": "I probably should have had lifted that shell first.",
-      "tagged": "[annoyed with herself] I probably should have had lifted that shell first.",
+      "text": "I probably should have lifted that shell first.",
+      "tagged": "[annoyed with herself] I probably should have lifted that shell first.",
       "czSec": 3.05,
       "note": "Czech: wide range (27 st, z +1.6), loud (z +1.9): annoyed at her own mistake"
     },
     "uts-v-poradi": {
       "speaker": "big",
       "cz": "Možná bude potřeba vyměnit pořadí těch předmětů.",
-      "text": "Maybe we would have to switch these objects.",
-      "tagged": "[thoughtfully] Maybe we would have to switch these objects.",
+      "text": "Maybe we'll have to change the order of these objects.",
+      "tagged": "[thoughtfully] Maybe we'll have to change the order of these objects.",
       "czSec": 3.6,
       "note": "Czech: average, brisk: a considered hint"
     },
     "uts-m-matrace": {
       "speaker": "small",
       "cz": "Matrace. To nejlepší, co pod vodou seženete.",
-      "text": "Mattress. The best thing you can get under water.",
-      "tagged": "[wryly] Mattress. The best thing you can get under water.",
+      "text": "A mattress. The best thing you can get under water.",
+      "tagged": "[wryly] A mattress. The best thing you can get under water.",
       "czSec": 4.16,
       "note": "Czech: low (z -1.2), quiet (z -1.4), wide range, pause after \"Matrace\": a wry advert-style quip"
     },
@@ -101,8 +101,8 @@
     "uts-m-tvorove": {
       "speaker": "small",
       "cz": "Tam bude jistě spousta živých tvorů ke zkoumání.",
-      "text": "There are going to be many interesting beings to investigate there.",
-      "tagged": "There are going to be many interesting beings to investigate there.",
+      "text": "We're sure to find plenty of creatures to investigate there.",
+      "tagged": "We're sure to find plenty of creatures to investigate there.",
       "czSec": 3.4,
       "note": "Czech: lowish, narrow (z -1.2): flat, untagged"
     },
@@ -117,8 +117,8 @@
     "uts-m-zivocich": {
       "speaker": "small",
       "cz": "No, jsou malé. Ale mohou tam být i jiní živočichové.",
-      "text": "Yes, they are small. But there can be other life forms.",
-      "tagged": "[conceding] Yes, they are small. But there can be other life forms.",
+      "text": "Yes, they are small. But there could be other life forms.",
+      "tagged": "[conceding] Yes, they are small. But there could be other life forms.",
       "czSec": 4.06,
       "note": "Czech: average, a short pause after \"No, jsou malé\": concedes, then insists"
     },
@@ -133,8 +133,8 @@
     "uts-m-batyskaf": {
       "speaker": "small",
       "cz": "A navíc mi něco říká, že mikroskop je v jednom batyskafu.",
-      "text": "And moreover I have a suspicion that microscope is in one bathyscaph.",
-      "tagged": "[knowingly] And moreover I have a suspicion that microscope is in one bathyscaph.",
+      "text": "Besides, I have a suspicion there's a microscope in a bathyscaph.",
+      "tagged": "[knowingly] Besides, I have a suspicion there's a microscope in a bathyscaph.",
       "czSec": 4.62,
       "note": "Czech: wide range (z +1.1), a short pause: a knowing hint at a later level"
     }

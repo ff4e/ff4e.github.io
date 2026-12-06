@@ -5,8 +5,8 @@
     "sch-m-spadlo": {
       "speaker": "small",
       "cz": "Co nám to sem zase spadlo?",
-      "text": "Something fell here again.",
-      "tagged": "[slightly weary] Something fell here again.",
+      "text": "What fell down here this time?",
+      "tagged": "[slightly weary] What fell down here this time?",
       "czSec": 2.16,
       "note": "Czech: average pitch, narrowish, brisk: a weary \"not again\" (a question in Czech)"
     },
@@ -21,8 +21,8 @@
     "sch-v-setkani": {
       "speaker": "big",
       "cz": "Setkání lastury s květináčem. To je skoro jako setkání žehličky s šicím strojem na operačním stole.",
-      "text": "I can see it now: 'Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
-      "tagged": "[deadpan] I can see it now: 'Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
+      "text": "I can see it now: ‘Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
+      "tagged": "[deadpan] I can see it now: ‘Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
       "czSec": 8.41,
       "note": "Czech: higher than his other line, 0.64 s pause after the title: a dry, absurd joke"
     },
@@ -45,8 +45,8 @@
     "sch-m-moc2": {
       "speaker": "small",
       "cz": "Kam to vlastně strkám?",
-      "text": "Where I am going with this shell?",
-      "tagged": "[puzzled, to herself] Where I am going with this shell?",
+      "text": "Where am I going with this shell?",
+      "tagged": "[puzzled, to herself] Where am I going with this shell?",
       "czSec": 2.33,
       "note": "Czech: high (z +1.4), quiet (z -1.4), slowest (rate z -1.7): wondering aloud"
     }

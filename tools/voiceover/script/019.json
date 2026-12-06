@@ -13,8 +13,8 @@
     "lod-v-silenost1": {
       "speaker": "big",
       "cz": "Vědel jsem to už dávno: bohové musí být šílení.",
-      "text": "I always knew that: the gods must be mad.",
-      "tagged": "[knowingly] I always knew that: the gods must be mad.",
+      "text": "I always knew it: the gods must be crazy.",
+      "tagged": "[knowingly] I always knew it: the gods must be crazy.",
       "czSec": 4.53,
       "note": "Czech: wider range, 0.47 s pause after \"dávno\": a knowing verdict"
     },
@@ -29,16 +29,16 @@
     "lod-m-pravda0": {
       "speaker": "small",
       "cz": "Myslím, že máš výjímečně pravdu.",
-      "text": "I think that you are right.",
-      "tagged": "[wryly] I think that you are right.",
+      "text": "I think you're right for once.",
+      "tagged": "[wryly] I think you're right for once.",
       "czSec": 2.86,
       "note": "Czech: high, narrow, slow — \"for once you are right\": a wry concession"
     },
     "lod-m-pravda1": {
       "speaker": "small",
       "cz": "Dnes ti bohužel musím dát za pravdu.",
-      "text": "I am afraid that you are right.",
-      "tagged": "[reluctantly] I am afraid that you are right.",
+      "text": "I'm afraid you're right this time.",
+      "tagged": "[reluctantly] I'm afraid you're right this time.",
       "czSec": 2.6,
       "note": "Czech: low for her (z -1), narrow: a reluctant concession"
     },
@@ -69,16 +69,16 @@
     "lod-m-co": {
       "speaker": "small",
       "cz": "Cože je musíme?",
-      "text": "What must we do?",
-      "tagged": "[puzzled] What must we do?",
+      "text": "We must do what?",
+      "tagged": "[puzzled] We must do what?",
       "czSec": 1.75,
       "note": "Czech: high (z +1.1), wide range, quiet: puzzled by the big word"
     },
     "lod-v-cvok": {
       "speaker": "big",
       "cz": "Zavřít do cvok... chci říct do nápravně-výchovného zařízení FDTO.",
-      "text": "Put them under lock... I mean into detainment facility of FDTO.",
-      "tagged": "Put them under lock... [catching himself] I mean into detainment facility of FDTO.",
+      "text": "Put them in the nuthou... I mean, in the FDTO detention facility.",
+      "tagged": "Put them in the nuthou... [catching himself] I mean, in the FDTO detention facility.",
       "czSec": 6.11,
       "note": "Czech: slow (z -1), pause after \"cvok...\": catches himself and rephrases officially"
     },
@@ -93,24 +93,24 @@
     "lod-v-golf": {
       "speaker": "big",
       "cz": "Samozřejmě. Kdyby tu jeden zůstal, kdo ví, co by ho napadlo. Třeba by chtěl začít hrát golf.",
-      "text": "Of course. If we leave one of them here, any mad idea could occur to him. He could try to start playing golf, for example.",
-      "tagged": "[matter-of-fact] Of course. If we leave one of them here, any mad idea could occur to him. He could try to start playing golf, for example.",
+      "text": "Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
+      "tagged": "[matter-of-fact] Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
       "czSec": 7.34,
       "note": "Czech: average, two pauses: a deadpan explanation"
     },
     "lod-m-jednoho": {
       "speaker": "small",
       "cz": "S touhle holí těžko. Myslím, že budeme rádi, když dostaneme jednoho. Ten druhý už nebude nebezpečný.",
-      "text": "Hardly with this club. I think we'll be happy if we manage to get one. The other one will be harmless then.",
-      "tagged": "[skeptically] Hardly with this club. I think we'll be happy if we manage to get one. The other one will be harmless then.",
+      "text": "Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
+      "tagged": "[skeptically] Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
       "czSec": 7.29,
       "note": "Czech: fast (z +1.8), loud (z +1.1): a quick, skeptical objection"
     },
     "lod-v-koho": {
       "speaker": "big",
       "cz": "Tak dobře. A koho?",
-      "text": "Well. And whom?",
-      "tagged": "[quietly] Well. And whom?",
+      "text": "Okay. Which one?",
+      "tagged": "[quietly] Okay. Which one?",
       "czSec": 2.12,
       "note": "Czech: very quiet (z -3.1), slow: a muttered question"
     },
@@ -173,8 +173,8 @@
     "lod-m-ozizlana": {
       "speaker": "small",
       "cz": "Asi ji ožižlával pld.",
-      "text": "A pld probably sucked upon it.",
-      "tagged": "[wryly] A pld probably sucked upon it.",
+      "text": "A pld probably chewed on it.",
+      "tagged": "[wryly] A pld probably chewed on it.",
       "czSec": 2.21,
       "note": "Czech: high (z +1.1), narrow: a dry guess"
     },
@@ -197,8 +197,8 @@
     "lod-v-micky": {
       "speaker": "big",
       "cz": "Všimla sis mimochodem, že skutečný golfový míček je vlevo nahoře, zatímco vpravo dole je míček na kriket?",
-      "text": "By the way, did you notice that the real golf ball is in the upper left corner while that thing in the in the lower right corner is the cricket ball?",
-      "tagged": "[casually] By the way, did you notice that the real golf ball is in the upper left corner while that thing in the... IN THE lower right corner is the cricket ball?",
+      "text": "By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
+      "tagged": "[casually] By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
       "czSec": 7.06,
       "note": "Czech: fast (z +1.1): a casual aside. The FFT repeats \"in the\"; written as a restart so it is spoken. Fix round 1: \"in the...\" alone was skipped in 3 of 3 takes; a [hesitates] tag before the repeat, still skipped (2 of 2: \"in the... lower\"). Fix round 2: the repeat in CAPS, no mid-line tag"
     },
@@ -221,8 +221,8 @@
     "lod-m-micek": {
       "speaker": "small",
       "cz": "Měla jsem pocit, že to nahoře je ping-pongový míček.",
-      "text": "I thought it's a table tennis ball up there.",
-      "tagged": "I thought it's a table tennis ball up there.",
+      "text": "I thought that was a table tennis ball up there.",
+      "tagged": "I thought that was a table tennis ball up there.",
       "czSec": 3.44,
       "note": "Czech: very fast (z +2.4): a quick objection, untagged"
     },
@@ -237,8 +237,8 @@
     "lod-m-bohove": {
       "speaker": "small",
       "cz": "Naším úkolem je tentokrát dostat ven z místnosti kteréhokoliv z těch bohů.",
-      "text": "This time our goal is to get out any of that gods.",
-      "tagged": "[matter-of-fact] This time our goal is to get out any of that gods.",
+      "text": "This time our goal is to get either of those gods out.",
+      "tagged": "[matter-of-fact] This time our goal is to get either of those gods out.",
       "czSec": 5.11,
       "note": "Czech: low (z -1.5): a plain statement of the task"
     },
@@ -317,48 +317,48 @@
     "b1-potop1": {
       "speaker": "god-honest",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "[groaning] Sank!",
+      "text": "Sunk!",
+      "tagged": "[groaning] Sunk!",
       "czSec": 1.71,
       "note": "Czech: fast, a wider range: a groan"
     },
     "b1-potop2": {
       "speaker": "god-honest",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "Sank!",
+      "text": "Sunk!",
+      "tagged": "Sunk!",
       "czSec": 1.63,
       "note": "Czech: fast: plain"
     },
     "b1-potop3": {
       "speaker": "god-honest",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "[dismayed] Sank!",
+      "text": "Sunk!",
+      "tagged": "[dismayed] Sunk!",
       "czSec": 1.97,
       "note": "Czech: his highest (154 Hz, z +1.8), wide range: dismayed"
     },
     "b1-vyhral": {
       "speaker": "god-honest",
       "cz": "Vyhrál jsem, saláte!!!",
-      "text": "I won, you sissy!!!",
-      "tagged": "[triumphantly] I won, you sissy!!!",
+      "text": "I won, you chump!!!",
+      "tagged": "[triumphantly] I won, you chump!!!",
       "czSec": 3.48,
       "note": "Czech: loud (z +1.7), wide range, slow: a triumphant gloat"
     },
     "b1-zacinam": {
       "speaker": "god-honest",
       "cz": "Začínám já!",
-      "text": "I start!",
-      "tagged": "[eagerly] I start!",
+      "text": "Me first!",
+      "tagged": "[eagerly] Me first!",
       "czSec": 2.08,
       "note": "Czech: fast: eager to begin"
     },
     "b1-dobre": {
       "speaker": "god-honest",
       "cz": "Dobře!",
-      "text": "Well!",
-      "tagged": "Well!",
+      "text": "Okay!",
+      "tagged": "Okay!",
       "czSec": 1.36,
       "note": "Czech: short: \"fine!\", untagged"
     },
@@ -373,16 +373,16 @@
     "b1-nepodvadim": {
       "speaker": "god-honest",
       "cz": "Nepodvádím!!!",
-      "text": "I don't cheat.",
-      "tagged": "[indignantly] I don't cheat!",
+      "text": "I'm not cheating!!!",
+      "tagged": "[indignantly] I'm not cheating!!!",
       "czSec": 2.19,
       "note": "Czech: his highest (166 Hz, z +2.3), loudest (z +2.4): indignant"
     },
     "b1-spletl": {
       "speaker": "god-honest",
       "cz": "Asi jsem se spletl...",
-      "text": "It was a mistake, probably...",
-      "tagged": "[sheepishly] It was a mistake, probably...",
+      "text": "I probably made a mistake...",
+      "tagged": "[sheepishly] I probably made a mistake...",
       "czSec": 1.89,
       "note": "Czech: fast, mostly unvoiced: a sheepish mumble"
     },
@@ -461,24 +461,24 @@
     "b2-potop1": {
       "speaker": "god-cheater",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "Sank!",
+      "text": "Sunk!",
+      "tagged": "Sunk!",
       "czSec": 1.82,
       "note": "Czech: loud (z +0.9), fast: plain"
     },
     "b2-potop2": {
       "speaker": "god-cheater",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "[groans] Sank!",
+      "text": "Sunk!",
+      "tagged": "[groans] Sunk!",
       "czSec": 2.44,
       "note": "Czech: 0.37 s pause before the word: a groan, then the word"
     },
     "b2-potop3": {
       "speaker": "god-cheater",
       "cz": "Potopená!",
-      "text": "Sank!",
-      "tagged": "[glumly] Sank.",
+      "text": "Sunk!",
+      "tagged": "[glumly] Sunk!",
       "czSec": 1.66,
       "note": "Czech: quiet, flat: glum"
     },
@@ -494,8 +494,8 @@
     "b2-dobre": {
       "speaker": "god-cheater",
       "cz": "Dobře!",
-      "text": "Well!",
-      "tagged": "Well!",
+      "text": "Okay!",
+      "tagged": "Okay!",
       "czSec": 1.82,
       "note": "Czech: short: \"fine!\", untagged"
     },
@@ -526,8 +526,8 @@
     "b2-nemuze": {
       "speaker": "god-cheater",
       "cz": "Na tomhle poli nemůže být voda!",
-      "text": "There can't be a miss on this space.",
-      "tagged": "[indignantly] There can't be a miss on this space!",
+      "text": "That square can't be a miss!",
+      "tagged": "[indignantly] That square can't be a miss!",
       "czSec": 4.35,
       "note": "Czech: loud (z +1), wide range, fast: indignant objection"
     },
@@ -542,8 +542,8 @@
     "b2-spatne": {
       "speaker": "god-cheater",
       "cz": "Tohle jsem už zkoušel - a ty jsi řekl 'voda’!",
-      "text": "I have tried this - and you said 'miss'!",
-      "tagged": "[accusingly] I have tried this - and you said 'miss'!",
+      "text": "I already tried this - and you said ‘miss'!",
+      "tagged": "[accusingly] I already tried this - and you said ‘miss'!",
       "czSec": 4.13,
       "note": "Czech: high (156 Hz, z +1.9), fast: accusing"
     }

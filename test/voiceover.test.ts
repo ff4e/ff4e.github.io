@@ -5,6 +5,7 @@ import { spokenWords } from '../tools/voiceover/lib/studio.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
+import { retag } from '../tools/voiceover/lib/english.js';
 
 const voice = (voiceId: string) => ({
   version: 1, name: voiceId, description: '', designText: '', designModel: 'm', designSeed: null, generatedVoiceId: 'g', voiceId,
@@ -169,5 +170,16 @@ describe('voice-over voice approval gate', () => {
     expect(r.plan.map((p) => p.scene.id)).toEqual(['ship']);
     c.voices.viking!.version = 2; // a new design must be heard again
     expect(generationPlan(c, s, new Set(['c', 'v'])).plan).toEqual([]);
+  });
+});
+
+describe('voice-over sync to the reviewed English', () => {
+  it('keeps leading tags over the new words', () => {
+    expect(retag('[flatly] Yes, it is.', 'Yes, it is.', 'Yes, it is a little weird.')).toBe('[flatly] Yes, it is a little weird.');
+    expect(retag('Plain line.', 'Plain line.', 'New line.')).toBe('New line.');
+  });
+  it('leaves tags inside the line, emphasis and workarounds to a hand edit', () => {
+    expect(retag('[dismayed] Ooops! [sighs] A mistake.', 'Ooops! A mistake.', 'Oops! A mistake.')).toBeUndefined();
+    expect(retag('[flatly] Yes, it is LITTLE-weird.', 'Yes, it is little weird.', 'Yes, it is a little weird.')).toBeUndefined();
   });
 });

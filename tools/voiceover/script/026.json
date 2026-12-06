@@ -5,16 +5,16 @@
     "ves-v-veci": {
       "speaker": "big",
       "cz": "V tomhle městě se teda najdou věci!",
-      "text": "There are most interesting things in this city!",
-      "tagged": "[amused] There are most interesting things in this city!",
+      "text": "You find the most interesting things in this city!",
+      "tagged": "[amused] You find the most interesting things in this city!",
       "czSec": 3.13,
       "note": "Czech: high for him (z +0.8), a wide range (z +1.3): amused"
     },
     "ves-m-krab": {
       "speaker": "small",
       "cz": "Chudáček krab!",
-      "text": "The poor crab!",
-      "tagged": "[pityingly] The poor crab!",
+      "text": "Poor crab!",
+      "tagged": "[pityingly] Poor crab!",
       "czSec": 2.21,
       "note": "Czech: very high (401 Hz, z +1.4), flat, loud, slow: pity for the dancing crab"
     },
@@ -45,8 +45,8 @@
     "ves-m-dik": {
       "speaker": "small",
       "cz": "Děkujeme ti, hráči. Už se to nedalo vydržet.",
-      "text": "Thank you player. We couldn't bear it any longer.",
-      "tagged": "[gratefully] Thank you player. We couldn't bear it any longer.",
+      "text": "Thank you, player. We couldn't bear it any longer.",
+      "tagged": "[gratefully] Thank you, player. We couldn't bear it any longer.",
       "czSec": 3.69,
       "note": "Czech: a huge range (26 st), fast: grateful"
     },
@@ -61,8 +61,8 @@
     "ves-hs-hrajeme": {
       "speaker": "city-ruler",
       "cz": "Hrajeme vám pro potěšení!",
-      "text": "Now listen to the bit of music!",
-      "tagged": "[cheerfully] Now listen to the bit of music!",
+      "text": "We play for your listening pleasure!",
+      "tagged": "[cheerfully] We play for your listening pleasure!",
       "czSec": 2.81,
       "note": "Czech: ~120 Hz, a showman's announcement | 2026-12-04: user: \"jukebox-head should have the same voice as city-ruler\" — spoken by city-ruler."
     },

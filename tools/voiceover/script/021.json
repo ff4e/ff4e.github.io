@@ -69,16 +69,16 @@
     "vit-hs-lod0": {
       "speaker": "city-ruler",
       "cz": "K pátému molu připlula zpožděná loď z Lemurie. Loď dále pokračuje na Utopii, Mu a Atlantidu.",
-      "text": "The ship from Lemury has now docked at pier #5. This ship continues on to Utopia, Mu and Atlantis.",
-      "tagged": "[proclaiming officially, slowly, savoring every word] The ship from Lemury has now docked at pier #5. This ship continues on to Utopia, Mu and Atlantis.",
+      "text": "The delayed ship from Lemuria has now docked at pier #5. This ship continues on to Utopia, Mu and Atlantis.",
+      "tagged": "[proclaiming officially, slowly, savoring every word] The delayed ship from Lemuria has now docked at pier #5. This ship continues on to Utopia, Mu and Atlantis.",
       "czSec": 10.3,
       "note": "Czech: low for him (z -0.8), even, 1.1 s pause between the sentences: a harbour announcement | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "vit-hs-pojis0": {
       "speaker": "city-ruler",
       "cz": "První rybářská pojišťovna pojistí váš dům proti požárům, větrným smrštím, zřícení nebeské klenby a náletům draků. Rybáři myslí na vše.",
-      "text": "With First Fishermen Insurance, your house is covered against damage caused by fire, tornadoes, hurricanes, acts of God and dragons' raids. Because fishermen think of everything, choose First Fisherman.",
-      "tagged": "[proclaiming cheerfully, slowly, savoring every word] With First Fishermen Insurance, your house is covered against damage caused by fire, tornadoes, hurricanes, acts of God and dragons' raids. Because fishermen think of everything, choose First Fisherman.",
+      "text": "With First Fishermen Insurance, your house is covered against fire, tornadoes, hurricanes, the sky falling in, and dragon raids. Choose First Fishermen. Fishermen think of everything.",
+      "tagged": "[proclaiming cheerfully, slowly, savoring every word] With First Fishermen Insurance, your house is covered against fire, tornadoes, hurricanes, the sky falling in, and dragon raids. Choose First Fishermen. Fishermen think of everything.",
       "czSec": 14.04,
       "note": "Czech: low, unhurried, two pauses: a cheerful radio advert | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
@@ -133,40 +133,40 @@
     "vit-hs-vodovod0": {
       "speaker": "city-ruler",
       "cz": "Město se rozhodlo pro vaše pohodlí vybudovat vodovod. Zavedeme každému vodu až do domu.",
-      "text": "The City Council has decided to build an aqueduct, thereby providing direct water service to each home.",
-      "tagged": "[proclaiming proudly, slowly, savoring every word] The City Council has decided to build an aqueduct, thereby providing direct water service to each home.",
+      "text": "The City Council has decided to build an aqueduct. It will bring water directly to every home.",
+      "tagged": "[proclaiming proudly, slowly, savoring every word] The City Council has decided to build an aqueduct. It will bring water directly to every home.",
       "czSec": 7.99,
       "note": "Czech: fast (z +2.2), loud (z +1.3), narrow: a proud municipal decision | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "vit-hs-dite0": {
       "speaker": "city-ruler",
       "cz": "Prosíme maminku, jejíž dítě se zaběhlo ke střeženému objektu městské pokladny, aby si jeho ostatky vyzvedla na vrátnici.",
-      "text": "Would the mother of the child who got lost on the grounds of city treasury please come to the front desk to pick up his remains.",
-      "tagged": "[proclaiming politely, slowly, savoring every word] Would the mother of the child who got lost on the grounds of city treasury please come to the front desk to pick up his remains.",
+      "text": "Would the mother of the child who got lost on the grounds of the city treasury please come to the front desk to pick up his remains.",
+      "tagged": "[proclaiming politely, slowly, savoring every word] Would the mother of the child who got lost on the grounds of the city treasury please come to the front desk to pick up his remains.",
       "czSec": 10.68,
       "note": "Czech: quietest (z -2.6), fast, a huge range (30 st): a polite routine announcement of something gruesome | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "vit-hs-demoni0": {
       "speaker": "city-ruler",
       "cz": "Občané. Zítra v půlnočních hodinách se k vám dostaví náš pracovník za účelem zaříkávání proti temným duchům a démonům. Umožněte mu prosím přístup do domu.",
-      "text": "Citizens, our employees will be stopping by individual homes tomorrow after midnight in order to rid your home of demons and ghosts. We ask that you kindly let them in.",
-      "tagged": "[proclaiming officially, slowly, savoring every word] Citizens, our employees will be stopping by individual homes tomorrow after midnight in order to rid your home of demons and ghosts. We ask that you kindly let them in.",
+      "text": "Citizens, our employees will visit your homes tomorrow after midnight to rid them of demons and ghosts. We ask that you kindly let them in.",
+      "tagged": "[proclaiming officially, slowly, savoring every word] Citizens, our employees will visit your homes tomorrow after midnight to rid them of demons and ghosts. We ask that you kindly let them in.",
       "czSec": 13.6,
       "note": "Czech: fast (z +1.8), three pauses: an official notice | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "vit-hs-kacir": {
       "speaker": "city-ruler",
       "cz": "Dnes večer přednese v malém přednáškovém sále náš přední kacíř Demilukes přednášku na téma: ’Existují bohové? aneb buďte v klidu, nic vám nemohou!’",
-      "text": "Our chief heretic Demikuls will present a lecture this evening in the small auditorium entitled 'Do the gods really exist? or Rest assured they cannot harm you!'",
-      "tagged": "[proclaiming pleasantly, slowly, savoring every word] Our chief heretic Demikuls will present a lecture this evening in the small auditorium entitled 'Do the gods really exist? or Rest assured they cannot harm you!'",
+      "text": "This evening in the small auditorium, our chief heretic Demilukes will present a lecture entitled ‘Do the gods really exist? Or: Rest assured, they cannot harm you!'",
+      "tagged": "[proclaiming pleasantly, slowly, savoring every word] This evening in the small auditorium, our chief heretic Demilukes will present a lecture entitled ‘Do the gods really exist? Or: Rest assured, they cannot harm you!'",
       "czSec": 14.54,
       "note": "Czech: even, average pace: a pleasant programme announcement | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "vit-hs-jidelna1": {
       "speaker": "city-ruler",
       "cz": "Navštivte rybí jídelnu na horním náměstí. Vybrané speciality z mořských…",
-      "text": "Come visit our seafood restaurant located at the Main Square. Delicious fish specialties and...",
-      "tagged": "[proclaiming cheerfully, slowly, savoring every word] Come visit our seafood restaurant located at the Main Square. Delicious fish specialties and...",
+      "text": "Come visit our seafood restaurant in Main Square. Delicious fish specialties and...",
+      "tagged": "[proclaiming cheerfully, slowly, savoring every word] Come visit our seafood restaurant in Main Square. Delicious fish specialties and...",
       "czSec": 7.66,
       "note": "Czech: narrow (z -1.1), 0.76 s pause: a cheerful advert, cut off by the fish's outrage | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
@@ -285,8 +285,8 @@
     "vit-m-vecnost": {
       "speaker": "small",
       "cz": "Představ si, že ta hlava tohle dělá celou věčnost...",
-      "text": "Just imagine that that head has been like this all these years...",
-      "tagged": "[sympathetically] Just imagine that that head has been like this all these years...",
+      "text": "Just imagine that head doing this for all eternity...",
+      "tagged": "[sympathetically] Just imagine that head doing this for all eternity...",
       "czSec": 3.33,
       "note": "Czech: high (z +1.6), a wide range: sympathetic. Not played by the room script (nor by the original): voiced for completeness"
     },
@@ -301,8 +301,8 @@
     "vit-m-jak": {
       "speaker": "small",
       "cz": "Jak asi musí být těm chudákům krabům!",
-      "text": "Well think about how these poor crabs must feel!",
-      "tagged": "[indignant] Well think about how these poor crabs must feel!",
+      "text": "Well, think about how these poor crabs must feel!",
+      "tagged": "[indignant] Well, think about how these poor crabs must feel!",
       "czSec": 2.91,
       "note": "Czech: high (z +1.2), narrow: indignant. Not played by the room script (nor by the original): voiced for completeness"
     }

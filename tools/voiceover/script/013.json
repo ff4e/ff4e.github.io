@@ -45,8 +45,8 @@
     "d1-1-hudba0": {
       "speaker": "band-keys",
       "cz": "Hudba je v tahu!",
-      "text": "Music is gone!",
-      "tagged": "[glumly] Music is gone!",
+      "text": "The music's gone!",
+      "tagged": "[glumly] The music's gone!",
       "czSec": 2.96,
       "note": "Czech: low for him (z -1.3), narrow range, slow: glum"
     },
@@ -133,8 +133,8 @@
     "d1-4-brb2": {
       "speaker": "band-bassist",
       "cz": "Jak je tohle možný?",
-      "text": "How could it be?",
-      "tagged": "How could it be?",
+      "text": "How's that possible?",
+      "tagged": "How's that possible?",
       "czSec": 2.82,
       "note": "Czech: monotone, plain: no tag"
     },
@@ -149,16 +149,16 @@
     "d1-5-nevadi1": {
       "speaker": "viking-chief",
       "cz": "Nevadí, chapci. Zazpíváme si sami!",
-      "text": "Never mind that, boys. We can sing ourself!",
-      "tagged": "[reassuring] Never mind that, boys. We can sing ourself!",
+      "text": "Never mind that, boys. We can sing ourselves!",
+      "tagged": "[reassuring] Never mind that, boys. We can sing ourselves!",
       "czSec": 4.18,
       "note": "Czech: quiet (z -1.4), a pause: reassuring the band | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
     },
     "d1-5-nevadi2": {
       "speaker": "viking-chief",
       "cz": "To nevadí. Zazpíváme si sami, jako za mlada!",
-      "text": "Never mind, boys. We can sing ourself, like in the old times!",
-      "tagged": "[warmly] Never mind, boys. We can sing ourself, like in the old times!",
+      "text": "Never mind, boys. We'll do our own singing, just like in the old days!",
+      "tagged": "[warmly] Never mind, boys. We'll do our own singing, just like in the old days!",
       "czSec": 5.11,
       "note": "Czech: low for him (z -1.4), narrow range, fastish, a pause: warm, nostalgic | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
     }

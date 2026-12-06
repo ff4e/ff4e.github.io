@@ -61,16 +61,16 @@
     "1st-m-navod2": {
       "speaker": "small",
       "cz": "Také můžeš použít přímé ovládání - klávesy jsou napsány na ovládacím panelu.",
-      "text": "Or you can use the keyboard -- you can see the keys on the control panel.",
-      "tagged": "[eagerly chiming in] Or you can use the keyboard -- you can see the keys on the control panel.",
+      "text": "Or you can use direct control -- the keys are shown on the control panel.",
+      "tagged": "[eagerly chiming in] Or you can use direct control -- the keys are shown on the control panel.",
       "czSec": 5.53,
       "note": "Czech: loud (z +1.7), fast, wide range 20 st: eager, keen to add something"
     },
     "1st-v-navod3": {
       "speaker": "big",
       "cz": "Tam také vidíš, kdo z nás je zrovna aktivní.",
-      "text": "There you can also see which one of us is presently active.",
-      "tagged": "[explaining patiently] There you can also see which one of us is presently active.",
+      "text": "There you can also see which one of us is currently active.",
+      "tagged": "[explaining patiently] There you can also see which one of us is currently active.",
       "czSec": 3.82,
       "note": "Czech: average: calm explanation"
     },
@@ -205,8 +205,8 @@
     "1st-v-chyba": {
       "speaker": "big",
       "cz": "Tak to byla chyba. Správné řešení musí být takové, abychom odjeli oba.",
-      "text": "Ooops! That was a mistake. Both of us have to be able to leave in order to continue.",
-      "tagged": "[dismayed] Ooops! [sighs] That was a mistake. [explaining] Both of us have to be able to leave in order to continue.",
+      "text": "Oops! That was a mistake. Both of us need a way out before we can go on.",
+      "tagged": "[dismayed] Oops! [sighs] That was a mistake. [explaining] Both of us need a way out before we can go on.",
       "czSec": 6.2,
       "note": "Czech: widest range for him (17 st, z +2.1), 0.45 s pause: dismay, then explanation"
     },
@@ -245,16 +245,16 @@
     "1st-v-najit": {
       "speaker": "big",
       "cz": "Můžeš si to najít i na ovládacím panelu.",
-      "text": "The restart option is also located on the control panel.",
-      "tagged": "[quickly, matter-of-fact] The restart option is also located on the control panel.",
+      "text": "You can also find the restart option on the control panel.",
+      "tagged": "[quickly, matter-of-fact] You can also find the restart option on the control panel.",
       "czSec": 3.08,
       "note": "Czech: fastest line (rate z +2.3), flat: rattled off"
     },
     "1st-m-pokud": {
       "speaker": "small",
       "cz": "Pokud máš pocit, že jsi už řešení zkazil, nevadí.",
-      "text": "If you think you would rather restart the level, no problem.",
-      "tagged": "[reassuring, friendly] If you think you would rather restart the level, no problem.",
+      "text": "If you think you've gone wrong, no problem. You can restart the level.",
+      "tagged": "[reassuring, friendly] If you think you've gone wrong, no problem. You can restart the level.",
       "czSec": 4.03,
       "note": "Czech: wide range (19 st), even level: reassuring"
     },
@@ -269,8 +269,8 @@
     "1st-x-ocel": {
       "speaker": "steel-cylinder",
       "cz": "Jsem těžký ocelový válec. Pohnout se mnou není nic jednoduchého. Taková malá rybka, jako je támhleta oranžová, vůbec nemá šanci. Rozmáčknul bych ji jedna dvě.",
-      "text": "I'm a heavy steel cylinder. It's not easy to move me around. Such a tiny fish, like the orange one over there, simply has no chance. I could smash her without any problem.",
-      "tagged": "[slow, booming, pompous] I'm a heavy steel cylinder. [proudly] It's not easy to move me around. [condescending, savouring every word] Such a tiny fish, like the orange one over there, simply has NO chance. [smug, mock-menacing] I could smash her without any problem. [deep chuckle]",
+      "text": "I'm a heavy steel cylinder. It's not easy to move me around. A tiny fish like the orange one over there simply has no chance. I could squash her in no time.",
+      "tagged": "[slow, booming, pompous] I'm a heavy steel cylinder. [proudly] It's not easy to move me around. [condescending, savouring every word] A tiny fish like the orange one over there simply has NO chance. [smug, mock-menacing] I could squash her in no time. [deep chuckle]",
       "czSec": 21.9,
       "note": "Czech: very slow (2.5 syl/s), very low (83 Hz), huge range, pauses: slow, pompous bragging"
     }

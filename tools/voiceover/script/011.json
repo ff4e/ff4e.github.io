@@ -37,16 +37,16 @@
     "deu-m-zvlastni": {
       "speaker": "small",
       "cz": "To je zvláštní. Myslela jsem, že losové žijí jen ve Švédsku.",
-      "text": "Now, this is strange. I thought that elks only live in Sweden.",
-      "tagged": "[puzzled] Now, this is strange. I thought that elks only live in Sweden.",
+      "text": "Now, this is strange. I thought that elk only live in Sweden.",
+      "tagged": "[puzzled] Now, this is strange. I thought that elk only live in Sweden.",
       "czSec": 4.44,
       "note": "Czech: low for her (z -1.4), a pause after the first sentence: puzzled"
     },
     "deu-v-slysel": {
       "speaker": "big",
       "cz": "Taky jsem slyšel, že tam hryžou turisty.",
-      "text": "Yes. I too have heard that they bite tourists there.",
-      "tagged": "[deadpan] Yes. I too have heard that they bite tourists there.",
+      "text": "Yes. I've also heard that they bite tourists there.",
+      "tagged": "[deadpan] Yes. I've also heard that they bite tourists there.",
       "czSec": 2.56,
       "note": "Czech: high for him (z +1.4), wide range: playing along, deadpan"
     },
@@ -62,8 +62,8 @@
     "deu-v-radsi": {
       "speaker": "big",
       "cz": "Toho losa bych měl mnohem radši, kdyby tu tolik nepřekážel.",
-      "text": "I'd like this elk much more if it wasn't blocking our way so much.",
-      "tagged": "[a little annoyed] I'd like this elk much more if it wasn't blocking our way so much.",
+      "text": "I'd like this elk a lot better if it weren't in our way.",
+      "tagged": "[a little annoyed] I'd like this elk a lot better if it weren't in our way.",
       "czSec": 3.83,
       "note": "Czech: fast (z +1.4), loud (z +1.3): mildly annoyed with the elk"
     },

@@ -5,8 +5,8 @@
     "dir-m-rada0": {
       "speaker": "small",
       "cz": "Nech si ty rady.",
-      "text": "Stuff yourself with your advice.",
-      "tagged": "[annoyed] Stuff yourself with your advice.",
+      "text": "Keep your advice to yourself.",
+      "tagged": "[annoyed] Keep your advice to yourself.",
       "czSec": 3.23,
       "note": "Czech: average, narrow: annoyed"
     },
@@ -62,48 +62,48 @@
     "dir-v-rada2": {
       "speaker": "big",
       "cz": "To jsi nám zase poradila.",
-      "text": "This was some advice, again.",
-      "tagged": "[dryly] This was some advice, again.",
+      "text": "Great advice, as always.",
+      "tagged": "[dryly] Great advice, as always.",
       "czSec": 2.61,
       "note": "Czech: fast (z +1.5), loud: dry sarcasm"
     },
     "dir-v-rada3": {
       "speaker": "big",
       "cz": "Ach jo, škoda že nemám uši. Zacpal bych si je.",
-      "text": "I am sorry I have no ears. I could plug them.",
-      "tagged": "[sighs] I am sorry I have no ears. I could plug them.",
+      "text": "Too bad I have no ears. I would plug them.",
+      "tagged": "[sighs] Too bad I have no ears. I would plug them.",
       "czSec": 3.89,
       "note": "Czech: average: a weary sigh"
     },
     "dir-v-rada4": {
       "speaker": "big",
       "cz": "Už těch jejích nesmyslů mám po krk.",
-      "text": "I am fed up to my gills with its nonsenses.",
-      "tagged": "[exasperated] I am fed up to my gills with its nonsenses.",
+      "text": "I am fed up to my gills with its nonsense.",
+      "tagged": "[exasperated] I am fed up to my gills with its nonsense.",
       "czSec": 2.8,
       "note": "Czech: high for him (z +1.2), narrow: exasperated"
     },
     "dir-hs-uvod0": {
       "speaker": "city-ruler",
       "cz": "Nejjednodušší by bylo",
-      "text": "It would be easiest if you",
-      "tagged": "[proclaiming helpfully, slowly, savoring every word] It would be easiest if you",
+      "text": "The easiest thing to do is",
+      "tagged": "[proclaiming helpfully, slowly, savoring every word] The easiest thing to do is",
       "czSec": 2.66,
       "note": "Czech: low for him (z -2.1), loud: a helpful start | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod1": {
       "speaker": "city-ruler",
       "cz": "Určitě by pomohlo",
-      "text": "You would be better off if you",
-      "tagged": "[proclaiming helpfully, slowly, savoring every word] You would be better off if you",
+      "text": "I'm sure it would help to",
+      "tagged": "[proclaiming helpfully, slowly, savoring every word] I'm sure it would help to",
       "czSec": 2.75,
       "note": "Czech: slow (z -1.3), quiet: helpful | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-uvod2": {
       "speaker": "city-ruler",
       "cz": "Možná by nebylo špatné",
-      "text": "It would help you if you",
-      "tagged": "[proclaiming kindly, slowly, savoring every word] It would help you if you",
+      "text": "It might help to",
+      "tagged": "[proclaiming kindly, slowly, savoring every word] It might help to",
       "czSec": 3.13,
       "note": "Czech: low (z -1.7), slow, loud: kind | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
@@ -126,24 +126,24 @@
     "dir-hs-konec0": {
       "speaker": "city-ruler",
       "cz": "vybourat nějakou tu zeď.",
-      "text": "demolish some wall.",
-      "tagged": "[proclaiming, slowly, savoring every word] demolish some wall.",
+      "text": "demolish one of the walls.",
+      "tagged": "[proclaiming, slowly, savoring every word] demolish one of the walls.",
       "czSec": 3.48,
       "note": "Czech: narrow: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec1": {
       "speaker": "city-ruler",
       "cz": "vylomit pár kamenů ze zdi a ucpat ty díry.",
-      "text": "break off few stones from the wall and plug the holes with them.",
-      "tagged": "[proclaiming, slowly, savoring every word] break off few stones from the wall and plug the holes with them.",
+      "text": "break a few stones out of the wall and plug the holes with them.",
+      "tagged": "[proclaiming, slowly, savoring every word] break a few stones out of the wall and plug the holes with them.",
       "czSec": 5.63,
       "note": "Czech: a huge range (23 st): untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
     "dir-hs-konec2": {
       "speaker": "city-ruler",
       "cz": "něčím ucpat ty díry, aby vám tam nezapadla ta zahnutá ocel.",
-      "text": "plug those holes with something so that that hooked steel wouldn't get stuck there.",
-      "tagged": "[proclaiming, slowly, savoring every word] plug those holes with something so that that hooked steel wouldn't get stuck there.",
+      "text": "plug those holes with something so the hooked steel won't get stuck there.",
+      "tagged": "[proclaiming, slowly, savoring every word] plug those holes with something so the hooked steel won't get stuck there.",
       "czSec": 6.92,
       "note": "Czech: loud, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },
@@ -182,8 +182,8 @@
     "dir-hs-konec7": {
       "speaker": "city-ruler",
       "cz": "opravdu pořádně se nad tím zamyslet.",
-      "text": "start to think about it really hard.",
-      "tagged": "[proclaiming, slowly, savoring every word] start to think about it really hard.",
+      "text": "think really hard about it.",
+      "tagged": "[proclaiming, slowly, savoring every word] think really hard about it.",
       "czSec": 4.19,
       "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
     },

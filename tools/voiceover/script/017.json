@@ -5,16 +5,16 @@
     "dr1-m-dlouho": {
       "speaker": "small",
       "cz": "Tahle loď tu asi leží už dlouho.",
-      "text": "This ship must sank long time ago.",
-      "tagged": "This ship must SANK, long time ago.",
+      "text": "This ship must have sunk a long time ago.",
+      "tagged": "This ship must have sunk a LONG time ago.",
       "czSec": 2.39,
       "note": "Czech: low for her (z -1.1), quiet, narrow range, fast: a quiet first look. No tag, SANK in capitals and a comma after it: the FFT's grammar slip was heard as \"sink\" six times with [quietly] (Whisper follows a prompt either way, so the vowel is ambiguous)"
     },
     "dr1-v-urcite": {
       "speaker": "big",
       "cz": "Určitě. Je to jeden z raných drakarů. Podle tvaru hlavy, počtu závitů a barvy vody soudím, že patřil dědečkovi Erika Rudého.",
-      "text": "Definitely. It's one of the earliest drakkars. Judging by the shape of the head, number of spirals and color of the water I think it belonged to the grandfather of Eric the Red.",
-      "tagged": "[matter-of-fact] Definitely. It's one of the earliest drakkars. Judging by the shape of the head, number of spirals and color of the water I think it belonged to the grandfather of Eric the Red.",
+      "text": "Definitely. It's one of the earliest drakkars. Judging by the shape of the head, the number of spirals and the color of the water, I'd say it belonged to the grandfather of Eric the Red.",
+      "tagged": "[matter-of-fact] Definitely. It's one of the earliest drakkars. Judging by the shape of the head, the number of spirals and the color of the water, I'd say it belonged to the grandfather of Eric the Red.",
       "czSec": 10.91,
       "note": "Czech: three pauses, even: the expert's pedantic verdict"
     },
@@ -61,8 +61,8 @@
     "dr1-x-erik": {
       "speaker": "dragon-head",
       "cz": "Vždycky jsem si myslel, že jsem byl rybářský člun Erika Nepřipraveného... Ale dnes jsem se konečně dozvěděl pravdu. Nu což, nikdy není pozdě začít nový život!",
-      "text": "I always thought I am the fishing boat of Eric the Unready... But today I learned the truth. Yes, it's never too late to start a new life!",
-      "tagged": "[matter-of-fact] I always thought I am the fishing boat of Eric the Unready... But today I learned the truth. Yes, it's never too late to start a new life!",
+      "text": "I always thought I was the fishing boat of Eric the Unready... But today I learned the truth. Oh well, it's never too late to start a new life!",
+      "tagged": "[matter-of-fact] I always thought I was the fishing boat of Eric the Unready... But today I learned the truth. Oh well, it's never too late to start a new life!",
       "czSec": 8.67,
       "note": "Czech: the dragon figurehead answers the big fish's guesses: deep (85 Hz), monotone (3 st), very fast (6.8 syl/s), two pauses"
     },
@@ -77,8 +77,8 @@
     "dr-m-nedycha": {
       "speaker": "small",
       "cz": "Nedýchá nějak nemocně?",
-      "text": "Doesn't he seem to be breathing kind of strangely?",
-      "tagged": "[worried] Doesn't he seem to be breathing kind of strangely?",
+      "text": "Isn't he breathing kind of strangely?",
+      "tagged": "[worried] Isn't he breathing kind of strangely?",
       "czSec": 2.14,
       "note": "Czech: wide range (z +1.4), loud: worried"
     },
@@ -93,8 +93,8 @@
     "dr-v-nato": {
       "speaker": "big",
       "cz": "Na to, že tu musí být několik století, je celkem čilý.",
-      "text": "He doesn't look all that bad considering that he's been here for a few centuries.",
-      "tagged": "[deadpan] He doesn't look all that bad considering that he's been here for a few centuries.",
+      "text": "He doesn't look all that bad for a dog who's been here a few centuries.",
+      "tagged": "[deadpan] He doesn't look all that bad for a dog who's been here a few centuries.",
       "czSec": 3.92,
       "note": "Czech: flattest of his (range z -2), loud, fast: deadpan"
     },
@@ -338,8 +338,8 @@
     "dr-4-erik": {
       "speaker": "viking-youngster",
       "cz": "Už v-v-velký Erik měl c-c-cop!",
-      "text": "Even Erik the G-g-great Eric had a b-b-braid!",
-      "tagged": "[insisting] Even Erik the G-g-great Eric had a b-b-braid!",
+      "text": "Even the g-g-great Eric had a b-b-braid!",
+      "tagged": "[insisting] Even the g-g-great Eric had a b-b-braid!",
       "czSec": 4.55,
       "unchecked": "a stutter (Whisper drops it)",
       "note": "Czech: low for him (z -1.1), slow: insisting"

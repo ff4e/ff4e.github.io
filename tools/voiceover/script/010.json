@@ -5,8 +5,8 @@
     "pt1-m-parnicek": {
       "speaker": "small",
       "cz": "Hleďme. Výletní parníček.",
-      "text": "Look. The party boat.",
-      "tagged": "[mildly amused] Look. The party boat.",
+      "text": "Look. A party boat.",
+      "tagged": "[mildly amused] Look. A party boat.",
       "czSec": 3.2,
       "note": "Czech: slow (z -1.3), mid pitch: Hleďme — mildly amused at the boat"
     },
@@ -29,8 +29,8 @@
     "pt1-m-kostlivec": {
       "speaker": "small",
       "cz": "Možná, žes měl pravdu. Jsou to divní výletníci.",
-      "text": "Maybe, you were right. This is a strange picnic.",
-      "tagged": "[a little nervous] Maybe, you were right. This is a strange picnic.",
+      "text": "Maybe you were right. This is a strange picnic.",
+      "tagged": "[a little nervous] Maybe you were right. This is a strange picnic.",
       "czSec": 4.53,
       "note": "Czech: high (z +1.6), wide range (z +1.4): a skeleton has just appeared"
     },
@@ -53,8 +53,8 @@
     "pt1-m-vylezt2": {
       "speaker": "small",
       "cz": "Co jestli nás začnou honit.",
-      "text": "What if they start to pursue us?",
-      "tagged": "[anxious] What if they start to pursue us?",
+      "text": "What if they start chasing us?",
+      "tagged": "[anxious] What if they start chasing us?",
       "czSec": 2.52,
       "note": "Czech: high (z +1.1), loud, narrow range: anxious"
     },
@@ -69,8 +69,8 @@
     "pt1-v-pryc1": {
       "speaker": "big",
       "cz": "Radši na to nemysli a pohni sebou, ať jsme odsud co nejrychleji pryč.",
-      "text": "Stop thinking about it and move your fins so that we can get out of here.",
-      "tagged": "[a little impatient] Stop thinking about it and move your fins so that we can get out of here.",
+      "text": "Stop thinking about it. Move your fins and let's get out of here!",
+      "tagged": "[a little impatient] Stop thinking about it. Move your fins and let's get out of here!",
       "czSec": 4.37,
       "note": "Czech: fastest of his (z +1.4), quiet: brushing it off, keen to move on"
     },

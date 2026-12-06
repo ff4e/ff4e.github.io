@@ -21,16 +21,16 @@
     "pyr-m-plaz": {
       "speaker": "small",
       "cz": "Co se to tam plazí?",
-      "text": "What is that crawling around over there?",
-      "tagged": "[uneasily] What is that crawling around over there?",
+      "text": "What's that crawling over there?",
+      "tagged": "[uneasily] What's that crawling over there?",
       "czSec": 1.95,
       "note": "Czech: low (z -1.6), a huge range (24 st), slow, quiet: uneasy"
     },
     "pyr-v-druha": {
       "speaker": "big",
       "cz": "To přece nevidíš. Vždyť je to na druhé straně zdi.",
-      "text": "You can't see it from here? It's on the other side of wall.",
-      "tagged": "[patiently] You can't see it from here? It's on the other side of... WALL.",
+      "text": "You can't see it from here. It's on the other side of the wall.",
+      "tagged": "[patiently] You can't see it from here. It's on the other side of the wall.",
       "czSec": 4.6,
       "note": "Czech: brisk, 0.87 s pause: patient explanation. Fix round 1: the model added \"the\" before \"wall\" in 3 of 3 takes (the FFT leaves it out); WALL in capitals, still \"the wall\" (2 of 2). Fix round 2: a pause before WALL"
     },
@@ -77,8 +77,8 @@
     "pyr-m-dest": {
       "speaker": "small",
       "cz": "Co je asi napsáno na těch destičkách?",
-      "text": "What is it written on these tablets?",
-      "tagged": "[curiously] What is it written on these tablets?",
+      "text": "What is written on these tablets?",
+      "tagged": "[curiously] What is written on these tablets?",
       "czSec": 2.61,
       "note": "Czech: low (z -1), fast (z +1.8), quiet: curious"
     },

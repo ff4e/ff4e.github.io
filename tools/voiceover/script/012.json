@@ -29,8 +29,8 @@
     "pot-v-slus": {
       "speaker": "big",
       "cz": "Moc ti to sluší.",
-      "text": "It suits you well.",
-      "tagged": "[dryly] It suits you well.",
+      "text": "It really suits you.",
+      "tagged": "[dryly] It really suits you.",
       "czSec": 2.39,
       "note": "Czech: low (z -1.5), slow (z -1.8): a dry compliment on her hat"
     },
@@ -53,8 +53,8 @@
     "pot-m-klob": {
       "speaker": "small",
       "cz": "Tvůj klobouk taky ujde.",
-      "text": "Your stetson is quite good, too.",
-      "tagged": "[cheekily] Your stetson is quite good, too.",
+      "text": "Your stetson isn't bad, either.",
+      "tagged": "[cheekily] Your stetson isn't bad, either.",
       "czSec": 2.44,
       "note": "Czech: high (z +1.2), loud: a cheeky return compliment"
     },
@@ -101,8 +101,8 @@
     "pot-v-kras": {
       "speaker": "big",
       "cz": "A taky krásný.",
-      "text": "And a beatiful one, too.",
-      "tagged": "[proudly] And a beatiful one, too.",
+      "text": "And a beautiful one, too.",
+      "tagged": "[proudly] And a beautiful one, too.",
       "czSec": 1.95,
       "note": "Czech: highish, plain: a little proud of it. (The FFT spells it beatiful; the check accepts beautiful)"
     },
@@ -141,8 +141,8 @@
     "pot-m-zatuch": {
       "speaker": "small",
       "cz": "Páchne to tu zatuchlinou.",
-      "text": "The air in here smells so stale.",
-      "tagged": "[a little disgusted] The air in here smells so stale.",
+      "text": "It smells musty in here.",
+      "tagged": "[a little disgusted] It smells musty in here.",
       "czSec": 2.38,
       "note": "Czech: low (z -1.1), fastish: wrinkling her nose"
     },

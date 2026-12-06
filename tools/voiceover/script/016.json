@@ -5,8 +5,8 @@
     "sv-m-pomohli": {
       "speaker": "small",
       "cz": "To jsme si pomohli. Z batyskafu do tanku, to je jako ze sítě do podběráku.",
-      "text": "This is some improvement. From bathyscaph to tank, this is like from line to the net.",
-      "tagged": "[sarcastically] This is some improvement. From bathyscaph to tank, this is like from line to the net.",
+      "text": "Some improvement. From bathyscaph to tank. Out of the net and into the frying pan!",
+      "tagged": "[sarcastically] Some improvement. From bathyscaph to tank. Out of the net and into the frying pan!",
       "czSec": 5.92,
       "note": "Czech: wide range (z +1), a pause: sarcastic"
     },
@@ -21,32 +21,32 @@
     "sv-m-utecha": {
       "speaker": "small",
       "cz": "To je jen slabá útěcha.",
-      "text": "This is but little consolation.",
-      "tagged": "[flatly] This is but little consolation.",
+      "text": "That's little consolation.",
+      "tagged": "[flatly] That's little consolation.",
       "czSec": 2.22,
       "note": "Czech: high, very narrow range (z -1.9), loud: flat"
     },
     "sv-v-chtel": {
       "speaker": "big",
       "cz": "Vlasntě jsem si vždycky chtěl prohlédnout tank zevnitř.",
-      "text": "Thinking about it, I always wanted to see the tank from within.",
-      "tagged": "[thoughtfully] Thinking about it, I always wanted to see the tank from within.",
+      "text": "Come to think of it, I've always wanted to see the inside of a tank.",
+      "tagged": "[thoughtfully] Come to think of it, I've always wanted to see the inside of a tank.",
       "czSec": 3.41,
       "note": "Czech: his lowest (z -2.1), quiet (z -1.6), wide range: musing"
     },
     "sv-m-doscasu": {
       "speaker": "small",
       "cz": "Na to teď budeš mít času víc než dost.",
-      "text": "It seems you will have plenty of opportunity to do this.",
-      "tagged": "[wryly] It seems you will have plenty of opportunity to do this.",
+      "text": "You'll have more than enough time for that now.",
+      "tagged": "[wryly] You'll have more than enough time for that now.",
       "czSec": 2.68,
       "note": "Czech: wide range, fastish: wry"
     },
     "sv-m-tank": {
       "speaker": "small",
       "cz": "Jak se asi dostal ten tank do moře?",
-      "text": "How did this tank got into the sea?",
-      "tagged": "[curious] How did this tank got into the sea?",
+      "text": "How did this tank get into the sea?",
+      "tagged": "[curious] How did this tank get into the sea?",
       "czSec": 3.09,
       "note": "Czech: very high (z +1.8), quiet (z -1.8), slow: wondering"
     },
@@ -61,8 +61,8 @@
     "sv-m-kecy": {
       "speaker": "small",
       "cz": "Mořský obojživelný tank? Úplně to vidím před sebou: za bezměsíčné noci se k pobřeží omývanému vlnami šírého oceánu blíží les šnorchlů... a na písečné pláže vyjíždějí první obrněnci... konsternovaní obránci nechápavě hledají loď, která je tu vysadila...",
-      "text": "Sea amphibious tank? Just imagine: On the moonless night, the uncomprehending defenders bewilderedly watch the forest of snorkels emerging from the surf, searching in vain for the landing craft...",
-      "tagged": "[mocking] Sea amphibious tank? [dramatic] Just imagine: On the moonless night, the uncomprehending defenders bewilderedly watch... the forest of snorkels emerging from the surf, searching in vain for the landing craft...",
+      "text": "A seagoing amphibious tank? Just imagine: on a moonless night, the bewildered defenders watch a forest of snorkels emerge from the surf... The first tanks roll onto the beach, but the defenders search in vain for the landing craft...",
+      "tagged": "[mocking] A seagoing amphibious tank? [dramatic] Just imagine: on a moonless night, the bewildered defenders watch a forest of snorkels emerge from the surf... The first tanks roll onto the beach, but the defenders search in vain for the landing craft...",
       "czSec": 19.25,
       "note": "Czech: loud (z +1.2), fast, five pauses (19 s): mocks his idea with a mock-epic war scene. A dramatic pause after watch: six takes were heard as \"watched the\" (with the line as a prompt Whisper hears \"watch\", so the join is ambiguous); WATCH in capitals did not help"
     },
@@ -77,32 +77,32 @@
     "sv-v-potopena": {
       "speaker": "big",
       "cz": "Možná je tu potopená výsadková loď.",
-      "text": "Maybe, there is sunken landing craft nearby.",
-      "tagged": "Maybe, there is sunken landing craft nearby.",
+      "text": "Maybe there is a sunken landing craft nearby.",
+      "tagged": "Maybe there is a sunken landing craft nearby.",
       "czSec": 2.77,
       "note": "Czech: fast (z +1.5), plain: no tag"
     },
     "sv-m-pravdepodob": {
       "speaker": "small",
       "cz": "To je pravděpodobné.",
-      "text": "It is possible.",
-      "tagged": "[grudgingly] It is possible.",
+      "text": "Sounds likely.",
+      "tagged": "[grudgingly] Sounds likely.",
       "czSec": 1.67,
       "note": "Czech: low (z -1.8), quiet, fast: grudging"
     },
     "sv-m-munice": {
       "speaker": "small",
       "cz": "Myslíš, že ta munice je ještě funkční?",
-      "text": "Do you think that this ammunition could harm us?",
-      "tagged": "[a little worried] Do you think that this ammunition could harm us?",
+      "text": "Do you think this ammunition is still live?",
+      "tagged": "[a little worried] Do you think this ammunition is still live?",
       "czSec": 2.74,
       "note": "Czech: wide range: worried"
     },
     "sv-v-nevim": {
       "speaker": "big",
       "cz": "Nevím. Každopádně se od ní budu držet radši dál.",
-      "text": "I don't know. But surely, I'll try to keep my distance from it.",
-      "tagged": "[warily] I don't know. But surely, I'll try to keep my distance from it.",
+      "text": "I don't know. Either way, I'd rather keep my distance from it.",
+      "tagged": "[warily] I don't know. Either way, I'd rather keep my distance from it.",
       "czSec": 4.23,
       "note": "Czech: loud (z +1.1), a pause after Nevím: wary"
     },
@@ -117,8 +117,8 @@
     "sv-m-ven": {
       "speaker": "small",
       "cz": "Abychom po něm vylezli ven? Vždyť máme jen ploutve.",
-      "text": "To climb out? But we have only fins.",
-      "tagged": "[doubtful] To climb out? But we have only fins.",
+      "text": "To climb out? But we only have fins.",
+      "tagged": "[doubtful] To climb out? But we only have fins.",
       "czSec": 4.2,
       "note": "Czech: narrow range, slow, a pause: doubtful"
     },

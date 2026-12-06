@@ -5,8 +5,8 @@
     "vrak-v-vraky0": {
       "speaker": "big",
       "cz": "Ty vraky lodí jsou čím dál drzejší.",
-      "text": "These shipwrecs grow more and more arrogant.",
-      "tagged": "[grumbling] These shipwrecs grow more and more arrogant.",
+      "text": "These shipwrecks grow more and more arrogant.",
+      "tagged": "[grumbling] These shipwrecks grow more and more arrogant.",
       "czSec": 4.74,
       "note": "Czech: high for him (z +1.2), wide range, slow (rate z -1.2): a drawn-out grumble"
     },
@@ -21,8 +21,8 @@
     "vrak-v-vraky2": {
       "speaker": "big",
       "cz": "Ach jo, zase se někde potopila loď. Už mám těch vraků dost!",
-      "text": "Oh my, another ship sank. It really makes me itchy.",
-      "tagged": "[sighs] Oh my... another ship sank. It really makes me itchy.",
+      "text": "Oh my, another ship sank. I'm really fed up with these wrecks.",
+      "tagged": "[sighs] Oh my... another ship sank. I'm really fed up with these wrecks.",
       "czSec": 6.18,
       "note": "Czech: slow (rate z -1.2), 0.71 s pause after \"Ach jo\": a weary sigh, then fed up"
     },
@@ -61,16 +61,16 @@
     "vrak-m-kupovat1": {
       "speaker": "small",
       "cz": "To máš z toho, že koupíš každou knížku, kterou vidíš.",
-      "text": "You buy every book you can lay your hand on and now you have problems.",
-      "tagged": "[teasing] You buy every book you can lay your hand on and now you have problems.",
+      "text": "That's what you get for buying every book you see.",
+      "tagged": "[teasing] That's what you get for buying every book you see.",
       "czSec": 4.18,
       "note": "Czech: widest range (30 st, z +2.8), slow: sing-song teasing"
     },
     "vrak-m-naco": {
       "speaker": "small",
       "cz": "Na co ti všechny jsou?",
-      "text": "Why do you have to have so many of them?",
-      "tagged": "[incredulous] Why do you have to have so many of them?",
+      "text": "Why do you need so many books?",
+      "tagged": "[incredulous] Why do you need so many books?",
       "czSec": 1.75,
       "note": "Czech: very high (z +3.3), quiet: an incredulous question"
     },
@@ -125,8 +125,8 @@
     "vrak-m-knihy6": {
       "speaker": "small",
       "cz": "Co Daniken netušil.",
-      "text": "Outreaching Daniken.",
-      "tagged": "Outreaching Daniken.",
+      "text": "What Daniken Didn't Know.",
+      "tagged": "What Daniken Didn't Know.",
       "czSec": 2.15,
       "note": "Czech: low, narrow: reading off a title, untagged"
     },
@@ -181,16 +181,16 @@
     "vrak-m-pohadky": {
       "speaker": "small",
       "cz": "Nikdy! Moje oblíbené pohádky!",
-      "text": "Never! My lovely fairy-tales.",
-      "tagged": "[indignant] Never! My lovely fairy-tales!",
+      "text": "Never! My favourite fairy-tales!",
+      "tagged": "[indignant] Never! My favourite fairy-tales!",
       "czSec": 3.25,
       "note": "Czech: high (z +0.7), loud, slow: an indignant refusal"
     },
     "vrak-v-nevejdu0": {
       "speaker": "big",
       "cz": "Sem se neschovám.",
-      "text": "I can't hide myself here.",
-      "tagged": "I can't hide myself here.",
+      "text": "I can't hide here.",
+      "tagged": "I can't hide here.",
       "czSec": 1.78,
       "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself | 2026-11-22 studio: tags \"[quietly] I can't hide myself here.\" -> \"I can't hide myself here.\""
     },
@@ -213,16 +213,16 @@
     "vrak-m-cteni1": {
       "speaker": "small",
       "cz": "Kdybys místo čtení o nesmyslech trochu sportoval, vešel by ses tam.",
-      "text": "If you did some work-outs instead of reading about silly affairs you could fit yourself in.",
-      "tagged": "[cheekily] If you did some work-outs instead of reading about silly affairs you could fit yourself in.",
+      "text": "If you worked out instead of reading nonsense, you'd fit in there.",
+      "tagged": "[cheekily] If you worked out instead of reading nonsense, you'd fit in there.",
       "czSec": 4.34,
       "note": "Czech: fast (rate z +1.4), wider range: a cheeky dig at his size"
     },
     "vrak-m-cteni2": {
       "speaker": "small",
       "cz": "Říkala jsem ti, ať nekupuješ ten Velký slovník abnormálních výrazů.",
-      "text": "I told you not to buy that Compleate Dictionary of Abnormal.",
-      "tagged": "[reproachfully] I told you not to buy that Compleate Dictionary of Abnormal.",
+      "text": "I told you not to buy that Complete Dictionary of Abnormal Terms.",
+      "tagged": "[reproachfully] I told you not to buy that Complete Dictionary of Abnormal Terms.",
       "czSec": 4.6,
       "note": "Czech: fast (rate z +1.8), narrow (z -1.2), louder: a reproachful told-you-so"
     },
@@ -237,8 +237,8 @@
     "vrak-m-predmety": {
       "speaker": "small",
       "cz": "Jsou tu jen dva předměty, se kterými má smysl hýbat.",
-      "text": "There are only two objects here which we can move with any results.",
-      "tagged": "[matter-of-fact] There are only two objects here which we can move with any results.",
+      "text": "There are only two objects here worth moving.",
+      "tagged": "[matter-of-fact] There are only two objects here worth moving.",
       "czSec": 3.83,
       "note": "Czech: average, even: a matter-of-fact hint"
     },
@@ -269,24 +269,24 @@
     "vrak-v-snek": {
       "speaker": "big",
       "cz": "Nemůžeš toho šneka posunout sem ke mně?",
-      "text": "Can't you push that snail to me?",
-      "tagged": "Can't you push that snail to me?",
+      "text": "Could you push that snail over to me?",
+      "tagged": "Could you push that snail over to me?",
       "czSec": 2.77,
       "note": "Czech: average, brisk: a plain request, untagged"
     },
     "vrak-m-ocel": {
       "speaker": "small",
       "cz": "Jak se tam mám asi dostat, přes tu ocel?!",
-      "text": "How am I to get there through that steel?!",
-      "tagged": "[muttering] How am I to get there... through that steel?!",
+      "text": "How am I supposed to get past that steel?!",
+      "tagged": "[muttering] How am I supposed to get past that steel?!",
       "czSec": 3.27,
       "note": "Czech: very quiet (z -2.1), 0.28 s pause: a grumbled objection"
     },
     "vrak-m-restart": {
       "speaker": "small",
       "cz": "Co takhle restartovat a zkusit to znovu?",
-      "text": "What about restarting and trying it again from the scratch?",
-      "tagged": "[lightly] What about restarting and trying it again from the scratch?",
+      "text": "How about we restart and try again?",
+      "tagged": "[lightly] How about we restart and try again?",
       "czSec": 2.61,
       "note": "Czech: quiet (z -1.6), fastest (rate z +2.5): a light, offhand suggestion"
     }

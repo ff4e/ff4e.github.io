@@ -5,8 +5,8 @@
     "sec-v-ven0": {
       "speaker": "big",
       "cz": "Jsem tu zavřený.",
-      "text": "I am closed here.",
-      "tagged": "[calling out] I am closed here.",
+      "text": "I'm trapped in here.",
+      "tagged": "[calling out] I'm trapped in here.",
       "czSec": 2.79,
       "note": "Czech: loud, slow (z -1.3): calling out from the closed room"
     },
@@ -21,16 +21,16 @@
     "sec-v-ven2": {
       "speaker": "big",
       "cz": "Jak se odtud mám dostat?",
-      "text": "How I can get out of here?",
-      "tagged": "[calling out] How I can get out of here?",
+      "text": "How can I get out of here?",
+      "tagged": "[calling out] How can I get out of here?",
       "czSec": 3.01,
       "note": "Czech: a wide range (z +1.8), loud: calling out"
     },
     "sec-m-ven0": {
       "speaker": "small",
       "cz": "No vidíš, jsi venku.",
-      "text": "See, now you got out.",
-      "tagged": "[pleased] See, now you got out.",
+      "text": "See, you're out now.",
+      "tagged": "[pleased] See, you're out now.",
       "czSec": 2.96,
       "note": "Czech: slow (z -1.9), a wide range, short pause: pleased"
     },
@@ -45,24 +45,24 @@
     "sec-v-zavreny": {
       "speaker": "big",
       "cz": "Jsem zavřený v místnosti bez dveří!",
-      "text": "I am closed in a room without doors!",
-      "tagged": "[frustrated] I am closed in a room without doors!",
+      "text": "I am trapped in a room without doors!",
+      "tagged": "[frustrated] I am trapped in a room without doors!",
       "czSec": 3.54,
       "note": "Czech: high for him, loud: frustrated"
     },
     "sec-m-kamen": {
       "speaker": "small",
       "cz": "Zkus, jestli neuvolníš nějaký kámen ve zdi!",
-      "text": "Try to loosen some stone in the wall.",
-      "tagged": "[calling back] Try to loosen some stone in the wall.",
+      "text": "Try to loosen a stone in the wall.",
+      "tagged": "[calling back] Try to loosen a stone in the wall.",
       "czSec": 4.23,
       "note": "Czech: high (z +1.6), loud: calling back to him"
     },
     "sec-m-krab": {
       "speaker": "small",
       "cz": "Nezdá se ti ten krab poněkud úchylný?",
-      "text": "Isn't that crab little bit strange?",
-      "tagged": "[suspiciously] Isn't that crab... LITTLE bit strange?",
+      "text": "Isn't that crab a little bit strange?",
+      "tagged": "[suspiciously] Isn't that crab a little bit strange?",
       "czSec": 3.45,
       "note": "Czech: low for her, average: suspicious. Fix round 1: the model added \"a\" before \"little\" in 3 of 3 takes (the FFT leaves it out); a pause and LITTLE in capitals, as for room 25's \"of... WALL\"",
       "unchecked": "Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\""
@@ -102,16 +102,16 @@
     "sec-v-normalni1": {
       "speaker": "big",
       "cz": "Je trochu zvláštní...",
-      "text": "Yes, it's little weird.",
-      "tagged": "[flatly] Yes, it's LITTLE-weird.",
+      "text": "Yes, it's a little weird.",
+      "tagged": "[flatly] Yes, it's a little weird.",
       "czSec": 2.19,
       "note": "Czech: very low (93 Hz, z -1.8), flat (z -2), quiet (z -2.3): flat. Fix round 1: \"a little\" in 3 of 3 takes; a pause and LITTLE in capitals, still \"a little\" (2 of 2, no pause made). Fix round 2: hyphenated LITTLE-weird"
     },
     "sec-m-balonky": {
       "speaker": "small",
       "cz": "Ještě, že tu jsou všechny ty balónky.",
-      "text": "We should be glad we got all those balls.",
-      "tagged": "[cheerfully] We should be glad we got all those balls.",
+      "text": "Good thing all those balloons are here.",
+      "tagged": "[cheerfully] Good thing all those balloons are here.",
       "czSec": 2.76,
       "note": "Czech: a wide range (z +1.8), brisk: cheerful"
     },
@@ -126,16 +126,16 @@
     "sec-v-pocit": {
       "speaker": "big",
       "cz": "Mám pocit, že nám něco uniká.",
-      "text": "I have a feeling that I am missing something.",
-      "tagged": "[uneasily] I have a feeling that I am missing something.",
+      "text": "I have a feeling that we're missing something.",
+      "tagged": "[uneasily] I have a feeling that we're missing something.",
       "czSec": 3.04,
       "note": "Czech: loud (z +1): uneasy"
     },
     "sec-m-pocity": {
       "speaker": "small",
       "cz": "Tvoje pocity... radši přemýšlej jak ven.",
-      "text": "Your feeling... think about how to get us out.",
-      "tagged": "[dismissively] Your feeling... think about how to get us out.",
+      "text": "You and your feelings... Think about how to get us out.",
+      "tagged": "[dismissively] You and your feelings... Think about how to get us out.",
       "czSec": 4.34,
       "note": "Czech: slowish, 0.28 s pause after \"Tvoje pocity...\": dismissive"
     },
@@ -150,24 +150,24 @@
     "sec-v-oci": {
       "speaker": "big",
       "cz": "Jejich oči se pohybují společně. Jako by je řídila nějaká společná superinteligence.",
-      "text": "Their eyes move in accord with each other. As if they are controlled by some common superconsciousness.",
-      "tagged": "[ominously] Their eyes move in accord with each other. As if they are controlled by some common superconsciousness.",
+      "text": "Their eyes move in unison. As if they are controlled by some shared superintelligence.",
+      "tagged": "[ominously] Their eyes move in unison. As if they are controlled by some shared superintelligence.",
       "czSec": 6.48,
       "note": "Czech: fast (z +1.7), 0.49 s pause: an X-Files-style revelation"
     },
     "sec-m-program": {
       "speaker": "small",
       "cz": "Jistě, řídí je počítačový program. Stejně jako to vlnění vody kolem a tvoje hloupé řeči.",
-      "text": "But of course, they are controlled by computer program. Just like the undulating of water and your silly talk.",
-      "tagged": "[dryly] But of course, they are controlled by computer program. Just like the undulating of water and your silly talk.",
+      "text": "But of course, they are controlled by a computer program. Just like the ripples in the water and your silly talk.",
+      "tagged": "[dryly] But of course, they are controlled by a computer program. Just like the ripples in the water and your silly talk.",
       "czSec": 7.5,
       "note": "Czech: average, 0.43 s pause: dry mockery"
     },
     "sec-v-socha": {
       "speaker": "big",
       "cz": "To se ještě nestalo, aby ta socha celou dobu mlčela.",
-      "text": "Did we ever see a sculpture that would be silent for so long?",
-      "tagged": "[puzzled] Did we ever see a sculpture that would be silent for so long?",
+      "text": "That statue has never stayed silent for so long.",
+      "tagged": "[puzzled] That statue has never stayed silent for so long.",
       "czSec": 3.78,
       "note": "Czech: low (z -1.2), fast (z +1.4): puzzled"
     },
