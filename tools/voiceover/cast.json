@@ -760,7 +760,11 @@
       "generatedVoiceId": "yxl5kRFuKzmLRo4rTG9w",
       "voiceId": "yxl5kRFuKzmLRo4rTG9w",
       "note": "2026-12-07: room 50 (VLADOVA) — the boat hook on the cabin wall, which finishes the big fish's sentence (vl-x-site, '... and nets!'). Czech: 116 Hz, a wide 20.6 st, very slow and drawn out. Seed 5011 (mid-low): 108 / 108 / 91 Hz, too near the big fish; seed 5012 ('mid-range, a little nasal, somewhat higher than an ordinary baritone'): 122 / 144 / 119 Hz. Picked 5012 #2: 119 Hz, 15.8 st. Two design runs; one sample (11).",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-07T15:41:08.899Z"
+      }
     },
     "escargot": {
       "version": 1,
@@ -808,7 +812,11 @@
       "generatedVoiceId": "NTujrbmsvGHd239sQ7zT",
       "voiceId": "NTujrbmsvGHd239sQ7zT",
       "note": "2026-12-07: room 70 (DISKETA) — the cockroach on the giant floppy disk (talker 120: disk-x-nepohnes, mazany, jejda, au, uzne), cocky, then squeaking when trodden on; the big fish threatens to break off its pins. Czech: no measurable pitch at all (no voiced frames; energy below ~600 Hz in ~50 Hz pulses): a creaky, croaking vocal-fry voice. Seed 7001: 204 / 137 / 235 Hz, #0 and #2 bright and cartoonish. Picked #1: 137 Hz, the creakiest (32% voiced frames, against 47 / 38%), clear of the big fish (~100 Hz). One design run.",
-      "history": []
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-07T15:38:16.015Z"
+      }
     }
   }
 }

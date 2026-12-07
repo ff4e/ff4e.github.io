@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.459,
+  "creditsPerChar": 0.46,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1792,6 +1792,20 @@
       "usedBefore": 85202,
       "usedAfter": 85221,
       "charsSent": 44
+    },
+    {
+      "at": "2026-12-07T15:39:53.923Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 85335,
+      "usedAfter": 85615,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T15:41:03.005Z",
+      "command": "grumpy-computer robot candidates",
+      "usedBefore": 85615,
+      "usedAfter": 85726,
+      "charsSent": 252
     }
   ]
 }
