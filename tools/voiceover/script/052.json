@@ -1,0 +1,226 @@
+{
+  "room": 52,
+  "name": "REAKTOR",
+  "lines": {
+    "rea-m-proboha": {
+      "speaker": "small",
+      "cz": "Proboha, vidíš támhletu růžovou věc?",
+      "text": "My God, can you see that pink thing over there?",
+      "tagged": "[alarmed] My God, can you see that pink thing over there?",
+      "czSec": 3.65,
+      "note": "Czech: high (z +1.7), loud (z +1.6): alarmed"
+    },
+    "rea-v-coto": {
+      "speaker": "big",
+      "cz": "Co to může být?",
+      "text": "What could it be?",
+      "tagged": "[puzzled] What could it be?",
+      "czSec": 1.72,
+      "note": "Czech: narrow (z -1.4), slow: puzzled"
+    },
+    "rea-m-nevim": {
+      "speaker": "small",
+      "cz": "Nevím, ale je to odporné.",
+      "text": "I have no idea, but it's disgusting.",
+      "tagged": "[disgusted] I have no idea, but it's disgusting.",
+      "czSec": 3.09,
+      "note": "Czech: low, flat (z -1.3), a pause: disgusted"
+    },
+    "rea-m-comyslis": {
+      "speaker": "small",
+      "cz": "Co si myslíš o těch tyčích?",
+      "text": "What do you think about these rods?",
+      "tagged": "[curious] What do you think about these rods?",
+      "czSec": 2.03,
+      "note": "Czech: quiet (z -1.2), quick: curious"
+    },
+    "rea-v-patrne": {
+      "speaker": "big",
+      "cz": "Tohle jsou patrně palivové nebo regulační tyče reaktoru.",
+      "text": "They look like fuel rods or maybe control rods for the nuclear reactor.",
+      "tagged": "[confidently] They look like fuel rods or maybe control rods for the nuclear reactor.",
+      "czSec": 4.18,
+      "note": "Czech: high (z +1.7), quick: confident"
+    },
+    "rea-v-ledaze": {
+      "speaker": "big",
+      "cz": "Ledaže by ten reaktor pracoval na úplně jiném principu.",
+      "text": "Unless, of course, this reactor works on some completely different principle.",
+      "tagged": "[thoughtfully] Unless, of course, this reactor works on some completely different principle.",
+      "czSec": 3.9,
+      "note": "Much later. Czech: high (z +1.5), quick: an afterthought"
+    },
+    "rea-m-mohl": {
+      "speaker": "small",
+      "cz": "Mohl by to být nukleopartikulární megadisruptor s ultramezonovými urychlovači.",
+      "text": "It could, of course, be a nucleo-particle megadisruptor with ultramezon colliders.",
+      "tagged": "[playfully] It could, of course, be a nucleo-particle megadisruptor with ultramezon colliders.",
+      "czSec": 6.8,
+      "note": "Technobabble. Czech: high (z +1.6), quiet: playful"
+    },
+    "rea-v-tozni": {
+      "speaker": "big",
+      "cz": "To zní pravděpodobně…",
+      "text": "That sounds reasonable...",
+      "tagged": "[dryly] That sounds reasonable...",
+      "czSec": 1.83,
+      "note": "Czech: low, quiet, wide: dry"
+    },
+    "rea-m-anebo": {
+      "speaker": "small",
+      "cz": "A nebo to není vůbec reaktor.",
+      "text": "Then again, maybe this isn't a nuclear reactor.",
+      "tagged": "[thoughtfully] Then again, maybe this isn't a nuclear reactor.",
+      "czSec": 2.5,
+      "note": "Much later. Czech: quiet (z -1.2): thoughtful"
+    },
+    "rea-v-acoby": {
+      "speaker": "big",
+      "cz": "A co by to bylo?",
+      "text": "So what is it, then?",
+      "tagged": "[flatly] So what is it, then?",
+      "czSec": 1.67,
+      "note": "Czech: very narrow (z -1.9), low: flat"
+    },
+    "rea-m-cojavim": {
+      "speaker": "small",
+      "cz": "Co já vím? Barevná hudba? Dětská hračka? Střelnice?",
+      "text": "How should I know? A light show? A child's toy? A shooting gallery?",
+      "tagged": "[pondering] How should I know? A light show? A child's toy? A shooting gallery?",
+      "czSec": 7.73,
+      "note": "Czech: wide, very slow (z -1.9), long pauses between the guesses: pondering"
+    },
+    "rea-v-radeji": {
+      "speaker": "big",
+      "cz": "Raději bych se držel nějakého rozumného vysvětlení.",
+      "text": "I'd rather stick to a more rational explanation.",
+      "tagged": "[firmly] I'd rather stick to a more rational explanation.",
+      "czSec": 3.85,
+      "note": "Czech: loud (z +1.2), quick: firm"
+    },
+    "rea-m-jakmuzes": {
+      "speaker": "small",
+      "cz": "Jak můžeš vědět, co je rozumné vysvětlení?",
+      "text": "But how do you know what counts as a rational explanation?",
+      "tagged": "[challenging] But how do you know what counts as a rational explanation?",
+      "czSec": 3.61,
+      "note": "Czech: very wide (z +1.7): challenging"
+    },
+    "rea-v-kolik": {
+      "speaker": "big",
+      "cz": "Kolik procent létajících talířů má podle tebe na palubě střelnici? A kolik reaktor?",
+      "text": "Well, how many flying saucers do you think have a shooting gallery on board? And how many have a power plant?",
+      "tagged": "[patiently] Well, how many flying saucers do you think have a shooting gallery on board? And how many have a power plant?",
+      "czSec": 6.69,
+      "note": "Czech: wide, a pause before the second question: patient reasoning"
+    },
+    "rea-v-takvidis": {
+      "speaker": "big",
+      "cz": "Tak vidíš.",
+      "text": "You see?",
+      "tagged": "[quietly smug] You see?",
+      "czSec": 1.52,
+      "note": "After a pause. Czech: very quiet (z -1.8), very slow (z -2.1): quietly smug"
+    },
+    "rea-m-doufam": {
+      "speaker": "small",
+      "cz": "Doufám, že tím nezpůsobíme nějakou nežádoucí reakci.",
+      "text": "I hope we don't start some unpleasant reaction.",
+      "tagged": "[nervously] I hope we don't start some unpleasant reaction.",
+      "czSec": 3.66,
+      "note": "Pushing the rods. Czech: low, flat (z -1.4), loud, very quick (z +1.7): nervous"
+    },
+    "rea-v-nemudruj": {
+      "speaker": "big",
+      "cz": "Nemudruj a zasouvej tyče.",
+      "text": "Less talk. Just push the rods in.",
+      "tagged": "[impatiently] Less talk. Just push the rods in.",
+      "czSec": 2.81,
+      "note": "Czech: loud (z +1.3), high: impatient"
+    }
+  },
+  "scenes": [
+    {
+      "id": "pink",
+      "lines": [
+        "rea-m-proboha",
+        "rea-v-coto",
+        "rea-m-nevim"
+      ],
+      "delays": [
+        40,
+        14,
+        6
+      ],
+      "source": "src/rooms/reaktor.ts — the pink thing: addm(random(30)+20, proboha), addv(14, coto), addm(6, nevim), then its groan (rea-x-pldik, kept in Czech)"
+    },
+    {
+      "id": "rods-a",
+      "lines": [
+        "rea-m-comyslis",
+        "rea-v-patrne"
+      ],
+      "delays": [
+        35,
+        6
+      ],
+      "source": "src/rooms/reaktor.ts — zacni: addm(random(30)+20, comyslis), addv(6, patrne)"
+    },
+    {
+      "id": "rods-b",
+      "lines": [
+        "rea-v-ledaze",
+        "rea-m-mohl",
+        "rea-v-tozni"
+      ],
+      "delays": [
+        95,
+        35,
+        6
+      ],
+      "source": "src/rooms/reaktor.ts — addv(random(130)+30, ledaze), addm(random(70), mohl), addv(6, tozni)"
+    },
+    {
+      "id": "rods-c",
+      "lines": [
+        "rea-m-anebo",
+        "rea-v-acoby",
+        "rea-m-cojavim"
+      ],
+      "delays": [
+        120,
+        2,
+        12
+      ],
+      "source": "src/rooms/reaktor.ts — addm(random(200)+20, anebo), addv(2, acoby), addm(12, cojavim)"
+    },
+    {
+      "id": "rods-d",
+      "lines": [
+        "rea-v-radeji",
+        "rea-m-jakmuzes",
+        "rea-v-kolik",
+        "rea-v-takvidis"
+      ],
+      "delays": [
+        12,
+        5,
+        4,
+        20
+      ],
+      "source": "src/rooms/reaktor.ts — addv(random(20)+2, radeji), addm(5, jakmuzes), addv(4, kolik), addv(random(10)+15, takvidis)"
+    },
+    {
+      "id": "push",
+      "lines": [
+        "rea-m-doufam",
+        "rea-v-nemudruj"
+      ],
+      "delays": [
+        9,
+        5
+      ],
+      "source": "src/rooms/reaktor.ts — a rod pushed in: addm(9, doufam), addv(5, nemudruj)"
+    }
+  ]
+}
