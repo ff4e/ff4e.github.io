@@ -63,6 +63,9 @@ every scene that contains an unapproved voice, and `status` lists what is waitin
 | **N** | a note on what should change ("older", "less cartoonish"); free, and the next design uses it |
 | **D** | design three new previews from an edited description and text; **use this one** makes a preview the voice |
 
+To approve several voices at once, tick them in the side list and press **Approve ticked** (or
+`npm run vo -- voice approve <speaker…>`).
+
 Approval belongs to a version. A newly picked design (version + 1) must be heard and approved again, and its lines
 turn stale.
 

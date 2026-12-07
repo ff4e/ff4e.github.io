@@ -6,6 +6,7 @@
  * samples — the voice speaking the character's own lines (its existing takes where there are
  * any, otherwise a few short generations). Then:
  *  - approve          the voice's lines may be generated (`generate` holds them back until then)
+ *  - approve-many     the same for several voices at once (ticked in the side list)
  *  - note             what should change, for whoever designs the next version; free
  *  - design again     three new previews from an edited description; "use this one" makes it the
  *                     voice (version + 1: its lines turn stale and need approval again)
@@ -216,8 +217,21 @@ export async function voiceRoutes(u: URL, req: IncomingMessage, res: ServerRespo
   }
   let raw = '';
   for await (const c of req) raw += String(c);
-  const b = JSON.parse(raw || '{}') as { speaker: string; note?: string; description?: string; text?: string; seed?: number; run?: string; k?: number };
+  const b = JSON.parse(raw || '{}') as { speaker: string; speakers?: string[]; note?: string; description?: string; text?: string; seed?: number; run?: string; k?: number };
   const cast = loadCast();
+  if (p === '/api/voice/approve-many') {
+    const list = b.speakers ?? [];
+    const bad = list.filter((sp) => !cast.voices[sp] || cast.voices[sp]!.original);
+    if (!list.length || bad.length) return send(400, { error: bad.length ? `cannot approve: ${bad.join(', ')}` : 'no voices' }), true;
+    const at = new Date().toISOString();
+    for (const sp of list) {
+      const x = cast.voices[sp]!;
+      x.approved = { version: x.version, at };
+      delete x.feedback;
+    }
+    saveCast(cast);
+    return send(200, { ok: true, approved: list.length }), true;
+  }
   const v = cast.voices[b.speaker];
   if (!v) return send(404, { error: 'unknown voice' }), true;
   const now = new Date().toISOString();

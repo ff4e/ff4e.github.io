@@ -10,7 +10,7 @@
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
  *   npm run vo -- pack [room…]                        English room packages for the game's ?voice=en switch (public/data/Sound/en, not committed)
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
- *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker>
+ *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker…>
  *   npm run vo -- voice original <speaker> --reason "…"   keep the character's Czech recording (no --reason: undo)
  *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
  *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
@@ -197,11 +197,16 @@ async function voice(sub: string | undefined, args: string[]): Promise<void> {
     await ensureVoices(cast, args.length ? args : Object.keys(cast.voices));
   } else if (sub === 'approve') {
     const cast = loadCast();
-    const v = cast.voices[args[0]!];
-    if (!v) throw new Error(`no voice "${args[0]}"`);
-    v.approved = { version: v.version, at: new Date().toISOString() };
+    if (!args.length) throw new Error('vo voice approve <speaker…>');
+    const missing = args.filter((a) => !cast.voices[a]);
+    if (missing.length) throw new Error(`no voice ${missing.map((m) => `"${m}"`).join(', ')}`);
+    const at = new Date().toISOString();
+    for (const a of args) {
+      const v = cast.voices[a]!;
+      v.approved = { version: v.version, at };
+      console.log(`"${a}" v${v.version} approved; its lines can be generated.`);
+    }
     saveCast(cast);
-    console.log(`"${args[0]}" v${v.version} approved; its lines can be generated.`);
   } else if (sub === 'original') {
     const cast = loadCast();
     const v = cast.voices[args[0]!];

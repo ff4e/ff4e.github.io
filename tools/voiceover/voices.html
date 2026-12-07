@@ -29,7 +29,7 @@
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const st = { voices: [], i: 0, mode: null };
+const st = { voices: [], i: 0, mode: null, picked: new Set() };
 const player = $('#player');
 
 async function api(path, body) {
@@ -58,12 +58,30 @@ async function act(path, body, working) {
 }
 function go(d) { st.i = Math.min(st.voices.length - 1, Math.max(0, st.i + d)); st.mode = null; render(); }
 
+const waiting = (v) => status(v) === 'todo' || status(v) === 'fix';
+// Bulk approval: tick waiting voices in the side list, then approve them together.
+async function approvePicked() {
+  const list = [...st.picked];
+  if (!list.length || !confirm(`Approve ${list.length} voice(s)?\n${list.join(', ')}\nTheir lines can then be generated.`)) return;
+  try { await api('/api/voice/approve-many', { speakers: list }); } catch (e) { alert(e.message); }
+  st.picked.clear();
+  await load(st.voices[st.i]?.key);
+}
+function pickAll(on) { for (const v of st.voices.filter(waiting)) on ? st.picked.add(v.key) : st.picked.delete(v.key); render(); }
+
 function render() {
-  const todo = st.voices.filter((v) => status(v) === 'todo' || status(v) === 'fix').length;
-  $('#side').innerHTML = `<div style="padding:8px"><a href="/">Lines</a> · <b>Voices</b><br>${todo} voice(s) to review</div>` +
-    st.voices.map((v, i) => `<div class="v ${i === st.i ? 'cur' : ''}" data-i="${i}"><span class="dot ${status(v)}"></span><b>${esc(v.key)}</b>
+  const todo = st.voices.filter(waiting).length;
+  for (const k of [...st.picked]) if (!st.voices.some((v) => v.key === k && waiting(v))) st.picked.delete(k);
+  $('#side').innerHTML = `<div style="padding:8px"><a href="/">Lines</a> · <b>Voices</b><br>${todo} voice(s) to review
+    ${todo ? `<div style="margin-top:6px"><button onclick="pickAll(${st.picked.size < todo})">${st.picked.size < todo ? 'Tick all waiting' : 'Untick all'}</button>
+      <button class="primary" ${st.picked.size ? '' : 'disabled'} onclick="approvePicked()">✓ Approve ticked (${st.picked.size})</button></div>` : ''}</div>` +
+    st.voices.map((v, i) => `<div class="v ${i === st.i ? 'cur' : ''}" data-i="${i}">${waiting(v) ? `<input type="checkbox" data-k="${esc(v.key)}" ${st.picked.has(v.key) ? 'checked' : ''}> ` : ''}<span class="dot ${status(v)}"></span><b>${esc(v.key)}</b>
       <span class="note">v${v.version} · rooms ${v.rooms.join(', ') || '—'} · ${v.lineCount} lines</span></div>`).join('');
   document.querySelectorAll('#side div.v').forEach((d) => (d.onclick = () => { st.i = Number(d.dataset.i); st.mode = null; render(); }));
+  document.querySelectorAll('#side input[type=checkbox]').forEach((c) => {
+    c.onclick = (e) => e.stopPropagation();
+    c.onchange = () => { c.checked ? st.picked.add(c.dataset.k) : st.picked.delete(c.dataset.k); render(); };
+  });
   const v = st.voices[st.i];
   if (!v) return;
   history.replaceState(null, '', '#' + v.key);
