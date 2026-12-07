@@ -91,6 +91,8 @@ Object.assign(SAME as Record<string, string>, {
   escargoes: 'escargots',
   // room 52: the made-up "ultramezon" spelled the usual way, as one word or two (compared joined)
   ultrameson: 'ultramezon', meson: 'mezon',
+  // room 57: a long hush, "Shhhhh", which Whisper writes with fewer h's
+  shhhhh: 'shh',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.

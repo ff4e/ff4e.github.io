@@ -1,0 +1,510 @@
+{
+  "room": 57,
+  "name": "BANKA",
+  "lines": {
+    "bank-m-labolator1": {
+      "speaker": "small",
+      "cz": "Jsme asi v nějaké vědecké laboratoři.",
+      "text": "This must be some kind of laboratory.",
+      "tagged": "[curiously] This must be some kind of laboratory.",
+      "czSec": 2.64,
+      "note": "Czech: very wide (z +1.6), quick: curious"
+    },
+    "bank-m-labolator2": {
+      "speaker": "small",
+      "cz": "Vypadá to, že i UFO může mít vědeckou laboratoř na palubě.",
+      "text": "It seems that even UFOs can be equipped with an on-board lab.",
+      "tagged": "[amazed] It seems that even UFOs can be equipped with an on-board lab.",
+      "czSec": 4.32,
+      "note": "Czech: quick: amazed"
+    },
+    "bank-m-labolator3": {
+      "speaker": "small",
+      "cz": "Tohle vypadá na vědeckou laboratoř!",
+      "text": "This looks like a laboratory.",
+      "tagged": "[excitedly] This looks like a laboratory.",
+      "czSec": 2.53,
+      "note": "Czech: loud (z +1.2), quick (z +1.2): excited"
+    },
+    "bank-v-pokusy1": {
+      "speaker": "big",
+      "cz": "Koukám, že se tady provádějí dost podezřelé pokusy.",
+      "text": "These experiments seem quite suspicious to me.",
+      "tagged": "[suspiciously] These experiments seem quite suspicious to me.",
+      "czSec": 4.2,
+      "note": "Czech: high (z +1.6), narrow: suspicious"
+    },
+    "bank-v-pokusy2": {
+      "speaker": "big",
+      "cz": "Myslím, že se zde provádějí velmi podezřelé pokusy.",
+      "text": "I think someone's running some rather suspicious experiments here.",
+      "tagged": "[warily] I think someone's running some rather suspicious experiments here.",
+      "czSec": 3.88,
+      "note": "Czech: quick (z +1.2): wary"
+    },
+    "bank-m-jejda": {
+      "speaker": "small",
+      "cz": "Jejda, co je tohle?!?",
+      "text": "My gosh, what's this?!?",
+      "tagged": "[startled] My gosh, what's this?!?",
+      "czSec": 2.17,
+      "note": "A creature dies near her. Czech: quiet (z -1.3), slow: startled"
+    },
+    "bank-v-zije": {
+      "speaker": "big",
+      "cz": "Všude to tady žije.",
+      "text": "Everything's alive here.",
+      "tagged": "[uneasily] Everything's alive here.",
+      "czSec": 1.94,
+      "note": "Czech: even: uneasy"
+    },
+    "bank-m-nerus": {
+      "speaker": "small",
+      "cz": "Neruš, vědecky zkoumám.",
+      "text": "Shhhhh, I'm doing scientific research.",
+      "tagged": "[importantly] Shhhhh, I'm doing scientific research.",
+      "czSec": 2.95,
+      "note": "After his remark. Czech: loud, wide, slow, a pause after the hush: self-important"
+    },
+    "bank-m-bojim": {
+      "speaker": "small",
+      "cz": "Trochu se bojím té věci za dveřmi...",
+      "text": "I'm a little bit afraid of that thing behind the door...",
+      "tagged": "[nervously] I'm a little bit afraid of that thing behind the door...",
+      "czSec": 2.54,
+      "note": "Czech: wide (z +1): nervous"
+    },
+    "bank-m-ocicka": {
+      "speaker": "small",
+      "cz": "Proč to má tři oči?",
+      "text": "Why does it have three eyes?",
+      "tagged": "[wondering] Why does it have three eyes?",
+      "czSec": 1.75,
+      "note": "Czech: very high (z +2), very wide (z +1.6), quiet (z -1.6): wondering"
+    },
+    "bank-v-pomoc": {
+      "speaker": "big",
+      "cz": "Nech toho tam dole a pojď mi radši pomoct!",
+      "text": "Stop what you're doing down there and come help me!",
+      "tagged": "[impatiently] Stop what you're doing down there and come help me!",
+      "czSec": 3.36,
+      "note": "Czech: high, loud: impatient"
+    },
+    "bank-m-organismy": {
+      "speaker": "small",
+      "cz": "Netušila jsem, že uvnitř UFA najdeme tolik živých organismů...",
+      "text": "I would never have thought that we'd find so many living things inside a UFO...",
+      "tagged": "[marveling] I would never have thought that we'd find so many living things inside a UFO...",
+      "czSec": 4.95,
+      "note": "Czech: quiet: marveling"
+    },
+    "bank-v-potvory": {
+      "speaker": "big",
+      "cz": "Je tady neuvěřitelné množství různých potvor!",
+      "text": "There are an incredible number of different creatures here!",
+      "tagged": "[astonished] There are an incredible number of different creatures here!",
+      "czSec": 3.92,
+      "note": "Czech: wide, slow: astonished"
+    },
+    "bank-v-mnozeni": {
+      "speaker": "big",
+      "cz": "Proboha, tady se něco strašně množí!",
+      "text": "My goodness, look at those things reproduce!",
+      "tagged": "[aghast] My goodness, look at those things reproduce!",
+      "czSec": 3.18,
+      "note": "Czech: wide (z +1.4), very quiet (z -1.9): aghast"
+    },
+    "bank-m-nesetkala": {
+      "speaker": "small",
+      "cz": "S tímto typem organismu jsem se ještě nesetkala.",
+      "text": "I've never seen this kind of organism before.",
+      "tagged": "[intrigued] I've never seen this kind of organism before.",
+      "czSec": 3.18,
+      "note": "Czech: narrow, quiet, quick: intrigued"
+    },
+    "bank-m-kouka": {
+      "speaker": "small",
+      "cz": "Pomoc, ono to na mne kouká!",
+      "text": "Help! It's looking at me!",
+      "tagged": "[frightened] Help! It's looking at me!",
+      "czSec": 2.62,
+      "note": "Czech: high (z +1.7), flat (z -1.6), loud (z +1.2): frightened"
+    },
+    "bank-m-fuj": {
+      "speaker": "small",
+      "cz": "Fuj.",
+      "text": "Yuck.",
+      "tagged": "[disgusted] Yuck.",
+      "czSec": 1.17,
+      "note": "Czech: very high (z +2.6), very slow (z -2.3): disgusted"
+    },
+    "bank-m-nervozni": {
+      "speaker": "small",
+      "cz": "Jsem z té ruky trochu nervózní...",
+      "text": "That hand gives me the creeps...",
+      "tagged": "[uneasily] That hand gives me the creeps...",
+      "czSec": 2.64,
+      "note": "Czech: very wide (z +1.4): uneasy"
+    },
+    "bank-m-zkumavka": {
+      "speaker": "small",
+      "cz": "Z té zkumavky je něco podezřelého cítit...",
+      "text": "This test tube smells strange...",
+      "tagged": "[suspiciously] This test tube smells strange...",
+      "czSec": 2.46,
+      "note": "Czech: wide, very quiet (z -1.8), quick (z +1.6): suspicious"
+    },
+    "bank-m-hlavakolem": {
+      "speaker": "small",
+      "cz": "Z toho všeho tady už mi jde hlava kolem...",
+      "text": "All of this is making my head spin...",
+      "tagged": "[wearily] All of this is making my head spin...",
+      "czSec": 3.23,
+      "note": "Czech: low, narrow (z -1.3), quiet (z -1.2): weary"
+    },
+    "bank-v-neproplavu1": {
+      "speaker": "big",
+      "cz": "Tudy neproplavu, budeme to muset odsunout.",
+      "text": "I can't swim through here. We're going to have to push this aside.",
+      "tagged": "[matter-of-factly] I can't swim through here. We're going to have to push this aside.",
+      "czSec": 4.02,
+      "note": "Czech: low, a pause: matter-of-fact"
+    },
+    "bank-v-neproplavu2": {
+      "speaker": "big",
+      "cz": "Tudy neproplavu, budeme to muset shodit.",
+      "text": "I can't swim through here. We're going to have to push this down.",
+      "tagged": "[resigned] I can't swim through here. We're going to have to push this down.",
+      "czSec": 3.49,
+      "note": "Czech: low: resigned"
+    },
+    "bank-v-nahazet": {
+      "speaker": "big",
+      "cz": "Budeme tam těch věcí muset naházet asi víc.",
+      "text": "We're going to need to throw more of these things over there.",
+      "tagged": "[thoughtfully] We're going to need to throw more of these things over there.",
+      "czSec": 3.48,
+      "note": "Czech: high (z +1.2), very wide (z +2): thinking it through"
+    },
+    "bank-v-jeste": {
+      "speaker": "big",
+      "cz": "Ještě.",
+      "text": "More.",
+      "tagged": "[whispering] More.",
+      "czSec": 1.25,
+      "note": "Czech: unvoiced, very quiet (z -2), very slow (z -3): whispered"
+    },
+    "bank-m-prohlednout": {
+      "speaker": "small",
+      "cz": "Musíme si tu všechno důkladně prohlédnout.",
+      "text": "We have to look over everything here very carefully.",
+      "tagged": "[eagerly] We have to look over everything here very carefully.",
+      "czSec": 2.83,
+      "note": "Czech: wide (z +1.2): eager"
+    },
+    "bank-v-vypad1": {
+      "speaker": "big",
+      "cz": "Raději bych rychle vypad’.",
+      "text": "I'd rather get out of here.",
+      "tagged": "[nervously] I'd rather get out of here.",
+      "czSec": 2.6,
+      "note": "Czech: flat (z -1.5): nervous"
+    },
+    "bank-v-vypad2": {
+      "speaker": "big",
+      "cz": "No, já bych nejraději už vypadl.",
+      "text": "You know, I'd really rather get out of here.",
+      "tagged": "[uneasily] You know, I'd really rather get out of here.",
+      "czSec": 2.65,
+      "note": "Czech: loud (z +1.6): uneasy"
+    },
+    "bank-v-flaska": {
+      "speaker": "big",
+      "cz": "Tahle flaška mi nedělá dobře.",
+      "text": "The odor from this bottle is making me sick.",
+      "tagged": "[queasily] The odor from this bottle is making me sick.",
+      "czSec": 2.37,
+      "note": "Czech: very low (z -2.1), flat (z -1.5): queasy"
+    },
+    "bank-m-rozbila": {
+      "speaker": "small",
+      "cz": "Jé, rozbila se...",
+      "text": "Ooops, it broke...",
+      "tagged": "[sheepishly] Ooops, it broke...",
+      "czSec": 2.8,
+      "note": "The bottle breaks. Czech: wide, very slow (z -1.9): sheepish"
+    },
+    "bank-m-tvorove": {
+      "speaker": "small",
+      "cz": "Myslím, že někteří ti tvorové tady jsou výsledkem genetických manipulací.",
+      "text": "I think that some of these creatures here are a result of genetic engineering.",
+      "tagged": "[seriously] I think that some of these creatures here are a result of genetic engineering.",
+      "czSec": 5.29,
+      "note": "Czech: even: serious"
+    },
+    "bank-m-prehnal1": {
+      "speaker": "small",
+      "cz": "Tohle někdo přehnal!",
+      "text": "This is just too much!",
+      "tagged": "[appalled] This is just too much!",
+      "czSec": 1.97,
+      "note": "At the skeleton. Czech: loud (z +1.1): appalled"
+    },
+    "bank-m-prehnal2": {
+      "speaker": "small",
+      "cz": "Tohle je tedy extrémně morbidní!",
+      "text": "Now that's extremely morbid!",
+      "tagged": "[disgusted] Now that's extremely morbid!",
+      "czSec": 2.96,
+      "note": "Czech: even: disgusted"
+    },
+    "bank-m-mrtvolka": {
+      "speaker": "small",
+      "cz": "Tahle mrtvolka mi připadá povědomá.",
+      "text": "This corpse looks familiar to me.",
+      "tagged": "[puzzled] This corpse looks familiar to me.",
+      "czSec": 2.52,
+      "note": "Czech: high (z +1), loud (z +1.4), quick: puzzled"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "bank-m-labolator1",
+        "bank-v-pokusy1"
+      ],
+      "delays": [
+        35,
+        10
+      ],
+      "source": "src/rooms/banka.ts — uvod: addm(random(42)+14, labolator<random 3>), then sometimes addv(10, pokusy<random 2>)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "bank-m-labolator2",
+        "bank-v-pokusy2"
+      ],
+      "delays": [
+        35,
+        10
+      ],
+      "source": "src/rooms/banka.ts — another pair"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "bank-m-labolator3"
+      ],
+      "delays": [
+        35
+      ],
+      "source": "src/rooms/banka.ts — the third intro line"
+    },
+    {
+      "id": "research",
+      "lines": [
+        "bank-v-zije",
+        "bank-m-nerus"
+      ],
+      "delays": [
+        25,
+        10
+      ],
+      "source": "src/rooms/banka.ts — addv(random(50), zije), then hnerus: addm(10, nerus) (also after pokusy or potvory)"
+    },
+    {
+      "id": "door",
+      "lines": [
+        "bank-m-bojim",
+        "bank-m-ocicka",
+        "bank-v-pomoc"
+      ],
+      "delays": [
+        10,
+        10,
+        15
+      ],
+      "source": "src/rooms/banka.ts — the small fish down by the door: addm(10, bojim), addm(10, ocicka) (2 in 3), addv(15, pomoc) (2 in 3)"
+    },
+    {
+      "id": "creatures-a",
+      "lines": [
+        "bank-v-potvory"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/banka.ts — at count kdy: addv(20, potvory) (1 in 3)"
+    },
+    {
+      "id": "creatures-b",
+      "lines": [
+        "bank-m-organismy"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/banka.ts — or addm(20, organismy)"
+    },
+    {
+      "id": "look-a",
+      "lines": [
+        "bank-m-prohlednout",
+        "bank-v-vypad1"
+      ],
+      "delays": [
+        20,
+        22
+      ],
+      "source": "src/rooms/banka.ts — at count kdy2 (3 in 5): addm(20, prohlednout), addv(22, vypad<random 2>)"
+    },
+    {
+      "id": "look-b",
+      "lines": [
+        "bank-m-prohlednout",
+        "bank-v-vypad2"
+      ],
+      "delays": [
+        20,
+        22
+      ],
+      "source": "src/rooms/banka.ts — the other answer (prohlednout repeated for context)"
+    },
+    {
+      "id": "genetics",
+      "lines": [
+        "bank-m-tvorove"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/banka.ts — or addm(20, tvorove)"
+    },
+    {
+      "id": "breeding",
+      "lines": [
+        "bank-m-nesetkala",
+        "bank-v-mnozeni"
+      ],
+      "delays": [
+        8,
+        25
+      ],
+      "source": "src/rooms/banka.ts — each fish up at the breeding creatures, on its own: addm(8, nesetkala), addv(25, mnozeni)"
+    },
+    {
+      "id": "eyes",
+      "lines": [
+        "bank-m-kouka",
+        "bank-m-fuj"
+      ],
+      "delays": [
+        2,
+        5
+      ],
+      "source": "src/rooms/banka.ts — passing the eyes: addm(2, kouka); near the moving eyes or the broken bottle: addm(5, fuj)"
+    },
+    {
+      "id": "hand",
+      "lines": [
+        "bank-m-nervozni"
+      ],
+      "delays": [
+        12
+      ],
+      "source": "src/rooms/banka.ts — the hand moves: addm(12, nervozni)"
+    },
+    {
+      "id": "tube",
+      "lines": [
+        "bank-m-zkumavka"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/banka.ts — near a test tube: addm(7, zkumavka)"
+    },
+    {
+      "id": "dizzy",
+      "lines": [
+        "bank-m-hlavakolem"
+      ],
+      "delays": [
+        42
+      ],
+      "source": "src/rooms/banka.ts — after most remarks: addm(42, hlavakolem)"
+    },
+    {
+      "id": "blocked",
+      "lines": [
+        "bank-v-neproplavu1",
+        "bank-v-neproplavu2"
+      ],
+      "delays": [
+        4,
+        4
+      ],
+      "source": "src/rooms/banka.ts — the big fish at x 40: addv(4, neproplavu<random 2>), one of the two"
+    },
+    {
+      "id": "throw",
+      "lines": [
+        "bank-v-nahazet",
+        "bank-v-jeste"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/banka.ts — 5 things in the pit: addv(5, nahazet); 7 things: addv(5, jeste)"
+    },
+    {
+      "id": "corpse-a",
+      "lines": [
+        "bank-m-mrtvolka",
+        "bank-m-prehnal1"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/banka.ts — near the skeleton: addm(1, mrtvolka) (2 in 3), addm(9, prehnal1 | prehnal2 | none)"
+    },
+    {
+      "id": "corpse-b",
+      "lines": [
+        "bank-m-mrtvolka",
+        "bank-m-prehnal2"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/banka.ts — the other remark (mrtvolka repeated for context)"
+    },
+    {
+      "id": "bottle",
+      "lines": [
+        "bank-v-flaska",
+        "bank-m-rozbila"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/banka.ts — the bottle moves: addv(10, flaska); it breaks: addm(5, rozbila) (50%)"
+    },
+    {
+      "id": "dead",
+      "lines": [
+        "bank-m-jejda"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/banka.ts — a creature dies near the small fish: addm(5, jejda)"
+    }
+  ]
+}
