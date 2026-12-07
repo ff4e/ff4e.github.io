@@ -1,0 +1,69 @@
+{
+  "kni-m-amfornictvi": {
+    "take": "ce21ca0538",
+    "recipe": "ebc60e30fdbf"
+  },
+  "kni-m-cetky": {
+    "take": "1e48284cd6",
+    "recipe": "03a6981d49c0",
+    "auto": true
+  },
+  "kni-m-hrncirstvi": {
+    "take": "2b04eaf5b8",
+    "recipe": "8defb63e0bf6",
+    "auto": true
+  },
+  "kni-m-hromado": {
+    "take": "9bddfefc37",
+    "recipe": "edb62a3e3715",
+    "auto": true
+  },
+  "kni-m-kramy": {
+    "take": "5335e3b8ea",
+    "recipe": "3f07ed357128"
+  },
+  "kni-m-mise": {
+    "take": "1e48284cd6",
+    "recipe": "66777e3bc3ea",
+    "auto": true
+  },
+  "kni-m-svicny": {
+    "take": "89179d600c",
+    "recipe": "b887eb19ba40",
+    "auto": true
+  },
+  "kni-m-tloustka": {
+    "take": "9bddfefc37",
+    "recipe": "9dee96538ce5",
+    "auto": true
+  },
+  "kni-v-amforstvi": {
+    "take": "2b04eaf5b8",
+    "recipe": "26eff2e0b2a1",
+    "auto": true
+  },
+  "kni-v-ber": {
+    "take": "89179d600c",
+    "recipe": "1532bf10971c",
+    "auto": true
+  },
+  "kni-v-padavko": {
+    "take": "9e55b42d48",
+    "recipe": "42e50eb19d21"
+  },
+  "kni-v-proc": {
+    "take": "1e48284cd6",
+    "recipe": "3f0e60a7b266",
+    "auto": true
+  },
+  "kni-v-prolezt": {
+    "take": "9bddfefc37",
+    "recipe": "5d603b9be578",
+    "auto": true
+  },
+  "kni-v-vypni": {
+    "take": "9bddfefc37",
+    "recipe": "97e5ae190e88",
+    "auto": true
+  }
+}

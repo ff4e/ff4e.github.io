@@ -98,6 +98,9 @@ Object.assign(SAME as Record<string, string>, {
   // room 60: "one hundred and nine objects" written "109" (compared joined), and "our player's obviously had",
   // the contraction of "has" heard as a plural
   '109': '1hundredand9', players: "player's",
+  // room 62: "pollywog" in its other spelling, the made-up "amphoraware" heard as "M4Aware", and "darned stuff",
+  // its d running into the s
+  polywog: 'pollywog', m4aware: 'amphoraware', darn: 'darned',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
