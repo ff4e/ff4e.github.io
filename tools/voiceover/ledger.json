@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.457,
+  "creditsPerChar": 0.459,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1673,6 +1673,62 @@
       "usedBefore": 81456,
       "usedAfter": 81522,
       "charsSent": 149
+    },
+    {
+      "at": "2026-12-07T13:30:59.682Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 81522,
+      "usedAfter": 81802,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T13:31:59.974Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 81802,
+      "usedAfter": 82082,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T13:32:45.440Z",
+      "command": "voice design disk-cockroach",
+      "usedBefore": 82082,
+      "usedAfter": 82365,
+      "charsSent": 283
+    },
+    {
+      "at": "2026-12-07T13:34:45.802Z",
+      "command": "generate 69 --max-credits 1500 --attempts 1",
+      "usedBefore": 82365,
+      "usedAfter": 82628,
+      "charsSent": 600
+    },
+    {
+      "at": "2026-12-07T13:35:06.568Z",
+      "command": "generate 69 --max-credits 300 --attempts 1",
+      "usedBefore": 82612,
+      "usedAfter": 82645,
+      "charsSent": 76
+    },
+    {
+      "at": "2026-12-07T13:35:25.352Z",
+      "command": "generate 69 --line pz-m-pocitace --max-credits 200 --attempts 2",
+      "usedBefore": 82612,
+      "usedAfter": 82645,
+      "charsSent": 76
+    },
+    {
+      "at": "2026-12-07T13:36:09.772Z",
+      "command": "voice samples grumpy-computer",
+      "usedBefore": 82694,
+      "usedAfter": 82734,
+      "charsSent": 90
+    },
+    {
+      "at": "2026-12-07T13:36:36.051Z",
+      "command": "voice samples grumpy-computer",
+      "usedBefore": 82694,
+      "usedAfter": 82771,
+      "charsSent": 84
     }
   ]
 }

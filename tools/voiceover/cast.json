@@ -785,6 +785,30 @@
       "voiceId": "jErm8O6XzUfnh2HiIVtt",
       "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108).",
       "history": []
+    },
+    "grumpy-computer": {
+      "version": 1,
+      "name": "FF4E grumpy-computer",
+      "description": "A man in his forties with a flat, cold, light mid-high voice, a little nasal, clearly higher than an ordinary man's voice; not deep, not warm, not raspy. He plays an old computer whose circuits are full of fish, which he has always hated: speaking very slowly in a dull, sour monotone, dragging out every word with weary disgust, a resentful machine. A plain, characterful man, natural, not a polished announcer. Neutral American accent. Clean recording.",
+      "designText": "Fish. I've always hated them. Slimy, wet, flapping things, dripping all over my motherboard. I was built to calculate, not to look after a pair of fish. And now my circuits are overloaded with them. Every bus, every register, every last byte of memory... full of fish. Disgusting.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 6902,
+      "generatedVoiceId": "Uwzen6lZnlTc3JyEH6CN",
+      "voiceId": "Uwzen6lZnlTc3JyEH6CN",
+      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs.",
+      "history": []
+    },
+    "disk-cockroach": {
+      "version": 1,
+      "name": "FF4E disk-cockroach",
+      "description": "A man in his fifties with a croaky, creaky, gurgling mid-range voice full of vocal fry, a little higher than an ordinary baritone and a little muffled; not deep, not booming, not warm. He plays a tiny cockroach living on a giant floppy disk: cocky and stubborn when pushed around, then whiny and grumpy when trodden on. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "You won't move me easily! Go on, push all you like, I've lived on this disk since before you were hatched. Oops! Darn! Hey, watch where you're putting your fins... Ow. Ouch! All right, all right, that was smart, I'll give you that. Now leave me alone, will you? A bug needs his rest.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 7001,
+      "generatedVoiceId": "NTujrbmsvGHd239sQ7zT",
+      "voiceId": "NTujrbmsvGHd239sQ7zT",
+      "note": "2026-12-07: room 70 (DISKETA) — the cockroach on the giant floppy disk (talker 120: disk-x-nepohnes, mazany, jejda, au, uzne), cocky, then squeaking when trodden on; the big fish threatens to break off its pins. Czech: no measurable pitch at all (no voiced frames; energy below ~600 Hz in ~50 Hz pulses): a creaky, croaking vocal-fry voice. Seed 7001: 204 / 137 / 235 Hz, #0 and #2 bright and cartoonish. Picked #1: 137 Hz, the creakiest (32% voiced frames, against 47 / 38%), clear of the big fish (~100 Hz). One design run.",
+      "history": []
     }
   }
 }
