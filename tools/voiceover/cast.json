@@ -750,7 +750,7 @@
       "note": "2026-12-07: room 50 (VLADOVA) — the talking skull in the captain's cabin, a scarf over its empty eye socket, chattering to the fish (vl-leb-kecy0-4). Czech: 108-125 Hz (median ~118), 9-18 st, unhurried. Seed 5001: 99 / 159 / 130 Hz, all word-perfect. Picked #2: 130 Hz, 14.4 st, the nearest to the Czech that stays clear of the big fish (~100 Hz). One design run (~270 credits); three samples (145).",
       "history": [],
       "feedback": {
-        "note": "The Czech original was more charismatic; the voice should speak more loudly. Redesigned (seed 5004: 116 / 162 / 115 Hz) with \"projects loudly, great charisma and swagger\"; the line tags now start with \"loudly\". Candidates: previews 0 and 2. Then: \"can you make there some accent? It's too polished.\" Seed 5005 with a thick West Country pirate accent, rough and gravelly: 84 / 160 / 137 Hz; samples for previews 2 and 0.",
+        "note": "The Czech original was more charismatic; the voice should speak more loudly. Redesigned (seed 5004: 116 / 162 / 115 Hz) with \"projects loudly, great charisma and swagger\"; the line tags now start with \"loudly\". Candidates: previews 0 and 2. Then: \"can you make there some accent? It's too polished.\" Seed 5005 with a thick West Country pirate accent, rough and gravelly: 84 / 160 / 137 Hz; samples for previews 2 and 0. Then: \"i want stronger accent.\" Seed 5006 (extremely heavy accent, dialect preview text): 161 / 256 / 202 Hz; and the line tags now start with \"thick pirate accent\". New samples for s5006 #0 and s5005 #2 (the latter replacing its earlier samples): word-perfect, but loud lines swing to ~240 Hz.",
         "at": "2026-12-07T16:00:00Z"
       }
     },

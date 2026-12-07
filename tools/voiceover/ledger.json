@@ -1869,6 +1869,20 @@
       "usedBefore": 87474,
       "usedAfter": 87786,
       "charsSent": 710
+    },
+    {
+      "at": "2026-12-07T16:03:35.905Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 87786,
+      "usedAfter": 87786,
+      "charsSent": 289
+    },
+    {
+      "at": "2026-12-07T16:04:37.129Z",
+      "command": "captain-skull strong accent",
+      "usedBefore": 88075,
+      "usedAfter": 88443,
+      "charsSent": 836
     }
   ]
 }
