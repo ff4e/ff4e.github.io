@@ -1,0 +1,118 @@
+{
+  "disk-m-depres": {
+    "take": "ca63f4c7a7",
+    "recipe": "d0e623f506a0",
+    "auto": true
+  },
+  "disk-m-nahrat": {
+    "take": "df5255fcff",
+    "recipe": "98c6f940cd13",
+    "auto": true
+  },
+  "disk-m-potvory": {
+    "take": "75f26493be",
+    "recipe": "97b4dbb54add",
+    "auto": true
+  },
+  "disk-m-sakra": {
+    "take": "df5255fcff",
+    "recipe": "88a8ac9c473c",
+    "auto": true
+  },
+  "disk-m-tady": {
+    "take": "61bea03198",
+    "recipe": "d81c842f6717",
+    "auto": true
+  },
+  "disk-m-tvorecci": {
+    "take": "75f26493be",
+    "recipe": "458e523b55af",
+    "auto": true
+  },
+  "disk-m-ukol": {
+    "take": "35be28ec5f",
+    "recipe": "61b07f827c28"
+  },
+  "disk-m-vejit": {
+    "take": "61bea03198",
+    "recipe": "b325514a5c1a",
+    "auto": true
+  },
+  "disk-m-velka": {
+    "take": "35be28ec5f",
+    "recipe": "d336364ed6aa"
+  },
+  "disk-m-zmatlo": {
+    "take": "96b13ad1ec",
+    "recipe": "7645f18b2417",
+    "auto": true
+  },
+  "disk-m-zvednem": {
+    "take": "eb25a606fe",
+    "recipe": "5347e716dc5b",
+    "auto": true
+  },
+  "disk-v-kriz": {
+    "take": "ca63f4c7a7",
+    "recipe": "04a2195a2da7",
+    "auto": true
+  },
+  "disk-v-mas": {
+    "take": "df5255fcff",
+    "recipe": "69e8247f0b93",
+    "auto": true
+  },
+  "disk-v-metrova": {
+    "take": "61bea03198",
+    "recipe": "9634d8a4828d"
+  },
+  "disk-v-naano": {
+    "take": "57e0d5fdcd",
+    "recipe": "dc1a5619d397",
+    "auto": true
+  },
+  "disk-v-nane": {
+    "take": "57e0d5fdcd",
+    "recipe": "3d9505f2b7b4",
+    "auto": true
+  },
+  "disk-v-nejde": {
+    "take": "eb25a606fe",
+    "recipe": "d9c0907d5e06",
+    "auto": true
+  },
+  "disk-v-neverim": {
+    "take": "96b13ad1ec",
+    "recipe": "2f4b194058c8",
+    "auto": true
+  },
+  "disk-v-pozor": {
+    "take": "75f26493be",
+    "recipe": "c82e1b41998c"
+  },
+  "disk-v-tady": {
+    "take": "61bea03198",
+    "recipe": "5f04ac678bd3",
+    "auto": true
+  },
+  "disk-v-tezko": {
+    "take": "eb25a606fe",
+    "recipe": "c7a6a9025f46",
+    "auto": true
+  },
+  "disk-v-ulamu": {
+    "take": "001e2d5b3a",
+    "recipe": "a9f7b1a5dcea",
+    "auto": true
+  },
+  "disk-v-viry": {
+    "take": "75f26493be",
+    "recipe": "388bcfd71711",
+    "auto": true
+  },
+  "disk-v-vratime": {
+    "take": "57e0d5fdcd",
+    "recipe": "b7d4874ee08c",
+    "auto": true
+  }
+}

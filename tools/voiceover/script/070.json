@@ -1,0 +1,438 @@
+{
+  "room": 70,
+  "name": "DISKETA",
+  "lines": {
+    "disk-v-tady": {
+      "speaker": "big",
+      "cz": "Zdá se, že jsme konečně tady.",
+      "text": "It looks as if we're finally here.",
+      "tagged": "[relieved] It looks as if we're finally here.",
+      "czSec": 2.65,
+      "note": "Czech: high (z +1.6), wide (z +1.6): relieved"
+    },
+    "disk-m-tady": {
+      "speaker": "small",
+      "cz": "Myslíš si, že je to tady?",
+      "text": "Do you think this is it?",
+      "tagged": "[doubtfully] Do you think this is it?",
+      "czSec": 2,
+      "note": "Czech: high, quiet (z -1.3): doubtful"
+    },
+    "disk-m-vejit": {
+      "speaker": "small",
+      "cz": "Jak by se to mohlo vejít na jednu tři a půl palcovou disketu?",
+      "text": "How could it all fit on one three-and-a-half-inch floppy?",
+      "tagged": "[skeptically] How could it all fit on one three-and-a-half-inch floppy?",
+      "czSec": 4.37,
+      "note": "Czech: narrow (z -1.6), loud, quick: skeptical"
+    },
+    "disk-v-metrova": {
+      "speaker": "big",
+      "cz": "Podívej, o kolik je to větší než já. To je spíš třiceti pěti metrová disketa.",
+      "text": "Look at it! It's bigger than I am. More like a thirty-five-foot floppy.",
+      "tagged": "[impressed] Look at it! It's bigger than I am. More like a thirty-five-foot floppy.",
+      "czSec": 6.18,
+      "note": "Czech: loud (z +1.1), a pause: impressed"
+    },
+    "disk-m-velka": {
+      "speaker": "small",
+      "cz": "Tak to je lepší. Velký plán, velká disketa. To dává smysl.",
+      "text": "That's better. Big plan, big disk. This makes sense.",
+      "tagged": "[wryly] That's better. Big plan, big disk. This makes sense.",
+      "czSec": 5.29,
+      "note": "Czech: low, narrow, quiet (z -1.5), two pauses: wry"
+    },
+    "disk-m-zvednem": {
+      "speaker": "small",
+      "cz": "Jak myslíš, že ji zvednem?",
+      "text": "How do you think we can lift it?",
+      "tagged": "[anxiously] How do you think we can lift it?",
+      "czSec": 2.21,
+      "note": "Czech: high (z +1.8), wide (z +1.2), slow (z -1.2): anxious"
+    },
+    "disk-v-tezko": {
+      "speaker": "big",
+      "cz": "Těžko.",
+      "text": "It will be difficult.",
+      "tagged": "[gloomily] It will be difficult.",
+      "czSec": 1.2,
+      "note": "Czech: 'Těžko.': very quiet (z -2.7), very slow (z -2.6): gloomy"
+    },
+    "disk-v-nejde": {
+      "speaker": "big",
+      "cz": "Podle mě to vůbec nejde. Proč by ji sem jinak schovávali?",
+      "text": "I think it can't be done. Why else would they hide it here?",
+      "tagged": "[pessimistically] I think it can't be done. Why else would they hide it here?",
+      "czSec": 4.09,
+      "note": "Czech: low (z -1): pessimistic"
+    },
+    "disk-v-ulamu": {
+      "speaker": "big",
+      "cz": "Buď zticha, nebo ti ulámu nožičky!",
+      "text": "Shut up, or I will break off your pins!",
+      "tagged": "[threateningly] Shut up, or I will break off your pins!",
+      "czSec": 2.69,
+      "note": "To the cockroach. Czech: narrow (z -1.9), quick: threatening"
+    },
+    "disk-v-kriz": {
+      "speaker": "big",
+      "cz": "Vidíš ten ocelový kříž? To je hrob našich nadějí.",
+      "text": "Can you see that steel cross? It marks the grave of our hopes.",
+      "tagged": "[darkly] Can you see that steel cross? It marks the grave of our hopes.",
+      "czSec": 4.16,
+      "note": "Czech: a pause: dark"
+    },
+    "disk-m-depres": {
+      "speaker": "small",
+      "cz": "Nebuď pořád tak depresivní. Kdo to má poslouchat.",
+      "text": "Don't be so gloomy all the time. I can't bear it.",
+      "tagged": "[exasperated] Don't be so gloomy all the time. I can't bear it.",
+      "czSec": 4.02,
+      "note": "Czech: wide (z +1.5): exasperated"
+    },
+    "disk-m-nahrat": {
+      "speaker": "small",
+      "cz": "Nešlo by ten plán z diskety jenom nahrát do našeho notebooku a odjet?",
+      "text": "Couldn't we just copy that plan from the floppy to our notebook and leave?",
+      "tagged": "[hopefully] Couldn't we just copy that plan from the floppy to our notebook and leave?",
+      "czSec": 5.09,
+      "note": "Czech: loud (z +1.5): hopeful"
+    },
+    "disk-v-mas": {
+      "speaker": "big",
+      "cz": "Proč ne. A kde ho máš?",
+      "text": "Why not? Where is it?",
+      "tagged": "[mildly] Why not? Where is it?",
+      "czSec": 2.58,
+      "note": "Czech: quiet (z -1.4), slow (z -1.2), a pause: mild"
+    },
+    "disk-m-sakra": {
+      "speaker": "small",
+      "cz": "A sakra! Že já jsem ho nechala doma.",
+      "text": "Oh, darn! I left it at home.",
+      "tagged": "[embarrassed] Oh, darn! I left it at home.",
+      "czSec": 3.62,
+      "note": "Czech: low (z -1.6), wide, a pause: embarrassed"
+    },
+    "disk-v-vratime": {
+      "speaker": "big",
+      "cz": "Tak se tam vrátíme?",
+      "text": "Shall we return for it?",
+      "tagged": "[dryly] Shall we return for it?",
+      "czSec": 1.88,
+      "note": "Czech: low, narrow: dry"
+    },
+    "disk-v-naano": {
+      "speaker": "big",
+      "cz": "Tak to tedy ne. Tobě to možná připadá zábavné, ale já už mám úplně uplavané ploutve.",
+      "text": "No way. You may think it's fun, but after all that swimming, my fins are sore.",
+      "tagged": "[indignantly] No way. You may think it's fun, but after all that swimming, my fins are sore.",
+      "czSec": 6.83,
+      "note": "Czech: high, wide (z +1.4), a pause: indignant"
+    },
+    "disk-v-nane": {
+      "speaker": "big",
+      "cz": "Jak myslíš. Tak nám tedy předveď, jak to uděláš.",
+      "text": "Suit yourself. Show us how you're going to do it, then.",
+      "tagged": "[sarcastically] Suit yourself. Show us how you're going to do it, then.",
+      "czSec": 3.9,
+      "note": "In the FFT but not called by the room script; grouped with the other answer to 'Shall we return for it?'. Czech: high (z +1.5), wide (z +1.3), a pause: sarcastic"
+    },
+    "disk-m-zmatlo": {
+      "speaker": "small",
+      "cz": "A co když ten plán není na té disketě? Co když je tu jen proto, aby nás to zmátlo?",
+      "text": "What if there is no plan on this floppy? What if it's only here to confuse us?",
+      "tagged": "[suspiciously] What if there is no plan on this floppy? What if it's only here to confuse us?",
+      "czSec": 5.62,
+      "note": "Czech: loud, quick (z +1.5), a pause: suspicious"
+    },
+    "disk-v-neverim": {
+      "speaker": "big",
+      "cz": "Tomu nevěřím. Copak je tu nějaký předmět, který by bylo těžší vyndat?",
+      "text": "I don't believe that. Can you see anything here that'd be harder to get out?",
+      "tagged": "[firmly] I don't believe that. Can you see anything here that'd be harder to get out?",
+      "czSec": 5.15,
+      "note": "Czech: a pause: firm"
+    },
+    "disk-m-tvorecci": {
+      "speaker": "small",
+      "cz": "Co je to tady za malé tvorečky?",
+      "text": "What kind of little creatures are those?",
+      "tagged": "[curiously] What kind of little creatures are those?",
+      "czSec": 2.39,
+      "note": "Czech: quick (z +1.2): curious"
+    },
+    "disk-v-viry": {
+      "speaker": "big",
+      "cz": "To jsou asi počítačové viry.",
+      "text": "These must be computer viruses.",
+      "tagged": "[knowingly] These must be computer viruses.",
+      "czSec": 2.67,
+      "note": "Czech: high (z +1.5): knowing"
+    },
+    "disk-m-potvory": {
+      "speaker": "small",
+      "cz": "Fííí. To jsou ale potvory.",
+      "text": "Yuck. What nasty things!",
+      "tagged": "[disgusted] Yuck. What nasty things!",
+      "czSec": 2.83,
+      "note": "Czech: high (z +1.4), wide, loud, slow (z -1.8): disgusted"
+    },
+    "disk-v-pozor": {
+      "speaker": "big",
+      "cz": "Hlavně si musíme dát pozor, abychom je neodnesli i s disketou. To by se nám hráč poděkoval, kdybychom mu je vysypali na desktop.",
+      "text": "Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto his desktop.",
+      "tagged": "[seriously] Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto his desktop.",
+      "czSec": 8.92,
+      "note": "Czech: a pause: serious"
+    },
+    "disk-m-ukol": {
+      "speaker": "small",
+      "cz": "Naším úkolem je vystrčit ven tu disketu.",
+      "text": "Our goal is to push out that disk.",
+      "tagged": "[matter-of-factly] Our goal is to push out that disk.",
+      "czSec": 3.3,
+      "note": "Also the edge remark. Czech: quiet: matter-of-fact"
+    },
+    "disk-x-nepohnes": {
+      "speaker": "disk-cockroach",
+      "cz": "Se mnou jen tak nepohneš!",
+      "text": "You won't move me easily!",
+      "tagged": "[cockily] You won't move me easily!",
+      "czSec": 2.66,
+      "note": "The cockroach on the disk. Czech: quick (z +1.3), a croaking voice with no measurable pitch: cocky"
+    },
+    "disk-x-mazany": {
+      "speaker": "disk-cockroach",
+      "cz": "To bylo mazaný!",
+      "text": "That was smart!",
+      "tagged": "[grudgingly] That was smart!",
+      "czSec": 2.44,
+      "note": "Czech: a grudging compliment"
+    },
+    "disk-x-jejda0": {
+      "speaker": "disk-cockroach",
+      "cz": "Jejda!",
+      "text": "Ooops!",
+      "tagged": "[startled] Ooops!",
+      "czSec": 1.34,
+      "note": "Pushed around. Czech: quiet (z -1.3): startled"
+    },
+    "disk-x-jejda1": {
+      "speaker": "disk-cockroach",
+      "cz": "Sakryš!",
+      "text": "Darn!",
+      "tagged": "[muttering] Darn!",
+      "czSec": 1.53,
+      "note": "Czech: very quiet (z -2): muttered"
+    },
+    "disk-x-au0": {
+      "speaker": "disk-cockroach",
+      "cz": "Au.",
+      "text": "Ow.",
+      "tagged": "[in pain] Ow.",
+      "czSec": 1.14,
+      "note": "Trodden on. Czech: short: pained"
+    },
+    "disk-x-au1": {
+      "speaker": "disk-cockroach",
+      "cz": "Ouch.",
+      "text": "Ouch.",
+      "tagged": "[in pain] Ouch.",
+      "czSec": 1.24,
+      "note": "Czech: loud (z +1.1): pained"
+    },
+    "disk-x-au2": {
+      "speaker": "disk-cockroach",
+      "cz": "Áu.",
+      "text": "Ow.",
+      "tagged": "[whining] Ow.",
+      "czSec": 1.98,
+      "note": "Czech: loud, very slow (z -1.6), drawn out: whining"
+    },
+    "disk-x-uzne": {
+      "speaker": "disk-cockroach",
+      "cz": "Nech mě už na pokoji!",
+      "text": "Leave me alone!",
+      "tagged": "[grumpily] Leave me alone!",
+      "czSec": 2.5,
+      "note": "Czech: quick (z +1.4): grumpy"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "disk-v-tady",
+        "disk-m-tady",
+        "disk-m-vejit",
+        "disk-v-metrova"
+      ],
+      "delays": [
+        10,
+        8,
+        6,
+        8
+      ],
+      "source": "src/rooms/disketa.ts — case 1: addv(10, tady), addm(8, tady), addm(6, vejit), addv(8, metrova)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "disk-v-metrova",
+        "disk-m-velka",
+        "disk-m-ukol"
+      ],
+      "delays": [
+        8,
+        6,
+        20
+      ],
+      "source": "src/rooms/disketa.ts — addm(6, velka), addm(20, ukol) (early attempts); ukol is also the edge remark, addm(13) (metrova repeated for context)"
+    },
+    {
+      "id": "lift",
+      "lines": [
+        "disk-m-zvednem",
+        "disk-v-tezko",
+        "disk-v-nejde"
+      ],
+      "delays": [
+        10,
+        7,
+        8
+      ],
+      "source": "src/rooms/disketa.ts — case 2: addm(10, zvednem), addv(7, tezko), addv(8, nejde) (3/4)"
+    },
+    {
+      "id": "cross",
+      "lines": [
+        "disk-v-kriz",
+        "disk-m-depres"
+      ],
+      "delays": [
+        10,
+        7
+      ],
+      "source": "src/rooms/disketa.ts — case 3: addv(10, kriz), addm(7, depres)"
+    },
+    {
+      "id": "laptop-a",
+      "lines": [
+        "disk-m-nahrat",
+        "disk-v-mas",
+        "disk-m-sakra",
+        "disk-v-vratime"
+      ],
+      "delays": [
+        10,
+        7,
+        10,
+        7
+      ],
+      "source": "src/rooms/disketa.ts — case 4: addm(10, nahrat), addv(7, mas), addm(10, sakra), addv(7, vratime)"
+    },
+    {
+      "id": "laptop-b",
+      "lines": [
+        "disk-v-vratime",
+        "disk-v-naano",
+        "disk-v-nane"
+      ],
+      "delays": [
+        7,
+        10,
+        10
+      ],
+      "source": "src/rooms/disketa.ts — addv(10, naano); nane is in the FFT but not called (vratime repeated for context)"
+    },
+    {
+      "id": "confuse",
+      "lines": [
+        "disk-m-zmatlo",
+        "disk-v-neverim"
+      ],
+      "delays": [
+        10,
+        7
+      ],
+      "source": "src/rooms/disketa.ts — case 5: addm(10, zmatlo), addv(7, neverim)"
+    },
+    {
+      "id": "viruses",
+      "lines": [
+        "disk-m-tvorecci",
+        "disk-v-viry",
+        "disk-m-potvory",
+        "disk-v-pozor"
+      ],
+      "delays": [
+        10,
+        8,
+        9,
+        8
+      ],
+      "source": "src/rooms/disketa.ts — case 6: addm(10, tvorecci), addv(8, viry), addm(9, potvory), addv(8, pozor)"
+    },
+    {
+      "id": "pins-fish",
+      "lines": [
+        "disk-v-ulamu"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/disketa.ts — addv(7, ulamu) (2/3) after the cockroach's uzne; on its own so it can be made before the cockroach voice is approved"
+    },
+    {
+      "id": "cockroach-a",
+      "lines": [
+        "disk-x-nepohnes"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/disketa.ts — case 7: addd(10, nepohnes, talker 120)"
+    },
+    {
+      "id": "cockroach-b",
+      "lines": [
+        "disk-x-jejda0",
+        "disk-x-jejda1",
+        "disk-x-mazany"
+      ],
+      "delays": [
+        3,
+        3,
+        6
+      ],
+      "source": "src/rooms/disketa.ts — case 8: addd(3, jejda<random(2)>) (3/4), addd(6, mazany) (3/4)"
+    },
+    {
+      "id": "cockroach-c",
+      "lines": [
+        "disk-x-uzne",
+        "disk-v-ulamu"
+      ],
+      "delays": [
+        3,
+        7
+      ],
+      "source": "src/rooms/disketa.ts — case 9: addd(3, uzne), addv(7, ulamu) (2/3)"
+    },
+    {
+      "id": "squeak",
+      "lines": [
+        "disk-x-au0",
+        "disk-x-au1",
+        "disk-x-au2"
+      ],
+      "delays": [
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/disketa.ts — trodden on: addd(0, au<random(3)>, talker 120)"
+    }
+  ]
+}
