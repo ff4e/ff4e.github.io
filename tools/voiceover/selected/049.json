@@ -1,0 +1,97 @@
+{
+  "ka2-m-chapadlo": {
+    "take": "b9926d9ef7",
+    "recipe": "485674f02d8e",
+    "auto": true
+  },
+  "ka2-m-diky": {
+    "take": "d0060f6225",
+    "recipe": "a9bc5903d52e",
+    "auto": true
+  },
+  "ka2-m-hej": {
+    "take": "d0060f6225",
+    "recipe": "7a6024ba5187",
+    "auto": true
+  },
+  "ka2-m-kdepak": {
+    "take": "17e6432f0e",
+    "recipe": "51b8cc4feda2",
+    "auto": true
+  },
+  "ka2-m-kostra": {
+    "take": "2805e6639c",
+    "recipe": "ce189dfc1e5b",
+    "auto": true
+  },
+  "ka2-m-patrne": {
+    "take": "958b62d415",
+    "recipe": "93eff6d8c972",
+    "auto": true
+  },
+  "ka2-m-posledni": {
+    "take": "c61cb157b4",
+    "recipe": "6fa326436f7b",
+    "auto": true
+  },
+  "ka2-m-svitit": {
+    "take": "e198071e4d",
+    "recipe": "28f3ebeae140",
+    "auto": true
+  },
+  "ka2-m-tezko": {
+    "take": "a0051e1c56",
+    "recipe": "edd69a332555",
+    "auto": true
+  },
+  "ka2-v-fik": {
+    "take": "b9926d9ef7",
+    "recipe": "87136d8dec9c",
+    "auto": true
+  },
+  "ka2-v-hrbet": {
+    "take": "5bae0cfc24",
+    "recipe": "21747b858b24",
+    "auto": true
+  },
+  "ka2-v-kostry": {
+    "take": "958b62d415",
+    "recipe": "f0febf8a2c90",
+    "auto": true
+  },
+  "ka2-v-mapa0": {
+    "take": "9198665f34",
+    "recipe": "d3449b1e9ebf",
+    "auto": true
+  },
+  "ka2-v-mapa1": {
+    "take": "6683588804",
+    "recipe": "7e7152645206",
+    "auto": true
+  },
+  "ka2-v-mapa2": {
+    "take": "c61cb157b4",
+    "recipe": "fda48dbe2490",
+    "auto": true
+  },
+  "ka2-v-myslet": {
+    "take": "a0051e1c56",
+    "recipe": "24ca84fe0a57",
+    "auto": true
+  },
+  "ka2-v-napad": {
+    "take": "b9926d9ef7",
+    "recipe": "59463d9987b8",
+    "auto": true
+  },
+  "ka2-v-nekde": {
+    "take": "17e6432f0e",
+    "recipe": "4ea1cd7b4dfc",
+    "auto": true
+  },
+  "ka2-v-papousek": {
+    "take": "2805e6639c",
+    "recipe": "9e5e034c1f4f",
+    "auto": true
+  }
+}
