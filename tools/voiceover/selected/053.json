@@ -1,0 +1,122 @@
+{
+  "pap-m-coje": {
+    "take": "40690610b8",
+    "recipe": "988d85a37f3a",
+    "auto": true
+  },
+  "pap-m-jejedno": {
+    "take": "c6d8d9eada",
+    "recipe": "33dc4a6444f9",
+    "auto": true
+  },
+  "pap-m-magnet": {
+    "take": "ff13246488",
+    "recipe": "20c07908d740",
+    "auto": true
+  },
+  "pap-m-mraz": {
+    "take": "a7f029cc54",
+    "recipe": "fb4da763fda5",
+    "auto": true
+  },
+  "pap-m-naucit": {
+    "take": "1abc8c9a76",
+    "recipe": "82b156e18755",
+    "auto": true
+  },
+  "pap-m-nechme": {
+    "take": "7eb3601e5d",
+    "recipe": "61b80d3b044e",
+    "auto": true
+  },
+  "pap-m-nedobre": {
+    "take": "ae79ebe2d9",
+    "recipe": "ebc40194a371",
+    "auto": true
+  },
+  "pap-m-nejde": {
+    "take": "c6d8d9eada",
+    "recipe": "4f4053d06177",
+    "auto": true
+  },
+  "pap-m-nepohnu": {
+    "take": "1abc8c9a76",
+    "recipe": "3eb5c5ace411",
+    "auto": true
+  },
+  "pap-m-ocel": {
+    "take": "1abc8c9a76",
+    "recipe": "9290f836d0f7",
+    "auto": true
+  },
+  "pap-m-pistole": {
+    "take": "40690610b8",
+    "recipe": "ff1063001858",
+    "auto": true
+  },
+  "pap-m-radio": {
+    "take": "7eb3601e5d",
+    "recipe": "e67f0b72b012",
+    "auto": true
+  },
+  "pap-m-teorie": {
+    "take": "37db0b9f72",
+    "recipe": "b4f393b9a89a",
+    "auto": true
+  },
+  "pap-m-zvlastni": {
+    "take": "37db0b9f72",
+    "recipe": "4043fef7430e",
+    "auto": true
+  },
+  "pap-v-divny": {
+    "take": "7eb3601e5d",
+    "recipe": "2044100d76c7",
+    "auto": true
+  },
+  "pap-v-ha": {
+    "take": "ff13246488",
+    "recipe": "5be949592cba",
+    "auto": true
+  },
+  "pap-v-laserova": {
+    "take": "c6d8d9eada",
+    "recipe": "ac732dd3f77c",
+    "auto": true
+  },
+  "pap-v-nemir": {
+    "take": "c6d8d9eada",
+    "recipe": "5ec2a4203646",
+    "auto": true
+  },
+  "pap-v-pole": {
+    "take": "a7f029cc54",
+    "recipe": "c126d566cc30",
+    "auto": true
+  },
+  "pap-v-potrebovat": {
+    "take": "ff13246488",
+    "recipe": "2631f53134d4",
+    "auto": true
+  },
+  "pap-v-prekvapeni": {
+    "take": "37db0b9f72",
+    "recipe": "e6ee087d9e39",
+    "auto": true
+  },
+  "pap-v-radio": {
+    "take": "7eb3601e5d",
+    "recipe": "698edab78a72",
+    "auto": true
+  },
+  "pap-v-tesno": {
+    "take": "5411f5182f",
+    "recipe": "704cc31154e8",
+    "auto": true
+  },
+  "pap-v-vufu": {
+    "take": "1abc8c9a76",
+    "recipe": "3e718318952d",
+    "auto": true
+  }
+}
