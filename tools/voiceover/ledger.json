@@ -1519,6 +1519,20 @@
       "usedBefore": 70552,
       "usedAfter": 70563,
       "charsSent": 24
+    },
+    {
+      "at": "2026-12-07T11:47:18.680Z",
+      "command": "generate 51 --max-credits 1000",
+      "usedBefore": 70708,
+      "usedAfter": 71138,
+      "charsSent": 976
+    },
+    {
+      "at": "2026-12-07T11:47:40.292Z",
+      "command": "voice studio: samples escargot",
+      "usedBefore": 70964,
+      "usedAfter": 70982,
+      "charsSent": 42
     }
   ]
 }

@@ -1,0 +1,262 @@
+{
+  "room": 51,
+  "name": "MAPA",
+  "lines": {
+    "map-v-mapa": {
+      "speaker": "big",
+      "cz": "No sláva. Tak ta mapa opravdu existuje!",
+      "text": "At last! So that map really exists after all!",
+      "tagged": "[triumphantly] At last! So that map really exists after all!",
+      "czSec": 4.71,
+      "note": "Czech: high (z +1.1), loud, slow, a pause after the first words: triumphant"
+    },
+    "map-m-mapa": {
+      "speaker": "small",
+      "cz": "No vida. Támhle máme tu mapu.",
+      "text": "Well, there's the map.",
+      "tagged": "[delighted] Well, there's the map.",
+      "czSec": 3.11,
+      "note": "Czech: very high (z +1.9), loud (z +1.7), slow: delighted"
+    },
+    "map-m-ukol": {
+      "speaker": "small",
+      "cz": "Takže teď bude naším úkolem nějak dostat ven tu mapu.",
+      "text": "So now our goal is to get that map out somehow.",
+      "tagged": "[matter-of-factly] So now our goal is to get that map out somehow.",
+      "czSec": 3.47,
+      "note": "Czech: even, quick: matter-of-fact"
+    },
+    "map-v-jasne": {
+      "speaker": "big",
+      "cz": "Jasně. Kdybychom měli jenom odplout, to by bylo věru snadné.",
+      "text": "Of course. It would be too easy if all we had to do was swim away.",
+      "tagged": "[sarcastically] Of course. It would be too easy if all we had to do was swim away.",
+      "czSec": 4.83,
+      "note": "Czech: narrow (z -1), a long pause after 'Of course': sarcastic"
+    },
+    "map-m-neplacej": {
+      "speaker": "small",
+      "cz": "Neplácej nesmysly a raději přemýšlej.",
+      "text": "Stop talking nonsense and try to think instead.",
+      "tagged": "[sternly] Stop talking nonsense and try to think instead.",
+      "czSec": 3.41,
+      "note": "Czech: low (z -1), slow (z -1.1): stern"
+    },
+    "map-v-ukol": {
+      "speaker": "big",
+      "cz": "Naším úkolem je dostat nějak ven tu mapu.",
+      "text": "Our goal is to get that map out somehow.",
+      "tagged": "[firmly] Our goal is to get that map out somehow.",
+      "czSec": 3.11,
+      "note": "The edge hint, when a fish swims out. Czech: high (z +1.2), loud: firm"
+    },
+    "map-v-cojetam": {
+      "speaker": "big",
+      "cz": "Copak je asi na té mapě?",
+      "text": "What could be on that map?",
+      "tagged": "[musing] What could be on that map?",
+      "czSec": 2.11,
+      "note": "Czech: very narrow (z -2), very quiet (z -1.9): musing"
+    },
+    "map-v-poklady": {
+      "speaker": "big",
+      "cz": "Myslíš, že opravdu ukazuje Silverovy poklady?",
+      "text": "Do you think that it really shows Silver's treasures?",
+      "tagged": "[curious] Do you think that it really shows Silver's treasures?",
+      "czSec": 3.39,
+      "note": "Czech: low, quiet, quick: curious"
+    },
+    "map-m-uvidime": {
+      "speaker": "small",
+      "cz": "To uvidíme, až se nám tu zatracenou mapu podaří dostat ven.",
+      "text": "We shall see when we manage to get the darned map out.",
+      "tagged": "[impatiently] We shall see when we manage to get the darned map out.",
+      "czSec": 3.6,
+      "note": "Czech: loud (z +1.2), very quick (z +1.7): impatient"
+    },
+    "map-m-sneci": {
+      "speaker": "small",
+      "cz": "Chtělo by to víc těch šneků.",
+      "text": "We'd need more of these snails.",
+      "tagged": "[musing] We'd need more of these snails.",
+      "czSec": 1.96,
+      "note": "Czech: low (z -1.2), quiet: musing"
+    },
+    "map-x-hlemyzdi": {
+      "speaker": "escargot",
+      "cz": "Snad hlemýždů, ne?",
+      "text": "You mean escargots, don't you?",
+      "tagged": "[haughtily] You mean escargots, don't you?",
+      "czSec": 3.53,
+      "note": "A snail corrects her. Czech: 253 Hz, very wide (26.8 st), slow: haughty, drawn out"
+    },
+    "map-v-oci": {
+      "speaker": "big",
+      "cz": "Chtělo by to víc těch skleněných očí.",
+      "text": "We'd need more of those glass eyes.",
+      "tagged": "[amused] We'd need more of those glass eyes.",
+      "czSec": 2.65,
+      "note": "Czech: high, loud, wide: amused"
+    },
+    "map-v-restart": {
+      "speaker": "big",
+      "cz": "Nejjednodušší by bylo připlout do této místnosti támhle vrchem. Zkusme ji restartovat, jestli se neobjevíme tam.",
+      "text": "The easiest way would be to enter this level from up there. Let's try restarting it. Maybe we'll appear there.",
+      "tagged": "[suggesting] The easiest way would be to enter this level from up there. Let's try restarting it. Maybe we'll appear there.",
+      "czSec": 7.57,
+      "note": "Czech: loud, wide, a pause before the idea: suggesting"
+    },
+    "map-m-pravidla": {
+      "speaker": "small",
+      "cz": "Nedělej, že jsi po tolika vyřešených místnostech ještě nepochopil pravidla.",
+      "text": "After all those levels, don't pretend you still don't know the rules.",
+      "tagged": "[scolding] After all those levels, don't pretend you still don't know the rules.",
+      "czSec": 4.41,
+      "note": "Czech: high (z +1.1), quick (z +1.1): scolding"
+    },
+    "map-m-pohnout": {
+      "speaker": "small",
+      "cz": "Tak se nám s ní podařilo pohnout.",
+      "text": "So we managed to move it.",
+      "tagged": "[pleased] So we managed to move it.",
+      "czSec": 2.26,
+      "note": "The map moves. Czech: narrow (z -1.2): pleased"
+    },
+    "map-v-dal": {
+      "speaker": "big",
+      "cz": "Jen tak dál.",
+      "text": "Let's keep up the good work.",
+      "tagged": "[contentedly] Let's keep up the good work.",
+      "czSec": 1.86,
+      "note": "Czech: very low (z -1.9), very slow (z -2.3), wide: contented"
+    },
+    "map-m-uz": {
+      "speaker": "small",
+      "cz": "Už to skoro bude.",
+      "text": "Yes, it's almost done.",
+      "tagged": "[eagerly] Yes, it's almost done.",
+      "czSec": 1.59,
+      "note": "The map near the edge. Czech: very wide (z +2.2), quiet (z -1.5): eager"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "map-v-mapa",
+        "map-m-ukol",
+        "map-v-jasne",
+        "map-m-neplacej"
+      ],
+      "delays": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 1 (count 10+pokus): addv(7, mapa) (2 in 3), then addm(7, ukol), addv(7, jasne), addm(7, neplacej) (pokus < 4 or 60%)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "map-m-mapa",
+        "map-m-ukol"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/mapa.ts — or addm(7, mapa) (1 in 3) (ukol repeated for context)"
+    },
+    {
+      "id": "edge",
+      "lines": [
+        "map-v-ukol"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/mapa.ts — stdKrajniHlaska: addv(10, ukol)"
+    },
+    {
+      "id": "treasure",
+      "lines": [
+        "map-v-cojetam",
+        "map-v-poklady",
+        "map-m-uvidime"
+      ],
+      "delays": [
+        7,
+        7,
+        7
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 2: addv(7, cojetam), addv(7, poklady), addm(7, uvidime)"
+    },
+    {
+      "id": "snails",
+      "lines": [
+        "map-m-sneci"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 3: addm(7, sneci), then the snail"
+    },
+    {
+      "id": "snails-escargot",
+      "lines": [
+        "map-m-sneci",
+        "map-x-hlemyzdi"
+      ],
+      "delays": [
+        7,
+        8
+      ],
+      "source": "src/rooms/mapa.ts — addd(8, hlemyzdi, 111): a snail corrects her, all the snails freeze (sneci repeated for context)"
+    },
+    {
+      "id": "eyes",
+      "lines": [
+        "map-v-oci"
+      ],
+      "delays": [
+        8
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 4: addv(8, oci)"
+    },
+    {
+      "id": "restart",
+      "lines": [
+        "map-v-restart",
+        "map-m-pravidla"
+      ],
+      "delays": [
+        8,
+        8
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 5: addv(8, restart), addm(8, pravidla)"
+    },
+    {
+      "id": "moved",
+      "lines": [
+        "map-m-pohnout",
+        "map-v-dal"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 6, the map first moves: addm(7, pohnout), addv(7, dal)"
+    },
+    {
+      "id": "almost",
+      "lines": [
+        "map-m-uz"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/mapa.ts — pom2 = 7, the map at x 1, 2 or 28: addm(7, uz)"
+    }
+  ]
+}
