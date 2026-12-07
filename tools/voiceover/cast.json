@@ -748,7 +748,11 @@
       "generatedVoiceId": "5K1i56ntdHoa4bF6uICy",
       "voiceId": "5K1i56ntdHoa4bF6uICy",
       "note": "2026-12-07: room 50 (VLADOVA) — the talking skull in the captain's cabin, a scarf over its empty eye socket, chattering to the fish (vl-leb-kecy0-4). Czech: 108-125 Hz (median ~118), 9-18 st, unhurried. Seed 5001: 99 / 159 / 130 Hz, all word-perfect. Picked #2: 130 Hz, 14.4 st, the nearest to the Czech that stays clear of the big fish (~100 Hz). One design run (~270 credits); three samples (145).",
-      "history": []
+      "history": [],
+      "feedback": {
+        "note": "The Czech original was more charismatic; the voice should speak more loudly. Redesigned (seed 5004: 116 / 162 / 115 Hz) with \"projects loudly, great charisma and swagger\"; the line tags now start with \"loudly\". Candidates: previews 0 and 2.",
+        "at": "2026-12-07T16:00:00Z"
+      }
     },
     "ship-hook": {
       "version": 1,

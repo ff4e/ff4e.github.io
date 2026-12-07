@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.46,
+  "creditsPerChar": 0.462,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1834,6 +1834,27 @@
       "usedBefore": 86038,
       "usedAfter": 86218,
       "charsSent": 414
+    },
+    {
+      "at": "2026-12-07T15:55:23.307Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 86218,
+      "usedAfter": 86479,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T15:56:18.435Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 86479,
+      "usedAfter": 86740,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T15:57:52.789Z",
+      "command": "captain-skull candidates 2",
+      "usedBefore": 87057,
+      "usedAfter": 87213,
+      "charsSent": 355
     }
   ]
 }

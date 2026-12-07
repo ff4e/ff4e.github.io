@@ -70,7 +70,7 @@
       "speaker": "captain-skull",
       "cz": "Neviděli jste někde moje oko?",
       "text": "Have you seen my eye anywhere?",
-      "tagged": "[plaintively] Have you seen my eye anywhere?",
+      "tagged": "[loudly, plaintively] Have you seen my eye anywhere?",
       "czSec": 3.83,
       "note": "The talking skull. Czech: loud (z +1.8), wide: a plaintive call"
     },
@@ -78,7 +78,7 @@
       "speaker": "captain-skull",
       "cz": "Tenhle šátek je velice důležitý. Víte, ona lidská lebka s prázdným očním důlkem vypadá opravdu odpudivě.",
       "text": "This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
-      "tagged": "[confiding] This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
+      "tagged": "[loudly, confidingly] This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
       "czSec": 11.42,
       "note": "Czech: low (z -1.6), narrow, quick (z +1.6), pauses: confiding chatter"
     },
@@ -86,7 +86,7 @@
       "speaker": "captain-skull",
       "cz": "Po té nešťastné nehodě s čajovou lžičkou se na svět dívám úplně jinak.",
       "text": "After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
-      "tagged": "[wistfully] After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
+      "tagged": "[loudly, wistfully] After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
       "czSec": 6.73,
       "note": "Czech: quiet (z -1.2), narrow: wistful"
     },
@@ -94,7 +94,7 @@
       "speaker": "captain-skull",
       "cz": "Proč já tady vlastně musím být. Jako by sem místo mě nemohli vrznout třeba truhlu... nebo kastról.",
       "text": "Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
-      "tagged": "[grumbling] Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
+      "tagged": "[loudly, grumbling] Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
       "czSec": 9.29,
       "note": "Czech: narrow, a pause before the last idea: grumbling"
     },
@@ -102,7 +102,7 @@
       "speaker": "captain-skull",
       "cz": "Všímáte si práce mých mimických svalů? Dost dobrý, na kostru, ne?",
       "text": "See my facial muscles at work? Not bad for a skeleton, is it?",
-      "tagged": "[proudly] See my facial muscles at work? Not bad for a skeleton, is it?",
+      "tagged": "[loudly, proudly] See my facial muscles at work? Not bad for a skeleton, is it?",
       "czSec": 6.89,
       "note": "Czech: high, wide (z +1.7), slow (z -1.5): showing off"
     }
