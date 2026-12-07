@@ -1,0 +1,127 @@
+{
+  "jes-m-deprese": {
+    "take": "f4c0a65503",
+    "recipe": "698b0abb2a39",
+    "auto": true
+  },
+  "jes-m-netopyr": {
+    "take": "b1144b2e39",
+    "recipe": "79a4ab3b1bc5",
+    "auto": true
+  },
+  "jes-m-netopyr0": {
+    "take": "12fb337c89",
+    "recipe": "b2bfbb844ff3",
+    "auto": true
+  },
+  "jes-m-netopyr1": {
+    "take": "f46cdbc88b",
+    "recipe": "d15f70405de8",
+    "auto": true
+  },
+  "jes-m-netopyr2": {
+    "take": "f46cdbc88b",
+    "recipe": "dc9f32f1f570",
+    "auto": true
+  },
+  "jes-m-netopyr3": {
+    "take": "f46cdbc88b",
+    "recipe": "5f7de34cb25c",
+    "auto": true
+  },
+  "jes-m-potvora0": {
+    "take": "e09b815ef7",
+    "recipe": "a78f44f1da4c",
+    "auto": true
+  },
+  "jes-m-potvora1": {
+    "take": "e09b815ef7",
+    "recipe": "2fd6869cd791",
+    "auto": true
+  },
+  "jes-m-potvora2": {
+    "take": "e09b815ef7",
+    "recipe": "65df78449991",
+    "auto": true
+  },
+  "jes-m-ryba": {
+    "take": "9d788be7d1",
+    "recipe": "0707cb92f175",
+    "auto": true
+  },
+  "jes-m-takvidis": {
+    "take": "bfaf9bef30",
+    "recipe": "031d7c275fd6",
+    "auto": true
+  },
+  "jes-m-tvor": {
+    "take": "a8e869e6e4",
+    "recipe": "2a2fa7f1b696",
+    "auto": true
+  },
+  "jes-v-gral": {
+    "take": "f4c0a65503",
+    "recipe": "35cbacd55cc2",
+    "auto": true
+  },
+  "jes-v-kamen": {
+    "take": "9d788be7d1",
+    "recipe": "9cf99e569a27",
+    "auto": true
+  },
+  "jes-v-nechut0": {
+    "take": "e1060e9540",
+    "recipe": "72f55e4b77d5",
+    "auto": true
+  },
+  "jes-v-nechut1": {
+    "take": "e1060e9540",
+    "recipe": "8fa3cfb0a200",
+    "auto": true
+  },
+  "jes-v-nestezuj": {
+    "take": "a8e869e6e4",
+    "recipe": "3609aca1ceb1",
+    "auto": true
+  },
+  "jes-v-netopyr0": {
+    "take": "12fb337c89",
+    "recipe": "9bb203d5f7ea",
+    "auto": true
+  },
+  "jes-v-netopyr1": {
+    "take": "12fb337c89",
+    "recipe": "3dea3fe33c61",
+    "auto": true
+  },
+  "jes-v-netopyr2": {
+    "take": "f46cdbc88b",
+    "recipe": "ba8b65e04769",
+    "auto": true
+  },
+  "jes-v-nevim": {
+    "take": "f4c0a65503",
+    "recipe": "b05b1c834548",
+    "auto": true
+  },
+  "jes-v-potvora0": {
+    "take": "e09b815ef7",
+    "recipe": "b14343696858",
+    "auto": true
+  },
+  "jes-v-potvora1": {
+    "take": "e09b815ef7",
+    "recipe": "483b9409c738",
+    "auto": true
+  },
+  "jes-v-tojo": {
+    "take": "b1144b2e39",
+    "recipe": "76b6a27efb0b",
+    "auto": true
+  },
+  "jes-v-uzke": {
+    "take": "1a6858e7ab",
+    "recipe": "ef9399d236e1",
+    "auto": true
+  }
+}
