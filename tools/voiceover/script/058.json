@@ -1,0 +1,294 @@
+{
+  "room": 58,
+  "name": "POHON",
+  "lines": {
+    "poh-v-takhle": {
+      "speaker": "big",
+      "cz": "Tak takhle to je!",
+      "text": "So that's how it is!",
+      "tagged": "[realizing] So that's how it is!",
+      "czSec": 2.11,
+      "note": "Czech: wide (z +1.8), quiet (z -1.1), very slow (z -2.2): a slow realization"
+    },
+    "poh-m-tosnadne": {
+      "speaker": "small",
+      "cz": "To snad ne!",
+      "text": "Oh, no!",
+      "tagged": "[dismayed] Oh, no!",
+      "czSec": 1.74,
+      "note": "Czech: high (z +1), wide (z +1.4), quiet, very slow (z -2.3): dismayed"
+    },
+    "poh-v-biosila": {
+      "speaker": "big",
+      "cz": "Biologická síla. To nás mělo napadnout dříve. Všechno k tomu směřovalo.",
+      "text": "Biological power. We should have thought about it earlier. Everything pointed to it.",
+      "tagged": "[thoughtfully] Biological power. We should have thought about it earlier. Everything pointed to it.",
+      "czSec": 6.41,
+      "note": "Czech: wide (z +1.3), two long pauses: thinking it through"
+    },
+    "poh-m-reaktor": {
+      "speaker": "small",
+      "cz": "A k čemu byl ten reaktor?",
+      "text": "And what was that reactor for?",
+      "tagged": "[curious] And what was that reactor for?",
+      "czSec": 2.41,
+      "note": "Czech: high (z +1.1), loud (z +1.5): curious"
+    },
+    "poh-v-automat": {
+      "speaker": "big",
+      "cz": "Nevidíš? Napájí támhle ten automat na Coca-Colu.",
+      "text": "Can't you see? It powers that Coca-cola vending machine over there.",
+      "tagged": "[dryly] Can't you see? It powers that Coca-cola vending machine over there.",
+      "czSec": 4.25,
+      "note": "Czech: loud (z +1.6), a pause after the question: dry"
+    },
+    "poh-m-motor": {
+      "speaker": "small",
+      "cz": "A co ten motor?",
+      "text": "And what about that engine?",
+      "tagged": "[skeptically] And what about that engine?",
+      "czSec": 1.83,
+      "note": "Czech: low (z -1.2), narrow (z -1.4): skeptical"
+    },
+    "poh-v-tocit": {
+      "speaker": "big",
+      "cz": "Ten točí místností dokola po obrazovce.",
+      "text": "It spins the room around the screen.",
+      "tagged": "[matter-of-factly] It spins the room around the screen.",
+      "czSec": 2.8,
+      "note": "Czech: narrow, quick (z +1.4): matter-of-fact"
+    },
+    "poh-v-neuveri": {
+      "speaker": "big",
+      "cz": "Tak tohle nám nikdo neuvěří.",
+      "text": "Nobody is going to believe us.",
+      "tagged": "[amazed] Nobody is going to believe us.",
+      "czSec": 2.58,
+      "note": "Czech: high (z +1.3), loud: amazed"
+    },
+    "poh-m-projekt": {
+      "speaker": "small",
+      "cz": "Možná ano. FDTO má rozpracovaný projekt na využití bioenergie.",
+      "text": "Maybe someone will. FDTO is working on a project to make use of bioenergy.",
+      "tagged": "[seriously] Maybe someone will. FDTO is working on a project to make use of bioenergy.",
+      "czSec": 5.15,
+      "note": "Czech: low (z -1.5), loud: serious"
+    },
+    "poh-v-zarizeni": {
+      "speaker": "big",
+      "cz": "Musíme dostat ven kus toho zařízení.",
+      "text": "We must get part of this device out.",
+      "tagged": "[determined] We must get part of this device out.",
+      "czSec": 2.76,
+      "note": "Czech: loud (z +1.2), quick: determined"
+    },
+    "poh-m-sest": {
+      "speaker": "small",
+      "cz": "Pokud dobře vidím, skládá se ze šesti částí.",
+      "text": "As far as I can see, it is composed of six parts.",
+      "tagged": "[carefully] As far as I can see, it is composed of six parts.",
+      "czSec": 4.2,
+      "note": "Czech: a little wide, a pause: looking carefully"
+    },
+    "poh-v-klec": {
+      "speaker": "big",
+      "cz": "Nejdůležitější asi bude ta prostřední klec.",
+      "text": "The cage in the middle is probably the most important.",
+      "tagged": "[eagerly] The cage in the middle is probably the most important.",
+      "czSec": 3.16,
+      "note": "Czech: very high (z +2), wide: eager"
+    },
+    "poh-m-dobre": {
+      "speaker": "small",
+      "cz": "Dobře, tu vezmeme.",
+      "text": "Okay, let's take that one.",
+      "tagged": "[cheerfully] Okay, let's take that one.",
+      "czSec": 2.14,
+      "note": "Czech: high (z +1.6), very wide (z +2), quiet: cheerful"
+    },
+    "poh-v-forma": {
+      "speaker": "big",
+      "cz": "Hele, támhleto je nějaká zvláštní forma života. Nezkusíme navázat kontakt?",
+      "text": "Look, there's some strange life form over there. Shall we try to make contact?",
+      "tagged": "[intrigued] Look, there's some strange life form over there. Shall we try to make contact?",
+      "czSec": 6.06,
+      "note": "Czech: narrow, quiet, a pause before the question: intrigued"
+    },
+    "poh-m-princip": {
+      "speaker": "small",
+      "cz": "Náš úkol zněl jasně - principy a konstrukce mezihvězdných pohonů. O kontaktu ani slovo.",
+      "text": "Our mission was clear: find out how interstellar propulsion works and how it's built. Not a word about contact.",
+      "tagged": "[sternly] Our mission was clear: find out how interstellar propulsion works and how it's built. Not a word about contact.",
+      "czSec": 6.32,
+      "note": "Czech: low, quick (z +1.6), short pauses: stern"
+    },
+    "poh-v-pomoct": {
+      "speaker": "big",
+      "cz": "Tak dobře. Ale mohli by nám aspoň pomoct.",
+      "text": "All right. But they could at least help us.",
+      "tagged": "[grudgingly] All right. But they could at least help us.",
+      "czSec": 3.69,
+      "note": "Czech: low (z -1.2), flat (z -1.2), quiet (z -1.2), a long pause: grudging"
+    },
+    "poh-m-dobryden0": {
+      "speaker": "small",
+      "cz": "Dobrý den, nezlobte se, nepomohl byste nám vybrakovat váš motor?",
+      "text": "Good afternoon. Excuse me, could you help us strip your engine for parts?",
+      "tagged": "[politely] Good afternoon. Excuse me, could you help us strip your engine for parts?",
+      "czSec": 5.71,
+      "note": "To the aliens. Czech: narrow, a pause after the greeting: polite"
+    },
+    "poh-m-dobryden1": {
+      "speaker": "small",
+      "cz": "Ehm, dobrý den, mohla bych vás požádat, abyste nám pomohl rozbít vaši pohonnou jednotku?",
+      "text": "Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
+      "tagged": "[awkwardly] Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
+      "czSec": 6.94,
+      "note": "Czech: loud (z +1.1), wide, quick, three pauses: awkwardly polite"
+    },
+    "poh-v-ukol": {
+      "speaker": "big",
+      "cz": "Naším úkolem v této místnosti je dostat ven tu klec s živočichem.",
+      "text": "Our goal in this level is to get that cage out, with the animal inside.",
+      "tagged": "[patiently] Our goal in this level is to get that cage out, with the animal inside.",
+      "czSec": 5.29,
+      "note": "The edge hint. Czech: quiet (z -1.2), slow: patient"
+    },
+    "poh-m-pohadali": {
+      "speaker": "small",
+      "cz": "Mám pocit, že ti dva se nějak pohádali.",
+      "text": "I have a feeling those two had an argument.",
+      "tagged": "[quietly] I have a feeling those two had an argument.",
+      "czSec": 3.26,
+      "note": "About the two aliens. Czech: low (z -1.2), flat, very quiet (z -1.7): hushed"
+    },
+    "poh-v-setkani": {
+      "speaker": "big",
+      "cz": "Tak jsem si setkání s mimozemšťany nepředstavoval.",
+      "text": "I never imagined meeting aliens would be like this.",
+      "tagged": "[disappointed] I never imagined meeting aliens would be like this.",
+      "czSec": 3.74,
+      "note": "Czech: low (z -1), quiet: disappointed"
+    },
+    "poh-m-sestra": {
+      "speaker": "small",
+      "cz": "A cos čekal? Že unesou tvou sestru?",
+      "text": "And what did you expect? That they would kidnap your sister?",
+      "tagged": "[teasing] And what did you expect? That they would kidnap your sister?",
+      "czSec": 3.82,
+      "note": "Czech: slow, a pause after the question: teasing"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "poh-v-takhle",
+        "poh-m-tosnadne",
+        "poh-v-biosila"
+      ],
+      "delays": [
+        22,
+        5,
+        10
+      ],
+      "source": "src/rooms/pohon.ts — uvod: adddel(10+random(14)), addv(5, takhle) and/or addm(5, tosnadne) (both on attempt 1), addv(10, biosila)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "poh-m-reaktor",
+        "poh-v-automat",
+        "poh-m-motor",
+        "poh-v-tocit"
+      ],
+      "delays": [
+        30,
+        7,
+        17,
+        7
+      ],
+      "source": "src/rooms/pohon.ts — then (attempt 1 or 20%): addm(random(40)+10, reaktor), addv(7, automat), addm(random(20)+7, motor), addv(7, tocit)"
+    },
+    {
+      "id": "project-a",
+      "lines": [
+        "poh-v-neuveri",
+        "poh-m-projekt",
+        "poh-v-zarizeni"
+      ],
+      "delays": [
+        10,
+        5,
+        10
+      ],
+      "source": "src/rooms/pohon.ts — oprojektu: adddel(10), addv(0, neuveri), addm(5, projekt), addv(10, zarizeni) (fewer lines on later attempts)"
+    },
+    {
+      "id": "project-b",
+      "lines": [
+        "poh-v-zarizeni",
+        "poh-m-sest",
+        "poh-v-klec",
+        "poh-m-dobre"
+      ],
+      "delays": [
+        10,
+        4,
+        10,
+        6
+      ],
+      "source": "src/rooms/pohon.ts — addm(4, sest), addv(10, klec), addm(6, dobre) (zarizeni repeated for context)"
+    },
+    {
+      "id": "life-form",
+      "lines": [
+        "poh-v-forma",
+        "poh-m-princip",
+        "poh-v-pomoct"
+      ],
+      "delays": [
+        20,
+        3,
+        25
+      ],
+      "source": "src/rooms/pohon.ts — oforme: addv(20, forma), addm(3, princip), addv(random(30)+10, pomoct)"
+    },
+    {
+      "id": "hello",
+      "lines": [
+        "poh-m-dobryden0",
+        "poh-m-dobryden1"
+      ],
+      "delays": [
+        0,
+        0
+      ],
+      "source": "src/rooms/pohon.ts — near the aliens: addm(0, dobryden<kteraprosba>), always the same one of the two in a game"
+    },
+    {
+      "id": "argument",
+      "lines": [
+        "poh-m-pohadali",
+        "poh-v-setkani",
+        "poh-m-sestra"
+      ],
+      "delays": [
+        100,
+        10,
+        5
+      ],
+      "source": "src/rooms/pohon.ts — ohadce: adddel(random(100)+50), addm(0, pohadali), addv(10, setkani) (60%), addm(5, sestra) (60%)"
+    },
+    {
+      "id": "edge",
+      "lines": [
+        "poh-v-ukol"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/pohon.ts — stdKrajniHlaska: addv(random(10)+5, ukol)"
+    }
+  ]
+}
