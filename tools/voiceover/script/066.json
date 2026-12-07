@@ -1,0 +1,230 @@
+{
+  "room": 66,
+  "name": "ZX",
+  "lines": {
+    "zx-m-pametnici": {
+      "speaker": "small",
+      "cz": "Tak tohle je místnost pro skutečné pamětníky.",
+      "text": "So this is a level for real old-timers.",
+      "tagged": "[wryly] So this is a level for real old-timers.",
+      "czSec": 3.53,
+      "note": "Czech: low, wide: wry"
+    },
+    "zx-v-osmibit": {
+      "speaker": "big",
+      "cz": "Ach, jako by na mě dýchnul osmibitový dech historie.",
+      "text": "Ah, I can feel the eight-bit breath of history.",
+      "tagged": "[nostalgically] Ah, I can feel the eight-bit breath of history.",
+      "czSec": 4.06,
+      "note": "Czech: low, narrow (z -1.7): dreamy, nostalgic"
+    },
+    "zx-m-pixel": {
+      "speaker": "small",
+      "cz": "Vidíš tu pixelovou grafiku všude kolem? Nemohu se ubránit jisté nostalgii.",
+      "text": "Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
+      "tagged": "[wistfully] Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
+      "czSec": 5.22,
+      "note": "Czech: quick (z +1.3), a pause: wistful"
+    },
+    "zx-v-hry": {
+      "speaker": "big",
+      "cz": "Tohle je příležitost zahrát si staré dobré spectristické hry.",
+      "text": "This is an opportunity to play the good old ZX Spectrum games.",
+      "tagged": "[fondly] This is an opportunity to play the good old ZX Spectrum games.",
+      "czSec": 4.67,
+      "note": "Czech: quiet (z -1.4), slow (z -1.3): fond"
+    },
+    "zx-m-premyslis": {
+      "speaker": "small",
+      "cz": "Nad čím teď přemýšlíš?",
+      "text": "What are you thinking about now?",
+      "tagged": "[curiously] What are you thinking about now?",
+      "czSec": 2.09,
+      "note": "Czech: very wide (z +1.8), quiet (z -1.3), slow (z -1.7): curious"
+    },
+    "zx-v-pamet": {
+      "speaker": "big",
+      "cz": "Ále, jen jsem si uvědomil, že do paměti ZX Spectra by se nevešly ani animace nás dvou, natož pak takováto hra.",
+      "text": "Well, I just realized our animations wouldn't even fit in the ZX Spectrum's RAM, let alone a game like this.",
+      "tagged": "[musing] Well, I just realized our animations wouldn't even fit in the ZX Spectrum's RAM, let alone a game like this.",
+      "czSec": 8.73,
+      "note": "Czech: low, narrow, quiet, slow: musing"
+    },
+    "zx-v-otazka": {
+      "speaker": "big",
+      "cz": "Uvědomuješ si, že ta tvá otázka by jako zvukový soubor zaplnila celou paměť ZX Spectra? A uvědom si, kolik takových zvuků je v téhle hře.",
+      "text": "Do you know that your question alone, as a WAV file, would fill the ZX Spectrum's RAM? And imagine how many such sounds are in this game.",
+      "tagged": "[pointedly] Do you know that your question alone, as a WAV file, would fill the ZX Spectrum's RAM? And imagine how many such sounds are in this game.",
+      "czSec": 11.05,
+      "note": "Czech: two pauses: pointed"
+    },
+    "zx-m-necodosebe": {
+      "speaker": "small",
+      "cz": "Ale přesto ty hry měly něco do sebe, ne?",
+      "text": "Still, those games had something, didn't they?",
+      "tagged": "[defensively] Still, those games had something, didn't they?",
+      "czSec": 2.98,
+      "note": "Czech: narrow, quick: defensive"
+    },
+    "zx-m-knight": {
+      "speaker": "small",
+      "cz": "Vidíš toho knight lora?",
+      "text": "Can you see that Knight Lore guy?",
+      "tagged": "[excitedly] Can you see that Knight Lore guy?",
+      "czSec": 1.96,
+      "note": "Czech: very high (z +2.4), loud (z +1.5): excited"
+    },
+    "zx-v-manicminer": {
+      "speaker": "big",
+      "cz": "Támhleto musí být manic miner.",
+      "text": "And that must be the Manic Miner.",
+      "tagged": "[delighted] And that must be the Manic Miner.",
+      "czSec": 2.65,
+      "note": "Czech: wide (z +1.5), slow: delighted"
+    },
+    "zx-m-jetpack": {
+      "speaker": "small",
+      "cz": "To jsem fakt netušila, že ještě někdy budu sestavovat jetpack.",
+      "text": "I never thought I'd be putting the jetpack together again.",
+      "tagged": "[nostalgically] I never thought I'd be putting the jetpack together again.",
+      "czSec": 4.48,
+      "note": "Czech: even: nostalgic"
+    },
+    "zx-v-roboti": {
+      "speaker": "big",
+      "cz": "Tady tu frontu robotků poznávám.",
+      "text": "This line of robots looks familiar.",
+      "tagged": "[eagerly] This line of robots looks familiar.",
+      "czSec": 2.88,
+      "note": "Czech: high (z +1.6), very loud (z +2.1), quick: eager"
+    },
+    "zx-m-highway": {
+      "speaker": "small",
+      "cz": "Já taky, to je přece z Highway Encounter.",
+      "text": "Oh sure, they're from Highway Encounter.",
+      "tagged": "[knowingly] Oh sure, they're from Highway Encounter.",
+      "czSec": 3.2,
+      "note": "Czech: low, quiet, slow: knowing"
+    },
+    "zx-v-nahravani": {
+      "speaker": "big",
+      "cz": "To by mě zajímalo, co se tu právě nahrává.",
+      "text": "I wonder what's loading right now.",
+      "tagged": "[curiously] I wonder what's loading right now.",
+      "czSec": 3.54,
+      "note": "Czech: high (z +1.5), quick (z +1.5): curious"
+    },
+    "zx-m-ocel": {
+      "speaker": "small",
+      "cz": "Největší výhoda této místnosti je, že tu není žádná ocel.",
+      "text": "The single biggest advantage of this room is that it contains no steel.",
+      "tagged": "[cheerfully] The single biggest advantage of this room is that it contains no steel.",
+      "czSec": 4.26,
+      "note": "Czech: loud (z +1.5), quick (z +1.2): cheerful"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "zx-m-pametnici",
+        "zx-v-osmibit"
+      ],
+      "delays": [
+        30,
+        15
+      ],
+      "source": "src/rooms/zx.ts — uvod 1: addm(random(42)+9, pametnici), addv(15, osmibit)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "zx-v-roboti",
+        "zx-m-highway"
+      ],
+      "delays": [
+        30,
+        9
+      ],
+      "source": "src/rooms/zx.ts — uvod 2: addv(random(42)+9, roboti), addm(9, highway)"
+    },
+    {
+      "id": "pixels",
+      "lines": [
+        "zx-m-pixel",
+        "zx-v-hry"
+      ],
+      "delays": [
+        9,
+        5
+      ],
+      "source": "src/rooms/zx.ts — pixely: addm(9, pixel), addv(5, hry) (40%; hry also alone, or after premyslis)"
+    },
+    {
+      "id": "thinking",
+      "lines": [
+        "zx-m-premyslis",
+        "zx-v-pamet",
+        "zx-v-otazka",
+        "zx-m-necodosebe"
+      ],
+      "delays": [
+        0,
+        12,
+        7,
+        12
+      ],
+      "source": "src/rooms/zx.ts — addm(0, premyslis), addv(12, pamet) (5/6), addv(5+random(4), otazka) (4/6), addm(10+random(4), necodosebe) (4/5)"
+    },
+    {
+      "id": "knight",
+      "lines": [
+        "zx-m-knight"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/zx.ts — addm(9*random(2), knight)"
+    },
+    {
+      "id": "loading",
+      "lines": [
+        "zx-v-nahravani"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zx.ts — addv(0, nahravani)"
+    },
+    {
+      "id": "steel",
+      "lines": [
+        "zx-m-ocel"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/zx.ts — addm(5, ocel)"
+    },
+    {
+      "id": "jetpack",
+      "lines": [
+        "zx-m-jetpack"
+      ],
+      "delays": [
+        9
+      ],
+      "source": "src/rooms/zx.ts — addm(9, jetpack)"
+    },
+    {
+      "id": "miner",
+      "lines": [
+        "zx-v-manicminer"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/zx.ts — addv(5, manicminer)"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "zx-m-highway": {
+    "take": "68f8ae2d07",
+    "recipe": "221aa5a35217",
+    "auto": true
+  },
+  "zx-m-jetpack": {
+    "take": "7528ba1f35",
+    "recipe": "bd058bfa9eb7",
+    "auto": true
+  },
+  "zx-m-knight": {
+    "take": "b875b513e1",
+    "recipe": "10c22b7a82e3"
+  },
+  "zx-m-necodosebe": {
+    "take": "71dcb955e0",
+    "recipe": "56f9ab2f6983",
+    "auto": true
+  },
+  "zx-m-ocel": {
+    "take": "51f747570c",
+    "recipe": "61c586962a92",
+    "auto": true
+  },
+  "zx-m-pametnici": {
+    "take": "35c91a3a30",
+    "recipe": "9f615db184e8",
+    "auto": true
+  },
+  "zx-m-pixel": {
+    "take": "b7d523c12e",
+    "recipe": "38f9fd4b1382",
+    "auto": true
+  },
+  "zx-m-premyslis": {
+    "take": "71dcb955e0",
+    "recipe": "8e8a0a2efd42",
+    "auto": true
+  },
+  "zx-v-hry": {
+    "take": "b7d523c12e",
+    "recipe": "0b9766659108",
+    "auto": true
+  },
+  "zx-v-manicminer": {
+    "take": "753377c359",
+    "recipe": "6639d6c1a689"
+  },
+  "zx-v-nahravani": {
+    "take": "7910c4bd0f",
+    "recipe": "fe887419ccc7",
+    "auto": true
+  },
+  "zx-v-osmibit": {
+    "take": "35c91a3a30",
+    "recipe": "9534ca8c6d9e",
+    "auto": true
+  },
+  "zx-v-otazka": {
+    "take": "71dcb955e0",
+    "recipe": "f7e8167d377f",
+    "auto": true
+  },
+  "zx-v-pamet": {
+    "take": "71dcb955e0",
+    "recipe": "fd1f98e894b1",
+    "auto": true
+  },
+  "zx-v-roboti": {
+    "take": "68f8ae2d07",
+    "recipe": "54d41053a0f5",
+    "auto": true
+  }
+}
