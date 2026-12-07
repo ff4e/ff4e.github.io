@@ -1,0 +1,44 @@
+{
+  "room": 55,
+  "name": "STEEL",
+  "lines": {
+    "steel-m-0": {
+      "speaker": "small",
+      "cz": "Tady je ale ticho...",
+      "text": "It's so quiet here...",
+      "tagged": "[uneasily] It's so quiet here...",
+      "czSec": 1.86,
+      "note": "Alone among the steel, before the siren. Czech: 311 Hz, narrow (4.9 st): uneasy, hushed"
+    },
+    "steel-m-1": {
+      "speaker": "small",
+      "cz": "Tady je takový ticho...",
+      "text": "Boy is it quiet...",
+      "tagged": "[nervously] Boy is it quiet...",
+      "czSec": 2.03,
+      "note": "Czech: 368 Hz, very wide (26.4 st): a nervous, wavering remark"
+    }
+  },
+  "scenes": [
+    {
+      "id": "quiet-a",
+      "lines": [
+        "steel-m-0"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/steel.ts — on the citac timer: addm(0, steel-m-<random 2>)"
+    },
+    {
+      "id": "quiet-b",
+      "lines": [
+        "steel-m-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/steel.ts — the other line"
+    }
+  ]
+}
