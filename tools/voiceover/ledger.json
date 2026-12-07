@@ -1659,6 +1659,20 @@
       "usedBefore": 80044,
       "usedAfter": 80564,
       "charsSent": 1185
+    },
+    {
+      "at": "2026-12-07T13:26:37.165Z",
+      "command": "generate 68 --max-credits 1500 --attempts 1",
+      "usedBefore": 80564,
+      "usedAfter": 81456,
+      "charsSent": 2028
+    },
+    {
+      "at": "2026-12-07T13:27:03.107Z",
+      "command": "generate 68 --line win-m-blok --max-credits 300 --attempts 1",
+      "usedBefore": 81456,
+      "usedAfter": 81522,
+      "charsSent": 149
     }
   ]
 }

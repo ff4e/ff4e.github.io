@@ -103,6 +103,8 @@ Object.assign(SAME as Record<string, string>, {
   polywog: 'pollywog', m4aware: 'amphoraware', darn: 'darned',
   // room 66: two ZX Spectrum games, Knight Lore and Manic Miner, heard as their homophones
   night: 'knight', minor: 'miner',
+  // room 68: numbers written as digits, and "antediluvian" heard as "anti-deluvian" (compared joined)
+  sixteen: '16', '95': 'ninety5', anti: 'ante', deluvian: 'diluvian',
 });
 export const normWord = (w: string): string => {
   // Apostrophes at a word's edge are quotation marks ('Shell Meets Flowerpot'), not part of the word.
