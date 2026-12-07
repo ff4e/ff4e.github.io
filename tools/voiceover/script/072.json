@@ -1,0 +1,142 @@
+{
+  "room": 72,
+  "name": "SCORE",
+  "lines": {
+    "sc-v-typicka": {
+      "speaker": "big",
+      "cz": "Tohle není typická místnost.",
+      "text": "This is not a typical level.",
+      "tagged": "[knowingly] This is not a typical level.",
+      "czSec": 2.44,
+      "note": "Czech: low (z -1.4), wide (z +1.1), quiet (z -1.7), slow (z -1.2): knowing"
+    },
+    "sc-m-orisek": {
+      "speaker": "small",
+      "cz": "Dostat se z téhle místnosti ven, to by byl jistě dost náročný oříšek.",
+      "text": "Getting out of this level would be a tough nut to crack.",
+      "tagged": "[thoughtfully] Getting out of this level would be a tough nut to crack.",
+      "czSec": 4.62,
+      "note": "Czech: wide: thoughtful"
+    },
+    "sc-v-pismena": {
+      "speaker": "big",
+      "cz": "Našli jsme tady na dně rozházená nějaká písmena.",
+      "text": "We found some letters scattered around the ocean floor.",
+      "tagged": "[matter-of-factly] We found some letters scattered around the ocean floor.",
+      "czSec": 3.44,
+      "note": "Czech: quick (z +1.3): matter-of-fact"
+    },
+    "sc-m-napis": {
+      "speaker": "small",
+      "cz": "Těžko říci, ze kterého nápisu asi pocházejí.",
+      "text": "It's hard to say what they are supposed to mean.",
+      "tagged": "[puzzled] It's hard to say what they are supposed to mean.",
+      "czSec": 3.78,
+      "note": "Czech: wide: puzzled"
+    },
+    "sc-v-poskladat": {
+      "speaker": "big",
+      "cz": "Tvým úkolem, pokud jej přijmeš, bude poskládat písmena do řady, hezky vedle sebe, aby vytvořila nějaký nápis.",
+      "text": "Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
+      "tagged": "[solemnly] Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
+      "czSec": 8.08,
+      "note": "To the player, a mission briefing. Czech: wide (z +1.1): solemn"
+    },
+    "sc-m-jmeno": {
+      "speaker": "small",
+      "cz": "Třeba jméno nějakého tvého kamaráda.",
+      "text": "A friend's name, for example.",
+      "tagged": "[eagerly] A friend's name, for example.",
+      "czSec": 2.65,
+      "note": "Not called by the room script. Czech: loud (z +1.5), very quick (z +1.7): eager"
+    },
+    "sc-v-darek": {
+      "speaker": "big",
+      "cz": "Bude to pěkný dárek k jeho nedávným padesátinám.",
+      "text": "It will be a nice present for his recent fiftieth birthday.",
+      "tagged": "[knowingly] It will be a nice present for his recent fiftieth birthday.",
+      "czSec": 3.78,
+      "note": "Not called by the room script. Czech: low, narrow (z -1.6), loud: knowing"
+    },
+    "sc-m-tezky": {
+      "speaker": "small",
+      "cz": "To bude pro hráče těžký oříšek.",
+      "text": "This will be very difficult for the player.",
+      "tagged": "[slyly] This will be very difficult for the player.",
+      "czSec": 2.4,
+      "note": "Czech: very low (z -1.9), wide (z +1.1), quiet (z -1.7): sly"
+    },
+    "sc-v-casopis": {
+      "speaker": "big",
+      "cz": "Zvlášť jestli nezná počítačový časopis SCORE.",
+      "text": "Especially if he doesn't know the computer games magazine Score.",
+      "tagged": "[pointedly] Especially if he doesn't know the computer games magazine Score.",
+      "czSec": 4.04,
+      "note": "Czech: high (z +1.1), loud, slow (z -1.1): pointed"
+    },
+    "sc-m-pst": {
+      "speaker": "small",
+      "cz": "Psst... teď jsi to málem prozradil.",
+      "text": "Shhh... You almost gave it away.",
+      "tagged": "[hushed] Shhh... You almost gave it away.",
+      "czSec": 2.94,
+      "note": "Czech: high (z +1.3), narrow (z -1.8), slow (z -1.7), a pause: hushed"
+    },
+    "sc-m-mezery": {
+      "speaker": "small",
+      "cz": "A ať tam nejsou mezery, a ať žádné písmeno nevyčnívá z řady.",
+      "text": "And remember, there must be no spaces and all letters must be aligned.",
+      "tagged": "[helpfully] And remember, there must be no spaces and all letters must be aligned.",
+      "czSec": 6.12,
+      "note": "To the player. Czech: a pause: helpful"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "sc-v-typicka",
+        "sc-m-orisek",
+        "sc-v-pismena",
+        "sc-m-napis"
+      ],
+      "delays": [
+        20,
+        20,
+        30,
+        5
+      ],
+      "source": "src/rooms/score.ts — uvod: addv(random(20)+10, typicka) or addm(random(20)+10, orisek) (attempt 1 or 60%), addv(random(40)+10, pismena), addm(5, napis) (attempt 1 or 40%)"
+    },
+    {
+      "id": "task",
+      "lines": [
+        "sc-v-poskladat",
+        "sc-m-jmeno",
+        "sc-v-darek"
+      ],
+      "delays": [
+        20,
+        5,
+        5
+      ],
+      "source": "src/rooms/score.ts — addv(20, poskladat); jmeno and darek are in the FFT but not called"
+    },
+    {
+      "id": "magazine",
+      "lines": [
+        "sc-m-tezky",
+        "sc-v-casopis",
+        "sc-m-pst",
+        "sc-m-mezery"
+      ],
+      "delays": [
+        100,
+        5,
+        1,
+        10
+      ],
+      "source": "src/rooms/score.ts — addm(random(100)+50, tezky), addv(5, casopis), addm(1, pst) (attempt 1 or 60% each), addm(10, mezery)"
+    }
+  ]
+}
