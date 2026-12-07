@@ -1,0 +1,380 @@
+{
+  "room": 54,
+  "name": "MOTOR",
+  "lines": {
+    "mot-m-info": {
+      "speaker": "small",
+      "cz": "Myslím, že bychom tu mohli získat nějaké informace o mezihvězdném pohonu.",
+      "text": "I think we can learn something about interstellar propulsion here.",
+      "tagged": "[hopefully] I think we can learn something about interstellar propulsion here.",
+      "czSec": 5.36,
+      "note": "Czech: even, quick: hopeful"
+    },
+    "mot-v-konvencni": {
+      "speaker": "big",
+      "cz": "Tohle vypadá spíš na konvenční pohon pro výsadková vozidla.",
+      "text": "This looks more like conventional propulsion for landing craft.",
+      "tagged": "[dryly] This looks more like conventional propulsion for landing craft.",
+      "czSec": 4.34,
+      "note": "Czech: narrow, quick (z +1.2): dry"
+    },
+    "mot-m-tak": {
+      "speaker": "small",
+      "cz": "Tak. Našli jsme motor. Mohli bychom prohlásit jeden z našich úkolů za splněný.",
+      "text": "So. We found the engine. We could say that part of our mission is complete.",
+      "tagged": "[satisfied] So. We found the engine. We could say that part of our mission is complete.",
+      "czSec": 6.15,
+      "note": "Czech: low (z -1), a pause after 'So': satisfied"
+    },
+    "mot-v-zavery": {
+      "speaker": "big",
+      "cz": "Nedělej ukvapené závěry. Ještě jsme neprohlédli celý vrak.",
+      "text": "Don't be hasty. We haven't searched the whole wreck yet.",
+      "tagged": "[cautioning] Don't be hasty. We haven't searched the whole wreck yet.",
+      "czSec": 4.9,
+      "note": "Czech: low (z -1), wide, quick (z +1.4), a pause: cautioning"
+    },
+    "mot-m-akce0": {
+      "speaker": "small",
+      "cz": "To je škoda, že všechna ta technika, kterou tu vidíme, už nefunguje.",
+      "text": "It's a shame none of these technical marvels around us work anymore.",
+      "tagged": "[wistfully] It's a shame none of these technical marvels around us work anymore.",
+      "czSec": 4.71,
+      "note": "Czech: low (z -1), quick: wistful"
+    },
+    "mot-m-akce1": {
+      "speaker": "small",
+      "cz": "Já bych tak chtěla vidět trochu té mimozemské techniky v akci.",
+      "text": "I'd like to see some of these extraterrestrial gizmos in action.",
+      "tagged": "[longingly] I'd like to see some of these extraterrestrial gizmos in action.",
+      "czSec": 3.99,
+      "note": "Czech: quiet, quick (z +1.1): longing"
+    },
+    "mot-m-akce2": {
+      "speaker": "small",
+      "cz": "To by mě zajímalo, jestli by tenhle motor fungoval i pod vodou.",
+      "text": "I wonder if this engine could work under water.",
+      "tagged": "[curiously] I wonder if this engine could work under water.",
+      "czSec": 4.39,
+      "note": "Czech: quiet, quick: curious"
+    },
+    "mot-v-funkce0": {
+      "speaker": "big",
+      "cz": "Možná je pro nás lepší, že už tu nic nepracuje.",
+      "text": "Maybe it's better for us if it doesn't work.",
+      "tagged": "[warily] Maybe it's better for us if it doesn't work.",
+      "czSec": 3.53,
+      "note": "Czech: even, quick: wary"
+    },
+    "mot-v-funkce1": {
+      "speaker": "big",
+      "cz": "Já jsem spíš rád, že tu nemůžeme nic zapnout.",
+      "text": "I am rather glad we cannot turn anything on here.",
+      "tagged": "[relieved] I am rather glad we cannot turn anything on here.",
+      "czSec": 3.41,
+      "note": "Czech: quiet: relieved"
+    },
+    "mot-v-funkce2": {
+      "speaker": "big",
+      "cz": "Naše štěstí je, že tu nemůžeme nic zapnout.",
+      "text": "We should be happy that we can't switch anything on here.",
+      "tagged": "[wryly] We should be happy that we can't switch anything on here.",
+      "czSec": 3.6,
+      "note": "Czech: quiet (z -1.2), wide: wry"
+    },
+    "mot-v-klic": {
+      "speaker": "big",
+      "cz": "Opatrně s tím klíčem.",
+      "text": "Careful with that wrench.",
+      "tagged": "[warningly] Careful with that wrench.",
+      "czSec": 2.22,
+      "note": "Czech: even, a little slow: a warning"
+    },
+    "mot-m-ublizit": {
+      "speaker": "small",
+      "cz": "Tady přece nemůžu ničemu ublížit.",
+      "text": "I can't harm anything here.",
+      "tagged": "[defensively] I can't harm anything here.",
+      "czSec": 2.71,
+      "note": "Czech: very wide (z +2.9), quick (z +1.5): defensive"
+    },
+    "mot-m-zvuky0": {
+      "speaker": "small",
+      "cz": "Co jsi to udělal? Vypni ten randál!",
+      "text": "What have you done? Turn off that racket!",
+      "tagged": "[alarmed] What have you done? Turn off that racket!",
+      "czSec": 4.67,
+      "note": "The big fish started the engine. Czech: high (z +1.1), narrow, loud, slow: alarmed"
+    },
+    "mot-m-zvuky1": {
+      "speaker": "small",
+      "cz": "To jsou strašné zvuky! Vypni to dřív, než bude pozdě.",
+      "text": "This is terrible! Turn it off before it's too late!",
+      "tagged": "[frightened] This is terrible! Turn it off before it's too late!",
+      "czSec": 5.41,
+      "note": "Czech: loud, slow: frightened"
+    },
+    "mot-v-nemuzu0": {
+      "speaker": "big",
+      "cz": "Nemůžu! Jak to mám vytáhnout?!",
+      "text": "I can't! How do I get it out?!",
+      "tagged": "[panicking] I can't! How do I get it out?!",
+      "czSec": 4.18,
+      "note": "Czech: high (z +1), very wide (z +2.6), loud (z +1.4), slow: panicking"
+    },
+    "mot-v-nemuzu1": {
+      "speaker": "big",
+      "cz": "Nevím jak! Nedá se to vyndat!",
+      "text": "I don't know how! I can't take it out!",
+      "tagged": "[desperately] I don't know how! I can't take it out!",
+      "czSec": 4.25,
+      "note": "Czech: high (z +1.1), loud, slow (z -1.3), a pause: desperate"
+    },
+    "mot-m-mayday": {
+      "speaker": "small",
+      "cz": "Mayday! Mayday!",
+      "text": "Mayday! Mayday!",
+      "tagged": "[shouting] Mayday! Mayday!",
+      "czSec": 3.15,
+      "note": "The engine has run for a while. Czech: high, narrow, loud, very slow (z -1.6): called out"
+    },
+    "mot-v-konecne0": {
+      "speaker": "big",
+      "cz": "Konečně.",
+      "text": "Finally.",
+      "tagged": "[relieved] Finally.",
+      "czSec": 1.32,
+      "note": "The small fish switched it off. Czech: low (z -1.2), flat (z -1.6), very quiet (z -1.9): a relieved breath"
+    },
+    "mot-v-konecne1": {
+      "speaker": "big",
+      "cz": "To se mi ulevilo",
+      "text": "What a relief.",
+      "tagged": "[quietly] What a relief.",
+      "czSec": 1.99,
+      "note": "Czech: low (z -1.5), quiet: quiet relief"
+    },
+    "mot-v-zvuky0": {
+      "speaker": "big",
+      "cz": "Co to děláš? Kam to jedeme?",
+      "text": "What are you doing? Where are we going?",
+      "tagged": "[alarmed] What are you doing? Where are we going?",
+      "czSec": 3.9,
+      "note": "The small fish started the engine. Czech: high (z +1.5), loud (z +1.3), slow (z -1.2): alarmed"
+    },
+    "mot-v-zvuky1": {
+      "speaker": "big",
+      "cz": "Co jsi to aktivovala? Kam nás to veze?",
+      "text": "What have you activated? Where is it taking us?",
+      "tagged": "[anxiously] What have you activated? Where is it taking us?",
+      "czSec": 5.78,
+      "note": "Czech: high (z +1.7), narrow, loud (z +1.4), slow (z -1.3), a pause: anxious"
+    },
+    "mot-m-nemuzu0": {
+      "speaker": "small",
+      "cz": "Kde se to vypíná?!",
+      "text": "How can I turn it off?!",
+      "tagged": "[panicking] How can I turn it off?!",
+      "czSec": 2.86,
+      "note": "Czech: high (z +1.8), loud (z +1.6): panicking"
+    },
+    "mot-m-nemuzu1": {
+      "speaker": "small",
+      "cz": "Nedá se to vypnout!",
+      "text": "I can't turn it off!",
+      "tagged": "[desperately] I can't turn it off!",
+      "czSec": 2.73,
+      "note": "Czech: high (z +1.7), loud (z +1.1): desperate"
+    },
+    "mot-m-konecne0": {
+      "speaker": "small",
+      "cz": "Díky.",
+      "text": "Thanks.",
+      "tagged": "[relieved] Thanks.",
+      "czSec": 1.6,
+      "note": "The big fish switched it off. Czech: quiet (z -1.1), very slow (z -1.5): relieved"
+    },
+    "mot-m-konecne1": {
+      "speaker": "small",
+      "cz": "Konečně.",
+      "text": "Finally.",
+      "tagged": "[quietly] Finally.",
+      "czSec": 1.37,
+      "note": "Czech: very quiet (z -2.3): quiet relief"
+    },
+    "mot-v-znovu0": {
+      "speaker": "big",
+      "cz": "Bojím se, že to budeme muset zapnout znovu.",
+      "text": "I'm afraid we'll have to turn it on again.",
+      "tagged": "[reluctantly] I'm afraid we'll have to turn it on again.",
+      "czSec": 3.32,
+      "note": "After the engine ran. Czech: even, quick: reluctant"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "mot-m-info",
+        "mot-v-konvencni"
+      ],
+      "delays": [
+        35,
+        5
+      ],
+      "source": "src/rooms/motor.ts — uvod: adddel(random(50)+10), addm(0, info), addv(random(10), konvencni)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "mot-m-tak",
+        "mot-v-zavery"
+      ],
+      "delays": [
+        35,
+        5
+      ],
+      "source": "src/rooms/motor.ts — uvod: addm(0, tak), addv(random(10), zavery) (the pairs also cross on attempt 3+)"
+    },
+    {
+      "id": "tech-a",
+      "lines": [
+        "mot-m-akce0",
+        "mot-v-funkce0"
+      ],
+      "delays": [
+        30,
+        5
+      ],
+      "source": "src/rooms/motor.ts — omotoru, the engine never ran: addm(30, akce<random 3>), addv(random(10), funkce<random 3>)"
+    },
+    {
+      "id": "tech-b",
+      "lines": [
+        "mot-m-akce1",
+        "mot-v-funkce1"
+      ],
+      "delays": [
+        30,
+        5
+      ],
+      "source": "src/rooms/motor.ts — another pair"
+    },
+    {
+      "id": "tech-c",
+      "lines": [
+        "mot-m-akce2",
+        "mot-v-funkce2"
+      ],
+      "delays": [
+        30,
+        5
+      ],
+      "source": "src/rooms/motor.ts — the third pair"
+    },
+    {
+      "id": "again",
+      "lines": [
+        "mot-v-znovu0"
+      ],
+      "delays": [
+        30
+      ],
+      "source": "src/rooms/motor.ts — omotoru, the engine has run: addv(30, znovu0)"
+    },
+    {
+      "id": "wrench",
+      "lines": [
+        "mot-v-klic",
+        "mot-m-ublizit"
+      ],
+      "delays": [
+        5,
+        7
+      ],
+      "source": "src/rooms/motor.ts — the small fish at the wrench (35%): addv(5, klic), addm(7, ublizit)"
+    },
+    {
+      "id": "small-on-a",
+      "lines": [
+        "mot-v-zvuky0",
+        "mot-m-nemuzu0"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/motor.ts — the small fish started it: addv(random(20)+10, zvuky<random 2>), addm(random(10)+10, nemuzu<random 2>) the first time"
+    },
+    {
+      "id": "small-on-b",
+      "lines": [
+        "mot-v-zvuky1",
+        "mot-m-nemuzu1"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/motor.ts — the other pair"
+    },
+    {
+      "id": "big-on-a",
+      "lines": [
+        "mot-m-zvuky0",
+        "mot-v-nemuzu0"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/motor.ts — the big fish started it: addm(random(20)+10, zvuky<random 2>), addv(random(10)+10, nemuzu<random 2>)"
+    },
+    {
+      "id": "big-on-b",
+      "lines": [
+        "mot-m-zvuky1",
+        "mot-v-nemuzu1"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/motor.ts — the other pair"
+    },
+    {
+      "id": "mayday",
+      "lines": [
+        "mot-m-mayday"
+      ],
+      "delays": [
+        35
+      ],
+      "source": "src/rooms/motor.ts — still running: addm(random(30)+20, mayday)"
+    },
+    {
+      "id": "off-small",
+      "lines": [
+        "mot-v-konecne0",
+        "mot-v-konecne1"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/motor.ts — the small fish switched it off: addv(random(10)+5, konecne<random 2>), one of the two"
+    },
+    {
+      "id": "off-big",
+      "lines": [
+        "mot-m-konecne0",
+        "mot-m-konecne1"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/motor.ts — the big fish switched it off: addm(random(10)+5, konecne<random 2>), one of the two"
+    }
+  ]
+}
