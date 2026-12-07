@@ -1,0 +1,76 @@
+{
+  "bot-m-ble": {
+    "take": "655be9745b",
+    "recipe": "b2722c80688c",
+    "auto": true
+  },
+  "bot-m-padaji": {
+    "take": "b5393429db",
+    "recipe": "d683344a6e11",
+    "auto": true
+  },
+  "bot-m-vidim": {
+    "take": "f2a69b539c",
+    "recipe": "a6fbac3a54ae",
+    "auto": true
+  },
+  "bot-m-vidis": {
+    "take": "65afaa6655",
+    "recipe": "f6e8d18259c6",
+    "auto": true
+  },
+  "bot-m-vypada": {
+    "take": "6c5a47fa05",
+    "recipe": "09b111a838e8",
+    "auto": true
+  },
+  "bot-m-zajem": {
+    "take": "65afaa6655",
+    "recipe": "b2235116bd81",
+    "auto": true
+  },
+  "bot-m-zivy": {
+    "take": "8e7bb53033",
+    "recipe": "1d5cf9c78f38",
+    "auto": true
+  },
+  "bot-v-lebka": {
+    "take": "f2a69b539c",
+    "recipe": "068ace012199",
+    "auto": true
+  },
+  "bot-v-podivat": {
+    "take": "65afaa6655",
+    "recipe": "1c61984a56cd",
+    "auto": true
+  },
+  "bot-v-totem": {
+    "take": "655be9745b",
+    "recipe": "738aad674e65",
+    "auto": true
+  },
+  "bot-v-uveznen0": {
+    "take": "65afaa6655",
+    "recipe": "b767583d6710",
+    "auto": true
+  },
+  "bot-v-uveznen1": {
+    "take": "65afaa6655",
+    "recipe": "d28e63c05dba",
+    "auto": true
+  },
+  "bot-v-vsak0": {
+    "take": "b5393429db",
+    "recipe": "40dbe74ea06c",
+    "auto": true
+  },
+  "bot-v-vsak1": {
+    "take": "b5393429db",
+    "recipe": "21b03ff73f3c",
+    "auto": true
+  },
+  "bot-v-vsim": {
+    "take": "6c5a47fa05",
+    "recipe": "d5c26faec0cc"
+  }
+}
