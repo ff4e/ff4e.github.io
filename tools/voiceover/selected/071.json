@@ -1,0 +1,51 @@
+{
+  "z-m-dlouho": {
+    "take": "ab3a833ec2",
+    "recipe": "0c4db7cb5f6c",
+    "auto": true
+  },
+  "z-m-nemluv": {
+    "take": "e8449dc330",
+    "recipe": "728964ae8881",
+    "auto": true
+  },
+  "z-m-netusi": {
+    "take": "e8449dc330",
+    "recipe": "daf7635d1150",
+    "auto": true
+  },
+  "z-m-oblicej": {
+    "take": "ab3a833ec2",
+    "recipe": "cede58ecb701",
+    "auto": true
+  },
+  "z-m-pocit": {
+    "take": "086e8f5dce",
+    "recipe": "331598103047",
+    "auto": true
+  },
+  "z-v-doma": {
+    "take": "086e8f5dce",
+    "recipe": "18b65c143fa8",
+    "auto": true
+  },
+  "z-v-forky": {
+    "take": "da95c49f95",
+    "recipe": "7ac6d2fc0932",
+    "auto": true
+  },
+  "z-v-pozdrav": {
+    "take": "ab3a833ec2",
+    "recipe": "38116a12abd4"
+  },
+  "z-v-sef": {
+    "take": "086e8f5dce",
+    "recipe": "48991a20b451",
+    "auto": true
+  },
+  "z-v-slyset": {
+    "take": "e8449dc330",
+    "recipe": "12187b251385",
+    "auto": true
+  }
+}

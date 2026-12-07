@@ -1,0 +1,142 @@
+{
+  "room": 71,
+  "name": "ZAVER",
+  "lines": {
+    "z-v-doma": {
+      "speaker": "big",
+      "cz": "Jsem rád, že jsme zase doma.",
+      "text": "I am glad to be home again.",
+      "tagged": "[contentedly] I am glad to be home again.",
+      "czSec": 2.48,
+      "note": "Czech: low (z -1.5), narrow: content"
+    },
+    "z-m-pocit": {
+      "speaker": "small",
+      "cz": "Mám takový pěkný pocit dobře odvedené práce.",
+      "text": "It feels good to have done the job well.",
+      "tagged": "[satisfied] It feels good to have done the job well.",
+      "czSec": 3.84,
+      "note": "Czech: low, narrow, quick (z +1.1): satisfied"
+    },
+    "z-v-sef": {
+      "speaker": "big",
+      "cz": "Před chvílí volal šéf. Byl s námi moc spokojen.",
+      "text": "The boss called a moment ago. He was very satisfied with our performance.",
+      "tagged": "[proudly] The boss called a moment ago. He was very satisfied with our performance.",
+      "czSec": 4.44,
+      "note": "Czech: high, a pause: proud"
+    },
+    "z-m-nemluv": {
+      "speaker": "small",
+      "cz": "O šéfovi mi ani nemluv. On si sedí někde v teploučku, zatím co my jsme se dřely.",
+      "text": "Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+      "tagged": "[resentfully] Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+      "czSec": 5.87,
+      "note": "Czech: very wide (z +1.9), quiet (z -1.6): resentful"
+    },
+    "z-v-slyset": {
+      "speaker": "big",
+      "cz": "Pssst, může nás slyšet.",
+      "text": "Shhh, he could hear us.",
+      "tagged": "[whispering] Shhh, he could hear us.",
+      "czSec": 2.71,
+      "note": "Czech: narrow (z -1.4), quiet (z -1.6), slow (z -1.3), a pause after the hush: whispered"
+    },
+    "z-m-netusi": {
+      "speaker": "small",
+      "cz": "Jak by nás mohl slyšet. Určitě ani netuší, jak dlouho nám to trvalo.",
+      "text": "How could he? He surely doesn't even know how long it took us.",
+      "tagged": "[dismissively] How could he? He surely doesn't even know how long it took us.",
+      "czSec": 5.62,
+      "note": "The boss's voice then cuts in with the hours. Czech: low (z -1.2), a pause: dismissive"
+    },
+    "z-m-dlouho": {
+      "speaker": "small",
+      "cz": "Jé, tak dlouho mi to ani nepřipadlo.",
+      "text": "Really? It didn't seem that long to me.",
+      "tagged": "[surprised] Really? It didn't seem that long to me.",
+      "czSec": 3.55,
+      "note": "After the hour count. Czech: high (z +1.3), slow (z -1.5): surprised"
+    },
+    "z-v-pozdrav": {
+      "speaker": "big",
+      "cz": "Hráči, máme ti vyřídit pozdrav a uznání od autorů hry. Jestli jsi to neřešil nějakým podvodem, tak jsi opravdu dobrej. Nebo dokonce dobrá? My tě tady odsud moc nevidíme.",
+      "text": "Dear player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say heroine? We can't really see you from here, but...",
+      "tagged": "[warmly] Dear player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say heroine? We can't really see you from here, but...",
+      "czSec": 14.12,
+      "note": "To the player. Czech: quick (z +1.6), four pauses: warm"
+    },
+    "z-m-oblicej": {
+      "speaker": "small",
+      "cz": "Mohl bys dát obličej před kontrolku harddisku? Možná to nevíš, ale to je takové oko počítače, kterým tě...",
+      "text": "Could you please put your face in front of the hard disk LED? You might not know it, but it's a kind of eye the computer uses to...",
+      "tagged": "[playfully] Could you please put your face in front of the hard disk LED? You might not know it, but it's a kind of eye the computer uses to...",
+      "czSec": 8.75,
+      "note": "Cut off by the big fish. Czech: loud (z +1.2), three pauses: playful"
+    },
+    "z-v-forky": {
+      "speaker": "big",
+      "cz": "Nech už těch fórků. Teď je slavnostní chvíle. Takže:",
+      "text": "Stop these jokes of yours. This is a very special moment. So:",
+      "tagged": "[ceremoniously] Stop these jokes of yours. This is a very special moment. So:",
+      "czSec": 5.78,
+      "note": "Before both fish say CONGRATULATIONS. Czech: high, wide (z +1.3), loud (z +1.5), two pauses: ceremonious"
+    }
+  },
+  "scenes": [
+    {
+      "id": "home-a",
+      "lines": [
+        "z-v-doma",
+        "z-m-pocit",
+        "z-v-sef",
+        "z-m-nemluv"
+      ],
+      "delays": [
+        20,
+        10,
+        30,
+        5
+      ],
+      "source": "src/rooms/zaver.ts — uvod: addv(20, doma), addm(10, pocit), the blob slurps (random(10)+5), addv(random(20)+10, sef), addm(5, nemluv)"
+    },
+    {
+      "id": "home-b",
+      "lines": [
+        "z-m-nemluv",
+        "z-v-slyset",
+        "z-m-netusi"
+      ],
+      "delays": [
+        5,
+        2,
+        6
+      ],
+      "source": "src/rooms/zaver.ts — addv(2, slyset), addm(6, netusi), then the boss: addd(5, z-c-konkretne) and the hours (nemluv repeated for context)"
+    },
+    {
+      "id": "ending-a",
+      "lines": [
+        "z-m-dlouho",
+        "z-v-pozdrav",
+        "z-m-oblicej"
+      ],
+      "delays": [
+        10,
+        10,
+        5
+      ],
+      "source": "src/rooms/zaver.ts — after the hours: adddel(5), addm(5, dlouho), addv(10, pozdrav), addm(5, oblicej)"
+    },
+    {
+      "id": "ending-b",
+      "lines": [
+        "z-v-forky"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — addv(0, forky), cutting her off; then adddel(2), addd(2, z-o-blahoprejeme, both fish)"
+    }
+  ]
+}
