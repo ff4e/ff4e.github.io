@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.458,
+  "creditsPerChar": 0.459,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1456,6 +1456,69 @@
       "usedBefore": 68575,
       "usedAfter": 69296,
       "charsSent": 1638
+    },
+    {
+      "at": "2026-12-07T11:38:51.677Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 69296,
+      "usedAfter": 69557,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T11:39:45.409Z",
+      "command": "voice design ship-hook",
+      "usedBefore": 69557,
+      "usedAfter": 69750,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-07T11:40:54.051Z",
+      "command": "voice design ship-hook",
+      "usedBefore": 69750,
+      "usedAfter": 69750,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-07T11:42:06.627Z",
+      "command": "voice design escargot",
+      "usedBefore": 69943,
+      "usedAfter": 69943,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-12-07T11:42:59.162Z",
+      "command": "voice design robodog",
+      "usedBefore": 70144,
+      "usedAfter": 70362,
+      "charsSent": 218
+    },
+    {
+      "at": "2026-12-07T11:44:15.779Z",
+      "command": "generate 50 --max-credits 600",
+      "usedBefore": 70362,
+      "usedAfter": 70489,
+      "charsSent": 285
+    },
+    {
+      "at": "2026-12-07T11:44:44.862Z",
+      "command": "generate 50 --max-credits 300",
+      "usedBefore": 70377,
+      "usedAfter": 70440,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-07T11:45:16.825Z",
+      "command": "voice studio: samples captain-skull",
+      "usedBefore": 70552,
+      "usedAfter": 70697,
+      "charsSent": 329
+    },
+    {
+      "at": "2026-12-07T11:45:30.316Z",
+      "command": "voice studio: samples ship-hook",
+      "usedBefore": 70552,
+      "usedAfter": 70563,
+      "charsSent": 24
     }
   ]
 }

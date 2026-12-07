@@ -737,6 +737,52 @@
       "voiceId": "FQaznowPxvBJG1YbHWwv",
       "history": [],
       "note": "2026-12-07: room 45 (KAJUTA1) — Polly, the stuffed parrot in the first mate's cabin, who heckles the fish with rolled Rs (\"Crrruel Captain Silverrrr...\", \"Polly wants a crrracker!\"). Not the German orderly parrot of room 11 (\"parrot\", kept in Czech): a different bird speaking English. Czech: a man croaking, mostly unvoiced (the pitch tracker finds voice on 7 of 16 lines, 123-162 Hz), a very wide range (29-37 st). Seed 4501: 276 / 294 / 269 Hz; seed 4502 (\"only a little higher than an ordinary man's voice\", \"not falsetto\"): 302 / 286 / 269 Hz, the shouted design text keeps it high. Picked 4502 #2: the lowest, the widest range (31.8 st, like the Czech) and word-perfect. Two design runs (536 credits); three samples (79). Its rolled-R lines are unchecked."
+    },
+    "captain-skull": {
+      "version": 1,
+      "name": "FF4E captain-skull",
+      "description": "An old man in his sixties with a dry, hollow, slightly creaky mid-low voice, a little nasal and worn; not deep, not booming, not warm. He plays the talking skull of a dead pirate captain lying in his old cabin, with a scarf tied over one empty eye socket: chatty, vain and a bit sorry for himself, rambling to visitors in a confiding, gossipy tone. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Have you seen my eye anywhere? This scarf is very important, you know. After that unfortunate accident with a teaspoon, I have a completely different view of the world. Why do I even have to be here? See my facial muscles at work? Not bad for a skeleton, is it?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5001,
+      "generatedVoiceId": "5K1i56ntdHoa4bF6uICy",
+      "voiceId": "5K1i56ntdHoa4bF6uICy",
+      "note": "2026-12-07: room 50 (VLADOVA) — the talking skull in the captain's cabin, a scarf over its empty eye socket, chattering to the fish (vl-leb-kecy0-4). Czech: 108-125 Hz (median ~118), 9-18 st, unhurried. Seed 5001: 99 / 159 / 130 Hz, all word-perfect. Picked #2: 130 Hz, 14.4 st, the nearest to the Czech that stays clear of the big fish (~100 Hz). One design run (~270 credits); three samples (145).",
+      "history": []
+    },
+    "ship-hook": {
+      "version": 1,
+      "name": "FF4E ship-hook",
+      "description": "A man in his fifties with a slow, drawling mid-range voice, a little nasal and hoarse, somewhat higher than an ordinary baritone; not deep, not booming, not warm. He plays the old iron boat hook hanging on the wall of a sunken pirate captain's cabin, who chimes in to finish somebody else's sentence: slow, drawn-out and dim, very pleased with himself. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "...and nets! Boats and nets, that's what I pull up. Boats... and nets. Nobody ever asks the hook, but I know a thing or two about nets. Big nets, small nets, old nets full of holes... and nets!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5012,
+      "generatedVoiceId": "yxl5kRFuKzmLRo4rTG9w",
+      "voiceId": "yxl5kRFuKzmLRo4rTG9w",
+      "note": "2026-12-07: room 50 (VLADOVA) — the boat hook on the cabin wall, which finishes the big fish's sentence (vl-x-site, '... and nets!'). Czech: 116 Hz, a wide 20.6 st, very slow and drawn out. Seed 5011 (mid-low): 108 / 108 / 91 Hz, too near the big fish; seed 5012 ('mid-range, a little nasal, somewhat higher than an ordinary baritone'): 122 / 144 / 119 Hz. Picked 5012 #2: 119 Hz, 15.8 st. Two design runs; one sample (11).",
+      "history": []
+    },
+    "escargot": {
+      "version": 1,
+      "name": "FF4E escargot",
+      "description": "A fussy middle-aged man with a light, thin, nasal tenor voice that swoops up into an affected falsetto, clearly higher than an ordinary man's voice; not deep, not warm. He plays one of a group of snails in a pirate's hideout, a snobbish pedant who cannot stand being called a mere snail: prissy, offended and condescending, drawing out every word. A plain, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "You mean escargots, don't you? Snails, indeed! We are escargots, if you please. One does not simply call us snails. Escargots! Honestly, the manners of fish these days... Escargots, my dear, escargots.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5021,
+      "generatedVoiceId": "ZeW6vvuur7VOtfuRBFJ6",
+      "voiceId": "ZeW6vvuur7VOtfuRBFJ6",
+      "history": []
+    },
+    "robodog": {
+      "version": 1,
+      "name": "FF4E robodog",
+      "description": "A man in his forties with a flat, level, slightly nasal and tinny mid-range voice, a little higher than an ordinary baritone; not deep, not warm, not raspy. He plays a robot dog guarding a dark corridor, a cybernetic toy with a shady past: speaking slowly in a dull, even monotone, every word evenly spaced, deadpan and innocent, playing down his crimes. A plain, characterful man doing a robot, natural, not a polished announcer. Neutral American accent. Clean recording.",
+      "designText": "Don't listen to them, player. They're only teasing. I am but a humble cybernetic toy. Though originally I was to be a lawn-mower. And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5031,
+      "generatedVoiceId": "jErm8O6XzUfnh2HiIVtt",
+      "voiceId": "jErm8O6XzUfnh2HiIVtt",
+      "history": []
     }
   }
 }

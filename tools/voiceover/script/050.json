@@ -1,0 +1,208 @@
+{
+  "room": 50,
+  "name": "VLADOVA",
+  "lines": {
+    "vl-m-hara": {
+      "speaker": "small",
+      "cz": "To je ale haraburdí!",
+      "text": "What a lot of junk!",
+      "tagged": "[exasperated] What a lot of junk!",
+      "czSec": 2.26,
+      "note": "Czech: low (z -1.4), loud (z +1.4), quick: exasperated"
+    },
+    "vl-v-kaj1": {
+      "speaker": "big",
+      "cz": "To byla určitě kapitánova kajuta.",
+      "text": "This was surely the captain's cabin.",
+      "tagged": "[confidently] This was surely the captain's cabin.",
+      "czSec": 3.1,
+      "note": "Czech: high (z +1.1), loud (z +1.5), narrow: confident"
+    },
+    "vl-v-kaj2": {
+      "speaker": "big",
+      "cz": "Co bys chtěla po tolika letech.",
+      "text": "What would you expect after so many years?",
+      "tagged": "[dryly] What would you expect after so many years?",
+      "czSec": 2.32,
+      "note": "Czech: low (z -1.4), narrow, quick: dry"
+    },
+    "vl-m-hak": {
+      "speaker": "small",
+      "cz": "Myslíš, že ten hák měl Silver místo ruky? Jak by se do té kajuty vešel?",
+      "text": "Did Silver have this hook for a hand? How would he fit in his cabin?",
+      "tagged": "[wondering] Did Silver have this hook for a hand? How would he fit in his cabin?",
+      "czSec": 6.11,
+      "note": "Czech: high, narrow (z -1.3), slow (z -1.2): wondering"
+    },
+    "vl-v-lodni": {
+      "speaker": "big",
+      "cz": "To je lodní hák. S ním se vytahují čluny...",
+      "text": "This is a boat hook. It's used to pull up boats...",
+      "tagged": "[explaining] This is a boat hook. It's used to pull up boats...",
+      "czSec": 4.16,
+      "note": "Czech: wide (z +1.6), slow (z -1.3), a pause: explaining"
+    },
+    "vl-x-site": {
+      "speaker": "ship-hook",
+      "cz": "... a sítě!",
+      "text": "... and nets!",
+      "tagged": "[drawling] ... and nets!",
+      "czSec": 2.73,
+      "note": "The hook on the wall finishes the big fish's sentence. Czech: 116 Hz, wide (20.6 st), very slow (1.5 syl/s): drawn out"
+    },
+    "vl-m-oko": {
+      "speaker": "small",
+      "cz": "S tím okem to nevidím dobře.",
+      "text": "I don't like the look of that eye.",
+      "tagged": "[uneasily] I don't like the look of that eye.",
+      "czSec": 2.48,
+      "note": "The wandering eye. Czech: quiet: uneasy"
+    },
+    "vl-v-silha": {
+      "speaker": "big",
+      "cz": "To oko potměšile šilhá.",
+      "text": "This eye has a sly squint.",
+      "tagged": "[suspiciously] This eye has a sly squint.",
+      "czSec": 2.58,
+      "note": "Czech: quiet (z -1.1), a little high: suspicious"
+    },
+    "vl-leb-kecy0": {
+      "speaker": "captain-skull",
+      "cz": "Neviděli jste někde moje oko?",
+      "text": "Have you seen my eye anywhere?",
+      "tagged": "[plaintively] Have you seen my eye anywhere?",
+      "czSec": 3.83,
+      "note": "The talking skull. Czech: loud (z +1.8), wide: a plaintive call"
+    },
+    "vl-leb-kecy1": {
+      "speaker": "captain-skull",
+      "cz": "Tenhle šátek je velice důležitý. Víte, ona lidská lebka s prázdným očním důlkem vypadá opravdu odpudivě.",
+      "text": "This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
+      "tagged": "[confiding] This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
+      "czSec": 11.42,
+      "note": "Czech: low (z -1.6), narrow, quick (z +1.6), pauses: confiding chatter"
+    },
+    "vl-leb-kecy2": {
+      "speaker": "captain-skull",
+      "cz": "Po té nešťastné nehodě s čajovou lžičkou se na svět dívám úplně jinak.",
+      "text": "After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
+      "tagged": "[wistfully] After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
+      "czSec": 6.73,
+      "note": "Czech: quiet (z -1.2), narrow: wistful"
+    },
+    "vl-leb-kecy3": {
+      "speaker": "captain-skull",
+      "cz": "Proč já tady vlastně musím být. Jako by sem místo mě nemohli vrznout třeba truhlu... nebo kastról.",
+      "text": "Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
+      "tagged": "[grumbling] Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
+      "czSec": 9.29,
+      "note": "Czech: narrow, a pause before the last idea: grumbling"
+    },
+    "vl-leb-kecy4": {
+      "speaker": "captain-skull",
+      "cz": "Všímáte si práce mých mimických svalů? Dost dobrý, na kostru, ne?",
+      "text": "See my facial muscles at work? Not bad for a skeleton, is it?",
+      "tagged": "[proudly] See my facial muscles at work? Not bad for a skeleton, is it?",
+      "czSec": 6.89,
+      "note": "Czech: high, wide (z +1.7), slow (z -1.5): showing off"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "vl-m-hara"
+      ],
+      "delays": [
+        25
+      ],
+      "source": "src/rooms/vladova.ts — uvod: adddel(10+random(30)), then addm(0, hara) alone"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "vl-m-hara",
+        "vl-v-kaj1"
+      ],
+      "delays": [
+        25,
+        10
+      ],
+      "source": "src/rooms/vladova.ts — uvod: addm(0, hara), addv(5+random(10), kaj1); kaj1 also comes alone"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "vl-m-hara",
+        "vl-v-kaj2"
+      ],
+      "delays": [
+        25,
+        10
+      ],
+      "source": "src/rooms/vladova.ts — uvod: addm(0, hara), addv(5+random(10), kaj2) (hara repeated for context)"
+    },
+    {
+      "id": "hook",
+      "lines": [
+        "vl-m-hak",
+        "vl-v-lodni"
+      ],
+      "delays": [
+        20,
+        10
+      ],
+      "source": "src/rooms/vladova.ts — looking at the hook: addm(20, hak), addv(random(10)+5, lodni), then the hook"
+    },
+    {
+      "id": "hook-nets",
+      "lines": [
+        "vl-v-lodni",
+        "vl-x-site"
+      ],
+      "delays": [
+        10,
+        3
+      ],
+      "source": "src/rooms/vladova.ts — addd(3, site, 301): the hook finishes the sentence and flaps (lodni repeated for context)"
+    },
+    {
+      "id": "skull-a",
+      "lines": [
+        "vl-leb-kecy0",
+        "vl-leb-kecy1",
+        "vl-leb-kecy2"
+      ],
+      "delays": [
+        30,
+        30,
+        30
+      ],
+      "source": "src/rooms/vladova.ts — the skull's four chatter topics, each on its own timer: addd(30, kecy<n>, 101/102)"
+    },
+    {
+      "id": "skull-b",
+      "lines": [
+        "vl-leb-kecy3",
+        "vl-leb-kecy4"
+      ],
+      "delays": [
+        30,
+        30
+      ],
+      "source": "src/rooms/vladova.ts — the other two topics"
+    },
+    {
+      "id": "eye",
+      "lines": [
+        "vl-m-oko",
+        "vl-v-silha"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/vladova.ts — near the eye: addm(10, oko), addv(10, silha) (25%); silha also alone when the big fish is near"
+    }
+  ]
+}
