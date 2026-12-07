@@ -1806,6 +1806,20 @@
       "usedBefore": 85615,
       "usedAfter": 85726,
       "charsSent": 252
+    },
+    {
+      "at": "2026-12-07T15:46:16.044Z",
+      "command": "voice design escargot",
+      "usedBefore": 85726,
+      "usedAfter": 85948,
+      "charsSent": 185
+    },
+    {
+      "at": "2026-12-07T15:46:55.556Z",
+      "command": "escargot crowd candidates",
+      "usedBefore": 85948,
+      "usedAfter": 86002,
+      "charsSent": 126
     }
   ]
 }
