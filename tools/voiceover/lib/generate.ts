@@ -6,14 +6,15 @@
  * with the current recipe, or a person asked for a retake. The other lines of that scene get
  * new candidate takes too, but their selection never changes behind anyone's back.
  */
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { decode, encode, envelopeDb, quietRuns, seconds, slice, trimSilence } from './audio.js';
+import { crowdMix, decode, encode, envelopeDb, quietRuns, seconds, slice, trimSilence } from './audio.js';
 import { boundaries } from './cut.js';
-import { dialogue, type Budget } from './eleven.js';
+import { createVoice, deleteVoice, dialogue, type Budget } from './eleven.js';
 import { isVoiceApproved, lineRecipe, lineState, needsGeneration, sceneSeed, takeId, type LineState } from './recipe.js';
 import { loadCast, loadScript, loadSelected, loadTakes, saveSelected, saveTake, takeAudio, writeJson } from './store.js';
-import { roomCache, type Cast, type RoomScript, type Scene, type ScriptLine, type TakeMeta } from './types.js';
+import { roomCache, type Cast, type RoomScript, type Scene, type ScriptLine, type TakeMeta, type VoiceSpec } from './types.js';
 import { ensureVoices } from './voices.js';
 import { matchesText, normWord, transcribe, whisperAvailable, words } from './whisper.js';
 
@@ -116,13 +117,16 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
   const at = [0, ...cuts.map((c) => c.at), seconds(pcm)];
   const now = new Date().toISOString();
   const metas: TakeMeta[] = [];
+  const crowdLines: Array<{ line: string; file: string; tagged: string; description: string; crowd: NonNullable<VoiceSpec['crowd']> }> = [];
   scene.lines.forEach((line, k) => {
     const l = script.lines[line]!;
     const clip = trimSilence(slice(pcm, at[k]!, at[k + 1]!), 45, CLIP_LEAD, CLIP_TAIL);
     const file = takeAudio(room, line, take);
     encode(clip, file);
     let check: TakeMeta['check'] = null;
+    // Checked before the crowd joins: the mix says the same words, but overlapping voices blur them for Whisper.
     if (whisperAvailable()) check = speechCheck(l, transcribe(file));
+    if (cast.voices[l.speaker]!.crowd?.length) crowdLines.push({ line, file, tagged: l.tagged, description: cast.voices[l.speaker]!.description, crowd: cast.voices[l.speaker]!.crowd! });
     const meta: TakeMeta = {
       take, line, scene: scene.id, recipe: lineRecipe(cast, script, line), model: cast.model, speaker: l.speaker,
       voiceVersion: cast.voices[l.speaker]!.version, voiceId: cast.voices[l.speaker]!.voiceId, settings: cast.dialogue,
@@ -133,7 +137,34 @@ async function generateScene(room: number, cast: Cast, script: RoomScript, scene
     const how = k > 0 ? ` cut:${cuts[k - 1]!.how}` : '';
     console.log(`    ${line.padEnd(22)} ${meta.dur.toFixed(2)}s${how} ${check ? (check.ok ? (check.reason ? `unchecked: "${check.asr}"` : 'ok') : `FAIL (${check.reason}): "${check.asr}"`) : 'unchecked'}`);
   });
+  for (const c of crowdLines) await addCrowd(c, cast, seed, budget);
   return metas;
+}
+
+/** The crowd's voices say the line alone (same seed), then everything is mixed over the take's clip. */
+async function addCrowd(c: { line: string; file: string; tagged: string; description: string; crowd: NonNullable<VoiceSpec['crowd']> }, cast: Cast, seed: number, budget: Budget): Promise<void> {
+  const dir = mkdtempSync(join(tmpdir(), 'vo-crowd-'));
+  try {
+    const parts = [join(dir, 'lead.mp3')];
+    copyFileSync(c.file, parts[0]!);
+    for (const [k, m] of c.crowd.entries()) {
+      const voiceId = await createVoice(`FF4E crowd ${k}`, c.description, m.generatedVoiceId);
+      try {
+        const r = await budget.spend(c.tagged.length, () => dialogue([{ text: c.tagged, voice_id: voiceId }], cast.model, cast.dialogue, seed));
+        const raw = join(dir, `raw${k}.mp3`);
+        writeFileSync(raw, r.audio);
+        const part = join(dir, `c${k}.mp3`);
+        encode(trimSilence(decode(raw), 45, CLIP_LEAD, CLIP_TAIL), part);
+        parts.push(part);
+      } finally {
+        await deleteVoice(voiceId);
+      }
+    }
+    crowdMix(parts, c.file);
+    console.log(`    ${c.line.padEnd(22)} + crowd of ${c.crowd.length}`);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 }
 
 /** The check of one take: its words against the line, unless the line says the English check cannot hear it. */

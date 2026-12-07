@@ -1820,6 +1820,20 @@
       "usedBefore": 85948,
       "usedAfter": 86002,
       "charsSent": 126
+    },
+    {
+      "at": "2026-12-07T15:51:21.599Z",
+      "command": "generate 51 --max-credits 150",
+      "usedBefore": 86002,
+      "usedAfter": 86038,
+      "charsSent": 82
+    },
+    {
+      "at": "2026-12-07T15:52:31.472Z",
+      "command": "generate 51 --max-credits 200",
+      "usedBefore": 86038,
+      "usedAfter": 86218,
+      "charsSent": 414
     }
   ]
 }

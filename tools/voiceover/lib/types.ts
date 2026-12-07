@@ -59,6 +59,12 @@ export interface VoiceSpec {
    * built or packed, and the scenes it appears in are sent without them.
    */
   original?: string;
+  /**
+   * More design previews that say every line of this character together with its own voice, mixed
+   * into a small crowd (`crowdMix` in audio.ts). Each is put on the account only while it speaks,
+   * so a crowd costs no voice slots. Part of the line recipe: changing it re-records the lines.
+   */
+  crowd?: Array<{ generatedVoiceId: string; note?: string }>;
   history?: Array<Omit<VoiceSpec, 'history'> & { retired: string }>;
 }
 

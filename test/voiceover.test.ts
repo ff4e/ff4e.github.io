@@ -183,3 +183,17 @@ describe('voice-over sync to the reviewed English', () => {
     expect(retag('[flatly] Yes, it is LITTLE-weird.', 'Yes, it is little weird.', 'Yes, it is a little weird.')).toBeUndefined();
   });
 });
+
+describe('voice-over crowd voices', () => {
+  it('re-record a character when its crowd changes, and leave ordinary voices alone', () => {
+    const base: Cast = { model: 'm', dialogue: { stability: 0.5, similarity: 0.75 }, post: { rt60: 1, wet: 0.4, endTrimDb: 40, fadeMs: 30 },
+      voices: { s: { version: 1, name: 'n', description: '', designText: '', designModel: '', designSeed: null, generatedVoiceId: 'g', voiceId: 'v' } } };
+    const script: RoomScript = { room: 1, name: 'R', lines: { a: { speaker: 's', cz: '', text: 'Hi.', tagged: 'Hi.', czSec: 1 } }, scenes: [] };
+    const plain = lineRecipe(base, script, 'a');
+    const crowd = structuredClone(base);
+    crowd.voices.s!.crowd = [{ generatedVoiceId: 'x' }];
+    expect(lineRecipe(crowd, script, 'a')).not.toBe(plain);
+    crowd.voices.s!.crowd = undefined;
+    expect(lineRecipe(crowd, script, 'a')).toBe(plain);
+  });
+});

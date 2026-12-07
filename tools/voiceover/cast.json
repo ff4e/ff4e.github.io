@@ -767,16 +767,43 @@
       }
     },
     "escargot": {
-      "version": 1,
+      "version": 2,
       "name": "FF4E escargot",
-      "description": "A fussy middle-aged man with a light, thin, nasal tenor voice that swoops up into an affected falsetto, clearly higher than an ordinary man's voice; not deep, not warm. He plays one of a group of snails in a pirate's hideout, a snobbish pedant who cannot stand being called a mere snail: prissy, offended and condescending, drawing out every word. A plain, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
-      "designText": "You mean escargots, don't you? Snails, indeed! We are escargots, if you please. One does not simply call us snails. Escargots! Honestly, the manners of fish these days... Escargots, my dear, escargots.",
+      "description": "An adult cartoon voice actor doing a tiny, high-pitched, squeaky critter voice, like a small cartoon snail: bright, nasal and a little chirpy. Playing one of a gang of snails who cannot stand being called mere snails: prissy, offended, know-it-all, drawing out every word in a sing-song, mocking tone. Characterful, not polished. Neutral American accent. Clean recording.",
+      "designText": "Snails? You mean escargots, don't you? We are not just any snails, thank you very much. We are escargots, the finest in the whole sea, and we expect to be addressed properly. Escargots!",
       "designModel": "eleven_ttv_v3",
-      "designSeed": 5021,
-      "generatedVoiceId": "ZeW6vvuur7VOtfuRBFJ6",
-      "voiceId": "ZeW6vvuur7VOtfuRBFJ6",
-      "note": "2026-12-07: room 51 (MAPA) — one of the nine snails in Silver's hideout, who corrects the small fish's 'snails' (map-x-hlemyzdi, 'You mean escargots, don't you?'). Czech: 253 Hz with a very wide 26.8 st, slow: an affected, swooping voice. Seed 5021: 223 / 199 / 214 Hz, all saying 'escargots' (Whisper writes 'escargoes'). Picked #0: 223 Hz, 29.9 st, the nearest to the Czech. One design run; one sample (18).",
-      "history": []
+      "designSeed": 5031,
+      "generatedVoiceId": "TUhY959eOV6Ai5GzoSdN",
+      "voiceId": "TUhY959eOV6Ai5GzoSdN",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E escargot",
+          "description": "A fussy middle-aged man with a light, thin, nasal tenor voice that swoops up into an affected falsetto, clearly higher than an ordinary man's voice; not deep, not warm. He plays one of a group of snails in a pirate's hideout, a snobbish pedant who cannot stand being called a mere snail: prissy, offended and condescending, drawing out every word. A plain, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+          "designText": "You mean escargots, don't you? Snails, indeed! We are escargots, if you please. One does not simply call us snails. Escargots! Honestly, the manners of fish these days... Escargots, my dear, escargots.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 5021,
+          "generatedVoiceId": "ZeW6vvuur7VOtfuRBFJ6",
+          "voiceId": "ZeW6vvuur7VOtfuRBFJ6",
+          "note": "2026-12-07: room 51 (MAPA) — one of the nine snails in Silver's hideout, who corrects the small fish's 'snails' (map-x-hlemyzdi, 'You mean escargots, don't you?'). Czech: 253 Hz with a very wide 26.8 st, slow: an affected, swooping voice. Seed 5021: 223 / 199 / 214 Hz, all saying 'escargots' (Whisper writes 'escargoes'). Picked #0: 223 Hz, 29.9 st, the nearest to the Czech. One design run; one sample (18).",
+          "retired": "2026-12-07T15:51:07.089Z"
+        }
+      ],
+      "crowd": [
+        {
+          "generatedVoiceId": "BQvgHq9XalqBvxHp9M7D",
+          "note": "design run 2026-12-07154557-s5031, preview 1"
+        },
+        {
+          "generatedVoiceId": "nNyt1nCPOpBETUonRkyo",
+          "note": "design run 2026-12-07154557-s5031, preview 2"
+        }
+      ],
+      "approved": {
+        "version": 2,
+        "at": "2026-12-07T15:51:07.150Z"
+      },
+      "note": " 2026-12-07: owner asked for a crowd of several kid-like voices. Child voices are blocked by ElevenLabs, so an adult squeaky cartoon-critter design (seed 5031: 356 / 334 / 345 Hz); preview 0 is the voice and previews 1 and 2 its crowd, mixed by crowdMix. The owner heard the crowd mix and approved the three voices together."
     },
     "robodog": {
       "version": 1,

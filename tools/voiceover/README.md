@@ -108,6 +108,14 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 3. `npm run vo -- status` lists the stale lines and the cost (room 001's small fish: 15 lines, ~430 credits).
    `generate --speaker small` remakes them; approve them in the studio, then build and commit.
 
+## A crowd instead of one voice
+
+A character can speak as a small crowd: `crowd` in its cast.json entry lists more design previews
+(`generatedVoiceId`s) that say each of its lines alone, mixed over its own voice's take by `crowdMix` (lib/audio.ts):
+small offsets and two pitch-shifted copies. The crowd voices go on the account only while they speak, so they need one
+free slot during `generate` and none afterwards. The speech check runs on the character's own voice before the mix.
+The room 51 escargots are like this, at the owner's request.
+
 ## Voice slots
 
 The account holds a limited number of custom voices: 3 on pay-as-you-go, 10 on Starter, 30 on Creator, 160 on Pro.

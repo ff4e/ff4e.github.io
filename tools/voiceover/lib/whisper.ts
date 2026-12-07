@@ -92,7 +92,7 @@ Object.assign(SAME as Record<string, string>, {
   // room 49: "one hundred and forty-four squares" written "144" (compared joined; one, hundred and forty map as above)
   '144': '100and404',
   // room 51: "escargots" written the English way (all three design previews)
-  escargoes: 'escargots',
+  escargoes: 'escargots', escargos: 'escargots',
   // room 52: the made-up "ultramezon" spelled the usual way, as one word or two (compared joined)
   ultrameson: 'ultramezon', meson: 'mezon',
   // room 57: a long hush, "Shhhhh", which Whisper writes with fewer h's
