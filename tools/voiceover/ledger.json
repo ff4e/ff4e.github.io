@@ -1603,6 +1603,20 @@
       "usedBefore": 75742,
       "usedAfter": 76374,
       "charsSent": 1431
+    },
+    {
+      "at": "2026-12-07T13:13:13.782Z",
+      "command": "generate 61 --max-credits 1500",
+      "usedBefore": 76374,
+      "usedAfter": 77020,
+      "charsSent": 1465
+    },
+    {
+      "at": "2026-12-07T13:13:34.543Z",
+      "command": "generate 61 --line tru-v-zrak --max-credits 300",
+      "usedBefore": 77020,
+      "usedAfter": 77068,
+      "charsSent": 108
     }
   ]
 }
