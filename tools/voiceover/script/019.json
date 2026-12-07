@@ -546,6 +546,346 @@
       "tagged": "[accusingly] I already tried this - and you said ‘miss'!",
       "czSec": 4.13,
       "note": "Czech: high (156 Hz, z +1.9), fast: accusing"
+    },
+    "b1-a": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "A",
+      "tagged": "[calling out the letter of a grid square] A!",
+      "czSec": 2.15,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-1": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "one",
+      "tagged": "One!",
+      "czSec": 1.4,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-b": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "B",
+      "tagged": "[calling out] B...",
+      "czSec": 1.83,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-2": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "two",
+      "tagged": "Two!",
+      "czSec": 1.9,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-c": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "C",
+      "tagged": "[calling out] C...",
+      "czSec": 2.26,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-3": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "three",
+      "tagged": "Three!",
+      "czSec": 1.76,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-d": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "D",
+      "tagged": "[calling out] D...",
+      "czSec": 1.92,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-4": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "four",
+      "tagged": "Four!",
+      "czSec": 2,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-e": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "E",
+      "tagged": "[calling out the letter of a grid square] E!",
+      "czSec": 1.75,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-5": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "five",
+      "tagged": "Five!",
+      "czSec": 1.64,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-f": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "F",
+      "tagged": "[calling out the letter of a grid square] F!",
+      "czSec": 1.34,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-6": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "six",
+      "tagged": "Six!",
+      "czSec": 1.63,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-g": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "G",
+      "tagged": "[calling out] G...",
+      "czSec": 1.74,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-7": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "seven",
+      "tagged": "Seven!",
+      "czSec": 1.85,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-h": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "H",
+      "tagged": "[calling out] H...",
+      "czSec": 1.85,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-8": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "eight",
+      "tagged": "Eight!",
+      "czSec": 1.95,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-i": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "I",
+      "tagged": "[calling out] I...",
+      "czSec": 1.39,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-9": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "nine",
+      "tagged": "Nine!",
+      "czSec": 1.83,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b1-j": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "J",
+      "tagged": "[calling out] J...",
+      "czSec": 2.1,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b1-10": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "ten",
+      "tagged": "Ten!",
+      "czSec": 1.98,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-a": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "A",
+      "tagged": "[calling out the letter of a grid square] A!",
+      "czSec": 1.85,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-1": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "one",
+      "tagged": "One!",
+      "czSec": 1.75,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-b": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "B",
+      "tagged": "[calling out] B...",
+      "czSec": 1.91,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-2": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "two",
+      "tagged": "Two!",
+      "czSec": 1.51,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-c": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "C",
+      "tagged": "[calling out] C...",
+      "czSec": 2.14,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-3": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "three",
+      "tagged": "Three!",
+      "czSec": 1.39,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-d": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "D",
+      "tagged": "[calling out] D...",
+      "czSec": 2.15,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-4": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "four",
+      "tagged": "Four!",
+      "czSec": 1.6,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-e": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "E",
+      "tagged": "[calling out the letter of a grid square] E!",
+      "czSec": 1.72,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-5": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "five",
+      "tagged": "Five!",
+      "czSec": 1.57,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-f": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "F",
+      "tagged": "[calling out the letter of a grid square] F!",
+      "czSec": 1.51,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-6": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "six",
+      "tagged": "Six!",
+      "czSec": 1.7,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-g": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "G",
+      "tagged": "[calling out] G...",
+      "czSec": 1.86,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-7": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "seven",
+      "tagged": "Seven!",
+      "czSec": 1.58,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-h": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "H",
+      "tagged": "[calling out] H...",
+      "czSec": 2.13,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-8": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "eight",
+      "tagged": "Eight!",
+      "czSec": 1.46,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-i": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "I",
+      "tagged": "[calling out] I...",
+      "czSec": 1.57,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-9": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "nine",
+      "tagged": "Nine!",
+      "czSec": 1.61,
+      "note": "Coordinate call, column number: follows the row letter at once."
+    },
+    "b2-j": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "J",
+      "tagged": "[calling out] J...",
+      "czSec": 1.96,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+    },
+    "b2-10": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "ten",
+      "tagged": "Ten!",
+      "czSec": 1.24,
+      "note": "Coordinate call, column number: follows the row letter at once."
     }
   },
   "scenes": [
@@ -878,6 +1218,406 @@
         150
       ],
       "source": "src/rooms/lode.ts — buh2 has no ships left: addd(8, b1-vyhral); addd(random(30)+10, b1-znovu), addd(random(10)+5, b2-dobre); after random(100)+100 quiet ticks addd(0, b1-zacinam)"
+    },
+    {
+      "id": "token-b1-a",
+      "lines": [
+        "b1-a"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-1",
+      "lines": [
+        "b1-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-b",
+      "lines": [
+        "b1-b"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-2",
+      "lines": [
+        "b1-2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-c",
+      "lines": [
+        "b1-c"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-3",
+      "lines": [
+        "b1-3"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-d",
+      "lines": [
+        "b1-d"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-4",
+      "lines": [
+        "b1-4"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-e",
+      "lines": [
+        "b1-e"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-5",
+      "lines": [
+        "b1-5"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-f",
+      "lines": [
+        "b1-f"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-6",
+      "lines": [
+        "b1-6"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-g",
+      "lines": [
+        "b1-g"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-7",
+      "lines": [
+        "b1-7"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-h",
+      "lines": [
+        "b1-h"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-8",
+      "lines": [
+        "b1-8"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-i",
+      "lines": [
+        "b1-i"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-9",
+      "lines": [
+        "b1-9"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-j",
+      "lines": [
+        "b1-j"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-10",
+      "lines": [
+        "b1-10"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-a",
+      "lines": [
+        "b2-a"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-1",
+      "lines": [
+        "b2-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-b",
+      "lines": [
+        "b2-b"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-2",
+      "lines": [
+        "b2-2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-c",
+      "lines": [
+        "b2-c"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-3",
+      "lines": [
+        "b2-3"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-d",
+      "lines": [
+        "b2-d"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-4",
+      "lines": [
+        "b2-4"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-e",
+      "lines": [
+        "b2-e"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-5",
+      "lines": [
+        "b2-5"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-f",
+      "lines": [
+        "b2-f"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-6",
+      "lines": [
+        "b2-6"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-g",
+      "lines": [
+        "b2-g"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-7",
+      "lines": [
+        "b2-7"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-h",
+      "lines": [
+        "b2-h"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-8",
+      "lines": [
+        "b2-8"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-i",
+      "lines": [
+        "b2-i"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-9",
+      "lines": [
+        "b2-9"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-j",
+      "lines": [
+        "b2-j"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-10",
+      "lines": [
+        "b2-10"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
     }
   ]
 }

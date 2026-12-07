@@ -1,8 +1,107 @@
 {
+  "b1-1": {
+    "take": "24d4e5b1a6",
+    "recipe": "48c6efccff53",
+    "auto": true
+  },
+  "b1-10": {
+    "take": "ef56768ba0",
+    "recipe": "f7f92f5e4b75",
+    "auto": true
+  },
+  "b1-2": {
+    "take": "f9cd73a602",
+    "recipe": "b3f24cf01897",
+    "auto": true
+  },
+  "b1-3": {
+    "take": "9817f1b701",
+    "recipe": "a19c5b3f8774",
+    "auto": true
+  },
+  "b1-4": {
+    "take": "d1e4c6152f",
+    "recipe": "7a5544b656fe",
+    "auto": true
+  },
+  "b1-5": {
+    "take": "2f677fe6f1",
+    "recipe": "c783eb105525",
+    "auto": true
+  },
+  "b1-6": {
+    "take": "579eb06845",
+    "recipe": "cd62244e2fc7",
+    "auto": true
+  },
+  "b1-7": {
+    "take": "e736920f72",
+    "recipe": "969bcd5224f2",
+    "auto": true
+  },
+  "b1-8": {
+    "take": "80a07f134a",
+    "recipe": "311d1fe65160",
+    "auto": true
+  },
+  "b1-9": {
+    "take": "1a0a7470e5",
+    "recipe": "bd357fdf6ee6",
+    "auto": true
+  },
+  "b1-a": {
+    "take": "6d5707749d",
+    "recipe": "fdacb985d2c7"
+  },
+  "b1-b": {
+    "take": "f9cd73a602",
+    "recipe": "52bb377727c0",
+    "auto": true
+  },
+  "b1-c": {
+    "take": "1a4c16c8e4",
+    "recipe": "8059d2067fd8",
+    "auto": true
+  },
+  "b1-d": {
+    "take": "6650a4a7ef",
+    "recipe": "fc9376207381",
+    "auto": true
+  },
   "b1-dobre": {
     "take": "e3c0018e34",
     "recipe": "6b1d955b84df",
     "approved": "2026-12-06T20:59:24.030Z"
+  },
+  "b1-e": {
+    "take": "e4fb9ac3f8",
+    "recipe": "97c0f1a348ac",
+    "auto": true
+  },
+  "b1-f": {
+    "take": "e18278d64a",
+    "recipe": "b612d3d35d89",
+    "auto": true
+  },
+  "b1-g": {
+    "take": "e736920f72",
+    "recipe": "d66c0cb7557f",
+    "auto": true
+  },
+  "b1-h": {
+    "take": "80a07f134a",
+    "recipe": "e62fb4224e0e",
+    "auto": true
+  },
+  "b1-i": {
+    "take": "1a0a7470e5",
+    "recipe": "b5c1707e70ba",
+    "auto": true
+  },
+  "b1-j": {
+    "take": "ef56768ba0",
+    "recipe": "5ccc2fc02330",
+    "auto": true
   },
   "b1-nepodvadim": {
     "take": "05511f67bc",
@@ -89,10 +188,110 @@
     "recipe": "e9c4150946b6",
     "approved": "2026-12-06T20:59:39.109Z"
   },
+  "b2-1": {
+    "take": "812aaaaf55",
+    "recipe": "fe73a776f158",
+    "auto": true
+  },
+  "b2-10": {
+    "take": "3bfe9cd014",
+    "recipe": "39acf256629f",
+    "auto": true
+  },
+  "b2-2": {
+    "take": "29d0212d99",
+    "recipe": "800c4b9ec35d",
+    "auto": true
+  },
+  "b2-3": {
+    "take": "bb162876c0",
+    "recipe": "2d526737f326",
+    "auto": true
+  },
+  "b2-4": {
+    "take": "b6042cc785",
+    "recipe": "ce973e1ed70c",
+    "auto": true
+  },
+  "b2-5": {
+    "take": "be71fd1272",
+    "recipe": "5fd573069ef5",
+    "auto": true
+  },
+  "b2-6": {
+    "take": "c840ebaed7",
+    "recipe": "3e734ea1240c",
+    "auto": true
+  },
+  "b2-7": {
+    "take": "0b16df77f7",
+    "recipe": "a892bf9fad1d",
+    "auto": true
+  },
+  "b2-8": {
+    "take": "028437a060",
+    "recipe": "76dbc90654e5",
+    "auto": true
+  },
+  "b2-9": {
+    "take": "9cea76140e",
+    "recipe": "08ec54f292da",
+    "auto": true
+  },
+  "b2-a": {
+    "take": "3b76b68885",
+    "recipe": "eff7b39d3f77",
+    "auto": true
+  },
+  "b2-b": {
+    "take": "3781807604",
+    "recipe": "6920bb5c909f",
+    "auto": true
+  },
+  "b2-c": {
+    "take": "1dd99dc419",
+    "recipe": "ad89e9fba469",
+    "auto": true
+  },
+  "b2-d": {
+    "take": "b6042cc785",
+    "recipe": "3c58554b301e",
+    "auto": true
+  },
   "b2-dobre": {
     "take": "05fa77efa3",
     "recipe": "5698e72b2fa7",
     "approved": "2026-12-06T20:59:44.850Z"
+  },
+  "b2-e": {
+    "take": "9fc53b7565",
+    "recipe": "374661572ccc",
+    "auto": true
+  },
+  "b2-f": {
+    "take": "7532598d96",
+    "recipe": "fc7d9b078ee3",
+    "auto": true
+  },
+  "b2-g": {
+    "take": "0b16df77f7",
+    "recipe": "1c34193636a4",
+    "auto": true
+  },
+  "b2-h": {
+    "take": "028437a060",
+    "recipe": "6f9baf01ed0b",
+    "auto": true
+  },
+  "b2-i": {
+    "take": "9cea76140e",
+    "recipe": "e3ec3378d8c3",
+    "auto": true
+  },
+  "b2-j": {
+    "take": "75492705a8",
+    "recipe": "4cb36a6c5666",
+    "auto": true
   },
   "b2-nemuze": {
     "take": "7fe7c4c7cf",

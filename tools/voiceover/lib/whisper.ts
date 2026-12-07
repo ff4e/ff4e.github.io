@@ -73,6 +73,10 @@ Object.assign(SAME as Record<string, string>, {
   favourite: 'favorite', bathyscaphe: 'bathascaph', bathaskaf: 'bathascaph', scaff: 'scaph', eduard: 'edward',
   demilukes: 'demelux', nuthou: 'nuthow',
   one: '1', two: '2', three: '3', four: '4', five: '5', six: '6', seven: '7', eight: '8', nine: '9', ten: '10',
+  // room 71's hour count, word by word: Whisper writes numbers as digits, "two hundred" as "200" (compared joined)
+  eleven: '11', thirteen: '13', fourteen: '14', fifteen: '15', sixteen: '16', seventeen: '17',
+  eighteen: '18', nineteen: '19', twenty: '20', thirty: '30', forty: '40', fifty: '50', sixty: '60', seventy: '70',
+  eighty: '80', ninety: '90', hundred: '00',
   // room 29: "Their what?" said alone, with nothing to tell Whisper which of the three homophones it is
   "they're": 'their', there: 'their',
   // room 31: the snail rhyme's made-up "Shalimuddy", heard as "Shally/Shelly Moody" (compared joined)
@@ -85,8 +89,8 @@ Object.assign(SAME as Record<string, string>, {
   alright: 'allright',
   // room 45: "the parrot's skeleton", its s running into the s of skeleton
   "parrot's": 'parrot',
-  // room 49: "one hundred and forty-four squares" written "144" (compared joined)
-  '144': '1hundredandforty4',
+  // room 49: "one hundred and forty-four squares" written "144" (compared joined; one, hundred and forty map as above)
+  '144': '100and404',
   // room 51: "escargots" written the English way (all three design previews)
   escargoes: 'escargots',
   // room 52: the made-up "ultramezon" spelled the usual way, as one word or two (compared joined)
@@ -97,16 +101,16 @@ Object.assign(SAME as Record<string, string>, {
   sheluxuatl: 'shelloxuatl', sheloxuatl: 'shelloxuatl',
   // room 60: "one hundred and nine objects" written "109" (compared joined), and "our player's obviously had",
   // the contraction of "has" heard as a plural
-  '109': '1hundredand9', players: "player's",
+  '109': '100and9', players: "player's",
   // room 62: "pollywog" in its other spelling, the made-up "amphoraware" heard as "M4Aware", and "darned stuff",
   // its d running into the s
   polywog: 'pollywog', m4aware: 'amphoraware', darn: 'darned',
   // room 66: two ZX Spectrum games, Knight Lore and Manic Miner, heard as their homophones
   night: 'knight', minor: 'miner',
   // room 68: numbers written as digits, and "antediluvian" heard as "anti-deluvian" (compared joined)
-  sixteen: '16', '95': 'ninety5', anti: 'ante', deluvian: 'diluvian',
+  '95': '905', anti: 'ante', deluvian: 'diluvian',
   // room 70: the floppy "disk" in its other spelling, and "thirty-five-foot" written "35-foot"
-  disc: 'disk', '35': 'thirty5',
+  disc: 'disk', '35': '305',
   // room 71: "heroine", which sounds exactly like its homophone
   heroin: 'heroine',
   // room 72: "fiftieth" written "50th", and "the magazine Score", its s running into the s of Score

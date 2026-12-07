@@ -1,4 +1,179 @@
 {
+  "z-c-1": {
+    "take": "a4815dfd42",
+    "recipe": "ec9616441c63",
+    "auto": true
+  },
+  "z-c-10": {
+    "take": "58db6260b4",
+    "recipe": "c0c37586d8d0",
+    "auto": true
+  },
+  "z-c-100": {
+    "take": "a3b5157b19",
+    "recipe": "17759332e7ed",
+    "auto": true
+  },
+  "z-c-11": {
+    "take": "58db6260b4",
+    "recipe": "f3f7bdc2791b",
+    "auto": true
+  },
+  "z-c-12": {
+    "take": "3d919aa118",
+    "recipe": "9a4b94d7969b",
+    "auto": true
+  },
+  "z-c-13": {
+    "take": "06ba6434b0",
+    "recipe": "eff38ff02237",
+    "auto": true
+  },
+  "z-c-14": {
+    "take": "6878849099",
+    "recipe": "b01691d8ce82",
+    "auto": true
+  },
+  "z-c-15": {
+    "take": "bf2767c586",
+    "recipe": "8534b851a29a",
+    "auto": true
+  },
+  "z-c-16": {
+    "take": "ac45b0ba0a",
+    "recipe": "14ac1e815497",
+    "auto": true
+  },
+  "z-c-17": {
+    "take": "b9e3052f24",
+    "recipe": "6a3e19246715",
+    "auto": true
+  },
+  "z-c-18": {
+    "take": "f0247f5e9b",
+    "recipe": "dcadf1ead93d",
+    "auto": true
+  },
+  "z-c-19": {
+    "take": "6a8dfa7f5d",
+    "recipe": "da6f7f10a163",
+    "auto": true
+  },
+  "z-c-2": {
+    "take": "c88ea74017",
+    "recipe": "e2e0de7ade60",
+    "auto": true
+  },
+  "z-c-20": {
+    "take": "378077ca63",
+    "recipe": "5bea7d6b5a0d",
+    "auto": true
+  },
+  "z-c-200": {
+    "take": "a3b5157b19",
+    "recipe": "443afb9a47ef",
+    "auto": true
+  },
+  "z-c-3": {
+    "take": "a4815dfd42",
+    "recipe": "d4d4ff0b812c",
+    "auto": true
+  },
+  "z-c-30": {
+    "take": "378077ca63",
+    "recipe": "eea67c3f7d70",
+    "auto": true
+  },
+  "z-c-4": {
+    "take": "a732a139b4",
+    "recipe": "b8da4ad4bd52",
+    "auto": true
+  },
+  "z-c-40": {
+    "take": "378077ca63",
+    "recipe": "978b5a7c07c0",
+    "auto": true
+  },
+  "z-c-5": {
+    "take": "a732a139b4",
+    "recipe": "e61cb50bfb32",
+    "auto": true
+  },
+  "z-c-50": {
+    "take": "378077ca63",
+    "recipe": "230f5fbe3a52",
+    "auto": true
+  },
+  "z-c-6": {
+    "take": "b82c670b2b",
+    "recipe": "7b0b2c11ed97",
+    "auto": true
+  },
+  "z-c-60": {
+    "take": "378077ca63",
+    "recipe": "7b0ee8f554e6",
+    "auto": true
+  },
+  "z-c-7": {
+    "take": "7d60bd6465",
+    "recipe": "ae2abd6072a0",
+    "auto": true
+  },
+  "z-c-70": {
+    "take": "a3b5157b19",
+    "recipe": "d5936f8af6b0",
+    "auto": true
+  },
+  "z-c-8": {
+    "take": "58db6260b4",
+    "recipe": "b495da1414db",
+    "auto": true
+  },
+  "z-c-80": {
+    "take": "a3b5157b19",
+    "recipe": "1909e2cc4edf",
+    "auto": true
+  },
+  "z-c-9": {
+    "take": "58db6260b4",
+    "recipe": "27ffb4a0f743",
+    "auto": true
+  },
+  "z-c-90": {
+    "take": "a3b5157b19",
+    "recipe": "25df90ecb0c1",
+    "auto": true
+  },
+  "z-c-hodin": {
+    "take": "e20625e6f0",
+    "recipe": "9f732b611415",
+    "auto": true
+  },
+  "z-c-konkretne": {
+    "take": "a4815dfd42",
+    "recipe": "58386c52e45b",
+    "auto": true
+  },
+  "z-c-set": {
+    "take": "58db6260b4",
+    "recipe": "c7f704a1f55e",
+    "auto": true
+  },
+  "z-c-sta": {
+    "take": "d7ec67749e",
+    "recipe": "c7f704a1f55e",
+    "auto": true
+  },
+  "z-c-tisíc": {
+    "take": "bf2767c586",
+    "recipe": "d3a3337abdd3",
+    "auto": true
+  },
+  "z-c-tisíce": {
+    "take": "3b35f4cb5b",
+    "recipe": "d3a3337abdd3",
+    "auto": true
+  },
   "z-m-dlouho": {
     "take": "ab3a833ec2",
     "recipe": "0c4db7cb5f6c",
