@@ -1,0 +1,631 @@
+{
+  "room": 56,
+  "name": "CHODBA",
+  "lines": {
+    "ch-m-rozsvit0": {
+      "speaker": "small",
+      "cz": "Okamžitě zase rozsviť!",
+      "text": "Turn on the lights, NOW!",
+      "tagged": "[angrily] Turn on the lights, NOW!",
+      "czSec": 2.05,
+      "note": "The big fish switched off the light. Czech: high (z +1.3), loud, quick (z +1.1): angry"
+    },
+    "ch-m-rozsvit1": {
+      "speaker": "small",
+      "cz": "Co děláš, rozsviť!",
+      "text": "What are you doing? Turn the lights on!",
+      "tagged": "[annoyed] What are you doing? Turn the lights on!",
+      "czSec": 2.37,
+      "note": "Czech: slow (z -1): annoyed"
+    },
+    "ch-m-rozsvit2": {
+      "speaker": "small",
+      "cz": "Jé, nech si ty srandičky! Rozsviť!",
+      "text": "Cut it out and turn on the lights.",
+      "tagged": "[irritated] Cut it out and turn on the lights.",
+      "czSec": 4.3,
+      "note": "Czech: low (z -1.2), slow (z -1.1): irritated"
+    },
+    "ch-v-pockej0": {
+      "speaker": "big",
+      "cz": "Počkej, zkusím dotápat k vypínači.",
+      "text": "Wait, I'll try to find the switch.",
+      "tagged": "[hastily] Wait, I'll try to find the switch.",
+      "czSec": 3.2,
+      "note": "Czech: low (z -1.1), flat (z -1.4), quiet, quick: hasty"
+    },
+    "ch-v-pockej1": {
+      "speaker": "big",
+      "cz": "Nejde to, ten zatracenej vypínač spadnul.",
+      "text": "I can't. The dang switch fell off.",
+      "tagged": "[frustrated] I can't. The dang switch fell off.",
+      "czSec": 4.04,
+      "note": "Czech: wide (z +1.1), quick, a pause: frustrated"
+    },
+    "ch-v-pockej2": {
+      "speaker": "big",
+      "cz": "Rozsviť si sama, když jsi tak chytrá.",
+      "text": "Turn on the lights yourself, if you're so smart.",
+      "tagged": "[sarcastically] Turn on the lights yourself, if you're so smart.",
+      "czSec": 2.82,
+      "note": "Czech: low (z -1), wide, quick: sarcastic"
+    },
+    "ch-v-halo0": {
+      "speaker": "big",
+      "cz": "Kde jsi?",
+      "text": "Where are you?",
+      "tagged": "[calling out] Where are you?",
+      "czSec": 2.14,
+      "note": "In the dark. Czech: high (z +1.3), wide, loud (z +1.6), very slow (z -1.9): called out"
+    },
+    "ch-v-halo1": {
+      "speaker": "big",
+      "cz": "Haló.",
+      "text": "Hello-o-o.",
+      "tagged": "[calling out] Hello-o-o.",
+      "czSec": 2.07,
+      "note": "Czech: flat (z -1.5), loud, very slow (z -1.8): a drawn-out call",
+      "unchecked": "a drawn-out \"Hello-o-o\", which Whisper writes as \"Hello\""
+    },
+    "ch-v-halo2": {
+      "speaker": "big",
+      "cz": "Ozvi se.",
+      "text": "Say something.",
+      "tagged": "[worried] Say something.",
+      "czSec": 1.95,
+      "note": "Czech: high (z +1.6), slow: worried"
+    },
+    "ch-m-tady0": {
+      "speaker": "small",
+      "cz": "Tady.",
+      "text": "Here.",
+      "tagged": "[timidly] Here.",
+      "czSec": 1.13,
+      "note": "Czech: very high (z +2), quiet (z -1.8), narrow: timid"
+    },
+    "ch-m-tady1": {
+      "speaker": "small",
+      "cz": "Tady jsem.",
+      "text": "Here I am.",
+      "tagged": "[eagerly] Here I am.",
+      "czSec": 1.6,
+      "note": "Czech: high (z +1.5), narrow: eager"
+    },
+    "ch-m-tady2": {
+      "speaker": "small",
+      "cz": "Já jsem tady.",
+      "text": "I am right over here.",
+      "tagged": "[anxiously] I am right over here.",
+      "czSec": 1.65,
+      "note": "Czech: very high (z +2.3): anxious"
+    },
+    "ch-m-bojim0": {
+      "speaker": "small",
+      "cz": "Kde jsi, mám strach...",
+      "text": "Where are you? I'm scared...",
+      "tagged": "[fearfully] Where are you? I'm scared...",
+      "czSec": 3.2,
+      "note": "Czech: slow (z -1.6), a long pause: fearful"
+    },
+    "ch-m-bojim1": {
+      "speaker": "small",
+      "cz": "Já se tmy bojím.",
+      "text": "I'm afraid of the dark.",
+      "tagged": "[trembling] I'm afraid of the dark.",
+      "czSec": 1.97,
+      "note": "Czech: very wide (z +2.8): a trembling voice"
+    },
+    "ch-m-bojim2": {
+      "speaker": "small",
+      "cz": "Neodcházej, je tady strašná tma...",
+      "text": "Please don't leave. It's so dark in here.",
+      "tagged": "[pleading] Please don't leave. It's so dark in here.",
+      "czSec": 3.54,
+      "note": "Czech: quiet, slow: pleading"
+    },
+    "ch-v-neboj0": {
+      "speaker": "big",
+      "cz": "Neboj, já jsem tady.",
+      "text": "Don't be afraid. I'm here.",
+      "tagged": "[softly] Don't be afraid. I'm here.",
+      "czSec": 2.24,
+      "note": "Czech: low (z -1.4), flat (z -1.5), very quiet (z -2.3): soft"
+    },
+    "ch-v-neboj1": {
+      "speaker": "big",
+      "cz": "Nefňukej, to zvládnem.",
+      "text": "Stop whining. We'll manage.",
+      "tagged": "[gruffly] Stop whining. We'll manage.",
+      "czSec": 2.54,
+      "note": "Czech: low (z -1.1): gruff"
+    },
+    "ch-v-neboj2": {
+      "speaker": "big",
+      "cz": "Ničeho se neboj.",
+      "text": "There's nothing to be afraid of.",
+      "tagged": "[reassuringly] There's nothing to be afraid of.",
+      "czSec": 2,
+      "note": "Czech: high, quick (z +1.1): reassuring"
+    },
+    "ch-m-doufam": {
+      "speaker": "small",
+      "cz": "Doufám, že mě to nekopne...",
+      "text": "I hope it doesn't shock me...",
+      "tagged": "[nervously] I hope it doesn't shock me...",
+      "czSec": 2.31,
+      "note": "Near a robot dog. Czech: flat (z -1.4), quiet (z -1.2): nervous"
+    },
+    "ch-m-blik0": {
+      "speaker": "small",
+      "cz": "Už mě z toho blikání bolí oči.",
+      "text": "All this flickering is making my eyes hurt.",
+      "tagged": "[complaining] All this flickering is making my eyes hurt.",
+      "czSec": 2.65,
+      "note": "Czech: wide (z +1.4), very loud (z +2.1), quick (z +1.2): complaining"
+    },
+    "ch-m-blik1": {
+      "speaker": "small",
+      "cz": "Nikdy bych neřekla, že budu tak ráda, že tě vidím.",
+      "text": "I never thought I'd be so glad to see you again.",
+      "tagged": "[warmly] I never thought I'd be so glad to see you again.",
+      "czSec": 4.42,
+      "note": "The light is back. Czech: even: warm"
+    },
+    "ch-m-blik2": {
+      "speaker": "small",
+      "cz": "Konečně zase světlo...",
+      "text": "Finally, the lights are back on...",
+      "tagged": "[relieved] Finally, the lights are back on...",
+      "czSec": 1.83,
+      "note": "Czech: even, quick: relieved"
+    },
+    "ch-v-pozor": {
+      "speaker": "big",
+      "cz": "Pozor, ať tě nekousne!",
+      "text": "Be careful. It bites!",
+      "tagged": "[warningly] Be careful. It bites!",
+      "czSec": 2.48,
+      "note": "Czech: high (z +1), wide (z +1.4), loud: a warning"
+    },
+    "ch-v-robopes": {
+      "speaker": "big",
+      "cz": "To je... to je snad... ROBOPES!",
+      "text": "Look! That must be... ROBODOG!",
+      "tagged": "[awestruck] Look! That must be... ROBODOG!",
+      "czSec": 4.53,
+      "note": "Czech: low (z -1.1), pauses before the name: awestruck"
+    },
+    "ch-m-ten": {
+      "speaker": "small",
+      "cz": "Cože, TEN robopes?!",
+      "text": "What? THAT robodog?!?",
+      "tagged": "[incredulous] What? THAT robodog?!?",
+      "czSec": 4.1,
+      "note": "Czech: slow (z -1.1), pauses: incredulous"
+    },
+    "ch-v-zapada": {
+      "speaker": "big",
+      "cz": "Tak teď už do sebe všechno jasně zapadá.",
+      "text": "Well now it all makes sense.",
+      "tagged": "[knowingly] Well now it all makes sense.",
+      "czSec": 3.88,
+      "note": "Czech: quiet, quick: knowing"
+    },
+    "ch-m-odpoved0": {
+      "speaker": "small",
+      "cz": "Včetně karibské krize a Nostradamova proroctví.",
+      "text": "Including the Cuban missile crisis and Nostradamus' prophecies.",
+      "tagged": "[excitedly] Including the Cuban missile crisis and Nostradamus' prophecies.",
+      "czSec": 3.9,
+      "note": "Czech: very wide (z +1.7), loud (z +1.1): excited"
+    },
+    "ch-m-odpoved1": {
+      "speaker": "small",
+      "cz": "Včetně vraždy Johna Lennona a pádu tunguzského meteoritu.",
+      "text": "Including the murder of John Lennon and the Tunguska meteor.",
+      "tagged": "[eagerly] Including the murder of John Lennon and the Tunguska meteor.",
+      "czSec": 4.34,
+      "note": "Czech: quick (z +1.3): eager"
+    },
+    "ch-m-odpoved2": {
+      "speaker": "small",
+      "cz": "Včetně havárie raketoplánu Challenger a bitvy u Chlumce.",
+      "text": "Including the Challenger explosion and the Battle of Bull Run.",
+      "tagged": "[conspiratorially] Including the Challenger explosion and the Battle of Bull Run.",
+      "czSec": 4.05,
+      "note": "Czech: low (z -1.3), narrow, quick (z +1.2): conspiratorial"
+    },
+    "ch-m-odpoved3": {
+      "speaker": "small",
+      "cz": "Včetně havárie v Černobylu a ztroskotání Noemovy archy.",
+      "text": "Including the Chernobyl meltdown and the wreck of Noah's Ark.",
+      "tagged": "[excitedly] Including the Chernobyl meltdown and the wreck of Noah's Ark.",
+      "czSec": 3.97,
+      "note": "Czech: loud, quick (z +1.4): excited"
+    },
+    "ch-v-smysl": {
+      "speaker": "big",
+      "cz": "Už je mi také jasný smysl této hry.",
+      "text": "Now I can see the rationale behind this game.",
+      "tagged": "[solemnly] Now I can see the rationale behind this game.",
+      "czSec": 3.33,
+      "note": "Czech: even: solemn"
+    },
+    "ch-m-vubec": {
+      "speaker": "small",
+      "cz": "A taky smysl života, vesmíru a vůbec.",
+      "text": "And also the meaning of life, the universe and everything.",
+      "tagged": "[quietly] And also the meaning of life, the universe and everything.",
+      "czSec": 3.32,
+      "note": "Czech: very quiet (z -2.3), quick: an aside"
+    },
+    "ch-r-nevsimej0": {
+      "speaker": "robodog",
+      "cz": "Nevšímej si jich, hráči, dělají si z tebe legraci.",
+      "text": "Don't listen to them, player. They're only teasing.",
+      "tagged": "[flatly] Don't listen to them, player. They're only teasing.",
+      "czSec": 6.55,
+      "note": "The robot dog. Czech: ~104 Hz monotone, loud (z +2), slow: flat"
+    },
+    "ch-r-nevsimej1": {
+      "speaker": "robodog",
+      "cz": "Nevšímej si jich, hráči, tropí si z tebe žerty.",
+      "text": "Don't listen to them, player. They are trying to be funny.",
+      "tagged": "[evenly] Don't listen to them, player. They are trying to be funny.",
+      "czSec": 6.47,
+      "note": "Czech: quiet, very slow: even"
+    },
+    "ch-r-nevsimej2": {
+      "speaker": "robodog",
+      "cz": "Nevšímej si jich, hráči, tropí si z tebe řiť.",
+      "text": "Don't listen to them, player. They're making an ass of you.",
+      "tagged": "[flatly] Don't listen to them, player. They're making an ass of you.",
+      "czSec": 6.27,
+      "note": "Czech: quiet (z -1.5), very slow (z -1.4): flat"
+    },
+    "ch-r-hracka": {
+      "speaker": "robodog",
+      "cz": "Jsem jen obyčejná kybernetická hračka.",
+      "text": "I am but a humble cybernetic toy.",
+      "tagged": "[innocently] I am but a humble cybernetic toy.",
+      "czSec": 5.06,
+      "note": "Czech: very narrow (2.5 st), slow: innocent"
+    },
+    "ch-r-ikdyz0": {
+      "speaker": "robodog",
+      "cz": "I když původně jsem měl být skútr.",
+      "text": "Though originally I was to be a scooter.",
+      "tagged": "[deadpan] Though originally I was to be a scooter.",
+      "czSec": 4.5,
+      "note": "Czech: very narrow, very slow (z -1.4): deadpan"
+    },
+    "ch-r-ikdyz1": {
+      "speaker": "robodog",
+      "cz": "I když původně jsem měl být sekačka na trávu.",
+      "text": "Though originally I was to be a lawn-mower.",
+      "tagged": "[deadpan] Though originally I was to be a lawn-mower.",
+      "czSec": 5.35,
+      "note": "Czech: very narrow, quiet: deadpan"
+    },
+    "ch-r-ikdyz2": {
+      "speaker": "robodog",
+      "cz": "I když původně jsem měl být kosmická orbitální stanice.",
+      "text": "Though originally I was to be an orbital station.",
+      "tagged": "[wistfully] Though originally I was to be an orbital station.",
+      "czSec": 6.85,
+      "note": "Czech: the narrowest (1.5 st), loud: wistful in a monotone"
+    },
+    "ch-r-ikdyz3": {
+      "speaker": "robodog",
+      "cz": "I když původně jsem měl být rakvička se šlehačkou.",
+      "text": "Though originally I was to be a piece of cake.",
+      "tagged": "[deadpan] Though originally I was to be a piece of cake.",
+      "czSec": 6.25,
+      "note": "Czech: narrow, slow: deadpan"
+    },
+    "ch-r-anavic0": {
+      "speaker": "robodog",
+      "cz": "A u té karibské krize jsem se jen nachomýtl.",
+      "text": "And I visited Cuba only once.",
+      "tagged": "[innocently] And I visited Cuba only once.",
+      "czSec": 4.63,
+      "note": "Czech: quick (z +1.2): innocent"
+    },
+    "ch-r-anavic1": {
+      "speaker": "robodog",
+      "cz": "A z té vraždy usvědčili přece někoho jiného, mně nic nedokážou, nikdo mě neviděl.",
+      "text": "And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+      "tagged": "[hastily] And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+      "czSec": 8.93,
+      "note": "Czech: quiet (z -1.1), quick (z +1.4): hasty"
+    },
+    "ch-r-anavic2": {
+      "speaker": "robodog",
+      "cz": "A pro těch pár sedláků se nikdo nezblázní.",
+      "text": "And who cares about a few soldiers?",
+      "tagged": "[dismissively] And who cares about a few soldiers?",
+      "czSec": 4.88,
+      "note": "Czech: low (z -1.8): dismissive"
+    },
+    "ch-r-anavic3": {
+      "speaker": "robodog",
+      "cz": "A navíc říkali, že ta regulační tyč není v reaktoru důležitá.",
+      "text": "And they told me that control rod in the reactor isn't important.",
+      "tagged": "[defensively] And they told me that control rod in the reactor isn't important.",
+      "czSec": 6.91,
+      "note": "Czech: high (z +2.2), loud, quick (z +1.6): defensive"
+    }
+  },
+  "scenes": [
+    {
+      "id": "lights-a",
+      "lines": [
+        "ch-m-rozsvit0",
+        "ch-v-pockej0"
+      ],
+      "delays": [
+        15,
+        9
+      ],
+      "source": "src/rooms/chodba.ts — bliknul = 1, the light went out: addm(random(10)+10, rozsvit<random 3>), addv(random(15)+2, pockej<random 3>)"
+    },
+    {
+      "id": "lights-b",
+      "lines": [
+        "ch-m-rozsvit1",
+        "ch-v-pockej1"
+      ],
+      "delays": [
+        15,
+        9
+      ],
+      "source": "src/rooms/chodba.ts — another pair"
+    },
+    {
+      "id": "lights-c",
+      "lines": [
+        "ch-m-rozsvit2",
+        "ch-v-pockej2"
+      ],
+      "delays": [
+        15,
+        9
+      ],
+      "source": "src/rooms/chodba.ts — the third pair"
+    },
+    {
+      "id": "back-on",
+      "lines": [
+        "ch-m-blik1",
+        "ch-m-blik2"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/chodba.ts — bliknul = 3, the light is back: addm(random(10), blik<1 or 2>), one of the two"
+    },
+    {
+      "id": "flicker",
+      "lines": [
+        "ch-m-blik0"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/chodba.ts — oci, the light flickers on and off (40%): addm(3, blik0)"
+    },
+    {
+      "id": "dark-a",
+      "lines": [
+        "ch-v-halo0",
+        "ch-m-tady0"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — tma timer in the dark: addv(0, halo<random 3>), addm(random(20), tady<random 3>)"
+    },
+    {
+      "id": "dark-b",
+      "lines": [
+        "ch-v-halo1",
+        "ch-m-tady1"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — another pair"
+    },
+    {
+      "id": "dark-c",
+      "lines": [
+        "ch-v-halo2",
+        "ch-m-tady2"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — the third pair"
+    },
+    {
+      "id": "afraid-a",
+      "lines": [
+        "ch-m-bojim0",
+        "ch-v-neboj0"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — or addm(0, bojim<random 3>), addv(random(20), neboj<random 3>)"
+    },
+    {
+      "id": "afraid-b",
+      "lines": [
+        "ch-m-bojim1",
+        "ch-v-neboj1"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — another pair"
+    },
+    {
+      "id": "afraid-c",
+      "lines": [
+        "ch-m-bojim2",
+        "ch-v-neboj2"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — the third pair"
+    },
+    {
+      "id": "robodog-a",
+      "lines": [
+        "ch-v-robopes",
+        "ch-m-ten",
+        "ch-v-zapada",
+        "ch-m-odpoved0"
+      ],
+      "delays": [
+        10,
+        2,
+        5,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — the big fish near a dog: addv(10, robopes), addm(random(5), ten), addv(random(10), zapada), addm(5+random(10), odpoved<pom1>)"
+    },
+    {
+      "id": "robodog-b",
+      "lines": [
+        "ch-v-zapada",
+        "ch-m-odpoved1"
+      ],
+      "delays": [
+        5,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — another answer (zapada repeated for context)"
+    },
+    {
+      "id": "robodog-c",
+      "lines": [
+        "ch-v-zapada",
+        "ch-m-odpoved2"
+      ],
+      "delays": [
+        5,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — another answer (zapada repeated for context)"
+    },
+    {
+      "id": "robodog-d",
+      "lines": [
+        "ch-v-zapada",
+        "ch-m-odpoved3"
+      ],
+      "delays": [
+        5,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — the fourth answer (zapada repeated for context)"
+    },
+    {
+      "id": "meaning",
+      "lines": [
+        "ch-v-smysl",
+        "ch-m-vubec"
+      ],
+      "delays": [
+        20,
+        10
+      ],
+      "source": "src/rooms/chodba.ts — addv(random(20)+10, smysl) (70%), addm(random(10)+5, vubec) (80%)"
+    },
+    {
+      "id": "dog-a",
+      "lines": [
+        "ch-r-nevsimej0",
+        "ch-r-hracka",
+        "ch-r-ikdyz0",
+        "ch-r-anavic0"
+      ],
+      "delays": [
+        10,
+        10,
+        20,
+        20
+      ],
+      "source": "src/rooms/chodba.ts — the dog answers: addd(random(20), nevsimej<random 3>), addd(random(20), hracka), addd(10+random(20), ikdyz<random 4>), addd(10+random(20), anavic<pom1>), prior 10"
+    },
+    {
+      "id": "dog-b",
+      "lines": [
+        "ch-r-nevsimej1",
+        "ch-r-ikdyz1",
+        "ch-r-anavic1"
+      ],
+      "delays": [
+        10,
+        20,
+        20
+      ],
+      "source": "src/rooms/chodba.ts — other variants"
+    },
+    {
+      "id": "dog-c",
+      "lines": [
+        "ch-r-nevsimej2",
+        "ch-r-ikdyz2",
+        "ch-r-anavic2"
+      ],
+      "delays": [
+        10,
+        20,
+        20
+      ],
+      "source": "src/rooms/chodba.ts — other variants"
+    },
+    {
+      "id": "dog-d",
+      "lines": [
+        "ch-r-ikdyz3",
+        "ch-r-anavic3"
+      ],
+      "delays": [
+        20,
+        20
+      ],
+      "source": "src/rooms/chodba.ts — the last variants"
+    },
+    {
+      "id": "dog-near-a",
+      "lines": [
+        "ch-v-pozor"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/chodba.ts — the small fish near a dog after the banter (2 in 3): addv(2, pozor)"
+    },
+    {
+      "id": "dog-near-b",
+      "lines": [
+        "ch-m-doufam"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/chodba.ts — or addm(2, doufam)"
+    }
+  ]
+}

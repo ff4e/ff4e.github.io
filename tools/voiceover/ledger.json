@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.459,
+  "creditsPerChar": 0.458,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1561,6 +1561,20 @@
       "usedBefore": 72923,
       "usedAfter": 72950,
       "charsSent": 62
+    },
+    {
+      "at": "2026-12-07T11:56:46.058Z",
+      "command": "generate 56 --max-credits 1200",
+      "usedBefore": 72950,
+      "usedAfter": 73677,
+      "charsSent": 1655
+    },
+    {
+      "at": "2026-12-07T11:57:21.948Z",
+      "command": "voice studio: samples robodog",
+      "usedBefore": 73677,
+      "usedAfter": 73785,
+      "charsSent": 245
     }
   ]
 }
