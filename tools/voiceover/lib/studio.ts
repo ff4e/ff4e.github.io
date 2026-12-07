@@ -53,7 +53,7 @@ function lines(room: number): unknown[] {
     const i = info.get(line)!;
     const s = sel[line];
     return {
-      room, line, speaker: l.speaker, voiceApproved: isVoiceApproved(cast.voices[l.speaker]), cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec,
+      room, line, speaker: l.speaker, voiceApproved: isVoiceApproved(cast.voices[l.speaker]), cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec, unchecked: !!l.unchecked,
       scene: script.scenes.find((x) => x.lines.includes(line))!.id,
       state: i.state, approved: isApproved(s, i.recipe), selected: s?.take ?? null,
       retake: s?.retake?.note ?? null, correction: s?.correction?.note ?? null,
@@ -128,7 +128,21 @@ export function studio(port: number, perAction: number, accountCap: number): voi
         }
         let raw = '';
         for await (const c of req) raw += String(c);
-        const b = JSON.parse(raw || '{}') as { room: number; line: string; take?: string; tagged?: string; note?: string };
+        const b = JSON.parse(raw || '{}') as { room: number; line: string; lines?: string[]; take?: string; tagged?: string; note?: string };
+        if (u.pathname === '/api/approve-many') {
+          // Approves the take each line already plays in the game, and only where that take is
+          // current and passed the check; anything else (and lines the check cannot hear) is skipped
+          // and has to be decided one by one.
+          if (!b.lines?.length || !b.lines.every((l) => known(b.room, l))) return json(res, 400, { error: 'unknown lines' });
+          const states = new Map(roomLines(b.room).map((i) => [i.line, i.state]));
+          const script = loadScript(b.room);
+          const all = loadSelected(b.room);
+          const at = new Date().toISOString();
+          const done: string[] = [];
+          for (const l of b.lines) if (states.get(l) === 'ok' && all[l] && !script.lines[l]!.unchecked) { all[l]!.approved = at; done.push(l); }
+          saveSelected(b.room, all);
+          return json(res, 200, { ok: true, approved: done.length, skipped: b.lines.filter((l) => !done.includes(l)) });
+        }
         if (!known(b.room, b.line)) return json(res, 404, { error: 'unknown line' });
         const sel = loadSelected(b.room);
         const cur = sel[b.line];

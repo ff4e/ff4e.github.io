@@ -31,7 +31,7 @@
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const st = { rooms: [], room: null, lines: [], i: 0, cand: null, onlyTodo: true, mode: null };
+const st = { rooms: [], room: null, lines: [], i: 0, cand: null, onlyTodo: true, mode: null, picked: new Set() };
 const player = $('#player');
 
 async function api(path, body) {
@@ -85,15 +85,40 @@ async function act(path, body, generating) {
   await loadLines(line);
 }
 
+// Bulk approval approves the take each line plays in the game now; a line qualifies only when that
+// take is current and passed the check (state "ok"). Failing, retake and unchecked lines are decided one by one.
+const bulkable = (l) => !l.approved && l.selected && l.state === 'ok' && !l.unchecked;
+async function approvePicked() {
+  const list = st.lines.filter((l) => st.picked.has(l.line));
+  if (!list.length || !confirm(`Approve the in-game take of ${list.length} line(s) in this room without listening to each?`)) return;
+  try {
+    const r = await api('/api/approve-many', { room: st.room, lines: list.map((l) => l.line) });
+    if (r.skipped.length) alert(`Skipped (decide one by one): ${r.skipped.join(', ')}`);
+  } catch (e) { alert(e.message); }
+  st.picked.clear();
+  const line = st.lines[st.i]?.line;
+  await loadRooms();
+  await loadLines(line);
+}
+function pickAll(on) { for (const l of st.lines.filter(bulkable)) on ? st.picked.add(l.line) : st.picked.delete(l.line); render(); }
+
 function render() {
   const room = st.rooms.find((r) => r.room === st.room);
+  for (const k of [...st.picked]) if (!st.lines.some((l) => l.line === k && bulkable(l))) st.picked.delete(k);
+  const nBulk = st.lines.filter(bulkable).length;
   $('#side').innerHTML = `<div style="padding:8px"><b>Lines</b> · <a href="/voices">Voices</a><br><select id="room">${st.rooms.map((r) =>
     `<option value="${r.room}" ${r.room === st.room ? 'selected' : ''}>${String(r.room).padStart(3, '0')} ${esc(r.name)} — ${r.approved}/${r.total}</option>`).join('')}</select>
-    <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label></div>` +
-    visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}"><span class="dot ${status(l)}"></span>${esc(l.text)}</div>`).join('');
-  $('#room').onchange = (e) => { st.room = Number(e.target.value); loadLines(); };
+    <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label>
+    ${nBulk ? `<div style="margin-top:6px"><button onclick="pickAll(${st.picked.size < nBulk})">${st.picked.size < nBulk ? `Tick all ${nBulk} ready` : 'Untick all'}</button>
+      <button class="primary" ${st.picked.size ? '' : 'disabled'} onclick="approvePicked()">✓ Approve ticked (${st.picked.size})</button></div>` : ''}</div>` +
+    visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}">${bulkable(l) ? `<input type="checkbox" class="pick" data-line="${l.line}" ${st.picked.has(l.line) ? 'checked' : ''}> ` : ''}<span class="dot ${status(l)}"></span>${esc(l.text)}</div>`).join('');
+  $('#room').onchange = (e) => { st.room = Number(e.target.value); st.picked.clear(); loadLines(); };
   $('#todo').onchange = (e) => { st.onlyTodo = e.target.checked; render(); };
   document.querySelectorAll('#side div.l').forEach((d) => (d.onclick = () => { st.i = st.lines.findIndex((l) => l.line === d.dataset.line); st.mode = null; pickCand(); render(); }));
+  document.querySelectorAll('#side input.pick').forEach((c) => {
+    c.onclick = (e) => e.stopPropagation();
+    c.onchange = () => { c.checked ? st.picked.add(c.dataset.line) : st.picked.delete(c.dataset.line); render(); };
+  });
 
   const l = st.lines[st.i];
   if (!l) { $('#main').innerHTML = '<h2>Nothing to review here.</h2>'; return; }
@@ -144,7 +169,7 @@ async function approve() {
   go(1);
 }
 document.addEventListener('keydown', (e) => {
-  if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT' || e.metaKey || e.ctrlKey) return;
+  if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT' || e.metaKey || e.ctrlKey) return;
   const k = e.key.toLowerCase();
   if (k === ' ') { e.preventDefault(); play('en'); }
   else if (k === 'c') play('cz');

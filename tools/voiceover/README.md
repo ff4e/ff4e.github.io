@@ -87,6 +87,10 @@ for both, one after the other. The English plays as the game will play it, with 
 | **N** | note for later ("annoyed, not cheerful"): costs nothing. `vo corrections` lists the notes for whoever rewrites the tags |
 | ← → | previous / next line. Click a take in the table to listen to it and highlight it |
 
+To approve many lines at once, tick them in the side list (or **Tick all ready**) and press **Approve ticked**. That
+approves the take each line plays in the game now, and only lines whose take is current and passed the speech check
+can be ticked; failing lines, pending retakes and lines the check cannot hear (`unchecked`) are decided one by one.
+
 An approval belongs to a take and its recipe: if the tags, the voice or the model change later, the line drops out of
 "approved" and comes back to the studio. Generating is capped per action (`--per-action`, default 200) and by the
 account's total usage (`--account-cap`, default 8000).
