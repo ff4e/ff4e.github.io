@@ -1,0 +1,71 @@
+{
+  "war-m-aznato": {
+    "take": "bc685b69fe",
+    "recipe": "639edc372881",
+    "auto": true
+  },
+  "war-m-hodiny": {
+    "take": "ebb9943fef",
+    "recipe": "36bcd1d06b2b",
+    "auto": true
+  },
+  "war-m-hrad": {
+    "take": "50d963dc16",
+    "recipe": "30cc94321781",
+    "auto": true
+  },
+  "war-m-kam": {
+    "take": "62050eb044",
+    "recipe": "a28f1329d4a8",
+    "auto": true
+  },
+  "war-m-ocel": {
+    "take": "50d963dc16",
+    "recipe": "4491a1b6a841",
+    "auto": true
+  },
+  "war-m-peoni": {
+    "take": "50d963dc16",
+    "recipe": "6a9476d4a875",
+    "auto": true
+  },
+  "war-m-pichat": {
+    "take": "bc685b69fe",
+    "recipe": "e697899e4786",
+    "auto": true
+  },
+  "war-m-povazuji": {
+    "take": "75234447a1",
+    "recipe": "6eabf98083e9",
+    "auto": true
+  },
+  "war-v-blizzard": {
+    "take": "ebb9943fef",
+    "recipe": "2d8933ab0944",
+    "auto": true
+  },
+  "war-v-doly": {
+    "take": "75234447a1",
+    "recipe": "1f1239e85933",
+    "auto": true
+  },
+  "war-v-pohadka": {
+    "take": "bc685b69fe",
+    "recipe": "11f7028a867a"
+  },
+  "war-v-povedome": {
+    "take": "62050eb044",
+    "recipe": "7f1d98d29ca2",
+    "auto": true
+  },
+  "war-v-prozradit": {
+    "take": "bc685b69fe",
+    "recipe": "1e520656683b",
+    "auto": true
+  },
+  "war-v-vesnicane": {
+    "take": "50d963dc16",
+    "recipe": "ca591dbc4cf8",
+    "auto": true
+  }
+}

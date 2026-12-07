@@ -1,0 +1,189 @@
+{
+  "room": 67,
+  "name": "WARCR2",
+  "lines": {
+    "war-m-hrad": {
+      "speaker": "small",
+      "cz": "Jsem uvězněná pod hradem.",
+      "text": "I am imprisoned under the castle.",
+      "tagged": "[dramatically] I am imprisoned under the castle.",
+      "czSec": 2.67,
+      "note": "Czech: high (z +1.5), very wide (z +2), loud (z +1.7), slow: a mock-dramatic cry"
+    },
+    "war-m-ocel": {
+      "speaker": "small",
+      "cz": "Jak se do toho hradu dostala ocel?",
+      "text": "How did the steel get into this castle?",
+      "tagged": "[puzzled] How did the steel get into this castle?",
+      "czSec": 2.97,
+      "note": "Czech: low (z -1.7), narrow (z -1.4), quiet: puzzled"
+    },
+    "war-v-vesnicane": {
+      "speaker": "big",
+      "cz": "Vydrž tam, přivedu na pomoc pár vesničanů.",
+      "text": "Hold on, I'll bring some peasants to help you.",
+      "tagged": "[heroically] Hold on, I'll bring some peasants to help you.",
+      "czSec": 3.63,
+      "note": "A Warcraft parody. Czech: high (z +1.1), narrow (z -1.5): heroic"
+    },
+    "war-m-peoni": {
+      "speaker": "small",
+      "cz": "To nejsou vesničani, ale peóni.",
+      "text": "These are not peasants but peons.",
+      "tagged": "[pedantically] These are not peasants but peons.",
+      "czSec": 3.3,
+      "note": "Czech: narrow, slowish: pedantic"
+    },
+    "war-v-doly": {
+      "speaker": "big",
+      "cz": "Myslíš, že v těch dolech jsou poklady kapitána Silvera?",
+      "text": "Do you think that these mines contain Captain Silver's treasure?",
+      "tagged": "[hopefully] Do you think that these mines contain Captain Silver's treasure?",
+      "czSec": 4.25,
+      "note": "Czech: quiet: hopeful"
+    },
+    "war-m-povazuji": {
+      "speaker": "small",
+      "cz": "Považuji to za krajně nepravděpodobné.",
+      "text": "I consider this highly unlikely.",
+      "tagged": "[primly] I consider this highly unlikely.",
+      "czSec": 2.97,
+      "note": "Czech: wide, quiet (z -1.1), quick (z +1.3): prim"
+    },
+    "war-m-kam": {
+      "speaker": "small",
+      "cz": "Kam jsme se to zase dostali?",
+      "text": "Where have we ended up this time?",
+      "tagged": "[bewildered] Where have we ended up this time?",
+      "czSec": 2.73,
+      "note": "Czech: high: bewildered"
+    },
+    "war-v-povedome": {
+      "speaker": "big",
+      "cz": "Je mi to tu nějaké povědomé.",
+      "text": "This place seems somehow familiar.",
+      "tagged": "[intrigued] This place seems somehow familiar.",
+      "czSec": 2.67,
+      "note": "Czech: very wide (z +1.9), quick (z +1.2): intrigued"
+    },
+    "war-v-pohadka": {
+      "speaker": "big",
+      "cz": "Když na tomhle počítači běží Word nebo jiná zbytečnost, my, postavičky z počítačových her, se scházíme v adresáři C:\\WINDOWS\\CONFIG a povídáme si.",
+      "text": "When MS Word or some other useless application is running on this machine, we game characters get together in the C:\\WINDOWS\\CONFIG directory and talk.",
+      "tagged": "[confidentially] When MS Word or some other useless application is running on this machine, we game characters get together in the C:\\WINDOWS\\CONFIG directory and talk.",
+      "czSec": 12.86,
+      "note": "Telling the player a secret. Czech: very low (z -1.9), quiet (z -1.7), slow (z -1.6), a pause: confidential",
+      "unchecked": "the path C:\\WINDOWS\\CONFIG, read out \"C colon backslash Windows backslash config\" (heard so, word for word), which the check cannot compare with the written path"
+    },
+    "war-m-pichat": {
+      "speaker": "small",
+      "cz": "Když nemáme do čeho píchnout, hrajeme si na schovávanou v registrační databázi. Proto ti občas přestanou fungovat Windows, když dlouho nehraješ žádnou hru.",
+      "text": "When we have nothing to do, we play hide-and-seek in the registry. That's why Windows sometimes crashes if you go too long without playing a game.",
+      "tagged": "[conspiratorially] When we have nothing to do, we play hide-and-seek in the registry. That's why Windows sometimes crashes if you go too long without playing a game.",
+      "czSec": 11.52,
+      "note": "Czech: low (z -1.1), a pause: conspiratorial"
+    },
+    "war-v-prozradit": {
+      "speaker": "big",
+      "cz": "To jsi neměla prozrazovat. Já jsem chtěl jenom říct, že to tam vypadá skoro stejně jako tady. Spousta postaviček z her.",
+      "text": "You shouldn't have given that away. I only wanted to say that it looks very similar to this level. So many computer game characters.",
+      "tagged": "[annoyed] You shouldn't have given that away. I only wanted to say that it looks very similar to this level. So many computer game characters.",
+      "czSec": 9.47,
+      "note": "Czech: high, quick, three pauses: annoyed"
+    },
+    "war-m-aznato": {
+      "speaker": "small",
+      "cz": "Až na to, že odtamtud není tak těžké se dostat.",
+      "text": "Except that it's not so difficult to get out of there.",
+      "tagged": "[dryly] Except that it's not so difficult to get out of there.",
+      "czSec": 4.48,
+      "note": "Czech: quiet (z -1.1), slow: dry"
+    },
+    "war-v-blizzard": {
+      "speaker": "big",
+      "cz": "Tvůrci této hry by rádi vyjádřili svůj obdiv firmě Blizzard Entertainment a popřáli jí mnoho dalších úspěchů.",
+      "text": "The makers of this game would like to express their admiration for Blizzard Entertainment and wish it many more successful games.",
+      "tagged": "[formally] The makers of this game would like to express their admiration for Blizzard Entertainment and wish it many more successful games.",
+      "czSec": 8.31,
+      "note": "The hidden Blizzard tribute, when the big fish reaches its magic tile; to the player. Czech: loud (z +1.1), a pause: formal"
+    },
+    "war-m-hodiny": {
+      "speaker": "small",
+      "cz": "A také jí poděkovali za nespočet hodin příjemně zabitého času.",
+      "text": "And they would also like to thank Blizzard for so many happy hours spent killing time.",
+      "tagged": "[warmly] And they would also like to thank Blizzard for so many happy hours spent killing time.",
+      "czSec": 4.5,
+      "note": "Czech: loud (z +1.2), very quick (z +1.8): warm"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "war-m-kam",
+        "war-v-povedome"
+      ],
+      "delays": [
+        25,
+        25
+      ],
+      "source": "src/rooms/warcr2.ts — uvod 1/3: addm(random(30)+10, kam), addv(random(30)+10, povedome)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "war-m-hrad",
+        "war-m-ocel",
+        "war-v-vesnicane",
+        "war-m-peoni"
+      ],
+      "delays": [
+        35,
+        35,
+        110,
+        4
+      ],
+      "source": "src/rooms/warcr2.ts — uvod 2/3: addm(random(30)+20, hrad or ocel), addv(random(200)+10, vesnicane), addm(4, peoni) (50% or attempt 1)"
+    },
+    {
+      "id": "mines",
+      "lines": [
+        "war-v-doly",
+        "war-m-povazuji"
+      ],
+      "delays": [
+        25,
+        10
+      ],
+      "source": "src/rooms/warcr2.ts — addv(random(30)+10, doly), addm(random(20), povazuji)"
+    },
+    {
+      "id": "registry",
+      "lines": [
+        "war-v-pohadka",
+        "war-m-pichat",
+        "war-v-prozradit",
+        "war-m-aznato"
+      ],
+      "delays": [
+        20,
+        30,
+        2,
+        4
+      ],
+      "source": "src/rooms/warcr2.ts — oregistry: addv(20, pohadka), addm(random(40)+10, pichat), addv(2, prozradit), addm(4, aznato)"
+    },
+    {
+      "id": "blizzard",
+      "lines": [
+        "war-v-blizzard",
+        "war-m-hodiny"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/warcr2.ts — the hidden tribute, big fish on tile (47,11): addv(5, blizzard), addm(4, hodiny)"
+    }
+  ]
+}
