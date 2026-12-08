@@ -115,6 +115,14 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 3. `npm run vo -- status` lists the stale lines and the cost (room 001's small fish: 15 lines, ~430 credits).
    `generate --speaker small` remakes them; approve them in the studio, then build and commit.
 
+## A room's own acoustics
+
+`post` in a room script overrides the post-processing for one speaker in that room only, over `cast.post` and the
+voice's own `post` (`postFor` in lib/reverb.ts), e.g. `"post": { "city-ruler": { "echoMs": 300, "echoGain": 0.22 } }`
+with the reason in `postNote`. `echoMs`/`echoGain` add one discrete echo before the reverb; measure it on the Czech
+lines with a power cepstrum (a single echo is a peak at its delay). The studio re-renders when the settings change;
+`vo pack` the room to hear it in the game.
+
 ## A crowd instead of one voice
 
 A character can speak as a small crowd: `crowd` in its cast.json entry lists more design previews

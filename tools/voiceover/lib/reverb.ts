@@ -9,7 +9,11 @@
  * the game waits for a line's sound to finish before the scripted delay starts.
  */
 import type { Pcm } from './audio.js';
-import type { PostSpec } from './types.js';
+import type { Cast, PostSpec, RoomScript } from './types.js';
+
+/** The post-processing of one speaker in one room: the cast default, the voice's own, then the room's. */
+export const postFor = (cast: Cast, script: RoomScript, speaker: string): PostSpec =>
+  ({ ...cast.post, ...cast.voices[speaker]?.post, ...script.post?.[speaker] });
 
 function mulberry32(seed: number): () => number {
   let a = seed >>> 0;
@@ -99,11 +103,22 @@ export function convolve(x: Float32Array, h: Float64Array): Float64Array {
   return ar.subarray(0, len);
 }
 
+/** The dry signal plus its single echo (PostSpec.echoMs/echoGain), lengthened by the delay. */
+function withEcho(x: Float32Array, post: PostSpec, rate: number): Float32Array {
+  if (!post.echoMs || !post.echoGain) return x;
+  const d = Math.round((post.echoMs / 1000) * rate);
+  const y = new Float32Array(x.length + d);
+  y.set(x);
+  for (let i = 0; i < x.length; i++) y[i + d]! += post.echoGain * x[i]!;
+  return y;
+}
+
 /** Dry + wet reverb, then end the file like the Czech ones (`endTrimDb` under the peak, short fade). */
 export function applyPost(pcm: Pcm, post: PostSpec): Pcm {
-  const wet = convolve(pcm.data, impulseResponse(post.rt60, pcm.rate));
+  const dry = withEcho(pcm.data, post, pcm.rate);
+  const wet = convolve(dry, impulseResponse(post.rt60, pcm.rate));
   const out = new Float64Array(wet.length);
-  for (let i = 0; i < wet.length; i++) out[i] = (pcm.data[i] ?? 0) + post.wet * wet[i]!;
+  for (let i = 0; i < wet.length; i++) out[i] = (dry[i] ?? 0) + post.wet * wet[i]!;
   const fr = Math.round(0.01 * pcm.rate);
   let peak = 0;
   const rms = new Float64Array(Math.ceil(out.length / fr));

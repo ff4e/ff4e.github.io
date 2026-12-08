@@ -27,6 +27,13 @@ export interface PostSpec {
   /** The file ends where it falls this many dB under its peak — measured on the Czech lines. */
   endTrimDb: number;
   fadeMs: number;
+  /**
+   * One discrete echo of the dry voice, `echoMs` later at `echoGain` of its level, added before the
+   * reverb. The city ruler's announcements in rooms 21 and 26 carry one: a single slap at exactly
+   * 300 ms (power cepstrum of the Czech lines, nothing at 600/900 ms), level ~0.22.
+   */
+  echoMs?: number;
+  echoGain?: number;
 }
 
 export interface VoiceSpec {
@@ -113,6 +120,10 @@ export interface RoomScript {
   name: string;
   lines: Record<string, ScriptLine>;
   scenes: Scene[];
+  /** Post-processing overrides for a speaker in this room only (the room's acoustics), over cast.post and the voice's own. */
+  post?: Record<string, Partial<PostSpec>>;
+  /** Why the room's overrides are what they are. */
+  postNote?: string;
 }
 
 export interface Selection {

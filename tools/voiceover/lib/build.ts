@@ -12,7 +12,7 @@ import { join, relative } from 'node:path';
 import { decode, encode, seconds, type Pcm } from './audio.js';
 import { czechWav } from './czech.js';
 import { roomLines } from './generate.js';
-import { applyPost } from './reverb.js';
+import { applyPost, postFor } from './reverb.js';
 import { loadCast, loadScript, loadSelected, takeAudio, takesDir } from './store.js';
 import { REPO_DIR, VO_DIR, roomCache, roomId } from './types.js';
 
@@ -36,7 +36,7 @@ export function buildRoom(room: number): { built: number; skipped: string[] } {
       continue;
     }
     if (states.get(line) !== 'ok') console.log(`  note: ${line} is ${states.get(line)}; building its current selection anyway`);
-    const post = { ...cast.post, ...cast.voices[l.speaker]?.post };
+    const post = postFor(cast, script, l.speaker);
     encode(applyPost(decode(src), post), builtLine(room, line));
     built++;
   }
