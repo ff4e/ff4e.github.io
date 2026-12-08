@@ -145,8 +145,7 @@
       "rt60": 0.5,
       "wet": 0.15,
       "echoMs": 250,
-      "echoGain": 0.28,
-      "lowpassHz": 4000
+      "echoGain": 0.28
     }
   },
   "postNote": "this is more similar to the original voice"
