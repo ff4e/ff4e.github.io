@@ -2,36 +2,43 @@
   "vl-m-hak": {
     "take": "c80587b85f",
     "recipe": "848e82c202c9",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-m-hara": {
     "take": "8cf7e083ce",
     "recipe": "637ae407229f",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-m-oko": {
     "take": "eca25ea4cd",
     "recipe": "c8cf06dce764",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-v-kaj1": {
     "take": "9c2e49535e",
     "recipe": "a0bcc0d362d8",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-v-kaj2": {
     "take": "8cf7e083ce",
     "recipe": "f0014a7536cd",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-v-lodni": {
     "take": "c80587b85f",
     "recipe": "efdb902916bb",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   },
   "vl-v-silha": {
     "take": "eca25ea4cd",
     "recipe": "c439e29ae8fc",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
   }
 }

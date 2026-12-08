@@ -6,6 +6,7 @@ import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/r
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
 import { retag } from '../tools/voiceover/lib/english.js';
+import { applyPost } from '../tools/voiceover/lib/reverb.js';
 
 const voice = (voiceId: string) => ({
   version: 1, name: voiceId, description: '', designText: '', designModel: 'm', designSeed: null, generatedVoiceId: 'g', voiceId,
@@ -195,5 +196,19 @@ describe('voice-over crowd voices', () => {
     expect(lineRecipe(crowd, script, 'a')).not.toBe(plain);
     crowd.voices.s!.crowd = undefined;
     expect(lineRecipe(crowd, script, 'a')).toBe(plain);
+  });
+});
+
+describe('voice-over room acoustics', () => {
+  it('adds an echo that repeats with the feedback and stays off by default', () => {
+    const rate = 1000;
+    const x = new Float32Array(50);
+    x[0] = 0.5;
+    const post = { rt60: 0.1, wet: 0, endTrimDb: 60, fadeMs: 10 };
+    const echo = applyPost({ data: x, rate }, { ...post, echoMs: 100, echoGain: 0.5, echoFeedback: 0.5 }).data;
+    expect(echo[100]).toBeCloseTo(0.25);
+    expect(echo[200]).toBeCloseTo(0.125);
+    expect(echo[300]).toBeCloseTo(0.0625);
+    expect(applyPost({ data: x, rate }, post).data[100] ?? 0).toBe(0);
   });
 });

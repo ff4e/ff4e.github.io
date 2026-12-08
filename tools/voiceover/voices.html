@@ -72,7 +72,7 @@ function pickAll(on) { for (const v of st.voices.filter(waiting)) on ? st.picked
 function render() {
   const todo = st.voices.filter(waiting).length;
   for (const k of [...st.picked]) if (!st.voices.some((v) => v.key === k && waiting(v))) st.picked.delete(k);
-  $('#side').innerHTML = `<div style="padding:8px"><a href="/">Lines</a> · <b>Voices</b><br>${todo} voice(s) to review
+  $('#side').innerHTML = `<div style="padding:8px"><a href="/">Lines</a> · <b>Voices</b> · <a href="/acoustics">Acoustics</a><br>${todo} voice(s) to review
     ${todo ? `<div style="margin-top:6px"><button onclick="pickAll(${st.picked.size < todo})">${st.picked.size < todo ? 'Tick all waiting' : 'Untick all'}</button>
       <button class="primary" ${st.picked.size ? '' : 'disabled'} onclick="approvePicked()">✓ Approve ticked (${st.picked.size})</button></div>` : ''}</div>` +
     st.voices.map((v, i) => `<div class="v ${i === st.i ? 'cur' : ''}" data-i="${i}">${waiting(v) ? `<input type="checkbox" data-k="${esc(v.key)}" ${st.picked.has(v.key) ? 'checked' : ''}> ` : ''}<span class="dot ${status(v)}"></span><b>${esc(v.key)}</b>

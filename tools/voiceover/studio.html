@@ -106,7 +106,7 @@ function render() {
   const room = st.rooms.find((r) => r.room === st.room);
   for (const k of [...st.picked]) if (!st.lines.some((l) => l.line === k && bulkable(l))) st.picked.delete(k);
   const nBulk = st.lines.filter(bulkable).length;
-  $('#side').innerHTML = `<div style="padding:8px"><b>Lines</b> · <a href="/voices">Voices</a><br><select id="room">${st.rooms.map((r) =>
+  $('#side').innerHTML = `<div style="padding:8px"><b>Lines</b> · <a href="/voices">Voices</a> · <a href="/acoustics">Acoustics</a><br><select id="room">${st.rooms.map((r) =>
     `<option value="${r.room}" ${r.room === st.room ? 'selected' : ''}>${String(r.room).padStart(3, '0')} ${esc(r.name)} — ${r.approved}/${r.total}</option>`).join('')}</select>
     <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label>
     ${nBulk ? `<div style="margin-top:6px"><button onclick="pickAll(${st.picked.size < nBulk})">${st.picked.size < nBulk ? `Tick all ${nBulk} ready` : 'Untick all'}</button>

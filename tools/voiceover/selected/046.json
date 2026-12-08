@@ -2,51 +2,61 @@
   "tr-m-au1": {
     "take": "e329fe4a8c",
     "recipe": "c57a0e6f3865",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-m-au2": {
     "take": "7de80fc454",
     "recipe": "95a74d1f541d",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-m-chlad1": {
     "take": "1b1bfae9c9",
     "recipe": "4d48ba1a6920",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-m-chlad2": {
     "take": "8ea436e889",
     "recipe": "5bd47e3209f5",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-m-cvicit": {
     "take": "49e985cd05",
     "recipe": "4e75c537d1cc",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-m-ztuhl": {
     "take": "6bf2d9ba40",
     "recipe": "cc92f7ddd688",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-v-agres": {
     "take": "e329fe4a8c",
     "recipe": "da8af3ae5f16",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-v-jid1": {
     "take": "1b1bfae9c9",
     "recipe": "60aea61884b7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-v-jid2": {
     "take": "8ea436e889",
     "recipe": "317aa02e67b6",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   },
   "tr-v-prezil": {
     "take": "db0c9ce968",
     "recipe": "6390882f52ee",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:48:44.421Z"
   }
 }

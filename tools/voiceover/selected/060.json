@@ -2,64 +2,77 @@
   "zav-m-hopskok": {
     "take": "959575bec4",
     "recipe": "632d404d74dc",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-hrac": {
     "take": "a05cba51b5",
-    "recipe": "586f723afd33"
+    "recipe": "586f723afd33",
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-kameny": {
     "take": "2f548fade2",
     "recipe": "0f94f41ed500",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-krasa": {
     "take": "e60fcf17d2",
     "recipe": "173d59058b87",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-pohnout": {
     "take": "06d3f8b79e",
     "recipe": "9f3e6a16a8ac",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-pravda": {
     "take": "a3c69c97de",
     "recipe": "2c8bd8cb1afd",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-restart": {
     "take": "a3c69c97de",
     "recipe": "c7644cdbc85f",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-sto": {
     "take": "06d3f8b79e",
-    "recipe": "8603176648df"
+    "recipe": "8603176648df",
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-trpyt": {
     "take": "06d3f8b79e",
     "recipe": "5923365392ac",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-venku": {
     "take": "e60fcf17d2",
     "recipe": "75c2911d9685",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-zachranit": {
     "take": "fa3a9acef7",
     "recipe": "2dc61d170b05",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-zaval": {
     "take": "959575bec4",
     "recipe": "da5b36e62c57",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-zeleny": {
     "take": "2f548fade2",
     "recipe": "2a7e7b0dc8af",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:51:30.075Z"
   }
 }

@@ -1,11 +1,13 @@
 {
   "win-m-blok": {
     "take": "5f9a1b1159",
-    "recipe": "0b1f89609853"
+    "recipe": "0b1f89609853",
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-chodila": {
     "take": "8c59c5797f",
-    "recipe": "3d7f8b74b812"
+    "recipe": "3d7f8b74b812",
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-costim0": {
     "take": "24ea5a6a45",
@@ -25,129 +27,155 @@
   "win-m-costim3": {
     "take": "24ea5a6a45",
     "recipe": "213187494ab7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-costim4": {
     "take": "24ea5a6a45",
     "recipe": "fc8b8daaf166",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-dira": {
     "take": "b816f32c6a",
     "recipe": "9ec9f6b11878",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-jejda": {
     "take": "2f003bcb5d",
     "recipe": "8a326ea380d7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-nemusim": {
     "take": "7ebbef34d7",
-    "recipe": "b7a83207faf1"
+    "recipe": "b7a83207faf1",
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-nic1": {
     "take": "ae413c2ab5",
     "recipe": "db165c5563c9",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-nic3": {
     "take": "ae413c2ab5",
     "recipe": "314a377880e1",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-okno": {
     "take": "8c59c5797f",
     "recipe": "8f492b70d772",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-ven": {
     "take": "2caaf158cd",
     "recipe": "d7e7da232ecd",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-vga": {
     "take": "00c23f0a5e",
-    "recipe": "09a1992ff753"
+    "recipe": "09a1992ff753",
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-vzit": {
     "take": "2caaf158cd",
     "recipe": "e820cde1f33e",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-zahrat": {
     "take": "ae413c2ab5",
     "recipe": "9885b732b8dd",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-m-zavrene": {
     "take": "834bef2bc7",
     "recipe": "13dbc2ed34b5",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-citim": {
     "take": "2caaf158cd",
     "recipe": "2909de6b8c27",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-hav": {
     "take": "ae413c2ab5",
     "recipe": "baa397b9442b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-hra": {
     "take": "8c59c5797f",
     "recipe": "0c857218503f",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-nehrajem": {
     "take": "2caaf158cd",
     "recipe": "bb2f8a123376",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-nic0": {
     "take": "ae413c2ab5",
     "recipe": "00784c365287",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-nic2": {
     "take": "ae413c2ab5",
     "recipe": "ba49bcc7beee",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-osvobodit": {
     "take": "834bef2bc7",
     "recipe": "1e61962aa4f6",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-plocha": {
     "take": "3bc4a2efbe",
     "recipe": "b03073e2f409",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-pocitala": {
     "take": "7ebbef34d7",
     "recipe": "221724489cb4",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-pockej": {
     "take": "834bef2bc7",
     "recipe": "7c7f3f9873ed",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-premyslej": {
     "take": "b7264b9f80",
     "recipe": "49e6748cfd2d",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-real": {
     "take": "2f003bcb5d",
     "recipe": "787b74816b35",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   },
   "win-v-tamhle": {
     "take": "b816f32c6a",
     "recipe": "18e3fe584527",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T16:58:28.916Z"
   }
 }

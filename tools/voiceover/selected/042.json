@@ -2,71 +2,85 @@
   "puc-m-hele": {
     "take": "d88a156155",
     "recipe": "1546fbdf00f9",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-koukej": {
     "take": "453f5c8e44",
     "recipe": "349afeb2a66b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-oblicej": {
     "take": "2bf080ffe1",
     "recipe": "3e983050f44b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-obraz": {
     "take": "28382a0c44",
     "recipe": "c4db5a6e0179",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-pld0": {
     "take": "7071fe45ea",
     "recipe": "65966d518763",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-pld1": {
     "take": "c18b640e47",
     "recipe": "1953a24beac5",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-slizka": {
     "take": "d88a156155",
     "recipe": "1b23993bd1f6",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-m-stalo": {
     "take": "28382a0c44",
     "recipe": "ad246a151cad",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-fuska0": {
     "take": "5f5b9d77b3",
     "recipe": "610c6a085290",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-fuska1": {
     "take": "2ed85a56fe",
     "recipe": "034f5e4e6f35",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-fuska2": {
     "take": "28382a0c44",
     "recipe": "7787711a0647",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-nesmysl": {
     "take": "28382a0c44",
     "recipe": "4db4e9b0ba47",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-podivej": {
     "take": "35d6d57909",
     "recipe": "8c7cd93a84b3",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   },
   "puc-v-videl": {
     "take": "2bf080ffe1",
     "recipe": "deac0d3dac9d",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:47:13.451Z"
   }
 }

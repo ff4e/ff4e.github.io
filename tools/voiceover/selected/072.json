@@ -2,54 +2,65 @@
   "sc-m-jmeno": {
     "take": "9692060335",
     "recipe": "196aba1cb00d",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-m-mezery": {
     "take": "12c966d69c",
     "recipe": "cc09b8027192",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-m-napis": {
     "take": "07c2ddec5a",
     "recipe": "59c5b79cc896",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-m-orisek": {
     "take": "07c2ddec5a",
     "recipe": "81a8e3a69c84",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-m-pst": {
     "take": "12c966d69c",
     "recipe": "4b7afd35d8ea",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-m-tezky": {
     "take": "12c966d69c",
     "recipe": "db72259c3106",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-casopis": {
     "take": "12c966d69c",
-    "recipe": "1f50f6b0ad7c"
+    "recipe": "1f50f6b0ad7c",
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-darek": {
     "take": "9692060335",
-    "recipe": "dc58d7777e30"
+    "recipe": "dc58d7777e30",
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-pismena": {
     "take": "07c2ddec5a",
     "recipe": "24fa29ac18da",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-poskladat": {
     "take": "9692060335",
     "recipe": "8b75f810d361",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-typicka": {
     "take": "07c2ddec5a",
     "recipe": "a0a060c24d2a",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T17:02:42.020Z"
   }
 }

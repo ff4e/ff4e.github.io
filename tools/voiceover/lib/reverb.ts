@@ -103,13 +103,42 @@ export function convolve(x: Float32Array, h: Float64Array): Float64Array {
   return ar.subarray(0, len);
 }
 
-/** The dry signal plus its single echo (PostSpec.echoMs/echoGain), lengthened by the delay. */
-function withEcho(x: Float32Array, post: PostSpec, rate: number): Float32Array {
+/** RBJ biquad, high- or low-pass, Q 0.707 (no resonance). */
+function biquad(x: Float32Array, rate: number, hz: number, kind: 'hp' | 'lp'): Float32Array {
+  const w = (2 * Math.PI * Math.min(hz, rate * 0.45)) / rate, c = Math.cos(w), al = Math.sin(w) / (2 * Math.SQRT1_2);
+  const b0 = kind === 'lp' ? (1 - c) / 2 : (1 + c) / 2, b1 = kind === 'lp' ? 1 - c : -(1 + c), a0 = 1 + al;
+  const [B0, B1, B2, A1, A2] = [b0 / a0, b1 / a0, b0 / a0, (-2 * c) / a0, (1 - al) / a0];
+  const y = new Float32Array(x.length);
+  let x1 = 0, x2 = 0, y1 = 0, y2 = 0;
+  for (let i = 0; i < x.length; i++) {
+    const v = B0 * x[i]! + B1 * x1 + B2 * x2 - A1 * y1 - A2 * y2;
+    x2 = x1; x1 = x[i]!; y2 = y1; y1 = v; y[i] = v;
+  }
+  return y;
+}
+
+/** The voice band-limited (highpassHz/lowpassHz), plus its echo and the echo's repeats, lengthened to let them fade. */
+function withEcho(input: Float32Array, post: PostSpec, rate: number): Float32Array {
+  let x = input;
+  if (post.highpassHz) x = biquad(x, rate, post.highpassHz, 'hp');
+  if (post.lowpassHz) x = biquad(x, rate, post.lowpassHz, 'lp');
   if (!post.echoMs || !post.echoGain) return x;
-  const d = Math.round((post.echoMs / 1000) * rate);
-  const y = new Float32Array(x.length + d);
+  const d = Math.max(1, Math.round((post.echoMs / 1000) * rate));
+  const fb = Math.min(0.9, Math.max(0, post.echoFeedback ?? 0));
+  // Repeats until they fall under -60 dB (at most 20).
+  const repeats = fb > 0 ? Math.min(20, Math.max(1, Math.ceil(Math.log(0.001 / post.echoGain) / Math.log(fb)) + 1)) : 1;
+  const y = new Float32Array(x.length + d * repeats);
   y.set(x);
-  for (let i = 0; i < x.length; i++) y[i + d]! += post.echoGain * x[i]!;
+  // The echo line: e[n] = gain * x[n-d] + feedback * e[n-d], through a one-pole low-pass, so repeats darken.
+  const e = new Float32Array(y.length);
+  const a = post.echoToneHz ? Math.exp((-2 * Math.PI * post.echoToneHz) / rate) : 0;
+  let lp = 0;
+  for (let n = d; n < y.length; n++) {
+    const v = post.echoGain * (n - d < x.length ? x[n - d]! : 0) + fb * e[n - d]!;
+    lp = a ? (1 - a) * v + a * lp : v;
+    e[n] = lp;
+    y[n]! += lp;
+  }
   return y;
 }
 

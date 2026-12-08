@@ -4,6 +4,7 @@
  *
  *  - another take  same tags, new generation (only the line and its neighbours are sent)
  *  - edit tags     change the delivery yourself; the line is regenerated with the new tags
+ *  - acoustics     /acoustics: tune a room's reverb and echo for one speaker by ear (lib/acoustics.ts)
  *  - note          describe what is wrong ("annoyed, not cheerful"); `vo corrections` lists the
  *                  notes for whoever rewrites the tags. No generation, no credits.
  *
@@ -19,6 +20,7 @@ import { czechWav } from './czech.js';
 import { Budget, subscription } from './eleven.js';
 import { generateRoom, plain, roomLines } from './generate.js';
 import { isApproved, isVoiceApproved } from './recipe.js';
+import { acousticsRoutes } from './acoustics.js';
 import { voiceRoutes } from './voiceStudio.js';
 import { createHash } from 'node:crypto';
 import { applyPost, postFor } from './reverb.js';
@@ -102,6 +104,8 @@ export function studio(port: number, perAction: number, accountCap: number): voi
     void (async () => {
       try {
         if (await voiceRoutes(u, req, res, (c, b) => json(res, c, b), (f) => file(res, f), { perAction, accountCap, lock })) return;
+        if (await acousticsRoutes(u, req, (c, b) => json(res, c, b), (f) => file(res, f),
+          (html) => { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); res.end(html); })) return;
         if (req.method === 'GET') {
           if (u.pathname === '/') {
             res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });

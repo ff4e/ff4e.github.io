@@ -2,76 +2,91 @@
   "tet-m-ano": {
     "take": "b8bf71904d",
     "recipe": "ea144ebabd2f",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-jaklepsi": {
     "take": "b8bf71904d",
     "recipe": "b9466bb85629",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-lepe": {
     "take": "8892145b98",
     "recipe": "6a22e607ddb4",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-pozor": {
     "take": "338df322a5",
     "recipe": "6dab1a24a5f6",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-predmety": {
     "take": "9e8ecd4701",
     "recipe": "ce4cc81c880a",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-program": {
     "take": "338df322a5",
     "recipe": "f443533ff105",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-usudek": {
     "take": "74f0ffb847",
     "recipe": "ec4501c80a54",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-m-vypadala": {
     "take": "74f0ffb847",
     "recipe": "5b365f4eee0c",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-hotovo": {
     "take": "338df322a5",
     "recipe": "8af67ad9f8f2",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-hybat": {
     "take": "9e8ecd4701",
     "recipe": "e2fa4e59f72e",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-kostky": {
     "take": "8892145b98",
     "recipe": "cd9056910499",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-lepsi": {
     "take": "b8bf71904d",
     "recipe": "a6ba8b3898a8",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-myslim": {
     "take": "b8bf71904d",
     "recipe": "177ab1b83abb",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-ucta": {
     "take": "74f0ffb847",
     "recipe": "c57a1c44e533",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   },
   "tet-v-uprava": {
     "take": "9e8ecd4701",
     "recipe": "61b7e4239268",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-07T20:52:43.632Z"
   }
 }

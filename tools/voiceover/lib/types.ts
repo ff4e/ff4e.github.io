@@ -34,6 +34,13 @@ export interface PostSpec {
    */
   echoMs?: number;
   echoGain?: number;
+  /** Share of each echo that comes back again (0 = one echo, 0.5 = repeats fading by half). */
+  echoFeedback?: number;
+  /** Low-pass on the echo path, Hz: every repeat comes back darker. Unset = as bright as the voice. */
+  echoToneHz?: number;
+  /** Band-limit the voice itself (a loudspeaker or a pipe): high-pass and low-pass, Hz. Unset = full band. */
+  highpassHz?: number;
+  lowpassHz?: number;
 }
 
 export interface VoiceSpec {
