@@ -41,6 +41,13 @@ export interface PostSpec {
   /** Band-limit the voice itself (a loudspeaker or a pipe): high-pass and low-pass, Hz. Unset = full band. */
   highpassHz?: number;
   lowpassHz?: number;
+  /**
+   * Robot voice: ring modulation by a sine of `robotHz` (30-60 Hz is the classic metallic robot),
+   * mixed in at `robotMix` (0 = off, 1 = fully modulated). A short echo with feedback
+   * (echoMs ~5-10, echoFeedback ~0.5) adds the tinny, comb-filtered ring.
+   */
+  robotHz?: number;
+  robotMix?: number;
 }
 
 export interface VoiceSpec {

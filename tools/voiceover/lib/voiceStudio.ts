@@ -11,6 +11,7 @@
  *  - design again     three new previews from an edited description; "use this one" makes it the
  *                     voice (version + 1: its lines turn stale and need approval again)
  */
+import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { join } from 'node:path';
@@ -152,11 +153,12 @@ export async function makeCandidateSamples(speaker: string, run: string, k: numb
 
 /** With the cave reverb, as the game will play it; built once per file. */
 function heard(src: string, speaker: string): string {
-  const out = src.replace(/\.mp3$/, '.heard.mp3');
-  if (!existsSync(out)) {
-    const cast = loadCast();
-    encode(applyPost(decode(src), { ...cast.post, ...cast.voices[speaker]?.post }), out);
-  }
+  const cast = loadCast();
+  const post = { ...cast.post, ...cast.voices[speaker]?.post };
+  // Keyed by the settings, so a voice's own post-processing (e.g. a robot effect) is heard as soon as it changes.
+  const key = createHash('sha256').update(JSON.stringify(post)).digest('hex').slice(0, 8);
+  const out = src.replace(/\.mp3$/, `.heard-${key}.mp3`);
+  if (!existsSync(out)) encode(applyPost(decode(src), post), out);
   return out;
 }
 

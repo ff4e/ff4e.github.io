@@ -120,6 +120,10 @@ function biquad(x: Float32Array, rate: number, hz: number, kind: 'hp' | 'lp'): F
 /** The voice band-limited (highpassHz/lowpassHz), plus its echo and the echo's repeats, lengthened to let them fade. */
 function withEcho(input: Float32Array, post: PostSpec, rate: number): Float32Array {
   let x = input;
+  if (post.robotHz && post.robotMix) {
+    const m = Math.min(1, post.robotMix), w = (2 * Math.PI * post.robotHz) / rate;
+    x = x.map((v, i) => v * (1 - m + m * Math.sin(w * i)));
+  }
   if (post.highpassHz) x = biquad(x, rate, post.highpassHz, 'hp');
   if (post.lowpassHz) x = biquad(x, rate, post.lowpassHz, 'lp');
   if (!post.echoMs || !post.echoGain) return x;

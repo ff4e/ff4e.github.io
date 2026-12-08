@@ -211,4 +211,14 @@ describe('voice-over room acoustics', () => {
     expect(echo[300]).toBeCloseTo(0.0625);
     expect(applyPost({ data: x, rate }, post).data[100] ?? 0).toBe(0);
   });
+  it('ring-modulates the voice for a robot, and leaves it alone when off', () => {
+    const rate = 1000;
+    const x = new Float32Array(20).fill(0.5);
+    const post = { rt60: 0.1, wet: 0, endTrimDb: 60, fadeMs: 1 };
+    const robot = applyPost({ data: x, rate }, { ...post, robotHz: 250, robotMix: 1 }).data;
+    expect(robot[0]).toBeCloseTo(0);
+    expect(robot[1]).toBeCloseTo(0.5);
+    expect(robot[3]).toBeCloseTo(-0.5);
+    expect(applyPost({ data: x, rate }, { ...post, robotHz: 250, robotMix: 0 }).data[3]).toBeCloseTo(0.5);
+  });
 });

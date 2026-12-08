@@ -20,7 +20,7 @@ const PAGE = join(fileURLToPath(new URL('.', import.meta.url)), '..', 'acoustics
 /** Every setting the page can change, with its allowed range; anything else in a request is ignored. */
 const RANGES: Record<keyof PostSpec, [number, number]> = {
   rt60: [0.1, 6], wet: [0, 2], endTrimDb: [20, 60], fadeMs: [10, 300],
-  echoMs: [0, 1500], echoGain: [0, 1], echoFeedback: [0, 0.9], echoToneHz: [0, 11000], highpassHz: [0, 2000], lowpassHz: [0, 11000],
+  echoMs: [0, 1500], echoGain: [0, 1], echoFeedback: [0, 0.9], echoToneHz: [0, 11000], highpassHz: [0, 2000], lowpassHz: [0, 11000], robotHz: [0, 200], robotMix: [0, 1],
 };
 
 function clean(p: Record<string, unknown>): Partial<PostSpec> {

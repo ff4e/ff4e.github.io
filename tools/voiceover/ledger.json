@@ -1883,6 +1883,13 @@
       "usedBefore": 88075,
       "usedAfter": 88443,
       "charsSent": 836
+    },
+    {
+      "at": "2026-12-08T14:18:54.375Z",
+      "command": "captain-skull accent samples (current voice)",
+      "usedBefore": 88443,
+      "usedAfter": 88583,
+      "charsSent": 319
     }
   ]
 }

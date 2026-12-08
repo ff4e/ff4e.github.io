@@ -830,8 +830,15 @@
       "designSeed": 6902,
       "generatedVoiceId": "Uwzen6lZnlTc3JyEH6CN",
       "voiceId": "Uwzen6lZnlTc3JyEH6CN",
-      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs.",
-      "history": []
+      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs. 2026-12-08: the owner wants a robot; the redesign (seed 6903) cannot be picked until the monthly voice-edit limit resets, and he will not pay for more, so the robot is a local effect on this voice instead (ring modulator 50 Hz at 0.8 plus a 7 ms metallic comb); the sample stays word-perfect through it. Tunable on the Acoustics page.",
+      "history": [],
+      "post": {
+        "robotHz": 50,
+        "robotMix": 0.8,
+        "echoMs": 7,
+        "echoGain": 0.5,
+        "echoFeedback": 0.5
+      }
     },
     "disk-cockroach": {
       "version": 1,

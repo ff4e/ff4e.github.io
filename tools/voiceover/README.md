@@ -125,7 +125,7 @@ same code as the game files.
 `post` in a room script overrides the post-processing for one speaker in that room only, over `cast.post` and the
 voice's own `post` (`postFor` in lib/reverb.ts), e.g. `"post": { "city-ruler": { "echoMs": 300, "echoGain": 0.22 } }`
 with the reason in `postNote`. `echoMs`/`echoGain` add a discrete echo before the reverb (`echoFeedback` repeats it, `echoToneHz` darkens the repeats,
-`highpassHz`/`lowpassHz` band-limit the voice); measure it on the Czech
+`highpassHz`/`lowpassHz` band-limit the voice, `robotHz`/`robotMix` ring-modulate it into a robot); measure it on the Czech
 lines with a power cepstrum (a single echo is a peak at its delay). The studio re-renders when the settings change;
 `vo pack` the room to hear it in the game.
 
