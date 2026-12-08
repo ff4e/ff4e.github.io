@@ -526,5 +526,14 @@
       ],
       "source": "src/rooms/vitejte1.ts — the ruler's announcement scheduler (cinnost, talkNow(…, 302) when nothing is playing), cinnost 7"
     }
-  ]
+  ],
+  "post": {
+    "city-ruler": {
+      "rt60": 0.5,
+      "wet": 0.15,
+      "echoMs": 250,
+      "echoGain": 0.28
+    }
+  },
+  "postNote": "this is more similar to the original voice"
 }

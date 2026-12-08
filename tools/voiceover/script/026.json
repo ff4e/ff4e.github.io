@@ -139,5 +139,15 @@
       ],
       "source": "src/rooms/ves.ts — the farewell: pokoj, talkNow(papa, 302), and uz over the song"
     }
-  ]
+  ],
+  "post": {
+    "city-ruler": {
+      "rt60": 0.5,
+      "wet": 0.15,
+      "echoMs": 250,
+      "echoGain": 0.28,
+      "lowpassHz": 4000
+    }
+  },
+  "postNote": "this is more similar to the original voice"
 }
