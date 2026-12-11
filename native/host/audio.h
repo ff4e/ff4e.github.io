@@ -23,6 +23,8 @@
  */
 void audio_install(JSContext *ctx, JSValue native, bool device);
 void audio_shutdown(void);
+/** The Apple TV's per-bus trims on this host too (--tv-mix: the store assets). Before audioOpen. */
+void audio_tv_mix(void);
 /**
  * The app went to the background (`on`) or came back. While suspended nothing is mixed and
  * no clock moves — the mixer's nor the movie's — as while paused, but independently of the

@@ -995,6 +995,8 @@ Other flags:
   assets, the sound — prints one line and quits (`native/js/startupProbe.ts`). It is what runs
   in the Apple TV Simulator, and a `native:check` step.
 - `--read-log FILE` lists every asset the run read (see "Apple TV": the app's asset subset).
+- `--offscreen WxH[@D]` (headless) presents into a W×H texture instead of a window, and
+  `--tv-mix` mixes as the Apple TV does: the App Store assets' (see "Apple TV").
 
 From a Rosetta shell, prefix the commands with `arch -arm64`, or the universal tools
 build x86_64.
@@ -1176,6 +1178,30 @@ for a Release build whose flags have no `-g`, and pins the products to its own t
 libraries unstripped for the app to link), and the app writes its dSYM where the archive
 collects it (`native/CMakeLists.txt`). The app itself ships stripped, as before. The lane
 stops unless the archive's dSYM has the app binary's UUID (`dwarfdump --uuid`).
+
+### The App Store assets (`native/tvos/store-assets.mjs`, `native/js/storeAssets.ts`)
+
+    node native/tvos/store-assets.mjs --out DIR               # screenshots and the app preview
+    node native/tvos/store-assets.mjs --out DIR --sheet 17    # a contact sheet, to choose moments
+
+The listing's screenshots (3840×2160 PNG, RGB) and its app preview (1920×1080, 30 fps,
+H.264 High@4.0 at 11 Mbps, AAC 256 kb/s 48 kHz stereo, +faststart, 25–29 s) are rendered
+offline from the game itself, never screen-recorded, so they are what an Apple TV shows and
+come out the same every time. The host runs headless with `--offscreen WxH[@D]`: a stand-in
+window of a TV's pixels (D per point: a 4K Apple TV's 2, which sizes the subtitles as on one)
+that `present` and `presentTexture` draw into with the window's own pass — the AI tier, the
+colour grade, the room's size cap, the subtitles, the UI layer — and that `windowSize`,
+`presentRect` and `grabFrame` answer for. `--tv-mix` gives the mixer the Apple TV's trims
+(the music 3 dB down). `--store-capture JOB` (`storeAssets.ts`) then plays a room as a player
+does, the remote's legend and the title-safe area as on a TV, English subtitles, a throwaway
+store: its recorded solution typed move by move through the keyboard's router at a player's
+pace, on a manual clock (every frame exactly 1000/fps ms of game time), with `Math.random`
+pinned, and hands back each frame's pixels (`grabFrame`, appended to a pipe) and what the
+headless mixer mixed in that time (`SdlAudioBackend.captureTo`). The script picks the rooms
+and moments (`SHOTS`, `CLIPS`), joins the cuts with short dips to black, fades the sound in
+and out at the ends, and encodes with ffmpeg (libx264; Apple's AAC encoder where ffmpeg has
+it). The interactive loop and the capture present a frame through the same
+`native/js/presentFrame.ts`. Nothing in `src/` knows about any of it.
 
 ## Does it play? The smoke gate (`native/js/smoke.ts`)
 

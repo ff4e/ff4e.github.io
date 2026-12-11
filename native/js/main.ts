@@ -42,6 +42,8 @@
  *     movie frames, movie sound, or credits frames (`mediaScene.ts`) for native/compare-media.mjs.
  *   ff4e-native <bundle.js> --root <public dir> --headless --story-scene T,… --out PREFIX
  *     KUFRIK's briefcase story at fixed ticks (`storyScene.ts`), for native/compare-media.mjs.
+ *   ff4e-native <bundle.js> --root <public dir> --offscreen WxH [--tv-mix] --store F --store-capture JOB
+ *     the App Store assets' frames and sound (`storeAssets.ts`), for native/tvos/store-assets.mjs.
  */
 import { runTimers, readBytes } from './shims.js';
 import { RANDPOLE } from '../../src/render/framebuffer.js';
@@ -53,37 +55,36 @@ import { NativeSurface, decodeImage, nativeSurface } from './nativeSurface.js';
 import { loadMapScene, paintMapCase } from './mapScene.js';
 import { AI_MAP_H, AI_MAP_W } from '../../src/render/worldMapAi.js';
 import { compositeSize, frameFor, loadScene, pinRandom, probeFrame, replaySolution } from './scene.js';
-import { advance, draw, enterRoom, firstRoom, initGame, showMap } from './game.js';
-import { creditsShown, ensureMapArt, mapFrame, mapPresented } from './mapScreen.js';
+import { advance, enterRoom, firstRoom, initGame } from './game.js';
+import { ensureMapArt } from './mapScreen.js';
 import { inputFrame, routeEvent, setKeyboardIsRemote, setLastInput } from './uiInput.js';
 import { openOptions } from './menus.js';
-import { initUiLayer, paintUi, windowLayout } from './uiLayer.js';
-import { roomCapH } from './roomFit.js';
+import { initUiLayer, windowLayout } from './uiLayer.js';
 import { initGrade } from './grade.js';
 import { ensureOptionsArt } from './optionsPaint.js';
 import { runMenuSmoke } from './menuSmoke.js';
-import { ui } from '../../src/app/screenState.js';
 import { runSmoke } from './smoke.js';
 import { runMapSmoke } from './mapSmoke.js';
 import { SUB_CASES, buildSubScene } from './subtitleScene.js';
 import { SubtitleLayout } from './subtitleLayout.js';
 import { loadFace } from './subtitleFonts.js';
 import { GlyphAtlas, drawSubtitles } from './subtitleDraw.js';
-import { cutsceneCaptionOverlay, loadSubtitleAssets, subtitleOverlay } from './roomSubtitles.js';
-import { cutsceneFrame } from './cutsceneScreen.js';
+import { loadSubtitleAssets } from './roomSubtitles.js';
 import { runAudioSmoke } from './audioSmoke.js';
 import { runMovieSmoke } from './movieSmoke.js';
 import { runKufrikSmoke } from './kufrikSmoke.js';
 import { runStoreSmoke } from './storeSmoke.js';
 import { renderStoryScene } from './storyScene.js';
 import { renderCreditsScene, renderMovieAudio, renderMovieFrames } from './mediaScene.js';
-import { introFrame, loadIntroArt, openSession } from './introScreen.js';
+import { loadIntroArt, openSession } from './introScreen.js';
 import { soundPoll } from './sound.js';
 import { mixer } from './seams/audioEngine.js';
 import { MIX_RATE } from './sdlAudioBackend.js';
 import { runStartupProbe } from './startupProbe.js';
 import { runAudioLifecycleSmoke } from './audioLifecycleSmoke.js';
 import { simulateTvSafeArea } from './safeArea.js';
+import { presentFrame } from './presentFrame.js';
+import { runCapture, type CaptureJob } from './storeAssets.js';
 
 const argv = __native.args();
 const arg = (name: string): string | undefined => {
@@ -103,6 +104,10 @@ async function main(): Promise<void> {
   setScratchCanvasFactory(nativeScratchCanvas);
   setSurfaceFactory(nativeSurface);
   const target = new NativeAiScreen();
+  if (flag('--store-capture')) {
+    __native.quit(await runCapture(target, JSON.parse(arg('--store-capture')!) as CaptureJob));
+    return;
+  }
   if (flag('--smoke-audio-lifecycle')) {
     __native.quit(await runAudioLifecycleSmoke());
     return;
@@ -254,16 +259,6 @@ function mutateRow<T extends { obsah: string; rgb: [number, number, number] }>(t
   return t;
 }
 
-/** What goes over the story's picture in the window: its KD-* captions, and the UI layer over them. */
-function storyLayers(story: NativeSurface, alpha: number): { captions?: number | undefined; ui?: number | undefined } {
-  const size = __native.windowSize();
-  const rect = __native.presentRect(story.width, story.height);
-  const caps = size && rect ? cutsceneCaptionOverlay(size[0], size[1], alpha, rect) : null;
-  const win = windowLayout(story.width, story.height);
-  const layer = win ? paintUi(win.w, win.h, win.picture) : null;
-  return { captions: caps?.id, ui: layer?.surface?.id };
-}
-
 function runInteractive(target: NativeAiScreen): void {
   const stopAt = arg('--seconds') ? __native.now() + Number(arg('--seconds')) * 1000 : Infinity;
   let last = __native.now();
@@ -283,37 +278,9 @@ function runInteractive(target: NativeAiScreen): void {
     soundPoll();
     const alpha = advance(now - last);
     last = now;
-    const story = ui.screen === 'room' ? cutsceneFrame() : null;
-    if (story) {
-      // KUFRIK's briefcase story, over the room it plays in: its picture, its captions, the legend.
-      const over = storyLayers(story, alpha);
-      jsMs += __native.now() - now;
-      __native.presentTexture(story.id, over.captions, over.ui, true);
-    } else if (ui.screen === 'room') {
-      // Nothing is presented while a room loads, so the map's parchment frame stays up.
-      const drawn = draw(target, alpha);
-      // The room no larger than its cap (roomFit.ts): the subtitles, the legend and the
-      // picture all take it from the one `capH`.
-      const capH = roomCapH(target.scale);
-      const subs = drawn ? subtitleOverlay(target.width, target.height, alpha, __native.presentRect(target.width, target.height, capH)) : null;
-      const win = drawn ? windowLayout(target.width, target.height, capH) : null;
-      const layer = win ? paintUi(win.w, win.h, win.picture) : null;
-      // Measured BEFORE present: present waits for vsync, which is idle time, not work.
-      jsMs += __native.now() - now;
-      if (drawn) __native.present(subs?.id, layer?.surface?.id, capH);
-    } else if (ui.screen === 'intro') {
-      // The splash, or a movie frame with the skip hint over it. No legend (A4).
-      const shown = introFrame(now);
-      jsMs += __native.now() - now;
-      if (shown) __native.presentTexture(shown.tex, shown.overlay);
-    } else {
-      const shown = mapFrame(now); // the map, the credits over it, or the story page
-      const win = shown ? windowLayout(shown.width, shown.height) : null;
-      const layer = win ? paintUi(win.w, win.h, win.picture) : null;
-      jsMs += __native.now() - now;
-      if (shown) __native.presentTexture(shown.id, undefined, layer?.surface?.id, !creditsShown());
-      mapPresented();
-    }
+    presentFrame(target, now, alpha, () => {
+      jsMs += __native.now() - now; // measured BEFORE present: present waits for vsync, idle time
+    });
     frames++;
     if (now - statAt >= 5000) {
       // The mixer's clock against the wall's: ~1.000 when the output consumes in real time.
