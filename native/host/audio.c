@@ -85,11 +85,18 @@ static float bus_gain[NBUS] = {1, 1, 1};
  * 10-11). Effects, voices, the focus tick and the movies' tracks keep their level. The
  * Options music slider still works on top of it. Elsewhere every trim is 1.
  */
+#define TV_TRIM {1, 1, 0.7079458f /* -3 dB */}
 #ifdef SDL_PLATFORM_TVOS
-static const float bus_trim[NBUS] = {1, 1, 0.7079458f /* -3 dB */};
+static float bus_trim[NBUS] = TV_TRIM;
 #else
-static const float bus_trim[NBUS] = {1, 1, 1};
+static float bus_trim[NBUS] = {1, 1, 1};
 #endif
+
+/* --tv-mix: the Apple TV's trims on any host (the store assets, native/tvos/store-assets.mjs). */
+void audio_tv_mix(void) {
+  static const float tv[NBUS] = TV_TRIM;
+  SDL_memcpy(bus_trim, tv, sizeof bus_trim);
+}
 static bool paused;
 static bool suspended; /* the app is in the background (audio_suspend): held, as paused is */
 static int64_t clock_frames;

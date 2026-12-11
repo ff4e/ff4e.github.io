@@ -51,6 +51,7 @@ export class SdlAudioBackend implements AudioBackend {
   private readonly ended = new Map<number, () => void>();
   private owed = 0;
   private pausedNow = false;
+  private sink: ((pcm: Float32Array) => void) | null = null;
 
   /**
    * Opened at once: nothing native needs a user gesture before it may make a sound. The
@@ -156,8 +157,23 @@ export class SdlAudioBackend implements AudioBackend {
     this.owed += (ms * MIX_RATE) / 1000;
     const frames = Math.floor(this.owed);
     this.owed -= frames;
-    const out = __native.audioAdvance(frames, capture);
+    const out = __native.audioAdvance(frames, capture || this.sink !== null);
     this.poll();
-    return out ? new Float32Array(out) : null;
+    const pcm = out ? new Float32Array(out) : null;
+    if (pcm && this.sink) this.sink(pcm);
+    return capture ? pcm : null;
   }
+
+  /**
+   * Hand every sample the headless mixer mixes from now on to `fn` (null: stop) — the game's
+   * own `soundTime` included: the store assets' soundtrack (`storeAssets.ts`).
+   */
+  captureTo(fn: ((pcm: Float32Array) => void) | null): void {
+    this.sink = fn;
+  }
+
+  get capturing(): boolean {
+    return this.sink !== null;
+  }
+
 }
