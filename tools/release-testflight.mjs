@@ -30,8 +30,16 @@
  * account's Distribution certificate/team, not the free personal-team one
  * `device-build.mjs` uses; the two must never be confused.
  *
+ * ── The account and the build number ───────────────────────────────────────
+ * The archive (automatic signing) and the upload reach the developer account with the App
+ * Store Connect API key when ASC_KEY_ID/ASC_ISSUER_ID are set, else through Xcode's signed-in
+ * account (`asc-api.mjs` says why the key). With the key the lane first asks App Store Connect
+ * for the latest iOS build and refuses a `--build` that is not higher (`--build next` takes
+ * the one after it); the export keeps the number as archived (`testflight-lib.mjs`).
+ *
  * ── Usage ───────────────────────────────────────────────────────────────────
  *   npm run release:testflight -- --build 11              # archive only (safe)
+ *   npm run release:testflight -- --build next            # one past App Store Connect's latest (key only)
  *   npm run release:testflight -- --build 11 --upload      # archive AND upload
  *   FF4E_TEAM=ABCDE12345 npm run release:testflight -- --build 11 --upload
  */
@@ -40,16 +48,29 @@ import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
-import { BUNDLE_ID, dieAs, findDistributionTeam, parseArgs, uploadArchive } from './testflight-lib.mjs';
+import { xcodeAuthArgs } from './asc-api.mjs';
+import {
+  accountHint,
+  BUNDLE_ID,
+  checkArchivedBuildNumber,
+  dieAs,
+  findDistributionTeam,
+  parseArgs,
+  settleAuthAndBuild,
+  uploadArchive,
+} from './testflight-lib.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 const die = dieAs('release-testflight');
 
-const { upload, buildNumber } = parseArgs(
+const { upload, build } = parseArgs(
   die,
-  'usage: npm run release:testflight -- --build <N> [--upload]\n\nN is the new CFBundleVersion (integer); check App Store Connect for the last uploaded build number first.',
+  'usage: npm run release:testflight -- --build <N|next> [--upload]\n\nN is the new CFBundleVersion (integer), higher than the last iOS build uploaded. With the API key\n' +
+    '(ASC_KEY_ID, ASC_ISSUER_ID) the lane checks that, and `next` picks it; without, check App Store Connect first.',
 );
+
+const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, platform: 'IOS', die });
 
 console.log('building web assets…');
 execSync('npm run build:ios', { cwd: REPO, stdio: 'inherit' });
@@ -71,6 +92,7 @@ try {
       // Xcode's default SPM package resolution before.
       '-scmProvider xcode',
       '-allowProvisioningUpdates',
+      ...xcodeAuthArgs(auth).map((a) => `"${a}"`),
       `DEVELOPMENT_TEAM=${team}`,
       `PRODUCT_BUNDLE_IDENTIFIER=${BUNDLE_ID}`,
       `CURRENT_PROJECT_VERSION=${buildNumber}`,
@@ -85,11 +107,12 @@ try {
     },
   );
 } catch {
-  die('archive failed — xcodebuild output above says why.');
+  die(`archive failed — xcodebuild output above says why. If it is signing:\n${accountHint(auth)}`);
 }
 
 if (!existsSync(archivePath)) die(`archive step reported success but ${archivePath} is missing.`);
 console.log(`\narchive created: ${archivePath}`);
+checkArchivedBuildNumber(archivePath, buildNumber, die);
 
 if (!upload) {
   console.log(
@@ -102,6 +125,7 @@ uploadArchive({
   archivePath,
   archiveDir,
   team,
+  auth,
   cwd: join(REPO, 'ios/App'),
   env: { ...process.env, GIT_CONFIG_VALUE_0: 'all' },
   die,
