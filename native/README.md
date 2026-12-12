@@ -1007,6 +1007,7 @@ universal purchase): the bundle id `io.github.ff4e.fishfillets4ever`, under the 
     npm run native:tvos                       # device build, unsigned: compiles and links?
     npm run native:tvos -- --simulator        # the Apple TV Simulator
     npm run release:testflight:tvos -- --build N        # a signed archive (tools/, read its header)
+    npm run release:testflight:tvos -- --build next     # N one past App Store Connect's latest tvOS build
 
 Every tvOS build, the device's included, needs Xcode's tvOS Simulator runtime: `actool` will
 not compile the asset catalog for tvOS without one (`xcodebuild -downloadPlatform tvOS`).
@@ -1161,12 +1162,30 @@ provisioning profile"*, 2026-11-24 — while the App Store profile the export ma
 device. Every archive-only run also exports locally and checks the result: Apple
 Distribution, an App Store profile, and the iCloud entitlement (an unsigned app would export
 without it). **What the account holder must do first:** install an Xcode with the tvOS 27
-SDK; sign Xcode in to the developer account (Settings → Accounts: without it the local export
-fails, *"No Accounts"*); accept the current Program License Agreement (without it the export
-fails, *"PLA Update available"*: Apple makes no new profile); add the tvOS platform to the app
-in App Store Connect before the first upload. The archive itself is unsigned and never
-touches the account. tvOS builds are numbered on their own, from 1: App Store Connect keeps
-each platform's versions and builds apart.
+SDK; accept the current Program License Agreement (without it the export fails, *"PLA Update
+available"*: Apple makes no new profile); add the tvOS platform to the app in App Store
+Connect before the first upload. The archive itself is unsigned and never touches the account.
+
+**The account: the App Store Connect API key.** The export reaches the developer account with
+an API key when the shell has one:
+
+    export ASC_KEY_ID=<key id> ASC_ISSUER_ID=<issuer id>
+    # the .p8: ~/.appstoreconnect/private_keys/AuthKey_<key id>.p8, or ASC_KEY_PATH=<file>
+
+(App Store Connect → Users and Access → Integrations → App Store Connect API; never commit the
+key or its ids.) `xcodebuild` gets it as `-authenticationKeyPath/-authenticationKeyID/
+-authenticationKeyIssuerID` (`tools/asc-api.mjs`). Without the variables the lane falls back to
+Xcode's signed-in account (Settings → Accounts), whose session expires — the export then fails
+with *"No Accounts"* or *"Failed to Use Accounts"*, as several tvOS uploads did. The lane prints
+which one it uses.
+
+**Build numbers.** tvOS builds are numbered on their own, from 1: App Store Connect keeps each
+platform's versions and builds apart. With the key the lane asks App Store Connect for the
+latest tvOS build before it builds anything and refuses a `--build` that is not higher;
+`--build next` takes the one after it. The export keeps the number as archived
+(`manageAppVersionAndBuildNumber` off — on, Apple's default, it silently bumped a taken number:
+`--build 11` and `12` went up as 12 and 13), and the lane checks both the archive's and the
+exported app's `CFBundleVersion`.
 
 **Symbols.** The archive carries the app's dSYM, for App Store Connect to symbolicate a crash
 with — build 1 had none (*"Upload Symbols Failed"*): CMake writes "Generate Debug Symbols: NO"

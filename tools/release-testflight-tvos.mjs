@@ -31,12 +31,19 @@
  * are stamped on with a local signature (native/tvos/build.mjs), and the export signs it for
  * the App Store with automatic signing — an App Store profile, which needs no device, and the
  * stamped entitlements kept. (An unsigned app would export WITHOUT the iCloud entitlement;
- * Xcode refuses its own managed profile for a manually signed archive.) Before any of it: the
- * developer account's current Program License Agreement accepted, and Xcode signed in to the
- * account (Settings → Accounts) — native/README.md, "Apple TV".
+ * Xcode refuses its own managed profile for a manually signed archive.) The export reaches the
+ * account with the App Store Connect API key when ASC_KEY_ID/ASC_ISSUER_ID are set, else through
+ * Xcode's signed-in account (`asc-api.mjs`). Before any of it: the developer account's current
+ * Program License Agreement accepted — native/README.md, "Apple TV".
+ *
+ * ── Build numbers ───────────────────────────────────────────────────────────
+ * With the key the lane asks App Store Connect for the latest tvOS build first and refuses a
+ * `--build` that is not higher (`--build next` takes the one after it); the export keeps the
+ * number as archived, and the lane checks the archive and the exported app both carry it.
  *
  * ── Usage ───────────────────────────────────────────────────────────────────
  *   npm run release:testflight:tvos -- --build 1                  # archive only (safe)
+ *   npm run release:testflight:tvos -- --build next               # one past App Store Connect's latest (key only)
  *   npm run release:testflight:tvos -- --build 1 --upload         # archive AND upload
  *   npm run release:testflight:tvos -- --build 2 --version 1.0.1
  *   FF4E_TEAM=ABCDE12345 npm run release:testflight:tvos -- --build 1
@@ -46,17 +53,28 @@ import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
-import { BUNDLE_ID, dieAs, exportArchiveLocally, findDistributionTeam, parseArgs, uploadArchive } from './testflight-lib.mjs';
+import {
+  BUNDLE_ID,
+  checkArchivedBuildNumber,
+  dieAs,
+  exportArchiveLocally,
+  findDistributionTeam,
+  ipaBuildNumber,
+  parseArgs,
+  settleAuthAndBuild,
+  uploadArchive,
+} from './testflight-lib.mjs';
 import { DEPLOYMENT_TARGET, buildTvos, checkTvosSdk } from '../native/tvos/build.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const die = dieAs('release-testflight-tvos');
 
-const { args, upload, buildNumber } = parseArgs(
+const { args, upload, build } = parseArgs(
   die,
-  'usage: npm run release:testflight:tvos -- --build <N> [--version V] [--upload]\n\n' +
-    'N is the new tvOS CFBundleVersion (integer). The tvOS platform has its own build numbers:\n' +
-    'check its last uploaded build in App Store Connect (TestFlight → tvOS builds) first.',
+  'usage: npm run release:testflight:tvos -- --build <N|next> [--version V] [--upload]\n\n' +
+    'N is the new tvOS CFBundleVersion (integer), higher than the last tvOS build uploaded: the tvOS\n' +
+    'platform has its own build numbers. With the API key (ASC_KEY_ID, ASC_ISSUER_ID) the lane checks\n' +
+    'that, and `next` picks it; without, check App Store Connect (TestFlight → tvOS builds) first.',
 );
 const v = args.indexOf('--version');
 const version = v !== -1 ? args[v + 1] : '1.0';
@@ -69,6 +87,7 @@ try {
   die(e.message);
 }
 
+const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, platform: 'TV_OS', die });
 const team = findDistributionTeam(die);
 console.log(`signing as distribution team ${team}, tvOS version ${version} build ${buildNumber}, for tvOS ${DEPLOYMENT_TARGET}+`);
 
@@ -83,6 +102,7 @@ try {
 
 if (!existsSync(archivePath)) die(`archive step reported success but ${archivePath} is missing.`);
 console.log(`\narchive created: ${archivePath}`);
+checkArchivedBuildNumber(archivePath, buildNumber, die);
 
 // The archive carries the app's dSYM, for App Store Connect to symbolicate crashes with (build
 // 1 had none: "Upload Symbols Failed"). It must be THIS binary's: the same UUID per slice.
@@ -103,7 +123,7 @@ console.log(`dSYM: ${appUuid}, the app binary's`);
 // Always: sign it for the App Store into a local folder and check what Apple would get — the
 // distribution certificate, an App Store profile, and the iCloud key-value entitlement.
 console.log('\nexporting locally to check the App Store signing (nothing is uploaded)…');
-const exportPath = exportArchiveLocally({ archivePath, archiveDir, team, cwd: REPO, env: process.env, die });
+const exportPath = exportArchiveLocally({ archivePath, archiveDir, team, auth, cwd: REPO, env: process.env, die });
 let summary = '';
 try {
   summary = execFileSync('plutil', ['-convert', 'json', '-o', '-', join(exportPath, 'DistributionSummary.plist')], { encoding: 'utf8' });
@@ -116,13 +136,21 @@ if (app.certificate?.type !== 'Apple Distribution') die(`the export is not signe
 if (app.entitlements?.['get-task-allow'] !== false) die('the export allows debugging (get-task-allow): not an App Store signature.');
 if (kvs !== `${team}.${BUNDLE_ID}`) die(`the export lacks the iCloud key-value entitlement (got ${kvs ?? 'none'}, want ${team}.${BUNDLE_ID}).`);
 console.log(`signed for the App Store: ${app.certificate.type}, profile "${app.profile?.name}", iCloud key-value store ${kvs}`);
-console.log(`exported: ${join(exportPath, 'FishFillets.ipa')}`);
+const ipa = join(exportPath, 'FishFillets.ipa');
+let exportedBuild = '';
+try {
+  exportedBuild = ipaBuildNumber(ipa);
+} catch (e) {
+  die(`could not read the exported app's CFBundleVersion (${e.message.split('\n')[0]}).`);
+}
+if (exportedBuild !== buildNumber) die(`the export changed the build number: ${exportedBuild}, not ${buildNumber}. Nothing was uploaded.`);
+console.log(`exported: ${ipa} (CFBundleVersion ${exportedBuild})`);
 
 if (!upload) {
   console.log('\n(archive only — no upload performed. Re-run with --upload to actually ship this build to TestFlight.)\n');
   process.exit(0);
 }
 
-uploadArchive({ archivePath, archiveDir, team, cwd: REPO, env: process.env, die });
+uploadArchive({ archivePath, archiveDir, team, auth, cwd: REPO, env: process.env, die });
 
 console.log(`\n✅ tvOS build ${buildNumber} uploaded. Archive kept at: ${archivePath}\n`);

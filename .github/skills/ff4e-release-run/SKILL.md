@@ -62,15 +62,41 @@ testing other automation.
 ## 3. Release for iOS (TestFlight)
 
 ```bash
+export ASC_KEY_ID=<key id> ASC_ISSUER_ID=<issuer id>   # the API key — see "The account" below
 npm run release:testflight -- --build N              # archive only — safe, local
+npm run release:testflight -- --build next           # N = one past App Store Connect's latest
 npm run release:testflight -- --build N --upload      # archive AND ship to TestFlight
 ```
 
-`tools/release-testflight.mjs`. `N` is the new `CFBundleVersion` — check App Store
-Connect for the last uploaded build number first. Signs the REAL bundle id
+`tools/release-testflight.mjs`. `N` is the new `CFBundleVersion`. Signs the REAL bundle id
 (`io.github.ff4e.fishfillets4ever`) with the paid account's Distribution
 certificate — set `FF4E_TEAM=<id>` if more than one distribution team's
 certificate is present.
+
+### The account and the build number (both lanes, §3 and §3b)
+
+- **Use the App Store Connect API key**, not Xcode's signed-in account: Xcode's session keeps
+  expiring, and the export then fails with *"Failed to Use Accounts"* (several tvOS uploads
+  did). Set `ASC_KEY_ID` and `ASC_ISSUER_ID` (App Store Connect → Users and Access →
+  Integrations → App Store Connect API); the `.p8` is read from `ASC_KEY_PATH`, else
+  `~/.appstoreconnect/private_keys/AuthKey_<ASC_KEY_ID>.p8`. The lanes pass it to `xcodebuild`
+  (`-authenticationKeyPath/-authenticationKeyID/-authenticationKeyIssuerID`) and print
+  `account: App Store Connect API key …`. Neither variable set: they fall back to Xcode's account
+  and say so; only one set: they stop. **Never commit the key or its ids**; keep them in the
+  shell (or a local, untracked profile).
+- **What proves the key works is the build-number check**, which authenticates with it
+  before anything is built. The archive-only run's local export does not: it can pass on the
+  signing assets Xcode has cached even when the account is unreachable (seen 2026-12-12 with a
+  wrong issuer id — `xcodebuild` logged 401s and still exported).
+- **With the key, the build number is checked before anything is built**: the lane asks App
+  Store Connect for that platform's highest uploaded build and refuses an `N` that is not
+  higher (`--build 13` when tvOS has 13: *"not higher than 13 … use --build 14"*). `--build
+  next` picks the next one. Without the key nothing is checked — look in App Store Connect
+  first.
+- **The uploaded number is exactly `N`.** The export options set
+  `manageAppVersionAndBuildNumber` to false; Apple's default (on) silently bumped a taken
+  number — tvOS `--build 11` and `12` went up as 12 and 13. The lanes check the archived app's
+  `CFBundleVersion` (and, on tvOS, the exported app's) is `N`.
 
 **`--upload` is a real TestFlight release** and must be explicitly requested, the
 same as web release. Without `--upload` the script only produces a local
@@ -80,7 +106,9 @@ a change before asking whether to actually ship it.
 ## 3b. Release for Apple TV (TestFlight)
 
 ```bash
+export ASC_KEY_ID=<key id> ASC_ISSUER_ID=<issuer id>          # the API key, as in §3
 npm run release:testflight:tvos -- --build N                 # archive only — safe, local
+npm run release:testflight:tvos -- --build next              # N = one past the latest tvOS build
 npm run release:testflight:tvos -- --build N --version 1.0.1  # tvOS has its own version
 npm run release:testflight:tvos -- --build N --upload         # archive AND ship to TestFlight
 ```
@@ -92,13 +120,15 @@ archives it (`native/tvos/build.mjs`). Same bundle id and App Store app as iOS (
 purchase), same team, same two stages, same `--upload` rule as §3.
 
 - **Build numbers are tvOS's own** — App Store Connect keeps each platform's versions and
-  builds apart, so `N` starts at 1 and follows the last *tvOS* build, whatever iOS is at.
+  builds apart, so `N` starts at 1 and follows the last *tvOS* build, whatever iOS is at (the
+  key's check asks for the tvOS builds alone).
 - **The app requires tvOS 27** (Apple TV 4K 2nd gen and newer; `native/CMakeLists.txt` says
   why), so it needs an **Xcode with the tvOS 27 SDK**. Every tvOS command stops at once,
   naming what to install, when the selected Xcode's tvOS SDK is older.
 - **What the user must do in App Store Connect / the developer account first** (an agent
-  cannot): install that Xcode; sign it in to the developer account (Xcode → Settings →
-  Accounts; the archive-only run's local export fails with "No Accounts" otherwise); accept
+  cannot): install that Xcode; give the lane the API key (§3, "The account") — or, without
+  it, sign Xcode in to the developer account (Xcode → Settings → Accounts; the local export
+  fails with "No Accounts" / "Failed to Use Accounts" otherwise); accept
   the current Program License Agreement at developer.apple.com (the export fails with "PLA
   Update available" until then — seen 2026-11-24), and add the tvOS platform to the app (app
   page → "+" beside the platforms
