@@ -22,7 +22,7 @@
 // several rooms with short dips to black and the sound faded in and out at the ends — Apple's
 // tvOS specs (App Store Connect help: screenshot and app preview specifications).
 import { spawn, spawnSync, execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -84,17 +84,32 @@ for (const [path, how] of [[HOST, 'build the native host (native/README.md)'], [
     process.exit(1);
   }
 }
+let encoders = '';
 try {
-  execFileSync('ffmpeg', ['-hide_banner', '-encoders'], { stdio: 'pipe' }).toString().includes('libx264') || fail('ffmpeg has no libx264');
+  encoders = execFileSync('ffmpeg', ['-hide_banner', '-encoders'], { stdio: 'pipe' }).toString();
 } catch {
-  fail('ffmpeg is not on PATH');
+  console.error('store-assets: ffmpeg is not on PATH');
+  process.exit(1);
+}
+if (!encoders.includes('libx264')) {
+  console.error('store-assets: ffmpeg has no libx264');
+  process.exit(1);
 }
 mkdirSync(out, { recursive: true });
+// Everything below fails by throwing, never by exiting, so the `finally` at the end always
+// removes this folder: a preview's lossless cuts are well over a gigabyte.
 const tmp = mkdtempSync(join(tmpdir(), 'ff4e-store-'));
+const cleanUp = () => rmSync(tmp, { recursive: true, force: true });
+for (const sig of ['SIGINT', 'SIGTERM']) {
+  process.on(sig, () => {
+    cleanUp();
+    process.exit(130);
+  });
+}
 
+class Failure extends Error {}
 function fail(why) {
-  console.error(`store-assets: ${why}`);
-  process.exit(1);
+  throw new Failure(why);
 }
 
 /** A fresh store for one run: English needs nothing stored; the map shot gets its progress. */
@@ -112,19 +127,29 @@ function capture(size, job, store, pipe) {
   let log = '';
   host.stdout.on('data', (d) => (log += d));
   host.stderr.on('data', (d) => (log += d));
-  if (pipe) host.stdio[3].pipe(pipe);
-  return new Promise((ok, no) => host.on('close', (code) => {
-    const said = log.split('\n').find((l) => l.startsWith('store capture'));
-    if (code === 0 && said) {
-      console.log(`  ${said.replace('store capture: ', '')}`);
-      ok();
-    } else no(new Error(`host exited ${code}:\n${log.split('\n').slice(-15).join('\n')}`));
-  }));
+  if (pipe) {
+    host.stdio[3].pipe(pipe);
+    // An encoder that dies stops draining the frames, and the host would block on its next
+    // write for ever: stop it, and let its exit report the failure.
+    // (A pipe closed after the host's frames all went through has finished, and is no break.)
+    const broken = () => !pipe.writableFinished && host.exitCode === null && host.kill();
+    pipe.on('error', broken);
+    pipe.on('close', broken);
+  }
+  return new Promise((ok, no) => {
+    host.on('error', (e) => no(new Failure(`cannot run ${HOST}: ${e.message}`)));
+    host.on('close', (code, signal) => {
+      const said = log.split('\n').find((l) => l.startsWith('store capture'));
+      if (code === 0 && said) {
+        console.log(`  ${said.replace('store capture: ', '')}`);
+        ok();
+      } else no(new Failure(`host exited ${signal ? `on ${signal} (its frames' pipe broke: the encoder failed?)` : code}:\n${log.split('\n').slice(-15).join('\n')}`));
+    });
+  });
 }
 
 /** Apple's AAC encoder (AudioToolbox) at a constant 256 kb/s where ffmpeg has it, else ffmpeg's own. */
 function aacEncoder() {
-  const encoders = execFileSync('ffmpeg', ['-hide_banner', '-encoders'], { stdio: 'pipe' }).toString();
   return /\baac_at\b/.test(encoders) ? ['-c:a', 'aac_at', '-aac_at_mode', 'cbr'] : ['-c:a', 'aac'];
 }
 
@@ -138,9 +163,14 @@ const msJob = (o) => ({ screen: o.map ? 'map' : 'room', room: o.room, fps: FPS, 
 async function shots() {
   for (const s of SHOTS) {
     console.log(`${s.file}: ${s.what}`);
-    const raw = join(tmp, 'shot.rgba');
-    rmSync(raw, { force: true });
-    await capture('3840x2160@2', { ...msJob(s), start: s.at, frames: 1, framesOut: raw }, freshStore('shot', s.map ? MAP_SOLVED : []));
+    // Each shot twice, from a fresh store each time: the two must be the same bytes, or
+    // something in the capture follows the wall clock and a rerun would not reproduce it.
+    const [raw, again] = [join(tmp, 'shot.rgba'), join(tmp, 'shot-again.rgba')];
+    for (const f of [raw, again]) {
+      rmSync(f, { force: true });
+      await capture('3840x2160@2', { ...msJob(s), start: s.at, frames: 1, framesOut: f }, freshStore('shot', s.map ? MAP_SOLVED : []));
+    }
+    if (!readFileSync(raw).equals(readFileSync(again))) fail(`${s.file}: two runs of the same shot differ`);
     // RGB, not RGBA: the App Store takes no alpha channel.
     ffmpeg(['-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '3840x2160', '-i', raw, '-pix_fmt', 'rgb24', '-frames:v', '1', '-update', '1', join(out, s.file)]);
   }
@@ -153,8 +183,18 @@ async function clip(c, i) {
   const frames = Math.round(c.secs * FPS);
   const enc = spawn('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '1920x1080',
     '-r', String(FPS), '-i', 'pipe:0', '-c:v', 'ffv1', '-pix_fmt', 'bgr0', video], { stdio: ['pipe', 'inherit', 'inherit'] });
-  const encoded = new Promise((ok, no) => enc.on('close', (code) => (code === 0 ? ok() : no(new Error(`ffmpeg exited ${code}`)))));
-  await capture('1920x1080', { ...msJob(c), start: c.from, frames, framesOut: '/dev/fd/3', audioOut: sound }, freshStore(`clip${i}`), enc.stdin);
+  const encoded = new Promise((ok, no) => {
+    enc.on('error', no);
+    enc.on('close', (code) => (code === 0 ? ok() : no(new Failure(`ffmpeg (cut ${i + 1}) exited ${code}`))));
+  });
+  encoded.catch(() => {}); // awaited below; handled now so a failed capture first leaves no unhandled rejection
+  enc.stdin.on('error', () => {}); // an encoder that died: its exit is the error reported
+  try {
+    await capture('1920x1080', { ...msJob(c), start: c.from, frames, framesOut: '/dev/fd/3', audioOut: sound }, freshStore(`clip${i}`), enc.stdin);
+  } catch (e) {
+    enc.kill();
+    throw e;
+  }
   await encoded;
   return { video, sound, secs: frames / FPS };
 }
@@ -179,11 +219,13 @@ async function preview() {
   }
   f.push(`${parts.map((_, i) => `[v${i}][a${i}]`).join('')}concat=n=${n}:v=1:a=1[cv][ca]`);
   f.push('[cv]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vout]');
-  f.push('[ca]aresample=48000:filter_size=64,pan=stereo|c0=c0|c1=c0,alimiter=limit=0.97:level=false[aout]');
+  f.push('[ca]aresample=48000:filter_size=64,pan=stereo|c0=c0|c1=c0,alimiter=limit=0.97:level=false,asetnsamples=n=1024:p=0[aout]');
   const file = join(out, 'app-preview-1920x1080.mp4');
   ffmpeg([...inputs, '-filter_complex', f.join(';'), '-map', '[vout]', '-map', '[aout]',
     '-c:v', 'libx264', '-profile:v', 'high', '-level:v', '4.0', '-preset', 'slow', '-r', String(FPS), '-g', String(FPS),
     '-b:v', '11M', '-minrate', '11M', '-maxrate', '11M', '-bufsize', '11M', '-x264-params', 'nal-hrd=cbr:force-cfr=1',
+    // One thread: threaded x264's rate control varies run to run (frame 7 on), one thread does not.
+    '-threads:v', '1',
     '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
     ...aacEncoder(), '-b:a', '256k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', file]);
   console.log(`${file}: ${total.toFixed(2)} s, ${(statSync(file).size / 1e6).toFixed(1)} MB`);
@@ -208,7 +250,8 @@ try {
     if (opt('--only') !== 'shots') await preview();
   }
 } catch (e) {
-  fail(e.message);
+  console.error(`store-assets: ${e instanceof Failure ? e.message : e.stack ?? e}`);
+  process.exitCode = 1;
 } finally {
-  rmSync(tmp, { recursive: true, force: true });
+  cleanUp();
 }

@@ -1203,6 +1203,15 @@ and out at the ends, and encodes with ffmpeg (libx264; Apple's AAC encoder where
 it). The interactive loop and the capture present a frame through the same
 `native/js/presentFrame.ts`. Nothing in `src/` knows about any of it.
 
+The output is the same bytes on every run, and the script checks it: each screenshot is
+rendered twice and the two must match. The clock starts at a fixed 1 000 000 ms, not at the
+host's time since launch: the map's selection pulse and the hints' are phases of `now`, so a
+start that varied with the boot varied the picture. x264 runs on one thread (its threaded
+rate control varies run to run) and the audio reaches the AAC encoder in fixed 1024-sample
+frames. A failed or interrupted run removes its temporary folder (well over a gigabyte for
+the preview's lossless cuts), and a host whose frames' encoder died is stopped, not left
+blocked on the pipe.
+
 ## Does it play? The smoke gate (`native/js/smoke.ts`)
 
     native/build/cmake/ff4e-native native/build/game.js --root public --headless \

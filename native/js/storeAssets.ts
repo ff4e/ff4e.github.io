@@ -66,6 +66,9 @@ export interface CaptureJob {
   readonly audioOut?: string;
 }
 
+/** Where the virtual clock starts, ms: past any real startup (`__native.now` counts from launch). */
+const START_MS = 1e6;
+
 const KEY_OF: Record<'little' | 'big', Record<number, string>> = {
   little: { [Dir.up]: 'KeyI', [Dir.down]: 'KeyK', [Dir.left]: 'KeyJ', [Dir.right]: 'KeyL' },
   big: { [Dir.up]: 'KeyW', [Dir.down]: 'KeyS', [Dir.left]: 'KeyA', [Dir.right]: 'KeyD' },
@@ -74,7 +77,10 @@ const KEY_OF: Record<'little' | 'big', Record<number, string>> = {
 /** Run `job`; resolves with the process's exit code once the last frame is written. */
 export function runCapture(target: NativeAiScreen, job: CaptureJob): Promise<number> {
   const dt = 1000 / job.fps;
-  let clock = __native.now();
+  // A fixed start, not the wall clock's: the map's pulse and the hints' are phases of `now`,
+  // so a start that varied with how long the boot took varied the picture. Later than any
+  // boot, so a timer set before this is due at once.
+  let clock = START_MS;
   (__native as { now: () => number }).now = () => clock;
   pinRandom(job.seed ?? 1);
 
