@@ -214,6 +214,11 @@ export interface NativeApi {
   /** `saveComposite` for a surface's texture. */
   saveTexture(id: number, path: string): void;
   /**
+   * With `--offscreen WxH`: the stand-in window as last presented, raw top-down RGBA (no
+   * header), appended to `path`, kept open while the same path is given; null closes it.
+   */
+  grabFrame(path: string | null): void;
+  /**
    * Where `present` puts content of `w`×`h` in the window right now: `[x, y, w, h, density]`
    * in window pixels, `density` being pixels per point, capped by `capH` as `present` caps a
    * room. Null without a window (headless) — unless `winW`×`winH` is given, when it answers

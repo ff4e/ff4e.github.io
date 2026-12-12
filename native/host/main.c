@@ -10,7 +10,8 @@
  * root), --headless (no window, no gamepad, no audio output), --store (the key-value file),
  * --tv-store DIR (store.c: the tvOS store's NSUserDefaults and iCloud, as files in DIR) and
  * --read-log (a file to list every asset read in: native/tvos/stage.mjs checks the app's
- * asset subset against it). On tvOS the app is launched with no bundle argument: the bundle
+ * asset subset against it). --offscreen WxH[@D] and --tv-mix are the App Store assets'
+ * (native/tvos/store-assets.mjs): a stand-in window that is a texture, and the Apple TV's mix. On tvOS the app is launched with no bundle argument: the bundle
  * and the assets are in the app (`game.js`, `public/`), and any launch arguments are the game's.
  */
 #include <SDL3/SDL.h>
@@ -82,6 +83,17 @@ static SDL_GPUGraphicsPipeline *bound;
 static SDL_Gamepad *pad;
 static char store_path[2048];
 static FILE *read_log; /* --read-log */
+/*
+ * --offscreen WxH[@D] (headless): a stand-in window of W×H pixels, D per point, that is an RGBA8
+ * texture. `present`/`presentTexture` draw into it with the window's own pass, `windowSize`
+ * and `presentRect` answer for it, and `grabFrame` reads it back: the store assets
+ * (native/tvos/store-assets.mjs) are the game exactly as a TV of that size shows it.
+ */
+static int off_w, off_h;
+static float off_density = 1; /* --offscreen WxH@D: pixels per point (a 4K Apple TV's is 2) */
+static SDL_GPUTexture *off_tex;
+static FILE *grab_file;        /* grabFrame's open output, kept open between frames (a pipe) */
+static char grab_path[1024];
 /* Between SDL_EVENT_WILL_ENTER_BACKGROUND and SDL_EVENT_DID_ENTER_FOREGROUND (`lifecycle`). */
 static bool in_background;
 
@@ -687,11 +699,16 @@ static void present_tex(SDL_GPUTexture *src, int w, int h, double cap_h, int ove
   end_composite();
   /* Nothing recorded this frame (a surface painted once and shown again, a movie frame
      uploaded on its own command buffer) still has to reach the window, and pace the loop. */
-  if (!cmd && src && win) cmd = SDL_AcquireGPUCommandBuffer(dev);
+  if (!cmd && src && (win || off_tex)) cmd = SDL_AcquireGPUCommandBuffer(dev);
   if (!cmd) return;
   SDL_GPUTexture *swap = NULL;
   Uint32 sw = 0, sh = 0;
-  if (src && win && SDL_WaitAndAcquireGPUSwapchainTexture(cmd, win, &swap, &sw, &sh) && swap) {
+  if (src && !win && off_tex) { /* --offscreen: the same pass into the stand-in window */
+    swap = off_tex;
+    sw = (Uint32)off_w;
+    sh = (Uint32)off_h;
+  }
+  if (src && (swap || (win && SDL_WaitAndAcquireGPUSwapchainTexture(cmd, win, &swap, &sw, &sh))) && swap) {
     float ox, oy, dw, dh;
     letterbox(w, h, sw, sh, cap_h, &ox, &oy, &dw, &dh);
     SDL_GPUColorTargetInfo ct = {0};
@@ -784,6 +801,13 @@ static JSValue n_setGrade(JSContext *ctx, JSValueConst self, int argc, JSValueCo
 /* [w, h, density]: the window's size in its pixels, and pixels per point. Null headless. */
 static JSValue n_windowSize(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv) {
   int sw = 0, sh = 0;
+  if (!win && off_tex) {
+    JSValue a = JS_NewArray(ctx);
+    JS_SetPropertyUint32(ctx, a, 0, JS_NewInt32(ctx, off_w));
+    JS_SetPropertyUint32(ctx, a, 1, JS_NewInt32(ctx, off_h));
+    JS_SetPropertyUint32(ctx, a, 2, JS_NewFloat64(ctx, off_density));
+    return a;
+  }
   if (!win || !SDL_GetWindowSizeInPixels(win, &sw, &sh) || sw <= 0 || sh <= 0) return JS_NULL;
   float density = SDL_GetWindowPixelDensity(win);
   JSValue a = JS_NewArray(ctx);
@@ -888,13 +912,16 @@ static JSValue n_presentRect(JSContext *ctx, JSValueConst self, int argc, JSValu
   if (given) {
     sw = ARGI(3);
     sh = ARGI(4);
+  } else if (!win && off_tex) {
+    sw = off_w;
+    sh = off_h;
   } else if (!win || !SDL_GetWindowSizeInPixels(win, &sw, &sh)) {
     return JS_NULL;
   }
   if (w <= 0 || h <= 0 || sw <= 0 || sh <= 0) return JS_NULL;
   float ox, oy, dw, dh;
   letterbox(w, h, (Uint32)sw, (Uint32)sh, cap_h, &ox, &oy, &dw, &dh);
-  float density = given ? 1 : SDL_GetWindowPixelDensity(win);
+  float density = given ? 1 : !win ? off_density : SDL_GetWindowPixelDensity(win);
   JSValue a = JS_NewArray(ctx);
   const double v[5] = {ox, oy, dw, dh, density > 0 ? density : 1};
   for (uint32_t i = 0; i < 5; i++) JS_SetPropertyUint32(ctx, a, i, JS_NewFloat64(ctx, v[i]));
@@ -1017,6 +1044,40 @@ static JSValue n_saveTexture(JSContext *ctx, JSValueConst self, int argc, JSValu
   JSValue r = save_tex(ctx, t, tex_w[id], tex_h[id], path);
   JS_FreeCString(ctx, path);
   return r;
+}
+
+/*
+ * grabFrame(path): the --offscreen window as last presented, its raw top-down RGBA pixels
+ * (no header) APPENDED to `path`, which stays open while the same path is given — a pipe to
+ * an encoder takes a whole clip this way. `grabFrame(null)` closes it.
+ */
+static JSValue n_grabFrame(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv) {
+  if (argc < 1 || JS_IsNull(argv[0]) || JS_IsUndefined(argv[0])) {
+    bool ok = !grab_file || fclose(grab_file) == 0;
+    grab_file = NULL;
+    grab_path[0] = 0;
+    return ok ? JS_UNDEFINED : JS_ThrowTypeError(ctx, "grabFrame: close failed");
+  }
+  if (!off_tex) return JS_ThrowTypeError(ctx, "grabFrame: no --offscreen window");
+  const char *path = JS_ToCString(ctx, argv[0]);
+  if (!path) return JS_EXCEPTION;
+  if (!grab_file || SDL_strcmp(path, grab_path) != 0) {
+    if (grab_file) fclose(grab_file);
+    grab_file = fopen(path, "wb");
+    SDL_strlcpy(grab_path, path, sizeof grab_path);
+  }
+  JS_FreeCString(ctx, path);
+  if (!grab_file) return JS_ThrowTypeError(ctx, "grabFrame: cannot write %s", grab_path);
+  flush_surf();
+  end_composite();
+  JSValue buf = JS_NULL;
+  JSValue r = save_tex_on(ctx, off_tex, off_w, off_h, NULL, &buf);
+  if (JS_IsException(r)) return r;
+  size_t n = 0;
+  const uint8_t *px = JS_GetArrayBuffer(ctx, &n, buf);
+  bool ok = px && fwrite(px, n, 1, grab_file) == 1 && fflush(grab_file) == 0;
+  JS_FreeValue(ctx, buf);
+  return ok ? JS_UNDEFINED : JS_ThrowTypeError(ctx, "grabFrame: write to %s failed", grab_path);
 }
 
 /* ── Surface2D on the GPU (src/render/surface2d.ts; native/js/nativeSurface.ts) ──────
@@ -2360,6 +2421,7 @@ static void install(JSContext *ctx) {
       {"remoteBackProbe", n_remoteBackProbe, 1}, {"inputLog", n_inputLog, 1},
       {"remoteKind", n_remoteKind, 0}, {"remoteTouchpadProbe", n_remoteTouchpadProbe, 1},
       {"args", n_args, 0},             {"quit", n_quit, 0},
+      {"grabFrame", n_grabFrame, 1},
   };
   JSValue g = JS_GetGlobalObject(ctx);
   JSValue n = JS_NewObject(ctx);
@@ -2495,6 +2557,15 @@ int main(int argc, char **argv) {
       return 2;
     }
     if (!strcmp(argv[i], "--headless")) headless = true;
+    if (!strcmp(argv[i], "--offscreen") && i + 1 < argc) {
+      int got = SDL_sscanf(argv[i + 1], "%dx%d@%f", &off_w, &off_h, &off_density);
+      if (got < 2 || off_w <= 0 || off_h <= 0 || off_density <= 0) {
+        fprintf(stderr, "--offscreen wants WxH or WxH@density, not %s\n", argv[i + 1]);
+        return 2;
+      }
+      headless = true;
+    }
+    if (!strcmp(argv[i], "--tv-mix")) audio_tv_mix();
     if (!strcmp(argv[i], "--audio-output")) audio_output = true;
     if (!strcmp(argv[i], "--smoke-audio-lifecycle")) audio_test_hooks = true;
     if (!strcmp(argv[i], "--remote-keys")) remote_keys = true;
@@ -2547,6 +2618,13 @@ int main(int argc, char **argv) {
     int pw = 0, ph = 0;
     SDL_GetWindowSizeInPixels(win, &pw, &ph);
     SDL_Log("window: %d×%d pixels, %.0f per point", pw, ph, SDL_GetWindowPixelDensity(win));
+  }
+
+  if (dev && off_w) {
+    swap_fmt = SDL_GPU_TEXTUREFORMAT_R8G8B8A8_UNORM; /* what grabFrame reads back as RGBA */
+    off_tex = make_texture(swap_fmt, off_w, off_h, SDL_GPU_TEXTUREUSAGE_COLOR_TARGET);
+    if (!off_tex) die("offscreen window");
+    SDL_Log("offscreen window: %d×%d pixels, %.0f per point", off_w, off_h, off_density);
   }
 
   if (dev) {
@@ -2611,5 +2689,6 @@ int main(int argc, char **argv) {
   if (dev) SDL_DestroyGPUDevice(dev);
   SDL_Quit();
   if (read_log) fclose(read_log);
+  if (grab_file && fclose(grab_file) != 0 && !exit_code) exit_code = 1;
   return exit_code;
 }
