@@ -62,12 +62,30 @@ export function pickBuildNumber(requested, latest) {
 const PLATFORM_NAME = { IOS: 'iOS', TV_OS: 'tvOS' };
 
 /**
+ * What to do when the build-number check could not ask App Store Connect: `{ fatal, message }`.
+ * A refused key (401/403) always stops, with the credentials hint. Anything else — offline, DNS,
+ * a 5xx — stops an `--upload` or a `--build next`, and lets an archive-only run with a numeric
+ * `--build` carry on unchecked, with a warning.
+ */
+export function ascCheckFailure(e, { upload, requested, name }) {
+  const cause = e.cause?.code ?? e.cause?.message;
+  const reason = cause ? `${e.message} (${cause})` : e.message;
+  const head = `could not read the latest ${name} build from App Store Connect: ${reason}`;
+  if (e.status === 401 || e.status === 403) {
+    return { fatal: true, message: `${head}\nCheck ASC_KEY_ID, ASC_ISSUER_ID and that the key is not revoked.` };
+  }
+  if (upload) return { fatal: true, message: `${head}\nAn upload needs the build-number check: try again once App Store Connect is reachable.` };
+  if (requested === 'next') return { fatal: true, message: `${head}\n--build next needs it: give a number, or try again once App Store Connect is reachable.` };
+  return { fatal: false, message: `warning: ${head}\nArchive only, so carrying on: --build ${requested} is NOT checked against App Store Connect.` };
+}
+
+/**
  * Settle how the lane reaches the account and which build number it archives: print the method,
  * and with the key ask App Store Connect for `platform`'s latest build (`IOS`, `TV_OS`) and
- * refuse a number that is not higher. Returns `{ auth, buildNumber }`; `auth` is `null` for
+ * refuse a number that is not higher (`ascCheckFailure` when it cannot ask). Returns `{ auth, buildNumber }`; `auth` is `null` for
  * Xcode's account.
  */
-export async function settleAuthAndBuild({ requested, platform, die }) {
+export async function settleAuthAndBuild({ requested, upload, platform, die }) {
   let auth;
   try {
     auth = resolveAscAuth();
@@ -81,10 +99,12 @@ export async function settleAuthAndBuild({ requested, platform, die }) {
     console.log(`account: App Store Connect API key ${auth.keyID} (${auth.keyPath})`);
     try {
       latest = await latestBuildNumber(auth, BUNDLE_ID, platform);
+      console.log(`latest ${name} build in App Store Connect: ${latest || 'none'}`);
     } catch (e) {
-      die(`could not read the latest ${name} build from App Store Connect: ${e.message}\nCheck ASC_KEY_ID, ASC_ISSUER_ID and that the key is not revoked.`);
+      const failure = ascCheckFailure(e, { upload, requested, name });
+      if (failure.fatal) die(failure.message);
+      console.warn(`\n${failure.message}\n`);
     }
-    console.log(`latest ${name} build in App Store Connect: ${latest || 'none'}`);
   } else {
     console.log("account: Xcode's signed-in account (ASC_KEY_ID/ASC_ISSUER_ID unset). The build number is NOT checked against App Store Connect.");
   }

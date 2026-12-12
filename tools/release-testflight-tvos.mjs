@@ -87,7 +87,7 @@ try {
   die(e.message);
 }
 
-const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, platform: 'TV_OS', die });
+const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, upload, platform: 'TV_OS', die });
 const team = findDistributionTeam(die);
 console.log(`signing as distribution team ${team}, tvOS version ${version} build ${buildNumber}, for tvOS ${DEPLOYMENT_TARGET}+`);
 

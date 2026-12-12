@@ -6,8 +6,9 @@
  */
 import { describe, it, expect } from 'vitest';
 import { generateKeyPairSync, verify } from 'node:crypto';
-import { exportOptionsPlist, parseBuildArgs, pickBuildNumber } from '../tools/testflight-lib.mjs';
-import { ascJwt, resolveAscAuth, xcodeAuthArgs } from '../tools/asc-api.mjs';
+import { resolve } from 'node:path';
+import { ascCheckFailure, exportOptionsPlist, parseBuildArgs, pickBuildNumber } from '../tools/testflight-lib.mjs';
+import { ascJwt, buildNumberOf, resolveAscAuth, xcodeAuthArgs } from '../tools/asc-api.mjs';
 
 describe('parseBuildArgs', () => {
   it('takes a positive integer or next, and --upload', () => {
@@ -44,6 +45,44 @@ describe('pickBuildNumber', () => {
   });
 });
 
+describe('buildNumberOf', () => {
+  it('compares a dotted build by its integer part', () => {
+    expect(buildNumberOf('30')).toBe(30);
+    expect(buildNumberOf('30.1')).toBe(30);
+    expect(buildNumberOf('')).toBeNull();
+    expect(buildNumberOf(undefined)).toBeNull();
+  });
+});
+
+describe('ascCheckFailure', () => {
+  const offline = Object.assign(new TypeError('fetch failed'), { cause: Object.assign(new Error('getaddrinfo ENOTFOUND'), { code: 'ENOTFOUND' }) });
+  const refused = Object.assign(new Error('App Store Connect 401 for /v1/apps: …'), { status: 401 });
+  const name = 'tvOS';
+
+  it('names why App Store Connect could not be reached', () => {
+    expect(ascCheckFailure(offline, { upload: false, requested: '14', name }).message).toMatch(/fetch failed \(ENOTFOUND\)/);
+  });
+
+  it('archive-only with a number: warns and carries on, without the credentials hint', () => {
+    const f = ascCheckFailure(offline, { upload: false, requested: '14', name });
+    expect(f.fatal).toBe(false);
+    expect(f.message).not.toMatch(/ASC_ISSUER_ID/);
+  });
+
+  it('an upload or --build next stops when it cannot check', () => {
+    expect(ascCheckFailure(offline, { upload: true, requested: '14', name }).fatal).toBe(true);
+    expect(ascCheckFailure(offline, { upload: false, requested: 'next', name }).fatal).toBe(true);
+  });
+
+  it('a refused key always stops, with the credentials hint', () => {
+    for (const e of [refused, Object.assign(new Error('403'), { status: 403 })]) {
+      const f = ascCheckFailure(e, { upload: false, requested: '14', name });
+      expect(f.fatal).toBe(true);
+      expect(f.message).toMatch(/ASC_ISSUER_ID/);
+    }
+  });
+});
+
 describe('exportOptionsPlist', () => {
   const keys = (xml) => Object.fromEntries([...xml.matchAll(/<key>(\w+)<\/key><(\w+)(?:\/>|>([^<]*)<\/\2>)/g)].map((m) => [m[1], m[3] ?? m[2]]));
 
@@ -74,6 +113,10 @@ describe('the App Store Connect API key', () => {
       '-authenticationKeyPath', auth.keyPath, '-authenticationKeyID', 'K1', '-authenticationKeyIssuerID', 'I1',
     ]);
     expect(resolveAscAuth({ ASC_KEY_ID: 'K1', ASC_ISSUER_ID: 'I1', ASC_KEY_PATH: '/k.p8' }, '/h').keyPath).toBe('/k.p8');
+  });
+
+  it('makes a relative ASC_KEY_PATH absolute, so xcodebuild in ios/App finds the same file', () => {
+    expect(resolveAscAuth({ ASC_KEY_ID: 'K1', ASC_ISSUER_ID: 'I1', ASC_KEY_PATH: 'keys/k.p8' }, '/h').keyPath).toBe(resolve('keys/k.p8'));
   });
 
   it('signs a token App Store Connect can verify: ES256, r‖s, 20 minutes', () => {

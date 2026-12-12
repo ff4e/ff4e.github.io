@@ -92,7 +92,9 @@ certificate is present.
   Store Connect for that platform's highest uploaded build and refuses an `N` that is not
   higher (`--build 13` when tvOS has 13: *"not higher than 13 … use --build 14"*). `--build
   next` picks the next one. Without the key nothing is checked — look in App Store Connect
-  first.
+  first. If App Store Connect cannot be reached (offline, DNS), `--upload` and `--build next`
+  stop; an archive-only run with a numeric `N` warns and carries on unchecked. A refused key
+  (401/403) always stops.
 - **The uploaded number is exactly `N`.** The export options set
   `manageAppVersionAndBuildNumber` to false; Apple's default (on) silently bumped a taken
   number — tvOS `--build 11` and `12` went up as 12 and 13. The lanes check the archived app's

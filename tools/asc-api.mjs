@@ -20,20 +20,22 @@
 import { createPrivateKey, sign } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { homedir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 
 const API = 'https://api.appstoreconnect.apple.com';
 
 /**
  * The API key from `env`, or `null` when neither id is set. Throws when only one is: a lane
  * half-configured for the key must not quietly fall back to the account it is meant to replace.
+ * The key path is made absolute here: the build-number check reads it from this process's
+ * directory, while the iOS lane's `xcodebuild` runs in `ios/App`.
  */
 export function resolveAscAuth(env = process.env, home = homedir()) {
   const keyID = env.ASC_KEY_ID?.trim();
   const issuerID = env.ASC_ISSUER_ID?.trim();
   if (!keyID && !issuerID) return null;
   if (!keyID || !issuerID) throw new Error(`ASC_KEY_ID and ASC_ISSUER_ID go together: only ${keyID ? 'ASC_KEY_ID' : 'ASC_ISSUER_ID'} is set.`);
-  const keyPath = env.ASC_KEY_PATH?.trim() || join(home, '.appstoreconnect', 'private_keys', `AuthKey_${keyID}.p8`);
+  const keyPath = resolve(env.ASC_KEY_PATH?.trim() || join(home, '.appstoreconnect', 'private_keys', `AuthKey_${keyID}.p8`));
   return { keyID, issuerID, keyPath };
 }
 
@@ -58,9 +60,15 @@ async function ascGet(token, url) {
   const res = await fetch(url.startsWith('http') ? url : API + url, { headers: { Authorization: `Bearer ${token}` } });
   if (!res.ok) {
     const detail = (await res.text()).slice(0, 400);
-    throw new Error(`App Store Connect ${res.status} for ${url}: ${detail}`);
+    throw Object.assign(new Error(`App Store Connect ${res.status} for ${url}: ${detail}`), { status: res.status });
   }
   return res.json();
+}
+
+/** A build's number as a lane compares it: the integer part (`30` for `30.1`), or `null`. */
+export function buildNumberOf(version) {
+  const m = /^\s*(\d+)/.exec(String(version ?? ''));
+  return m ? Number(m[1]) : null;
 }
 
 /**
@@ -78,8 +86,8 @@ export async function latestBuildNumber(auth, bundleId, platform) {
   while (url) {
     const page = await ascGet(token, url);
     for (const b of page.data ?? []) {
-      const n = Number(b.attributes?.version);
-      if (Number.isInteger(n) && n > latest) latest = n;
+      const n = buildNumberOf(b.attributes?.version);
+      if (n != null && n > latest) latest = n;
     }
     url = page.links?.next ?? null;
   }

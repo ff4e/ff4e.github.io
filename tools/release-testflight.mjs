@@ -70,7 +70,7 @@ const { upload, build } = parseArgs(
     '(ASC_KEY_ID, ASC_ISSUER_ID) the lane checks that, and `next` picks it; without, check App Store Connect first.',
 );
 
-const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, platform: 'IOS', die });
+const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, upload, platform: 'IOS', die });
 
 console.log('building web assets…');
 execSync('npm run build:ios', { cwd: REPO, stdio: 'inherit' });
