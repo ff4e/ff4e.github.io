@@ -1,6 +1,7 @@
-// The Android TV half of the app (native/README.md, "Android TV"): the native host — the
-// game without a browser, as on Apple TV — built from native/CMakeLists.txt with the NDK, and
-// started by TvActivity.java, which is SDL's Java activity. Applied from build.gradle.
+// The Android TV app (native/README.md, "Android TV"): the native host — the game without a
+// browser, as on Apple TV — built from native/CMakeLists.txt with the NDK, and started by
+// TvActivity.java, which is SDL's Java activity. A library the app's `tv` flavor alone depends
+// on (app/build.gradle): the phone and tablet app (`mobile`) has no native code at all.
 //
 // ── SDL's Java side, from the pinned SDL ─────────────────────────────────────────
 // SDL's activity and its helpers (org.libsdl.app) must be exactly the SDL the host links —
@@ -12,10 +13,12 @@
 //
 // ── The game ─────────────────────────────────────────────────────────────────────
 // The host reads the game's data from the APK's `public/` — Capacitor's copy of dist/, the
-// phone app's own — so the TV adds only its JS bundle (`tv/game.js`, staged from
-// native/build/game.js by `stageTvBundle`) and the native library.
+// phone app's own, which the app module packs into both flavors — so this adds only the JS
+// bundle (`tv/game.js`, staged from native/build/game.js by `stageTvBundle`) and the library.
 
 import java.security.MessageDigest
+
+apply plugin: 'com.android.library'
 
 def nativeDir = file('../../native')
 def cmakeText = new File(nativeDir, 'CMakeLists.txt').text
@@ -62,8 +65,13 @@ tasks.register('stageTvBundle', Copy) {
 }
 
 android {
-    ndkVersion = '29.0.14206865'
+    namespace = 'io.github.ff4e.fishfillets4ever.tv'
+    compileSdk = rootProject.ext.compileSdkVersion
+    ndkVersion = rootProject.ext.ndkVersion
     defaultConfig {
+        // Android 9: AMediaDataSource (host/media_android.c). The TV's real floor is Vulkan 1.1,
+        // which the manifest requires.
+        minSdkVersion 28
         ndk {
             // arm64 and 32-bit ARM: many TVs run a 32-bit system on 64-bit chips. x86_64 for
             // the emulator on an Intel Mac or PC.
@@ -71,9 +79,6 @@ android {
         }
         externalNativeBuild {
             cmake {
-                // Android 9: AMediaDataSource (host/media_android.c), and in practice the
-                // Vulkan SDL GPU needs. The phone app's own floor (minSdkVersion) is lower;
-                // the TV activity is the only thing that loads this library.
                 arguments '-DANDROID_PLATFORM=android-28',
                     // Optimised in every variant: QuickJS at -O0 cannot keep up with a frame.
                     '-DCMAKE_BUILD_TYPE=Release',
@@ -93,11 +98,6 @@ android {
             java.srcDirs += new File(sdlSrc, 'android-project/app/src/main/java')
             assets.srcDirs += tvAssets
         }
-    }
-    androidResources {
-        // The movies are read through a file descriptor into the APK (media_android.c), which
-        // needs them stored, not deflated. They are H.264 already: deflate gained nothing.
-        noCompress += ['mp4']
     }
 }
 

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The `tv` flavor: the TV app is the native host (android/tv), so the phone app's web view
+     activity is left out — it is built for touch, and a TV build must not list a LAUNCHER
+     activity a remote cannot drive. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity android:name=".MainActivity" tools:node="remove" />
+    </application>
+</manifest>

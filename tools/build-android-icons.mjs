@@ -13,7 +13,7 @@
 //   mipmap-*/ic_launcher.png               48 dp, the whole icon on a rounded square
 //   mipmap-*/ic_launcher_round.png         48 dp, the whole icon in a circle
 //   drawable-*/splash_icon.png            288 dp, the emblem for the launch screen
-//   drawable-xhdpi/tv_banner.png          320×180 px, the Android TV launcher's banner
+//   android/tv/.../drawable-xhdpi/tv_banner.png   320×180 px, the Android TV launcher's banner (the TV module's)
 //
 // ── Why these proportions ─────────────────────────────────────────────────────
 // An adaptive icon is a 108 dp square of which a launcher shows the middle 72 dp, cut to
@@ -109,7 +109,7 @@ for (const [bucket, scale] of DENSITIES) {
 const BANNER_W = 320, BANNER_H = 180;
 const mulish = readFileSync(join(ROOT, 'public', 'fonts', 'Mulish.ttf')).toString('base64');
 OUT.push({
-  path: join(RES, 'drawable-xhdpi', 'tv_banner.png'),
+  path: join(ROOT, 'android', 'tv', 'src', 'main', 'res', 'drawable-xhdpi', 'tv_banner.png'),
   side: BANNER_W,
   height: BANNER_H,
   alpha: false,

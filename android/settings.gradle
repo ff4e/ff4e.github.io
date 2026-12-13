@@ -1,4 +1,6 @@
 include ':app'
+// Android TV: the native host, the `tv` flavor's alone (tv/build.gradle).
+include ':tv'
 include ':capacitor-cordova-android-plugins'
 project(':capacitor-cordova-android-plugins').projectDir = new File('./capacitor-cordova-android-plugins/')
 

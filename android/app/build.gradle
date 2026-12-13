@@ -3,6 +3,9 @@ apply plugin: 'com.android.application'
 android {
     namespace = "io.github.ff4e.fishfillets4ever"
     compileSdk = rootProject.ext.compileSdkVersion
+    // The TV's NDK: the app strips the native host's library with it (without, AGP looks for its
+    // own default NDK and, finding none, ships the library with its debug symbols: 25 MB, not 5).
+    ndkVersion = rootProject.ext.ndkVersion
     defaultConfig {
         applicationId "io.github.ff4e.fishfillets4ever"
         minSdkVersion rootProject.ext.minSdkVersion
@@ -21,6 +24,29 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
     }
+    // Two apps under one Google Play listing, on Play's two tracks: `mobile` — phones and
+    // tablets, the web build in a WebView (MainActivity) — and `tv`, the Android TV track's
+    // native host (android/tv, native/README.md "Android TV"), which requires a TV with Vulkan
+    // 1.1 so that Play offers it to no other. Both pack the same game data (dist/, synced
+    // into assets/public by `cap sync`).
+    flavorDimensions = ['device']
+    productFlavors {
+        mobile {
+            dimension 'device'
+        }
+        tv {
+            dimension 'device'
+            minSdkVersion 28
+            // Play wants every bundle's version code unique across tracks: the TV's sort above
+            // every phone build's.
+            versionCode 1000000 + defaultConfig.versionCode
+        }
+    }
+    androidResources {
+        // The movies stay stored, not deflated: the TV reads them through a file descriptor
+        // into the APK (media_android.c), and they are H.264 already.
+        noCompress += ['mp4']
+    }
 }
 
 repositories {
@@ -38,11 +64,10 @@ dependencies {
     implementation "com.google.android.play:review:$playReviewVersion"
     implementation project(':capacitor-android')
     implementation project(':capacitor-cordova-android-plugins')
+    tvImplementation project(':tv')
 }
 
 apply from: 'capacitor.build.gradle'
-// Android TV: the native host and SDL's activity (tv.gradle says how).
-apply from: 'tv.gradle'
 
 try {
     def servicesJSON = file('google-services.json')

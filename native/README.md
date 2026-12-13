@@ -1234,20 +1234,28 @@ blocked on the pipe.
 ## Android TV
 
 The same host, the same bundle, built for Android with the NDK and started by SDL's Java
-activity. It is not an app of its own: it is the TV half of the Android app (`android/`), whose
-phone and tablet half is the web build in a WebView (Capacitor, `MainActivity`). One APK, one
-Google Play listing, one copy of the game's data:
+activity. It is the TV half of the Android app (`android/`), whose phone and tablet half is the
+web build in a WebView (Capacitor, `MainActivity`): two builds of one app, under one Google Play
+listing, one per Play track:
 
-- **`TvActivity`** (`android/app/src/main/java/.../TvActivity.java`) extends SDL's
-  `SDLActivity`; only a TV's launcher lists it (`LEANBACK_LAUNCHER`, with the 320×180 banner
-  `tools/build-android-icons.mjs` draws), so a phone never sees it. The manifest requires
-  neither a touchscreen nor a leanback launcher, so the one APK installs on both.
+- **`mobile`** — phones and tablets, on Play's mobile track: the web view, no native code.
+- **`tv`** — the Android TV track: the native host, a library module (`android/tv`) only this
+  flavor depends on. Its manifest makes Play offer it to TVs alone, and among them only to one
+  with **Vulkan 1.1** (`android.hardware.vulkan.version`, required; `android.software.leanback`,
+  required). That filter is most of how reliable it is: Android requires Vulkan 1.1 of 64-bit
+  devices launched with Android 10 or later, but many TVs run a 32-bit system, and some boxes
+  (Mali-450) have no Vulkan at all — without the filter they would install it and stop at the
+  no-GPU message. `TvActivity` (`android/tv/src/main/java/.../TvActivity.java`) extends SDL's
+  `SDLActivity`; only a TV's launcher lists it (`LEANBACK_LAUNCHER`, the 320×180 banner
+  `tools/build-android-icons.mjs` draws), and the `tv` flavor leaves `MainActivity` out. Its
+  version code is the phone build's plus 1 000 000 (Play wants them unique across tracks).
+
 - **The data is the phone app's.** The host reads `public/` from the APK's assets — Capacitor's
   copy of `dist/`, which already holds everything the AI tier reads — through SDL, which takes a
   relative path as an asset. The TV adds only its JS bundle (`assets/tv/game.js`, staged from
   `native/build/game.js`) and the native library (~4.5 MB a 64-bit ABI). The `.mp4` movies are
   stored uncompressed, which reading them through a file descriptor needs.
-- **The build** (`android/app/tv.gradle`): CMake builds `native/CMakeLists.txt` with
+- **The build** (`android/tv/build.gradle`): CMake builds `native/CMakeLists.txt` with
   `ANDROID` set — the host as `libmain.so`, SDL linked whole (its JNI entry points are
   referenced by nothing else) — for arm64-v8a, armeabi-v7a (many TVs run a 32-bit system on
   64-bit chips) and x86_64. SDL's Java side comes from the very tarball CMake pins: `fetchSdl`
@@ -1256,15 +1264,19 @@ Google Play listing, one copy of the game's data:
   side from another SDL.
 
         npm run build:android                 # dist/, cap sync, and native/build/game.js
-        npm run run:android -- --tv           # build, install, start TvActivity
+        npm run run:android -- --tv           # build the `tv` flavor, install, start TvActivity
         adb logcat -s ff4e SDL/APP            # the host's log and the bundle's print()
 
-**Android 9 and Vulkan.** SDL GPU's Vulkan driver, so SPIR-V: `host/shaders.glsl` is
+**Android 9 and Vulkan.** SDL GPU's Vulkan driver, so SPIR-V. The device is created without the
+four Vulkan features SDL asks for by default and the game never uses — depth clamp, clip
+distance, indirect first instance, anisotropy (`create_device`) — which some Android GPUs,
+Mali's above all, lack: SDL would refuse a GPU the game runs on. (No depth clamp: every pipeline
+keeps depth clipping, which a quad at z = 0 never meets.) `host/shaders.glsl` is
 `shaders.metal` line for line, compiled per entry point by the NDK's `glslc` at configure time
 (`test/native-shaders.test.ts` keeps the two lists one). SDL GPU flips Vulkan's viewport so its
 NDC are Metal's: nothing about y differs. The code is embedded 4-byte aligned, as
-`VkShaderModuleCreateInfo` requires; unaligned, the emulator's driver hung. The library targets
-Android 9 (API 28, `AMediaDataSource`); a TV without Vulkan gets the no-GPU alert.
+`VkShaderModuleCreateInfo` requires; unaligned, the emulator's driver hung. The library and the
+`tv` flavor target Android 9 (API 28, `AMediaDataSource`); the Vulkan 1.1 filter is the real floor.
 
 **The decoders** (`host/media_android.c`), the NDK's MediaExtractor and MediaCodec:
 

@@ -1,7 +1,8 @@
 /**
  * Build + install + launch the Android app on an emulator or a connected device — the
- * Android counterpart of `run-simulator.mjs`. `--tv` starts the Android TV half instead (the
- * native host, TvActivity), on a TV emulator if it has to boot one.
+ * Android counterpart of `run-simulator.mjs`. The `mobile` flavor (the web view); with `--tv`
+ * the `tv` flavor instead (the native host, TvActivity), on a TV emulator if it has to boot one.
+ * Installing the other flavor over one replaces it: they share the application id.
  *
  * Builds a DEBUG apk (signed with the SDK's debug key, so it needs no keystore and no
  * Play account), installs it over any previous debug build and starts it. Progress and
@@ -12,7 +13,7 @@
  *     JBR.
  *   - The Android SDK: `ANDROID_HOME`, else `~/Library/Android/sdk` (Android Studio's
  *     default). Gradle installs the platform, build tools, NDK and CMake it is missing by
- *     itself (the TV's native library: android/app/tv.gradle pins them); the
+ *     itself (the TV's native library: android/tv/build.gradle pins them); the
  *     emulator and a system image are `sdkmanager "emulator"
  *     "system-images;android-36;google_apis;arm64-v8a"` and `avdmanager create avd`.
  *
@@ -37,11 +38,13 @@ import { dirname, join, resolve } from 'node:path';
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const ANDROID = join(REPO, 'android');
 const APP_ID = 'io.github.ff4e.fishfillets4ever';
-// Where assembleDebug leaves the apk: `outputs/`, or with an injected ABI (below) — Android
+// Where assemble<Flavor>Debug leaves the apk: `outputs/`, or with an injected ABI (below) — Android
 // Studio's per-device build — `intermediates/`. The newer of the two is this build's.
-const APKS = ['outputs/apk/debug/app-debug.apk', 'intermediates/apk/debug/app-debug.apk']
+// One flavor per Play track (app/build.gradle): `mobile`, the web view; `tv`, the native host.
+const flavor = () => (tv ? 'tv' : 'mobile');
+const APKS = () => [`outputs/apk/${flavor()}/debug/app-${flavor()}-debug.apk`, `intermediates/apk/${flavor()}Debug/app-${flavor()}-debug.apk`]
   .map((p) => join(ANDROID, 'app/build', p));
-const newestApk = () => APKS.filter((p) => existsSync(p)).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
+const newestApk = () => APKS().filter((p) => existsSync(p)).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
 
 const die = (msg) => {
   console.error(`\nrun-android: ${msg}\n`);
@@ -127,7 +130,8 @@ if (!serial) {
 const abi = adb('shell', 'getprop', 'ro.product.cpu.abi').trim();
 console.log(`building the apk (native: ${abi})…`);
 const started = Date.now();
-execFileSync('./gradlew', ['--quiet', 'assembleDebug', `-Pandroid.injected.build.abi=${abi}`], { cwd: ANDROID, env, stdio: 'inherit' });
+const task = `assemble${tv ? 'Tv' : 'Mobile'}Debug`;
+execFileSync('./gradlew', ['--quiet', task, `-Pandroid.injected.build.abi=${abi}`], { cwd: ANDROID, env, stdio: 'inherit' });
 const APK = newestApk();
 if (!APK) die('the build produced no apk');
 if (statSync(APK).mtimeMs < started - 1000) console.log('(the apk was up to date)');

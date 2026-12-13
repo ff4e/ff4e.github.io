@@ -441,8 +441,8 @@ What to check by hand after a change that could touch it:
   no `started` stream for the app's pid — and coming back resumes it where it was.
 - **the cutout** (`MainActivity.java`): the touch bar and corner buttons clear the
   camera cutout in both landscapes and in portrait, entering a room directly.
-- **Android TV** (`npm run run:android -- --tv`, the native host: native/README.md, "Android
-  TV"): the remote's d-pad, centre, Back and Play/Pause on the splash, in a movie, on the map,
+- **Android TV** (`npm run run:android -- --tv`: the `tv` flavor, the native host —
+  native/README.md, "Android TV"; the phone app is the `mobile` flavor): the remote's d-pad, centre, Back and Play/Pause on the splash, in a movie, on the map,
   in a room and in the top bar; Back at the map's root goes Home and the game is where it was
   on return, sound included. The emulator's own GPU is the weak link — the README says which
   images get how far — so a TV is the real test. The host's smokes run on a device too, with

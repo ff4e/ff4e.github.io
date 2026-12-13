@@ -212,6 +212,7 @@ static SDL_GPUGraphicsPipeline *pipeline(const char *vs, Uint32 vs_uniforms, con
   pi.fragment_shader = f;
   pi.primitive_type = strip ? SDL_GPU_PRIMITIVETYPE_TRIANGLESTRIP : SDL_GPU_PRIMITIVETYPE_TRIANGLELIST;
   pi.rasterizer_state.cull_mode = SDL_GPU_CULLMODE_NONE;
+  pi.rasterizer_state.enable_depth_clip = true; /* no depth clamp: `create_device` */
   pi.target_info.color_target_descriptions = &ct;
   pi.target_info.num_color_targets = 1;
   SDL_GPUGraphicsPipeline *p = SDL_CreateGPUGraphicsPipeline(dev, &pi);
@@ -1388,6 +1389,7 @@ static SDL_GPUGraphicsPipeline *surf_pipeline(bool dest_in) {
   pi.vertex_input_state.num_vertex_attributes = 3;
   pi.primitive_type = SDL_GPU_PRIMITIVETYPE_TRIANGLELIST;
   pi.rasterizer_state.cull_mode = SDL_GPU_CULLMODE_NONE;
+  pi.rasterizer_state.enable_depth_clip = true; /* no depth clamp: `create_device` */
   pi.target_info.color_target_descriptions = &ct;
   pi.target_info.num_color_targets = 1;
   SDL_GPUGraphicsPipeline *gp = SDL_CreateGPUGraphicsPipeline(dev, &pi);
@@ -2449,6 +2451,7 @@ static SDL_GPUGraphicsPipeline *overlay_pipeline(SDL_GPUTextureFormat fmt) {
   pi.fragment_shader = f;
   pi.primitive_type = SDL_GPU_PRIMITIVETYPE_TRIANGLELIST;
   pi.rasterizer_state.cull_mode = SDL_GPU_CULLMODE_NONE;
+  pi.rasterizer_state.enable_depth_clip = true; /* no depth clamp: `create_device` */
   pi.target_info.color_target_descriptions = &ct;
   pi.target_info.num_color_targets = 1;
   SDL_GPUGraphicsPipeline *p = SDL_CreateGPUGraphicsPipeline(dev, &pi);
@@ -2618,6 +2621,29 @@ static JSValue n_audioLifecycle(JSContext *ctx, JSValueConst self, int argc, JSV
   return JS_UNDEFINED;
 }
 
+/*
+ * The GPU device. Four Vulkan features SDL asks for by default are turned off: the game draws
+ * flat, unclipped, untinted quads with no depth, no indirect draws and no anisotropic sampling,
+ * and some Android GPUs lack one or another of them — Mali's above all — where SDL would
+ * otherwise refuse a GPU the game runs on (SDL_gpu.h: "Disabling optional features allows the
+ * application to run on some older Android devices"). No depth clamp means every pipeline
+ * keeps depth clipping on (enable_depth_clip), which a quad at z = 0 never meets. Metal has
+ * none of these switches.
+ */
+static SDL_GPUDevice *create_device(void) {
+  SDL_PropertiesID p = SDL_CreateProperties();
+  SDL_SetBooleanProperty(p, SHADER_FORMAT == SDL_GPU_SHADERFORMAT_SPIRV ? SDL_PROP_GPU_DEVICE_CREATE_SHADERS_SPIRV_BOOLEAN
+                                                                       : SDL_PROP_GPU_DEVICE_CREATE_SHADERS_MSL_BOOLEAN, true);
+  SDL_SetBooleanProperty(p, SDL_PROP_GPU_DEVICE_CREATE_DEBUGMODE_BOOLEAN, false);
+  SDL_SetBooleanProperty(p, SDL_PROP_GPU_DEVICE_CREATE_FEATURE_CLIP_DISTANCE_BOOLEAN, false);
+  SDL_SetBooleanProperty(p, SDL_PROP_GPU_DEVICE_CREATE_FEATURE_DEPTH_CLAMPING_BOOLEAN, false);
+  SDL_SetBooleanProperty(p, SDL_PROP_GPU_DEVICE_CREATE_FEATURE_INDIRECT_DRAW_FIRST_INSTANCE_BOOLEAN, false);
+  SDL_SetBooleanProperty(p, SDL_PROP_GPU_DEVICE_CREATE_FEATURE_ANISOTROPY_BOOLEAN, false);
+  SDL_GPUDevice *d = SDL_CreateGPUDeviceWithProperties(p);
+  SDL_DestroyProperties(p);
+  return d;
+}
+
 /* Why there is no GPU, said where a player will see it (`alert`: a message box), not only in a log. */
 static void no_gpu(bool alert) {
   const char *why = SDL_GetError();
@@ -2759,7 +2785,7 @@ int main(int argc, char **argv) {
     tvos_audio_init();
   }
 #endif
-  dev = SDL_CreateGPUDevice(SHADER_FORMAT, false, NULL);
+  dev = create_device();
   if (!dev) {
     no_gpu(!headless && !startup_probe); /* the probe carries on without one */
     if (!startup_probe) {
