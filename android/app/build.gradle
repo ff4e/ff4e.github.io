@@ -10,8 +10,10 @@ android {
         applicationId "io.github.ff4e.fishfillets4ever"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        // The Play release lane (tools/release-play.mjs) sets both: -Pff4e.versionCode=N
+        // -Pff4e.versionName=X. A build without them is 1 / "1.0".
+        versionCode((project.findProperty('ff4e.versionCode') ?: '1') as int)
+        versionName((project.findProperty('ff4e.versionName') ?: '1.0') as String)
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
              // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
@@ -46,6 +48,18 @@ android {
         // The movies stay stored, not deflated: the TV reads them through a file descriptor
         // into the APK (media_android.c), and they are H.264 already.
         noCompress += ['mp4']
+    }
+    // The game's data goes to Play as an install-time asset pack: the base module may be 200 MB
+    // at most (gameassets/build.gradle says why, and how the paths stay the same).
+    assetPacks = [':gameassets']
+}
+
+// ...and so a release build leaves that data out of the app's own assets. Debug builds keep it:
+// a plain APK has no pack to find it in. aapt's patterns: `<dir>NAME` drops a directory of that
+// name anywhere, so no other directory in public/ may share one (test/play-api.test.ts).
+androidComponents {
+    onVariants(selector().withBuildType('release')) { variant ->
+        rootProject.ext.packedAssetDirs.each { variant.androidResources.ignoreAssetsPatterns.add("<dir>${it}".toString()) }
     }
 }
 

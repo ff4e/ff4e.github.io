@@ -11,6 +11,9 @@ ext {
     playReviewVersion = '2.0.2'
     // The NDK that builds the TV's native host (tv/build.gradle), and that the app strips it with.
     ndkVersion = '29.0.14206865'
+    // The directories of public/ that release bundles carry in the `gameassets` asset pack, not
+    // the base module (gameassets/build.gradle).
+    packedAssetDirs = ['data', 'enhanced', 'enhanced-ai']
     androidxWebkitVersion = '1.14.0'
     junitVersion = '4.13.2'
     androidxJunitVersion = '1.3.0'

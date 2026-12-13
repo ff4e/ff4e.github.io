@@ -19,6 +19,8 @@
     "release:web": "node tools/release-web.mjs",
     "release:testflight": "node tools/release-testflight.mjs",
     "release:testflight:tvos": "node tools/release-testflight-tvos.mjs",
+    "release:play": "node tools/release-play.mjs",
+    "build:play-assets": "node tools/build-play-assets.mjs",
     "native:tvos": "node native/tvos/build.mjs",
     "check:ios-payload": "tsx tools/check-ios-payload.ts",
     "open:ios": "cap open ios",

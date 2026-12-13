@@ -424,6 +424,15 @@ needs a JDK 21 and the Android SDK; its header says where it looks and how to ma
 emulator. A phone (`pixel_9`) and a tablet (`pixel_tablet`) AVD on the
 `android-36;google_apis;arm64-v8a` image cover both layouts.
 
+A debug apk carries all of the game's data itself. A release bundle (`npm run release:play`)
+moves `public/data`, `public/enhanced` and `public/enhanced-ai` into an install-time asset pack
+(`android/gameassets/build.gradle` says why), so to try a bundle the way Play installs it — base
+and pack as split APKs — use bundletool (`brew install bundletool`):
+
+    bundletool build-apks --bundle=android/app/build/outputs/bundle/mobileRelease/app-mobile-release.aab \
+      --output=/tmp/ff4e.apks --ks=<upload keystore> --ks-key-alias=upload --ks-pass=pass:<password>
+    bundletool install-apks --apks=/tmp/ff4e.apks      # `adb shell pm path` then lists split_gameassets.apk
+
 The WebView is debuggable in a debug build, so the page can be driven like a probe:
 `adb forward tcp:9333 localabstract:webview_devtools_remote_$(adb shell pidof
 io.github.ff4e.fishfillets4ever)`, then the page target in `http://127.0.0.1:9333/json`

@@ -1254,7 +1254,11 @@ listing, one per Play track:
   copy of `dist/`, which already holds everything the AI tier reads — through SDL, which takes a
   relative path as an asset. The TV adds only its JS bundle (`assets/tv/game.js`, staged from
   `native/build/game.js`) and the native library (~4.5 MB a 64-bit ABI). The `.mp4` movies are
-  stored uncompressed, which reading them through a file descriptor needs.
+  stored uncompressed, which reading them through a file descriptor needs. A release bundle
+  carries `public/data`, `public/enhanced` and `public/enhanced-ai` in an install-time asset
+  pack (`android/gameassets`: Play caps the base module at 200 MB); its split APK joins the
+  app's assets under the same paths, so nothing here reads it differently — checked with
+  bundletool's split install, the movies included.
 - **The build** (`android/tv/build.gradle`): CMake builds `native/CMakeLists.txt` with
   `ANDROID` set — the host as `libmain.so`, SDL linked whole (its JNI entry points are
   referenced by nothing else) — for arm64-v8a, armeabi-v7a (many TVs run a 32-bit system on
