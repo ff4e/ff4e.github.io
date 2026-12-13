@@ -171,6 +171,11 @@ same `--upload` rule as §3. `VITE_CF_BEACON_TOKEN` must be unset (no analytics 
 - **The service account** (`--upload` only): Google Cloud → a service account → JSON key, at
   `~/.config/ff4e/play-service-account.json` (or `PLAY_SERVICE_ACCOUNT_JSON`), invited in
   Play Console → Users and permissions with release permission for the app.
+- **Not released yet — paused until there is an Android device.** Before the first Play
+  release: put the Android section back into `public/privacy.html` (written and then held back
+  so the website would not describe an app that does not exist: `git show 1fcc38b --
+  public/privacy.html`), and pass Play's device check — the account owner signs in to the Play
+  Console app once on a physical Android 10+ phone (any phone, borrowed is fine).
 - **What the user must do in Play Console first** (an agent cannot): create the developer
   account (personal; identity verification takes days); create the app
   (`io.github.ff4e.fishfillets4ever`, game, free); add the **Android TV** form factor (Advanced
