@@ -310,9 +310,11 @@ function mapKey(down: boolean, code: string): void {
     if (!back) openOptions();
     else if (mapPanelOpen()) mapKeyDown('Escape'); // daCancel
     else {
-      systemOwnsBack = __native.systemBack(atMapRoot()); // decided now, not at the last frame
+      systemOwnsBack = __native.systemBack(atMapRoot(), true); // decided now, not at the last frame
       // Back at the root. On tvOS the system takes it Home, and should it ever reach the game
       // instead (UI events somehow off) the game still does nothing: it never quits itself.
+      // On Android TV every press reaches the game, and `pressed` (true) has the host hand
+      // this one to the system, which takes the app Home.
       if (!systemOwnsBack && !__native.tv) exitApp();
     }
     return;

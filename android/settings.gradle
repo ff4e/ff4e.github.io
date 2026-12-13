@@ -1,0 +1,9 @@
+include ':app'
+// Android TV: the native host, the `tv` flavor's alone (tv/build.gradle).
+include ':tv'
+// The game's data as a Play install-time asset pack, for release bundles (gameassets/build.gradle).
+include ':gameassets'
+include ':capacitor-cordova-android-plugins'
+project(':capacitor-cordova-android-plugins').projectDir = new File('./capacitor-cordova-android-plugins/')
+
+apply from: 'capacitor.settings.gradle'

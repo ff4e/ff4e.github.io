@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Android TV app's manifest (android/tv/build.gradle): merged into the app's `tv` flavor
+     only, which Google Play's dedicated Android TV track serves. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Who gets it, which is most of how reliable it is: Play offers this build only to devices
+         that have every feature marked required. A TV (leanback), with Vulkan 1.1 — SDL GPU's
+         driver, and the version Android requires of 64-bit devices from Android 10 on; a 32-bit
+         TV may or may not have it, and one without would install and stop at the no-GPU
+         message. Neither a touchscreen nor a gamepad: the remote is enough. -->
+    <uses-feature android:name="android.software.leanback" android:required="true" />
+    <uses-feature android:name="android.hardware.vulkan.version" android:version="0x401000" android:required="true" />
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
+    <uses-feature android:name="android.hardware.gamepad" android:required="false" />
+
+    <application>
+        <!-- The native host (TvActivity.java). Back reaches SDL as a key
+             (enableOnBackInvokedCallback off), and the game decides what it does. -->
+        <activity
+            android:name="io.github.ff4e.fishfillets4ever.TvActivity"
+            android:label="@string/app_name"
+            android:banner="@drawable/tv_banner"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:screenOrientation="landscape"
+            android:launchMode="singleInstance"
+            android:alwaysRetainTaskState="true"
+            android:preferMinimalPostProcessing="true"
+            android:enableOnBackInvokedCallback="false"
+            android:configChanges="layoutDirection|locale|grammaticalGender|fontScale|fontWeightAdjustment|orientation|uiMode|screenLayout|screenSize|smallestScreenSize|keyboard|keyboardHidden|navigation|density"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

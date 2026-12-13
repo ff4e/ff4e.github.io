@@ -1,6 +1,6 @@
 ---
 name: ff4e-release-run
-description: Release Fish Fillets 4ever to web or TestFlight (iOS or Apple TV), run it in the iOS Simulator/on a connected iPhone/iPad, check the latest released version, or launch the web build locally in a browser — using the repo's tools/*.mjs scripts instead of re-deriving the steps. Use for "release ff4e", "ship a new web/TestFlight build", "what version is live", "run ff4e locally/in the simulator", or "install ff4e on my phone".
+description: Release Fish Fillets 4ever to web, TestFlight (iOS or Apple TV) or Google Play (Android phones, tablets and TV), run it in the iOS Simulator/on a connected iPhone/iPad or on an Android emulator/device, check the latest released version, or launch the web build locally in a browser — using the repo's tools/*.mjs scripts instead of re-deriving the steps. Use for "release ff4e", "ship a new web/TestFlight/Google Play build", "what version is live", "run ff4e locally/in the simulator/on Android", or "install ff4e on my phone".
 ---
 
 # Fish Fillets 4ever — release/run automation
@@ -148,6 +148,48 @@ npm run native:tvos                     # device build, signing off: compiles an
 npm run native:tvos -- --simulator      # Apple TV Simulator build
 ```
 
+## 3c. Release for Android (Google Play)
+
+```bash
+npm run release:play -- --create-key                       # once: the upload key (keychain)
+npm run release:play -- --build N                          # build + check both bundles — safe, local
+npm run release:play -- --build next --upload              # internal testing (Play's "qa" + "tv:qa")
+npm run release:play -- --build next --upload --track closed   # the closed test ("alpha")
+npm run release:play -- --build next --upload --draft      # a draft release (until the app's first release)
+npm run build:play-assets -- --out ~/ff4e-play-assets      # the listing's graphics and screenshots
+```
+
+`tools/release-play.mjs` (read its header) and `tools/play-api.mjs`. One run builds two
+bundles from one tree: `mobile` (phones and tablets, the web view) for Play's mobile track and
+`tv` (the native host) for the Android TV track (`tv:` track ids), the TV's version code
+`N + 1 000 000`. Both are signed with the **upload key** (`~/.config/ff4e/play-upload.jks`,
+password in the keychain; Play App Signing holds the real key). The check stage verifies the
+signature and Play's per-module size caps: the game's data is an install-time asset pack
+(`android/gameassets`) because the base module may be 200 MB at most. Same two stages and the
+same `--upload` rule as §3. `VITE_CF_BEACON_TOKEN` must be unset (no analytics in the app).
+
+- **The service account** (`--upload` only): Google Cloud → a service account → JSON key, at
+  `~/.config/ff4e/play-service-account.json` (or `PLAY_SERVICE_ACCOUNT_JSON`), invited in
+  Play Console → Users and permissions with release permission for the app.
+- **Not released yet — paused until there is an Android device.** Before the first Play
+  release: put the Android section back into `public/privacy.html` (written and then held back
+  so the website would not describe an app that does not exist: `git show 1fcc38b --
+  public/privacy.html`), and pass Play's device check — the account owner signs in to the Play
+  Console app once on a physical Android 10+ phone (any phone, borrowed is fine).
+- **What the user must do in Play Console first** (an agent cannot): create the developer
+  account (personal; identity verification takes days); create the app
+  (`io.github.ff4e.fishfillets4ever`, game, free); add the **Android TV** form factor (Advanced
+  settings → Form factors); fill in the App content forms (privacy policy
+  `https://ff4e.github.io/privacy.html`, ads: none, data safety: no data collected, content
+  rating, target audience); upload the **first** bundles by hand (internal testing → create
+  release, both the phone and the TV track) — the API takes only later ones; add testers' Google
+  accounts (an email list) and send them the opt-in link.
+- **A new personal account cannot publish to production** until a closed test has had **12
+  testers opted in for 14 days in a row**. Internal testing (up to 100 testers, no review) is
+  the TestFlight-like lane meanwhile; testers install from the Play Store app after opting in.
+- **No Android device needed to check a bundle**: TESTING.md, "The Android app", installs it
+  with bundletool on an emulator exactly as Play splits it.
+
 ## 4. Run in the iOS Simulator
 
 ```bash
@@ -177,6 +219,21 @@ xcrun simctl launch --console-pty "Apple TV 4K (3rd generation)" io.github.ff4e.
 It ends with `startup probe: ok — …`. (Needs the tvOS 27 Simulator SDK and runtime, as above.) Needs the tvOS Simulator runtime
 (`xcodebuild -downloadPlatform tvOS`, ~3.8 GB) — which every tvOS build needs anyway: actool
 will not compile the asset catalog for tvOS without it.
+
+## 4b. Run on an Android emulator or device
+
+```bash
+npm run run:android                          # build web + debug apk, install, launch
+npm run run:android -- --skip-web            # apk only, when the synced assets are current
+npm run run:android -- --avd <name>          # boot that emulator when nothing is attached
+npm run run:android -- --tv                  # the Android TV app (the native host, TvActivity)
+```
+
+`tools/run-android.mjs`. A debug build signed with the SDK's debug key: no keystore or
+Play account involved. Needs a JDK 21 and the Android SDK (its header lists where it
+looks). Uses a device or emulator already attached to adb, else boots an AVD (with `--tv`,
+one whose name says tv). Builds the native library for that device's ABI only. The Android
+testing notes are in TESTING.md, "The Android app"; the TV's in native/README.md, "Android TV".
 
 ## 5. Run on a locally connected iPhone/iPad
 
@@ -209,7 +266,8 @@ touched to preserve its existing verified behavior.
 
 ## Never do without being explicitly asked
 
-- Actually tag/push/release the web build, or `--upload` a TestFlight build (iOS or tvOS).
+- Actually tag/push/release the web build, `--upload` a TestFlight build (iOS or tvOS), or
+  `--upload` a Google Play release.
 - Change `device-build.mjs`'s throwaway bundle id, or sign the real id with a free
   personal-team certificate.
 - Commit anything from these scripts' output (archives, derived data, logs) —

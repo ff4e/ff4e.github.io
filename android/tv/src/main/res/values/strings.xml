@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- The launcher name, as the app's own (app/src/main/res/values/strings.xml, which wins
+         when the two merge); here so the library's manifest can name it. -->
+    <string name="app_name">Fish Fillets</string>
+</resources>
