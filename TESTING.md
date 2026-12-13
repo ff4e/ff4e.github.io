@@ -406,3 +406,41 @@ change that could touch them:
   displayed line must disappear as a whole, never leave half a sentence behind.
   Change fonts during partial expiry: complete surviving lines must still be
   present. A newly arriving message may scroll the existing stack upwards.
+
+### The Android app: emulator and device
+
+The Android app (`android/`) is the same web build in Android's WebView, through Capacitor,
+like the iOS app. The browser suites cover the game; what is the shell's own — the system
+Back, the display cutout, the orientation lock, audio in the background, the launch screen,
+haptics — has to be checked on an emulator or a device.
+
+    npm run run:android                         # build web + apk, install, launch
+    npm run run:android -- --skip-web           # apk only, when the synced assets are current
+    npm run run:android -- --avd <name>         # boot that emulator if nothing is attached
+
+`tools/run-android.mjs` builds a debug apk (the SDK's debug key: no keystore, no Play
+account), installs it over the previous one keeping the app's data, and launches it. It
+needs a JDK 21 and the Android SDK; its header says where it looks and how to make an
+emulator. A phone (`pixel_9`) and a tablet (`pixel_tablet`) AVD on the
+`android-36;google_apis;arm64-v8a` image cover both layouts.
+
+The WebView is debuggable in a debug build, so the page can be driven like a probe:
+`adb forward tcp:9333 localabstract:webview_devtools_remote_$(adb shell pidof
+io.github.ff4e.fishfillets4ever)`, then the page target in `http://127.0.0.1:9333/json`
+takes `Runtime.evaluate` over its websocket — `window.__ff` included. (Playwright's
+`connectOverCDP` refuses a WebView: it has no browser contexts to manage.) Console lines
+are `adb logcat -s Capacitor/Console`.
+
+What to check by hand after a change that could touch it:
+
+- **Back** (`src/app/systemBack.ts`): from a room it goes to the map, during a movie it
+  skips, on an open record panel, Options, credits or help it closes them, and on the bare
+  map it puts the app in the background; coming back finds the game as it was.
+- **audio in the background** (`src/app/backgroundAudio.ts`): Home with the music playing
+  must silence it — `adb shell dumpsys audio | grep AudioPlaybackConfiguration` should list
+  no `started` stream for the app's pid — and coming back resumes it where it was.
+- **the cutout** (`MainActivity.java`): the touch bar and corner buttons clear the
+  camera cutout in both landscapes and in portrait, entering a room directly.
+- **orientation**: the start screen and the map turn a phone held upright to landscape,
+  and either landscape is accepted (the lock is widened to `USER_LANDSCAPE`). On Android 16
+  and later a tablet ignores an app's orientation request entirely; that is the system.

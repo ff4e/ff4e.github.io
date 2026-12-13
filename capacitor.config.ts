@@ -16,9 +16,10 @@ assertStagedDist();
 
 
 /**
- * Native iOS shell for the existing web build. The app is the SAME web app, hosted by a
- * WKWebView instead of a browser — not a fork, not a rewrite. Nothing under `src/` knows
- * it is running natively, and that is the property to preserve.
+ * Native iOS and Android shells for the existing web build. The app is the SAME web app,
+ * hosted by a WKWebView (or Android's WebView) instead of a browser — not a fork, not a
+ * rewrite. Nothing under `src/` knows it is running natively, and that is the property
+ * to preserve.
  *
  * ── Why `webDir: 'dist'` and nothing else ────────────────────────────────────────
  *
@@ -37,7 +38,8 @@ assertStagedDist();
  * Every game asset is fetched from a ROOT-RELATIVE url — `/data/Graphic/001.ffr`,
  * `/enhanced-ai/<room>/`, `/data/Music/<name>.m4a`. The tiered loaders take a `base`
  * argument, and `src/app/art.ts` passes `'/'` at every call site. Capacitor serves
- * `webDir` at the root of `capacitor://localhost`, so `/data/...` resolves into the app
+ * `webDir` at the root of `capacitor://localhost` (`https://localhost` on Android), so
+ * `/data/...` resolves into the app
  * bundle with no code change and no `<base href>`. That was the single riskiest unknown
  * in this whole packaging exercise; it costs nothing because the site was already built
  * this way.
@@ -46,7 +48,8 @@ const config: CapacitorConfig = {
   // The Home Screen name retains the recognizable App Store name (Guideline 2.3.8).
   //
   //   App Store listing   "Fish Fillets Forever"  (App Store Connect, 30 char limit)
-  //   Home screen         "Fish Fillets"          (CFBundleDisplayName in Info.plist)
+  //   Home screen         "Fish Fillets"          (CFBundleDisplayName in Info.plist;
+  //                                               `app_name` in android/.../strings.xml)
   //   Web build / console "Fish Fillets 4ever"    (unchanged; ff4e is the site's identity)
   //
   // Preserve the registered shipping bundle ID when changing either display name.
@@ -75,6 +78,31 @@ const config: CapacitorConfig = {
     // device only, with the web build perfectly fine. Pinned here, and asserted against
     // `NATIVE_SCHEME` by test/nativeHost.test.ts.
     scheme: 'capacitor',
+  },
+  // The Android shell (android/). The same `dist/`, served from `https://localhost`: an
+  // Android WebView cannot load an app from a custom scheme the way iOS does, so
+  // `src/platform/nativeHost.ts` tells this host by its bridge global instead.
+  //
+  // The scheme and host are Capacitor's defaults, pinned because together they are the
+  // page's ORIGIN, and the origin is where `localStorage` lives — every solved room, score
+  // and save slot. Changing either on a shipped app would start every player from nothing.
+  server: {
+    androidScheme: 'https',
+    hostname: 'localhost',
+  },
+  android: {
+    // iOS's reason: no light flash on an almost entirely dark game.
+    backgroundColor: '#000000',
+  },
+  plugins: {
+    // Android only (iOS's SystemBars ignores it). Left on, Capacitor pads the WebView
+    // inside the status bar, navigation bar and display cutout, which leaves a black band
+    // down one side of the game in landscape. The app draws edge to edge with the bars
+    // hidden and hands the page the cutout itself, as the iOS app does: see
+    // android/.../MainActivity.java.
+    SystemBars: {
+      insetsHandling: 'disable',
+    },
   },
 };
 

@@ -12,8 +12,10 @@
     "dev:open": "node tools/dev-server.mjs -- --open",
     "build": "vite build",
     "build:ios": "npm run build && node tools/stage-pages-assets.mjs && cap sync ios",
+    "build:android": "npm run build && node tools/stage-pages-assets.mjs && cap sync android",
     "build:device": "node tools/device-build.mjs",
     "run:sim": "node tools/run-simulator.mjs",
+    "run:android": "node tools/run-android.mjs",
     "release:web": "node tools/release-web.mjs",
     "release:testflight": "node tools/release-testflight.mjs",
     "release:testflight:tvos": "node tools/release-testflight-tvos.mjs",
@@ -54,6 +56,7 @@
     "crop-help": "tsx tools/crop-help-diagrams.ts"
   },
   "devDependencies": {
+    "@capacitor/android": "^8.5.0",
     "@capacitor/cli": "^8.5.0",
     "@capacitor/core": "^8.5.0",
     "@capacitor/haptics": "^8.0.2",

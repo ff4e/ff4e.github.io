@@ -60,9 +60,9 @@ real samples off the end. AAC payloads and the encoder-priming edit stay intact.
 
 ## Native App Store reviews
 
-`src/app/storeReview.ts` requests Apple's review prompt after the 4th, 12th and 30th
-distinct genuine solve, only on iOS. Replays, demonstrations, developer auto-solves
-and cheats do not queue requests. The request waits two seconds on the map, after
+`src/app/storeReview.ts` requests the store's review prompt (Apple's, or Google Play's on
+Android) after the 4th, 12th and 30th distinct genuine solve, only in the native apps.
+Replays, demonstrations, developer auto-solves and cheats do not queue requests. The request waits two seconds on the map, after
 any win dialogue/story page; leaving the map or still being busy when the delay expires
 skips that opportunity. Restarting, loading or otherwise rebuilding the room also
 discards a pending opportunity, including during the win countdown.
@@ -70,9 +70,11 @@ Existing progress is not backfilled on launch. `ff.reviewMilestone` stores the h
 attempted milestone across launches, not proof of a displayed prompt or submitted rating.
 Apple controls presentation (including its limits and the user's review-request setting);
 TestFlight does not display the prompt. See [Apple's guidance](https://developer.apple.com/documentation/storekit/requesting-app-store-reviews).
+Google Play likewise keeps a quota, and shows nothing to a build not installed from Play.
 
 `src/platform/storeReview.ts` lazily loads Capacitor only for the native host and calls
-the app-local `StoreReviewPlugin.swift`, registered in `SafeAreaBridgeViewController`.
+the app-local `StoreReviewPlugin.swift`, registered in `SafeAreaBridgeViewController`, or on
+Android `StoreReviewPlugin.java` (Google Play's in-app review), registered in `MainActivity`.
 No third-party review plugin is needed. The web build does not request reviews.
 
 ## Deploy

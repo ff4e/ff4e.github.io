@@ -10,18 +10,18 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({
-  native: true,
+  platform: 'ios' as 'ios' | 'android' | null,
   setEnabled: vi.fn<(o: { enabled: boolean }) => Promise<void>>(),
   register: vi.fn(),
 }));
-vi.mock('../src/platform/nativeHost.js', () => ({ isNativeHost: () => mocks.native }));
+vi.mock('../src/platform/nativeHost.js', () => ({ nativePlatform: () => mocks.platform }));
 vi.mock('@capacitor/core', () => ({ registerPlugin: mocks.register }));
 
 const calls = (): boolean[] => mocks.setEnabled.mock.calls.map(([o]) => o.enabled);
 
 beforeEach(() => {
   vi.resetModules();
-  mocks.native = true;
+  mocks.platform = 'ios';
   mocks.setEnabled.mockReset().mockResolvedValue(undefined);
   mocks.register.mockReset().mockReturnValue({ setEnabled: mocks.setEnabled });
   vi.spyOn(console, 'warn').mockImplementation(() => {});
@@ -33,12 +33,16 @@ afterEach(() => {
 });
 
 describe('setTextInteraction', () => {
-  it('never touches the bridge outside the native host', async () => {
-    mocks.native = false;
-    const { setTextInteraction } = await import('../src/platform/textInteraction.js');
-    await setTextInteraction(true);
-    expect(mocks.register).not.toHaveBeenCalled();
-    expect(mocks.setEnabled).not.toHaveBeenCalled();
+  it('never touches the bridge outside the iOS host', async () => {
+    // Android has no TextInteraction plugin: a call there would only reject.
+    for (const platform of [null, 'android'] as const) {
+      vi.resetModules();
+      mocks.platform = platform;
+      const { setTextInteraction } = await import('../src/platform/textInteraction.js');
+      await setTextInteraction(true);
+      expect(mocks.register, String(platform)).not.toHaveBeenCalled();
+      expect(mocks.setEnabled, String(platform)).not.toHaveBeenCalled();
+    }
   });
 
   it('delivers calls in the order they were made, even when the first is slow', async () => {

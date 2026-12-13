@@ -1,6 +1,6 @@
 ---
 name: ff4e-release-run
-description: Release Fish Fillets 4ever to web or TestFlight (iOS or Apple TV), run it in the iOS Simulator/on a connected iPhone/iPad, check the latest released version, or launch the web build locally in a browser — using the repo's tools/*.mjs scripts instead of re-deriving the steps. Use for "release ff4e", "ship a new web/TestFlight build", "what version is live", "run ff4e locally/in the simulator", or "install ff4e on my phone".
+description: Release Fish Fillets 4ever to web or TestFlight (iOS or Apple TV), run it in the iOS Simulator/on a connected iPhone/iPad or on an Android emulator/device, check the latest released version, or launch the web build locally in a browser — using the repo's tools/*.mjs scripts instead of re-deriving the steps. Use for "release ff4e", "ship a new web/TestFlight build", "what version is live", "run ff4e locally/in the simulator/on Android", or "install ff4e on my phone".
 ---
 
 # Fish Fillets 4ever — release/run automation
@@ -177,6 +177,19 @@ xcrun simctl launch --console-pty "Apple TV 4K (3rd generation)" io.github.ff4e.
 It ends with `startup probe: ok — …`. (Needs the tvOS 27 Simulator SDK and runtime, as above.) Needs the tvOS Simulator runtime
 (`xcodebuild -downloadPlatform tvOS`, ~3.8 GB) — which every tvOS build needs anyway: actool
 will not compile the asset catalog for tvOS without it.
+
+## 4b. Run on an Android emulator or device
+
+```bash
+npm run run:android                          # build web + debug apk, install, launch
+npm run run:android -- --skip-web            # apk only, when the synced assets are current
+npm run run:android -- --avd <name>          # boot that emulator when nothing is attached
+```
+
+`tools/run-android.mjs`. A debug build signed with the SDK's debug key: no keystore or
+Play account involved. Needs a JDK 21 and the Android SDK (its header lists where it
+looks). Uses a device or emulator already attached to adb, else boots an AVD. The
+Android testing notes are in TESTING.md, "The Android app".
 
 ## 5. Run on a locally connected iPhone/iPad
 

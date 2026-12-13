@@ -1,5 +1,5 @@
 /**
- * The native (Capacitor/WKWebView) host, and the one thing it gets wrong.
+ * The native (Capacitor) hosts, and the one thing the iOS one gets wrong.
  *
  * ── The bug this exists for ────────────────────────────────────────────────────
  *
@@ -57,26 +57,50 @@ const CAPACITOR_MEDIA_EXT = new Set(['m4v', 'mov', 'mp4', 'aac', 'ac3', 'aiff', 
  */
 export const NATIVE_SCHEME = 'capacitor:';
 
+/** Which native shell the app is running in. */
+export type NativePlatform = 'ios' | 'android';
+
 /**
- * Is the app running inside the native shell rather than a browser?
+ * Which Capacitor shell hosts the app, or null in a browser.
  *
- * Capacitor loads the app from `capacitor://localhost`, so the scheme is the tell and it
- * is available before anything else boots. Guarded because `location` is absent in the
- * unit suite's default environment.
+ * **iOS** loads the app from `capacitor://localhost`, so the scheme is the tell.
+ *
+ * **Android** cannot use a custom scheme: Capacitor serves the bundle from
+ * `https://localhost` there, which a browser could also be looking at. The tell is the
+ * `androidBridge` global instead — the message channel Capacitor's Android bridge installs
+ * on the page (`MessageHandler.java`), present before any script runs and absent from every
+ * browser. It is the same property Capacitor's own `getPlatform()` reads, so the two
+ * cannot disagree, and reading it costs no import of `@capacitor/core` on the web path.
+ *
+ * Both are available before anything else boots. Guarded because `location` is absent in
+ * the unit suite's default environment.
  */
+export function nativePlatform(): NativePlatform | null {
+  if (typeof location === 'undefined') return null;
+  if (location.protocol === NATIVE_SCHEME) return 'ios';
+  if ('androidBridge' in globalThis) return 'android';
+  return null;
+}
+
+/** Is the app running inside a native shell (iOS or Android) rather than a browser? */
 export function isNativeHost(): boolean {
-  return typeof location !== 'undefined' && location.protocol === NATIVE_SCHEME;
+  return nativePlatform() !== null;
 }
 
 /**
  * The `RequestInit` to fetch `url` with, given the host we are on.
  *
- * Returns `init` untouched everywhere except the native host asking for a media file,
- * which is the one case that needs the `Range` header above. Called for every asset, so
- * it stays cheap and total: no throwing, no allocation on the common path.
+ * Returns `init` untouched everywhere except the iOS host asking for a media file, which
+ * is the one case that needs the `Range` header above. Called for every asset, so it
+ * stays cheap and total: no throwing, no allocation on the common path.
+ *
+ * Android is left alone on purpose. Its asset handler (`WebViewLocalServer.java`) answers
+ * every bundled file with a real status, media included, so it has nothing to work
+ * around — and its `Range` path would be worse than none: it reports the length from
+ * `InputStream.available()`, which for a compressed APK entry is not the file's length.
  */
 export function hostFetchInit(url: string, init?: RequestInit): RequestInit | undefined {
-  if (!isNativeHost()) return init;
+  if (nativePlatform() !== 'ios') return init;
   const ext = url.split('?')[0]?.split('.').pop()?.toLowerCase() ?? '';
   if (!CAPACITOR_MEDIA_EXT.has(ext)) return init;
   // `bytes=0-` is "from the start to the end" — the whole file, by the one route that
