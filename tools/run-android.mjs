@@ -1,6 +1,7 @@
 /**
  * Build + install + launch the Android app on an emulator or a connected device — the
- * Android counterpart of `run-simulator.mjs`.
+ * Android counterpart of `run-simulator.mjs`. `--tv` starts the Android TV half instead (the
+ * native host, TvActivity), on a TV emulator if it has to boot one.
  *
  * Builds a DEBUG apk (signed with the SDK's debug key, so it needs no keystore and no
  * Play account), installs it over any previous debug build and starts it. Progress and
@@ -10,23 +11,25 @@
  *   - A JDK 21: `JAVA_HOME`, else Homebrew's `openjdk@21`, else Android Studio's bundled
  *     JBR.
  *   - The Android SDK: `ANDROID_HOME`, else `~/Library/Android/sdk` (Android Studio's
- *     default). Gradle installs the platform and build tools it is missing by itself; the
+ *     default). Gradle installs the platform, build tools, NDK and CMake it is missing by
+ *     itself (the TV's native library: android/app/tv.gradle pins them); the
  *     emulator and a system image are `sdkmanager "emulator"
  *     "system-images;android-36;google_apis;arm64-v8a"` and `avdmanager create avd`.
  *
  * ── Which device ───────────────────────────────────────────────────────────────
  * A device or emulator already attached to adb is used as it is (`--serial` picks one when
  * there are several). With nothing attached it boots an emulator: the AVD `--avd` names,
- * else the first one `emulator -list-avds` lists.
+ * else the first one `emulator -list-avds` lists (with `--tv`, the first whose name says tv).
  *
  * ── Usage ──────────────────────────────────────────────────────────────────────
  *   npm run run:android                       # build web + apk, install, launch
  *   npm run run:android -- --skip-web         # apk only, when the synced assets are current
  *   npm run run:android -- --avd ff4e-tablet  # boot that emulator if nothing is attached
  *   npm run run:android -- --serial emulator-5556
+ *   npm run run:android -- --tv               # the TV app (TvActivity)
  */
 import { execFileSync, execSync, spawn } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
@@ -34,7 +37,11 @@ import { dirname, join, resolve } from 'node:path';
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const ANDROID = join(REPO, 'android');
 const APP_ID = 'io.github.ff4e.fishfillets4ever';
-const APK = join(ANDROID, 'app/build/outputs/apk/debug/app-debug.apk');
+// Where assembleDebug leaves the apk: `outputs/`, or with an injected ABI (below) — Android
+// Studio's per-device build — `intermediates/`. The newer of the two is this build's.
+const APKS = ['outputs/apk/debug/app-debug.apk', 'intermediates/apk/debug/app-debug.apk']
+  .map((p) => join(ANDROID, 'app/build', p));
+const newestApk = () => APKS.filter((p) => existsSync(p)).sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
 
 const die = (msg) => {
   console.error(`\nrun-android: ${msg}\n`);
@@ -47,6 +54,7 @@ const flag = (name) => {
   return i === -1 ? null : args[i + 1] ?? die(`${name} needs a value`);
 };
 const skipWeb = args.includes('--skip-web');
+const tv = args.includes('--tv');
 const avdName = flag('--avd');
 let serial = flag('--serial');
 
@@ -83,7 +91,7 @@ function attached() {
 
 async function bootEmulator() {
   const avds = execFileSync('emulator', ['-list-avds'], { env, encoding: 'utf8' }).split('\n').filter(Boolean);
-  const avd = avdName ?? avds[0];
+  const avd = avdName ?? (tv ? avds.find((a) => /tv/i.test(a)) : avds.find((a) => !/tv/i.test(a))) ?? avds[0];
   if (!avd) die('no device attached and no emulator (AVD) to boot. Create one with avdmanager.');
   if (!avds.includes(avd)) die(`no AVD named "${avd}". Available: ${avds.join(', ')}`);
   console.log(`booting emulator ${avd}…`);
@@ -104,18 +112,28 @@ if (!skipWeb) {
   execSync('npm run build:android', { cwd: REPO, stdio: 'inherit', env });
 } else if (!existsSync(join(ANDROID, 'app/src/main/assets/public/index.html'))) {
   die('--skip-web was passed but android/app/src/main/assets/public is empty. Run without it once.');
+} else {
+  // The TV's JS bundle is seconds to build and never worth running stale.
+  execSync('node native/build-js.mjs', { cwd: REPO, stdio: 'ignore', env });
 }
-
-console.log('building the apk…');
-execFileSync('./gradlew', ['--quiet', 'assembleDebug'], { cwd: ANDROID, env, stdio: 'inherit' });
-if (!existsSync(APK)) die(`the build did not produce ${APK}`);
 
 if (!serial) {
   const ids = attached();
   if (ids.length > 1) die(`several devices attached (${ids.join(', ')}); pick one with --serial.`);
   serial = ids[0] ?? (await bootEmulator());
 }
+
+// The TV's native library for this device's ABI only: three ABIs take three times as long.
+const abi = adb('shell', 'getprop', 'ro.product.cpu.abi').trim();
+console.log(`building the apk (native: ${abi})…`);
+const started = Date.now();
+execFileSync('./gradlew', ['--quiet', 'assembleDebug', `-Pandroid.injected.build.abi=${abi}`], { cwd: ANDROID, env, stdio: 'inherit' });
+const APK = newestApk();
+if (!APK) die('the build produced no apk');
+if (statSync(APK).mtimeMs < started - 1000) console.log('(the apk was up to date)');
+
 console.log(`installing on ${serial}…`);
-adb('install', '-r', APK);
-adb('shell', 'am', 'start', '-n', `${APP_ID}/.MainActivity`);
-console.log(`launched. Logs: adb -s ${serial} logcat -s Capacitor/Console chromium`);
+// -t: a per-ABI build is marked test-only (it is Android Studio's deploy path).
+adb('install', '-r', '-t', APK);
+adb('shell', 'am', 'start', '-n', `${APP_ID}/.${tv ? 'TvActivity' : 'MainActivity'}`);
+console.log(`launched. Logs: adb -s ${serial} logcat -s ${tv ? 'ff4e SDL/APP' : 'Capacitor/Console chromium'}`);

@@ -1,4 +1,4 @@
-# Native host (macOS and Apple TV; Xbox is next)
+# Native host (macOS, Apple TV and Android TV; Xbox is next)
 
 > **Experimental. Not shipped, not part of the web or iOS build, and `src/` does not depend on
 > it.** Nothing under `native/` is imported by the game; it only imports *from* `src/`. Its
@@ -1231,6 +1231,91 @@ frames. A failed or interrupted run removes its temporary folder (well over a gi
 the preview's lossless cuts), and a host whose frames' encoder died is stopped, not left
 blocked on the pipe.
 
+## Android TV
+
+The same host, the same bundle, built for Android with the NDK and started by SDL's Java
+activity. It is not an app of its own: it is the TV half of the Android app (`android/`), whose
+phone and tablet half is the web build in a WebView (Capacitor, `MainActivity`). One APK, one
+Google Play listing, one copy of the game's data:
+
+- **`TvActivity`** (`android/app/src/main/java/.../TvActivity.java`) extends SDL's
+  `SDLActivity`; only a TV's launcher lists it (`LEANBACK_LAUNCHER`, with the 320×180 banner
+  `tools/build-android-icons.mjs` draws), so a phone never sees it. The manifest requires
+  neither a touchscreen nor a leanback launcher, so the one APK installs on both.
+- **The data is the phone app's.** The host reads `public/` from the APK's assets — Capacitor's
+  copy of `dist/`, which already holds everything the AI tier reads — through SDL, which takes a
+  relative path as an asset. The TV adds only its JS bundle (`assets/tv/game.js`, staged from
+  `native/build/game.js`) and the native library (~4.5 MB a 64-bit ABI). The `.mp4` movies are
+  stored uncompressed, which reading them through a file descriptor needs.
+- **The build** (`android/app/tv.gradle`): CMake builds `native/CMakeLists.txt` with
+  `ANDROID` set — the host as `libmain.so`, SDL linked whole (its JNI entry points are
+  referenced by nothing else) — for arm64-v8a, armeabi-v7a (many TVs run a 32-bit system on
+  64-bit chips) and x86_64. SDL's Java side comes from the very tarball CMake pins: `fetchSdl`
+  reads its URL and SHA-256 from `CMakeLists.txt`, checks the hash and unpacks it, and CMake
+  reuses that tree (`FETCHCONTENT_SOURCE_DIR_SDL3`). SDLActivity refuses to start with a Java
+  side from another SDL.
+
+        npm run build:android                 # dist/, cap sync, and native/build/game.js
+        npm run run:android -- --tv           # build, install, start TvActivity
+        adb logcat -s ff4e SDL/APP            # the host's log and the bundle's print()
+
+**Android 9 and Vulkan.** SDL GPU's Vulkan driver, so SPIR-V: `host/shaders.glsl` is
+`shaders.metal` line for line, compiled per entry point by the NDK's `glslc` at configure time
+(`test/native-shaders.test.ts` keeps the two lists one). SDL GPU flips Vulkan's viewport so its
+NDC are Metal's: nothing about y differs. The code is embedded 4-byte aligned, as
+`VkShaderModuleCreateInfo` requires; unaligned, the emulator's driver hung. The library targets
+Android 9 (API 28, `AMediaDataSource`); a TV without Vulkan gets the no-GPU alert.
+
+**The decoders** (`host/media_android.c`), the NDK's MediaExtractor and MediaCodec:
+
+- AAC from memory, through an `AMediaDataSource`. One decoder is kept and flushed between
+  files: making one costs tens of milliseconds, a room has dozens of lines. Codec2's decoders
+  (Android 10 on) drop the encoder's priming themselves, older ones and a reused one may not,
+  so the priming is told from the count (an AAC-LC packet is 1024 frames); the end is the edit
+  list's length, read from the MP4 `nativeAudioTiming` restated (MediaExtractor reports no
+  padding for these files). `--smoke-audio` passes on Android — all 79 checks: every one of the
+  1 797 sounds exactly `delka` long and aligned with the 1998 samples at lag 0, the music to
+  the sample.
+- The movies into an `AImageReader`, not MediaCodec's byte buffers: a hardware decoder's
+  byte-buffer layout is its own, an `AImage` describes every plane. Each shown frame is
+  converted to the BGRA `movie.c` expects on the CPU (BT.709, video range — the matrix
+  Core Video and Chromium take for an HD movie that names none, as these do not).
+
+**The remote** reaches SDL as keys (`SDL_HINT_TV_REMOTE_AS_JOYSTICK` off), which
+`android_remote_key` sends as the Siri Remote's clicks of a click ring: the d-pad's edges, its
+centre, Back, Play/Pause. No touch surface, so no swipes; a keyboard on the TV shares those keys.
+A gamepad is still a gamepad. **Back at the map's root goes Home**: `systemBack(true)` says the
+system owns Back there, as on tvOS, and since every press reaches the game here, the press that
+lands there is handed on (`SDL_SendAndroidBackButton`; `TvActivity` moves the task to the back —
+never finishing it: SDL cannot run `main()` twice in one process).
+
+**The rest:** the title-safe area is Android TV's 5 % at every edge (`n_safeArea`; Android
+reports no overscan); the mix is the Apple TV's (the music's −3 dB trim); the store is the
+ordinary `store.json` in the app's own storage, which Android keeps, and backs up; stdout and
+stderr go to logcat; a debuggable build takes the host's arguments from the launch intent, so
+the smokes run on a TV:
+
+    adb shell am start -n io.github.ff4e.fishfillets4ever/.TvActivity \
+      --es args "'--root /data/user/0/io.github.ff4e.fishfillets4ever/files/public --headless --smoke-audio --store /data/user/0/io.github.ff4e.fishfillets4ever/files/s.json'"
+
+(the smokes read originals the app does not ship: push `public/` to `/data/local/tmp`, then
+`adb shell run-as io.github.ff4e.fishfillets4ever cp -r /data/local/tmp/... files/public`).
+
+**What has run, and where.** On the Android emulator (API 36, Apple silicon):
+
+- On the tablet image with the host GPU, `TvActivity` started by hand ran end to end: the start
+  splash, the intro, the map, a room (the remote moved and switched the fish), the top bar,
+  Back to the map and Home at its root, and back into the same game, with the sound paused in
+  the background.
+- The Google TV image's emulated GPU never got that far, for reasons of its own. With the host
+  GPU it hangs in the 17th `vkCreateShaderModule`, the first after a submit. With SwiftShader,
+  `vkMapMemory` hands back memory its goldfish address space never mapped (PROT_NONE).
+- Uploads are staged in bands of at most 2 MiB (`copy_rect`, `host_texture_upload`): SDL would
+  give a bigger one a 64 MiB block of host-visible memory of its own, more than a TV should
+  spare, and more than that emulator maps.
+
+Nothing has run on a TV yet.
+
 ## Does it play? The smoke gate (`native/js/smoke.ts`)
 
     native/build/cmake/ff4e-native native/build/game.js --root public --headless \
@@ -1602,6 +1687,11 @@ iCloud refuse. 16 checks, ~7 s; the DIR is wiped first. In `native:check` and th
 `native-macos` job after the KUFRIK smoke.
 
 ## What it does not do yet
+
+- **Run on an Android TV.** Everything in "Android TV" above is from the emulator: the remote's
+  key codes on real remotes, a hardware decoder's frames, the YUV conversion's cost at 1440p60
+  on a TV's CPU (a frame the player drops is never converted, but the movie may stutter), the
+  start-up decode on a slow device, and Vulkan on real TV GPUs are all unverified.
 
 - **The faithful side panel** is not drawn: a TV plays from the legend and the top bar.
 - **Run on an Apple TV.** The tvOS app builds, archives (unsigned; signed once the account

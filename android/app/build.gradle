@@ -41,6 +41,8 @@ dependencies {
 }
 
 apply from: 'capacitor.build.gradle'
+// Android TV: the native host and SDL's activity (tv.gradle says how).
+apply from: 'tv.gradle'
 
 try {
     def servicesJSON = file('google-services.json')

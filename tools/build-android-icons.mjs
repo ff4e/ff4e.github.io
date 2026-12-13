@@ -13,6 +13,7 @@
 //   mipmap-*/ic_launcher.png               48 dp, the whole icon on a rounded square
 //   mipmap-*/ic_launcher_round.png         48 dp, the whole icon in a circle
 //   drawable-*/splash_icon.png            288 dp, the emblem for the launch screen
+//   drawable-xhdpi/tv_banner.png          320×180 px, the Android TV launcher's banner
 //
 // ── Why these proportions ─────────────────────────────────────────────────────
 // An adaptive icon is a 108 dp square of which a launcher shows the middle 72 dp, cut to
@@ -29,9 +30,13 @@
 // picture. Its icon is a 288 dp square of which a 192 dp circle shows; the ring is drawn
 // about 140 dp across, near the iOS launch image's 139 pt on a phone.
 //
+// The TV banner is what Android TV's launcher shows for an app: Google Play wants it 320×180
+// at xhdpi, with the app's name on it. The icon's sea, the emblem at the left, and the
+// launcher name ("Fish Fillets", strings.xml) in Mulish, the face the TV menus are set in.
+//
 // Requires the repo's Playwright (a dev dependency already, for the UI suite).
 import { chromium } from 'playwright';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { MARK_DEF, SEA_DEF, emblem } from './build-app-icon.mjs';
@@ -101,15 +106,34 @@ for (const [bucket, scale] of DENSITIES) {
   });
 }
 
+const BANNER_W = 320, BANNER_H = 180;
+const mulish = readFileSync(join(ROOT, 'public', 'fonts', 'Mulish.ttf')).toString('base64');
+OUT.push({
+  path: join(RES, 'drawable-xhdpi', 'tv_banner.png'),
+  side: BANNER_W,
+  height: BANNER_H,
+  alpha: false,
+  doc: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${BANNER_W} ${BANNER_H}">
+    <defs>${MARK_DEF}${SEA_DEF(IOS_SEA_R, IOS_SEA_Y)}
+      <style>@font-face { font-family: Mulish; src: url(data:font/ttf;base64,${mulish}); }</style></defs>
+    <rect width="${BANNER_W}" height="${BANNER_H}" fill="#03070f"/>
+    <rect width="${BANNER_W}" height="${BANNER_H}" fill="url(#sea)"/>
+    ${emblem(96, 78, BANNER_H / 2)}
+    <text x="138" y="${BANNER_H / 2}" dominant-baseline="central" font-family="Mulish" font-weight="800"
+          font-size="27" fill="url(#mark)">Fish Fillets</text>
+  </svg>`,
+});
+
 const browser = await chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 1 });
-for (const { path, side, doc, alpha } of OUT) {
-  await page.setViewportSize({ width: side, height: side });
+for (const { path, side, height = side, doc, alpha } of OUT) {
+  await page.setViewportSize({ width: side, height });
   await page.setContent(
-    `<style>html,body{margin:0;padding:0;background:transparent}svg{display:block;width:${side}px;height:${side}px}</style>${doc}`,
+    `<style>html,body{margin:0;padding:0;background:transparent}svg{display:block;width:${side}px;height:${height}px}</style>${doc}`,
   );
+  await page.evaluate(() => document.fonts.ready);
   mkdirSync(dirname(path), { recursive: true });
   writeFileSync(path, await page.screenshot({ omitBackground: alpha, type: 'png' }));
-  console.log(`wrote ${relative(ROOT, path)} (${side}x${side})`);
+  console.log(`wrote ${relative(ROOT, path)} (${side}x${height})`);
 }
 await browser.close();

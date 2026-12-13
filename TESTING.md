@@ -410,7 +410,7 @@ change that could touch them:
 ### The Android app: emulator and device
 
 The Android app (`android/`) is the same web build in Android's WebView, through Capacitor,
-like the iOS app. The browser suites cover the game; what is the shell's own — the system
+like the iOS app, on phones and tablets; on a TV it is the native host, as on Apple TV. The browser suites cover the game; what is the shell's own — the system
 Back, the display cutout, the orientation lock, audio in the background, the launch screen,
 haptics — has to be checked on an emulator or a device.
 
@@ -441,6 +441,12 @@ What to check by hand after a change that could touch it:
   no `started` stream for the app's pid — and coming back resumes it where it was.
 - **the cutout** (`MainActivity.java`): the touch bar and corner buttons clear the
   camera cutout in both landscapes and in portrait, entering a room directly.
+- **Android TV** (`npm run run:android -- --tv`, the native host: native/README.md, "Android
+  TV"): the remote's d-pad, centre, Back and Play/Pause on the splash, in a movie, on the map,
+  in a room and in the top bar; Back at the map's root goes Home and the game is where it was
+  on return, sound included. The emulator's own GPU is the weak link — the README says which
+  images get how far — so a TV is the real test. The host's smokes run on a device too, with
+  the launch intent's `args` (same section).
 - **orientation**: the start screen and the map turn a phone held upright to landscape,
   and either landscape is accepted (the lock is widened to `USER_LANDSCAPE`). On Android 16
   and later a tablet ignores an app's orientation request entirely; that is the system.

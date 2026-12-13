@@ -12,7 +12,7 @@
     "dev:open": "node tools/dev-server.mjs -- --open",
     "build": "vite build",
     "build:ios": "npm run build && node tools/stage-pages-assets.mjs && cap sync ios",
-    "build:android": "npm run build && node tools/stage-pages-assets.mjs && cap sync android",
+    "build:android": "npm run build && node tools/stage-pages-assets.mjs && cap sync android && node native/build-js.mjs",
     "build:device": "node tools/device-build.mjs",
     "run:sim": "node tools/run-simulator.mjs",
     "run:android": "node tools/run-android.mjs",

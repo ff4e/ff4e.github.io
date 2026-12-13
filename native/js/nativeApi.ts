@@ -139,7 +139,7 @@ export interface NativeApi {
    * (`grade.ts` says which screens are).
    */
   presentTexture(id: number, overlay?: number, ui?: number, graded?: boolean): void;
-  /** Built for tvOS: the remote is the input until something else is pressed. */
+  /** Built for a TV (tvOS, Android TV): the remote is the input until something else is pressed. */
   readonly tv: boolean;
   /** `[w, h, density]`: the window's size in pixels, and pixels per point. Null headless. */
   windowSize(): [number, number, number] | null;
@@ -151,10 +151,12 @@ export interface NativeApi {
   safeArea(): [number, number, number, number] | null;
   /**
    * Whether the system owns Back now, given that the game is (`atRoot`) or is not at its top
-   * level: true only on tvOS at the top level, where Back must go Home and the game must not
-   * quit itself (native/host/main.c, `n_systemBack`).
+   * level: true only on a TV (tvOS, Android TV) at the top level, where Back must go Home and
+   * the game must not quit itself (native/host/main.c, `n_systemBack`). `pressed`: this is a
+   * Back press that reached the root, which Android TV's host hands on to the system (tvOS's
+   * system has taken it before the game sees it).
    */
-  systemBack(atRoot: boolean): boolean;
+  systemBack(atRoot: boolean, pressed?: boolean): boolean;
   /**
    * Where the thumb is on the Siri Remote's touch surface, `[x, y]` in -1..1 (right, down),
    * or null when nothing touches it, no remote is connected, or headless

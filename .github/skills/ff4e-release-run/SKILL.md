@@ -184,12 +184,14 @@ will not compile the asset catalog for tvOS without it.
 npm run run:android                          # build web + debug apk, install, launch
 npm run run:android -- --skip-web            # apk only, when the synced assets are current
 npm run run:android -- --avd <name>          # boot that emulator when nothing is attached
+npm run run:android -- --tv                  # the Android TV app (the native host, TvActivity)
 ```
 
 `tools/run-android.mjs`. A debug build signed with the SDK's debug key: no keystore or
 Play account involved. Needs a JDK 21 and the Android SDK (its header lists where it
-looks). Uses a device or emulator already attached to adb, else boots an AVD. The
-Android testing notes are in TESTING.md, "The Android app".
+looks). Uses a device or emulator already attached to adb, else boots an AVD (with `--tv`,
+one whose name says tv). Builds the native library for that device's ABI only. The Android
+testing notes are in TESTING.md, "The Android app"; the TV's in native/README.md, "Android TV".
 
 ## 5. Run on a locally connected iPhone/iPad
 

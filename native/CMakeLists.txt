@@ -106,25 +106,74 @@ FetchContent_Declare(freetype
   EXCLUDE_FROM_ALL)
 FetchContent_MakeAvailable(freetype)
 
-# The Metal shaders are compiled at runtime by SDL from MSL source, embedded here.
-set(SHADER_SRC ${CMAKE_CURRENT_SOURCE_DIR}/host/shaders.metal)
-set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${SHADER_SRC})
-file(READ ${SHADER_SRC} SHADER_HEX HEX)
-string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," SHADER_BYTES "${SHADER_HEX}")
-file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/shaders_msl.h "static const char SHADERS_MSL[] = {${SHADER_BYTES} 0x00};\n")
+if(ANDROID)
+  # Android TV (native/README.md, "Android TV"): SDL GPU's Vulkan driver, so SPIR-V. The shaders
+  # are host/shaders.glsl — shaders.metal's twin — compiled here, one module per entry point,
+  # by the NDK's own glslc, and embedded: SHADERS_SPIRV, a table main.c looks entries up in.
+  set(SHADER_SRC ${CMAKE_CURRENT_SOURCE_DIR}/host/shaders.glsl)
+  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${SHADER_SRC})
+  file(GLOB GLSLC_HINTS "${ANDROID_NDK}/shader-tools/*")
+  find_program(GLSLC glslc HINTS ${GLSLC_HINTS} REQUIRED)
+  set(SPIRV_H "")
+  set(SPIRV_TABLE "")
+  foreach(entry vs_rect:vert vs_full:vert vs_surf:vert fs_fill:frag fs_bg:frag fs_sprite:frag
+                fs_disint:frag fs_mirror:frag fs_present:frag fs_overlay:frag fs_surf:frag)
+    string(REPLACE ":" ";" parts ${entry})
+    list(GET parts 0 name)
+    list(GET parts 1 stage)
+    string(TOUPPER ${name} define)
+    set(spv ${CMAKE_CURRENT_BINARY_DIR}/spirv/${name}.spv)
+    file(MAKE_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/spirv)
+    execute_process(COMMAND ${GLSLC} -fshader-stage=${stage} -D${define} -O --target-env=vulkan1.0 -o ${spv} ${SHADER_SRC}
+      RESULT_VARIABLE rc ERROR_VARIABLE out)
+    if(NOT rc EQUAL 0)
+      message(FATAL_ERROR "glslc could not compile ${name} from ${SHADER_SRC}:\n${out}")
+    endif()
+    file(READ ${spv} hex HEX)
+    string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," bytes "${hex}")
+    # _Alignas(4): Vulkan reads the code as 32-bit words (VkShaderModuleCreateInfo.pCode).
+    string(APPEND SPIRV_H "static _Alignas(4) const unsigned char SPV_${name}[] = {${bytes}};\n")
+    string(APPEND SPIRV_TABLE "  {\"${name}\", SPV_${name}, sizeof SPV_${name}},\n")
+  endforeach()
+  file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/shaders_spirv.h "${SPIRV_H}static const struct { const char *entry; const unsigned char *code; size_t size; } SHADERS_SPIRV[] = {\n${SPIRV_TABLE}};\n")
+else()
+  # The Metal shaders are compiled at runtime by SDL from MSL source, embedded here.
+  set(SHADER_SRC ${CMAKE_CURRENT_SOURCE_DIR}/host/shaders.metal)
+  set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${SHADER_SRC})
+  file(READ ${SHADER_SRC} SHADER_HEX HEX)
+  string(REGEX REPLACE "([0-9a-f][0-9a-f])" "0x\\1," SHADER_BYTES "${SHADER_HEX}")
+  file(WRITE ${CMAKE_CURRENT_BINARY_DIR}/shaders_msl.h "static const char SHADERS_MSL[] = {${SHADER_BYTES} 0x00};\n")
+endif()
 
 # Sound: the mixer (host/audio.c) and the platform's AAC decoder — Audio Toolbox on Apple
-# platforms (host/audio_decode_apple.c); Media Foundation would take its place on Windows.
-# Movies: the player (host/movie.c) over the platform's decoder (host/movie.h) — AVFoundation
-# on Apple platforms (host/movie_apple.m, Objective-C with ARC); Media Foundation on Windows.
-enable_language(OBJC)
-# The store: tvOS keeps it in NSUserDefaults and iCloud (host/store.c over host/store_apple.m,
-# Foundation, ARC); a Mac stands in with files under --tv-store DIR.
-add_executable(ff4e-native host/main.c host/text.c host/audio.c host/audio_decode_apple.c
-  host/movie.c host/movie_apple.m host/store.c host/store_apple.m)
-set_source_files_properties(host/movie_apple.m host/store_apple.m PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
+# platforms (host/audio_decode_apple.c), MediaCodec on Android (host/media_android.c); Media
+# Foundation would take its place on Windows. Movies: the player (host/movie.c) over the
+# platform's decoder (host/movie.h) — AVFoundation on Apple platforms (host/movie_apple.m,
+# Objective-C with ARC), MediaCodec on Android (host/media_android.c); Media Foundation on Windows.
+if(ANDROID)
+  # Android TV: the host is the shared library SDL's Java activity loads (TvActivity.java,
+  # `main`), its decoders the NDK's (host/media_android.c), its store the ordinary file in
+  # the app's own storage. SDL is linked whole: its JNI entry points (JNI_OnLoad and every
+  # native method SDLActivity calls) are referenced by nothing in the host, and would
+  # otherwise be left out of the library.
+  add_library(ff4e-native SHARED host/main.c host/text.c host/audio.c host/media_android.c
+    host/movie.c host/store.c)
+  # Linked as C++: SDL's Android HID support (hidapi/android/hid.cpp) needs the C++ runtime.
+  enable_language(CXX)
+  set_target_properties(ff4e-native PROPERTIES OUTPUT_NAME main LINKER_LANGUAGE CXX)
+  target_link_libraries(ff4e-native PRIVATE "$<LINK_LIBRARY:WHOLE_ARCHIVE,SDL3::SDL3-static>"
+    android log mediandk)
+else()
+  enable_language(OBJC)
+  # The store: tvOS keeps it in NSUserDefaults and iCloud (host/store.c over host/store_apple.m,
+  # Foundation, ARC); a Mac stands in with files under --tv-store DIR.
+  add_executable(ff4e-native host/main.c host/text.c host/audio.c host/audio_decode_apple.c
+    host/movie.c host/movie_apple.m host/store.c host/store_apple.m)
+  set_source_files_properties(host/movie_apple.m host/store_apple.m PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
+  target_link_libraries(ff4e-native PRIVATE SDL3::SDL3-static)
+endif()
 target_include_directories(ff4e-native PRIVATE ${CMAKE_CURRENT_BINARY_DIR} ${libwebp_SOURCE_DIR}/src)
-target_link_libraries(ff4e-native PRIVATE qjs SDL3::SDL3-static webpdecoder freetype)
+target_link_libraries(ff4e-native PRIVATE qjs webpdecoder freetype)
 if(APPLE)
   target_link_libraries(ff4e-native PRIVATE "-framework AudioToolbox" "-framework CoreFoundation"
     "-framework AVFoundation" "-framework CoreMedia" "-framework CoreVideo" "-framework Foundation")

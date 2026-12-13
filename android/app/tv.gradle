@@ -1,0 +1,107 @@
+// The Android TV half of the app (native/README.md, "Android TV"): the native host — the
+// game without a browser, as on Apple TV — built from native/CMakeLists.txt with the NDK, and
+// started by TvActivity.java, which is SDL's Java activity. Applied from build.gradle.
+//
+// ── SDL's Java side, from the pinned SDL ─────────────────────────────────────────
+// SDL's activity and its helpers (org.libsdl.app) must be exactly the SDL the host links —
+// SDLActivity refuses a C/Java version mismatch at start. So they are not copied into the
+// repository: `fetchSdl` downloads the release tarball native/CMakeLists.txt pins (its URL
+// and SHA-256 are read from there, the one place they live), checks the hash, unpacks it, and
+// the Java compile takes `android-project/.../java` from it. CMake is pointed at the same
+// tree (FETCHCONTENT_SOURCE_DIR_SDL3), so it is downloaded once, not once per ABI.
+//
+// ── The game ─────────────────────────────────────────────────────────────────────
+// The host reads the game's data from the APK's `public/` — Capacitor's copy of dist/, the
+// phone app's own — so the TV adds only its JS bundle (`tv/game.js`, staged from
+// native/build/game.js by `stageTvBundle`) and the native library.
+
+import java.security.MessageDigest
+
+def nativeDir = file('../../native')
+def cmakeText = new File(nativeDir, 'CMakeLists.txt').text
+def sdlPin = (cmakeText =~ /FetchContent_Declare\(SDL3\s+URL (\S+)\s+URL_HASH SHA256=([0-9a-f]{64})/)
+if (!sdlPin.find()) throw new GradleException('native/CMakeLists.txt: no pinned SDL3 URL and SHA-256 found')
+def sdlUrl = sdlPin.group(1)
+def sdlSha = sdlPin.group(2)
+def sdlName = sdlUrl.tokenize('/').last().replace('.tar.gz', '')
+def sdlRoot = layout.buildDirectory.dir('ff4e-sdl').get().asFile
+def sdlSrc = new File(sdlRoot, sdlName)
+def tvAssets = layout.buildDirectory.dir('generated/ff4e-tv-assets').get().asFile
+
+tasks.register('fetchSdl') {
+    description = 'Download and unpack the SDL release native/CMakeLists.txt pins (for its Java activity).'
+    inputs.property('url', sdlUrl)
+    inputs.property('sha256', sdlSha)
+    outputs.dir(sdlSrc)
+    doLast {
+        def tgz = new File(sdlRoot, "${sdlName}.tar.gz")
+        sdlRoot.mkdirs()
+        new URL(sdlUrl).withInputStream { input -> tgz.withOutputStream { it << input } }
+        def got = MessageDigest.getInstance('SHA-256').digest(tgz.bytes).encodeHex().toString()
+        if (got != sdlSha) {
+            tgz.delete()
+            throw new GradleException("${sdlUrl}: SHA-256 ${got}, not the pinned ${sdlSha}")
+        }
+        project.delete(sdlSrc)
+        project.copy { from tarTree(resources.gzip(tgz)); into sdlRoot }
+        tgz.delete()
+    }
+}
+
+tasks.register('stageTvBundle', Copy) {
+    description = 'Copy the native host\'s JS bundle (native/build-js.mjs) into the TV\'s assets.'
+    def bundle = new File(nativeDir, 'build/game.js')
+    doFirst {
+        if (!bundle.exists()) {
+            throw new GradleException("${bundle} is missing: build it with `node native/build-js.mjs` " +
+                '(`npm run build:android` does)')
+        }
+    }
+    from(bundle)
+    into(new File(tvAssets, 'tv'))
+}
+
+android {
+    ndkVersion = '29.0.14206865'
+    defaultConfig {
+        ndk {
+            // arm64 and 32-bit ARM: many TVs run a 32-bit system on 64-bit chips. x86_64 for
+            // the emulator on an Intel Mac or PC.
+            abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64'
+        }
+        externalNativeBuild {
+            cmake {
+                // Android 9: AMediaDataSource (host/media_android.c), and in practice the
+                // Vulkan SDL GPU needs. The phone app's own floor (minSdkVersion) is lower;
+                // the TV activity is the only thing that loads this library.
+                arguments '-DANDROID_PLATFORM=android-28',
+                    // Optimised in every variant: QuickJS at -O0 cannot keep up with a frame.
+                    '-DCMAKE_BUILD_TYPE=Release',
+                    "-DFETCHCONTENT_SOURCE_DIR_SDL3=${sdlSrc}"
+                targets 'ff4e-native'
+            }
+        }
+    }
+    externalNativeBuild {
+        cmake {
+            path = file('../../native/CMakeLists.txt')
+            version = '4.1.2'
+        }
+    }
+    sourceSets {
+        main {
+            java.srcDirs += new File(sdlSrc, 'android-project/app/src/main/java')
+            assets.srcDirs += tvAssets
+        }
+    }
+    androidResources {
+        // The movies are read through a file descriptor into the APK (media_android.c), which
+        // needs them stored, not deflated. They are H.264 already: deflate gained nothing.
+        noCompress += ['mp4']
+    }
+}
+
+preBuild.dependsOn 'fetchSdl', 'stageTvBundle'
+tasks.matching { it.name.startsWith('configureCMake') || it.name.startsWith('buildCMake') }.configureEach {
+    dependsOn 'fetchSdl'
+}
