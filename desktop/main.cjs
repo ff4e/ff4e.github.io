@@ -90,6 +90,65 @@ let panelWin = null;
 let panelWanted = false;
 let quitting = false;
 
+/**
+ * The room window at the shape of what it shows (src/app/windowFit.ts), as the original sized
+ * its room window to each room (URoom.pas:1390-1393). `content` is the native size the game
+ * reported, or null for "any shape". `userScale` is CSS px per native px — the player's own
+ * choice, made by resizing — and is kept from room to room, so a cell stays one size and the
+ * window changes shape instead. Only where the screen cannot hold a room at that scale is the
+ * room drawn smaller, and the choice is still there for the next one.
+ */
+let content = null;
+let userScale = null;
+/** The content size this file last set, to tell its own resizes from the player's. */
+let fittedSize = null;
+const MAX_FIRST_SCALE = 42 / 15; // the web game's cell ceiling (src/app/layout.ts, MAX_CELL_PX)
+
+function contentRect() {
+  const b = roomWin.getBounds();
+  const c = roomWin.getContentBounds();
+  return { frameW: b.width - c.width, frameH: b.height - c.height, c };
+}
+
+function fitRoomWindow() {
+  if (!roomWin || roomWin.isDestroyed() || roomWin.isFullScreen()) return;
+  if (!content) {
+    roomWin.setAspectRatio(0);
+    roomWin.setMinimumSize(640, 480);
+    fittedSize = null;
+    return;
+  }
+  const { w, h, extraW, extraH } = content;
+  const { frameW, frameH, c } = contentRect();
+  const wa = screen.getDisplayMatching(roomWin.getBounds()).workArea;
+  const fitsScreen = Math.min((wa.width - frameW - extraW) / w, (wa.height - frameH - extraH) / h);
+  if (userScale === null) {
+    // The first size: the 800x600 envelope every room fits in, beside the panel, so the
+    // largest room needs no shrinking — capped as the web game caps a cell.
+    userScale = Math.min(MAX_FIRST_SCALE, (wa.width - panelGeometry().w - 3 * 24 - frameW - extraW) / 800, (wa.height - 48 - frameH - extraH) / 600);
+  }
+  const s = Math.max(0.25, Math.min(userScale, fitsScreen));
+  const width = Math.round(w * s + extraW);
+  const height = Math.round(h * s + extraH);
+  // Around the window's own centre, kept on its screen.
+  const x = Math.round(Math.min(Math.max(c.x + c.width / 2 - width / 2, wa.x), wa.x + wa.width - width - frameW));
+  const y = Math.round(Math.min(Math.max(c.y + c.height / 2 - height / 2, wa.y), wa.y + wa.height - height - frameH));
+  roomWin.setAspectRatio(w / h, { width: extraW, height: extraH });
+  const minS = Math.min(1, fitsScreen);
+  roomWin.setMinimumSize(Math.round(w * minS + extraW + frameW), Math.round(h * minS + extraH + frameH));
+  fittedSize = { width, height };
+  roomWin.setContentBounds({ x, y, width, height });
+}
+
+/** The player finished a resize: that size, per native px, is the scale from now on. */
+function rememberUserScale() {
+  if (!content || !roomWin || roomWin.isFullScreen()) return;
+  const { c } = contentRect();
+  if (fittedSize && Math.abs(c.width - fittedSize.width) <= 1 && Math.abs(c.height - fittedSize.height) <= 1) return;
+  userScale = Math.max(0.25, (c.width - content.extraW) / content.w);
+  fittedSize = { width: c.width, height: c.height };
+}
+
 /** The panel's size and place: the screen's top-right corner, as UMain.pas:256-257 put it. */
 function panelGeometry() {
   const wa = screen.getPrimaryDisplay().workArea;
@@ -194,6 +253,7 @@ function createRoomWindow() {
   });
 
   for (const ev of ['minimize', 'restore', 'hide', 'show']) roomWin.on(ev, applyPanelVisibility);
+  roomWin.on('resized', rememberUserScale);
   roomWin.on('enter-full-screen', () => sendPanelEvent({ type: 'fullscreen', value: true }));
   roomWin.on('leave-full-screen', () => sendPanelEvent({ type: 'fullscreen', value: false }));
   // Closing the room window ends the game: one window is the game, the other its panel.
@@ -240,6 +300,12 @@ function buildMenu() {
 // ---- wiring ----------------------------------------------------------------------
 ipcMain.on('ff4e:config', (e) => {
   e.returnValue = { panelDocked: settings.panelDocked };
+});
+ipcMain.on('ff4e:content-size', (e, size) => {
+  if (e.sender !== roomWin?.webContents) return;
+  const ok = size && [size.w, size.h, size.extraW, size.extraH].every((n) => Number.isFinite(n) && n >= 0) && size.w > 0 && size.h > 0;
+  content = ok ? { w: size.w, h: size.h, extraW: size.extraW, extraH: size.extraH } : null;
+  fitRoomWindow();
 });
 ipcMain.on('ff4e:panel-visible', (e, visible) => {
   if (e.sender !== roomWin?.webContents) return;

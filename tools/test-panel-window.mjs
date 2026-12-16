@@ -1,5 +1,6 @@
 /**
- * UI probe: the desktop app's two windows (src/app/panelWindow.ts).
+ * UI probe: the desktop app's two windows (src/app/panelWindow.ts), and the room window kept
+ * at the content's shape (src/app/windowFit.ts).
  *
  * The desktop shell (desktop/) is not in the browser, so this stands in for it: an init
  * script puts a fake `window.ff4eDesktop` on the page before boot, records what the game
@@ -33,6 +34,12 @@ await withApp(
     });
     expect(Math.abs(css.w / css.h - 155 / 395) < 0.02 && (css.w === css.iw || css.h === css.ih), `the panel fills its window at its shape (${JSON.stringify(css)})`);
     const detachedW = await roomW();
+
+    // The window is kept at the room's shape (windowFit.ts), so the room fills the page.
+    const g = await p.evaluate(() => ({ ...window.__ff.roomGeom(), iw: innerWidth, ih: innerHeight }));
+    const sent = await p.evaluate(() => window.__desk.content);
+    expect(sent?.w === g.nativeW && sent?.h === g.nativeH, `the shell is told the room's size (${JSON.stringify(sent)})`);
+    expect(Math.abs(g.cssW - g.iw) <= 1 || Math.abs(g.cssH - g.ih) <= 1, `the room fills the page on one axis (${Math.round(g.cssW)}x${Math.round(g.cssH)} in ${g.iw}x${g.ih})`);
 
     // The panel window's keys are the room's keys.
     const before = await p.evaluate(() => window.__ff.posHash());
@@ -68,6 +75,8 @@ await withApp(
     await p.evaluate(() => window.__ff.showMap());
     await p.waitForFunction(() => window.__ff.screen() === 'map' && document.getElementById('panelcol') !== null);
     expect(true, 'on the map the column is back in the page');
+    await p.waitForFunction(() => window.__desk.content?.w === 640 && window.__desk.content?.h === 480);
+    expect(true, 'on the map the shell is told the map\'s size');
     await selectRoom(p, 7, 3);
     await tickSleep(p, 1);
     expect((await visible()) === true, 'the next room brings a closed panel back (a fresh panel per room)');
@@ -77,6 +86,7 @@ await withApp(
     await tickSleep(p, 2);
     expect(await colHome(), 'docked: the column is in the page');
     expect((await visible()) === false, 'docked: the panel window is hidden');
+    expect((await p.evaluate(() => window.__desk.content)) === null, 'docked: the window may be any shape');
     const dockedW = await roomW();
     expect(detachedW > dockedW, `the room is wider with the panel in its own window (${detachedW} > ${dockedW})`);
     await emit({ type: 'docked', value: false });
@@ -90,11 +100,14 @@ await withApp(
   {
     init: () => {
       const listeners = [];
-      window.__desk = { visible: null, emit: (e) => listeners.forEach((l) => l(e)) };
+      window.__desk = { visible: null, content: undefined, emit: (e) => listeners.forEach((l) => l(e)) };
       window.ff4eDesktop = {
         panelDocked: false,
         setPanelVisible: (v) => {
           window.__desk.visible = v;
+        },
+        setContentSize: (size) => {
+          window.__desk.content = size;
         },
         onPanelEvent: (l) => listeners.push(l),
       };

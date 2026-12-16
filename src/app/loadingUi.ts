@@ -40,6 +40,7 @@ import type { MissingAssetError, TransientAssetError } from '../render/assetFetc
 import { isAssetError, isTransient } from '../render/assetFetch.js';
 import { showLoadNote } from './loadNote.js';
 import { panelDetached } from './panelWindow.js';
+import { windowFitsContent } from './windowFit.js';
 import { webgl2Available } from '../render/glScreen.js';
 
 export function setLoadingMsg(msg: string): void {
@@ -258,7 +259,11 @@ export function relayout(): void {
   // Asked of `touchUi()` rather than worked out here — one predicate, one place
   // (touchMode.ts) — and the shared mode handler calls this straight after flipping it, so
   // switching modes resizes the game immediately.
-  setStage(computeStageLayout(availW, availH, settings.fitMode, !touchUi(), undefined, panelInRow(), !panelDetached()));
+  // A desktop window kept at the content's shape (windowFit.ts) IS the player's size choice,
+  // so the content fills it: `fill`, and no cell ceiling, or a big window would get bands.
+  const fits = windowFitsContent();
+  const l = computeStageLayout(availW, availH, fits ? 'fill' : settings.fitMode, !touchUi(), undefined, panelInRow(), !panelDetached());
+  setStage(fits ? { ...l, maxCellPx: Infinity } : l);
   reservedPanel = panelReserveKey();
   // The box HUGS its content horizontally rather than being pinned to the full stage
   // width: `wrap` is the box's only in-flow child and is sized to the room/map/cutscene
@@ -294,8 +299,8 @@ export function relayout(): void {
 function panelInRow(): boolean {
   return !touchUi() && ui.screen === 'room' && !panelDetached();
 }
-/** What the last relayout was sized for: the row's reserve, and whether the panel shared the window. */
-const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}`;
+/** What the last relayout was sized for: the row's reserve, whether the panel shared the window, and whether the window fits the content. */
+const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${windowFitsContent()}`;
 let reservedPanel = '';
 
 /**

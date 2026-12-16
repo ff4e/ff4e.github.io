@@ -19,11 +19,24 @@ export type DesktopPanelEvent =
   /** The room window entered or left full screen. */
   | { type: 'fullscreen'; value: boolean };
 
+/** The room window's content, in native px, plus the page chrome outside it in CSS px. */
+export interface DesktopContentSize {
+  readonly w: number;
+  readonly h: number;
+  readonly extraW: number;
+  readonly extraH: number;
+}
+
 export interface DesktopHost {
   /** The persisted "Control Panel in Room Window" choice, at launch. */
   readonly panelDocked: boolean;
   /** Ask the shell to show (without taking focus) or hide the panel window. */
   setPanelVisible(visible: boolean): void;
+  /**
+   * Keep the room window at this content's shape, or let it be any shape (null). Optional:
+   * a shell from before it existed simply does not offer it.
+   */
+  setContentSize?(size: DesktopContentSize | null): void;
   /** Subscribe to the shell's panel events. */
   onPanelEvent(listener: (event: DesktopPanelEvent) => void): void;
 }

@@ -8,6 +8,7 @@ if (window.opener === null) {
   contextBridge.exposeInMainWorld('ff4eDesktop', {
     panelDocked: config.panelDocked === true,
     setPanelVisible: (visible) => ipcRenderer.send('ff4e:panel-visible', visible === true),
+    setContentSize: (size) => ipcRenderer.send('ff4e:content-size', size ?? null),
     onPanelEvent: (listener) => {
       ipcRenderer.on('ff4e:panel', (_e, event) => listener(event));
     },

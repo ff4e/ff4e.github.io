@@ -40,6 +40,13 @@ What this app does:
 - **View > Control Panel in Room Window** (Ctrl/Cmd+Shift+D) puts the panel beside the room,
   as the web game has it. The choice is kept between launches. Full screen does the same while
   it lasts, because a second window would be out of sight.
+- **The room window takes the shape of what it shows**, as the original's did: it was sized to
+  each room exactly (`ClientWidth:=BMScreen.Width`, URoom.pas:1390) and to 640x480 on the map.
+  A resize keeps those proportions and sets how big the game is drawn, so there is no black
+  margin. The next room keeps that size per cell and changes the window's shape instead,
+  around the window's centre. A room too big for the screen at that size is drawn smaller,
+  and the size you chose still applies to the next one. Docked or full screen, the window
+  is any shape again.
 - On the map there is no panel window. The map's Options float over it, as on the web.
 - Closing the room window quits the game.
 
@@ -58,7 +65,8 @@ ranges for the movies.
 - The shell itself was driven with Playwright's Electron support, on macOS, against the dev
   server, the staged `dist/` and the packaged `--mac --dir` app. It checked both windows, keys
   and clicks in the panel window, the close and both ways back, docking, 404s, ranges and the
-  intro movies. That script is not committed: it needs Electron, which CI does not install.
+  intro movies. A second script checked that the window takes each room's and the map's
+  shape, the room fills it, and a resize carries its scale to the next room. That script is not committed: it needs Electron, which CI does not install.
 
 ## Not done yet
 
