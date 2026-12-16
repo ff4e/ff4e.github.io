@@ -254,6 +254,15 @@ function createRoomWindow() {
     else if (details.url.startsWith('app://')) return { action: 'allow' };
     return { action: 'deny' };
   });
+  // The game can reload its own page (the fatal screen's Reload, GPU-loss recovery). The
+  // panel window would outlive it with the old page's dead panel in it, and still shown:
+  // take it down, so the new page's first room opens a fresh one.
+  wc.on('did-start-navigation', (e) => {
+    if (!e.isMainFrame || e.isSameDocument) return;
+    panelWanted = false;
+    if (panelWin && !panelWin.isDestroyed()) panelWin.destroy();
+    panelWin = null;
+  });
   wc.on('did-create-window', (child, details) => {
     if (details.frameName !== PANEL_FRAME) return;
     panelWin = child;

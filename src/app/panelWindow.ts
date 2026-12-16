@@ -130,6 +130,9 @@ function openPanelWindow(): Window | null {
     return null;
   }
   const d = w.document;
+  // A named window can outlive this page (a reload): never set up on top of what it holds.
+  d.head.replaceChildren();
+  d.body.replaceChildren();
   const style = d.createElement('style');
   style.textContent =
     'html,body{margin:0;height:100%;background:#000;overflow:hidden}' +

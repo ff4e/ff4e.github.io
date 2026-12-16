@@ -12,7 +12,7 @@
  * What it cannot see is the shell itself (the OS windows, the menu, the close that
  * hides): `desktop/README.md` says how that was checked.
  */
-import { selectRoom, tickSleep, withApp } from './ui-lib.mjs';
+import { reloadApp, selectRoom, tickSleep, withApp } from './ui-lib.mjs';
 
 await withApp(
   async ({ p, expect }) => {
@@ -125,6 +125,14 @@ await withApp(
     await tickSleep(p, 2);
     expect(!(await colHome()) && (await visible()) === true, 'leaving full screen puts it back in its window');
     expect(!(await toggle.isVisible()), 'with the panel in its own window there is no toggle');
+
+    // A reload (the fatal screen's Reload, GPU-loss recovery) leaves the named popup alive
+    // with the old page's panel in it. The next room must set it up afresh, not beside it.
+    await reloadApp(p);
+    await selectRoom(p, 7, 3);
+    await tickSleep(p, 2);
+    const canvases = await popup.evaluate(() => document.querySelectorAll('#panel').length);
+    expect(canvases === 1, `after a reload the panel window holds one panel (${canvases})`);
   },
   {
     init: () => {
