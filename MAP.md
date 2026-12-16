@@ -36,6 +36,7 @@ others are small enough to read.
   `webAudioBackend.ts` is the browser's, including the iOS interruption repair.
 - **`src/platform/`** — the two things that talk to the outside world: `feedback.ts` (what a
   player's report may contain, and the three links out — pure) and `analytics.ts`.
+  `desktopHost.ts` is the desktop shell's bridge (`window.ff4eDesktop`), as the game sees it.
 - **`tools/`** — the CLIs and harnesses. `dump-ffr.ts` / `render-room.ts` are the M0/M1
   verification CLIs; `gen-room-table.py` regenerates `roomTable.ts` from the original Pascal;
   `dev-server.mjs` and `preview-server.mjs` are the free-port dev and build servers;
@@ -55,6 +56,9 @@ others are small enough to read.
   it before trusting its touch numbers. `measure-touchbar-edge.mjs` has the same problem.
 - **`test/`** — the unit and integration suites; **`test/ui/`** the browser probes. See
   [`TESTING.md`](TESTING.md).
+- **`desktop/`** — the Windows and macOS app: an Electron shell around the built site, in two
+  windows like the original (the room and its control panel). Its own package, so the web build
+  and CI never download Electron. See [`desktop/README.md`](desktop/README.md).
 - **`native/`** — **experimental, not shipped**: a browser-free host spike (QuickJS-ng + SDL3 GPU)
   that runs the AI tier from `src/` natively — rooms, their subtitles, the world map, the intro
   movies, the credits and KUFRIK's story — on macOS and Apple TV, aimed at consoles too. Nothing in `src/` imports it. See
@@ -169,6 +173,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `mapDraw.ts` | 3.5 k | Drawing the world map: deciding what is on it (panel, plaque, launch, the repaint signature), the faithful 640×480 composite, and the plaque loaders. The `ai` frame itself is painted by `render/mapPaintAi.ts`. |
 | `mapInfoZoom.ts` | 0.2 k | Whether the record panel is enlarged (only on a phone), and the zoom-aware button hit test the pointer routers use. The enlarged drawing is `render/zoomedInfoPanel.ts`. |
 | `panel.ts` | 2.9 k | The side panel the game is actually played through, plus the options sub-panel and help. Hidden during touch gameplay; phones and tablets reuse its Options face in the touch overlay. |
+| `panelWindow.ts` | | The desktop app's two windows: moves the panel column into a `window.open` window of its own while a room is up (and back for every other screen), hands that window's keys to the keyboard router, and tells the shell when to show it. Closing it hides it until "Show Control Panel" or the next room; docking or full screen puts it back beside the room. |
 | `panelLight.ts` | | Which panel button a keyboard command lights: set by the held move on each rest tick and by Space/F2/F3/Backspace, out at the first rest tick with nothing dispatched (the original's AktualizujPanel). |
 | `touchButtons.ts` | | Shared touch/phone mode transitions, stage relayout and Options cleanup; tablet buttons dispatch through the panel's own `panelAction` table. |
 | `nativeMenu.ts` | | Shared touch/native rustic symbols and fixed room accents, enabled by device mode. |

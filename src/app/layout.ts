@@ -448,6 +448,10 @@ export function effectiveFitMode(mode: FitMode, panel = true): FitMode {
  * story pages, the intro): it gives the content that width back and changes nothing else,
  * so the object-size reference and a map-floated Options panel are unchanged. Reserving it
  * there cost the map ~145px of width at 842x596.
+ *
+ * `panelBeside` is false when the panel is a window of its own (the desktop app,
+ * `panelWindow.ts`): still the mouse game, but nothing of the panel shares this viewport,
+ * so it is left out of the object-size reference on every screen, not just reserved.
  */
 export function computeStageLayout(
   viewportW: number,
@@ -456,12 +460,13 @@ export function computeStageLayout(
   panel = true,
   margin: ViewportMargin = VIEWPORT_MARGIN,
   reservePanel = panel,
+  panelBeside = true,
 ): StageLayout {
   const fit = effectiveFitMode(mode, panel);
   const m = marginAxes(margin);
   const availW = Math.max(0, viewportW - 2 * m.x);
   const availH = Math.max(0, viewportH - 2 * m.y);
-  const scale = computeStageScale(availW, availH, panel);
+  const scale = computeStageScale(availW, availH, panel && panelBeside);
   // Zero when the panel is gone, and both for the same reason: the row has one item left,
   // so there is no gap between anything, and the panel canvas is not drawn at all
   // (drawPanel returns before it reads these). A layout that still reported them would be

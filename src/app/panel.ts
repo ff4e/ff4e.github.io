@@ -37,6 +37,7 @@ import { toggleTouchOptions, touchOptionsOpen } from './touchOptions.js';
 import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } from './optionsLayout.js';
 import { touchUi } from './touchButtons.js';
 import { panelLight } from './panelLight.js';
+import { panelInWindow, panelWindowCss } from './panelWindow.js';
 import type { VolumeBus } from '../core/settings.js';
 import { ui, O_NORMAL, O_OPTIONS, O_SC_DOWN, O_SC_UP, PANEL_SCROLL_MS, SCMAX, SCMIN, helpScreens } from './screenState.js';
 
@@ -238,7 +239,8 @@ export function drawPanel(): void {
   // Written through a guard like every other DOM touch in this function: drawPanel runs
   // per frame, and an unconditional assignment here would be the one line in it that
   // does style work on an idle room.
-  const wantBar = !(visible && ui.ostav === O_OPTIONS);
+  // Not in the desktop app's panel window, which is the panel's own shape with no room under it.
+  const wantBar = !(visible && ui.ostav === O_OPTIONS) || panelInWindow();
   if (feedbar && feedbar.hidden !== wantBar) feedbar.hidden = wantBar;
   // Float the panel over the map when opened from the Options corner; otherwise
   // it sits statically beside the play area (its normal in-room position). The COLUMN
@@ -306,9 +308,10 @@ export function drawPanel(): void {
   // Fixed panel size at the stage scale — constant across all rooms (no longer
   // tracks the room height, so it stops resizing room-to-room). Only touch the DOM
   // when it actually changes (a resize), so idle frames do no style work.
-  const touchCss = asTouchOverlay ? touchFaceCss(layout) : null;
-  const panelW = touchCss ? touchCss.w : stage.panelW;
-  const panelH = touchCss ? touchCss.h : stage.panelH;
+  // Sized by its container when it has one of its own: the touch dialog, or the desktop panel window.
+  const ownCss = asTouchOverlay ? touchFaceCss(layout) : panelWindowCss();
+  const panelW = ownCss ? ownCss.w : stage.panelW;
+  const panelH = ownCss ? ownCss.h : stage.panelH;
   const pw = `${Math.round(panelW)}px`;
   const ph = `${Math.round(panelH)}px`;
   if (panelCanvas.style.width !== pw) panelCanvas.style.width = pw;

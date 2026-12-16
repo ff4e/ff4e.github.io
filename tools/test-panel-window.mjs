@@ -1,0 +1,103 @@
+/**
+ * UI probe: the desktop app's two windows (src/app/panelWindow.ts).
+ *
+ * The desktop shell (desktop/) is not in the browser, so this stands in for it: an init
+ * script puts a fake `window.ff4eDesktop` on the page before boot, records what the game
+ * asks of the shell, and lets the probe send the shell's events. Everything on the game's
+ * side is real — the column really moves into a `window.open` popup, keys typed there
+ * really drive the fish, and the room is really laid out without the panel beside it.
+ *
+ * What it cannot see is the shell itself (the OS windows, the menu, the close that
+ * hides): `desktop/README.md` says how that was checked.
+ */
+import { selectRoom, tickSleep, withApp } from './ui-lib.mjs';
+
+await withApp(
+  async ({ p, expect }) => {
+    const emit = (ev) => p.evaluate((e) => window.__desk.emit(e), ev);
+    const visible = () => p.evaluate(() => window.__desk.visible);
+    const colHome = () => p.evaluate(() => document.getElementById('panelcol') !== null);
+    const roomW = () => p.evaluate(() => window.__ff.roomGeom()?.cssW ?? 0);
+
+    const popupP = p.context().waitForEvent('page');
+    await selectRoom(p, 7, 3);
+    const popup = await popupP;
+    await tickSleep(p, 2);
+    expect(!(await colHome()), 'in a room the panel column leaves the page');
+    expect(await popup.evaluate(() => document.getElementById('panel')?.tagName === 'CANVAS'), '...and is in the panel window');
+    expect((await visible()) === true, 'the game asks the shell to show the panel window');
+    const css = await popup.evaluate(() => {
+      const c = document.getElementById('panel');
+      const r = c.getBoundingClientRect();
+      return { w: c.clientWidth, h: c.clientHeight, iw: innerWidth, ih: innerHeight, cx: r.left + r.width / 2, cy: r.top + r.height / 2 };
+    });
+    expect(Math.abs(css.w / css.h - 155 / 395) < 0.02 && (css.w === css.iw || css.h === css.ih), `the panel fills its window at its shape (${JSON.stringify(css)})`);
+    const detachedW = await roomW();
+
+    // The panel window's keys are the room's keys.
+    const before = await p.evaluate(() => window.__ff.posHash());
+    await popup.keyboard.down('ArrowLeft');
+    await tickSleep(p, 6);
+    await popup.keyboard.up('ArrowLeft');
+    await tickSleep(p, 3);
+    expect(before !== (await p.evaluate(() => window.__ff.posHash())), 'a key typed in the panel window moves the fish');
+
+    // The panel's own pointer handlers still answer, in the other window.
+    await popup.mouse.click(css.cx, css.cy, { button: 'right' });
+    await p.waitForFunction(() => window.__ff.optionsOpen());
+    expect(true, 'a right-click in the panel window opens Options');
+    await popup.mouse.click(css.cx, css.cy, { button: 'right' });
+    await p.waitForFunction(() => window.__ff.panelOstav() === 0);
+
+    // Closed by the player: hidden until the menu or the next room.
+    await emit({ type: 'closed' });
+    await tickSleep(p, 1);
+    expect((await visible()) === false, 'a closed panel window stays hidden');
+    await emit({ type: 'show' });
+    await tickSleep(p, 1);
+    expect((await visible()) === true, '"Show Control Panel" brings it back');
+    // Help freezes the game clock, so these wait on the answer rather than on ticks.
+    await p.evaluate(() => window.__ff.openHelp());
+    await p.waitForFunction(() => window.__desk.visible === false);
+    expect(true, 'hidden while the help pages are up');
+    await p.evaluate(() => window.__ff.closeHelp());
+    await p.waitForFunction(() => window.__desk.visible === true);
+    expect(true, '...and back when they close');
+
+    await emit({ type: 'closed' });
+    await p.evaluate(() => window.__ff.showMap());
+    await p.waitForFunction(() => window.__ff.screen() === 'map' && document.getElementById('panelcol') !== null);
+    expect(true, 'on the map the column is back in the page');
+    await selectRoom(p, 7, 3);
+    await tickSleep(p, 1);
+    expect((await visible()) === true, 'the next room brings a closed panel back (a fresh panel per room)');
+
+    // Docked: beside the room in the page, which gives the room less width.
+    await emit({ type: 'docked', value: true });
+    await tickSleep(p, 2);
+    expect(await colHome(), 'docked: the column is in the page');
+    expect((await visible()) === false, 'docked: the panel window is hidden');
+    const dockedW = await roomW();
+    expect(detachedW > dockedW, `the room is wider with the panel in its own window (${detachedW} > ${dockedW})`);
+    await emit({ type: 'docked', value: false });
+    await emit({ type: 'fullscreen', value: true });
+    await tickSleep(p, 2);
+    expect(await colHome(), 'full screen docks the panel too');
+    await emit({ type: 'fullscreen', value: false });
+    await tickSleep(p, 2);
+    expect(!(await colHome()) && (await visible()) === true, 'leaving full screen puts it back in its window');
+  },
+  {
+    init: () => {
+      const listeners = [];
+      window.__desk = { visible: null, emit: (e) => listeners.forEach((l) => l(e)) };
+      window.ff4eDesktop = {
+        panelDocked: false,
+        setPanelVisible: (v) => {
+          window.__desk.visible = v;
+        },
+        onPanelEvent: (l) => listeners.push(l),
+      };
+    },
+  },
+);

@@ -271,7 +271,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // and a reader who cannot see them will reasonably assume they were guessed.
   // 560 -> 580: MAX_CELL_PX gained a touch counterpart and its rationale now carries the
   // measurements for both values rather than for the one I first proposed.
-  ['src/app/layout.ts', 580],
+  // 580 -> 585: `computeStageLayout` gains `panelBeside`, for the desktop app's panel in a
+  // window of its own (`panelWindow.ts`). One parameter and its one use; the rest is the
+  // note on why it is not `reservePanel` (the object-size reference changes too).
+  ['src/app/layout.ts', 585],
   ['src/render/glScreen.ts', 1150],
   // 1 120 -> 1 200 for the absent/failed split in loadAiRoom (assetFetch.ts): three
   // outcomes where there were two, plus closeDecoded so a rejected load does not leak
