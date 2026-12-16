@@ -1,0 +1,33 @@
+/* The desktop app's corner toggle for the in-page control panel (src/app/panelToggle.ts). */
+#panel-toggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 40;
+  width: 30px;
+  height: 30px;
+  padding: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #ddd;
+  cursor: pointer;
+  opacity: 0.55;
+  transition: opacity 0.15s;
+}
+#panel-toggle:hover,
+#panel-toggle:focus-visible {
+  opacity: 1;
+}
+#panel-toggle[hidden] {
+  display: none;
+}
+#panel-toggle svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* Hollow while the panel is hidden: the glyph shows what a press will bring back. */
+#panel-toggle[data-state='hidden'] .side {
+  opacity: 0;
+}

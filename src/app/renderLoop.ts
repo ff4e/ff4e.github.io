@@ -36,6 +36,7 @@ import { drawMap } from './mapDraw.js';
 import { drawHelp, drawPanel, tickPanelScroll } from './panel.js';
 import { syncPanelWindow } from './panelWindow.js';
 import { syncWindowFit } from './windowFit.js';
+import { syncPanelToggle } from './panelToggle.js';
 import { enhancedArtActive, graphics, renderOnDirty, renderer } from './renderSettings.js';
 import { tickMapLaunch } from './roomLaunch.js';
 import { ui } from './screenState.js';
@@ -330,6 +331,7 @@ export function loop(now: number): void {
   }
   syncPanelWindow();
   syncWindowFit();
+  syncPanelToggle();
   drawPanel();
   // After every draw branch: the overlay is a view of "is this screen still loading",
   // and hiding it here means the frame underneath has already been painted this tick.

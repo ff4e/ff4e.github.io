@@ -38,6 +38,7 @@ import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } f
 import { touchUi } from './touchButtons.js';
 import { panelLight } from './panelLight.js';
 import { panelInWindow, panelWindowCss } from './panelWindow.js';
+import { panelCollapsed } from './panelToggle.js';
 import type { VolumeBus } from '../core/settings.js';
 import { ui, O_NORMAL, O_OPTIONS, O_SC_DOWN, O_SC_UP, PANEL_SCROLL_MS, SCMAX, SCMIN, helpScreens } from './screenState.js';
 
@@ -223,7 +224,8 @@ export function drawPanel(): void {
   // touch overlay — on a phone scaled to fill it, and cut in two in landscape
   // (`optionsLayout.ts`). The column is moved into that dialog, so it never takes width
   // away from the room or floats over Help.
-  const visible = (ui.screen === 'room' || asMapOverlay || asTouchOverlay) &&
+  // ...and in a desktop room window whose player hid it (panelToggle.ts).
+  const visible = ((ui.screen === 'room' && !panelCollapsed()) || asMapOverlay || asTouchOverlay) &&
     !ui.helpOpen && (!touchUi() || asTouchOverlay);
   // Hide the COLUMN, not just the canvas inside it. `display: none` takes an element
   // out of the flex row entirely, and with it the row's gap; hiding only the canvas

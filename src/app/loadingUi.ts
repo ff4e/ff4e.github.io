@@ -41,6 +41,7 @@ import { isAssetError, isTransient } from '../render/assetFetch.js';
 import { showLoadNote } from './loadNote.js';
 import { panelDetached } from './panelWindow.js';
 import { windowFitsContent } from './windowFit.js';
+import { panelCollapsed } from './panelToggle.js';
 import { webgl2Available } from '../render/glScreen.js';
 
 export function setLoadingMsg(msg: string): void {
@@ -262,7 +263,8 @@ export function relayout(): void {
   // A desktop window kept at the content's shape (windowFit.ts) IS the player's size choice,
   // so the content fills it: `fill`, and no cell ceiling, or a big window would get bands.
   const fits = windowFitsContent();
-  const l = computeStageLayout(availW, availH, fits ? 'fill' : settings.fitMode, !touchUi(), undefined, panelInRow(), !panelDetached());
+  const beside = !panelDetached() && !panelCollapsed();
+  const l = computeStageLayout(availW, availH, fits ? 'fill' : settings.fitMode, !touchUi(), undefined, panelInRow(), beside);
   setStage(fits ? { ...l, maxCellPx: Infinity } : l);
   reservedPanel = panelReserveKey();
   // The box HUGS its content horizontally rather than being pinned to the full stage
@@ -294,13 +296,14 @@ export function relayout(): void {
  * Does the side panel's column take a place in the stage row? Only in a room on the mouse
  * game: `drawPanel` hides it on every other screen, and over the map it floats out of the
  * flow. Help hides it too but keeps the reserve, so the room behind the pages stays put.
- * Never while the panel is a window of its own (the desktop app, `panelWindow.ts`).
+ * Never while the panel is a window of its own (the desktop app, `panelWindow.ts`), or hidden
+ * by the player (`panelToggle.ts`).
  */
 function panelInRow(): boolean {
-  return !touchUi() && ui.screen === 'room' && !panelDetached();
+  return !touchUi() && ui.screen === 'room' && !panelDetached() && !panelCollapsed();
 }
 /** What the last relayout was sized for: the row's reserve, whether the panel shared the window, and whether the window fits the content. */
-const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${windowFitsContent()}`;
+const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${panelCollapsed()}|${windowFitsContent()}`;
 let reservedPanel = '';
 
 /**

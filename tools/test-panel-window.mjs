@@ -1,6 +1,7 @@
 /**
  * UI probe: the desktop app's two windows (src/app/panelWindow.ts), and the room window kept
- * at the content's shape (src/app/windowFit.ts).
+ * at the content's shape (src/app/windowFit.ts), and the corner toggle that hides the panel
+ * when it is inside the room window (src/app/panelToggle.ts).
  *
  * The desktop shell (desktop/) is not in the browser, so this stands in for it: an init
  * script puts a fake `window.ff4eDesktop` on the page before boot, records what the game
@@ -93,9 +94,36 @@ await withApp(
     await emit({ type: 'fullscreen', value: true });
     await tickSleep(p, 2);
     expect(await colHome(), 'full screen docks the panel too');
+
+    // In the room window the panel can be hidden from the corner toggle (panelToggle.ts).
+    const colShown = () => p.evaluate(() => document.getElementById('panelcol').style.display !== 'none');
+    const toggle = p.locator('#panel-toggle');
+    expect(await toggle.isVisible(), 'full screen: the corner toggle is there');
+    // Where the room sits: the panel's column is beside it, so its centre is left of the page's.
+    const offCentre = () => p.evaluate(() => {
+      const r = document.getElementById('screen').getBoundingClientRect();
+      return Math.round(innerWidth / 2 - (r.left + r.width / 2));
+    });
+    const withPanel = await offCentre();
+    await toggle.click();
+    await tickSleep(p, 2);
+    expect(!(await colShown()), 'the toggle hides the panel');
+    const without = await offCentre();
+    expect(withPanel > 20 && Math.abs(without) <= 1, `...and the room takes the whole width, centred in it (off by ${withPanel}px, then ${without}px)`);
+    await p.keyboard.press('Space');
+    await tickSleep(p, 2);
+    expect(!(await colShown()), 'Space swaps the fish, it does not press the toggle');
+    await toggle.click();
+    await tickSleep(p, 2);
+    expect(await colShown(), 'the toggle brings it back');
+    await toggle.click();
+    await emit({ type: 'show' });
+    await tickSleep(p, 2);
+    expect(await colShown(), '"Show Control Panel" brings a hidden panel back too');
     await emit({ type: 'fullscreen', value: false });
     await tickSleep(p, 2);
     expect(!(await colHome()) && (await visible()) === true, 'leaving full screen puts it back in its window');
+    expect(!(await toggle.isVisible()), 'with the panel in its own window there is no toggle');
   },
   {
     init: () => {
