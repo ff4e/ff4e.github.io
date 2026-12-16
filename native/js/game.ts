@@ -727,7 +727,7 @@ export function isPaused(): boolean {
  * Advance the game by the wall-clock time since the last frame: at most one 80 ms step,
  * dropping a backlog rather than fast-forwarding (`MAX_STEPS_PER_FRAME`, renderLoop.ts);
  * paused while the room is loading or its art has not landed. Returns the sub-tick alpha.
- * restates src/app/renderLoop.ts `export function loop(` @ 0de4f2a0a1d5
+ * restates src/app/renderLoop.ts `export function loop(` @ c042970ce9ca
  */
 export function advance(dt: number): number {
   soundTime(dt);

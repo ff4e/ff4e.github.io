@@ -41,7 +41,7 @@ import { isAssetError, isTransient } from '../render/assetFetch.js';
 import { showLoadNote } from './loadNote.js';
 import { panelDetached } from './panelWindow.js';
 import { windowFitsContent } from './windowFit.js';
-import { panelCollapsed } from './panelToggle.js';
+import { mixLayouts, panelCollapsed, panelShown } from './panelToggle.js';
 import { webgl2Available } from '../render/glScreen.js';
 
 export function setLoadingMsg(msg: string): void {
@@ -263,8 +263,12 @@ export function relayout(): void {
   // A desktop window kept at the content's shape (windowFit.ts) IS the player's size choice,
   // so the content fills it: `fill`, and no cell ceiling, or a big window would get bands.
   const fits = windowFitsContent();
-  const beside = !panelDetached() && !panelCollapsed();
-  const l = computeStageLayout(availW, availH, fits ? 'fill' : settings.fitMode, !touchUi(), undefined, panelInRow(), beside);
+  const mode = fits ? 'fill' : settings.fitMode;
+  const shown = panelShown();
+  const at = (inRow: boolean, beside: boolean) => computeStageLayout(availW, availH, mode, !touchUi(), undefined, inRow, beside);
+  const full = at(panelInRow(), !panelDetached() && shown > 0);
+  // Part-way through hiding or showing it (panelToggle.ts): laid out between the two.
+  const l = panelInRow() && shown < 1 ? mixLayouts(at(false, false), full, shown) : full;
   setStage(fits ? { ...l, maxCellPx: Infinity } : l);
   reservedPanel = panelReserveKey();
   // The box HUGS its content horizontally rather than being pinned to the full stage
@@ -303,7 +307,7 @@ function panelInRow(): boolean {
   return !touchUi() && ui.screen === 'room' && !panelDetached() && !panelCollapsed();
 }
 /** What the last relayout was sized for: the row's reserve, whether the panel shared the window, and whether the window fits the content. */
-const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${panelCollapsed()}|${windowFitsContent()}`;
+const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${panelShown().toFixed(4)}|${windowFitsContent()}`;
 let reservedPanel = '';
 
 /**

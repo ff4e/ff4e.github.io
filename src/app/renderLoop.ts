@@ -187,6 +187,7 @@ export function loop(now: number): void {
   // carrying the parchment has actually been painted, because drawMap() is what sets
   // `painted` (UMain.pas:1489-1493 — the paint sets daRealyRun, Spust runs after it).
   tickMapLaunch();
+  syncPanelToggle(now); // before the layout: a sliding panel is laid out per frame
   syncPanelReserve();
   syncTouchSwipe();
   syncPhoneViewport(now);
@@ -331,7 +332,6 @@ export function loop(now: number): void {
   }
   syncPanelWindow();
   syncWindowFit();
-  syncPanelToggle();
   drawPanel();
   // After every draw branch: the overlay is a view of "is this screen still loading",
   // and hiding it here means the frame underneath has already been painted this tick.

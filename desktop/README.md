@@ -48,10 +48,11 @@ What this app does:
   around the window's centre. A room too big for the screen at that size is drawn smaller,
   and the size you chose still applies to the next one. Docked or full screen, the window
   is any shape again.
-- **Inside the room window the panel can be hidden** (full screen, or docked): the small button
-  in the window's top-right corner hides it and brings it back, and so does
-  **View > Show Control Panel**. While hidden, the room has the whole width. It stays hidden
-  from room to room until you bring it back.
+- **Inside the room window the panel can be hidden** (full screen, or docked), as in the
+  browser game: the small button at the top-right hides it and brings it back with a short
+  slide, and so does **View > Show Control Panel**. While hidden, the room has the whole width.
+  It stays hidden from room to room until you bring it back. Beside the room the panel is never
+  drawn larger than 1.25x, the panel window's first size.
 - On the map there is no panel window. The map's Options float over it, as on the web.
 - Closing the room window quits the game.
 

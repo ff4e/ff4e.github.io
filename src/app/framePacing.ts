@@ -314,7 +314,7 @@ export function roomAnimating(): boolean {
  * Anything else keeps 60fps. Input (incl. map hover) wakes it via wake().
  */
 export function loopThrottleOk(): boolean {
-  if (!host.renderOnDirty || host.intro.playing || smoothLog !== null) return false;
+  if (!host.renderOnDirty || host.intro.playing || smoothLog !== null || ui.panelSliding) return false;
   // A cutscene's picture is a pure function of state that changes once per logic tick:
   // it advances in logicTick, `drawCutscene` reads no clock and no `alpha`, and its
   // captions are DOM text animated through the Web Animations API — which runs on the

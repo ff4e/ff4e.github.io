@@ -274,7 +274,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 580 -> 585: `computeStageLayout` gains `panelBeside`, for the desktop app's panel in a
   // window of its own (`panelWindow.ts`). One parameter and its one use; the rest is the
   // note on why it is not `reservePanel` (the object-size reference changes too).
-  ['src/app/layout.ts', 585],
+  // 585 -> 600: `PANEL_MAX_SCALE`, the side panel's size cap (Martin, 2026-12-16: it was
+  // 297px wide in a 2048-wide full screen). The constant carries why 1.25, and
+  // `computeStageScale` gains the one branch that gives the stage the width past it.
+  ['src/app/layout.ts', 600],
   ['src/render/glScreen.ts', 1150],
   // 1 120 -> 1 200 for the absent/failed split in loadAiRoom (assetFetch.ts): three
   // outcomes where there were two, plus closeDecoded so a rejected load does not leak

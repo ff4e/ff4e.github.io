@@ -38,7 +38,7 @@ import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } f
 import { touchUi } from './touchButtons.js';
 import { panelLight } from './panelLight.js';
 import { panelInWindow, panelWindowCss } from './panelWindow.js';
-import { panelCollapsed } from './panelToggle.js';
+import { panelCollapsed, panelShown, slidePanelColumn } from './panelToggle.js';
 import type { VolumeBus } from '../core/settings.js';
 import { ui, O_NORMAL, O_OPTIONS, O_SC_DOWN, O_SC_UP, PANEL_SCROLL_MS, SCMAX, SCMIN, helpScreens } from './screenState.js';
 
@@ -224,7 +224,7 @@ export function drawPanel(): void {
   // touch overlay — on a phone scaled to fill it, and cut in two in landscape
   // (`optionsLayout.ts`). The column is moved into that dialog, so it never takes width
   // away from the room or floats over Help.
-  // ...and in a desktop room window whose player hid it (panelToggle.ts).
+  // ...and beside a room whose player hid it (panelToggle.ts).
   const visible = ((ui.screen === 'room' && !panelCollapsed()) || asMapOverlay || asTouchOverlay) &&
     !ui.helpOpen && (!touchUi() || asTouchOverlay);
   // Hide the COLUMN, not just the canvas inside it. `display: none` takes an element
@@ -318,6 +318,7 @@ export function drawPanel(): void {
   const ph = `${Math.round(panelH)}px`;
   if (panelCanvas.style.width !== pw) panelCanvas.style.width = pw;
   if (panelCanvas.style.height !== ph) panelCanvas.style.height = ph;
+  slidePanelColumn(ui.screen === 'room' && !ownCss ? panelShown() : 1, Math.round(panelW));
   // The ai panel composites at ×4 into a 620×1580 store shown at ~145px wide, so
   // without this it is point-sampled and loses the detail it was upscaled for.
   const pFilter = scalingFilterFor(panelCanvas.width, Math.round(panelW));
