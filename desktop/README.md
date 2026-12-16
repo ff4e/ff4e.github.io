@@ -33,8 +33,9 @@ What the original did, from its source:
 
 What this app does:
 
-- In a room, the panel is a window of its own at the top-right of the screen, twice its original
-  size. You can resize it; it keeps the panel's shape. The room window gets the whole width.
+- In a room, the panel is a window of its own at the top-right of the screen, at 1.25x its
+  original size. You can resize it (it keeps the panel's shape) and move it, and it opens
+  where you left it next time. The room window gets the whole width.
 - **Closing the panel hides it.** It comes back with **View > Show Control Panel**
   (Ctrl/Cmd+Shift+P), or with the next room, as in the original.
 - **View > Control Panel in Room Window** (Ctrl/Cmd+Shift+D) puts the panel beside the room,
@@ -74,4 +75,4 @@ ranges for the movies.
   the room, minimised with it, no taskbar button), and the menu bar shows on Alt.
 - No code signing or notarisation, no Steamworks (achievements, cloud saves), and no Steam
   overlay testing (Electron usually needs `--in-process-gpu` for it).
-- Window positions are not remembered between launches.
+- The room window's position is not remembered between launches (the panel's is).

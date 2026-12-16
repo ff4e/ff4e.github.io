@@ -149,12 +149,39 @@ function rememberUserScale() {
   fittedSize = { width: c.width, height: c.height };
 }
 
+/**
+ * The panel's first size: 1.25x the original's 155x395, and never over half the screen's
+ * height. The panel is a column of buttons, not a picture, so it does not grow with the room.
+ */
+const PANEL_FIRST_SCALE = 1.25;
+
 /** The panel's size and place: the screen's top-right corner, as UMain.pas:256-257 put it. */
 function panelGeometry() {
   const wa = screen.getPrimaryDisplay().workArea;
-  const h = Math.round(Math.min(wa.height * 0.75, PANEL_H * 2));
+  const h = Math.round(Math.min(wa.height * 0.5, PANEL_H * PANEL_FIRST_SCALE));
   const w = Math.round((h * PANEL_W) / PANEL_H);
   return { wa, w, h };
+}
+
+/** Where the player last left the panel window, if that place is still on a screen. */
+function savedPanelBounds() {
+  const b = settings.panelBounds;
+  if (!b || ![b.x, b.y, b.width, b.height].every(Number.isFinite) || b.width < 50 || b.height < 100) return null;
+  const wa = screen.getDisplayMatching(b).workArea;
+  const onScreen = b.x < wa.x + wa.width && b.x + b.width > wa.x && b.y < wa.y + wa.height && b.y + b.height > wa.y;
+  return onScreen ? b : null;
+}
+
+let savePanelTimer = null;
+/** Keep the panel window's size and place for the next launch (debounced: moves come in bursts). */
+function rememberPanelBounds() {
+  if (!panelWin || panelWin.isDestroyed()) return;
+  clearTimeout(savePanelTimer);
+  savePanelTimer = setTimeout(() => {
+    if (!panelWin || panelWin.isDestroyed()) return;
+    settings.panelBounds = panelWin.getBounds();
+    saveSettings();
+  }, 500);
 }
 
 function sendPanelEvent(event) {
@@ -232,10 +259,17 @@ function createRoomWindow() {
     panelWin = child;
     if (!mac) child.setMenu(null);
     if (mac) child.setAspectRatio(PANEL_W / PANEL_H);
-    // Flush with the work area's right edge, frame included.
-    const area = screen.getPrimaryDisplay().workArea;
-    const b = child.getBounds();
-    child.setPosition(area.x + area.width - b.width, area.y);
+    child.setMinimumSize(Math.round(PANEL_W * 0.75), Math.round(PANEL_H * 0.75));
+    const saved = savedPanelBounds();
+    if (saved) child.setBounds(saved);
+    else {
+      // Flush with the work area's right edge, frame included.
+      const area = screen.getPrimaryDisplay().workArea;
+      const b = child.getBounds();
+      child.setPosition(area.x + area.width - b.width, area.y);
+    }
+    child.on('resized', rememberPanelBounds);
+    child.on('moved', rememberPanelBounds);
     // The original refused the close and minimised the panel instead (Uovl.pas:1035-1043).
     // This one hides it, gives the room the focus back, and lets the game know, so the menu
     // or the next room can bring it back.
