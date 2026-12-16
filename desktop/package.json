@@ -1,0 +1,28 @@
+{
+  "name": "fish-fillets-4ever-desktop",
+  "productName": "Fish Fillets 4ever",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "description": "Fish Fillets 4ever for Windows and macOS: the web game in two windows, the room and its control panel.",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "node build.mjs"
+  },
+  "devDependencies": {
+    "electron": "^44.12.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.github.ff4e.fishfillets4ever",
+    "productName": "Fish Fillets 4ever",
+    "files": ["main.cjs", "preload.cjs", "package.json"],
+    "extraResources": [{ "from": "../dist", "to": "game" }],
+    "directories": { "output": "release" },
+    "icon": "../ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+    "mac": { "target": ["dmg", "zip"], "category": "public.app-category.puzzle-games" },
+    "win": { "target": ["nsis", "dir"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}

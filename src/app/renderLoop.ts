@@ -34,6 +34,9 @@ import { syncZoomHint } from './zoomHint.js';
 import { syncPortraitHint } from './portraitHint.js';
 import { drawMap } from './mapDraw.js';
 import { drawHelp, drawPanel, tickPanelScroll } from './panel.js';
+import { syncPanelWindow } from './panelWindow.js';
+import { syncWindowFit } from './windowFit.js';
+import { syncPanelToggle } from './panelToggle.js';
 import { enhancedArtActive, graphics, renderOnDirty, renderer } from './renderSettings.js';
 import { tickMapLaunch } from './roomLaunch.js';
 import { ui } from './screenState.js';
@@ -184,6 +187,7 @@ export function loop(now: number): void {
   // carrying the parchment has actually been painted, because drawMap() is what sets
   // `painted` (UMain.pas:1489-1493 — the paint sets daRealyRun, Spust runs after it).
   tickMapLaunch();
+  syncPanelToggle(now); // before the layout: a sliding panel is laid out per frame
   syncPanelReserve();
   syncTouchSwipe();
   syncPhoneViewport(now);
@@ -326,6 +330,8 @@ export function loop(now: number): void {
       updateRoomSubtitles(true);
     }
   }
+  syncPanelWindow();
+  syncWindowFit();
   drawPanel();
   // After every draw branch: the overlay is a view of "is this screen still loading",
   // and hiding it here means the frame underneath has already been painted this tick.

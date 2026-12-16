@@ -54,3 +54,6 @@ public/enhanced/_kufr/frames/
 # Throwaway probe/debug scripts a session writes while working. Never part of the
 # shipped app or the test suite — tools/ is where a script that earns its keep goes.
 .scratch/
+
+# The desktop app's packaged builds (desktop/build.mjs).
+desktop/release/
