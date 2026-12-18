@@ -20,6 +20,7 @@ import { decode, encode } from './audio.js';
 import { Budget, createVoice, deleteVoice, dialogue, subscription } from './eleven.js';
 import { lineRecipe, isVoiceApproved } from './recipe.js';
 import { applyPost } from './reverb.js';
+import { czechLevel } from './build.js';
 import { loadCast, loadScript, loadSelected, loadTakes, readJson, saveCast, scriptedRooms, takeAudio, writeJson } from './store.js';
 import { CACHE_DIR } from './types.js';
 import { designVoice, ensureVoices, pickVoice } from './voices.js';
@@ -152,9 +153,11 @@ export async function makeCandidateSamples(speaker: string, run: string, k: numb
 }
 
 /** With the cave reverb, as the game will play it; built once per file. */
-function heard(src: string, speaker: string): string {
+function heard(src: string, speaker: string, line: string): string {
   const cast = loadCast();
-  const post = { ...cast.post, ...cast.voices[speaker]?.post };
+  // Matched to the Czech line's loudness, as the game and the line studio play it.
+  const room = linesOf(speaker).find((l) => l.line === line)?.room;
+  const post = { ...cast.post, ...cast.voices[speaker]?.post, matchDb: room === undefined ? undefined : czechLevel(room, line) };
   // Keyed by the settings, so a voice's own post-processing (e.g. a robot effect) is heard as soon as it changes.
   const key = createHash('sha256').update(JSON.stringify(post)).digest('hex').slice(0, 8);
   const out = src.replace(/\.mp3$/, `.heard-${key}.mp3`);
@@ -205,14 +208,14 @@ export async function voiceRoutes(u: URL, req: IncomingMessage, res: ServerRespo
         const line = q('line');
         if (!SAFE.test(line)) return send(400, { error: 'bad sample' }), true;
         const f = join(sampleDir(speaker, loadCast().voices[speaker]!.version), `${line}.mp3`);
-        sendFile(existsSync(f) ? heard(f, speaker) : f);
+        sendFile(existsSync(f) ? heard(f, speaker, line) : f);
       } else if (q('kind') === 'candidate') {
         const run = q('run');
         const k = q('k');
         const line = q('line');
         if (!SAFE.test(run) || !/^\d$/.test(k) || !SAFE.test(line)) return send(400, { error: 'bad candidate' }), true;
         const f = join(candidateDir(speaker, run, Number(k)), `${line}.mp3`);
-        sendFile(existsSync(f) ? heard(f, speaker) : f);
+        sendFile(existsSync(f) ? heard(f, speaker, line) : f);
       } else send(400, { error: 'bad kind' });
     } else send(404, { error: 'unknown' });
     return true;
