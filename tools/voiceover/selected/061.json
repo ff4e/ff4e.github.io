@@ -56,7 +56,8 @@
   "tru-m-zpochybnit": {
     "take": "d79595d972",
     "recipe": "8e5df7171d11",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:09:59.290Z"
   },
   "tru-m-zrada": {
     "take": "8a34053f77",
@@ -91,7 +92,8 @@
   "tru-v-stacit": {
     "take": "d79595d972",
     "recipe": "27078764ce6b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:09:59.290Z"
   },
   "tru-v-truhla0": {
     "take": "5da7b2a6f4",

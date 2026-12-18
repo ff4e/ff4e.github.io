@@ -8,7 +8,7 @@
   "zav-m-hrac": {
     "take": "a0b7e8fbd0",
     "recipe": "ade740d53a36",
-    "auto": true
+    "approved": "2026-12-18T20:08:46.661Z"
   },
   "zav-m-kameny": {
     "take": "2f548fade2",
@@ -60,7 +60,7 @@
   "zav-v-zachranit": {
     "take": "a0b7e8fbd0",
     "recipe": "bde4ce35d061",
-    "auto": true
+    "approved": "2026-12-18T20:08:58.086Z"
   },
   "zav-v-zaval": {
     "take": "959575bec4",

@@ -46,6 +46,15 @@ export function encode(pcm: Pcm, path: string): void {
 
 export const seconds = (pcm: Pcm): number => pcm.data.length / pcm.rate;
 
+/** Pitch (and formants) shifted by `semitones`, speed kept: asetrate changes both, atempo gives the speed back. */
+export function pitchShift(pcm: Pcm, semitones: number): Pcm {
+  const f = 2 ** (semitones / 12);
+  const raw = execFileSync('ffmpeg', ['-v', 'error', '-f', 'f32le', '-ar', String(pcm.rate), '-ac', '1', '-i', '-',
+    '-af', `asetrate=${Math.round(pcm.rate * f)},aresample=${pcm.rate},atempo=${1 / f}`, '-f', 'f32le', '-'],
+  { input: Buffer.from(pcm.data.buffer, pcm.data.byteOffset, pcm.data.byteLength), maxBuffer: 1 << 30, stdio: ['pipe', 'pipe', 'pipe'] });
+  return { data: new Float32Array(raw.buffer, raw.byteOffset, raw.byteLength / 4).slice(), rate: pcm.rate };
+}
+
 /**
  * A small crowd from several voices saying the same line: `files[0]` (the character's own voice)
  * leads, the others follow 18 and 35 ms later, and two pitch-shifted copies (+2 and -1 semitone,

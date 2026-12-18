@@ -48,6 +48,8 @@ export interface PostSpec {
    */
   robotHz?: number;
   robotMix?: number;
+  /** Shift the voice up (or down) this many semitones at the same speed; resonances move too, so up sounds small and thin. */
+  pitchSemitones?: number;
 }
 
 export interface VoiceSpec {

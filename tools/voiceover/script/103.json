@@ -373,7 +373,8 @@
       "cz": "No... všechno.",
       "text": "Sorry for everything.",
       "tagged": "[dramatically] Sorry for everything.",
-      "czSec": 2.57
+      "czSec": 2.57,
+      "note": "2026-12-18 studio: tags \"[dramatically] Sorry for everything.\" -> \"[sadly] Sorry for everything.\" | 2026-12-18 studio: tags \"[sadly] Sorry for everything.\" -> \"[dramatically] Sorry for everything.\""
     },
     "ob-v-covsechno": {
       "speaker": "big",

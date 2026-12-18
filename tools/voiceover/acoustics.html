@@ -61,6 +61,8 @@ const CONTROLS = [
   ['Voice tone (loudspeaker)'],
   ['highpassHz', 'Cut lows below', 0, 2000, 10, 'Hz', '0 = off. 300-600 Hz sounds like a horn or a small speaker.'],
   ['lowpassHz', 'Cut highs above', 0, 11000, 100, 'Hz', '0 = off. 3000-4000 Hz sounds like an old loudspeaker or a phone.'],
+  ['Pitch'],
+  ['pitchSemitones', 'Pitch shift', -12, 12, 0.5, 'st', 'Semitones up or down, same speed. Up sounds smaller and thinner (a goblin); 0 = off.'],
   ['Robot'],
   ['robotHz', 'Buzz frequency', 0, 200, 1, 'Hz', 'Ring modulator. 30-60 Hz = the classic metallic robot; higher = more bell-like. 0 = off.'],
   ['robotMix', 'Robot amount', 0, 1, 0.05, '', '0 = off, 1 = fully robotic.'],
@@ -87,7 +89,7 @@ function show() {
   for (const c of CONTROLS.filter((c) => c.length > 1)) {
     const v = st.cur[c[0]] ?? 0;
     $('#c-' + c[0]).value = v;
-    const off = v === 0 && ['echoMs', 'echoGain', 'echoToneHz', 'highpassHz', 'lowpassHz', 'robotHz', 'robotMix'].includes(c[0]);
+    const off = v === 0 && ['echoMs', 'echoGain', 'echoToneHz', 'highpassHz', 'lowpassHz', 'robotHz', 'robotMix', 'pitchSemitones'].includes(c[0]);
     const el = $('#v-' + c[0]);
     el.textContent = off ? 'off' : `${v}${c[5] ? ' ' + c[5] : ''}`;
     el.className = 'val' + ((st.saved[c[0]] ?? 0) !== v ? ' changed' : '');

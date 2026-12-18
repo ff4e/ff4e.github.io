@@ -2,12 +2,14 @@
   "ob-m-ach": {
     "take": "7a0d957cd8",
     "recipe": "68a9979d3890",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-ceka": {
     "take": "dfa06eb27a",
     "recipe": "cf894f276e15",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-co": {
     "take": "752c47cb14",
@@ -24,7 +26,8 @@
   "ob-m-jakdlouho": {
     "take": "7734dc46d8",
     "recipe": "9885755e8d64",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-jesteneco": {
     "take": "914f4eca7a",
@@ -35,12 +38,14 @@
   "ob-m-jetam": {
     "take": "795faf9673",
     "recipe": "a464908eaf04",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-kdo": {
     "take": "a9ead370f9",
     "recipe": "d5f93b2c58cb",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-klid": {
     "take": "30defbecf1",
@@ -51,12 +56,14 @@
   "ob-m-lito": {
     "take": "7a0d957cd8",
     "recipe": "7ea7de382421",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-mysleli": {
     "take": "31769a1430",
     "recipe": "59f67776179e",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-naveky": {
     "take": "e294c7809c",
@@ -83,18 +90,15 @@
     "approved": "2026-12-18T19:57:34.186Z"
   },
   "ob-m-pokracuj": {
-    "take": "9be4fd5bec",
-    "recipe": "97c6aab6781e",
-    "auto": true,
-    "retake": {
-      "note": "tags edited in the studio",
-      "at": "2026-12-18T19:54:37.430Z"
-    }
+    "take": "381ce1d8ea",
+    "recipe": "016ba98efb9e",
+    "approved": "2026-12-18T20:18:03.992Z"
   },
   "ob-m-pravdepodobne": {
     "take": "a9ead370f9",
     "recipe": "4056fb4a9d64",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-proc": {
     "take": "57c8516172",
@@ -105,17 +109,20 @@
   "ob-m-pst": {
     "take": "d72fcae20e",
     "recipe": "9db0a2fb32d9",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-resit": {
     "take": "07e58088cb",
     "recipe": "e9b2bb5b67a7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-strach": {
     "take": "9225c38cc9",
     "recipe": "121ffec44055",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-teorie": {
     "take": "0f868e4846",
@@ -126,17 +133,19 @@
   "ob-m-tezky": {
     "take": "deb748386d",
     "recipe": "bdf3e0d46725",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-uplnevse": {
     "take": "461eda2543",
     "recipe": "2ba0610bb708",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-m-vsechno": {
-    "take": "461eda2543",
+    "take": "75f20e85e7",
     "recipe": "cd217201c095",
-    "auto": true
+    "approved": "2026-12-18T20:19:02.875Z"
   },
   "ob-m-zase": {
     "take": "9be4fd5bec",
@@ -147,7 +156,8 @@
   "ob-m-zvykacka": {
     "take": "cd5930a51d",
     "recipe": "b0b1e2cb9809",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-o-halo": {
     "take": "5753910685",
@@ -157,12 +167,14 @@
   "ob-o-nebavi": {
     "take": "b96993af32",
     "recipe": "13d3929d8072",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-akvarium": {
     "take": "07e58088cb",
     "recipe": "612a1c4b4b39",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-alenic": {
     "take": "752c47cb14",
@@ -173,22 +185,26 @@
   "ob-v-colito": {
     "take": "7a0d957cd8",
     "recipe": "b989299218b3",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-copak": {
     "take": "7a0d957cd8",
     "recipe": "ecee0518d927",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-covsechno": {
     "take": "461eda2543",
     "recipe": "0c49756736da",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-halo": {
     "take": "2252c39693",
     "recipe": "b442488f786d",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-hrej": {
     "take": "fd90984019",
@@ -199,7 +215,8 @@
   "ob-v-jidlo": {
     "take": "74266f328f",
     "recipe": "4f01ef519f81",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-jit0": {
     "take": "18d101c2cf",
@@ -216,7 +233,8 @@
   "ob-v-kdoresi": {
     "take": "a9ead370f9",
     "recipe": "ff0d144f6b75",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-klid": {
     "take": "650702d070",
@@ -227,7 +245,8 @@
   "ob-v-leskne": {
     "take": "795faf9673",
     "recipe": "d76e01323298",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-mamto": {
     "take": "9be4fd5bec",
@@ -256,12 +275,14 @@
   "ob-v-nehybes": {
     "take": "b469ed5382",
     "recipe": "1a6110c647fa",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-nelekl": {
     "take": "31769a1430",
     "recipe": "69ce254ca340",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-neobvykle": {
     "take": "0f868e4846",
@@ -272,17 +293,20 @@
   "ob-v-nerus": {
     "take": "496fffcf0b",
     "recipe": "d2256f974395",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-ostani": {
     "take": "a9ead370f9",
     "recipe": "7bea93a98a68",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-prestavka": {
     "take": "9ea967e658",
     "recipe": "c1499e5fc28e",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   },
   "ob-v-sami": {
     "take": "c3fc2075d3",
@@ -299,6 +323,7 @@
   "ob-v-zvykacka": {
     "take": "7734dc46d8",
     "recipe": "04af86894e0e",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T20:17:56.151Z"
   }
 }

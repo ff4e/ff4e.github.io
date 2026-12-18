@@ -489,10 +489,14 @@
           "retired": "2026-12-04T20:52:50.617Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits).",
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits). 2026-12-18: the owner wants him to sound like a \"skřítek\" (goblin), very thin: post-processed +6 semitones at the same speed with a 250 Hz low cut; all lines stay intelligible.",
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:08.983Z"
+      },
+      "post": {
+        "pitchSemitones": 6,
+        "highpassHz": 250
       }
     },
     "viking-laugher": {

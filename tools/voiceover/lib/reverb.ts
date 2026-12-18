@@ -8,7 +8,7 @@
  * ~0.95 s of tail and stop at ~-40 dB — ending later would stretch every in-game pause, because
  * the game waits for a line's sound to finish before the scripted delay starts.
  */
-import type { Pcm } from './audio.js';
+import { pitchShift, type Pcm } from './audio.js';
 import type { Cast, PostSpec, RoomScript } from './types.js';
 
 /** The post-processing of one speaker in one room: the cast default, the voice's own, the room's, then the line's. */
@@ -147,7 +147,8 @@ function withEcho(input: Float32Array, post: PostSpec, rate: number): Float32Arr
 }
 
 /** Dry + wet reverb, then end the file like the Czech ones (`endTrimDb` under the peak, short fade). */
-export function applyPost(pcm: Pcm, post: PostSpec): Pcm {
+export function applyPost(input: Pcm, post: PostSpec): Pcm {
+  const pcm = post.pitchSemitones ? pitchShift(input, post.pitchSemitones) : input;
   const dry = withEcho(pcm.data, post, pcm.rate);
   const wet = convolve(dry, impulseResponse(post.rt60, pcm.rate));
   const out = new Float64Array(wet.length);
