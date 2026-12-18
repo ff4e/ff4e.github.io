@@ -1,0 +1,17 @@
+/* Dark theme for the studio pages (Lines, Voices, Acoustics), linked after each page's own styles. */
+:root { color-scheme: dark; }
+body { background: #16181d; color: #e3e6eb; }
+a { color: #7fb2ff; }
+#side { background: #1d2026; border-right-color: #2e323a; }
+#side div.l, #side div.v, td, .row { border-bottom-color: #2a2e36; }
+#side div.l.cur, #side div.v.cur, tr.cand.cur { background: #233a5c; }
+.who.small { color: #ff9a3c; } .who.big, .inuse, .changed { color: #7fb2ff; }
+.cz, .row .t { color: #a8b0ba; } .note, .hint, #status, kbd { color: #8a929c; }
+.tags { background: #3a2d12; color: #f0c27a; }
+.desc, .flag, .flag.orig { background: #242830; }
+.flag.retake { background: #4a3a10; } .flag.corr { background: #4a1f22; } .flag.ok { background: #1d3d24; }
+.bad { color: #ff7b72; }
+button { background: #262a31; color: #e3e6eb; border-color: #3a3f48; }
+button:disabled { opacity: .5; }
+textarea, input[type=number], select { background: #1d2026; color: #e3e6eb; border: 1px solid #3a3f48; }
+#busy { background: rgba(16, 18, 22, .8); }

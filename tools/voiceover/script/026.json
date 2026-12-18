@@ -144,7 +144,7 @@
     "city-ruler": {
       "rt60": 0.5,
       "wet": 0.15,
-      "echoMs": 250,
+      "echoMs": 300,
       "echoGain": 0.28
     }
   },

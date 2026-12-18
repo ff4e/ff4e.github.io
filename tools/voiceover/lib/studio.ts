@@ -107,6 +107,7 @@ export function studio(port: number, perAction: number, accountCap: number): voi
         if (await acousticsRoutes(u, req, (c, b) => json(res, c, b), (f) => file(res, f),
           (html) => { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); res.end(html); })) return;
         if (req.method === 'GET') {
+          if (u.pathname === '/dark.css') return res.writeHead(200, { 'Content-Type': 'text/css' }), res.end(readFileSync(join(PAGE, '..', 'dark.css')));
           if (u.pathname === '/') {
             res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
             return res.end(readFileSync(PAGE));
