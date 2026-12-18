@@ -259,5 +259,10 @@
       ],
       "source": "src/rooms/mapa.ts — pom2 = 7, the map at x 1, 2 or 28: addm(7, uz)"
     }
-  ]
+  ],
+  "post": {
+    "escargot": {
+      "gainDb": 2
+    }
+  }
 }

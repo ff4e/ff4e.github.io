@@ -309,5 +309,10 @@
       ],
       "source": "src/rooms/zdviz2.ts — the old man (dedek), addd(…, 101/102, mluvi): the small fish looks at him from near (1%, once): addd(random(3), neklast); the big fish (1%, once): addd(random(3), necurat)"
     }
-  ]
+  ],
+  "post": {
+    "elevator-old-man": {
+      "gainDb": 3
+    }
+  }
 }

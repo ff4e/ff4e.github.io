@@ -222,5 +222,10 @@
       ],
       "source": "src/rooms/puzzle.ts — nepas: a key stuck halfway, addm(10, nepasuje)"
     }
-  ]
+  ],
+  "post": {
+    "grumpy-computer": {
+      "gainDb": 4.5
+    }
+  }
 }

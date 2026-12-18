@@ -204,5 +204,13 @@
       ],
       "source": "src/rooms/vladova.ts — near the eye: addm(10, oko), addv(10, silha) (25%); silha also alone when the big fish is near"
     }
-  ]
+  ],
+  "post": {
+    "captain-skull": {
+      "gainDb": 2
+    },
+    "ship-hook": {
+      "gainDb": 6
+    }
+  }
 }

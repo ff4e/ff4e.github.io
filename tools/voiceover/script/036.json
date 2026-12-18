@@ -280,5 +280,10 @@
       ],
       "source": "src/rooms/jednicky.ts — opoteru: addv(random(10), poter); 60%: addm(random(5), kulicka)"
     }
-  ]
+  ],
+  "post": {
+    "pearl-clam": {
+      "gainDb": 3
+    }
+  }
 }

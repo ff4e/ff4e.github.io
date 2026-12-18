@@ -693,5 +693,19 @@
       ],
       "source": "src/rooms/drakar.ts — room_qpejsek: the other ending, addv(7, nato) (nedycha 50%)"
     }
-  ]
+  ],
+  "post": {
+    "viking-elder": {
+      "gainDb": 2
+    },
+    "viking-coward": {
+      "gainDb": 2
+    },
+    "viking-chief": {
+      "gainDb": 2.5
+    },
+    "viking-youngster": {
+      "gainDb": 1
+    }
+  }
 }

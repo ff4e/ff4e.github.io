@@ -627,5 +627,10 @@
       ],
       "source": "src/rooms/chodba.ts — or addm(2, doufam)"
     }
-  ]
+  ],
+  "post": {
+    "robodog": {
+      "gainDb": 4.5
+    }
+  }
 }

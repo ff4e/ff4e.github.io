@@ -264,5 +264,10 @@
       ],
       "source": "src/rooms/zdviz1.ts — the old man: the other grumbles, separate triggers"
     }
-  ]
+  ],
+  "post": {
+    "elevator-old-man": {
+      "gainDb": 3
+    }
+  }
 }

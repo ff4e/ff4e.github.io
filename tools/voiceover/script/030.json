@@ -278,5 +278,10 @@
       ],
       "source": "src/rooms/recycled.ts — veselit (the crab has been bothered): addm(10, rozveselit), addv(7, nevsimej)"
     }
-  ]
+  ],
+  "post": {
+    "sleepy-crab": {
+      "gainDb": 1.5
+    }
+  }
 }

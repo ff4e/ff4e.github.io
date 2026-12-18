@@ -350,5 +350,10 @@
       ],
       "source": "src/rooms/batyskaf.ts — the other gag call: the Roundfish family's answering machine"
     }
-  ]
+  ],
+  "post": {
+    "snail": {
+      "gainDb": 1.5
+    }
+  }
 }

@@ -821,5 +821,10 @@
       ],
       "source": "src/rooms/zaver.ts — addd(2, z-o-blahoprejeme, 3): both fish"
     }
-  ]
+  ],
+  "post": {
+    "both": {
+      "gainDb": 4
+    }
+  }
 }
