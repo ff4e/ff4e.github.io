@@ -79,7 +79,7 @@ export function withSubtitles(fftBytes: Uint8Array, subtitles: Readonly<Record<s
  * the design (only rooms someone has packed have one), so the room keeps its Czech voices.
  * `niceToHave`: a dev switch must never be able to fail a room entry.
  */
-export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Array; lengths: Record<string, number>; subtitles: Record<string, string> } | null> {
+export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Array; lengths: Record<string, number>; subtitles: Record<string, string>; supplementFft?: Uint8Array } | null> {
   try {
     const [b, l] = await Promise.all([
       optionalAsset(`${ENGLISH_VOICE_DIR}/${nnn}.ffs2`, 'niceToHave'),
@@ -89,8 +89,13 @@ export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Arra
     const body = new Uint8Array(await b.arrayBuffer());
     // The dev server answers a missing file with the app's index.html, so check what came back.
     if (String.fromCharCode(...body.subarray(0, 4)) !== 'FFS2') return null;
-    const j = (await l.json()) as { lengths?: Record<string, number>; subtitles?: Record<string, string> };
-    return { body, lengths: j.lengths ?? (j as Record<string, number>), subtitles: j.subtitles ?? {} };
+    const j = (await l.json()) as { lengths?: Record<string, number>; subtitles?: Record<string, string>; supplement?: boolean };
+    // A package that ships raw (x00, the effects) gets only a supplement: its English lines with an
+    // FFT of just those, installed ahead of the untouched original (see requireSoundPkg).
+    const f = j.supplement ? await optionalAsset(`${ENGLISH_VOICE_DIR}/${nnn}.fft`, 'niceToHave') : null;
+    if (j.supplement && !f) return null;
+    return { body, lengths: j.lengths ?? (j as Record<string, number>), subtitles: j.subtitles ?? {},
+      ...(f ? { supplementFft: new Uint8Array(await f.arrayBuffer()) } : {}) };
   } catch {
     return null;
   }

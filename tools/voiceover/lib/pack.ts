@@ -19,7 +19,7 @@ import { buildFfs2, parseFfs2 } from '../../../src/audio/ffs2.js';
 import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
-import { czechWav, fftEntries } from './czech.js';
+import { fftEntries } from './czech.js';
 import { loadCast, loadScript, loadSelected } from './store.js';
 import { REPO_DIR, pkgFile, pkgId } from './types.js';
 
@@ -32,6 +32,19 @@ function aac(src: string, tmp: string): Uint8Array {
   const bytes = new Uint8Array(readFileSync(out));
   rmSync(out, { force: true });
   return bytes;
+}
+
+/** An FFT with only the records of the English lines (their English lengths), and the same text blob. */
+function supplementFft(fft: Buffer, lengths: Readonly<Record<string, number>>): Uint8Array {
+  const count = fft.readInt32LE(0), recs: Buffer[] = [];
+  for (let k = 0; k < count; k++) {
+    const rec = Buffer.from(fft.subarray(4 + k * 48, 4 + (k + 1) * 48));
+    const n = lengths[rec.toString('latin1', 1, 1 + rec[0]!)];
+    if (n !== undefined) { rec.writeInt32LE(n, 44); recs.push(rec); }
+  }
+  const head = Buffer.alloc(4);
+  head.writeInt32LE(recs.length);
+  return Buffer.concat([head, ...recs, fft.subarray(4 + count * 48)]);
 }
 
 /** Text as the voice says it, in the FFT's own characters: ASCII, ` for an apostrophe or closing quote, " for an ellipsis. */
@@ -72,10 +85,7 @@ export function packRoom(room: number): { english: number; czech: number; file: 
         englishCount++;
         continue;
       }
-      if (!index) {
-        segments.push({ zvuk: e.zvuk, body: aac(czechWav(room, e.name), tmp) });
-        continue;
-      }
+      if (!index) continue; // a raw package keeps its own sounds; only a supplement of English lines is written
       const seg = index.segments.get(e.zvuk);
       if (!seg) throw new Error(`${nnn}.ffs2 has no segment for ${e.name}`);
       segments.push({ zvuk: e.zvuk, body: czech.slice(seg.offset, seg.offset + seg.length) });
@@ -86,6 +96,7 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   mkdirSync(PACK_DIR, { recursive: true });
   const file = join(PACK_DIR, `${nnn}.ffs2`);
   writeFileSync(file, buildFfs2(FFS_SAMPLE_RATE, segments));
-  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify({ lengths, subtitles }, null, 1) + '\n');
+  if (raw) writeFileSync(join(PACK_DIR, `${nnn}.fft`), supplementFft(readFileSync(pkgFile(room, 'fft')), lengths));
+  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify({ lengths, subtitles, ...(raw ? { supplement: true } : {}) }, null, 1) + '\n');
   return { english: englishCount, czech: segments.length - englishCount, file, subtitles: Object.keys(subtitles).length };
 }
