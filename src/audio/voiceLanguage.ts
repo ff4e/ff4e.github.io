@@ -78,6 +78,10 @@ export function withSubtitles(fftBytes: Uint8Array, subtitles: Readonly<Record<s
 export const englishFft = (fftBytes: Uint8Array, en: { lengths: Record<string, number>; subtitles: Record<string, string> }): Uint8Array =>
   withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
 
+/** Lines a fetched English package voices; their loudness is set in tools/voiceover, not boosted here. */
+const englishVoiced = new Set<string>();
+export const isEnglishVoiced = (name: string): boolean => englishVoiced.has(name);
+
 /**
  * The English package of a room and its length table, or null when it has none — absence is
  * the design (only rooms someone has packed have one), so the room keeps its Czech voices.
@@ -98,7 +102,9 @@ export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Arra
     // FFT of just those, installed ahead of the untouched original (see requireSoundPkg).
     const f = j.supplement ? await optionalAsset(`${ENGLISH_VOICE_DIR}/${nnn}.fft`, 'niceToHave') : null;
     if (j.supplement && !f) return null;
-    return { body, lengths: j.lengths ?? (j as Record<string, number>), subtitles: j.subtitles ?? {},
+    const lengths = j.lengths ?? (j as Record<string, number>);
+    for (const name of Object.keys(lengths)) englishVoiced.add(name);
+    return { body, lengths, subtitles: j.subtitles ?? {},
       ...(f ? { supplementFft: new Uint8Array(await f.arrayBuffer()) } : {}) };
   } catch {
     return null;

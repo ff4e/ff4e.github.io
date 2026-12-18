@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { parseFft } from '../src/data/fft.js';
-import { englishVoicesRequested, withSubtitles, withVoiceLengths } from '../src/audio/voiceLanguage.js';
+import { englishVoicesRequested, fetchEnglishVoices, withSubtitles, withVoiceLengths } from '../src/audio/voiceLanguage.js';
 import { boostVoices, VOICE_BOOST_DB } from '../src/audio/voiceBoost.js';
 
 describe('temporary English voice switch', () => {
@@ -41,5 +41,21 @@ describe('quiet 1998 lines', () => {
     expect(quiet[0]).toBeCloseTo(0.1 * 10 ** (VOICE_BOOST_DB['dr1-x-erik']! / 20));
     expect(quiet[2]).toBeLessThan(0.97);
     expect(other[0]).toBeCloseTo(0.1);
+  });
+
+  it('leaves a line alone once an English package voices it (its level is set in tools/voiceover)', async () => {
+    const files: Record<string, Response> = {
+      '/data/Sound/en/017.ffs2': new Response(new TextEncoder().encode('FFS2....')),
+      '/data/Sound/en/017.json': new Response('{"lengths":{"dr1-x-erik":100}}', { headers: { 'content-type': 'application/json' } }),
+    };
+    vi.stubGlobal('fetch', async (url: string) => files[url] ?? new Response('', { status: 404 }));
+    try {
+      expect(await fetchEnglishVoices('017')).not.toBeNull();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+    const d = new Float32Array([0.1]);
+    boostVoices(new Map([['dr1-x-erik', { numberOfChannels: 1, getChannelData: () => d }]]));
+    expect(d[0]).toBeCloseTo(0.1);
   });
 });
