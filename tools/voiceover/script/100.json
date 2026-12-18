@@ -70,9 +70,9 @@
       "speaker": "big",
       "cz": "No.",
       "text": "There we go.",
-      "tagged": "[dryly] There we go.",
+      "tagged": "[excitingly] There we go.",
       "czSec": 1.83,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs). | 2026-12-18 studio: tags \"[dryly] There we go.\" -> \"[excitingly] There we go.\""
     },
     "jo-v-4": {
       "speaker": "big",
