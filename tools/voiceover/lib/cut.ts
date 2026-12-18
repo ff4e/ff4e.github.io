@@ -24,10 +24,14 @@ export function pauseCut(b: number, runs: readonly Run[]): number | null {
 }
 
 /** Just after the first occurrence of `lastWord` ending after b - 1 s. */
-export function wordCut(b: number, lastWord: string, words: readonly Word[]): number | null {
+export function wordCut(b: number, lastWord: string, words: readonly Word[], runs: readonly Run[] = []): number | null {
   for (let k = 0; k < words.length; k++) {
     const w = words[k]!;
     if (w.e >= b - 1.0 && w.w === lastWord) {
+      // whisper.cpp ends a segment's last word on a whole second, often before the word really ends
+      // (room 1's "...or" at 33.00, said until 33.50): then the real pause just after is the cut.
+      const r = Math.abs(w.e - Math.round(w.e)) < 0.005 && runs.find(([s]) => s >= w.e && s <= w.e + 0.7);
+      if (r) return (r[0] + r[1]) / 2;
       const next = words[k + 1]?.a ?? w.e + 0.1;
       return w.e + Math.min(0.05, Math.max(0, next - w.e) / 2);
     }
@@ -44,7 +48,7 @@ export function boundaries(reported: readonly number[], runs: readonly Run[], la
   return reported.map((b, k) => {
     const p = pauseCut(b, runs);
     if (p !== null && Math.abs(p - b) <= 0.8) return { at: p, how: 'pause' as const };
-    const w = wordCut(b, lastWords[k]!, getWords());
+    const w = wordCut(b, lastWords[k]!, getWords(), runs);
     if (w !== null) return { at: w, how: 'words' as const };
     return p !== null ? { at: p, how: 'pause' as const } : { at: b, how: 'reported' as const };
   });

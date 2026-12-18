@@ -88,6 +88,11 @@ describe('voice-over scene cutting', () => {
     expect(b[0]!.how).toBe('words');
     expect(b[0]!.at).toBeCloseTo(33.09);
   });
+  it('moves past a word end Whisper snapped to a whole second, to the pause right after', () => {
+    const w = [{ a: 32.34, e: 33.0, w: 'or' }, { a: 33.0, e: 33.6, w: 'oh' }];
+    expect(wordCut(32.42, 'or', w, [[33.5, 33.75]])).toBeCloseTo(33.625);
+    expect(wordCut(32.42, 'or', w, [[34.0, 34.2]])).toBeCloseTo(33.0);
+  });
 });
 
 describe('voice-over speech check', () => {
