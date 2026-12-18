@@ -176,8 +176,8 @@ the big fish's mixed over it (a crowd entry naming an existing `speaker`, so no 
 `npm run vo -- english [--dry-run]` brings the scripts up to `tools/subtitle-review/english.json`. A line whose tags
 only lead the text keeps them over the new words; a line with tags inside it, CAPS emphasis or a spelled-out
 workaround is listed for a hand edit and left alone. Changed lines go stale, so `generate` re-records them and the
-studio asks for approval again. The game's subtitles still show the FFT text until the review's fixes are applied to
-the FFT files.
+studio asks for approval again. With `?voice=en` the subtitles follow after the next `pack`; the normal game keeps
+the 1998 text until the review's fixes are applied to the FFT files.
 
 ## Hearing it in the game (temporary)
 
