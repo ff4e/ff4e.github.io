@@ -411,7 +411,9 @@ function prog(s: Script): void {
           else it.afaze = 1;
         } else {
           it.afaze = 1;
-          if (s.random(100) < 10) s.snd('dr-7-sm' + str(s.random(8) + 1), 270);
+          // DELIBERATE DEVIATION (owner's request): the original plays this endlessly repeated laugh
+          // with snd at full volume, which drowns the dialogue; sndvol at 40/64 (about -4 dB).
+          if (s.random(100) < 10) s.sndvol('dr-7-sm' + str(s.random(8) + 1), 270, 40);
         }
         break;
       case 1:
