@@ -826,10 +826,10 @@
       "designSeed": 5031,
       "generatedVoiceId": "jErm8O6XzUfnh2HiIVtt",
       "voiceId": "jErm8O6XzUfnh2HiIVtt",
-      "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108). 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Zarvox (a flat robot monotone (0.2 st) like the Czech), rendered locally.",
+      "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108). 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Zarvox (a flat robot monotone (0.2 st) like the Czech), rendered locally. 2026-12-18: the owner prefers Fred for both robots; switched from Zarvox.",
       "history": [],
       "local": {
-        "voice": "Zarvox"
+        "voice": "Fred"
       }
     },
     "grumpy-computer": {
@@ -845,6 +845,10 @@
       "history": [],
       "local": {
         "voice": "Fred"
+      },
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:18:59.321Z"
       }
     },
     "disk-cockroach": {
