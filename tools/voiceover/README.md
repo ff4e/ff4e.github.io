@@ -119,7 +119,8 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 
 Every built line is matched to the speech loudness of its Czech original (`matchDb`, set by `linePost` in
 lib/build.ts; at most +15 / -10 dB, soft-limited): a whisper stays a whisper and each line sits against the
-effects as in the 1998 mix. The studio, the Acoustics page and `pack` all play it that way.
+effects as in the 1998 mix. The studio, the Acoustics page and `pack` all play it that way. A character, room or line the ear wants louder
+or quieter gets `gainDb` on top (the Acoustics page's "Louder / quieter"); viking-grump has +4, viking-chief +2.
 
 ## A room's own acoustics
 

@@ -373,10 +373,13 @@
           "retired": "2026-12-04T20:48:45.857Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits).",
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits). 2026-12-18: the owner wants him louder in English: +2 dB over the Czech loudness match.",
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:02:56.953Z"
+      },
+      "post": {
+        "gainDb": 2
       }
     },
     "viking-impatient": {
@@ -547,10 +550,13 @@
           "retired": "2026-12-04T20:55:50.870Z"
         }
       ],
-      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits).",
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits). 2026-12-18: the owner wants him louder in English: +4 dB over the Czech loudness match.",
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:11.541Z"
+      },
+      "post": {
+        "gainDb": 4
       }
     },
     "dragon-head": {

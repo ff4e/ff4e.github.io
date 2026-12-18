@@ -153,9 +153,10 @@ export function applyPost(input: Pcm, post: PostSpec): Pcm {
   const wet = convolve(dry, impulseResponse(post.rt60, pcm.rate));
   const out = new Float64Array(wet.length);
   for (let i = 0; i < wet.length; i++) out[i] = (dry[i] ?? 0) + post.wet * wet[i]!;
-  if (post.matchDb !== undefined) {
+  if (post.matchDb !== undefined || post.gainDb) {
     // To the Czech line's loudness (at most +15 / -10 dB); a soft knee above 0.8 keeps a boosted peak under 0.97.
-    const gain = 10 ** (Math.min(15, Math.max(-10, post.matchDb - speechLevel(out, pcm.rate))) / 20);
+    const match = post.matchDb === undefined ? 0 : Math.min(15, Math.max(-10, post.matchDb - speechLevel(out, pcm.rate)));
+    const gain = 10 ** ((match + (post.gainDb ?? 0)) / 20);
     for (let i = 0; i < out.length; i++) {
       const v = out[i]! * gain, a = Math.abs(v);
       out[i] = a <= 0.8 ? v : Math.sign(v) * (0.8 + 0.17 * Math.tanh((a - 0.8) / 0.17));
