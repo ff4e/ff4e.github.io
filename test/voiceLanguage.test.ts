@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { parseFft } from '../src/data/fft.js';
 import { englishVoicesRequested, withSubtitles, withVoiceLengths } from '../src/audio/voiceLanguage.js';
+import { boostVoices, VOICE_BOOST_DB } from '../src/audio/voiceBoost.js';
 
 describe('temporary English voice switch', () => {
   it('is on only for ?voice=en', () => {
@@ -29,5 +30,16 @@ describe('temporary English voice switch', () => {
     expect(changed.map((e) => [e.name, e.en.text])).toEqual([['1st-m-cotobylo', 'What was `that`"']]);
     expect(changed[0]!.en.color).toBe(before.find((e) => e.name === '1st-m-cotobylo')!.en.color);
     expect(patched.map((e) => [e.name, e.cz.text, e.delka])).toEqual(before.map((e) => [e.name, e.cz.text, e.delka]));
+  });
+});
+
+describe('quiet 1998 lines', () => {
+  it('raises a listed line with a soft knee, and leaves the rest alone', () => {
+    const quiet = new Float32Array([0.1, -0.1, 0.9]), other = new Float32Array([0.1]);
+    const buf = (d: Float32Array) => ({ numberOfChannels: 1, getChannelData: () => d });
+    boostVoices(new Map([['dr1-x-erik', buf(quiet)], ['1st-m-cotobylo', buf(other)]]));
+    expect(quiet[0]).toBeCloseTo(0.1 * 10 ** (VOICE_BOOST_DB['dr1-x-erik']! / 20));
+    expect(quiet[2]).toBeLessThan(0.97);
+    expect(other[0]).toBeCloseTo(0.1);
   });
 });
