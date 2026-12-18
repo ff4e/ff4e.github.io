@@ -48,15 +48,17 @@
       "speaker": "big",
       "cz": "Přece neutečem těsně před koncem.",
       "text": "We can't run away this close to the end.",
-      "tagged": "[quietly, firmly] We can't run away this close to the end.",
-      "czSec": 2.43
+      "tagged": "[firmly] We can't run away this close to the end.",
+      "czSec": 2.43,
+      "note": "2026-12-18 studio: tags \"[quietly, firmly] We can't run away this close to the end.\" -> \"[firmly] We can't run away this close to the end.\""
     },
     "cil-m-hlaska3": {
       "speaker": "small",
       "cz": "Přece neutečem těsně před koncem.",
       "text": "We can't run away this close to the end.",
-      "tagged": "[quietly] We can't run away this close to the end.",
-      "czSec": 2.39
+      "tagged": "We can't run away this close to the end.",
+      "czSec": 2.39,
+      "note": "2026-12-18 studio: tags \"[quietly] We can't run away this close to the end.\" -> \"We can't run away this close to the end.\""
     }
   },
   "scenes": [

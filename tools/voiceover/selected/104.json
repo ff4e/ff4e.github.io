@@ -2,11 +2,13 @@
   "jes-v-potvora2": {
     "take": "f5dd81d14e",
     "recipe": "5257740716d2",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T17:01:07.937Z"
   },
   "pyr-m-nudi": {
     "take": "585f5af213",
     "recipe": "29dcac803f6b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T17:01:07.937Z"
   }
 }

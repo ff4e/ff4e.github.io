@@ -2,47 +2,55 @@
   "smrt-m-0": {
     "take": "1623e04eb0",
     "recipe": "c963428f6a20",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-1": {
     "take": "23bfff071e",
     "recipe": "a51036c2d034",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-2": {
     "take": "51d62f60bc",
     "recipe": "9d6da4e4e660",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-3": {
     "take": "20b884d7a3",
     "recipe": "260c27073af8",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-4": {
     "take": "75f2df29b3",
     "recipe": "ab17338f8662",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-5": {
     "take": "875884f939",
     "recipe": "43b8e14f9c2f",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-6": {
     "take": "201b1ceeec",
     "recipe": "db1accccc3c2",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-autorest": {
     "take": "76bb31a5d3",
     "recipe": "9bdf84ce4e1e",
-    "auto": true
+    "approved": "2026-12-18T19:51:56.853Z"
   },
   "smrt-m-obe": {
     "take": "fef5cfa9e7",
     "recipe": "dcba6065c7a5",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-posmrtny": {
     "take": "e0cac7af73",
@@ -52,12 +60,14 @@
   "smrt-m-psst": {
     "take": "b92b0efebf",
     "recipe": "d920e84df1d3",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-restart": {
     "take": "12282e3f83",
     "recipe": "18de367830e9",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-m-zahrobi": {
     "take": "cf9dbaea89",
@@ -67,52 +77,57 @@
   "smrt-v-0": {
     "take": "e8a46b19dd",
     "recipe": "4cac169f27ae",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-1": {
-    "take": "e7d1e7ebce",
-    "recipe": "bbc9b422cfd2",
-    "auto": true
+    "take": "b9577370a1",
+    "recipe": "33cc9a6361d3",
+    "approved": "2026-12-18T19:47:31.198Z"
   },
   "smrt-v-2": {
     "take": "bb78209cd6",
     "recipe": "52110032aab5",
-    "auto": true
+    "approved": "2026-12-18T19:47:33.146Z"
   },
   "smrt-v-3": {
     "take": "5c94daf5db",
     "recipe": "86d4e047dfea",
-    "auto": true
+    "approved": "2026-12-18T19:49:15.493Z"
   },
   "smrt-v-4": {
-    "take": "2abe84865d",
-    "recipe": "6319be2fc46a",
-    "auto": true
+    "take": "1b99c3491e",
+    "recipe": "c365fd003cff",
+    "approved": "2026-12-18T16:58:02.559Z"
   },
   "smrt-v-5": {
     "take": "b70a6feae4",
     "recipe": "ba4927ff6da2",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-6": {
     "take": "dd55b06186",
     "recipe": "14e21ce3d496",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-7": {
     "take": "6ad2121b23",
     "recipe": "bf32cc458846",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-autorest": {
     "take": "5cbfcf65b1",
     "recipe": "dd58c65db72e",
-    "auto": true
+    "approved": "2026-12-18T19:51:22.484Z"
   },
   "smrt-v-obe": {
     "take": "fef5cfa9e7",
     "recipe": "abd6133ee831",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-posmrtny": {
     "take": "e0cac7af73",
@@ -122,7 +137,8 @@
   "smrt-v-restart": {
     "take": "7dd6093084",
     "recipe": "579913f4bdf7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:49:12.310Z"
   },
   "smrt-v-zahrobi": {
     "take": "f712ee0ea2",
@@ -132,6 +148,6 @@
   "smrt-x-obe": {
     "take": "99cacdab0e",
     "recipe": "8ed79809455c",
-    "auto": true
+    "approved": "2026-12-18T19:49:31.480Z"
   }
 }

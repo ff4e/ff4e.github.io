@@ -223,8 +223,9 @@
       "speaker": "both",
       "cz": "Halóóó!",
       "text": "Hello!",
-      "tagged": "[shouting] Hello!",
-      "czSec": 1.91
+      "tagged": "[shouting, slowly] Hello!",
+      "czSec": 1.91,
+      "note": "2026-12-18 studio: tags \"[shouting] Hello!\" -> \"[shouting, slowly] Hello!\""
     },
     "ob-v-nelekl": {
       "speaker": "big",

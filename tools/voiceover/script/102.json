@@ -20,8 +20,9 @@
       "speaker": "big",
       "cz": "Zatraceně.",
       "text": "Darn.",
-      "tagged": "[muttering] Darn.",
-      "czSec": 2.08
+      "tagged": "[dismayed] Darn.",
+      "czSec": 2.08,
+      "note": "2026-12-18 studio: tags \"[muttering] Darn.\" -> \"Darn.\" | 2026-12-18 studio: tags \"Darn.\" -> \"[dismayed] Darn.\""
     },
     "smrt-v-2": {
       "speaker": "big",
@@ -42,8 +43,9 @@
       "speaker": "big",
       "cz": "Hmmm... a jsem sám.",
       "text": "Hmmm... and now I am alone.",
-      "tagged": "[sadly, slowly] Hmmm... and now I am alone.",
-      "czSec": 2.66
+      "tagged": "[sadly] Hmmm... and now I am alone.",
+      "czSec": 2.66,
+      "note": "2026-12-18 studio: tags \"[sadly, slowly] Hmmm... and now I am alone.\" -> \"[sadly] Hmmm... and now I am alone.\""
     },
     "smrt-v-5": {
       "speaker": "big",
@@ -157,14 +159,36 @@
       "cz": "Restartuj místnost! Posmrtný život není moc zábavný.",
       "text": "Restart the level! The afterlife isn't much fun.",
       "tagged": "[urgently] Restart the level! The afterlife isn't much fun.",
-      "czSec": 6.27
+      "czSec": 6.27,
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
     },
     "smrt-m-zahrobi": {
       "speaker": "small",
       "cz": "Restartuj místnost. Tady v záhrobí je to hrozně strašidelné.",
       "text": "Restart the level! It's too scary here in the afterlife.",
       "tagged": "[spooked] Restart the level! It's too scary here in the afterlife.",
-      "czSec": 7.99
+      "czSec": 7.99,
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
     },
     "smrt-v-posmrtny": {
       "speaker": "big",
@@ -178,7 +202,18 @@
       "cz": "Nevím. Myslím, že ne.",
       "text": "I don't know. I don't think so.",
       "tagged": "[eerily] I don't know. I don't think so.",
-      "czSec": 4.72
+      "czSec": 4.72,
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
     },
     "smrt-m-autorest": {
       "speaker": "small",

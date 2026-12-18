@@ -11,9 +11,9 @@
 import type { Pcm } from './audio.js';
 import type { Cast, PostSpec, RoomScript } from './types.js';
 
-/** The post-processing of one speaker in one room: the cast default, the voice's own, then the room's. */
-export const postFor = (cast: Cast, script: RoomScript, speaker: string): PostSpec =>
-  ({ ...cast.post, ...cast.voices[speaker]?.post, ...script.post?.[speaker] });
+/** The post-processing of one speaker in one room: the cast default, the voice's own, the room's, then the line's. */
+export const postFor = (cast: Cast, script: RoomScript, speaker: string, line?: string): PostSpec =>
+  ({ ...cast.post, ...cast.voices[speaker]?.post, ...script.post?.[speaker], ...(line ? script.lines[line]?.post : undefined) });
 
 function mulberry32(seed: number): () => number {
   let a = seed >>> 0;

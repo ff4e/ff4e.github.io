@@ -121,6 +121,8 @@ export interface ScriptLine {
    * person has to listen to them in the studio.
    */
   unchecked?: string;
+  /** Post-processing for this line only, over the speaker's and the room's (e.g. the afterlife lines of x02). */
+  post?: Partial<PostSpec>;
 }
 
 export interface Scene {

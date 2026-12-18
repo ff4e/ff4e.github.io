@@ -36,7 +36,7 @@ export function buildRoom(room: number): { built: number; skipped: string[] } {
       continue;
     }
     if (states.get(line) !== 'ok') console.log(`  note: ${line} is ${states.get(line)}; building its current selection anyway`);
-    const post = postFor(cast, script, l.speaker);
+    const post = postFor(cast, script, l.speaker, line);
     encode(applyPost(decode(src), post), builtLine(room, line));
     built++;
   }
