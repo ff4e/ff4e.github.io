@@ -34,7 +34,12 @@ function aac(src: string, tmp: string): Uint8Array {
   return bytes;
 }
 
-export function packRoom(room: number): { english: number; czech: number; file: string } {
+/** Text as the voice says it, in the FFT's own characters: ASCII, ` for an apostrophe or closing quote, " for an ellipsis. */
+export const fftText = (s: string): string => s.replace(/\.\.\.|\u2026/g, '"').replace(/['\u2019\u201d]/g, '`').replace(/[\u2018\u201c]/g, "'");
+/** Wording only, so a subtitle is replaced only where the words changed, not its quote style. */
+const words = (s: string): string => s.replace(/["`'\u2018\u2019\u201c\u201d\u2026.]/g, '').replace(/\s+/g, ' ').trim();
+
+export function packRoom(room: number): { english: number; czech: number; file: string; subtitles: number } {
   buildRoom(room);
   const nnn = pkgId(room);
   // x00 still ships as the raw 1998 .ffs: its other sounds are decoded and encoded like the rest.
@@ -52,6 +57,7 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   const tmp = mkdtempSync(join(tmpdir(), 'vo-pack-'));
   const segments: Array<{ zvuk: number; body: Uint8Array }> = [];
   const lengths: Record<string, number> = {};
+  const subtitles: Record<string, string> = {};
   let englishCount = 0;
   try {
     for (const e of fftEntries(room)) {
@@ -60,6 +66,9 @@ export function packRoom(room: number): { english: number; czech: number; file: 
       if (english(e.name) && sel[e.name] && existsSync(built)) {
         segments.push({ zvuk: e.zvuk, body: aac(built, tmp) });
         lengths[e.name] = decode(built, FFS_SAMPLE_RATE).data.length;
+        const l = script.lines[e.name]!;
+        // The subtitle shows what is spoken; untouched where the words are the 1998 ones, absent or a spliced token.
+        if (e.en.text && !l.ownText && words(fftText(l.text)) !== words(e.en.text)) subtitles[e.name] = fftText(l.text);
         englishCount++;
         continue;
       }
@@ -77,6 +86,6 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   mkdirSync(PACK_DIR, { recursive: true });
   const file = join(PACK_DIR, `${nnn}.ffs2`);
   writeFileSync(file, buildFfs2(FFS_SAMPLE_RATE, segments));
-  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify(lengths, null, 1) + '\n');
-  return { english: englishCount, czech: segments.length - englishCount, file };
+  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify({ lengths, subtitles }, null, 1) + '\n');
+  return { english: englishCount, czech: segments.length - englishCount, file, subtitles: Object.keys(subtitles).length };
 }

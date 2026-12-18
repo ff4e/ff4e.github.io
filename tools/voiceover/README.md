@@ -189,6 +189,10 @@ Rooms with a package speak English; every other room stays Czech. The game times
 lengths are patched into a copy of the room's FFT (`src/audio/voiceLanguage.ts`). Without the parameter nothing changes.
 Re-run `pack` after approving or regenerating lines. This is a dev switch until the game gets a real voice-language setting.
 
+
+With `?voice=en` the English subtitles follow the voices too: `pack` stores, next to the lengths, the spoken text of every
+line whose words differ from the 1998 subtitle, and the game swaps it into its copy of the FFT (`withSubtitles`). The
+normal game and the 1998 files are unchanged.
 ## Line length
 
 English lines keep their natural length, even where the Czech is shorter. The game waits for a line's sound to finish

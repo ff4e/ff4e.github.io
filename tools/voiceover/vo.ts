@@ -282,7 +282,7 @@ async function main(): Promise<void> {
     case 'pack':
       for (const room of rooms(rest)) {
         const r = packRoom(room);
-        console.log(`room ${room}: ${r.english} English lines, ${r.czech} Czech sounds kept -> ${r.file}`);
+        console.log(`room ${room}: ${r.english} English lines (${r.subtitles} subtitles reworded), ${r.czech} Czech sounds kept -> ${r.file}`);
       }
       console.log('Play with ?voice=en on the game URL (npm run dev).');
       return;

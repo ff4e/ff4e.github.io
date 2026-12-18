@@ -23,7 +23,7 @@ import { enhancedArtActive, graphics } from './renderSettings.js';
 import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
-import { englishVoicesRequested, fetchEnglishVoices, withVoiceLengths } from '../audio/voiceLanguage.js';
+import { englishVoicesRequested, fetchEnglishVoices, withSubtitles, withVoiceLengths } from '../audio/voiceLanguage.js';
 import { parseFfr } from '../data/ffr.js';
 import { parseFft } from '../data/fft.js';
 import {
@@ -289,7 +289,7 @@ export async function requireSoundPkg(
   const pkg = await fetchSoundPkg(fftUrl, bodyUrl, what, deferred);
   // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
   const en = englishVoicesRequested() ? await fetchEnglishVoices(id) : null;
-  if (en) Object.assign(pkg, { body: en.body, fft: withVoiceLengths(pkg.fft, en.lengths) });
+  if (en) Object.assign(pkg, { body: en.body, fft: withSubtitles(withVoiceLengths(pkg.fft, en.lengths), en.subtitles) });
   // Awaited: installing a staged package DECODES all of it, and a global that is
   // "loaded" before its segments exist would answer `has()` for lines it cannot play.
   await audio.loadGlobal(id, pkg.fft, pkg.body);
@@ -459,7 +459,7 @@ export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Ar
     if (curNum !== num) return;
     if (en) {
       buf = en.body;
-      fftBytes = withVoiceLengths(fftBytes, en.lengths);
+      fftBytes = withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
       setFftEntries(parseFft(fftBytes));
     }
   }
