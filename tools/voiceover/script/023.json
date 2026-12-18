@@ -105,6 +105,15 @@
       "tagged": "[sulkily] I didn't like this sculpture anyway.",
       "czSec": 2.17,
       "note": "Czech: fast (z +1.6), narrow, quiet: sulky"
+    },
+    "sl-m-jekot": {
+      "speaker": "small",
+      "cz": "(a scream)",
+      "text": "Aaaah!",
+      "tagged": "[screams] Aaaah!",
+      "czSec": 1.1,
+      "unchecked": "a scream, no words",
+      "note": "No subtitle in the FFT: a short scream, voiced so it is her English voice."
     }
   },
   "scenes": [
@@ -173,6 +182,13 @@
         30
       ],
       "source": "src/rooms/sloupy.ts — the statue hits the small fish: addm(2, jekot — a scream, Czech), addv(0, barbarka), addm(20+random(20), nelibila)"
+    },
+    {
+      "id": "scream",
+      "lines": [
+        "sl-m-jekot"
+      ],
+      "source": "src/rooms — the small fish screams; said alone"
     }
   ]
 }

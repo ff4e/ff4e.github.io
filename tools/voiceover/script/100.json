@@ -1,0 +1,158 @@
+{
+  "room": 100,
+  "name": "x00",
+  "lines": {
+    "jo-m-0": {
+      "speaker": "small",
+      "cz": "Juchů!",
+      "text": "Yahoo!",
+      "tagged": "[cheering] Yahoo!",
+      "czSec": 1.82,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-m-1": {
+      "speaker": "small",
+      "cz": "Jo!",
+      "text": "Yes!",
+      "tagged": "[happily] Yes!",
+      "czSec": 1.79,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-m-2": {
+      "speaker": "small",
+      "cz": "Skvělý!",
+      "text": "Great!",
+      "tagged": "[delighted] Great!",
+      "czSec": 1.58,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-m-3": {
+      "speaker": "small",
+      "cz": "Hm.",
+      "text": "Mm-hmm!",
+      "tagged": "[contented hum] Mm-hmm!",
+      "czSec": 1.6,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-m-4": {
+      "speaker": "small",
+      "cz": "Dobrý!",
+      "text": "Nice!",
+      "tagged": "[pleased] Nice!",
+      "czSec": 1.82,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-v-0": {
+      "speaker": "big",
+      "cz": "Jó!",
+      "text": "Yeah!",
+      "tagged": "[cheerfully] Yeah!",
+      "czSec": 1.54,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-v-1": {
+      "speaker": "big",
+      "cz": "Paráda!",
+      "text": "Splendid!",
+      "tagged": "[pleased] Splendid!",
+      "czSec": 1.76,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-v-2": {
+      "speaker": "big",
+      "cz": "Bezvadný.",
+      "text": "Perfect.",
+      "tagged": "[satisfied] Perfect.",
+      "czSec": 1.79,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-v-3": {
+      "speaker": "big",
+      "cz": "No.",
+      "text": "There we go.",
+      "tagged": "[dryly] There we go.",
+      "czSec": 1.83,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    },
+    "jo-v-4": {
+      "speaker": "big",
+      "cz": "To bylo fakt dost dobrý.",
+      "text": "That was really pretty good.",
+      "tagged": "[contentedly] That was really pretty good.",
+      "czSec": 3.36,
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+    }
+  },
+  "scenes": [
+    {
+      "id": "jo-m-0",
+      "lines": [
+        "jo-m-0"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-m-1",
+      "lines": [
+        "jo-m-1"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-m-2",
+      "lines": [
+        "jo-m-2"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-m-3",
+      "lines": [
+        "jo-m-3"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-m-4",
+      "lines": [
+        "jo-m-4"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-v-0",
+      "lines": [
+        "jo-v-0"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-v-1",
+      "lines": [
+        "jo-v-1"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-v-2",
+      "lines": [
+        "jo-v-2"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-v-3",
+      "lines": [
+        "jo-v-3"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    },
+    {
+      "id": "jo-v-4",
+      "lines": [
+        "jo-v-4"
+      ],
+      "source": "src/core/ambient.ts exitCheer / script.ts: one cheer, said alone"
+    }
+  ]
+}

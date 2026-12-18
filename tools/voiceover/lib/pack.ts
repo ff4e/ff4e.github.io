@@ -19,7 +19,7 @@ import { buildFfs2, parseFfs2 } from '../../../src/audio/ffs2.js';
 import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
-import { fftEntries } from './czech.js';
+import { czechWav, fftEntries } from './czech.js';
 import { loadCast, loadScript, loadSelected } from './store.js';
 import { REPO_DIR, pkgFile, pkgId } from './types.js';
 
@@ -37,8 +37,10 @@ function aac(src: string, tmp: string): Uint8Array {
 export function packRoom(room: number): { english: number; czech: number; file: string } {
   buildRoom(room);
   const nnn = pkgId(room);
-  const czech = new Uint8Array(readFileSync(pkgFile(room, 'ffs2')));
-  const index = parseFfs2(czech);
+  // x00 still ships as the raw 1998 .ffs: its other sounds are decoded and encoded like the rest.
+  const raw = !existsSync(pkgFile(room, 'ffs2'));
+  const czech = new Uint8Array(readFileSync(pkgFile(room, raw ? 'ffs' : 'ffs2')));
+  const index = raw ? null : parseFfs2(czech);
   const sel = loadSelected(room);
   const cast = loadCast();
   const script = loadScript(room);
@@ -59,6 +61,10 @@ export function packRoom(room: number): { english: number; czech: number; file: 
         segments.push({ zvuk: e.zvuk, body: aac(built, tmp) });
         lengths[e.name] = decode(built, FFS_SAMPLE_RATE).data.length;
         englishCount++;
+        continue;
+      }
+      if (!index) {
+        segments.push({ zvuk: e.zvuk, body: aac(czechWav(room, e.name), tmp) });
         continue;
       }
       const seg = index.segments.get(e.zvuk);

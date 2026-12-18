@@ -165,7 +165,8 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 
 ## Packages outside the rooms
 
-The fish lines any room can play are scripted under pipeline numbers: 101 = x01 (edge remarks), 102 = x02 (death
+The fish lines any room can play are scripted under pipeline numbers: 100 = x00 (the exit cheers, among the
+sound effects; no subtitles, transcribed from the Czech), 101 = x01 (edge remarks), 102 = x02 (death
 lines), 103 = x03 (idle chatter), 104 = restored (`PACKAGES` in lib/types.ts). `pack` writes them under their own
 names and `?voice=en` loads them too. Lines both fish say together use the `both` voice: the small fish's voice with
 the big fish's mixed over it (a crowd entry naming an existing `speaker`, so no new voice).

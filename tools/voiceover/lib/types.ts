@@ -191,7 +191,7 @@ export interface TakeMeta {
 
 export const roomId = (room: number): string => String(room).padStart(3, '0');
 /** Sound packages played in any room, voiced under these pipeline numbers (script/101.json…). */
-export const PACKAGES: Readonly<Record<number, string>> = { 101: 'x01', 102: 'x02', 103: 'x03', 104: 'restored' };
+export const PACKAGES: Readonly<Record<number, string>> = { 100: 'x00', 101: 'x01', 102: 'x02', 103: 'x03', 104: 'restored' };
 /** The game's own name for a room's or package's files ('025', 'x01', 'restored'). */
 export const pkgId = (room: number): string => PACKAGES[room] ?? roomId(room);
 /** A game file of a room or package: the FFT (subtitles) or its sound package (.ffs / .ffs2). */

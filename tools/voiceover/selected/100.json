@@ -1,0 +1,52 @@
+{
+  "jo-m-0": {
+    "take": "7b3841ce6a",
+    "recipe": "f353441322ae",
+    "auto": true
+  },
+  "jo-m-1": {
+    "take": "b14ebef2ea",
+    "recipe": "a0b402163113",
+    "auto": true
+  },
+  "jo-m-2": {
+    "take": "7e4f40766b",
+    "recipe": "14af60ed9f28",
+    "auto": true
+  },
+  "jo-m-3": {
+    "take": "33f11fadec",
+    "recipe": "8f7ae7dd1eee",
+    "auto": true
+  },
+  "jo-m-4": {
+    "take": "94dba6da22",
+    "recipe": "92985ebd19db",
+    "auto": true
+  },
+  "jo-v-0": {
+    "take": "a8a89f6586",
+    "recipe": "a1959f9bf940",
+    "auto": true
+  },
+  "jo-v-1": {
+    "take": "7d502026fa",
+    "recipe": "f33e8c4ca2e1",
+    "auto": true
+  },
+  "jo-v-2": {
+    "take": "711e7327d5",
+    "recipe": "8458e191762b",
+    "auto": true
+  },
+  "jo-v-3": {
+    "take": "524b656f70",
+    "recipe": "88595b17ca54",
+    "auto": true
+  },
+  "jo-v-4": {
+    "take": "a9b4b418ce",
+    "recipe": "2c1818d065c5",
+    "auto": true
+  }
+}
