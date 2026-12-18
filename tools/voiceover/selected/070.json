@@ -105,9 +105,9 @@
     "approved": "2026-12-07T16:59:25.928Z"
   },
   "disk-v-pozor": {
-    "take": "75f26493be",
-    "recipe": "c82e1b41998c",
-    "approved": "2026-12-07T16:59:25.928Z"
+    "take": "500b4a02ec",
+    "recipe": "56badda97686",
+    "auto": true
   },
   "disk-v-tady": {
     "take": "61bea03198",

@@ -21,8 +21,8 @@
     "tet-m-usudek": {
       "speaker": "small",
       "cz": "Ale každý si může udělat úsudek sám.",
-      "text": "But everybody can judge for himself.",
-      "tagged": "[pointedly] But everybody can judge for himself.",
+      "text": "But everybody can judge for themselves.",
+      "tagged": "[pointedly] But everybody can judge for themselves.",
       "czSec": 2.69,
       "note": "Czech: very quick (z +1.8): pointed"
     },

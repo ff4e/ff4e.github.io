@@ -175,9 +175,9 @@
     "approved": "2026-11-21T23:59:32.176Z"
   },
   "kuf-m-dodilny": {
-    "take": "fac53568c5",
-    "recipe": "b9f0e93bd74a",
-    "approved": "2026-12-06T20:24:10.143Z"
+    "take": "6ae88f9b43",
+    "recipe": "fcf927e66658",
+    "auto": true
   },
   "kuf-m-je": {
     "take": "3e245c5c6b",

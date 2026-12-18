@@ -76,8 +76,9 @@
       "speaker": "small",
       "cz": "Pokračuj!",
       "text": "Go on!",
-      "tagged": "[eagerly] Go on!",
-      "czSec": 1.17
+      "tagged": "[ironically] Go on!",
+      "czSec": 1.17,
+      "note": "2026-12-18 studio: tags \"[eagerly] Go on!\" -> \"[ironically] Go on!\""
     },
     "ob-v-napad": {
       "speaker": "big",
@@ -138,8 +139,8 @@
     "ob-m-pst": {
       "speaker": "small",
       "cz": "Pssst, neruš hráče, přemýšlí...",
-      "text": "Shhh, don't disturb the player. He is thinking again...",
-      "tagged": "[whispering] Shhh, don't disturb the player. He is thinking again...",
+      "text": "Shhh, don't disturb the player. They're thinking again...",
+      "tagged": "[whispering] Shhh, don't disturb the player. They're thinking again...",
       "czSec": 3.25
     },
     "ob-m-hlavu": {
@@ -180,8 +181,8 @@
     "ob-m-ceka": {
       "speaker": "small",
       "cz": "On snad čeká, že to vyřešíme za něj?!",
-      "text": "Does he expect us to solve it for him?!",
-      "tagged": "[indignantly] Does he expect us to solve it for him?!",
+      "text": "Do they expect us to solve it for them?!",
+      "tagged": "[indignantly] Do they expect us to solve it for them?!",
       "czSec": 3.45
     },
     "ob-v-nerus": {

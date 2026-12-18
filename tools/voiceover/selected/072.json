@@ -36,9 +36,9 @@
     "approved": "2026-12-07T17:02:42.020Z"
   },
   "sc-v-casopis": {
-    "take": "12c966d69c",
-    "recipe": "1f50f6b0ad7c",
-    "approved": "2026-12-07T17:02:42.020Z"
+    "take": "bf5f31353d",
+    "recipe": "6419b0fcfcb5",
+    "auto": true
   },
   "sc-v-darek": {
     "take": "9692060335",

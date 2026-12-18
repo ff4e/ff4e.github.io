@@ -55,7 +55,8 @@
   "smrt-m-posmrtny": {
     "take": "e0cac7af73",
     "recipe": "aa377e928033",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:53:08.318Z"
   },
   "smrt-m-psst": {
     "take": "b92b0efebf",
@@ -72,7 +73,8 @@
   "smrt-m-zahrobi": {
     "take": "cf9dbaea89",
     "recipe": "41e68e68dd09",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:53:08.318Z"
   },
   "smrt-v-0": {
     "take": "e8a46b19dd",
@@ -132,7 +134,7 @@
   "smrt-v-posmrtny": {
     "take": "e0cac7af73",
     "recipe": "0912e21fee0a",
-    "auto": true
+    "approved": "2026-12-18T19:52:35.205Z"
   },
   "smrt-v-restart": {
     "take": "7dd6093084",
@@ -143,7 +145,8 @@
   "smrt-v-zahrobi": {
     "take": "f712ee0ea2",
     "recipe": "b651af8be42b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-18T19:53:08.318Z"
   },
   "smrt-x-obe": {
     "take": "99cacdab0e",

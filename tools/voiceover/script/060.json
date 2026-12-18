@@ -93,16 +93,16 @@
     "zav-m-hrac": {
       "speaker": "small",
       "cz": "Hele, náš hráč už se nabažil barviček.",
-      "text": "Look, our player's obviously had his fill of colors.",
-      "tagged": "[mockingly] Look, our player's obviously had his fill of colors.",
+      "text": "Look, our player's obviously had their fill of colors.",
+      "tagged": "[mockingly] Look, our player's obviously had their fill of colors.",
       "czSec": 3.7,
       "note": "After several restarts. Czech: low (z -1.4): a mocking aside"
     },
     "zav-v-zachranit": {
       "speaker": "big",
       "cz": "Teď by nás pro změnu mohl zkusit zachránit.",
-      "text": "Maybe now he could try to save us for a change.",
-      "tagged": "[sarcastically] Maybe now he could try to save us for a change.",
+      "text": "Maybe now they could try to save us for a change.",
+      "tagged": "[sarcastically] Maybe now they could try to save us for a change.",
       "czSec": 3.24,
       "note": "Czech: narrow (z -1.1), loud (z +1.5): sarcastic"
     }

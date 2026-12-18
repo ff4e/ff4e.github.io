@@ -110,8 +110,9 @@
   "pkg": "001",
   "sound": "1st-m-nechtoho",
   "speaker": "small fish",
-  "en": "Oh, stop it. We’ll tell him in the next level.",
-  "en1998": "Oh, stop it. We’ll tell him in the next level."
+  "en": "Oh, stop it. We’ll tell them in the next level.",
+  "en1998": "Oh, stop it. We’ll tell him in the next level.",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "001/1st-v-takdobre": {
   "pkg": "001",
@@ -409,9 +410,10 @@
   "pkg": "002",
   "sound": "kuf-m-dodilny",
   "speaker": "small fish",
-  "en": "Come on, let’s take the player into the workshop and show him the safety rules.",
+  "en": "Come on, let’s take the player into the workshop and show them the safety rules.",
   "en1998": "Come on, let’s take the player into the workshop and show him the work safety regulations.",
-  "source": "voice:gpt-6.2-astra"
+  "source": "voice:gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "002/kuf-v-napad": {
   "pkg": "002",
@@ -9823,17 +9825,19 @@
   "pkg": "060",
   "sound": "zav-m-hrac",
   "speaker": "small fish",
-  "en": "Look, our player’s obviously had his fill of colors.",
+  "en": "Look, our player’s obviously had their fill of colors.",
   "en1998": "Look, our player obviously satiated his need for colors.",
-  "source": "gpt-6.2-astra"
+  "source": "gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "060/zav-v-zachranit": {
   "pkg": "060",
   "sound": "zav-v-zachranit",
   "speaker": "big fish",
-  "en": "Maybe now he could try to save us for a change.",
+  "en": "Maybe now they could try to save us for a change.",
   "en1998": "Maybe he could try to save us instead now.",
-  "source": "gpt-6.2-astra"
+  "source": "gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "061/tru-v-nasly": {
   "pkg": "061",
@@ -9893,17 +9897,19 @@
   "pkg": "061",
   "sound": "tru-v-stacit",
   "speaker": "big fish",
-  "en": "But I did tell him. That should be enough.",
+  "en": "But I did tell them. That should be enough.",
   "en1998": "But I have let him know. This could be enough.",
-  "source": "review"
+  "source": "review",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "061/tru-m-zpochybnit": {
   "pkg": "061",
   "sound": "tru-m-zpochybnit",
   "speaker": "small fish",
-  "en": "But I have cast doubt on it. This could confuse him.",
+  "en": "But I have cast doubt on it. This could confuse them.",
   "en1998": "But I have casted doubts on it. This could confuse him.",
-  "source": "review"
+  "source": "review",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "061/tru-v-nejspis": {
   "pkg": "061",
@@ -10468,9 +10474,10 @@
   "pkg": "065",
   "sound": "tet-m-usudek",
   "speaker": "small fish",
-  "en": "But everybody can judge for himself.",
+  "en": "But everybody can judge for themselves.",
   "en1998": "But everybody can see it for himself.",
-  "source": "gpt-6.2-astra"
+  "source": "gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "065/tet-v-myslim": {
   "pkg": "065",
@@ -11307,9 +11314,10 @@
   "pkg": "070",
   "sound": "disk-v-pozor",
   "speaker": "big fish",
-  "en": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we dumped them onto his desktop.",
+  "en": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we dumped them onto their desktop.",
   "en1998": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we pour them on his desktop.",
-  "source": "gpt-6.2-astra"
+  "source": "gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "070/disk-m-ukol": {
   "pkg": "070",
@@ -11550,8 +11558,9 @@
   "pkg": "072",
   "sound": "sc-v-casopis",
   "speaker": "big fish",
-  "en": "Especially if he doesn’t know the computer games magazine Score.",
-  "en1998": "Especially if he doesn’t know the computer games magazine Score."
+  "en": "Especially if they don’t know the computer games magazine Score.",
+  "en1998": "Especially if he doesn’t know the computer games magazine Score.",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "072/sc-m-pst": {
   "pkg": "072",
@@ -11968,8 +11977,9 @@
   "pkg": "x03",
   "sound": "ob-m-pst",
   "speaker": "small fish",
-  "en": "Shhh, don’t disturb the player. He is thinking again...",
-  "en1998": "Shhh, don’t disturb the player. He is thinking again..."
+  "en": "Shhh, don’t disturb the player. They’re thinking again...",
+  "en1998": "Shhh, don’t disturb the player. He is thinking again...",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "x03/ob-m-hlavu": {
   "pkg": "x03",
@@ -12012,9 +12022,10 @@
   "pkg": "x03",
   "sound": "ob-m-ceka",
   "speaker": "small fish",
-  "en": "Does he expect us to solve it for him?!",
+  "en": "Do they expect us to solve it for them?!",
   "en1998": "Does he expect us to solve ourselves?",
-  "source": "gpt-6.2-astra"
+  "source": "gpt-6.2-astra",
+  "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
  "x03/ob-v-nerus": {
   "pkg": "x03",

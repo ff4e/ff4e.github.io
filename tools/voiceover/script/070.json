@@ -181,8 +181,8 @@
     "disk-v-pozor": {
       "speaker": "big",
       "cz": "Hlavně si musíme dát pozor, abychom je neodnesli i s disketou. To by se nám hráč poděkoval, kdybychom mu je vysypali na desktop.",
-      "text": "Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto his desktop.",
-      "tagged": "[seriously] Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto his desktop.",
+      "text": "Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto their desktop.",
+      "tagged": "[seriously] Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto their desktop.",
       "czSec": 8.92,
       "note": "Czech: a pause: serious"
     },

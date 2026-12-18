@@ -157,7 +157,7 @@ function english(list: number[], dry: boolean): void {
     let n = 0;
     for (const [id, l] of Object.entries(script.lines)) {
       const en = reviewedEnglish(room, id);
-      if (en === undefined || en === l.text) continue;
+      if (en === undefined || en === l.text || l.ownText) continue;
       const tagged = retag(l.tagged, l.text, en);
       if (!tagged) { byHand.push(`${id} (room ${room})\n    now: ${l.tagged}\n    new: ${en}`); continue; }
       l.text = en;

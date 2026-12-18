@@ -69,8 +69,8 @@
     "sc-v-casopis": {
       "speaker": "big",
       "cz": "Zvlášť jestli nezná počítačový časopis SCORE.",
-      "text": "Especially if he doesn't know the computer games magazine Score.",
-      "tagged": "[pointedly] Especially if he doesn't know the computer games magazine Score.",
+      "text": "Especially if they don't know the computer games magazine Score.",
+      "tagged": "[pointedly] Especially if they don't know the computer games magazine Score.",
       "czSec": 4.04,
       "note": "Czech: high (z +1.1), loud, slow (z -1.1): pointed"
     },

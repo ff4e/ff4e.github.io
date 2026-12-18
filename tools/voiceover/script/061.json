@@ -61,16 +61,16 @@
     "tru-v-stacit": {
       "speaker": "big",
       "cz": "Však jsem mu to řekl. To by mu mohlo stačit.",
-      "text": "But I did tell him. That should be enough.",
-      "tagged": "[dismissively] But I did tell him. That should be enough.",
+      "text": "But I did tell them. That should be enough.",
+      "tagged": "[dismissively] But I did tell them. That should be enough.",
       "czSec": 3.82,
       "note": "Czech: low (z -1.2), quiet, a pause: dismissive"
     },
     "tru-m-zpochybnit": {
       "speaker": "small",
       "cz": "Jenže já jsem to zpochybnila. To by jej mohlo zmást.",
-      "text": "But I have cast doubt on it. This could confuse him.",
-      "tagged": "[pointedly] But I have cast doubt on it. This could confuse him.",
+      "text": "But I have cast doubt on it. This could confuse them.",
+      "tagged": "[pointedly] But I have cast doubt on it. This could confuse them.",
       "czSec": 4.37,
       "note": "Czech: low (z -1.6), a pause: pointed"
     },

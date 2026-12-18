@@ -6,9 +6,9 @@
     "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-m-hrac": {
-    "take": "a05cba51b5",
-    "recipe": "586f723afd33",
-    "approved": "2026-12-07T20:51:30.075Z"
+    "take": "a0b7e8fbd0",
+    "recipe": "ade740d53a36",
+    "auto": true
   },
   "zav-m-kameny": {
     "take": "2f548fade2",
@@ -58,10 +58,9 @@
     "approved": "2026-12-07T20:51:30.075Z"
   },
   "zav-v-zachranit": {
-    "take": "fa3a9acef7",
-    "recipe": "2dc61d170b05",
-    "auto": true,
-    "approved": "2026-12-07T20:51:30.075Z"
+    "take": "a0b7e8fbd0",
+    "recipe": "bde4ce35d061",
+    "auto": true
   },
   "zav-v-zaval": {
     "take": "959575bec4",

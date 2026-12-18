@@ -181,8 +181,8 @@
     "kuf-m-dodilny": {
       "speaker": "small",
       "cz": "Pojď, vezmeme hráče do dílny a ukážeme mu pravidla bezpečnosti práce.",
-      "text": "Come on, let's take the player into the workshop and show him the safety rules.",
-      "tagged": "[upbeat] Come on, let's take the player into the workshop and show him the safety rules.",
+      "text": "Come on, let's take the player into the workshop and show them the safety rules.",
+      "tagged": "[upbeat] Come on, let's take the player into the workshop and show them the safety rules.",
       "czSec": 5.02,
       "note": "Czech: loud (z +1.4), quick: keen to move on | 2026-11-22 studio: tags \"[eagerly] Come on, let's take the player into the workshop and show him the work safety regulations.\" -> \"[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.\""
     },

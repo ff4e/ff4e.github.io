@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.461,
+  "creditsPerChar": 0.46,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1974,6 +1974,20 @@
       "usedBefore": 92075,
       "usedAfter": 92082,
       "charsSent": 16
+    },
+    {
+      "at": "2026-12-18T19:54:53.408Z",
+      "command": "studio 103 ob-m-pokracuj",
+      "usedBefore": 92082,
+      "usedAfter": 92131,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-18T20:00:48.822Z",
+      "command": "generate 1 2 60 61 65 70 72 103 --line 1st-m-nechtoho,kuf-m-dodilny,zav-m-hrac,zav-v-zachranit,tru-v-stacit,tru-m-zpochybnit,tet-m-usudek,disk-v-pozor,sc-v-casopis,ob-m-pst,ob-m-ceka --max-credits 2000",
+      "usedBefore": 92131,
+      "usedAfter": 93708,
+      "charsSent": 3583
     }
   ]
 }
