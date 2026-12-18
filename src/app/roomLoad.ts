@@ -23,7 +23,7 @@ import { enhancedArtActive, graphics } from './renderSettings.js';
 import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
-import { englishVoicesRequested, fetchEnglishVoices, withSubtitles, withVoiceLengths } from '../audio/voiceLanguage.js';
+import { englishFft, englishVoicesRequested, fetchEnglishVoices } from '../audio/voiceLanguage.js';
 import { parseFfr } from '../data/ffr.js';
 import { parseFft } from '../data/fft.js';
 import {
@@ -290,7 +290,7 @@ export async function requireSoundPkg(
   // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
   const en = englishVoicesRequested() ? await fetchEnglishVoices(id) : null;
   if (en?.supplementFft) await audio.loadGlobal(`${id}-en`, en.supplementFft, en.body); // looked up before `id`
-  else if (en) Object.assign(pkg, { body: en.body, fft: withSubtitles(withVoiceLengths(pkg.fft, en.lengths), en.subtitles) });
+  else if (en) Object.assign(pkg, { body: en.body, fft: englishFft(pkg.fft, en) });
   // Awaited: installing a staged package DECODES all of it, and a global that is
   // "loaded" before its segments exist would answer `has()` for lines it cannot play.
   await audio.loadGlobal(id, pkg.fft, pkg.body);
@@ -455,15 +455,9 @@ export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Ar
   let buf = await pending;
   if (curNum !== num) return;
   // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
-  if (englishVoicesRequested()) {
-    const en = await fetchEnglishVoices(nnn);
-    if (curNum !== num) return;
-    if (en) {
-      buf = en.body;
-      fftBytes = withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
-      setFftEntries(parseFft(fftBytes));
-    }
-  }
+  const en = englishVoicesRequested() ? await fetchEnglishVoices(nnn) : null;
+  if (curNum !== num) return;
+  if (en) { [buf, fftBytes] = [en.body, englishFft(fftBytes, en)]; setFftEntries(parseFft(fftBytes)); }
   // Decoded first, installed second, with the room test in between — because installing a
   // staged package decodes all of it (AudioEngine.prepare) and that is 50-100 ms in which
   // the player can enter a DIFFERENT room. Before the voices were compressed the install

@@ -74,6 +74,10 @@ export function withSubtitles(fftBytes: Uint8Array, subtitles: Readonly<Record<s
   return out;
 }
 
+/** The FFT as English voices need it: their lengths and, where the wording changed, their subtitles. */
+export const englishFft = (fftBytes: Uint8Array, en: { lengths: Record<string, number>; subtitles: Record<string, string> }): Uint8Array =>
+  withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
+
 /**
  * The English package of a room and its length table, or null when it has none — absence is
  * the design (only rooms someone has packed have one), so the room keeps its Czech voices.
