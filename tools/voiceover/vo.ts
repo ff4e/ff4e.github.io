@@ -32,7 +32,7 @@ import { isApproved, isVoiceApproved } from './lib/recipe.js';
 import { loadCast, loadScript, loadSelected, saveCast, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
 import { studio } from './lib/studio.js';
 import { packRoom } from './lib/pack.js';
-import type { RoomScript } from './lib/types.js';
+import { PACKAGES, type RoomScript } from './lib/types.js';
 import { designVoice, dropVoice, ensureVoices, pickVoice } from './lib/voices.js';
 import { whisperAvailable } from './lib/whisper.js';
 
@@ -122,9 +122,9 @@ async function generate(rs: number[]): Promise<void> {
 
 function init(room: number): void {
   if (existsSync(scriptPath(room))) throw new Error(`${scriptPath(room)} exists — edit it instead`);
-  const desc = roomByNumber(room);
-  if (!desc) throw new Error(`no room ${room}`);
-  const script: RoomScript = { room, name: desc.jmeno, lines: {}, scenes: [] };
+  const name = PACKAGES[room] ?? roomByNumber(room)?.jmeno;
+  if (!name) throw new Error(`no room ${room}`);
+  const script: RoomScript = { room, name, lines: {}, scenes: [] };
   for (const e of fftEntries(room)) {
     const text = reviewedEnglish(room, e.name) ?? vectorSubtitleText(e.en.text).replace(/\u2019/g, "'").replace(/\u2026/g, '...').trim();
     if (!text) continue; // grunts, songs, effects: the Czech sound stays

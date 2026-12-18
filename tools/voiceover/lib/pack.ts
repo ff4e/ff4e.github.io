@@ -21,7 +21,7 @@ import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
 import { fftEntries } from './czech.js';
 import { loadCast, loadScript, loadSelected } from './store.js';
-import { REPO_DIR, roomId } from './types.js';
+import { REPO_DIR, pkgFile, pkgId } from './types.js';
 
 export const PACK_DIR = join(REPO_DIR, 'public', 'data', 'Sound', 'en');
 
@@ -36,8 +36,8 @@ function aac(src: string, tmp: string): Uint8Array {
 
 export function packRoom(room: number): { english: number; czech: number; file: string } {
   buildRoom(room);
-  const nnn = roomId(room);
-  const czech = new Uint8Array(readFileSync(join(REPO_DIR, 'public', 'data', 'Sound', `${nnn}.ffs2`)));
+  const nnn = pkgId(room);
+  const czech = new Uint8Array(readFileSync(pkgFile(room, 'ffs2')));
   const index = parseFfs2(czech);
   const sel = loadSelected(room);
   const cast = loadCast();

@@ -85,9 +85,11 @@ export interface VoiceSpec {
   /**
    * More design previews that say every line of this character together with its own voice, mixed
    * into a small crowd (`crowdMix` in audio.ts). Each is put on the account only while it speaks,
-   * so a crowd costs no voice slots. Part of the line recipe: changing it re-records the lines.
+   * so a crowd costs no voice slots. A `speaker` entry is another cast voice already on the account
+   * (the big fish for "both fish"): no voice is created and the voices are mixed plainly, without
+   * the pitch-shifted copies. Part of the line recipe: changing it re-records the lines.
    */
-  crowd?: Array<{ generatedVoiceId: string; note?: string }>;
+  crowd?: Array<{ generatedVoiceId?: string; note?: string; speaker?: string }>;
   history?: Array<Omit<VoiceSpec, 'history'> & { retired: string }>;
 }
 
@@ -182,4 +184,12 @@ export interface TakeMeta {
 }
 
 export const roomId = (room: number): string => String(room).padStart(3, '0');
+/** Sound packages played in any room, voiced under these pipeline numbers (script/101.json…). */
+export const PACKAGES: Readonly<Record<number, string>> = { 101: 'x01', 102: 'x02', 103: 'x03', 104: 'restored' };
+/** The game's own name for a room's or package's files ('025', 'x01', 'restored'). */
+export const pkgId = (room: number): string => PACKAGES[room] ?? roomId(room);
+/** A game file of a room or package: the FFT (subtitles) or its sound package (.ffs / .ffs2). */
+export const pkgFile = (room: number, ext: 'fft' | 'ffs' | 'ffs2'): string =>
+  pkgId(room) === 'restored' ? join(REPO_DIR, 'public', 'restored', `restored.${ext}`)
+    : join(REPO_DIR, 'public', 'data', ext === 'fft' ? 'Title' : 'Sound', `${pkgId(room)}.${ext}`);
 export const roomCache = (room: number): string => join(CACHE_DIR, roomId(room));

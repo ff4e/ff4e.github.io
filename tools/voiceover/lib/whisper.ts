@@ -63,7 +63,9 @@ const SAME: Readonly<Record<string, string>> = { check: 'czech', will: "we'll", 
   // room 24: the FFT's plural "nonsenses", heard as a possessive
   "nonsense's": 'nonsenses',
   // room 26: a drawn-out "Oh, noo..."
-  noo: 'no' };
+  noo: 'no',
+  // the death and chatter packages: drawn-out words written short
+  nooo: 'no', hmmm: 'hmm', hellooo: 'hello' };
 // rooms 19 and 21: names and shouted calls as Whisper writes them
 Object.assign(SAME as Record<string, string>, {
   lemary: 'lemury', lemure: 'lemury', demicles: 'demikuls', fisherman: 'fishermen', "dragon's": 'dragons',

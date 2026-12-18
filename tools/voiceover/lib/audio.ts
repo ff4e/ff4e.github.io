@@ -53,19 +53,19 @@ export const seconds = (pcm: Pcm): number => pcm.data.length / pcm.rate;
  * escargot line: at up to 120 ms it heard "need extra books" for "mean escargots".
  * Writes `out` (mp3); the files must be in the same order every time for a take to be repeatable.
  */
-export function crowdMix(files: readonly string[], out: string): void {
+export function crowdMix(files: readonly string[], out: string, copies = true): void {
   if (files.length < 2) throw new Error('crowdMix needs at least two voices');
   const voices = files.map((_, k) => `[${k}]aresample=44100,adelay=${[0, 18, 35, 50][k] ?? 50 + 15 * k},volume=${[1, 0.85, 0.8, 0.75][k] ?? 0.7}[v${k}]`);
   const n = files.length;
   // asetrate raises pitch and speed together; atempo gives the speed back.
-  const copies = [`[${n}]aresample=44100,asetrate=44100*1.12,aresample=44100,atempo=0.95,adelay=10,volume=0.5[p0]`,
+  const extra = !copies ? [] : [`[${n}]aresample=44100,asetrate=44100*1.12,aresample=44100,atempo=0.95,adelay=10,volume=0.5[p0]`,
     `[${n + 1}]aresample=44100,asetrate=44100*0.95,aresample=44100,atempo=1.02,adelay=28,volume=0.5[p1]`];
-  const graph = [...voices, ...copies, `${files.map((_, k) => `[v${k}]`).join('')}[p0][p1]amix=inputs=${n + 2}:normalize=0,alimiter=limit=0.9,loudnorm=I=-18:TP=-2[o]`].join(';');
+  const graph = [...voices, ...extra, `${files.map((_, k) => `[v${k}]`).join('')}${copies ? '[p0][p1]' : ''}amix=inputs=${n + (copies ? 2 : 0)}:normalize=0,alimiter=limit=0.9,loudnorm=I=-18:TP=-2[o]`].join(';');
   mkdirSync(dirname(out), { recursive: true });
   const dir = mkdtempSync(join(tmpdir(), 'vo-crowd-'));
   try {
     const tmp = join(dir, 'crowd.mp3');
-    execFileSync('ffmpeg', ['-v', 'error', '-y', ...files.flatMap((f) => ['-i', f]), '-i', files[0]!, '-i', files[files.length - 1]!,
+    execFileSync('ffmpeg', ['-v', 'error', '-y', ...files.flatMap((f) => ['-i', f]), ...(copies ? ['-i', files[0]!, '-i', files[files.length - 1]!] : []),
       '-filter_complex', graph, '-map', '[o]', '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', tmp], { stdio: ['ignore', 'ignore', 'pipe'] });
     execFileSync('cp', [tmp, out]);
   } finally {

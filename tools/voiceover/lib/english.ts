@@ -9,7 +9,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { REPO_DIR, roomId } from './types.js';
+import { REPO_DIR, pkgId } from './types.js';
 
 export const ENGLISH_PATH = join(REPO_DIR, 'tools', 'subtitle-review', 'english.json');
 
@@ -23,7 +23,7 @@ export const scriptText = (display: string): string => display.replace(/\u2019/g
 /** The reviewed English of one line in script form, or undefined when there is no review file or no entry. */
 export function reviewedEnglish(room: number, sound: string): string | undefined {
   if (cache === undefined) cache = existsSync(ENGLISH_PATH) ? JSON.parse(readFileSync(ENGLISH_PATH, 'utf8')) as Record<string, EnglishEntry> : null;
-  const e = cache?.[`${roomId(room)}/${sound}`];
+  const e = cache?.[`${pkgId(room)}/${sound}`];
   return e ? scriptText(e.en) : undefined;
 }
 

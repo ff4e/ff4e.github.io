@@ -361,6 +361,14 @@
       "tagged": "[triumphantly] hours!",
       "czSec": 1.04,
       "note": "Ends the count; the subtitle \"To be specific, it took you @ hours!\" is shown on this one. Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin."
+    },
+    "z-o-blahoprejeme": {
+      "speaker": "both",
+      "cz": "BLAHOPŘEJEME!!!",
+      "text": "CONGRATULATIONS!!!",
+      "tagged": "[cheering] CONGRATULATIONS!!!",
+      "czSec": 2.29,
+      "note": "Both fish together (talker 3), the game's last line."
     }
   },
   "scenes": [
@@ -767,6 +775,16 @@
         0
       ],
       "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "ending-c",
+      "lines": [
+        "z-o-blahoprejeme"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/zaver.ts — addd(2, z-o-blahoprejeme, 3): both fish"
     }
   ]
 }

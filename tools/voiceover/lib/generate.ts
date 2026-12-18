@@ -151,7 +151,7 @@ async function addCrowd(c: { line: string; file: string; tagged: string; descrip
     const parts = [join(dir, 'lead.mp3')];
     copyFileSync(c.file, parts[0]!);
     for (const [k, m] of c.crowd.entries()) {
-      const voiceId = await createVoice(`FF4E crowd ${k}`, c.description, m.generatedVoiceId);
+      const voiceId = m.speaker ? cast.voices[m.speaker]!.voiceId : await createVoice(`FF4E crowd ${k}`, c.description, m.generatedVoiceId!);
       try {
         const r = await budget.spend(c.tagged.length, () => dialogue([{ text: c.tagged, voice_id: voiceId }], cast.model, cast.dialogue, seed));
         const raw = join(dir, `raw${k}.mp3`);
@@ -160,10 +160,10 @@ async function addCrowd(c: { line: string; file: string; tagged: string; descrip
         encode(trimSilence(decode(raw), 45, CLIP_LEAD, CLIP_TAIL), part);
         parts.push(part);
       } finally {
-        await deleteVoice(voiceId);
+        if (!m.speaker) await deleteVoice(voiceId);
       }
     }
-    crowdMix(parts, c.file);
+    crowdMix(parts, c.file, c.crowd.some((m) => !m.speaker));
     console.log(`    ${c.line.padEnd(22)} + crowd of ${c.crowd.length}`);
   } finally {
     rmSync(dir, { recursive: true, force: true });

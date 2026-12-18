@@ -287,6 +287,9 @@ export async function requireSoundPkg(
   deferred = false,
 ): Promise<void> {
   const pkg = await fetchSoundPkg(fftUrl, bodyUrl, what, deferred);
+  // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
+  const en = englishVoicesRequested() ? await fetchEnglishVoices(id) : null;
+  if (en) Object.assign(pkg, { body: en.body, fft: withVoiceLengths(pkg.fft, en.lengths) });
   // Awaited: installing a staged package DECODES all of it, and a global that is
   // "loaded" before its segments exist would answer `has()` for lines it cannot play.
   await audio.loadGlobal(id, pkg.fft, pkg.body);

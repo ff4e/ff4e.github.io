@@ -163,6 +163,13 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 4. Add new characters to cast.json with `voice design` / `voice pick`.
 5. `status`, `generate`, `studio`, `build`, `export`.
 
+## Packages outside the rooms
+
+The fish lines any room can play are scripted under pipeline numbers: 101 = x01 (edge remarks), 102 = x02 (death
+lines), 103 = x03 (idle chatter), 104 = restored (`PACKAGES` in lib/types.ts). `pack` writes them under their own
+names and `?voice=en` loads them too. Lines both fish say together use the `both` voice: the small fish's voice with
+the big fish's mixed over it (a crowd entry naming an existing `speaker`, so no new voice).
+
 ## When the reviewed English changes
 
 `npm run vo -- english [--dry-run]` brings the scripts up to `tools/subtitle-review/english.json`. A line whose tags

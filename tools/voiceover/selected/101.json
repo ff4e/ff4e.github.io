@@ -1,0 +1,42 @@
+{
+  "cil-m-hlaska0": {
+    "take": "aaa5725c3e",
+    "recipe": "f5baa63ca731",
+    "auto": true
+  },
+  "cil-m-hlaska1": {
+    "take": "e5e33b021d",
+    "recipe": "a7da5cd543d2",
+    "auto": true
+  },
+  "cil-m-hlaska2": {
+    "take": "52b1fd446e",
+    "recipe": "1b9aeca427d2",
+    "auto": true
+  },
+  "cil-m-hlaska3": {
+    "take": "69f7448608",
+    "recipe": "8996738857d1",
+    "auto": true
+  },
+  "cil-v-hlaska0": {
+    "take": "b1ec549ad5",
+    "recipe": "f872d4e0f71a",
+    "auto": true
+  },
+  "cil-v-hlaska1": {
+    "take": "aff85bb0fe",
+    "recipe": "b2849be138b1",
+    "auto": true
+  },
+  "cil-v-hlaska2": {
+    "take": "5177e13c4a",
+    "recipe": "a0ee349acf98",
+    "auto": true
+  },
+  "cil-v-hlaska3": {
+    "take": "7412bda073",
+    "recipe": "c3cefa985c31",
+    "auto": true
+  }
+}

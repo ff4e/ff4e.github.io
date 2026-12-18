@@ -7,10 +7,10 @@ import { join } from 'node:path';
 import { decodeSound, FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { parseFft, type FftEntry } from '../../../src/data/fft.js';
 import { decode, encode, envelopeDb, pitchStats, quietRuns, seconds, type Pcm } from './audio.js';
-import { REPO_DIR, roomCache, roomId } from './types.js';
+import { pkgFile, pkgId, roomCache } from './types.js';
 
 export function fftEntries(room: number): FftEntry[] {
-  return parseFft(readFileSync(join(REPO_DIR, 'public', 'data', 'Title', `${roomId(room)}.fft`)));
+  return parseFft(readFileSync(pkgFile(room, 'fft')));
 }
 
 /** The Czech line as a wav in the cache (decoded once from the original package). */
@@ -18,8 +18,8 @@ export function czechWav(room: number, line: string): string {
   const out = join(roomCache(room), 'cz', `${line}.wav`);
   if (existsSync(out)) return out;
   const e = fftEntries(room).find((x) => x.name === line);
-  if (!e) throw new Error(`${line} is not in ${roomId(room)}.fft`);
-  const ffs = readFileSync(join(REPO_DIR, 'public', 'data', 'Sound', `${roomId(room)}.ffs`));
+  if (!e) throw new Error(`${line} is not in ${pkgId(room)}.fft`);
+  const ffs = readFileSync(pkgFile(room, 'ffs'));
   const s16 = decodeSound(ffs, e.zvuk, e.delka);
   const data = new Float32Array(s16.length);
   for (let i = 0; i < s16.length; i++) data[i] = s16[i]! / 32768;

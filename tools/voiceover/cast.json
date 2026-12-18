@@ -830,6 +830,10 @@
       "history": [],
       "local": {
         "voice": "Fred"
+      },
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:34:08.659Z"
       }
     },
     "grumpy-computer": {
@@ -865,6 +869,27 @@
       "approved": {
         "version": 1,
         "at": "2026-12-07T15:38:16.015Z"
+      }
+    },
+    "both": {
+      "version": 1,
+      "name": "FF4E small (both fish)",
+      "description": "A young woman in her twenties with a bright, clear, fairly high voice. Quick, lively and cheeky, with a playful sarcastic streak and lots of natural pitch movement. Spontaneous, expressive, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "What was that? Hey, wait for me, I'm going with you! Oh, stop it. Humans call it a backspace key. Wow, you moved it! I could never do that! Thanks, now I can go with you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "crowd": [
+        {
+          "speaker": "big",
+          "note": "the big fish says it with her"
+        }
+      ],
+      "note": "2026-12-18: lines the two fish say together (talker 3/50: ob-o-*, smrt-x-obe, z-o-blahoprejeme). The small fish's voice with the big fish's mixed over it (crowd speaker, no new voice). Composed only of approved voices, so approved with them.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:37:25.447Z"
       }
     }
   }
