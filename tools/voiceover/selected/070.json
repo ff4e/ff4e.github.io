@@ -138,5 +138,45 @@
     "recipe": "b7d4874ee08c",
     "auto": true,
     "approved": "2026-12-07T16:59:25.928Z"
+  },
+  "disk-x-au0": {
+    "take": "d62004775f",
+    "recipe": "b7187cf9c253",
+    "auto": true
+  },
+  "disk-x-au1": {
+    "take": "d62004775f",
+    "recipe": "7f91705e1e05",
+    "auto": true
+  },
+  "disk-x-au2": {
+    "take": "d62004775f",
+    "recipe": "9a21c20bcf7a",
+    "auto": true
+  },
+  "disk-x-jejda0": {
+    "take": "ecc26966b8",
+    "recipe": "859c1b0d42b6",
+    "auto": true
+  },
+  "disk-x-jejda1": {
+    "take": "ecc26966b8",
+    "recipe": "ca059286e501",
+    "auto": true
+  },
+  "disk-x-mazany": {
+    "take": "ecc26966b8",
+    "recipe": "7c256f2558e8",
+    "auto": true
+  },
+  "disk-x-nepohnes": {
+    "take": "d510e9c550",
+    "recipe": "57c428615de7",
+    "auto": true
+  },
+  "disk-x-uzne": {
+    "take": "fdcbf096b8",
+    "recipe": "9dac8d7f9a7c",
+    "auto": true
   }
 }

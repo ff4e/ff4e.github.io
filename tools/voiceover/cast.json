@@ -724,7 +724,11 @@
       "generatedVoiceId": "Vu4vljyKwE6KbDf6ZLYo",
       "voiceId": "Vu4vljyKwE6KbDf6ZLYo",
       "history": [],
-      "note": "2026-12-07: room 43 (SMETAK) — the plump jellyfish (meduza) jogging in place, who snaps at the fish philosophising about her: sm-x-meduza (\"I am jogging to lose weight, you fools!\"). A woman (\"abych zhubla\"). Czech: 185 Hz, slow (2.3 syl/s). Seed 4301: 192 / 227 / 227 Hz; picked #0, the closest to the Czech and word-perfect. One design run (256 credits); she has a single line, so one sample (26)."
+      "note": "2026-12-07: room 43 (SMETAK) — the plump jellyfish (meduza) jogging in place, who snaps at the fish philosophising about her: sm-x-meduza (\"I am jogging to lose weight, you fools!\"). A woman (\"abych zhubla\"). Czech: 185 Hz, slow (2.3 syl/s). Seed 4301: 192 / 227 / 227 Hz; picked #0, the closest to the Czech and word-perfect. One design run (256 credits); she has a single line, so one sample (26).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:08:08.289Z"
+      }
     },
     "silver-parrot": {
       "version": 1,
@@ -736,7 +740,11 @@
       "generatedVoiceId": "FQaznowPxvBJG1YbHWwv",
       "voiceId": "FQaznowPxvBJG1YbHWwv",
       "history": [],
-      "note": "2026-12-07: room 45 (KAJUTA1) — Polly, the stuffed parrot in the first mate's cabin, who heckles the fish with rolled Rs (\"Crrruel Captain Silverrrr...\", \"Polly wants a crrracker!\"). Not the German orderly parrot of room 11 (\"parrot\", kept in Czech): a different bird speaking English. Czech: a man croaking, mostly unvoiced (the pitch tracker finds voice on 7 of 16 lines, 123-162 Hz), a very wide range (29-37 st). Seed 4501: 276 / 294 / 269 Hz; seed 4502 (\"only a little higher than an ordinary man's voice\", \"not falsetto\"): 302 / 286 / 269 Hz, the shouted design text keeps it high. Picked 4502 #2: the lowest, the widest range (31.8 st, like the Czech) and word-perfect. Two design runs (536 credits); three samples (79). Its rolled-R lines are unchecked."
+      "note": "2026-12-07: room 45 (KAJUTA1) — Polly, the stuffed parrot in the first mate's cabin, who heckles the fish with rolled Rs (\"Crrruel Captain Silverrrr...\", \"Polly wants a crrracker!\"). Not the German orderly parrot of room 11 (\"parrot\", kept in Czech): a different bird speaking English. Czech: a man croaking, mostly unvoiced (the pitch tracker finds voice on 7 of 16 lines, 123-162 Hz), a very wide range (29-37 st). Seed 4501: 276 / 294 / 269 Hz; seed 4502 (\"only a little higher than an ordinary man's voice\", \"not falsetto\"): 302 / 286 / 269 Hz, the shouted design text keeps it high. Picked 4502 #2: the lowest, the widest range (31.8 st, like the Czech) and word-perfect. Two design runs (536 credits); three samples (79). Its rolled-R lines are unchecked.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:08:23.733Z"
+      }
     },
     "captain-skull": {
       "version": 1,
@@ -749,9 +757,9 @@
       "voiceId": "5K1i56ntdHoa4bF6uICy",
       "note": "2026-12-07: room 50 (VLADOVA) — the talking skull in the captain's cabin, a scarf over its empty eye socket, chattering to the fish (vl-leb-kecy0-4). Czech: 108-125 Hz (median ~118), 9-18 st, unhurried. Seed 5001: 99 / 159 / 130 Hz, all word-perfect. Picked #2: 130 Hz, 14.4 st, the nearest to the Czech that stays clear of the big fish (~100 Hz). One design run (~270 credits); three samples (145).",
       "history": [],
-      "feedback": {
-        "note": "The Czech original was more charismatic; the voice should speak more loudly. Redesigned (seed 5004: 116 / 162 / 115 Hz) with \"projects loudly, great charisma and swagger\"; the line tags now start with \"loudly\". Candidates: previews 0 and 2. Then: \"can you make there some accent? It's too polished.\" Seed 5005 with a thick West Country pirate accent, rough and gravelly: 84 / 160 / 137 Hz; samples for previews 2 and 0. Then: \"i want stronger accent.\" Seed 5006 (extremely heavy accent, dialect preview text): 161 / 256 / 202 Hz; and the line tags now start with \"thick pirate accent\". New samples for s5006 #0 and s5005 #2 (the latter replacing its earlier samples): word-perfect, but loud lines swing to ~240 Hz.",
-        "at": "2026-12-07T16:00:00Z"
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:05:40.896Z"
       }
     },
     "ship-hook": {
@@ -818,8 +826,11 @@
       "designSeed": 5031,
       "generatedVoiceId": "jErm8O6XzUfnh2HiIVtt",
       "voiceId": "jErm8O6XzUfnh2HiIVtt",
-      "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108).",
-      "history": []
+      "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108). 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Zarvox (a flat robot monotone (0.2 st) like the Czech), rendered locally.",
+      "history": [],
+      "local": {
+        "voice": "Zarvox"
+      }
     },
     "grumpy-computer": {
       "version": 1,
@@ -830,14 +841,10 @@
       "designSeed": 6902,
       "generatedVoiceId": "Uwzen6lZnlTc3JyEH6CN",
       "voiceId": "Uwzen6lZnlTc3JyEH6CN",
-      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs. 2026-12-08: the owner wants a robot; the redesign (seed 6903) cannot be picked until the monthly voice-edit limit resets, and he will not pay for more, so the robot is a local effect on this voice instead (ring modulator 50 Hz at 0.8 plus a 7 ms metallic comb); the sample stays word-perfect through it. Tunable on the Acoustics page.",
+      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs. 2026-12-08: the owner wants a robot; the redesign (seed 6903) cannot be picked until the monthly voice-edit limit resets, and he will not pay for more, so the robot is a local effect on this voice instead (ring modulator 50 Hz at 0.8 plus a 7 ms metallic comb); the sample stays word-perfect through it. Tunable on the Acoustics page. 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Fred (the classic computer voice; the ElevenLabs ring-modulator post is dropped), rendered locally.",
       "history": [],
-      "post": {
-        "robotHz": 50,
-        "robotMix": 0.8,
-        "echoMs": 7,
-        "echoGain": 0.5,
-        "echoFeedback": 0.5
+      "local": {
+        "voice": "Fred"
       }
     },
     "disk-cockroach": {

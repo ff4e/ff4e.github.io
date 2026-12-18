@@ -113,6 +113,66 @@
     "auto": true,
     "approved": "2026-12-07T20:50:10.627Z"
   },
+  "ch-r-anavic0": {
+    "take": "fcf3cd81f9",
+    "recipe": "aa7f817cea48",
+    "auto": true
+  },
+  "ch-r-anavic1": {
+    "take": "8e8c287e7f",
+    "recipe": "fb7cec1c7148",
+    "auto": true
+  },
+  "ch-r-anavic2": {
+    "take": "ec79604f31",
+    "recipe": "1347dcb1716b",
+    "auto": true
+  },
+  "ch-r-anavic3": {
+    "take": "f3bf2b09d9",
+    "recipe": "39d4cbdc4dac",
+    "auto": true
+  },
+  "ch-r-hracka": {
+    "take": "139bd14813",
+    "recipe": "734b95bd831d",
+    "auto": true
+  },
+  "ch-r-ikdyz0": {
+    "take": "47029f6532",
+    "recipe": "be9c8311db14",
+    "auto": true
+  },
+  "ch-r-ikdyz1": {
+    "take": "8647dd2d09",
+    "recipe": "b53a1dd0fc7a",
+    "auto": true
+  },
+  "ch-r-ikdyz2": {
+    "take": "eca85039e5",
+    "recipe": "d8547d018d04",
+    "auto": true
+  },
+  "ch-r-ikdyz3": {
+    "take": "ab900c815b",
+    "recipe": "2a8fe985b8e3",
+    "auto": true
+  },
+  "ch-r-nevsimej0": {
+    "take": "6e8d6aa21d",
+    "recipe": "ad2097c40ce3",
+    "auto": true
+  },
+  "ch-r-nevsimej1": {
+    "take": "ecabfc707f",
+    "recipe": "d9dacf8c7ce3",
+    "auto": true
+  },
+  "ch-r-nevsimej2": {
+    "take": "70c3266036",
+    "recipe": "1ea5a19775b0",
+    "auto": true
+  },
   "ch-v-halo0": {
     "take": "148d970ffe",
     "recipe": "897ab4218ef4",

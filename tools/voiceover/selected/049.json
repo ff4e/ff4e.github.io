@@ -1,4 +1,39 @@
 {
+  "k1-pap-3xkruty": {
+    "take": "8a6832fcfa",
+    "recipe": "5e760a45d4c5",
+    "auto": true
+  },
+  "k1-pap-kruci": {
+    "take": "8a6832fcfa",
+    "recipe": "73446921f8fc",
+    "auto": true
+  },
+  "k1-pap-kruty": {
+    "take": "8a6832fcfa",
+    "recipe": "dae1a00fca5b",
+    "auto": true
+  },
+  "k1-pap-problem": {
+    "take": "33cd6bfa5d",
+    "recipe": "65a865ab0da3",
+    "auto": true
+  },
+  "k1-pap-sakris": {
+    "take": "33cd6bfa5d",
+    "recipe": "032d449008f9",
+    "auto": true
+  },
+  "k1-pap-sucharek": {
+    "take": "8a6832fcfa",
+    "recipe": "be42a7960dbf",
+    "auto": true
+  },
+  "k1-pap-trhnisi": {
+    "take": "33cd6bfa5d",
+    "recipe": "f75584778dfe",
+    "auto": true
+  },
   "ka2-m-chapadlo": {
     "take": "b9926d9ef7",
     "recipe": "485674f02d8e",

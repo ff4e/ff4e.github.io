@@ -124,5 +124,10 @@
     "recipe": "6b0793c4ffb3",
     "auto": true,
     "approved": "2026-12-07T20:47:30.674Z"
+  },
+  "sm-x-meduza": {
+    "take": "d856ad6abd",
+    "recipe": "96127cb634cc",
+    "auto": true
   }
 }

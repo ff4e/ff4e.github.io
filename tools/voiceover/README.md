@@ -129,6 +129,12 @@ with the reason in `postNote`. `echoMs`/`echoGain` add a discrete echo before th
 lines with a power cepstrum (a single echo is a peak at its delay). The studio re-renders when the settings change;
 `vo pack` the room to hear it in the game.
 
+## A macOS voice instead of ElevenLabs
+
+`npm run vo -- voice local <speaker> <voice> [--rate n]` (e.g. Zarvox, Fred, Trinoids; list them with `say -v '?'`) makes
+`generate` render the character's lines offline with macOS `say`: free, no voice slot. Robodog (room 56) and the
+computer (room 69) are like this. No voice name switches back to ElevenLabs.
+
 ## A crowd instead of one voice
 
 A character can speak as a small crowd: `crowd` in its cast.json entry lists more design previews

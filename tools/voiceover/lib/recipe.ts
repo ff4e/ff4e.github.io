@@ -23,7 +23,7 @@ export function lineRecipe(cast: Cast, script: RoomScript, lineId: string): stri
   if (!voice) throw new Error(`line ${lineId}: speaker "${line.speaker}" is not in cast.json`);
   // `crowd` is undefined for an ordinary voice, and JSON drops it, so its recipes are unchanged.
   return sha({ model: cast.model, speaker: line.speaker, version: voice.version, settings: cast.dialogue, tagged: line.tagged,
-    crowd: voice.crowd?.map((c) => c.generatedVoiceId) })
+    crowd: voice.crowd?.map((c) => c.generatedVoiceId), local: voice.local })
     .slice(0, 12);
 }
 

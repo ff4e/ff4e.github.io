@@ -6,6 +6,8 @@
  * with the current recipe, or a person asked for a retake. The other lines of that scene get
  * new candidate takes too, but their selection never changes behind anyone's back.
  */
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -70,7 +72,8 @@ export function plannedScenes(script: RoomScript, need: ReadonlySet<string>, ret
  */
 export function generationPlan(cast: Cast, script: RoomScript, need: ReadonlySet<string>, retakeOnly: ReadonlySet<string> = new Set()):
   { plan: Array<{ scene: Scene; chars: number }>; waiting: Map<string, string[]> } {
-  const original = (l: string): boolean => !!cast.voices[script.lines[l]!.speaker]?.original;
+  // Czech-kept and macOS-voiced (local) lines never go to ElevenLabs.
+  const original = (l: string): boolean => { const v = cast.voices[script.lines[l]!.speaker]; return !!(v?.original || v?.local); };
   const filtered: RoomScript = {
     ...script,
     scenes: script.scenes.map((sc) => ({ ...sc, lines: sc.lines.filter((l) => !original(l)) })).filter((sc) => sc.lines.length),
@@ -167,6 +170,29 @@ async function addCrowd(c: { line: string; file: string; tagged: string; descrip
   }
 }
 
+/** A line in a macOS `say` voice: rendered offline from the plain text (say reads it as written, so no check is needed). */
+function generateLocal(room: number, cast: Cast, script: RoomScript, line: string): void {
+  const l = script.lines[line]!;
+  const v = cast.voices[l.speaker]!;
+  const recipe = lineRecipe(cast, script, line);
+  const take = createHash('sha256').update(JSON.stringify({ line, recipe, text: l.text })).digest('hex').slice(0, 10);
+  const dir = mkdtempSync(join(tmpdir(), 'vo-say-'));
+  try {
+    const aiff = join(dir, 'a.aiff');
+    execFileSync('say', ['-v', v.local!.voice, '-r', String(v.local!.rate ?? 150), '-o', aiff, l.text]);
+    const clip = trimSilence(decode(aiff), 45, CLIP_LEAD, CLIP_TAIL);
+    encode(clip, takeAudio(room, line, take));
+    saveTake(room, {
+      take, line, scene: 'local', recipe, model: `macos-say:${v.local!.voice}`, speaker: l.speaker, voiceVersion: v.version, voiceId: '',
+      settings: cast.dialogue, seed: 0, tagged: l.text, createdAt: new Date().toISOString(), cut: [0, round(seconds(clip))], dur: round(seconds(clip)),
+      check: { asr: l.text, ok: true, reason: `macOS voice ${v.local!.voice}: says the text as written` },
+    });
+    console.log(`    ${line.padEnd(22)} ${round(seconds(clip)).toFixed(2)}s macOS ${v.local!.voice}`);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 /** The check of one take: its words against the line, unless the line says the English check cannot hear it. */
 export function speechCheck(line: ScriptLine, asr: string): NonNullable<TakeMeta['check']> {
   if (line.unchecked) return { asr, ok: true, reason: `not checked: ${line.unchecked}` };
@@ -197,6 +223,7 @@ export async function generateRoom(room: number, budget: Budget | null, opt: Gen
   for (const [sp, ls] of waiting) console.log(`  waiting for voice approval of "${sp}" (vo voice studio): ${[...new Set(ls)].join(', ')}`);
   for (const p of plan) console.log(`  scene ${p.scene.id}: ${p.scene.lines.length} lines, ${p.chars} chars -> needed for ${p.scene.lines.filter((l) => need.has(l)).join(', ')}`);
   if (opt.dryRun || !budget) return [...need];
+  for (const line of [...need]) if (cast.voices[script.lines[line]!.speaker]?.local) { generateLocal(room, cast, script, line); need.delete(line); }
   await ensureVoices(cast, [...new Set(plan.flatMap((p) => p.scene.lines.map((l) => script.lines[l]!.speaker)))]);
   for (const { scene } of plan) {
     for (let attempt = 0; attempt < opt.maxAttempts && scene.lines.some((l) => need.has(l)); attempt++) {

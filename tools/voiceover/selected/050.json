@@ -1,4 +1,29 @@
 {
+  "vl-leb-kecy0": {
+    "take": "e084018b85",
+    "recipe": "d2bc554a9946",
+    "auto": true
+  },
+  "vl-leb-kecy1": {
+    "take": "e084018b85",
+    "recipe": "569043fea3f9",
+    "auto": true
+  },
+  "vl-leb-kecy2": {
+    "take": "e084018b85",
+    "recipe": "21b9ee809f96",
+    "auto": true
+  },
+  "vl-leb-kecy3": {
+    "take": "8358fbd1b9",
+    "recipe": "56167044f69d",
+    "auto": true
+  },
+  "vl-leb-kecy4": {
+    "take": "8358fbd1b9",
+    "recipe": "9a2d14434125",
+    "auto": true
+  },
   "vl-m-hak": {
     "take": "c80587b85f",
     "recipe": "848e82c202c9",
@@ -40,5 +65,10 @@
     "recipe": "c439e29ae8fc",
     "auto": true,
     "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-x-site": {
+    "take": "65d1024d0c",
+    "recipe": "1438c92ef7dd",
+    "auto": true
   }
 }

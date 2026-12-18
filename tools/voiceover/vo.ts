@@ -12,6 +12,7 @@
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
  *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker…>
  *   npm run vo -- voice original <speaker> --reason "…"   keep the character's Czech recording (no --reason: undo)
+ *   npm run vo -- voice local <speaker> [<macOS voice>] [--rate n]   speak with a macOS `say` voice, offline and free (no voice: undo)
  *   npm run vo -- voice design <speaker> --description "…" --text "…" [--seed n]
  *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
  *   npm run vo -- init <room>                         script skeleton from the room's FFT and the reviewed English
@@ -207,6 +208,14 @@ async function voice(sub: string | undefined, args: string[]): Promise<void> {
       console.log(`"${a}" v${v.version} approved; its lines can be generated.`);
     }
     saveCast(cast);
+  } else if (sub === 'local') {
+    const cast = loadCast();
+    const v = cast.voices[args[0]!];
+    if (!v) throw new Error(`no voice "${args[0]}"`);
+    if (args[1]) v.local = { voice: args[1], ...(flags.has('rate') ? { rate: Number(flags.get('rate')) } : {}) };
+    else delete v.local;
+    saveCast(cast);
+    console.log(args[1] ? `"${args[0]}" speaks with the macOS voice ${args[1]}; vo generate renders its lines locally.` : `"${args[0]}" is voiced by ElevenLabs again.`);
   } else if (sub === 'original') {
     const cast = loadCast();
     const v = cast.voices[args[0]!];

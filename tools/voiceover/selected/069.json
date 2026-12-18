@@ -88,5 +88,10 @@
     "recipe": "9aa357b8a1ec",
     "auto": true,
     "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-x-pocitac": {
+    "take": "2bf225aef9",
+    "recipe": "23e81c65bd3e",
+    "auto": true
   }
 }

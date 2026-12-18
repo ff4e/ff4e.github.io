@@ -1,5 +1,5 @@
 {
-  "creditsPerChar": 0.462,
+  "creditsPerChar": 0.461,
   "runs": [
     {
       "at": "2026-11-21T21:21:17.844Z",
@@ -1890,6 +1890,20 @@
       "usedBefore": 88443,
       "usedAfter": 88583,
       "charsSent": 319
+    },
+    {
+      "at": "2026-12-18T16:15:11.696Z",
+      "command": "generate 43 45 49 50 70 --max-credits 1500",
+      "usedBefore": 88583,
+      "usedAfter": 89556,
+      "charsSent": 2218
+    },
+    {
+      "at": "2026-12-18T16:15:44.775Z",
+      "command": "generate 50 --line vl-x-site --max-credits 200",
+      "usedBefore": 89460,
+      "usedAfter": 89542,
+      "charsSent": 186
     }
   ]
 }
