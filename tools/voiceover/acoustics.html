@@ -62,6 +62,7 @@ const CONTROLS = [
   ['highpassHz', 'Cut lows below', 0, 2000, 10, 'Hz', '0 = off. 300-600 Hz sounds like a horn or a small speaker.'],
   ['lowpassHz', 'Cut highs above', 0, 11000, 100, 'Hz', '0 = off. 3000-4000 Hz sounds like an old loudspeaker or a phone.'],
   ['Loudness'],
+  ['matchCzech', 'Match Czech loudness', 0, 1, 1, '', 'Each line as loud as its Czech original (a whisper stays a whisper). Off = the take\'s own loudness.'],
   ['gainDb', 'Louder / quieter', -12, 12, 0.5, 'dB', 'On top of matching the Czech line\'s loudness. 0 = as loud as the Czech.'],
   ['Pitch'],
   ['pitchSemitones', 'Pitch shift', -12, 12, 0.5, 'st', 'Semitones up or down, same speed. Up sounds smaller and thinner (a goblin); 0 = off.'],
@@ -81,15 +82,16 @@ const status = (s) => ($('#status').textContent = s);
 function grid() {
   $('#grid').innerHTML = CONTROLS.map((c) => c.length === 1 ? `<h3>${c[0]}</h3>` : `
     <label for="c-${c[0]}">${c[1]}</label>
-    <input type="range" id="c-${c[0]}" min="${c[2]}" max="${c[3]}" step="${c[4]}">
+    ${c[0] === 'matchCzech' ? `<input type="checkbox" id="c-${c[0]}">` : `<input type="range" id="c-${c[0]}" min="${c[2]}" max="${c[3]}" step="${c[4]}">`}
     <span class="val" id="v-${c[0]}"></span><div class="hint">${c[6]}</div>`).join('');
   for (const c of CONTROLS.filter((c) => c.length > 1)) {
-    $('#c-' + c[0]).oninput = (e) => { st.cur[c[0]] = Number(e.target.value); show(); };
+    $('#c-' + c[0]).oninput = (e) => { st.cur[c[0]] = c[0] === 'matchCzech' ? e.target.checked : Number(e.target.value); show(); };
   }
 }
 function show() {
   for (const c of CONTROLS.filter((c) => c.length > 1)) {
-    const v = st.cur[c[0]] ?? 0;
+    const v = st.cur[c[0]] ?? (c[0] === 'matchCzech' ? false : 0);
+    if (c[0] === 'matchCzech') { $('#c-' + c[0]).checked = !!v; $('#v-' + c[0]).textContent = v ? 'on' : 'off'; $('#v-' + c[0]).className = 'val' + (!!st.saved.matchCzech !== !!v ? ' changed' : ''); continue; }
     $('#c-' + c[0]).value = v;
     const off = v === 0 && ['echoMs', 'echoGain', 'echoToneHz', 'highpassHz', 'lowpassHz', 'robotHz', 'robotMix', 'pitchSemitones'].includes(c[0]);
     const el = $('#v-' + c[0]);

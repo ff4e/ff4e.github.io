@@ -144,6 +144,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:02:50.951Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "band-keys2": {
@@ -173,6 +176,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:02:52.272Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "band-whistler": {
@@ -214,6 +220,9 @@
       "approved": {
         "version": 3,
         "at": "2026-12-04T21:02:53.691Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "band-bassist": {
@@ -255,6 +264,9 @@
       "approved": {
         "version": 3,
         "at": "2026-12-04T21:02:55.289Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "snail": {
@@ -379,7 +391,8 @@
         "at": "2026-12-04T21:02:56.953Z"
       },
       "post": {
-        "gainDb": 2
+        "gainDb": 2,
+        "matchCzech": true
       }
     },
     "viking-impatient": {
@@ -409,6 +422,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:04.567Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "viking-elder": {
@@ -438,6 +454,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:06.250Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "viking-youngster": {
@@ -467,6 +486,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:07.619Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "viking-coward": {
@@ -495,7 +517,12 @@
       "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits). 2026-12-18: the owner wants him to sound like a \"skřítek\" (goblin), very thin: post-processed +6 semitones at the same speed with a 250 Hz low cut; all lines stay intelligible. 2026-12-18: the owner picked +8 semitones (low cut 300 Hz), as in the comparison sample.",
       "post": {
         "pitchSemitones": 8,
-        "highpassHz": 300
+        "highpassHz": 300,
+        "matchCzech": true
+      },
+      "approved": {
+        "version": 2,
+        "at": "2026-12-18T22:46:50.049Z"
       }
     },
     "viking-laugher": {
@@ -525,6 +552,9 @@
       "approved": {
         "version": 2,
         "at": "2026-12-04T21:03:10.259Z"
+      },
+      "post": {
+        "matchCzech": true
       }
     },
     "viking-grump": {
@@ -556,7 +586,8 @@
         "at": "2026-12-04T21:03:11.541Z"
       },
       "post": {
-        "gainDb": 4
+        "gainDb": 4,
+        "matchCzech": true
       }
     },
     "dragon-head": {
@@ -585,13 +616,10 @@
       "generatedVoiceId": "5LcAO6WyBt7t6MOI3s9e",
       "voiceId": "5LcAO6WyBt7t6MOI3s9e",
       "history": [],
-      "note": "2026-12-04: room 19 (LODE) — buh1, the honest one of the two gods playing Battleship on a cloud (b1-*: Miss / Hit / Sank, I won you sissy, I don't cheat). Czech ~100 Hz (voiced medians 98-132; up to 166 when indignant), drawn-out, slow calls (1.2-2.5 s for one word). An old, hollow, booming timbre to keep him apart from the big fish at the same pitch. Previews of seed 1901: 104 / 93 / 102 Hz (all slow, 33-36 s); picked #0, the closest to the Czech pitch and the widest range (22 st); #2 garbled a phrase. One design run (~300 credits). 2026-12-18: the owner preferred the gods at their own loudness: not matched to the Czech.",
+      "note": "2026-12-04: room 19 (LODE) — buh1, the honest one of the two gods playing Battleship on a cloud (b1-*: Miss / Hit / Sank, I won you sissy, I don't cheat). Czech ~100 Hz (voiced medians 98-132; up to 166 when indignant), drawn-out, slow calls (1.2-2.5 s for one word). An old, hollow, booming timbre to keep him apart from the big fish at the same pitch. Previews of seed 1901: 104 / 93 / 102 Hz (all slow, 33-36 s); picked #0, the closest to the Czech pitch and the widest range (22 st); #2 garbled a phrase. One design run (~300 credits).",
       "approved": {
         "version": 1,
         "at": "2026-12-04T22:47:57.150Z"
-      },
-      "post": {
-        "matchCzech": false
       }
     },
     "god-cheater": {
@@ -604,13 +632,10 @@
       "generatedVoiceId": "09hbkgmacU5Fp8ogMwRK",
       "voiceId": "09hbkgmacU5Fp8ogMwRK",
       "history": [],
-      "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits). 2026-12-18: the owner preferred the gods at their own loudness: not matched to the Czech.",
+      "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits).",
       "approved": {
         "version": 1,
         "at": "2026-12-04T22:47:54.819Z"
-      },
-      "post": {
-        "matchCzech": false
       }
     },
     "elevator-old-man": {

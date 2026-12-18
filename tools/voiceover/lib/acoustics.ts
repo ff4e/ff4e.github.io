@@ -30,6 +30,7 @@ function clean(p: Record<string, unknown>): Partial<PostSpec> {
     const v = p[k];
     if (typeof v === 'number' && Number.isFinite(v)) out[k] = Math.min(hi, Math.max(lo, v));
   }
+  if (typeof p.matchCzech === 'boolean') out.matchCzech = p.matchCzech;
   return out;
 }
 
@@ -75,7 +76,7 @@ export async function acousticsRoutes(u: URL, req: IncomingMessage, send: Send, 
     const sel = b.line ? loadSelected(b.room)[b.line] : undefined;
     if (!l || !sel) return send(404, { error: 'unknown line' }), true;
     const own = { ...basePost(l.speaker), ...clean(b.post ?? {}), ...l.post };
-    const post = { ...own, matchDb: own.matchCzech === false ? undefined : czechLevel(b.room, b.line!) };
+    const post = { ...own, matchDb: own.matchCzech ? czechLevel(b.room, b.line!) : undefined };
     const key = createHash('sha256').update(JSON.stringify([sel.take, post])).digest('hex').slice(0, 12);
     const out = join(roomCache(b.room), 'acoustics', `${b.line}.${key}.mp3`);
     if (!existsSync(out) || statSync(out).size === 0) encode(applyPost(decode(takeAudio(b.room, b.line!, sel.take)), post), out);
@@ -85,9 +86,9 @@ export async function acousticsRoutes(u: URL, req: IncomingMessage, send: Send, 
     const sp = b.speaker ?? '';
     if (!Object.values(script.lines).some((l) => l.speaker === sp)) return send(400, { error: 'no such speaker in this room' }), true;
     // Only what differs from the speaker's usual sound is stored, so the room file says what is special about it.
-    const base = basePost(sp) as unknown as Record<string, number | undefined>;
-    const want = clean(b.post ?? {}) as Record<string, number>;
-    const override = Object.fromEntries(Object.entries(want).filter(([k, v]) => base[k] !== v && !(v === 0 && base[k] === undefined)));
+    const base = basePost(sp) as unknown as Record<string, number | boolean | undefined>;
+    const want = clean(b.post ?? {}) as Record<string, number | boolean>;
+    const override = Object.fromEntries(Object.entries(want).filter(([k, v]) => base[k] !== v && !(!v && base[k] === undefined)));
     script.post = { ...script.post };
     if (Object.keys(override).length) script.post[sp] = override;
     else delete script.post[sp];

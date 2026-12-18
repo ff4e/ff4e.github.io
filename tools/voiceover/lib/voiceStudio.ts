@@ -158,7 +158,7 @@ function heard(src: string, speaker: string, line: string): string {
   // Matched to the Czech line's loudness, as the game and the line studio play it.
   const room = linesOf(speaker).find((l) => l.line === line)?.room;
   const own = { ...cast.post, ...cast.voices[speaker]?.post };
-  const post = { ...own, matchDb: room === undefined || own.matchCzech === false ? undefined : czechLevel(room, line) };
+  const post = { ...own, matchDb: room !== undefined && own.matchCzech ? czechLevel(room, line) : undefined };
   // Keyed by the settings, so a voice's own post-processing (e.g. a robot effect) is heard as soon as it changes.
   const key = createHash('sha256').update(JSON.stringify(post)).digest('hex').slice(0, 8);
   const out = src.replace(/\.mp3$/, `.heard-${key}.mp3`);

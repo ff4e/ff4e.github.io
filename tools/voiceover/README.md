@@ -117,11 +117,10 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 
 ## Loudness
 
-Every built line is matched to the speech loudness of its Czech original (`matchDb`, set by `linePost` in
-lib/build.ts; at most +15 / -10 dB, soft-limited): a whisper stays a whisper and each line sits against the
-effects as in the 1998 mix. The studio, the Acoustics page and `pack` all play it that way. A character, room or line the ear wants louder
-or quieter gets `gainDb` on top (the Acoustics page's "Louder / quieter"); viking-grump has +4, viking-chief +2.
-`matchCzech: false` skips the matching and plays the take at its own loudness (the room 19 gods).
+By default a take plays at its own loudness. "Match Czech loudness" on the Acoustics page (`matchCzech: true` in
+cast.json, a room's `post` or a line's) matches a character's lines to the speech loudness of their Czech originals
+(`matchDb`, set by `linePost` in lib/build.ts; at most +15 / -10 dB, soft-limited). The vikings and the band have it.
+"Louder / quieter" (`gainDb`) adds to either; viking-grump has +4, viking-chief +2. The studio and `pack` play the same.
 
 ## A room's own acoustics
 
