@@ -53,6 +53,8 @@ export interface PostSpec {
    * whisper stays a whisper and every line sits against the effects as the 1998 mix did.
    */
   matchDb?: number | undefined;
+  /** false: play the take at its own loudness, not matched to the Czech (the room 19 gods, the owner's ear). */
+  matchCzech?: boolean;
   /** Louder (or quieter) than that, dB: a character or line the ear wants above the Czech match. */
   gainDb?: number;
   /** Shift the voice up (or down) this many semitones at the same speed; resonances move too, so up sounds small and thin. */

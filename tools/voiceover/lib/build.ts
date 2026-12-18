@@ -31,8 +31,10 @@ export function czechLevel(room: number, line: string): number | undefined {
 }
 
 /** A line's post-processing as the game hears it: its settings, matched to the Czech line's loudness. */
-export const linePost = (cast: Cast, script: RoomScript, line: string): PostSpec =>
-  ({ ...postFor(cast, script, script.lines[line]!.speaker, line), matchDb: czechLevel(script.room, line) });
+export function linePost(cast: Cast, script: RoomScript, line: string): PostSpec {
+  const post = postFor(cast, script, script.lines[line]!.speaker, line);
+  return post.matchCzech === false ? post : { ...post, matchDb: czechLevel(script.room, line) };
+}
 
 export const builtLine = (room: number, line: string): string => join(roomCache(room), 'build', `${line}.mp3`);
 
