@@ -15,7 +15,7 @@ import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
 import { createServer, type ServerResponse } from 'node:http';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { decode, encode } from './audio.js';
+import { decode, encode, speechLevel } from './audio.js';
 import { czechWav } from './czech.js';
 import { Budget, subscription } from './eleven.js';
 import { generateRoom, plain, roomLines } from './generate.js';
@@ -41,8 +41,23 @@ function heard(room: number, line: string, take: string): string {
   // Keyed by the settings too, so changing a room's acoustics re-renders what the studio plays.
   const key = createHash('sha256').update(JSON.stringify(post)).digest('hex').slice(0, 8);
   const out = join(roomCache(room), 'studio', `${line}.${take}.${key}.mp3`);
-  if (!existsSync(out)) encode(applyPost(decode(takeAudio(room, line, take)), post), out);
+  if (!existsSync(out)) {
+    const pcm = applyPost(decode(takeAudio(room, line, take)), post);
+    encode(pcm, out);
+    levels.set(out, speechLevel(pcm.data, pcm.rate));
+  }
   return out;
+}
+
+/** Speech levels (dB, as `speechLevel`) of heard takes and Czech lines, by file. */
+const levels = new Map<string, number>();
+function levelOf(file: string): number {
+  let v = levels.get(file);
+  if (v === undefined) {
+    const pcm = decode(file, 22050);
+    levels.set(file, (v = speechLevel(pcm.data, pcm.rate)));
+  }
+  return Math.round(v * 10) / 10;
 }
 
 /** Lines of a room in play order (first scene they appear in), with everything the page shows. */
@@ -57,7 +72,7 @@ function lines(room: number): unknown[] {
     const i = info.get(line)!;
     const s = sel[line];
     return {
-      room, line, speaker: l.speaker, voiceApproved: isVoiceApproved(cast.voices[l.speaker]), cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec, unchecked: !!l.unchecked,
+      room, line, speaker: l.speaker, voiceApproved: isVoiceApproved(cast.voices[l.speaker]), cz: l.cz, text: l.text, tagged: l.tagged, note: l.note ?? '', czSec: l.czSec, unchecked: !!l.unchecked, gainDb: l.gainDb ?? 0,
       scene: script.scenes.find((x) => x.lines.includes(line))!.id,
       state: i.state, approved: isApproved(s, i.recipe), selected: s?.take ?? null,
       retake: s?.retake?.note ?? null, correction: s?.correction?.note ?? null,
@@ -126,6 +141,13 @@ export function studio(port: number, perAction: number, accountCap: number): voi
           const line = q('line');
           if (!known(room, line)) return json(res, 404, { error: 'unknown line' });
           if (u.pathname === '/audio/cz') return file(res, czechWav(room, line));
+          if (u.pathname === '/api/level') {
+            // The in-game take as heard (all post-processing and the line's own trim), and the Czech line.
+            const take = loadSelected(room)[line]?.take;
+            const en = take && existsSync(takeAudio(room, line, take)) ? levelOf(heard(room, line, take)) : null;
+            const cz = (() => { try { return levelOf(czechWav(room, line)); } catch { return null; } })();
+            return json(res, 200, { line, en, cz });
+          }
           if (u.pathname === '/audio/take') {
             const take = q('take');
             if (!/^[0-9a-f]{6,16}$/.test(take) || !existsSync(takeAudio(room, line, take))) return json(res, 404, { error: 'no take' });
@@ -135,7 +157,7 @@ export function studio(port: number, perAction: number, accountCap: number): voi
         }
         let raw = '';
         for await (const c of req) raw += String(c);
-        const b = JSON.parse(raw || '{}') as { room: number; line: string; lines?: string[]; take?: string; tagged?: string; note?: string };
+        const b = JSON.parse(raw || '{}') as { room: number; line: string; lines?: string[]; take?: string; tagged?: string; note?: string; db?: number };
         if (u.pathname === '/api/approve-many') {
           // Approves the take each line already plays in the game, and only where that take is
           // current and passed the check; anything else (and lines the check cannot hear) is skipped
@@ -164,6 +186,15 @@ export function studio(port: number, perAction: number, accountCap: number): voi
           case '/api/unapprove':
             if (cur) delete cur.approved;
             break;
+          case '/api/gain': {
+            // Loudness only: the take and its approval stay as they are.
+            const script = loadScript(b.room);
+            const db = Math.round(Math.min(12, Math.max(-12, Number(b.db) || 0)) * 2) / 2;
+            if (db) script.lines[b.line]!.gainDb = db;
+            else delete script.lines[b.line]!.gainDb;
+            saveScript(script);
+            return json(res, 200, { ok: true, gainDb: db });
+          }
           case '/api/note':
             if (!cur) return json(res, 400, { error: 'nothing selected yet' });
             if (b.note?.trim()) cur.correction = { note: b.note.trim(), at: now };

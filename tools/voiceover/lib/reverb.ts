@@ -12,8 +12,11 @@ import { pitchShift, speechLevel, type Pcm } from './audio.js';
 import type { Cast, PostSpec, RoomScript } from './types.js';
 
 /** The post-processing of one speaker in one room: the cast default, the voice's own, the room's, then the line's. */
-export const postFor = (cast: Cast, script: RoomScript, speaker: string, line?: string): PostSpec =>
-  ({ ...cast.post, ...cast.voices[speaker]?.post, ...script.post?.[speaker], ...(line ? script.lines[line]?.post : undefined) });
+export function postFor(cast: Cast, script: RoomScript, speaker: string, line?: string): PostSpec {
+  const post = { ...cast.post, ...cast.voices[speaker]?.post, ...script.post?.[speaker], ...(line ? script.lines[line]?.post : undefined) };
+  const own = line ? script.lines[line]?.gainDb : undefined;
+  return own ? { ...post, gainDb: (post.gainDb ?? 0) + own } : post;
+}
 
 function mulberry32(seed: number): () => number {
   let a = seed >>> 0;

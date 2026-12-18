@@ -15,3 +15,4 @@ button { background: #262a31; color: #e3e6eb; border-color: #3a3f48; }
 button:disabled { opacity: .5; }
 textarea, input[type=number], select { background: #1d2026; color: #e3e6eb; border: 1px solid #3a3f48; }
 #busy { background: rgba(16, 18, 22, .8); }
+.meter { background: #353a44; } .meter b { background: #e3e6eb; } .meter u { border-left-color: #7fb2ff; }

@@ -6,7 +6,7 @@ import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/r
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
 import { retag } from '../tools/voiceover/lib/english.js';
-import { applyPost } from '../tools/voiceover/lib/reverb.js';
+import { applyPost, postFor } from '../tools/voiceover/lib/reverb.js';
 import { speechLevel } from '../tools/voiceover/lib/audio.js';
 
 const voice = (voiceId: string) => ({
@@ -235,5 +235,14 @@ describe('voice-over room acoustics', () => {
     expect(robot[1]).toBeCloseTo(0.5);
     expect(robot[3]).toBeCloseTo(-0.5);
     expect(applyPost({ data: x, rate }, { ...post, robotHz: 250, robotMix: 0 }).data[3]).toBeCloseTo(0.5);
+  });
+  it("adds a line's own loudness to its character's, and leaves the other lines alone", () => {
+    const c = cast();
+    c.voices.big!.post = { gainDb: 4 };
+    const s = script();
+    s.lines.a!.gainDb = 1.5;
+    expect(postFor(c, s, 'big', 'a').gainDb).toBe(5.5);
+    expect(postFor(c, s, 'big', 'c').gainDb).toBe(4);
+    expect(postFor(c, s, 'small', 'b').gainDb).toBeUndefined();
   });
 });

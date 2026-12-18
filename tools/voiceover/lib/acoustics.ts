@@ -76,6 +76,7 @@ export async function acousticsRoutes(u: URL, req: IncomingMessage, send: Send, 
     const sel = b.line ? loadSelected(b.room)[b.line] : undefined;
     if (!l || !sel) return send(404, { error: 'unknown line' }), true;
     const own = { ...basePost(l.speaker), ...clean(b.post ?? {}), ...l.post };
+    if (l.gainDb) own.gainDb = (own.gainDb ?? 0) + l.gainDb; // the line's own trim, as postFor adds it
     const post = { ...own, matchDb: own.matchCzech ? czechLevel(b.room, b.line!) : undefined };
     const key = createHash('sha256').update(JSON.stringify([sel.take, post])).digest('hex').slice(0, 12);
     const out = join(roomCache(b.room), 'acoustics', `${b.line}.${key}.mp3`);

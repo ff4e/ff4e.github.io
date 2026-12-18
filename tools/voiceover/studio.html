@@ -23,6 +23,12 @@
   tr.cand { cursor: pointer; } tr.cand.cur { background: #dbe8ff; } tr.stale { opacity: .5; } .bad { color: #b00; }
   textarea { width: 100%; font: 14px ui-monospace, monospace; height: 60px; }
   #busy { display: none; position: fixed; inset: 0; background: rgba(255,255,255,.75); font-size: 20px; align-items: center; justify-content: center; }
+  .meter { display: inline-block; position: relative; height: 8px; background: #e4e4e4; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+  .meter i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; background: #2a9d3a; }
+  .meter i.quiet { background: #e08a00; } .meter i.loud { background: #c33; }
+  .meter b { position: absolute; top: -2px; bottom: -2px; width: 2px; background: #555; }
+  .meter u { position: absolute; top: -3px; bottom: -3px; border-left: 1px dashed #1856b5; }
+  .loud-row { margin: 10px 0; font-size: 13px; } .loud-row button { padding: 3px 9px; }
 </style>
 <link rel="stylesheet" href="/dark.css">
 <div id="side"></div>
@@ -32,7 +38,7 @@
 <script>
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const st = { rooms: [], room: null, lines: [], i: 0, cand: null, onlyTodo: true, mode: null, picked: new Set() };
+const st = { rooms: [], room: null, lines: [], i: 0, cand: null, onlyTodo: true, mode: null, picked: new Set(), levels: {} };
 const player = $('#player');
 
 async function api(path, body) {
@@ -47,11 +53,56 @@ const visible = () => st.lines.filter((l) => !st.onlyTodo || !l.approved || l ==
 async function loadRooms() { st.rooms = await api('/api/rooms'); }
 async function loadLines(keepLine) {
   const r = await api('/api/lines?room=' + st.room);
+  if (r.lines[0]?.room !== st.lines[0]?.room) st.levels = {};
   st.lines = r.lines;
   const k = keepLine ? st.lines.findIndex((l) => l.line === keepLine) : st.lines.findIndex((l) => !l.approved);
   st.i = Math.max(0, k);
   pickCand();
   render();
+  measure();
+}
+
+// Loudness: each line's speech level as the game plays it (dB, like the pipeline's speechLevel),
+// measured one line at a time in the background, the current line first.
+const LO = -45, HI = -10;
+const median = () => { const v = Object.values(st.levels).map((x) => x.en).filter((x) => x != null).sort((a, b) => a - b); return v.length ? v[v.length >> 1] : null; };
+const pos = (db) => `${Math.max(0, Math.min(100, ((db - LO) / (HI - LO)) * 100))}%`;
+function meter(line, width) {
+  const lv = st.levels[line], med = median();
+  if (!lv) return `<span class="meter" data-line="${line}" data-w="${width}" style="width:${width}px;opacity:.4"></span>`;
+  const cls = lv.en == null || med == null ? '' : lv.en < med - 3 ? 'quiet' : lv.en > med + 4 ? 'loud' : '';
+  return `<span class="meter" data-line="${line}" data-w="${width}" style="width:${width}px" title="English ${lv.en ?? '–'} dB · Czech ${lv.cz ?? '–'} dB · room median ${med ?? '–'} dB">` +
+    (lv.en != null ? `<i class="${cls}" style="width:${pos(lv.en)}"></i>` : '') + (lv.cz != null ? `<b style="left:${pos(lv.cz)}"></b>` : '') +
+    (med != null ? `<u style="left:${pos(med)}"></u>` : '') + '</span>';
+}
+function paintLevels() {
+  document.querySelectorAll('.meter').forEach((m) => (m.outerHTML = meter(m.dataset.line, Number(m.dataset.w))));
+  const l = st.lines[st.i], lv = l && st.levels[l.line], med = median();
+  if ($('#lvtext')) $('#lvtext').textContent = lv ? `English ${lv.en ?? '–'} dB · Czech ${lv.cz ?? '–'} dB · room median ${med ?? '–'} dB` : 'measuring…';
+}
+async function measure() {
+  const room = st.room, token = (st.measuring = {});
+  const todo = () => [st.lines[st.i], ...st.lines].find((l) => l && !st.levels[l.line]);
+  for (let l = todo(); l && st.measuring === token && st.room === room; l = todo()) {
+    try { st.levels[l.line] = await api(`/api/level?room=${room}&line=${l.line}`); } catch { st.levels[l.line] = { en: null, cz: null }; }
+    if (st.room === room) paintLevels();
+  }
+}
+async function gain(d) {
+  const l = st.lines[st.i];
+  if (!l) return;
+  try {
+    const r = await api('/api/gain', { room: st.room, line: l.line, db: d === 0 ? 0 : l.gainDb + d });
+    l.gainDb = r.gainDb;
+    st.levels[l.line] = await api(`/api/level?room=${st.room}&line=${l.line}`);
+  } catch (e) { alert(e.message); }
+  render();
+  play('en');
+}
+async function packRoom() {
+  $('#packed').textContent = 'packing… (10–60 s)';
+  try { const r = await api('/api/acoustics/pack', { room: st.room }); $('#packed').textContent = `packed ${r.english} lines — reload the game`; }
+  catch (e) { $('#packed').textContent = e.message; }
 }
 function pickCand() {
   const l = st.lines[st.i];
@@ -82,6 +133,7 @@ async function act(path, body, generating) {
   } catch (e) { alert(e.message); }
   $('#busy').style.display = 'none';
   const line = st.lines[st.i].line;
+  delete st.levels[line]; // the take in game may have changed
   await loadRooms();
   await loadLines(line);
 }
@@ -112,7 +164,7 @@ function render() {
     <label><input type="checkbox" id="todo" ${st.onlyTodo ? 'checked' : ''}> hide approved</label>
     ${nBulk ? `<div style="margin-top:6px"><button onclick="pickAll(${st.picked.size < nBulk})">${st.picked.size < nBulk ? `Tick all ${nBulk} ready` : 'Untick all'}</button>
       <button class="primary" ${st.picked.size ? '' : 'disabled'} onclick="approvePicked()">✓ Approve ticked (${st.picked.size})</button></div>` : ''}</div>` +
-    visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}">${bulkable(l) ? `<input type="checkbox" class="pick" data-line="${l.line}" ${st.picked.has(l.line) ? 'checked' : ''}> ` : ''}<span class="dot ${status(l)}"></span>${esc(l.text)}</div>`).join('');
+    visible().map((l) => `<div class="l ${l === st.lines[st.i] ? 'cur' : ''}" data-line="${l.line}">${bulkable(l) ? `<input type="checkbox" class="pick" data-line="${l.line}" ${st.picked.has(l.line) ? 'checked' : ''}> ` : ''}<span class="dot ${status(l)}"></span>${meter(l.line, 36)}${esc(l.text)}</div>`).join('');
   $('#room').onchange = (e) => { st.room = Number(e.target.value); st.picked.clear(); loadLines(); };
   $('#todo').onchange = (e) => { st.onlyTodo = e.target.checked; render(); };
   document.querySelectorAll('#side div.l').forEach((d) => (d.onclick = () => { st.i = st.lines.findIndex((l) => l.line === d.dataset.line); st.mode = null; pickCand(); render(); }));
@@ -144,6 +196,12 @@ function render() {
       <button onclick="play('en')">▶ English <kbd>Space</kbd></button>
       <button onclick="play('cz', () => setTimeout(() => play('en'), 400))">▶ Czech, then English <kbd>B</kbd></button>
     </div>
+    <div class="loud-row">Loudness in game ${meter(l.line, 300)} <span id="lvtext"></span><br>
+      This line: <button onclick="gain(-1)">− 1 dB <kbd>-</kbd></button> <b>${l.gainDb > 0 ? '+' : ''}${l.gainDb} dB</b>
+      <button onclick="gain(1)">+ 1 dB <kbd>=</kbd></button> ${l.gainDb ? '<button onclick="gain(0)">Reset</button>' : ''}
+      <button onclick="packRoom()">Pack this room for the game</button> <span id="packed"></span>
+      <div class="note">Bar = the take in game, measured; black tick = the Czech line; blue dashes = the median English line of this room.
+        Orange = more than 3 dB under that median, red = more than 4 dB over it. Changing the loudness keeps the approval.</div></div>
     <div>
       <button class="primary" onclick="approve()">✓ Approve this take <kbd>A</kbd></button>
       <button onclick="act('/api/another', {}, true)">↻ Another take <kbd>T</kbd></button>
@@ -162,6 +220,7 @@ function render() {
     <p class="note"><b>in game</b> = the take the game uses now (picked automatically until you approve one). 🎧 = the take you are listening to; <b>A</b> approves it.
       Click a take to listen to it. Takes play as the game will play them (with the cave reverb). A line can get extra takes when a neighbouring line in its scene is regenerated.</p>`;
   document.querySelectorAll('tr.cand').forEach((tr) => (tr.onclick = () => { st.cand = tr.dataset.take; render(); play('en'); }));
+  paintLevels();
   if (st.mode) $('#ed').focus();
 }
 async function approve() {
@@ -181,6 +240,8 @@ document.addEventListener('keydown', (e) => {
   else if (k === 'n') { st.mode = 'note'; render(); e.preventDefault(); }
   else if (k === 'arrowright') go(1);
   else if (k === 'arrowleft') go(-1);
+  else if (k === '-') gain(-1);
+  else if (k === '=' || k === '+') gain(1);
 });
 (async () => { await loadRooms(); st.room = st.rooms[0]?.room; if (st.room) await loadLines(); })();
 </script>

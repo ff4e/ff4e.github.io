@@ -136,6 +136,8 @@ export interface ScriptLine {
   ownText?: string;
   /** Post-processing for this line only, over the speaker's and the room's (e.g. the afterlife lines of x02). */
   post?: Partial<PostSpec>;
+  /** This line louder or quieter, dB, added to its character's `gainDb` (the studio's Lines page). */
+  gainDb?: number;
 }
 
 export interface Scene {
