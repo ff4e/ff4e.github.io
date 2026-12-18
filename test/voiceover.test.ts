@@ -7,6 +7,7 @@ import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
 import { retag } from '../tools/voiceover/lib/english.js';
 import { applyPost } from '../tools/voiceover/lib/reverb.js';
+import { speechLevel } from '../tools/voiceover/lib/audio.js';
 
 const voice = (voiceId: string) => ({
   version: 1, name: voiceId, description: '', designText: '', designModel: 'm', designSeed: null, generatedVoiceId: 'g', voiceId,
@@ -215,6 +216,15 @@ describe('voice-over room acoustics', () => {
     expect(echo[200]).toBeCloseTo(0.125);
     expect(echo[300]).toBeCloseTo(0.0625);
     expect(applyPost({ data: x, rate }, post).data[100] ?? 0).toBe(0);
+  });
+  it('matches a line to the Czech loudness, within the limits, without clipping', () => {
+    const rate = 8000;
+    const x = Float32Array.from({ length: rate }, (_, i) => 0.05 * Math.sin(i / 3)); // about -29 dB
+    const post = { rt60: 0.1, wet: 0, endTrimDb: 60, fadeMs: 1 };
+    const out = applyPost({ data: x, rate }, { ...post, matchDb: -20 }).data;
+    expect(speechLevel(out, rate)).toBeCloseTo(-20, 0);
+    expect(speechLevel(applyPost({ data: x, rate }, { ...post, matchDb: 10 }).data, rate)).toBeLessThan(-0.5); // +15 dB cap
+    expect(Math.max(...applyPost({ data: x.map((v) => v * 18), rate }, { ...post, matchDb: 0 }).data.map(Math.abs))).toBeLessThan(0.98);
   });
   it('ring-modulates the voice for a robot, and leaves it alone when off', () => {
     const rate = 1000;

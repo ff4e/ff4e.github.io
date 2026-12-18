@@ -48,6 +48,11 @@ export interface PostSpec {
    */
   robotHz?: number;
   robotMix?: number;
+  /**
+   * Speech loudness to match, dB (`speechLevel`): the Czech line's own, set per line by `linePost`, so a
+   * whisper stays a whisper and every line sits against the effects as the 1998 mix did.
+   */
+  matchDb?: number | undefined;
   /** Shift the voice up (or down) this many semitones at the same speed; resonances move too, so up sounds small and thin. */
   pitchSemitones?: number;
 }

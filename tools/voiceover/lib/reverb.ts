@@ -8,7 +8,7 @@
  * ~0.95 s of tail and stop at ~-40 dB — ending later would stretch every in-game pause, because
  * the game waits for a line's sound to finish before the scripted delay starts.
  */
-import { pitchShift, type Pcm } from './audio.js';
+import { pitchShift, speechLevel, type Pcm } from './audio.js';
 import type { Cast, PostSpec, RoomScript } from './types.js';
 
 /** The post-processing of one speaker in one room: the cast default, the voice's own, the room's, then the line's. */
@@ -153,6 +153,14 @@ export function applyPost(input: Pcm, post: PostSpec): Pcm {
   const wet = convolve(dry, impulseResponse(post.rt60, pcm.rate));
   const out = new Float64Array(wet.length);
   for (let i = 0; i < wet.length; i++) out[i] = (dry[i] ?? 0) + post.wet * wet[i]!;
+  if (post.matchDb !== undefined) {
+    // To the Czech line's loudness (at most +15 / -10 dB); a soft knee above 0.8 keeps a boosted peak under 0.97.
+    const gain = 10 ** (Math.min(15, Math.max(-10, post.matchDb - speechLevel(out, pcm.rate))) / 20);
+    for (let i = 0; i < out.length; i++) {
+      const v = out[i]! * gain, a = Math.abs(v);
+      out[i] = a <= 0.8 ? v : Math.sign(v) * (0.8 + 0.17 * Math.tanh((a - 0.8) / 0.17));
+    }
+  }
   const fr = Math.round(0.01 * pcm.rate);
   let peak = 0;
   const rms = new Float64Array(Math.ceil(out.length / fr));

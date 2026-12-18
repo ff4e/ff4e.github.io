@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { decode, encode } from './audio.js';
 import { packRoom } from './pack.js';
+import { czechLevel } from './build.js';
 import { applyPost, postFor } from './reverb.js';
 import { loadCast, loadScript, loadSelected, saveScript, scriptedRooms, takeAudio } from './store.js';
 import { roomCache, type PostSpec } from './types.js';
@@ -18,14 +19,14 @@ import { roomCache, type PostSpec } from './types.js';
 const PAGE = join(fileURLToPath(new URL('.', import.meta.url)), '..', 'acoustics.html');
 
 /** Every setting the page can change, with its allowed range; anything else in a request is ignored. */
-const RANGES: Record<keyof PostSpec, [number, number]> = {
+const RANGES: Record<Exclude<keyof PostSpec, 'matchDb'>, [number, number]> = {
   rt60: [0.1, 6], wet: [0, 2], endTrimDb: [20, 60], fadeMs: [10, 300],
   echoMs: [0, 1500], echoGain: [0, 1], echoFeedback: [0, 0.9], echoToneHz: [0, 11000], highpassHz: [0, 2000], lowpassHz: [0, 11000], robotHz: [0, 200], robotMix: [0, 1], pitchSemitones: [-12, 12],
 };
 
 function clean(p: Record<string, unknown>): Partial<PostSpec> {
   const out: Partial<PostSpec> = {};
-  for (const [k, [lo, hi]] of Object.entries(RANGES) as Array<[keyof PostSpec, [number, number]]>) {
+  for (const [k, [lo, hi]] of Object.entries(RANGES) as Array<[Exclude<keyof PostSpec, 'matchDb'>, [number, number]]>) {
     const v = p[k];
     if (typeof v === 'number' && Number.isFinite(v)) out[k] = Math.min(hi, Math.max(lo, v));
   }
@@ -73,7 +74,7 @@ export async function acousticsRoutes(u: URL, req: IncomingMessage, send: Send, 
     const l = b.line ? script.lines[b.line] : undefined;
     const sel = b.line ? loadSelected(b.room)[b.line] : undefined;
     if (!l || !sel) return send(404, { error: 'unknown line' }), true;
-    const post = { ...basePost(l.speaker), ...clean(b.post ?? {}) };
+    const post = { ...basePost(l.speaker), ...clean(b.post ?? {}), ...l.post, matchDb: czechLevel(b.room, b.line!) };
     const key = createHash('sha256').update(JSON.stringify([sel.take, post])).digest('hex').slice(0, 12);
     const out = join(roomCache(b.room), 'acoustics', `${b.line}.${key}.mp3`);
     if (!existsSync(out) || statSync(out).size === 0) encode(applyPost(decode(takeAudio(b.room, b.line!, sel.take)), post), out);

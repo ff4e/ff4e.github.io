@@ -49,10 +49,30 @@ export const seconds = (pcm: Pcm): number => pcm.data.length / pcm.rate;
 /** Pitch (and formants) shifted by `semitones`, speed kept: asetrate changes both, atempo gives the speed back. */
 export function pitchShift(pcm: Pcm, semitones: number): Pcm {
   const f = 2 ** (semitones / 12);
-  const raw = execFileSync('ffmpeg', ['-v', 'error', '-f', 'f32le', '-ar', String(pcm.rate), '-ac', '1', '-i', '-',
-    '-af', `asetrate=${Math.round(pcm.rate * f)},aresample=${pcm.rate},atempo=${1 / f}`, '-f', 'f32le', '-'],
-  { input: Buffer.from(pcm.data.buffer, pcm.data.byteOffset, pcm.data.byteLength), maxBuffer: 1 << 30, stdio: ['pipe', 'pipe', 'pipe'] });
-  return { data: new Float32Array(raw.buffer, raw.byteOffset, raw.byteLength / 4).slice(), rate: pcm.rate };
+  // Through temporary files: piping the samples in and out of ffmpeg stalled a whole pack once.
+  const dir = mkdtempSync(join(tmpdir(), 'vo-pitch-'));
+  try {
+    const src = join(dir, 'in.wav'), out = join(dir, 'out.wav');
+    writeFileSync(src, wavBytes(pcm));
+    execFileSync('ffmpeg', ['-v', 'error', '-nostdin', '-y', '-i', src, '-af', `asetrate=${Math.round(pcm.rate * f)},aresample=${pcm.rate},atempo=${1 / f}`, out],
+      { stdio: ['ignore', 'ignore', 'pipe'] });
+    return decode(out, pcm.rate);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+/** Active speech level, dB: the mean power of the 50 ms frames within 30 dB of the loudest one. */
+export function speechLevel(data: ArrayLike<number>, rate: number): number {
+  const fr = Math.round(0.05 * rate), db: number[] = [];
+  for (let i = 0; i + fr <= data.length; i += fr) {
+    let s = 0;
+    for (let j = i; j < i + fr; j++) s += data[j]! ** 2;
+    db.push(10 * Math.log10(s / fr + 1e-12));
+  }
+  if (!db.length) return -100;
+  const mx = Math.max(...db), act = db.filter((d) => d > mx - 30);
+  return 10 * Math.log10(act.reduce((a, d) => a + 10 ** (d / 10), 0) / act.length);
 }
 
 /**

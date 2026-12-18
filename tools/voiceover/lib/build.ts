@@ -13,10 +13,26 @@ import { decode, encode, seconds, type Pcm } from './audio.js';
 import { czechWav } from './czech.js';
 import { roomLines } from './generate.js';
 import { applyPost, postFor } from './reverb.js';
+import { speechLevel } from './audio.js';
+import type { Cast, PostSpec, RoomScript } from './types.js';
 import { loadCast, loadScript, loadSelected, takeAudio, takesDir } from './store.js';
 import { REPO_DIR, VO_DIR, roomCache, roomId } from './types.js';
 
 const TICK = 0.08; // one logic tick, src/app/stageGeometry.ts LOGIC_MS
+
+/** The Czech line's speech level, or undefined when it has no Czech recording. */
+export function czechLevel(room: number, line: string): number | undefined {
+  try {
+    const cz = decode(czechWav(room, line), 22050);
+    return speechLevel(cz.data, cz.rate);
+  } catch {
+    return undefined;
+  }
+}
+
+/** A line's post-processing as the game hears it: its settings, matched to the Czech line's loudness. */
+export const linePost = (cast: Cast, script: RoomScript, line: string): PostSpec =>
+  ({ ...postFor(cast, script, script.lines[line]!.speaker, line), matchDb: czechLevel(script.room, line) });
 
 export const builtLine = (room: number, line: string): string => join(roomCache(room), 'build', `${line}.mp3`);
 
@@ -36,7 +52,7 @@ export function buildRoom(room: number): { built: number; skipped: string[] } {
       continue;
     }
     if (states.get(line) !== 'ok') console.log(`  note: ${line} is ${states.get(line)}; building its current selection anyway`);
-    const post = postFor(cast, script, l.speaker, line);
+    const post = linePost(cast, script, line);
     encode(applyPost(decode(src), post), builtLine(room, line));
     built++;
   }

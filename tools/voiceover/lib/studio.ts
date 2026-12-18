@@ -23,7 +23,8 @@ import { isApproved, isVoiceApproved } from './recipe.js';
 import { acousticsRoutes } from './acoustics.js';
 import { voiceRoutes } from './voiceStudio.js';
 import { createHash } from 'node:crypto';
-import { applyPost, postFor } from './reverb.js';
+import { applyPost } from './reverb.js';
+import { linePost } from './build.js';
 import { loadCast, loadScript, loadSelected, saveScript, saveSelected, scriptedRooms, takeAudio } from './store.js';
 import { roomCache, roomId } from './types.js';
 
@@ -36,7 +37,7 @@ const PAGE = join(fileURLToPath(new URL('.', import.meta.url)), '..', 'studio.ht
 /** The take as the game will play it: cached per take, built on first listen. */
 function heard(room: number, line: string, take: string): string {
   const script = loadScript(room);
-  const post = postFor(loadCast(), script, script.lines[line]!.speaker, line);
+  const post = linePost(loadCast(), script, line);
   // Keyed by the settings too, so changing a room's acoustics re-renders what the studio plays.
   const key = createHash('sha256').update(JSON.stringify(post)).digest('hex').slice(0, 8);
   const out = join(roomCache(room), 'studio', `${line}.${take}.${key}.mp3`);

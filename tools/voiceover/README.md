@@ -115,6 +115,12 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 3. `npm run vo -- status` lists the stale lines and the cost (room 001's small fish: 15 lines, ~430 credits).
    `generate --speaker small` remakes them; approve them in the studio, then build and commit.
 
+## Loudness
+
+Every built line is matched to the speech loudness of its Czech original (`matchDb`, set by `linePost` in
+lib/build.ts; at most +15 / -10 dB, soft-limited): a whisper stays a whisper and each line sits against the
+effects as in the 1998 mix. The studio, the Acoustics page and `pack` all play it that way.
+
 ## A room's own acoustics
 
 Tune it by ear on the studio's **Acoustics** page (http://localhost:8125/acoustics): pick the room, the speaker and a
