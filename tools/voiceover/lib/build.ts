@@ -15,7 +15,7 @@ import { roomLines } from './generate.js';
 import { applyPost, postFor } from './reverb.js';
 import { speechLevel } from './audio.js';
 import type { Cast, PostSpec, RoomScript } from './types.js';
-import { loadCast, loadScript, loadSelected, takeAudio, takesDir } from './store.js';
+import { loadCast, loadScript, loadSelected, takeAudio, takeFile } from './store.js';
 import { REPO_DIR, VO_DIR, roomCache, roomId } from './types.js';
 
 const TICK = 0.08; // one logic tick, src/app/stageGeometry.ts LOGIC_MS
@@ -98,7 +98,7 @@ export function exportSelected(rooms: readonly number[]): string {
     files.push(relative(REPO_DIR, join(VO_DIR, 'script', `${roomId(room)}.json`)), relative(REPO_DIR, join(VO_DIR, 'selected', `${roomId(room)}.json`)));
     for (const [line, s] of Object.entries(loadSelected(room))) {
       for (const ext of ['mp3', 'json']) {
-        const f = join(takesDir(room, line), `${s.take}.${ext}`);
+        const f = takeFile(room, line, s.take, ext as 'mp3' | 'json');
         if (existsSync(f)) files.push(relative(REPO_DIR, f));
       }
     }
