@@ -25,6 +25,7 @@ COURIER_REGULAR = FONTS + 'Courier New.ttf'
 ARIAL, ARIAL_BOLD, IMPACT = FONTS + 'Arial.ttf', FONTS + 'Arial Bold.ttf', FONTS + 'Impact.ttf'
 CHALK = (FONTS + 'ChalkboardSE.ttc', 0)
 HAND = FONTS + 'Bradley Hand Bold.ttf'
+BANNER = ('/System/Library/Fonts/MarkerFelt.ttc', 1)
 INK = (52, 50, 42)
 BLUE = (28, 62, 140)
 REPORT = '--report' in sys.argv
@@ -81,7 +82,7 @@ PAGES = {
         }],
     },
     4: {
-        'blue': True,
+        'mode': 'blue',
         'erase': [[(70, 215), (190, 290), (262, 316), (262, 360), (232, 400), (170, 440), (15, 440),
                    (5, 370), (40, 300)],
                   [(152, 198), (182, 192), (184, 240), (156, 246)]],
@@ -113,8 +114,17 @@ PAGES = {
         }],
     },
     6: {
-        'erase': [[(24, 5), (343, 5), (340, 60), (322, 200), (318, 295), (6, 290)]],
+        'erase': [[(24, 5), (343, 5), (340, 60), (322, 200), (318, 295), (6, 290)],
+                  {'poly': [(429.9, 194.0), (642.6, 170.5), (644.6, 188.6), (431.9, 212.1)], 'chroma': 130, 'close': 3},
+                  {'poly': [(571.4, 200.1), (645.0, 192.0), (647.2, 212.2), (573.6, 220.3)], 'chroma': 130, 'close': 3}],
         'frames': [{
+            # The blueprint's title, between its ruled lines.
+            'at': (433.7, 210.5), 'angle': -6.3, 'pitch': 24.5, 'size': 21, 'font': ARIAL, 'ink': (38, 26, 11),
+            'paras': [
+                {'line': 0, 'text': 'HYPERSPACE', 'track': 5},
+                {'line': 1, 'dx': 203, 'right': True, 'size': 22, 'text': 'DRIVE', 'track': 3},
+            ],
+        }, {
             'at': (30.6, 27.0), 'angle': 5.4, 'pitch': 18.6, 'size': 16, 'ink': (38, 35, 27),
             'cols': [31, 30, 30, 30, 30, 31, 30, 30, 29, 27, 28, 27, 27, 27],
             'paras': [
@@ -128,8 +138,24 @@ PAGES = {
         }],
     },
     7: {
-        'erase': [[(270, 95), (620, 38), (636, 40), (636, 250), (322, 325)]],
+        'erase': [[(270, 95), (620, 38), (636, 40), (636, 250), (322, 325)],
+                  {'poly': [(214, 306), (269, 305), (270, 338), (214, 340)], 'paper': ((165, 165, 41), 60)},
+                  {'poly': [(240, 385), (298, 370), (299, 387), (290, 390), (252, 397), (241, 397)],
+                   'paper': ((165, 165, 41), 60), 'halo': 0.5},
+                  # EKLOPIT's E, pressed against the curl's outline, where the paper is in shadow.
+                  {'poly': [(244, 385), (254, 383.5), (255, 397), (248, 398)],
+                   'paper': ((165, 165, 41), 100), 'contrast': 40, 'halo': 0.5}],
         'frames': [{
+            # The banner on the crate: SVATÉ GRÁLY, and NEPŘEKLOPIT whose start is under the curl
+            # (KEEP UPRIGHT, its KEEP hidden there too).
+            'at': (242, 320.5), 'angle': -3, 'pitch': 14, 'size': 14, 'font': BANNER, 'ink': (26, 20, 9),
+            'clip': [(208, 300), (272, 300), (272, 342), (208, 342)], 'paper': ((165, 165, 41), 70),
+            'paras': [{'line': 0, 'center': True, 'text': 'HOLY'}, {'line': 1, 'center': True, 'text': 'GRAILS'}],
+        }, {
+            'at': (300, 387), 'angle': -14, 'pitch': 0, 'size': 14, 'font': BANNER, 'ink': (26, 20, 9),
+            'clip': [(200, 380), (306, 362), (310, 396), (204, 412)], 'paper': ((165, 165, 41), 70),
+            'paras': [{'line': 0, 'right': True, 'text': 'UPRIGHT'}],
+        }, {
             'at': (294.6, 125.1), 'angle': -11.3, 'pitch': 17.45, 'size': 15, 'cols': 35, 'ink': (24, 22, 14),
             'paras': [
                 {'line': 0, 'text': 'We recommend subjecting the enclosed material to thorough holiness '
@@ -208,6 +234,18 @@ def blur(a, s):
     return a
 
 
+def extreme(a, r, fn):
+    """Separable max/min filter with a (2r+1)-square window."""
+    for ax in (0, 1):
+        n = a.shape[ax]
+        p = np.pad(a, [(r, r) if i == ax else (0, 0) for i in range(a.ndim)], mode='edge')
+        out = np.take(p, range(0, n), axis=ax)
+        for i in range(1, 2 * r + 1):
+            out = fn(out, np.take(p, range(i, i + n), axis=ax))
+        a = out
+    return a
+
+
 def lum(a):
     return a[..., 0] * 0.299 + a[..., 1] * 0.587 + a[..., 2] * 0.114
 
@@ -218,26 +256,49 @@ def polymask(size, poly, scale):
     return np.asarray(m) > 0
 
 
-def erase(img, region, scale, blue=False):
+def erase(img, region, scale, mode='ink', colour=None, chroma=70, contrast=24, halo=0.7, close=0):
     """Replace ink inside `region` with the paper around it: its local mean, plus the grain of
-    a nearby clean pixel so the page's dither carries on through the erased strokes."""
-    a = img.astype(np.float64)
+    a nearby clean pixel so the page's dither carries on through the erased strokes. `mode`
+    is 'ink' (dark on pale paper) or 'blue' (blue ink only); `colour`, a (rgb, tolerance), sets
+    what counts as paper instead, for lettering on a coloured sheet; `chroma` how tinted the
+    paper may be (a sheet in brown shadow); `contrast` how much darker than the paper ink is,
+    and `halo` how far around it the soft edge goes. `close` > 0 takes the paper from a
+    closing that wide instead, which an upscale's soft letter edges cannot darken."""
+    ys, xs = np.nonzero(region)
+    pad = int(14 * scale)
+    y0, y1 = max(ys.min() - pad, 0), min(ys.max() + pad + 1, img.shape[0])
+    x0, x1 = max(xs.min() - pad, 0), min(xs.max() + pad + 1, img.shape[1])
+    a = img[y0:y1, x0:x1].astype(np.float64)
+    region = region[y0:y1, x0:x1]
     s = 2.5 * scale
     ink = np.zeros(region.shape, bool)
+    if colour:
+        # Dense lettering darkens its own surroundings, so start from the ink's own colour.
+        ink = region & (lum(a) < lum(np.array(colour[0], np.float64)) - 60)
     for _ in range(3):
         w = (~ink).astype(np.float64)
         bg = blur(a * w[..., None], s) / np.maximum(blur(w, s), 1e-6)[..., None]
         red = ((a[..., 0] - np.maximum(a[..., 1], a[..., 2])) > 45) & (lum(a) > 70)
         stamp = (bg[..., 0] - bg[..., 1] > 40) & (abs(bg[..., 1] - bg[..., 2]) < 40)
-        paper = (lum(bg) > 45) & ((bg.max(axis=-1) - bg.min(axis=-1) < 70) | stamp)
-        if blue:
+        paper = (lum(bg) > 45) & ((bg.max(axis=-1) - bg.min(axis=-1) < chroma) | stamp)
+        if colour:
+            paper = np.abs(bg - np.array(colour[0])).max(axis=-1) < colour[1]
+        if mode == 'blue':
             ink = region & paper & (lum(a) < lum(bg) - 8) & (a[..., 2] > a[..., 0] + 16)
         else:
-            ink = region & paper & ~red & (lum(a) < lum(bg) - 24)
-    grow = blur(ink.astype(np.float64), 0.7 * scale) > 0.04
+            ink = region & paper & ~red & (lum(a) < lum(bg) - contrast)
+    grow = blur(ink.astype(np.float64), halo * scale) > 0.04
     ink = grow & region & paper
-    w = (~grow).astype(np.float64)
-    bg = blur(a * w[..., None], s) / np.maximum(blur(w, s), 1e-6)[..., None]
+    w = ~grow
+    if colour:
+        # Fill from the sheet alone, not from whatever it overlaps.
+        w &= np.abs(a - np.array(colour[0])).max(axis=-1) < colour[1] * 0.6
+    w = w.astype(np.float64)
+    bg = blur(a * w[..., None], 2 * s) / np.maximum(blur(w, 2 * s), 1e-6)[..., None] if colour else \
+        blur(a * w[..., None], s) / np.maximum(blur(w, s), 1e-6)[..., None]
+    if close:
+        r = round(close * scale)
+        bg = blur(extreme(extreme(a, r, np.maximum), r, np.minimum), s)
     ys, xs = np.nonzero(ink)
     grain = np.zeros((len(ys), 3))
     todo = np.ones(len(ys), bool)
@@ -250,9 +311,9 @@ def erase(img, region, scale, blue=False):
         ok = todo & ~grow[sy, sx] & paper[sy, sx] & (np.abs(g).max(axis=-1) < 24)
         grain[ok] = g[ok]
         todo &= ~ok
-    out = a.copy()
-    out[ys, xs] = bg[ys, xs] + grain
-    return out, ink
+    out = img.astype(np.float64)
+    out[ys + y0, xs + x0] = bg[ys, xs] + grain
+    return out
 
 
 def wrap(text, cols, first=0):
@@ -288,20 +349,32 @@ def typeset(size_px, frame, scale):
         for i, line in enumerate(lines):
             x = ox + para.get('dx', 0) * scale
             y = oy + (para['line'] + i) * frame['pitch'] * scale
-            if para.get('center'):
-                x -= d.textlength(line, font=font) / 2
-            d.text((x, y), line, font=font, fill=255, anchor='ls')
+            track = para.get('track', 0) * scale
+            width = d.textlength(line, font=font) + track * (len(line) - 1)
+            x -= width / 2 if para.get('center') else width if para.get('right') else 0
+            for ch in line if track else [line]:
+                d.text((x, y), ch, font=font, fill=255, anchor='ls')
+                x += d.textlength(ch, font=font) + track
     return np.asarray(layer.rotate(-frame['angle'], resample=Image.BICUBIC, center=(ox, oy))) / 255.0
 
 
 def render(img, page, scale):
     size = (img.shape[1], img.shape[0])
     region = np.zeros(img.shape[:2], bool)
-    for poly in page['erase']:
-        region |= polymask(size, poly, scale)
-    out, _ = erase(img, region, scale, page.get('blue', False))
+    out = img
+    for spec in page['erase']:
+        spec = spec if isinstance(spec, dict) else {'poly': spec}
+        r = polymask(size, spec['poly'], scale)
+        opts = {k: spec[k] for k in ('chroma', 'contrast', 'halo', 'close') if k in spec}
+        out = erase(out, r, scale, spec.get('mode', page.get('mode', 'ink')), spec.get('paper'), **opts)
+        region |= r
+    out = out.astype(np.float64)
     for frame in page['frames']:
         clip = polymask(size, frame['clip'], scale) if 'clip' in frame else region
+        if 'paper' in frame:
+            # Only on the sheet itself, so a word can run under a curl or off an edge.
+            colour, tol = frame['paper']
+            clip = clip & (np.abs(out - np.array(colour)).max(axis=-1) < tol)
         alpha = typeset(size, frame, scale) * clip * frame.get('opacity', 1.0)
         ink = np.array(frame.get('ink', INK), np.float64)
         out = out * (1 - alpha[..., None]) + ink * alpha[..., None]

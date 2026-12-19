@@ -157,7 +157,7 @@ publishing them.
 
 ### Story pages
 
-`Menu/en/00N.$dv` and `enhanced-ai/_story/en/legN.webp` are the nine story pages with the Czech letters retyped in English (`python3 tools/build-story-pages-en.py`), shown when the subtitles are English.
+`Menu/en/00N.$dv` and `enhanced-ai/_story/en/legN.webp` are the nine story pages with the Czech letters and labels retyped in English (`python3 tools/build-story-pages-en.py`), shown when the subtitles are English.
 
 ### Intro movies
 
