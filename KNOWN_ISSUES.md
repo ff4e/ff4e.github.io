@@ -214,6 +214,11 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
 
 ## Resolved
 
+### 🟡 BATYSKAF: "Should I turn it off?" before the alarm rang (a 1998 bug) — fixed 2026-12-19
+
+`bat-v-vyp` was gated only on the clock being active, which includes its 50–129-tick pre-ring
+countdown (same in FFNG `bathyscaph/code.lua:229`). Now also requires it ringing (`src/rooms/batyskaf.ts`).
+
 ### 🟠 Undo cut lines, left talkers mouthing and replayed openings in 14 more rooms — fixed 2026-10-17
 
 Follow-up to the two undo entries below, by the same cause: the rebuild drops the queue,
