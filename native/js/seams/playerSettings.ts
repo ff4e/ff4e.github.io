@@ -11,7 +11,8 @@
  * system language is the player's own choice.
  */
 import type * as Real from '../../../src/app/playerSettings.js';
-import { defaultSettings, loadSettings, type Settings } from '../../../src/core/settings.js';
+import { defaultSettings, loadSettings, type Settings, type VoiceLanguage } from '../../../src/core/settings.js';
+import { setVoiceLanguage } from '../../../src/audio/voiceLanguage.js';
 
 export let settings: Settings = defaultSettings();
 
@@ -19,8 +20,10 @@ export let settings: Settings = defaultSettings();
  * `initPlayerSettings`' load, without the host it hands over: the native host has no plaque
  * reload or info line to refresh. After the store is loaded (`initGame`).
  */
-export function initNativeSettings(language: string | null): void {
+export function initNativeSettings(language: string | null, voices?: VoiceLanguage): void {
   settings = loadSettings(language ?? undefined);
+  if (voices) settings.voices = voices; // a gate's, for this session only (GameOptions.voices)
+  setVoiceLanguage(settings.voices); // before the first package is fetched, as `initPlayerSettings` does
 }
 
 /**

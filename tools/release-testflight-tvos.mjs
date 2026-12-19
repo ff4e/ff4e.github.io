@@ -65,6 +65,7 @@ import {
   uploadArchive,
 } from './testflight-lib.mjs';
 import { DEPLOYMENT_TARGET, buildTvos, checkTvosSdk } from '../native/tvos/build.mjs';
+import { buildEnglishVoices } from './english-voices.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const die = dieAs('release-testflight-tvos');
@@ -91,6 +92,7 @@ const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, uploa
 const team = findDistributionTeam(die);
 console.log(`signing as distribution team ${team}, tvOS version ${version} build ${buildNumber}, for tvOS ${DEPLOYMENT_TARGET}+`);
 
+buildEnglishVoices(REPO, die); // before buildTvos, whose staging ships data/Sound/en/
 const archiveDir = mkdtempSync(join(tmpdir(), 'ff4e-tvos-archive-'));
 const archivePath = join(archiveDir, `FishFillets-tvOS-${buildNumber}.xcarchive`);
 

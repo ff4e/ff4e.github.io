@@ -351,7 +351,7 @@ export async function runAudioSmoke(): Promise<number> {
     return 2;
   }
   localStorage.clear();
-  initGame({ verbose: false, demo: false, onLeave: () => {} });
+  initGame({ verbose: false, demo: false, voices: 'cz', onLeave: () => {} });
   await loadSubtitleAssets(); // as the game does: the timeline below is subtitled, and must not move for it
   const t0 = __native.now();
   try {

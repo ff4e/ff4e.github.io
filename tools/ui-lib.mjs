@@ -145,6 +145,9 @@ export async function withApp(fn, opts = {}) {
         const raw = localStorage.getItem('ff.options');
         const o = raw ? JSON.parse(raw) : {};
         o.introSeen = true; // merge, so a test's persisted volume/subtitle settings survive
+        // The 1998 Czech voices, unless a probe chose: the probes time lines by the 1998 FFTs, and
+        // a tree with the English packages built (npm run build:voices-en) must not change that.
+        o.voices ??= 'cz';
         localStorage.setItem('ff.options', JSON.stringify(o));
       } catch {
         /* storage unavailable */

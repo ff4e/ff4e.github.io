@@ -52,6 +52,7 @@ import { Room } from '../core/room.js';
 import { Script } from '../core/script.js';
 import type { RoomScript, ScriptSnapshot } from '../core/script.js';
 import { saveSettings } from '../core/settings.js';
+import { voicesSwitched } from './voiceSwitch.js';
 import type { GraphicsLevel, Settings, SubtitleMode } from '../core/settings.js';
 import { MOVE_FRAMES, StepEngine } from '../core/stepEngine.js';
 import type { TetrisKey } from '../core/tetris.js';
@@ -451,6 +452,10 @@ export function debugHooks(host: DebugHost): Record<string, unknown> {
     scriptMusicVolume: () => activeScript?.s.musicVolume ?? null,
     subtitleMode: () => host.settings.subtitles,
     titDef: () => host.settings.titDef,
+    /** The voice language (the Options face's VOICES row), a wait for its reload, and a line's length in the package that is in. */
+    voiceMode: () => host.settings.voices,
+    voicesSwitched: () => voicesSwitched(),
+    lineSeconds: (name: string) => host.audio.duration(name),
     /**
      * The stage fit mode — read it, or set it to drive a probe.
      *

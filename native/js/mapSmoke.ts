@@ -81,7 +81,7 @@ export async function runMapSmoke(): Promise<number> {
   }
   localStorage.clear();
   pinRandom(1);
-  const store = initGame({ verbose: false, demo: false });
+  const store = initGame({ verbose: false, demo: false, voices: 'cz' });
   await loadSubtitleAssets();
   let n = 0;
   const check = (ok: boolean, what: string): void => {

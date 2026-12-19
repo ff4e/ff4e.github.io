@@ -1,18 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { parseFft } from '../src/data/fft.js';
-import { englishVoicesRequested, fetchEnglishVoices, withVoiceLengths } from '../src/audio/voiceLanguage.js';
+import { fetchEnglishVoices, setVoiceLanguage, withVoiceLengths } from '../src/audio/voiceLanguage.js';
 import { withSubtitles } from '../src/data/reviewedEnglish.js';
 import { boostVoices, VOICE_BOOST_DB } from '../src/audio/voiceBoost.js';
 
-describe('temporary English voice switch', () => {
-  it('is on only for ?voice=en', () => {
-    expect(englishVoicesRequested('?voice=en')).toBe(true);
-    expect(englishVoicesRequested('?touch=on&voice=en')).toBe(true);
-    expect(englishVoicesRequested('')).toBe(false);
-    expect(englishVoicesRequested('?voice=cz')).toBe(false);
-  });
-
+describe('English voice packages', () => {
   it('patches the English lengths into a copy of the FFT and nothing else', () => {
     const fft = new Uint8Array(readFileSync('public/data/Title/001.fft'));
     const before = parseFft(fft);
@@ -44,19 +37,26 @@ describe('quiet 1998 lines', () => {
     expect(other[0]).toBeCloseTo(0.1);
   });
 
-  it('leaves a line alone once an English package voices it (its level is set in tools/voiceover)', async () => {
+  it('leaves a line alone while an English package voices it (its level is set in tools/voiceover)', async () => {
     const files: Record<string, Response> = {
       '/data/Sound/en/017.ffs2': new Response(new TextEncoder().encode('FFS2....')),
       '/data/Sound/en/017.json': new Response('{"lengths":{"dr1-x-erik":100}}', { headers: { 'content-type': 'application/json' } }),
     };
     vi.stubGlobal('fetch', async (url: string) => files[url] ?? new Response('', { status: 404 }));
+    setVoiceLanguage('en');
     try {
       expect(await fetchEnglishVoices('017')).not.toBeNull();
+      const d = new Float32Array([0.1]);
+      boostVoices(new Map([['dr1-x-erik', { numberOfChannels: 1, getChannelData: () => d }]]));
+      expect(d[0]).toBeCloseTo(0.1);
+      // Switched back to Czech, the room's Czech line is decoded again and needs its boost.
+      setVoiceLanguage('cz');
+      const cz = new Float32Array([0.1]);
+      boostVoices(new Map([['dr1-x-erik', { numberOfChannels: 1, getChannelData: () => cz }]]));
+      expect(cz[0]).toBeCloseTo(0.1 * 10 ** (VOICE_BOOST_DB['dr1-x-erik']! / 20));
     } finally {
+      setVoiceLanguage('cz');
       vi.unstubAllGlobals();
     }
-    const d = new Float32Array([0.1]);
-    boostVoices(new Map([['dr1-x-erik', { numberOfChannels: 1, getChannelData: () => d }]]));
-    expect(d[0]).toBeCloseTo(0.1);
   });
 });

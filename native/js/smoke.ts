@@ -209,7 +209,7 @@ export async function runSmoke(spec: string | undefined, target: NativeAiScreen)
     return 2;
   }
   localStorage.clear();
-  const store = initGame({ verbose: false, demo: false, onLeave: (num, why) => { left = { num, why }; } });
+  const store = initGame({ verbose: false, demo: false, voices: 'cz', onLeave: (num, why) => { left = { num, why }; } });
   await loadSubtitleAssets();
   const args = __native.args();
   const solves = rooms(spec);

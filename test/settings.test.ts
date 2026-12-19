@@ -91,13 +91,13 @@ describe('settings persistence', () => {
   });
 
   it.each(['cs', 'cs-CZ', 'cs-SK', 'CS-cz'])('defaults %s to Czech subtitles and UI', (language) => {
-    expect(defaultSettings(language)).toMatchObject({ subtitles: 'cz', titDef: 'cz' });
+    expect(defaultSettings(language)).toMatchObject({ subtitles: 'cz', titDef: 'cz', voices: 'cz' });
     expect(loadSettings(language)).toEqual(defaultSettings(language));
   });
 
   it.each(['en', 'en-US', 'sk-SK', 'de-DE', 'fr', '', 'csharp', 'cz'])(
     'defaults non-Czech or unknown language %s to English', (language) => {
-      expect(defaultSettings(language)).toMatchObject({ subtitles: 'en', titDef: 'en' });
+      expect(defaultSettings(language)).toMatchObject({ subtitles: 'en', titDef: 'en', voices: 'en' });
     },
   );
 
@@ -115,6 +115,7 @@ describe('settings persistence', () => {
       volume: { effect: 3, voice: 8, music: 0 },
       subtitles: 'off',
       titDef: 'cz',
+      voices: 'en',
       introSeen: true,
       fitMode: 'large',
     };
@@ -143,10 +144,20 @@ describe('settings persistence', () => {
       volume: { effect: 3, voice: 8, music: 0 },
       subtitles: 'en',
       titDef: 'en',
+      voices: 'en',
       introSeen: true,
       fitMode: 'medium',
     });
   });
+
+  it.each([['cz', 'en-US'], ['en', 'cs-CZ']] as const)(
+    'gives options saved before the voice setting the voices of their %s subtitles on a %s device', (titDef, language) => {
+      localStorage.setItem('ff.options', JSON.stringify({ subtitles: 'off', titDef }));
+      expect(loadSettings(language).voices).toBe(titDef);
+      localStorage.setItem('ff.options', JSON.stringify({ subtitles: 'off', titDef, voices: 'xx' }));
+      expect(loadSettings(language).voices).toBe(titDef);
+    },
+  );
 
   it.each([
     ['cz', 'cz'],

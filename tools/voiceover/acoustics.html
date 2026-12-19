@@ -147,7 +147,7 @@ async function save() {
 }
 async function pack() {
   status('packing the room… (10-60 s)');
-  try { const r = await (await api('/api/acoustics/pack', { room: st.info.room })).json(); status(`Packed: ${r.english} English lines. Reload the game with ?voice=en.`); }
+  try { const r = await (await api('/api/acoustics/pack', { room: st.info.room })).json(); status(`Packed: ${r.english} English lines. Reload the game with English voices (Options).`); }
   catch (e) { status(e.message); }
 }
 document.addEventListener('keydown', (e) => {

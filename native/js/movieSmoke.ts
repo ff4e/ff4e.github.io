@@ -62,7 +62,7 @@ export async function runMovieSmoke(): Promise<number> {
   }
   localStorage.clear();
   pinRandom(1);
-  initGame({ verbose: false, demo: false });
+  initGame({ verbose: false, demo: false, voices: 'cz' });
   let n = 0;
   const check = (ok: boolean, what: string): void => {
     n++;

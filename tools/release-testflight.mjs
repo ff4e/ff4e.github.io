@@ -49,6 +49,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 import { xcodeAuthArgs } from './asc-api.mjs';
+import { buildEnglishVoices } from './english-voices.mjs';
 import {
   accountHint,
   BUNDLE_ID,
@@ -72,6 +73,7 @@ const { upload, build } = parseArgs(
 
 const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, upload, platform: 'IOS', die });
 
+buildEnglishVoices(REPO, die); // before build:ios, whose staging copies public/ into the app
 console.log('building web assets…');
 execSync('npm run build:ios', { cwd: REPO, stdio: 'inherit' });
 

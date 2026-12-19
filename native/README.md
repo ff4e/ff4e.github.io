@@ -344,10 +344,13 @@ map still work.
   outline on the row and a caption card of the touch UI's glass beside it naming the row and
   its value. Rows: effect, talk
   and music volume (left/right step the 0..12 slider), subtitles (Čeština / English / off),
-  Help, and Exit options — the 1998 face's own, and nothing the face has no place for (a
+  voices (Čeština / English: the port's row, which the face makes room for from its own pixels,
+  `hud.ts` OPTIONS_LAYOUT), Help, and Exit options — and nothing the face has no place for (a
   subtitle-font row was tried and taken out). Every change is persisted to the browser's key
-  (`ff.options`) and applied at once: the bus gain, the next line's language and the map's
-  plaques (`optionsModel.ts`).
+  (`ff.options`) and applied at once: the bus gain, the next line's language, the map's
+  plaques, and the voice packages, reloaded in the new language (`optionsModel.ts`,
+  `src/app/voiceSwitch.ts`). The smoke gates speak the 1998 Czech whatever the Mac's language
+  (`GameOptions.voices`): they time lines by the 1998 FFTs.
 - **Help** is the browser's ten pages (`src/data/helpText.ts`, ALTAR's text and the cropped
   diagrams), typeset natively into the original 640×480 page box by the stylesheet's rules
   (`helpPaint.ts`); left/right page (wrapping), anything else closes. Approximate by nature: the
@@ -1049,10 +1052,11 @@ as too small on a TV); the Top Shelf the same mark on black, its ring 70 % of th
 
 **What it ships** (`native/tvos/stage.mjs`): `game.js` and the part of `public/` the native
 host reads, by rule — the `ai` tier's art, the rooms, their subtitles and the staged speech,
-the AAC music, the AI movies, the fonts, the help figures. Not the faithful and `enhanced`
+the English voice-over (`data/Sound/en/`, which the release lane packs first:
+`tools/english-voices.mjs`), the AAC music, the AI movies, the fonts, the help figures. Not the faithful and `enhanced`
 tiers, the 1998 help bitmaps, the WAV originals, the faithful movies, nor the 1998 `.ffs`
 speech the `.ffs2` was staged from. **348 MB of 689** (the app, signed and with its asset
-catalog: 347 MB on disk; tvOS allows 4 GB). The rules are checked, not trusted:
+catalog: 347 MB on disk; tvOS allows 4 GB), and the English voice-over adds 39 MB. The rules are checked, not trusted:
 `native:check` runs every smoke with `--read-log` and then `stage.mjs --check`
 (`tvos-assets`), which fails on any file the game read that the app would not ship. (The
 smokes' read is a lower bound — ZAVER's art, a story page nobody reached — which is why the

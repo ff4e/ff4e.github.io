@@ -98,6 +98,7 @@ describe('toPanelPoint', () => {
 
   it('reaches every option region on the landscape face', () => {
     for (let r = OBLROH; r <= NOBLMYSI; r++) {
+      if (OBLMYSI[r]!.length === 0) continue; // 24, the touch bar's Undo
       const [, x1, y1, x2, y2] = OBLMYSI[r]!;
       const lx = y1! >= SPLIT_ROW ? (x1! + x2!) / 2 + RIGHT_X : (x1! + x2!) / 2;
       const ly = y1! >= SPLIT_ROW ? (y1! + y2!) / 2 - SPLIT_ROW : (y1! + y2!) / 2;
@@ -109,10 +110,11 @@ describe('toPanelPoint', () => {
 
 describe('the cut against panel.ffp', () => {
   const ffp = parseFfp(new Uint8Array(readFileSync(join(__dirname, '..', 'public', 'data', 'Menu', 'panel.ffp'))));
-  const base: OptionsState = { volume: { effect: 0, voice: 0, music: 0 }, subtitles: 'cz', helpActive: false, scrollFrame: -1 };
+  const base: OptionsState = { volume: { effect: 0, voice: 0, music: 0 }, subtitles: 'cz', voices: 'cz', helpActive: false, scrollFrame: -1 };
   const states: OptionsState[] = [base];
   for (const v of [0, 6, 12]) states.push({ ...base, volume: { effect: v, voice: v, music: v } });
   for (const s of ['cz', 'en', 'off'] as const) states.push({ ...base, subtitles: s });
+  states.push({ ...base, voices: 'en' });
   states.push({ ...base, helpActive: true });
 
   /** Inside a half's fade, or crossing from one half into the other. */
@@ -133,6 +135,7 @@ describe('the cut against panel.ffp', () => {
 
   it('keeps every option region in one half and clear of the fade', () => {
     for (let r = OBLROH; r <= NOBLMYSI; r++) {
+      if (OBLMYSI[r]!.length === 0) continue;
       const [, x1, y1, x2, y2] = OBLMYSI[r]!;
       const upper = y2! < SPLIT_ROW;
       const lower = y1! > SPLIT_ROW;

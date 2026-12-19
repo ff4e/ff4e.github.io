@@ -207,15 +207,15 @@ describe('AiPanel options match the faithful composer', () => {
   const sources = [...images, cudl];
   const panel = new AiPanel(images as unknown as ImageBitmap[], cudl as unknown as ImageBitmap, 1);
 
-  // Every subtitle mode (each has its own highlight X), both help states, and a
-  // scroll frame — the same "only some branches exercised" hazard as the directions.
+  // Every subtitle mode and voice language (each has its own highlight X), both help
+  // states, and a scroll frame — the same "only some branches exercised" hazard as the directions.
   const states: OptionsState[] = [
-    { volume: { effect: 0, voice: 6, music: 12 }, subtitles: 'cz', helpActive: false, scrollFrame: -1 },
-    { volume: { effect: 12, voice: 0, music: 5 }, subtitles: 'en', helpActive: true, scrollFrame: -1 },
-    { volume: { effect: 3, voice: 9, music: 1 }, subtitles: 'off', helpActive: false, scrollFrame: 9 },
-    { volume: { effect: 7, voice: 2, music: 8 }, subtitles: 'cz', helpActive: true, scrollFrame: 6 },
-    { volume: { effect: 1, voice: 11, music: 4 }, subtitles: 'en', helpActive: false, scrollFrame: 15 },
-    { volume: { effect: 5, voice: 5, music: 5 }, subtitles: 'off', helpActive: true, scrollFrame: -1 },
+    { volume: { effect: 0, voice: 6, music: 12 }, subtitles: 'cz', voices: 'cz', helpActive: false, scrollFrame: -1 },
+    { volume: { effect: 12, voice: 0, music: 5 }, subtitles: 'en', voices: 'en', helpActive: true, scrollFrame: -1 },
+    { volume: { effect: 3, voice: 9, music: 1 }, subtitles: 'off', voices: 'cz', helpActive: false, scrollFrame: 9 },
+    { volume: { effect: 7, voice: 2, music: 8 }, subtitles: 'cz', voices: 'en', helpActive: true, scrollFrame: 6 },
+    { volume: { effect: 1, voice: 11, music: 4 }, subtitles: 'en', voices: 'cz', helpActive: false, scrollFrame: 15 },
+    { volume: { effect: 5, voice: 5, music: 5 }, subtitles: 'off', voices: 'en', helpActive: true, scrollFrame: -1 },
   ];
 
   for (const [i, st] of states.entries()) {
