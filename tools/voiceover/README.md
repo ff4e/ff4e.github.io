@@ -44,6 +44,7 @@ take you already chose.
 | `corrections [room…]` | the notes you left in the studio, with each line's current tags, for the next tag edit |
 | `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
 | `pack [room…]` | English room packages for the game's temporary `?voice=en` switch (below) |
+| `subtitles` | the game's reviewed English subtitles (`src/data/reviewedEnglishText.ts`), shown to every player, from `tools/subtitle-review/english.json`. Run it after editing that file; a test fails until you do |
 | `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/` (a spare copy; `takes/` is the committed one) |
 
 ## New characters: approve the voice first

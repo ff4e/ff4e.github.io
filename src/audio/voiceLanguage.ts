@@ -11,6 +11,7 @@
  * in the same copy, so the subtitle shows what is spoken. The 1998 files are never touched.
  */
 import { optionalAsset } from '../render/assetFetch.js';
+import { withSubtitles } from '../data/reviewedEnglish.js';
 
 export const VOICE_PARAM = 'voice';
 export const ENGLISH_VOICE_DIR = '/data/Sound/en';
@@ -37,39 +38,6 @@ export function withVoiceLengths(fftBytes: Uint8Array, lengths: Readonly<Record<
     const name = String.fromCharCode(...out.subarray(base + 1, base + 1 + out[base]!));
     const n = lengths[name];
     if (n !== undefined && n > 0) dv.setInt32(base + 44, Math.round(n), true);
-  }
-  return out;
-}
-
-/**
- * A copy of an FFT with the English subtitle of the named sounds replaced (FFT text: ASCII, `
- * for ’ and " for …). The new strings are appended to the text blob and the records repointed;
- * the colour code of each line is kept.
- */
-export function withSubtitles(fftBytes: Uint8Array, subtitles: Readonly<Record<string, string>>): Uint8Array {
-  const dv0 = new DataView(fftBytes.buffer, fftBytes.byteOffset, fftBytes.byteLength);
-  const count = dv0.getInt32(0, true);
-  const textStart = 4 + count * REC_SIZE;
-  const extra: number[] = [];
-  const repoint: Array<[number, number, number]> = [];
-  for (let k = 0; k < count; k++) {
-    const base = 4 + k * REC_SIZE;
-    const name = String.fromCharCode(...fftBytes.subarray(base + 1, base + 1 + fftBytes[base]!));
-    const text = subtitles[name];
-    const off = dv0.getInt16(base + 30, true), len = dv0.getInt16(base + 32, true);
-    if (text === undefined || len < 2) continue;
-    const raw = String.fromCharCode(fftBytes[textStart + off]!) + ' ' + text;
-    repoint.push([base, fftBytes.length - textStart + extra.length, raw.length]);
-    for (const ch of raw) extra.push(ch.charCodeAt(0) < 128 ? ch.charCodeAt(0) : 63);
-  }
-  const out = new Uint8Array(fftBytes.length + extra.length);
-  out.set(fftBytes);
-  out.set(extra, fftBytes.length);
-  const dv = new DataView(out.buffer);
-  for (const [base, off, len] of repoint) {
-    if (off + len > 0x7fff) break; // smallint offsets: leave the rest as they were
-    dv.setInt16(base + 30, off, true);
-    dv.setInt16(base + 32, len, true);
   }
   return out;
 }

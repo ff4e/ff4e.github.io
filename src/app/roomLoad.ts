@@ -24,6 +24,7 @@ import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
 import { englishFft, englishVoicesRequested, fetchEnglishVoices } from '../audio/voiceLanguage.js';
+import { withReviewedEnglish } from '../data/reviewedEnglish.js';
 import { parseFfr } from '../data/ffr.js';
 import { parseFft } from '../data/fft.js';
 import {
@@ -136,7 +137,7 @@ export async function loadRoom(num: number): Promise<void> {
         ? { ...parsed, palette: applyWinDesktopPalette(parsed.palette) }
         : parsed,
     );
-    const fftBytes = await assetBytes(fftUrl, fftRes, 'mustHave');
+    const fftBytes = withReviewedEnglish(nnn, await assetBytes(fftUrl, fftRes, 'mustHave'));
     setFftEntries(parseFft(fftBytes));
     // The outgoing room's samples must not be audible under the new room while its
     // own package is still in flight (see loadRoomVoices) — a lookup that misses now
@@ -287,6 +288,7 @@ export async function requireSoundPkg(
   deferred = false,
 ): Promise<void> {
   const pkg = await fetchSoundPkg(fftUrl, bodyUrl, what, deferred);
+  pkg.fft = withReviewedEnglish(id, pkg.fft);
   // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
   const en = englishVoicesRequested() ? await fetchEnglishVoices(id) : null;
   if (en?.supplementFft) await audio.loadGlobal(`${id}-en`, en.supplementFft, en.body); // looked up before `id`

@@ -18,15 +18,16 @@
  *   npm run vo -- voice pick <speaker> <run> <n> [--replace]
  *   npm run vo -- init <room>                         script skeleton from the room's FFT and the reviewed English
  *   npm run vo -- english [room…] [--dry-run]         bring scripts up to the reviewed English (tools/subtitle-review/english.json)
+ *   npm run vo -- subtitles                           the game's reviewed English subtitle table (src/data/reviewedEnglishText.ts) from english.json
  *   npm run vo -- measure <room>                      Czech delivery measurements, for writing tags
  */
 import { spawnSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, writeFileSync } from 'node:fs';
 import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
 import { roomByNumber } from '../../src/data/roomTable.js';
 import { buildRoom, exportSelected, ingamePreview } from './lib/build.js';
 import { addSpeakerZ, fftEntries, measureLine } from './lib/czech.js';
-import { ENGLISH_PATH, retag, reviewedEnglish } from './lib/english.js';
+import { ENGLISH_PATH, REVIEWED_TABLE_PATH, retag, reviewedEnglish, reviewedTableSource } from './lib/english.js';
 import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
 import { generateRoom, generationPlan, roomLines } from './lib/generate.js';
 import { isApproved, isVoiceApproved } from './lib/recipe.js';
@@ -295,6 +296,10 @@ async function main(): Promise<void> {
     case 'voice': return voice(rest[0], rest.slice(1));
     case 'init': return init(Number(rest[0]));
     case 'english': return english(rooms(rest), flags.has('dry-run'));
+    case 'subtitles':
+      writeFileSync(REVIEWED_TABLE_PATH, reviewedTableSource());
+      console.log(`wrote ${REVIEWED_TABLE_PATH} (the reviewed English subtitles every player sees)`);
+      return;
     case 'measure': return measure(Number(rest[0]));
     default: console.log('usage: see the header of tools/voiceover/vo.ts or tools/voiceover/README.md');
   }
