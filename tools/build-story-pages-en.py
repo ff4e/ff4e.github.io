@@ -122,7 +122,7 @@ PAGES = {
             'at': (433.7, 210.5), 'angle': -6.3, 'pitch': 24.5, 'size': 21, 'font': ARIAL, 'ink': (38, 26, 11),
             'paras': [
                 {'line': 0, 'text': 'HYPERSPACE', 'track': 5},
-                {'line': 1, 'dx': 203, 'right': True, 'size': 22, 'text': 'DRIVE', 'track': 3},
+                {'line': 1, 'dx': 205, 'right': True, 'size': 20, 'text': 'DRIVE'},  # clear of the red scribble
             ],
         }, {
             'at': (30.6, 27.0), 'angle': 5.4, 'pitch': 18.6, 'size': 16, 'ink': (38, 35, 27),
