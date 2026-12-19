@@ -71,7 +71,7 @@
  * is not fixed here; see the `fish_fillets_entry_holds_direct_routes` task.
  */
 import { ROOMS } from '../data/roomTable.js';
-import { ZAVER_ROOM, finaleFollows, storyPageOfRoom } from '../data/world.js';
+import { ZAVER_ROOM, finaleFollows, storyPageOfRoom, storyPageUrl } from '../data/world.js';
 import { cutsceneAssets, setCutsceneAssets } from './gameState.js';
 import { graphics } from './renderSettings.js';
 import { musicForCHud, musicUrl } from '../audio/music.js';
@@ -117,11 +117,11 @@ export function clearRoomPreloadPending(num: number): void {
  * all of it is in, so the only figure that matters is when the LAST byte lands, and a
  * serial chain would only waste the link. In practice no room is in both branches.
  */
-export async function preloadRoomPlayAssets(num: number): Promise<void> {
+export async function preloadRoomPlayAssets(num: number, lang: 'cz' | 'en'): Promise<void> {
   const leg = storyPageOfRoom(num);
   await Promise.all([
     num === KUFRIK_ROOM ? preloadCutscene() : null,
-    leg !== 0 ? preloadLegPage(leg) : null,
+    leg !== 0 ? preloadLegPage(leg, lang) : null,
   ]);
 }
 
@@ -188,28 +188,28 @@ async function loadShowmodeCap(): Promise<void> {
  * not fetching; a 2560x1920 page is ~20 MB decoded, and holding that from room entry until
  * the win would be a real cost for no gain.
  *
- * Single-flighted PER LEG: a bare single-flight would have handed an entry to leg 5's room
- * the load for leg 3.
+ * Single-flighted PER PAGE (leg and language): a bare single-flight would have handed an
+ * entry to leg 5's room the load for leg 3.
  */
-let legPage: { leg: number; bmp: Bmp; ai: Blob | null } | null = null;
-let legPageLoad: { leg: number; done: Promise<void> } | null = null;
+let legPage: { key: string; bmp: Bmp; ai: Blob | null } | null = null;
+let legPageLoad: { key: string; done: Promise<void> } | null = null;
 
-/** The preloaded page for `leg`, or null if this entry did not preload one. */
-export const preloadedLegPage = (leg: number): { bmp: Bmp; ai: Blob | null } | null =>
-  legPage?.leg === leg ? legPage : null;
+/** The preloaded page for `leg` in `lang`, or null if this entry did not preload one. */
+export const preloadedLegPage = (leg: number, lang: 'cz' | 'en'): { bmp: Bmp; ai: Blob | null } | null =>
+  legPage?.key === storyPageUrl(leg, lang) ? legPage : null;
 
-export async function preloadLegPage(leg: number): Promise<void> {
-  if (legPage?.leg === leg && (legPage.ai !== null || graphics !== 'ai')) return;
-  if (legPageLoad?.leg !== leg) {
+export async function preloadLegPage(leg: number, lang: 'cz' | 'en'): Promise<void> {
+  const key = storyPageUrl(leg, lang);
+  if (legPage?.key === key && (legPage.ai !== null || graphics !== 'ai')) return;
+  if (legPageLoad?.key !== key) {
     const done = (async () => {
-      const aiUrl = `/enhanced-ai/_story/leg${leg}.webp`;
       const [bytes, ai] = await Promise.all([
-        requiredBytes(`/data/Menu/00${leg}.$dv`, `the story page for leg ${leg}`, 'mustHave'),
-        graphics === 'ai' ? requiredBlob(aiUrl, `the AI story page for leg ${leg}`, 'mustHave') : null,
+        requiredBytes(key, `the story page for leg ${leg}`, 'mustHave'),
+        graphics === 'ai' ? requiredBlob(storyPageUrl(leg, lang, true), `the AI story page for leg ${leg}`, 'mustHave') : null,
       ]);
-      legPage = { leg, bmp: parseBmp(bytes), ai };
+      legPage = { key, bmp: parseBmp(bytes), ai };
     })();
-    const entry = { leg, done };
+    const entry = { key, done };
     legPageLoad = entry;
     // Dropped whatever happens, so a failure is not what the next entry joins. The
     // identity check matters for the same reason `aiRoomCache`'s does: by the time this

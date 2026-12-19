@@ -198,7 +198,7 @@ export async function loadRoom(num: number): Promise<void> {
     // audio's own halves are parallel, and held for by a hold of its own so that neither
     // existing one has to start meaning something wider than its name.
     setRoomPreloadPending(bootLoad ? 0 : num);
-    const preloadDone = bootLoad ? Promise.resolve() : art.then(() => preloadRoomPlayAssets(num));
+    const preloadDone = bootLoad ? Promise.resolve() : art.then(() => preloadRoomPlayAssets(num, subLang()));
     // Both arms release the hold — a hold that outlives its load is a room that never
     // appears — and both release it BY ROOM, so a late outcome cannot free a hold a later
     // entry has since armed.

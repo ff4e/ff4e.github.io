@@ -17,7 +17,7 @@ import { perfPaint, setPerfPaint } from './framePacing.js';
 import { activeScript, engine, poslMluv, subs } from './gameState.js';
 import { intro, introMovie, logoMovie } from './introOverlay.js';
 import { clearHeldKey } from './movement.js';
-import { settings } from './playerSettings.js';
+import { settings, subLang } from './playerSettings.js';
 import { graphics } from './renderSettings.js';
 import { O_NORMAL, O_OPTIONS, SCMAX, ui } from './screenState.js';
 import { contentScaleFor, scalingFilterFor } from './stageGeometry.js';
@@ -28,7 +28,7 @@ import { musicUrl } from '../audio/music.js';
 import { saveSettings } from '../core/settings.js';
 import { bmpToRgba, parseBmp } from '../data/bmp.js';
 import type { Bmp } from '../data/bmp.js';
-import { REGISTERED_ROOMS, ZAVER_LEG, ZAVER_ROOM, branchOfRoom, depthOfRoom } from '../data/world.js';
+import { REGISTERED_ROOMS, ZAVER_LEG, ZAVER_ROOM, branchOfRoom, depthOfRoom, storyPageUrl } from '../data/world.js';
 import { CREDIT_SPEED, CREDIT_TICK_MS, Credits } from '../render/credits.js';
 import { assetBlob, decodeAsset, isAssetError, optionalAsset, requiredBlob, requiredBytes } from '../render/assetFetch.js';
 import { decodeCreditsImage } from '../render/creditsAsset.js';
@@ -184,8 +184,8 @@ export function returnFromRoom(): void {
  * `test/asset-tier-discipline.test.ts`; the tier follows the ACT, not the file.
  */
 export async function showLegImage(leg: number, pending?: { room: number; replay?: string }): Promise<void> {
-  const url = `/data/Menu/00${leg}.$dv`;
-  let bmp = preloadedLegPage(leg)?.bmp;
+  const url = storyPageUrl(leg, subLang());
+  let bmp = preloadedLegPage(leg, subLang())?.bmp;
   if (!bmp) {
     try {
       bmp = parseBmp(await requiredBytes(url, `the story page for leg ${leg}`, 'shouldHave'));
@@ -294,9 +294,9 @@ export function drawLegImage(): void {
  */
 export async function ensureLegImageAi(leg: number): Promise<void> {
   if (graphics !== 'ai') return;
-  const url = `/enhanced-ai/_story/leg${leg}.webp`;
+  const url = storyPageUrl(leg, subLang(), true);
   const blob =
-    preloadedLegPage(leg)?.ai ?? (await requiredBlob(url, `the AI story page for leg ${leg}`, 'shouldHave'));
+    preloadedLegPage(leg, subLang())?.ai ?? (await requiredBlob(url, `the AI story page for leg ${leg}`, 'shouldHave'));
   const bmp = await decodeAsset(url, 'shouldHave', () => createImageBitmap(blob));
   if (ui.legImageNum !== leg || ui.screen !== 'legimage') { bmp.close(); return; }
   ui.legImageAi?.close();
