@@ -25,7 +25,7 @@
       "tagged": "[wryly] Those crabs are too talkative.",
       "czSec": 2.24,
       "note": "Czech: high (z +1.4), narrow: wry",
-      "gainDb": 4
+      "gainDb": 6
     },
     "mik-m-poust": {
       "speaker": "small",
@@ -79,10 +79,10 @@
       "speaker": "big",
       "cz": "Tak.",
       "text": "Good.",
-      "tagged": "[quietly] Good.",
+      "tagged": "Good.",
       "czSec": 0.92,
-      "note": "Czech: quiet (z -1.7), unvoiced: a satisfied mutter",
-      "gainDb": 7
+      "note": "Czech: quiet (z -1.7), unvoiced: a satisfied mutter | 2026-12-19 studio: tags \"[quietly] Good.\" -> \"Good.\"",
+      "gainDb": -1
     },
     "mik-m-nezlob": {
       "speaker": "small",
@@ -106,7 +106,8 @@
       "text": "White fish, why do you have such big eyes?",
       "tagged": "[playfully] White fish, why do you have such big eyes?",
       "czSec": 3.85,
-      "note": "Czech: a pause after the address: playing Little Red Riding Hood"
+      "note": "Czech: a pause after the address: playing Little Red Riding Hood",
+      "gainDb": 1
     },
     "mik-v-videt": {
       "speaker": "big",
