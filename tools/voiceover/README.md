@@ -196,7 +196,8 @@ studio asks for approval again. Then `npm run vo -- subtitles`: every player see
 
 1. `npm run vo -- pack` builds `public/data/Sound/en/NNN.ffs2` for every room that has a script. Lines without English
    keep their Czech sound. It also writes `NNN.json` with the English lengths. Both are gitignored: the site's deploy
-   builds them from `takes/` with `npm run build:voices-en` (all rooms, four at a time, about two minutes).
+   builds them from `takes/` with `npm run build:voices-en` (all rooms, four at a time, about two minutes), and so does
+   every app release lane before it builds (`tools/english-voices.mjs`), so the iOS, Android and TV apps carry them too.
 2. `npm run dev`, open the printed URL, and pick the English flag under VOICES in Options. The choice is saved with the
    other options; a player who has not chosen gets the language of their subtitles (English unless the device is
    Czech). It applies at once: the room's voices and the global packages are reloaded (`src/app/voiceSwitch.ts`).
@@ -226,5 +227,4 @@ built files give the difference. That is a game change, not something the audio 
 - The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
 - The check is English only. A line it cannot hear (German, transliterated Russian, a laugh, a stutter) gets `unchecked`
   with the reason in `script/NNN.json`: its takes are still transcribed, but never fail on the words, so listen to them.
-- Not done yet: the apps do not carry the English packages (there the Voices option keeps speaking Czech), and the
-  English-specific demo holds for KUFRIK.
+- Not done yet: the English-specific demo holds for KUFRIK.

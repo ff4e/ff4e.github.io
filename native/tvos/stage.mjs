@@ -37,6 +37,7 @@ const SHIP = [
   [/^\/enhanced-ai\//, 'the ai tier: every room, the fish, the map plaques and panel, the story pages, the credits, KUFRIK'],
   [/^\/data\/(Graphic|Title|Intro|Menu)\//, 'the rooms (FFR), their subtitles, KUFRIK\'s demo, the map'],
   [/^\/(data\/Sound|restored)\/[^/]+\.(ffs2|fft)$/, 'the speech, staged as AAC (and the restored lines\' subtitles)'],
+  [/^\/data\/Sound\/en\/[^/]+\.(ffs2|fft|json)$/, 'the English voice-over (tools/english-voices.mjs): packages, lengths, x00\'s supplement'],
   [rawFfs, 'a sound package that still ships as the 1998 .ffs (x00, the effects: ffs2.ts `isRawPkg`)'],
   [/^\/data\/Music\/[^/]+\.m4a$/, 'the music, as AAC'],
   [/^\/data\/Movie\/[^/]+_ai\.mp4$/, 'the AI-upscaled logo and intro'],

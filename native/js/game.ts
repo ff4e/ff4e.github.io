@@ -51,6 +51,7 @@ import { roomLoading } from './seams/framePacing.js';
 import { onLeaveRoom, returnFromRoom } from './seams/mapNav.js';
 import { DEFAULT_LINE_TICKS, EFFECT_VOL, LOGIC_MS, LOGIC_SEC } from './seams/stageGeometry.js';
 import { initNativeSettings, subLang, subsOn } from './seams/playerSettings.js';
+import type { VoiceLanguage } from '../../src/core/settings.js';
 import { aiFrame } from './frame.js';
 import { disposeKufrArt } from './cutsceneScreen.js';
 import { showTutorialHint } from './tutorialHint.js';
@@ -80,6 +81,11 @@ export interface GameOptions {
   readonly onLeave?: (num: number, why: LeaveReason) => void;
   /** Ⓐ on a map corner button: the native Options (`menus.ts`), which the map cannot import. */
   readonly openCorner?: (action: MapAction) => void;
+  /**
+   * A voice language in place of the player's: the gates speak the 1998 Czech, as they time
+   * lines by the 1998 FFTs, whatever the Mac's language and whether the English is packed.
+   */
+  readonly voices?: VoiceLanguage;
 }
 
 /** The game's state that `main.ts` keeps at module scope. One native session = one game. */
@@ -565,7 +571,7 @@ export function initGame(o: GameOptions): ReturnType<typeof openSaveStore> {
   opts = o;
   loadStore(); // first, and loudly: persist.ts would swallow an unreadable store
   store = openSaveStore();
-  initNativeSettings(__native.locale());
+  initNativeSettings(__native.locale(), o.voices);
   initSound(); // reads the persisted volumes, so after the save migration
   globalSounds = loadGlobalSounds();
   // Fatal, as on the browser's boot path: a room entry waits on this, so a failure left

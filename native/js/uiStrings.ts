@@ -43,6 +43,7 @@ const STRINGS = {
   talkVolume: ['Talk volume', 'Hlasitost řeči'],
   musicVolume: ['Music volume', 'Hlasitost hudby'],
   subtitles: ['Subtitles', 'Titulky'],
+  voices: ['Voices', 'Hlasy'],
   exitOptions: ['Exit options', 'Zavřít nastavení'],
   subsOff: ['Off', 'Vypnuto'],
   helpValue: ['The rules and the controls', 'Pravidla a ovládání'],

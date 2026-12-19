@@ -1,7 +1,7 @@
 /**
  * `vo pack`: an English voice package per room, for the game's Voices option
  * (src/audio/voiceLanguage.ts). Written to public/data/Sound/en/ (gitignored; the site's
- * deploy builds them, the apps do not carry them yet).
+ * deploy and the app release lanes build them: tools/english-voices.mjs).
  *
  *  - NNN.ffs2  the room's package in the staged format: the built English line where one is
  *              selected, the original Czech segment for every other sound (grunts, effects,

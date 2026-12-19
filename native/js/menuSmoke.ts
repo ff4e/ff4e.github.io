@@ -42,6 +42,8 @@ import { helpScreens, ui } from '../../src/app/screenState.js';
 import { atRest } from '../../src/app/roomGates.js';
 import { lengthOfRecord } from '../../src/core/record.js';
 import { busMultiplier, loadSettings } from '../../src/core/settings.js';
+import { voiceLanguage } from '../../src/audio/voiceLanguage.js';
+import { voicesSwitched } from '../../src/app/voiceSwitch.js';
 import { advance, currentRoom, draw, enterRoom, initGame, isPaused, roomReady, saveExists, showLegImage, showMap } from './game.js';
 import { heldKeyState } from '../../src/app/movement.js';
 import { ensureMapArt, mapFrame, mapPresented, mapSelectedCorner } from './mapScreen.js';
@@ -223,7 +225,7 @@ export async function runMenuSmoke(target: NativeAiScreen): Promise<number> {
   localStorage.clear();
   pinRandom(1);
   let corners = 0;
-  initGame({ verbose: false, demo: false, openCorner: () => { corners++; openOptions(); } });
+  initGame({ verbose: false, demo: false, voices: 'cz', openCorner: () => { corners++; openOptions(); } });
   // The snapshot is the English UI whatever this machine's language (a first run follows it).
   settings.subtitles = 'en';
   settings.titDef = 'en';
@@ -422,8 +424,18 @@ export async function runMenuSmoke(target: NativeAiScreen): Promise<number> {
     while (settings.subtitles !== 'en') await tap('PadRight');
     check(stored().subtitles === 'en' && stored().titDef === 'en', 'English subtitles, and tit_def with them');
     await tap('PadDown');
+    check(OPTIONS_ROWS[(topMenu() as { row: number }).row] === 'voices', 'below Subtitles are the Voices');
+    const voices0 = settings.voices;
+    await tap('PadRight');
+    await voicesSwitched();
+    check(stored().voices !== voices0 && stored().voices === settings.voices && voiceLanguage() === settings.voices,
+      `right on Voices changes the voice language, persisted and applied (${voices0} → ${stored().voices})`);
+    await tap('PadLeft');
+    await voicesSwitched();
+    check(stored().voices === voices0 && voiceLanguage() === voices0, 'and left changes it back');
+    await tap('PadDown');
     check(OPTIONS_ROWS[(topMenu() as { row: number }).row] === 'help' && !(OPTIONS_ROWS as readonly string[]).includes('font'),
-      'below Subtitles is Help: Options has no subtitle-font row');
+      'below Voices is Help: Options has no subtitle-font row');
     // The face is still the player's pick, read from the store as the browser stores it.
     localStorage.setItem('ff.subfont', SUB_FACES[1]!.name);
     await loadSubtitleAssets();

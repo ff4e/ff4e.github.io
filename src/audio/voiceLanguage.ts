@@ -1,9 +1,10 @@
 /**
  * The voice language: the player's VOICES setting (Options). English plays the English voice-over
  * (tools/voiceover) in every package that has an English version, and the Czech everywhere else,
- * so a build without the English packages (the native apps, for now) speaks Czech either way.
- * The English packages are not committed: `npm run vo -- pack` (or the site's deploy,
- * `npm run build:voices-en`) builds them from tools/voiceover/takes into public/data/Sound/en/.
+ * so a build without the English packages (a dev tree that never packed them) speaks Czech either
+ * way. The English packages are not committed: `npm run vo -- pack` (or the site's deploy and the
+ * app release lanes, `npm run build:voices-en`) builds them from tools/voiceover/takes into
+ * public/data/Sound/en/.
  *
  * An English line is usually a different length from the Czech one, and the game times a
  * line by its FFT `delka` (when the next queued line may start, lip-sync, the cutscene's

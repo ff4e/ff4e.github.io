@@ -46,6 +46,7 @@ import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildEnglishVoices } from './english-voices.mjs';
 import {
   bundleVersionCodes, commitEdit, deleteEdit, moduleSizes, nextVersionCode, openEdit, PACKAGE, playToken,
   serviceAccountPath, setTrack, sizeProblems, trackId, TV_VERSION_OFFSET, uploadBundle,
@@ -149,6 +150,7 @@ const certificate = fingerprint(password);
 console.log(`version ${versionName}, code ${versionCode} (TV ${versionCode + TV_VERSION_OFFSET}); upload key ${certificate}`);
 
 // ── Build ────────────────────────────────────────────────────────────────────
+buildEnglishVoices(REPO, die); // before build:android: both bundles carry public/data/ in their asset pack
 console.log('building web assets and the TV bundle…');
 execSync('npm run build:android', { cwd: REPO, stdio: 'inherit', env });
 const tasks = flavors.map((f) => `bundle${f === 'tv' ? 'Tv' : 'Mobile'}Release`);

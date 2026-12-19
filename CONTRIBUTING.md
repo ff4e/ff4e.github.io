@@ -46,7 +46,7 @@ line-range map: if a file is big enough to want one, split it instead.
   `*.mp4` produced by `tools/build-movies.mjs`. `public/data/{Writes,Program,256col}/` are
   runtime/staging/original-binary dirs and are intentionally not tracked.
 - The one exception is the **English voice-over**: `public/data/Sound/en/` is not 1998 data and is
-  not tracked. The deploy builds it from `tools/voiceover/takes/`, speech generated with ElevenLabs
+  not tracked. The deploy and the app release lanes build it from `tools/voiceover/takes/`, speech generated with ElevenLabs
   (a paid plan) in voices designed for this project. No original recording was uploaded or cloned.
   See `tools/voiceover/README.md`.
 

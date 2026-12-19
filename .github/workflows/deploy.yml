@@ -45,7 +45,7 @@ jobs:
         env:
           # Baked in at build time; empty when the secret is unset -> no beacon.
           VITE_CF_BEACON_TOKEN: ${{ secrets.CF_BEACON_TOKEN }}
-      # The English voice-over (?voice=en) is built from the committed takes in
+      # The English voice-over (the Voices option) is built from the committed takes in
       # tools/voiceover/takes into public/data/Sound/en/, never committed itself.
       # ffmpeg is the only tool it needs.
       - name: Build the English voice packages

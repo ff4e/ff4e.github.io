@@ -33,20 +33,20 @@ import { blur as roomBlur, canSave, keyDown, saveExists, setPaused } from './gam
 import { audio } from './seams/audioEngine.js';
 import { mapBlur } from './mapScreen.js';
 import { settings, subLang } from './seams/playerSettings.js';
-import { setSubtitleMode, setVolume } from './optionsModel.js';
+import { setSubtitleMode, setVoiceMode, setVolume } from './optionsModel.js';
 import { focusMoved } from './focusSound.js';
 import { BAR_SLIDE_MS } from './barSlide.js';
 import type { SubtitleMode, VolumeBus } from '../../src/core/settings.js';
 
 export type Verb = 'save' | 'load' | 'restart';
 export type BarItem = 'map' | 'save' | 'load' | 'restart' | 'options' | 'help';
-export type OptionsRow = VolumeBus | 'subtitles' | 'help' | 'done';
+export type OptionsRow = VolumeBus | 'subtitles' | 'voices' | 'help' | 'done';
 export type ConfirmButton = 'ok' | 'cancel';
 /** What a press means to a menu, whatever sent it. */
 export type MenuAct = 'up' | 'down' | 'left' | 'right' | 'ok' | 'back' | 'menu' | 'prev' | 'next' | 'other';
 
 export const BAR_ITEMS: readonly BarItem[] = ['map', 'restart', 'load', 'save', 'options', 'help'];
-export const OPTIONS_ROWS: readonly OptionsRow[] = ['effect', 'voice', 'music', 'subtitles', 'help', 'done'];
+export const OPTIONS_ROWS: readonly OptionsRow[] = ['effect', 'voice', 'music', 'subtitles', 'voices', 'help', 'done'];
 /** The confirm prompt's buttons, left to right. */
 export const CONFIRM_BUTTONS: readonly ConfirmButton[] = ['ok', 'cancel'];
 /**
@@ -240,6 +240,8 @@ function changeOption(row: OptionsRow, by: 1 | -1): void {
   } else if (row === 'subtitles') {
     const i = SUB_ORDER.indexOf(settings.subtitles);
     setSubtitleMode(SUB_ORDER[(i + by + SUB_ORDER.length) % SUB_ORDER.length]!);
+  } else if (row === 'voices') {
+    setVoiceMode(settings.voices === 'cz' ? 'en' : 'cz'); // two languages: either way is the other
   }
 }
 
@@ -278,7 +280,7 @@ export function menuAct(act: MenuAct, now = Infinity): void {
       else if (act === 'ok') {
         if (row === 'help') openHelp();
         else if (row === 'done') pop();
-        else if (row === 'subtitles') changeOption(row, 1); // step forward
+        else if (row === 'subtitles' || row === 'voices') changeOption(row, 1); // step forward
       } else if (act === 'back' || act === 'menu') pop();
       return;
     }

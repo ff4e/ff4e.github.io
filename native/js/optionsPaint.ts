@@ -66,13 +66,14 @@ const ROW_BOX: Readonly<Record<OptionsRow, readonly [number, number, number, num
   voice: OBLMYSI[18]!.slice(1) as unknown as [number, number, number, number],
   music: OBLMYSI[19]!.slice(1) as unknown as [number, number, number, number],
   subtitles: [OBLMYSI[20]![1]!, OBLMYSI[20]![2]!, OBLMYSI[22]![3]!, OBLMYSI[22]![4]!],
+  voices: [OBLMYSI[25]![1]!, OBLMYSI[25]![2]!, OBLMYSI[26]![3]!, OBLMYSI[26]![4]!],
   help: OBLMYSI[23]!.slice(1) as unknown as [number, number, number, number],
   done: OBLMYSI[16]!.slice(1) as unknown as [number, number, number, number],
 };
 
 const ROW_NAME: Readonly<Record<OptionsRow, UiString>> = {
   effect: 'effectVolume', voice: 'talkVolume', music: 'musicVolume', subtitles: 'subtitles',
-  help: 'help', done: 'exitOptions',
+  voices: 'voices', help: 'help', done: 'exitOptions',
 };
 /** Each language in its own name; "off" in the UI's. */
 const subName = (mode: 'cz' | 'en' | 'off'): string => (mode === 'cz' ? 'Čeština' : mode === 'en' ? 'English' : t('subsOff'));
@@ -90,6 +91,8 @@ function rowValue(row: OptionsRow): string {
       return `${settings.volume[row]} / 12`;
     case 'subtitles':
       return subName(settings.subtitles);
+    case 'voices':
+      return subName(settings.voices);
     case 'help':
       return t('helpValue');
     case 'done':
@@ -125,9 +128,7 @@ export function paintOptions(ui: Ui, w: number, h: number, row: number): [number
     const blit = ([img, sx, sy, bw, bh, dx, dy]: Blit, tag: string): void =>
       ui.imageRect(a.images[img]!, sx * S, sy * S, bw * S, bh * S, x0 + P(dx), y0 + P(dy), P(bw), P(bh), tag);
     for (const b of OPTIONS_LAYOUT) blit(b, 'options-layout');
-    // The native host speaks Czech: it does not carry the English voice packages, so it has no
-    // Voices row to change it with, and the face lights the Czech flag.
-    const st = { volume: settings.volume, subtitles: settings.subtitles, voices: 'cz' as const, helpActive: false, scrollFrame: -1 };
+    const st = { volume: settings.volume, subtitles: settings.subtitles, voices: settings.voices, helpActive: false, scrollFrame: -1 };
     for (const b of optionsHighlights(st)) blit(b, 'options-akt');
     for (const bus of ['effect', 'voice', 'music'] as const) {
       const cx = 17 + 10 * clampSlider(settings.volume[bus]);
