@@ -1,8 +1,8 @@
 /**
  * TEMPORARY dev switch: `?voice=en` plays the English voice-over (tools/voiceover) in the rooms
  * that have an English package, and the Czech everywhere else. Nothing changes without the
- * parameter, and the English packages are not committed or deployed — `npm run vo -- pack`
- * writes them into public/data/Sound/en/ (gitignored) on the machine that runs it.
+ * parameter. The English packages are not committed: `npm run vo -- pack` (or the site's deploy,
+ * `npm run build:voices-en`) builds them from tools/voiceover/takes into public/data/Sound/en/.
  *
  * An English line is usually a different length from the Czech one, and the game times a
  * line by its FFT `delka` (when the next queued line may start, lip-sync, the cutscene's

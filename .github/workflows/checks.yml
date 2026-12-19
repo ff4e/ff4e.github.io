@@ -88,6 +88,14 @@ jobs:
       - run: npm run test
       # Not covered by typecheck: bundling, asset resolution, esbuild-only failures.
       - run: npm run build
+      # The deploy builds every English voice package from tools/voiceover/takes on this
+      # runner (deploy.yml); one room and the raw x00 supplement are the two kinds, so a
+      # change that breaks the build shows up here rather than at a release.
+      - name: English voice packages build on Linux
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx tsx tools/voiceover/vo.ts pack 1 100
+          ls -l public/data/Sound/en/
 
   # The experimental native host (native/README.md). Not shipped; built here so a change in
   # src/ that breaks the native bundle shows up. macOS because the host's only shaders are
