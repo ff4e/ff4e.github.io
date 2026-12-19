@@ -189,13 +189,14 @@ the big fish's mixed over it (a crowd entry naming an existing `speaker`, so no 
 `npm run vo -- english [--dry-run]` brings the scripts up to `tools/subtitle-review/english.json`. A line whose tags
 only lead the text keeps them over the new words; a line with tags inside it, CAPS emphasis or a spelled-out
 workaround is listed for a hand edit and left alone. Changed lines go stale, so `generate` re-records them and the
-studio asks for approval again. With `?voice=en` the subtitles follow after the next `pack`; the normal game keeps
-the 1998 text until the review's fixes are applied to the FFT files.
+studio asks for approval again. Then `npm run vo -- subtitles`: every player sees the reviewed English
+(`src/data/reviewedEnglish.ts`), with either voice.
 
 ## Hearing it in the game (temporary)
 
 1. `npm run vo -- pack` builds `public/data/Sound/en/NNN.ffs2` for every room that has a script. Lines without English
-   keep their Czech sound. It also writes `NNN.json` with the English lengths. Both are gitignored, local only.
+   keep their Czech sound. It also writes `NNN.json` with the English lengths. Both are gitignored: the site's deploy
+   builds them from `takes/` with `npm run build:voices-en` (all rooms, four at a time, about two minutes).
 2. `npm run dev`, and open the printed URL with `?voice=en`, e.g. `http://127.0.0.1:5199/?voice=en`.
 
 Rooms with a package speak English; every other room stays Czech. The game times lines by their length, so the English
@@ -205,7 +206,8 @@ Re-run `pack` after approving or regenerating lines. This is a dev switch until 
 
 With `?voice=en` the English subtitles follow the voices too: `pack` stores, next to the lengths, the spoken text of every
 line whose words differ from the 1998 subtitle, and the game swaps it into its copy of the FFT (`withSubtitles`). The
-normal game and the 1998 files are unchanged.
+1998 files are unchanged.
+
 ## Line length
 
 English lines keep their natural length, even where the Czech is shorter. The game waits for a line's sound to finish
@@ -223,5 +225,5 @@ built files give the difference. That is a game change, not something the audio 
 - The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
 - The check is English only. A line it cannot hear (German, transliterated Russian, a laugh, a stutter) gets `unchecked`
   with the reason in `script/NNN.json`: its takes are still transcribed, but never fail on the words, so listen to them.
-- Not done yet: a real voice-language setting in the game (today only `?voice=en`), shipping the English packages, and
-  the English-specific demo holds for KUFRIK.
+- Not done yet: a real voice-language setting in the game (today only `?voice=en`, on the web only; the apps do not
+  carry the English packages), and the English-specific demo holds for KUFRIK.

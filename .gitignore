@@ -32,7 +32,8 @@ tools/studio/cache/
 # English voice-over scene audio, takes not chosen and builds — regenerable from tools/voiceover/
 # (cast.json, script/, selected/ and the chosen takes in takes/ ARE committed).
 tools/voiceover/cache/
-# English room packages for the temporary ?voice=en switch (`npm run vo -- pack`) — local only, not shipped.
+# English room packages for the temporary ?voice=en switch — built from tools/voiceover/takes
+# (`npm run vo -- pack` locally, `npm run build:voices-en` at deploy), never committed.
 public/data/Sound/en/
 
 # Upscaler experiment galleries: side-by-side comparison sheets used to CHOOSE the

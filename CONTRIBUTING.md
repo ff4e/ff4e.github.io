@@ -45,6 +45,10 @@ line-range map: if a file is big enough to want one, split it instead.
 - The original `*.avi` movie files are **build source only**; the site ships the transcoded
   `*.mp4` produced by `tools/build-movies.mjs`. `public/data/{Writes,Program,256col}/` are
   runtime/staging/original-binary dirs and are intentionally not tracked.
+- The one exception is the **English voice-over**: `public/data/Sound/en/` is not 1998 data and is
+  not tracked. The deploy builds it from `tools/voiceover/takes/`, speech generated with ElevenLabs
+  (a paid plan) in voices designed for this project. No original recording was uploaded or cloned.
+  See `tools/voiceover/README.md`.
 
 ## Native audio on Mac
 
@@ -83,7 +87,9 @@ No third-party review plugin is needed. The web build does not request reviews.
   The live site is https://ff4e.github.io/.
 
 The web build is published to **GitHub Pages** via `.github/workflows/deploy.yml` (build on
-a pushed version tag `v*`, then Pages deploy — or run it manually via *workflow_dispatch*). Because `copyPublicDir` is disabled (see `vite.config.ts`),
+a pushed version tag `v*`, then Pages deploy — or run it manually via *workflow_dispatch*). It
+installs ffmpeg and builds the English voice packages (`npm run build:voices-en`, about two minutes).
+Because `copyPublicDir` is disabled (see `vite.config.ts`),
 `tools/stage-pages-assets.mjs` copies `public/*` into `dist/` (dereferencing the `public/data`
 symlink) and writes `.nojekyll` before the Pages artifact is uploaded. Optional
 **Cloudflare Web Analytics** is injected at build time only when the `CF_BEACON_TOKEN`
