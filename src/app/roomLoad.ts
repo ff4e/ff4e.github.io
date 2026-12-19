@@ -23,7 +23,8 @@ import { enhancedArtActive, graphics } from './renderSettings.js';
 import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
-import { englishFft, englishVoicesRequested, fetchEnglishVoices } from '../audio/voiceLanguage.js';
+import { englishFft, fetchEnglishVoices, voiceLanguage } from '../audio/voiceLanguage.js';
+import { noteGlobalVoices, noteRoomVoices, roomVoices } from './voiceSwitch.js';
 import { withReviewedEnglish } from '../data/reviewedEnglish.js';
 import { parseFfr } from '../data/ffr.js';
 import { parseFft } from '../data/fft.js';
@@ -287,15 +288,18 @@ export async function requireSoundPkg(
   what: string,
   deferred = false,
 ): Promise<void> {
+  const lang = voiceLanguage();
   const pkg = await fetchSoundPkg(fftUrl, bodyUrl, what, deferred);
   pkg.fft = withReviewedEnglish(id, pkg.fft);
-  // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
-  const en = englishVoicesRequested() ? await fetchEnglishVoices(id) : null;
-  if (en?.supplementFft) await audio.loadGlobal(`${id}-en`, en.supplementFft, en.body); // looked up before `id`
-  else if (en) Object.assign(pkg, { body: en.body, fft: englishFft(pkg.fft, en) });
+  // English voices swap in the English package where one exists (see voiceLanguage.ts).
+  const en = lang === 'en' ? await fetchEnglishVoices(id) : null;
+  if (en?.supplementFft) await audio.loadGlobal(`${id}-en`, en.supplementFft, en.body, id); // looked up before `id`
+  else audio.dropGlobal(`${id}-en`);
+  if (en && !en.supplementFft) Object.assign(pkg, { body: en.body, fft: englishFft(pkg.fft, en) });
   // Awaited: installing a staged package DECODES all of it, and a global that is
   // "loaded" before its segments exist would answer `has()` for lines it cannot play.
   await audio.loadGlobal(id, pkg.fft, pkg.body);
+  await noteGlobalVoices(id, lang, () => requireSoundPkg(id, fftUrl, bodyUrl, what, deferred)); // voiceSwitch.ts
 }
 
 /**
@@ -441,8 +445,8 @@ function enteringRoom(num: number): boolean {
   return ui.screen === 'room' || mapLaunching() === num;
 }
 
-export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Array): Promise<void> {
-  if (!enteringRoom(num)) return;
+/** The room's Czech voice bodies, single-flight (see `voiceLoads`). */
+function fetchRoomBody(num: number, nnn: string): Promise<Uint8Array> {
   let pending = voiceLoads.get(nnn);
   if (pending === undefined) {
     const url = voiceUrl(nnn);
@@ -454,21 +458,26 @@ export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Ar
     // net::ERR_CACHE_WRITE_FAILURE.
     void pending.catch(() => {}).then(() => voiceLoads.delete(nnn));
   }
-  let buf = await pending;
+  return pending;
+}
+
+export async function loadRoomVoices(num: number, nnn: string, fftBytes: Uint8Array): Promise<void> {
+  if (!enteringRoom(num)) return;
+  const lang = voiceLanguage();
+  const czech = (): Promise<Uint8Array> => fetchRoomBody(num, nnn);
+  const v = await roomVoices(lang, nnn, fftBytes, czech);
   if (curNum !== num) return;
-  // TEMPORARY: `?voice=en` swaps in the English package where one exists (see voiceLanguage.ts).
-  const en = englishVoicesRequested() ? await fetchEnglishVoices(nnn) : null;
-  if (curNum !== num) return;
-  if (en) { [buf, fftBytes] = [en.body, englishFft(fftBytes, en)]; setFftEntries(parseFft(fftBytes)); }
+  if (v.fft !== fftBytes) setFftEntries(parseFft(v.fft));
   // Decoded first, installed second, with the room test in between — because installing a
   // staged package decodes all of it (AudioEngine.prepare) and that is 50-100 ms in which
   // the player can enter a DIFFERENT room. Before the voices were compressed the install
   // was synchronous, so the check above was the last word; it is not any more. A late
   // arrival for room A landing on top of room B's package would leave B's every line
   // resolving to nothing, silently, and only for a player who moved quickly.
-  const pkg = await audio.prepare(nnn, fftBytes, buf);
+  const pkg = await audio.prepare(nnn, v.fft, v.body);
   if (curNum !== num) return;
   audio.installRoom(pkg); // synchronous: nothing can get between this and the check
+  noteRoomVoices({ num, nnn, czFft: fftBytes, lang, czech });
   roomVoicesSettled = true;
   markVoicesSettled();
   wake(); // the dialogue queue was held on this; let it run on the next frame

@@ -1,7 +1,8 @@
 /**
- * TEMPORARY dev switch: `?voice=en` plays the English voice-over (tools/voiceover) in the rooms
- * that have an English package, and the Czech everywhere else. Nothing changes without the
- * parameter. The English packages are not committed: `npm run vo -- pack` (or the site's deploy,
+ * The voice language: the player's VOICES setting (Options). English plays the English voice-over
+ * (tools/voiceover) in every package that has an English version, and the Czech everywhere else,
+ * so a build without the English packages (the native apps, for now) speaks Czech either way.
+ * The English packages are not committed: `npm run vo -- pack` (or the site's deploy,
  * `npm run build:voices-en`) builds them from tools/voiceover/takes into public/data/Sound/en/.
  *
  * An English line is usually a different length from the Czech one, and the game times a
@@ -12,17 +13,19 @@
  */
 import { optionalAsset } from '../render/assetFetch.js';
 import { withSubtitles } from '../data/reviewedEnglish.js';
+import type { VoiceLanguage } from '../core/settings.js';
 
-export const VOICE_PARAM = 'voice';
 export const ENGLISH_VOICE_DIR = '/data/Sound/en';
 
-/** Is `?voice=en` on the page URL? Read lazily, never at module scope. */
-export function englishVoicesRequested(search: string = globalThis.location?.search ?? ''): boolean {
-  try {
-    return new URLSearchParams(search).get(VOICE_PARAM) === 'en';
-  } catch {
-    return false;
-  }
+/**
+ * The language packages are loaded in from now on. Set from the player's settings before boot
+ * loads the first package, and by the Options switch (src/app/voiceSwitch.ts), which then
+ * reloads what is already in.
+ */
+let language: VoiceLanguage = 'cz';
+export const voiceLanguage = (): VoiceLanguage => language;
+export function setVoiceLanguage(l: VoiceLanguage): void {
+  language = l;
 }
 
 /** FFT record layout (src/data/fft.ts): 48-byte records after a 4-byte count; name at +1, delka at +44. */
@@ -46,14 +49,17 @@ export function withVoiceLengths(fftBytes: Uint8Array, lengths: Readonly<Record<
 export const englishFft = (fftBytes: Uint8Array, en: { lengths: Record<string, number>; subtitles: Record<string, string> }): Uint8Array =>
   withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
 
-/** Lines a fetched English package voices; their loudness is set in tools/voiceover, not boosted here. */
+/**
+ * Lines a fetched English package voices; their loudness is set in tools/voiceover, not boosted here.
+ * Only while English is the language: switched back, every package is reloaded in Czech.
+ */
 const englishVoiced = new Set<string>();
-export const isEnglishVoiced = (name: string): boolean => englishVoiced.has(name);
+export const isEnglishVoiced = (name: string): boolean => language === 'en' && englishVoiced.has(name);
 
 /**
  * The English package of a room and its length table, or null when it has none — absence is
- * the design (only rooms someone has packed have one), so the room keeps its Czech voices.
- * `niceToHave`: a dev switch must never be able to fail a room entry.
+ * the design (a build that does not carry them), so the room keeps its Czech voices.
+ * `niceToHave`: an optional voice-over must never be able to fail a room entry.
  */
 export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Array; lengths: Record<string, number>; subtitles: Record<string, string>; supplementFft?: Uint8Array } | null> {
   try {

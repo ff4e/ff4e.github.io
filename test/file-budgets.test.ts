@@ -127,7 +127,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // gates. The key test itself is `isSwapKey` in keyTables.ts.
   // 2 290 -> 2 217: `fishFrameFor` and `headFor` moved to `fishFrame.ts`, DOM-free so a
   // host without a browser can import the frame selection instead of restating it.
-  ['src/app/main.ts', 2217],
+  // 2 217 -> 2 223: the Options face's VOICES row dispatches through `panelAction` like every
+  // other panel region (25, 26), and `switchVoices` reaches the room loader, so it is handed to
+  // playerSettings.ts as a host name. The switch itself is voiceSwitch.ts.
+  ['src/app/main.ts', 2223],
   // 544. The KUFRIK demo, the cutscene movies and the recorded-solution replay — one
   // machine (a CapAction queue driven per logic tick) plus the AI-tier frame cache it
   // needs. It is over the 520 tripwire on arrival rather than by growth: it left
@@ -212,7 +215,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // Four for `aiClipParity` (two of them imports): a zoomed `ai` frame composites only the
   // window its cropped present reads, and a wrong window still presents "successfully"
   // with stale pixels at its edge. Only a clipped-vs-full comparison can see that.
-  ['src/app/debugHooks.ts', 1667],
+  // Four for `voiceMode`, `voicesSwitched` and `lineSeconds` (one an import): the VOICES row
+  // reloads packages asynchronously, and a probe has to wait for that before it can check
+  // which language is in, which a line's length tells.
+  ['src/app/debugHooks.ts', 1672],
   // 638. The typed cheat codes, the sprite/film effects and the Tetris minigame. Added
   // when the tripwire below first ran and found it unwatched: it is the one file in
   // `src/app/` that had grown past the threshold without anybody noticing, which is
@@ -246,7 +252,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // `roomPreload.ts` — and what stayed is the ordering, which is this file's whole
   // subject: art first, then everything the room will need to sound and to play, each
   // held for by a flag this file owns.
-  ['src/app/roomLoad.ts', 600],
+  // 600 -> 608: the voice language. Each install says which language it is in (voiceSwitch.ts
+  // keeps the record and does the reloading), and the room's Czech bodies became a function, so
+  // an English room no longer fetches them for nothing and a switch back to Czech can.
+  ['src/app/roomLoad.ts', 608],
   // 554. The map screen's navigation and the two things shown OVER it: the story pages
   // and the credits. Budgeted on arrival, having crossed the 520 tripwire when the
   // credits stopped painting whatever was ready: each tier now loads only its own roll,
@@ -388,7 +397,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 1119 -> 830: the Web Audio half — the context, its buses, and the whole iOS
   // interruption repair — moved to `src/audio/webAudioBackend.ts` behind `AudioBackend`,
   // so the native host can supply its own. What is left is the policy.
-  ['src/audio/audio.ts', 830],
+  // 830 -> 845: a global package can be replaced in place or dropped, which is what a change of
+  // voice language does to x00's English cheers, x01-x03 and the restored lines.
+  ['src/audio/audio.ts', 845],
 ];
 
 /** Slack below which a budget is stale enough to be worth lowering. */

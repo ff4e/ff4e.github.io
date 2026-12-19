@@ -102,6 +102,7 @@ export function optionsState(): OptionsState {
   return {
     volume: { ...settings.volume },
     subtitles: settings.subtitles,
+    voices: settings.voices,
     helpActive: ui.helpOpen,
     scrollFrame: ui.ostav === O_SC_UP || ui.ostav === O_SC_DOWN ? ui.scroll : -1,
   };
@@ -293,7 +294,7 @@ export function drawPanel(): void {
       : () => ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(composePanel(ui.panel!.images, st), ui.panel!.palette)), PANEL_W, PANEL_H), 0, 0);
   } else {
     const st = optionsState();
-    sig = `o|${st.volume.effect}|${st.volume.voice}|${st.volume.music}|${st.subtitles}|${st.helpActive ? 1 : 0}|${st.scrollFrame}`;
+    sig = `o|${st.volume.effect}|${st.volume.voice}|${st.volume.music}|${st.subtitles}|${st.voices}|${st.helpActive ? 1 : 0}|${st.scrollFrame}`;
     paint = ai
       ? () => ai.drawOptions(ctx, st)
       : () => ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(composeOptions(ui.panel!.images, ui.panel!.cudl, st), ui.panel!.palette)), PANEL_W, PANEL_H), 0, 0);

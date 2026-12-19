@@ -43,7 +43,7 @@ take you already chose.
 | `studio` | http://localhost:8125: go through the lines one by one and approve them or ask for a correction (below) |
 | `corrections [room…]` | the notes you left in the studio, with each line's current tags, for the next tag edit |
 | `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
-| `pack [room…]` | English room packages for the game's temporary `?voice=en` switch (below) |
+| `pack [room…]` | English room packages for the game's Voices option (below) |
 | `subtitles` | the game's reviewed English subtitles (`src/data/reviewedEnglishText.ts`), shown to every player, from `tools/subtitle-review/english.json`. Run it after editing that file; a test fails until you do |
 | `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/` (a spare copy; `takes/` is the committed one) |
 
@@ -181,7 +181,7 @@ The fish lines any room can play are scripted under pipeline numbers: 100 = x00 
 sound effects; no subtitles, transcribed from the Czech — packed as a supplement of just those lines, loaded ahead
 of the untouched raw x00, because compressing the effects delays and smears them), 101 = x01 (edge remarks), 102 = x02 (death
 lines), 103 = x03 (idle chatter), 104 = restored (`PACKAGES` in lib/types.ts). `pack` writes them under their own
-names and `?voice=en` loads them too. Lines both fish say together use the `both` voice: the small fish's voice with
+names and English voices load them too. Lines both fish say together use the `both` voice: the small fish's voice with
 the big fish's mixed over it (a crowd entry naming an existing `speaker`, so no new voice).
 
 ## When the reviewed English changes
@@ -192,19 +192,20 @@ workaround is listed for a hand edit and left alone. Changed lines go stale, so 
 studio asks for approval again. Then `npm run vo -- subtitles`: every player sees the reviewed English
 (`src/data/reviewedEnglish.ts`), with either voice.
 
-## Hearing it in the game (temporary)
+## Hearing it in the game
 
 1. `npm run vo -- pack` builds `public/data/Sound/en/NNN.ffs2` for every room that has a script. Lines without English
    keep their Czech sound. It also writes `NNN.json` with the English lengths. Both are gitignored: the site's deploy
    builds them from `takes/` with `npm run build:voices-en` (all rooms, four at a time, about two minutes).
-2. `npm run dev`, and open the printed URL with `?voice=en`, e.g. `http://127.0.0.1:5199/?voice=en`.
+2. `npm run dev`, open the printed URL, and pick the English flag under VOICES in Options. The choice is saved with the
+   other options; a player who has not chosen gets the language of their subtitles (English unless the device is
+   Czech). It applies at once: the room's voices and the global packages are reloaded (`src/app/voiceSwitch.ts`).
 
 Rooms with a package speak English; every other room stays Czech. The game times lines by their length, so the English
-lengths are patched into a copy of the room's FFT (`src/audio/voiceLanguage.ts`). Without the parameter nothing changes.
-Re-run `pack` after approving or regenerating lines. This is a dev switch until the game gets a real voice-language setting.
+lengths are patched into a copy of the room's FFT (`src/audio/voiceLanguage.ts`). Czech voices change nothing.
+Re-run `pack` after approving or regenerating lines.
 
-
-With `?voice=en` the English subtitles follow the voices too: `pack` stores, next to the lengths, the spoken text of every
+With English voices the English subtitles follow the voices too: `pack` stores, next to the lengths, the spoken text of every
 line whose words differ from the 1998 subtitle, and the game swaps it into its copy of the FFT (`withSubtitles`). The
 1998 files are unchanged.
 
@@ -225,5 +226,5 @@ built files give the difference. That is a game change, not something the audio 
 - The speech check catches wrong, missing, repeated or leaked words. It cannot judge acting: that is what the studio is for.
 - The check is English only. A line it cannot hear (German, transliterated Russian, a laugh, a stutter) gets `unchecked`
   with the reason in `script/NNN.json`: its takes are still transcribed, but never fail on the words, so listen to them.
-- Not done yet: a real voice-language setting in the game (today only `?voice=en`, on the web only; the apps do not
-  carry the English packages), and the English-specific demo holds for KUFRIK.
+- Not done yet: the apps do not carry the English packages (there the Voices option keeps speaking Czech), and the
+  English-specific demo holds for KUFRIK.

@@ -27,9 +27,10 @@ export async function checkDeviceLanguageDefaults(parent, expect) {
       await gotoApp(p);
       const actual = await p.evaluate(() => ({
         language: navigator.language, mode: window.__ff.subtitleMode(), titDef: window.__ff.titDef(),
+        voices: window.__ff.voiceMode(),
       }));
-      expect(actual.language === language && actual.mode === expected && actual.titDef === titDef,
-        `${language} ${kind} defaults to ${expected} subtitles and ${titDef} UI: ${JSON.stringify(actual)}`);
+      expect(actual.language === language && actual.mode === expected && actual.titDef === titDef && actual.voices === titDef,
+        `${language} ${kind} defaults to ${expected} subtitles, ${titDef} UI and ${titDef} voices: ${JSON.stringify(actual)}`);
       if (kind === 'phone' && language === 'cs-CZ') {
         await p.evaluate(() => window.__ff.setLang('en'));
         await reloadApp(p);

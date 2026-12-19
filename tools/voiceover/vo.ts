@@ -8,7 +8,7 @@
  *   npm run vo -- studio [--port n] [--per-action n] [--account-cap n]   approve lines one by one, ask for corrections
  *   npm run vo -- corrections [room…]                notes left in the studio, for the next tag edit
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
- *   npm run vo -- pack [room…]                        English room packages for the game's ?voice=en switch (public/data/Sound/en, not committed)
+ *   npm run vo -- pack [room…]                        English room packages for the game's Voices option (public/data/Sound/en, not committed)
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
  *   npm run vo -- keep [room…]                        copy the selected take of every line into takes/ (committed; studio and pack do it too)
  *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker…>
@@ -286,7 +286,7 @@ async function main(): Promise<void> {
         const r = packRoom(room);
         console.log(`room ${room}: ${r.english} English lines (${r.subtitles} subtitles reworded), ${r.czech} Czech sounds kept -> ${r.file}`);
       }
-      console.log('Play with ?voice=en on the game URL (npm run dev).');
+      console.log('Play them with Options > Voices > English (npm run dev).');
       return;
     case 'export': console.log(exportSelected(rooms(rest))); return;
     case 'keep':

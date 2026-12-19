@@ -86,8 +86,16 @@ export async function checkPhoneOptions(p, expect, label, landscape) {
       `${label}: the original ${bus} slider changes the correct bus`);
   }
   for (const [x, mode] of [[120, 'off'], [28, 'cz'], [75, 'en']]) {
-    await tapPanel(p, x, 266, true);
+    await tapPanel(p, x, 246, true);
     expect(await p.evaluate(() => window.__ff.subtitleMode()) === mode, `${label}: subtitles ${mode}`);
+  }
+  // The port's VOICES row, under SUBTITLES (hud.ts OPTIONS_LAYOUT): Czech and English, and
+  // stone where the subtitles have "off".
+  const voices = await p.evaluate(() => window.__ff.voiceMode());
+  for (const [x, mode] of [[28, 'cz'], [120, 'cz'], [75, 'en']]) {
+    await tapPanel(p, x, 321, true);
+    expect(await p.evaluate(() => window.__ff.voiceMode()) === mode,
+      `${label}: voices ${mode}${x === 120 ? ' (no off button on the voices row)' : ''}`);
   }
   if (landscape) {
     // Across the seam and well into the lower half's picture: still the slider, clamped.
@@ -106,9 +114,11 @@ export async function checkPhoneOptions(p, expect, label, landscape) {
     `${label}: a slider drag carried past the seam stays on the slider and reads loudest`);
   }
   for (const [bus, y] of [['effect', 85], ['voice', 134], ['music', 183]]) await tapPanel(p, 15 + 10 * volumes[bus], y, true);
-  await tapPanel(p, { cz: 28, en: 75, off: 120 }[subtitles], 266, true);
+  await tapPanel(p, { cz: 28, en: 75, off: 120 }[subtitles], 246, true);
+  await tapPanel(p, { cz: 28, en: 75 }[voices], 321, true);
   expect(JSON.stringify(await p.evaluate(() => window.__ff.volumes())) === JSON.stringify(volumes) &&
-    await p.evaluate(() => window.__ff.subtitleMode()) === subtitles, `${label}: settings restored`);
+    await p.evaluate(() => window.__ff.subtitleMode()) === subtitles &&
+    await p.evaluate(() => window.__ff.voiceMode()) === voices, `${label}: settings restored`);
 
   const exit = await panelPoint(p, 135, 370);
   await p.touchscreen.tap(exit.x, exit.y);
@@ -153,7 +163,7 @@ export async function checkPhoneMapOptionsReopen(p, expect) {
 /** Help sits in the lower half, so on a landscape phone it is reached through the cut. */
 export async function checkPhoneOptionsHelp(p, expect, label) {
   await p.locator('#touchopts #panel').waitFor({ state: 'visible' });
-  await tapPanel(p, 50, 338, true);
+  await tapPanel(p, 50, 359, true);
   await p.waitForFunction(() => window.__ff.helpOpen() && document.getElementById('touchopts').hidden);
   expect(await p.locator('#panelcol').isHidden(), `${label}: Help replaces Options completely`);
   await p.locator('#help-close').tap();

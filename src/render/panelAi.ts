@@ -18,9 +18,10 @@
  * the faithful indexed composite. classic/enhanced never touch this.
  */
 import {
-  PANEL_W, PANEL_H, OPTIONS_IMG, OPTAKT_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI,
-  type PanelState, type OptionsState,
+  PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights,
+  type Blit, type PanelState, type OptionsState,
 } from './hud.js';
+import { createScratchCanvas, scratchCanvasAvailable } from './scratchCanvas.js';
 import { PANEL_IMAGES, CUDL_SIZE } from '../data/ffp.js';
 import { decodeAsset, requiredAsset, requiredBlob, requiredJson } from './assetFetch.js';
 
@@ -50,8 +51,6 @@ const PRESSED_REGION: Record<number, [number, number, number, number]> = {
   4: [105, 219, 45, 48],
 };
 
-/** Subtitle-highlight left edge per mode — must match hud.ts SUBTITLE_HIGHLIGHT_X. */
-const SUBTITLE_HIGHLIGHT_X: Record<'cz' | 'en' | 'off', number> = { cz: 5, en: 52, off: 100 };
 /** Slider-handle Y per category — must match hud.ts HANDLE_Y. */
 const HANDLE_Y = { effect: 85, voice: 134, music: 183 } as const;
 
@@ -117,6 +116,59 @@ export class AiPanel {
     ctx.drawImage(img, x, y, w, h, x, y, w, h);
   }
 
+  /** Copy a rectangle of one colour variant to another place (hud.ts `Blit`), hard-edged. */
+  private blit(ctx: CanvasRenderingContext2D, [img, sx, sy, w, h, dx, dy]: Blit): void {
+    const S = this.scale;
+    const src = this.images[img];
+    if (src) ctx.drawImage(src, sx * S, sy * S, w * S, h * S, dx * S, dy * S, w * S, h * S);
+  }
+
+  /** The options image relaid out for the voices row (hud.ts OPTIONS_LAYOUT), built once. */
+  private face: HTMLCanvasElement | null = null;
+
+  /**
+   * Build the relaid face with its `soft` edges faded in, on a scratch canvas. Null where no
+   * canvas can be made (the unit tests), where drawOptions makes the same copies hard-edged.
+   */
+  private relaidFace(): HTMLCanvasElement | null {
+    if (this.face || !scratchCanvasAvailable()) return this.face;
+    const S = this.scale;
+    const base = this.images[OPTIONS_IMG];
+    if (!base) return null;
+    const face = createScratchCanvas();
+    face.width = this.width;
+    face.height = this.height;
+    const ctx = face.getContext('2d')!;
+    ctx.drawImage(base, 0, 0, this.width, this.height);
+    const piece = createScratchCanvas();
+    const pc = piece.getContext('2d')!;
+    for (const b of OPTIONS_LAYOUT) {
+      const [img, sx, sy, w, h, dx, dy, soft] = b;
+      if (!soft) {
+        this.blit(ctx, b);
+        continue;
+      }
+      piece.width = w * S;
+      piece.height = h * S;
+      pc.globalCompositeOperation = 'source-over';
+      pc.drawImage(this.images[img]!, sx * S, sy * S, w * S, h * S, 0, 0, w * S, h * S);
+      // Two alpha ramps, multiplied in by destination-in: across, then down.
+      pc.globalCompositeOperation = 'destination-in';
+      for (const [from, to, len] of [['l', 'r', w], ['t', 'b', h]] as const) {
+        const g = from === 'l' ? pc.createLinearGradient(0, 0, w * S, 0) : pc.createLinearGradient(0, 0, 0, h * S);
+        g.addColorStop(0, `rgba(0,0,0,${soft[from] ? 0 : 1})`);
+        g.addColorStop((soft[from] ?? 0) / len, 'rgba(0,0,0,1)');
+        g.addColorStop(1 - (soft[to] ?? 0) / len, 'rgba(0,0,0,1)');
+        g.addColorStop(1, `rgba(0,0,0,${soft[to] ? 0 : 1})`);
+        pc.fillStyle = g;
+        pc.fillRect(0, 0, w * S, h * S);
+      }
+      ctx.drawImage(piece, dx * S, dy * S);
+    }
+    this.face = face;
+    return face;
+  }
+
   /** The 17x17 slider handle, centred at (x,y) in native coordinates (Cudlik). */
   private handle(ctx: CanvasRenderingContext2D, x: number, y: number): void {
     const S = this.scale;
@@ -140,14 +192,18 @@ export class AiPanel {
   drawOptions(ctx: CanvasRenderingContext2D, st: OptionsState): void {
     const S = this.scale;
     ctx.clearRect(0, 0, this.width, this.height);
+    // The face relaid out for the voices row, then its lit buttons: hud.ts's own lists.
+    const face = this.relaidFace();
     const base = this.images[OPTIONS_IMG];
-    if (base) ctx.drawImage(base, 0, 0, this.width, this.height);
-    const akt = this.images[OPTAKT_IMG];
-    if (akt) this.region(ctx, akt, [SUBTITLE_HIGHLIGHT_X[st.subtitles], 250, 47, 33]);
+    if (face) ctx.drawImage(face, 0, 0, this.width, this.height);
+    else if (base) {
+      ctx.drawImage(base, 0, 0, this.width, this.height);
+      for (const b of OPTIONS_LAYOUT) this.blit(ctx, b);
+    }
+    for (const b of optionsHighlights(st)) this.blit(ctx, b);
     this.handle(ctx, 17 + 10 * clampSlider(st.volume.effect), HANDLE_Y.effect);
     this.handle(ctx, 17 + 10 * clampSlider(st.volume.voice), HANDLE_Y.voice);
     this.handle(ctx, 17 + 10 * clampSlider(st.volume.music), HANDLE_Y.music);
-    if (st.helpActive && akt) this.region(ctx, akt, [18, 323, 76, 31]);
     // Scroll animation overlay (Pruhl) — the frame's key is already baked into alpha.
     if (st.scrollFrame >= SCROLL_MIN && st.scrollFrame <= SCROLL_MAX) {
       const f = this.images[st.scrollFrame];

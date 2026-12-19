@@ -213,7 +213,8 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `initQuiet.ts` | 1.4 k | On an instant restore (undo), keeps a room's `init` from re-cueing the `carriedSounds` the rebuild left playing. |
 | `renderSettings.ts` | 2.0 k | What the game is drawn WITH — the four persisted choices: art tier, backend, idle-FPS saver, developer pane. |
 | `aiFilter.ts` | 2.5 k | The AI tier's colour look: three tunable channels written as CSS custom properties, clamped and persisted. |
-| `playerSettings.ts` | 1.2 k | The player's options: subtitle language and the three volume buses. |
+| `playerSettings.ts` | 1.2 k | The player's options: subtitle and voice language and the three volume buses. |
+| `voiceSwitch.ts` | | Changing the voice language mid-game: which language each installed package is in, and reloading the room's and the global packages in the new one. |
 | `layout.ts` | 2.9 k | Display layout and scaling. |
 | `stageGeometry.ts` | 2.2 k | How big the game is drawn, and the constants the simulation is timed by. |
 | `cheats.ts` | 6.2 k | The typed codes, the effects they switch on, and the Tetris minigame. |
@@ -266,7 +267,7 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | `mapPaintAi.ts` | 2.2 k | One frame of the `ai` world map, painted through `Surface2D` from state the caller hands in — map, balls, panel art, plaque, the scaled-up native overlay, a controller's selection ring, the parchment. DOM-free at every depth, so the native host paints the same frame (`test/dom-free.test.ts`). |
 | `mapSelection.ts` | 0.9 k | Where a controller's selection can go on the world map (exactly what a click can reach) and where a push moves it — pure geometry, from the Xbox branch (#165). |
 | `zoomedInfoPanel.ts` | 1.1 k | The record panel drawn enlarged, lifted off the map it was baked onto, through `Surface2D`. DOM-free, like `mapPaintAi.ts`. |
-| `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing. |
+| `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing, and the Options face relaid out from its own pixels for the port's VOICES row. |
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |
 | `subtitleGeom.ts` | 3.8 k | The geometry a vector subtitle line is built from — fit-to-room size (one per message, not per row), wave phase and curve, baseline and amplitude, stroke and bevel, the split that lets the text be scaled from the stage while the room is scaled to fit, and the readable band the font size is held inside. Pure and import-free, so the renderer and the tick logic both measure from it and it is unit-tested. |
