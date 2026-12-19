@@ -1,0 +1,209 @@
+{
+  "room": 59,
+  "name": "BOTTLES",
+  "lines": {
+    "bot-m-vidis": {
+      "speaker": "small",
+      "cz": "Vidíš toho koníka?",
+      "text": "Can you see that seahorse?",
+      "tagged": "[curious] Can you see that seahorse?",
+      "czSec": 1.94,
+      "note": "Czech: very high (z +2.1), slow (z -1.5): curious"
+    },
+    "bot-v-uveznen0": {
+      "speaker": "big",
+      "cz": "Je uvězněný mezi amforami.",
+      "text": "It's stuck among the amphoras.",
+      "tagged": "[matter-of-factly] It's stuck among the amphoras.",
+      "czSec": 2.52,
+      "note": "Czech: quick (z +1.1): matter-of-fact"
+    },
+    "bot-v-uveznen1": {
+      "speaker": "big",
+      "cz": "Opíjel se mezi amforami.",
+      "text": "It got drunk among the amphoras.",
+      "tagged": "[amused] It got drunk among the amphoras.",
+      "czSec": 2.36,
+      "note": "Czech: loud (z +1.1), quick: amused"
+    },
+    "bot-m-zajem": {
+      "speaker": "small",
+      "cz": "Zajímalo by mě, jestli v nich ještě něco je.",
+      "text": "I wonder if there is anything left in them.",
+      "tagged": "[thoughtfully] I wonder if there is anything left in them.",
+      "czSec": 3.09,
+      "note": "Czech: low (z -1.1), narrow (z -1.3), quiet (z -1.3): musing",
+      "gainDb": 2
+    },
+    "bot-v-podivat": {
+      "speaker": "big",
+      "cz": "Asi se stejně budeš muset jít podívat.",
+      "text": "You'll probably have to go check for yourself anyway.",
+      "tagged": "[dryly] You'll probably have to go check for yourself anyway.",
+      "czSec": 2.86,
+      "note": "Czech: low (z -1.2), quick (z +1.4): dry"
+    },
+    "bot-m-vidim": {
+      "speaker": "small",
+      "cz": "Konečně vidím nějakou novou lebku.",
+      "text": "Finally, a skull I haven't seen before.",
+      "tagged": "[wryly] Finally, a skull I haven't seen before.",
+      "czSec": 2.62,
+      "note": "After all the skulls in the game. Czech: wide, quick (z +1.7): wry"
+    },
+    "bot-v-vsim": {
+      "speaker": "big",
+      "cz": "Všimla sis toho totemu? To je mexický bůh Škleboxuatl.",
+      "text": "Did you notice that totem? This is the Mexican god Shelloxuatl.",
+      "tagged": "[grandly] Did you notice that totem? This is the Mexican god Shelloxuatl.",
+      "czSec": 5.62,
+      "note": "Czech: high, very wide (z +2.3), loud (z +1.6), slow, a pause: a grand introduction"
+    },
+    "bot-m-vypada": {
+      "speaker": "small",
+      "cz": "Vypadá na to.",
+      "text": "Looks like it.",
+      "tagged": "[unimpressed] Looks like it.",
+      "czSec": 1.46,
+      "note": "Czech: narrow (z -1.1), quiet (z -1.4): unimpressed",
+      "gainDb": 4
+    },
+    "bot-m-padaji": {
+      "speaker": "small",
+      "cz": "Ty amfory padají nelidsky pomalu.",
+      "text": "These amphoras fall unbearably slowly.",
+      "tagged": "[impatiently] These amphoras fall unbearably slowly.",
+      "czSec": 2.86,
+      "note": "Czech: quick: impatient"
+    },
+    "bot-v-vsak0": {
+      "speaker": "big",
+      "cz": "Však také nejsi člověk.",
+      "text": "Well, you are not a bear, after all.",
+      "tagged": "[dryly] Well, you are not a bear, after all.",
+      "czSec": 2.26,
+      "note": "A pun on 'unbearably'. Czech: low, narrow (z -1.5), slowish: dry"
+    },
+    "bot-v-vsak1": {
+      "speaker": "big",
+      "cz": "Však jsme také pod vodou.",
+      "text": "Don't forget we are under water.",
+      "tagged": "[mildly] Don't forget we are under water.",
+      "czSec": 2.03,
+      "note": "Czech: very high (z +2.1), quiet (z -1.5): a mild reminder"
+    },
+    "bot-m-ble": {
+      "speaker": "small",
+      "cz": "Blé... Tuhle animaci si autoři mohli odpustit.",
+      "text": "Yuck. The authors could have spared us that animation.",
+      "tagged": "[disgusted] Yuck. The authors could have spared us that animation.",
+      "czSec": 4.46,
+      "note": "After the totem's grimace. Czech: wide, slow, a pause after 'Blé': disgusted"
+    },
+    "bot-v-totem": {
+      "speaker": "big",
+      "cz": "Mně se ten totem líbí.",
+      "text": "This totem looks good to me.",
+      "tagged": "[fondly] This totem looks good to me.",
+      "czSec": 2.45,
+      "note": "Czech: slow (z -1.4): fond"
+    },
+    "bot-v-lebka": {
+      "speaker": "big",
+      "cz": "Z té lebky vyzařuje něco tajemného.",
+      "text": "That skull seems to radiate something mysterious.",
+      "tagged": "[hushed] That skull seems to radiate something mysterious.",
+      "czSec": 3.23,
+      "note": "Spoken by the big fish (the Delphi code asks for a small-fish line that was never recorded). Czech: quiet (z -1.1): hushed",
+      "gainDb": 3
+    },
+    "bot-m-zivy": {
+      "speaker": "small",
+      "cz": "Je to živý, nebo je to kouzlo?",
+      "text": "Is it alive or is it some kind of spell?",
+      "tagged": "[amazed] Is it alive or is it some kind of spell?",
+      "czSec": 2.57,
+      "note": "Near the golden dragon. Czech: very wide (z +1.8), loud (z +1.4): amazed"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "bot-m-vidis",
+        "bot-v-uveznen0",
+        "bot-v-uveznen1",
+        "bot-m-zajem",
+        "bot-v-podivat"
+      ],
+      "delays": [
+        40,
+        5,
+        5,
+        35,
+        5
+      ],
+      "source": "src/rooms/bottles.ts — uvod 1: addm(random(40)+20, vidis), addv(random(10), uveznen<random(2)>), addm(random(50)+10, zajem), addv(random(10), podivat); uvod 2 stops after uveznen"
+    },
+    {
+      "id": "skull",
+      "lines": [
+        "bot-v-lebka",
+        "bot-m-vidim"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/bottles.ts — near the skull: addv(5, lebka) or addm(5, vidim), one of the two"
+    },
+    {
+      "id": "totem",
+      "lines": [
+        "bot-v-vsim",
+        "bot-m-vypada"
+      ],
+      "delays": [
+        50,
+        10
+      ],
+      "source": "src/rooms/bottles.ts — osklebakovi: addv(50, vsim), addm(random(20), vypada)"
+    },
+    {
+      "id": "grimace",
+      "lines": [
+        "bot-m-ble",
+        "bot-v-totem"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/bottles.ts — after the totem's grimace, near it: addm(10, ble), addv(random(10)+5, totem) (60%)"
+    },
+    {
+      "id": "falling",
+      "lines": [
+        "bot-m-padaji",
+        "bot-v-vsak0",
+        "bot-v-vsak1"
+      ],
+      "delays": [
+        10,
+        10,
+        10
+      ],
+      "source": "src/rooms/bottles.ts — opadu: addm(10, padaji), addv(random(20), vsak<random(2)>)"
+    },
+    {
+      "id": "alive",
+      "lines": [
+        "bot-m-zivy"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/bottles.ts — odrackovi: addm(5, zivy), looking at the golden dragon"
+    }
+  ]
+}

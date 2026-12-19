@@ -1,0 +1,112 @@
+{
+  "bat-m-mikro": {
+    "take": "97353c8a20",
+    "recipe": "f7d9efe42bc8",
+    "approved": "2026-12-04T21:20:39.271Z"
+  },
+  "bat-m-sluch": {
+    "take": "211e2851ae",
+    "recipe": "e9c3c352a599",
+    "approved": "2026-12-06T20:42:35.484Z"
+  },
+  "bat-m-tohle": {
+    "take": "cb692fde87",
+    "recipe": "c8b73e40ea38",
+    "approved": "2026-12-06T20:42:26.540Z"
+  },
+  "bat-p-0": {
+    "take": "eefdb47d80",
+    "recipe": "dbf19dd87a29",
+    "approved": "2026-12-04T21:23:11.222Z"
+  },
+  "bat-p-1": {
+    "take": "03852a30c1",
+    "recipe": "6eb0dd3b2374",
+    "approved": "2026-12-06T20:43:35.610Z"
+  },
+  "bat-p-2": {
+    "take": "109ce7c35f",
+    "recipe": "95ebee3f2a78",
+    "approved": "2026-12-04T21:23:18.238Z"
+  },
+  "bat-p-3": {
+    "take": "8739c36f1e",
+    "recipe": "1395759f5945",
+    "approved": "2026-12-06T20:43:29.960Z"
+  },
+  "bat-p-4": {
+    "take": "62fb7dbfac",
+    "recipe": "bb031b559257",
+    "approved": "2026-12-06T20:43:19.857Z"
+  },
+  "bat-p-5": {
+    "take": "39f1061cfd",
+    "recipe": "9a763e988021",
+    "approved": "2026-12-04T21:23:38.037Z"
+  },
+  "bat-p-zhov0": {
+    "take": "576cc72d95",
+    "recipe": "e021ca951c32",
+    "approved": "2026-12-06T20:43:45.911Z"
+  },
+  "bat-p-zhov1": {
+    "take": "b5e877ec62",
+    "recipe": "eea6d5a50655",
+    "approved": "2026-12-06T20:44:04.642Z"
+  },
+  "bat-s-prome0": {
+    "take": "a9a4e813dc",
+    "recipe": "babf972ea509",
+    "approved": "2026-12-06T20:42:40.966Z"
+  },
+  "bat-s-prome1": {
+    "take": "fb782aedab",
+    "recipe": "1f752c13f176",
+    "approved": "2026-12-06T20:42:47.774Z"
+  },
+  "bat-s-prome2": {
+    "take": "93f2d3ee7c",
+    "recipe": "e0152b0c7343",
+    "approved": "2026-12-06T20:42:54.127Z"
+  },
+  "bat-s-snek0": {
+    "take": "e6e5a7d3f8",
+    "recipe": "080436ee4374",
+    "approved": "2026-12-04T21:33:24.030Z"
+  },
+  "bat-s-snek1": {
+    "take": "697ffab888",
+    "recipe": "b228ee1f766a",
+    "approved": "2026-12-06T20:43:03.221Z"
+  },
+  "bat-s-snek2": {
+    "take": "bd13ceac9e",
+    "recipe": "ada8a874626b",
+    "approved": "2026-12-06T20:43:14.345Z"
+  },
+  "bat-s-snek3": {
+    "take": "a0ff427365",
+    "recipe": "5b4d1ff73b17",
+    "approved": "2026-12-04T21:33:36.248Z"
+  },
+  "bat-v-klid": {
+    "take": "1439683f6d",
+    "recipe": "eeba8ccc45dd",
+    "approved": "2026-12-06T20:42:59.774Z"
+  },
+  "bat-v-vyp": {
+    "take": "1439683f6d",
+    "recipe": "21aebd3a473c",
+    "approved": "2026-12-06T20:42:56.499Z"
+  },
+  "bat-v-zved0": {
+    "take": "a9a4e813dc",
+    "recipe": "e7d74723c2a4",
+    "approved": "2026-12-06T20:42:44.048Z"
+  },
+  "bat-v-zved1": {
+    "take": "fb782aedab",
+    "recipe": "dd9c2433a06e",
+    "approved": "2026-12-06T20:42:50.308Z"
+  }
+}

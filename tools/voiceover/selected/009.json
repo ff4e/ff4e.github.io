@@ -1,0 +1,82 @@
+{
+  "zr-m-komu": {
+    "take": "25a53428fd",
+    "recipe": "e1d30206adba",
+    "approved": "2026-12-04T21:52:07.301Z"
+  },
+  "zr-m-nepovykuj": {
+    "take": "1449fa8b2e",
+    "recipe": "792c8da4b8b2",
+    "approved": "2026-12-04T21:51:44.624Z"
+  },
+  "zr-m-nervi": {
+    "take": "6632d952eb",
+    "recipe": "0a652d0a0af5",
+    "approved": "2026-12-04T21:51:29.551Z"
+  },
+  "zr-m-obliceje": {
+    "take": "e7e4497c0a",
+    "recipe": "dbc9dc36bee0",
+    "approved": "2026-12-04T21:52:25.668Z"
+  },
+  "zr-m-pockej": {
+    "take": "0f3cd628a7",
+    "recipe": "1b4acc1bb1f1",
+    "approved": "2026-12-04T21:53:04.970Z"
+  },
+  "zr-m-prestan": {
+    "take": "e7e4497c0a",
+    "recipe": "05430aab2857",
+    "approved": "2026-12-04T21:52:30.280Z"
+  },
+  "zr-m-tadyjsem": {
+    "take": "36afd70dd1",
+    "recipe": "643e71b75168",
+    "approved": "2026-12-04T21:52:00.891Z"
+  },
+  "zr-m-takfajn": {
+    "take": "cc2ad4fb86",
+    "recipe": "d0b2dffa8845",
+    "approved": "2026-12-04T21:52:51.776Z"
+  },
+  "zr-m-tojeon": {
+    "take": "dcb56ffa10",
+    "recipe": "2f09f9a5a1ee",
+    "approved": "2026-12-04T21:52:55.670Z"
+  },
+  "zr-v-halo": {
+    "take": "1449fa8b2e",
+    "recipe": "07d150c054d8",
+    "approved": "2026-12-04T21:51:36.300Z"
+  },
+  "zr-v-hej": {
+    "take": "5fb412d9cd",
+    "recipe": "c40bfd400f1f",
+    "approved": "2026-12-06T20:37:40.687Z"
+  },
+  "zr-v-jetunekdo": {
+    "take": "36afd70dd1",
+    "recipe": "e4562029fe03",
+    "approved": "2026-12-04T21:51:49.969Z"
+  },
+  "zr-v-nevim": {
+    "take": "25a53428fd",
+    "recipe": "3cc73d86015b",
+    "approved": "2026-12-04T21:52:18.257Z"
+  },
+  "zr-v-opatrne": {
+    "take": "16c857c2c3",
+    "recipe": "f19563a5f8fd",
+    "approved": "2026-12-04T21:52:35.567Z"
+  },
+  "zr-v-vzdyt": {
+    "take": "16c857c2c3",
+    "recipe": "4e6b40be6392",
+    "approved": "2026-12-04T21:52:41.229Z"
+  },
+  "zr-x-nabito": {
+    "take": "d3a3e8df65",
+    "recipe": "9a78fad31206",
+    "approved": "2026-12-04T21:53:13.669Z"
+  }
+}

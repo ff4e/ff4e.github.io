@@ -1,0 +1,438 @@
+{
+  "room": 29,
+  "name": "SPUNT",
+  "lines": {
+    "sp-v-no0": {
+      "speaker": "big",
+      "cz": "No tohle!",
+      "text": "Lo and behold!",
+      "tagged": "[ironically] Lo and behold!",
+      "czSec": 1.76,
+      "note": "Czech: low (z -1), slow (z -2.2), loud: drawn-out irony"
+    },
+    "sp-m-no1": {
+      "speaker": "small",
+      "cz": "No teda!",
+      "text": "Would you believe it!",
+      "tagged": "[amazed] Would you believe it!",
+      "czSec": 1.82,
+      "note": "Czech: slow (z -2.3), loud: amazed"
+    },
+    "sp-v-kdoby": {
+      "speaker": "big",
+      "cz": "Kdo by to řekl?!",
+      "text": "Who could have guessed?!",
+      "tagged": "[dryly] Who could have guessed?!",
+      "czSec": 1.62,
+      "note": "Czech: low (z -1.1), quiet, slow: dry"
+    },
+    "sp-m-neopatrnost": {
+      "speaker": "small",
+      "cz": "Taková neopatrnost.",
+      "text": "Such carelessness.",
+      "tagged": "[disapproving] Such carelessness.",
+      "czSec": 1.9,
+      "note": "Czech: high (z +1.8), wide range: tut-tutting",
+      "gainDb": 1
+    },
+    "sp-v-zahynuli": {
+      "speaker": "big",
+      "cz": "Tisíce lidí zahynuly, celé město zmizelo v rozbouřených vlnách kvůli takové hlouposti.",
+      "text": "Thousands perished. The whole city vanished beneath the waves, all because of one stupid mistake.",
+      "tagged": "[indignantly] Thousands perished. The whole city vanished beneath the waves, all because of one stupid mistake.",
+      "czSec": 7.34,
+      "note": "Czech: high for him (z +1.2), loud (z +2): indignant"
+    },
+    "sp-m-vytazeny": {
+      "speaker": "small",
+      "cz": "Vytažený špunt.",
+      "text": "Unplugged plug.",
+      "tagged": "[wryly] Unplugged plug.",
+      "czSec": 2.08,
+      "note": "Czech: very wide range (z +2.2), slow: a wry pun",
+      "gainDb": 2
+    },
+    "sp-v-trapne": {
+      "speaker": "big",
+      "cz": "Trapné přehlédnutí.",
+      "text": "Embarrassing blunder.",
+      "tagged": "[dryly] Embarrassing blunder.",
+      "czSec": 1.96,
+      "note": "Czech: low (z -1.9), quiet: dry understatement"
+    },
+    "sp-m-costim": {
+      "speaker": "small",
+      "cz": "Co s ním teď uděláme?",
+      "text": "What do we do with it now?",
+      "tagged": "[curious] What do we do with it now?",
+      "czSec": 2,
+      "note": "Czech: neutral: an honest question",
+      "gainDb": 1
+    },
+    "sp-v-vratit0": {
+      "speaker": "big",
+      "cz": "Můžem ho zkusit vrátit na místo.",
+      "text": "We can try to put it back in place.",
+      "tagged": "[thoughtfully] We can try to put it back in place.",
+      "czSec": 2.6,
+      "note": "Czech: a little high and quick: a suggestion"
+    },
+    "sp-m-vratit0": {
+      "speaker": "small",
+      "cz": "A co potom? Myslíš, že tu vodu, co sem natekla, vypijem?",
+      "text": "And then? Shall we drink the water that poured in or what?",
+      "tagged": "[sarcastically] And then? Shall we drink the water that poured in or what?",
+      "czSec": 4.64,
+      "note": "Czech: quiet (z -1.2), a pause after the question: sarcastic"
+    },
+    "sp-v-vratit1": {
+      "speaker": "big",
+      "cz": "Můžem ho vrátit na místo jako vyjádření našeho obdivu k hrdinskému úsilí obyvatel města udržet ho nad hladinou. Jako pomník jejich důmyslu, zručnosti a ... vytrvalosti.",
+      "text": "We can put it back in place as a token of our esteem for the citizens' heroic effort to keep their city afloat. As a memorial to their ingenuity, skill and... persistence.",
+      "tagged": "[solemnly] We can put it back in place as a token of our esteem for the citizens' heroic effort to keep their city afloat. As a memorial to their ingenuity, skill and... persistence.",
+      "czSec": 13.05,
+      "note": "Czech: long, wide range, pauses before the last word: a solemn little speech with an ironic end"
+    },
+    "sp-m-vratit1": {
+      "speaker": "small",
+      "cz": "Čeho že? 'Kam běžíš? Pro sedm mečů!’ Ten špunt podle mě vytáhla sama prozřetelnost. Představ si, že bys takové věci slýchal doma. Den co den.",
+      "text": "Their what? ‘Where are you running? I need to order eight swords.' I think Providence itself pulled that plug. Just imagine hearing such things at home. Day after day.",
+      "tagged": "[incredulous] Their what? ‘Where are you running? I need to order eight swords.' I think Providence itself pulled that plug. Just imagine hearing such things at home. Day after day.",
+      "czSec": 12.35,
+      "note": "Czech: loud, several pauses: incredulous, mocking the city's sayings"
+    },
+    "sp-m-kalet": {
+      "speaker": "small",
+      "cz": "A navíc: copak sem ještě někdo někdy přijde? Tady budou na ten špunt akorát kálet sépie.",
+      "text": "Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
+      "tagged": "[skeptically] Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
+      "czSec": 6.69,
+      "note": "Czech: low (z -1.1), narrow (z -1.3): skeptical"
+    },
+    "sp-v-pocit": {
+      "speaker": "big",
+      "cz": "Budem z toho mít dobrý pocit.",
+      "text": "We are going to feel good about it.",
+      "tagged": "[calmly] We are going to feel good about it.",
+      "czSec": 2,
+      "note": "Czech: low (z -1.1), narrow, quiet (z -1.5): calm"
+    },
+    "sp-m-potize": {
+      "speaker": "small",
+      "cz": "Budem z toho mít potíže. Myslíš, že nám to šéf uvěří? Obří vytažený špunt. A co jste s ním udělali? Ucpali jsme s ním díru. Ha, ha, ha.",
+      "text": "We'll get in trouble for it. Think the boss will believe us? A giant plug, pulled out. “And what did you do with it?” “We plugged the hole again.” Ha, ha, ha.",
+      "tagged": "[sarcastically] We'll get in trouble for it. Think the boss will believe us? A giant plug, pulled out. “And what did you do with it?” “We plugged the hole again.” Ha, ha, ha.",
+      "czSec": 11.89,
+      "note": "Czech: pauses between the imagined voices, a mock laugh: sarcastic",
+      "unchecked": "ends in a mock laugh, \"Ha, ha, ha\": the takes laugh it (Whisper word timings hear \"ha ha ha\" after \"again\"), but its plain transcript drops a laugh"
+    },
+    "sp-v-vzit": {
+      "speaker": "big",
+      "cz": "Na tom něco je. Možná by bylo lepší ho vzít s sebou.",
+      "text": "You might be right. Maybe it would be better to take it along.",
+      "tagged": "[thoughtfully] You might be right. Maybe it would be better to take it along.",
+      "czSec": 4.39,
+      "note": "Czech: wide range, a pause: conceding, thinking it over"
+    },
+    "sp-m-taky": {
+      "speaker": "small",
+      "cz": "To si taky myslím.",
+      "text": "I think so, too.",
+      "tagged": "[relieved] I think so, too.",
+      "czSec": 1.52,
+      "note": "Czech: quiet (z -1.9), quick: relieved agreement",
+      "gainDb": 3
+    },
+    "sp-v-dotoho": {
+      "speaker": "big",
+      "cz": "Dáme se do toho.",
+      "text": "Let's get to work.",
+      "tagged": "[resolutely] Let's get to work.",
+      "czSec": 1.43,
+      "note": "Czech: quick (z +1.7): resolute"
+    },
+    "sp-m-nechat": {
+      "speaker": "small",
+      "cz": "Co kdybychom tady ten špunt prostě nechali?",
+      "text": "What if we just leave that plug here?",
+      "tagged": "[hopefully] What if we just leave that plug here?",
+      "czSec": 2.61,
+      "note": "Czech: low (z -1.5), quiet (z -1.9), quick: a tempting idea"
+    },
+    "sp-v-centrala": {
+      "speaker": "big",
+      "cz": "Co by tomu řekla centrála?",
+      "text": "What would the Agency say?",
+      "tagged": "[dryly] What would the Agency say?",
+      "czSec": 2.25,
+      "note": "Czech: low (z -1), quiet: dry"
+    },
+    "sp-v-jedno": {
+      "speaker": "big",
+      "cz": "Už mi začíná být jedno, co si o mně šéf pomyslí.",
+      "text": "I'm starting not to care what the boss thinks of me.",
+      "tagged": "[wearily] I'm starting not to care what the boss thinks of me.",
+      "czSec": 3.53,
+      "note": "Czech: wide range: fed up, weary"
+    },
+    "sp-m-vydrz": {
+      "speaker": "small",
+      "cz": "Vydrž. Určitě na to přijdem.",
+      "text": "Hold on. We'll figure it out.",
+      "tagged": "[encouragingly] Hold on. We'll figure it out.",
+      "czSec": 2.95,
+      "note": "Czech: quiet, slow, a pause: encouraging"
+    },
+    "sp-m-spunt": {
+      "speaker": "small",
+      "cz": "Zatracený špunt. Co kdybychom si něco vymysleli?",
+      "text": "That darned plug. What if we just make something up?",
+      "tagged": "[irritably] That darned plug. What if we just make something up?",
+      "czSec": 4.39,
+      "note": "Czech: low (z -1.2), a pause: irritated, then an idea"
+    },
+    "sp-v-co": {
+      "speaker": "big",
+      "cz": "Jako třeba co?",
+      "text": "Like what, for example?",
+      "tagged": "[skeptically] Like what, for example?",
+      "czSec": 1.83,
+      "note": "Czech: high for him (z +1.4), narrow, slow: skeptical",
+      "gainDb": 2
+    },
+    "sp-m-vymluva0": {
+      "speaker": "small",
+      "cz": "No třeba, že to město nikdy neexistovalo.",
+      "text": "Well, we could say that the city in fact never existed.",
+      "tagged": "[eagerly] Well, we could say that the city in fact never existed.",
+      "czSec": 3.41,
+      "note": "Czech: loud (z +1.3): eager"
+    },
+    "sp-m-vymluva1": {
+      "speaker": "small",
+      "cz": "Třeba, že se to město potopilo, protože roztály ledovce.",
+      "text": "Well, we could say that the city sank because the Arctic ice had melted.",
+      "tagged": "[eagerly] Well, we could say that the city sank because the Arctic ice had melted.",
+      "czSec": 4.27,
+      "note": "Czech: quick (z +1.1): eager"
+    },
+    "sp-m-vymluva2": {
+      "speaker": "small",
+      "cz": "Například ho mohlo potopit zemětřesení.",
+      "text": "An earthquake could have sunk the city, for example.",
+      "tagged": "[excitedly] An earthquake could have sunk the city, for example.",
+      "czSec": 3.19,
+      "note": "Czech: very wide range (z +2.1): excited"
+    },
+    "sp-m-vymluva3": {
+      "speaker": "small",
+      "cz": "Třeba, že ho smetla tsunami.",
+      "text": "A tsunami might have swept it away, for example.",
+      "tagged": "[hopefully] A tsunami might have swept it away, for example.",
+      "czSec": 3.16,
+      "note": "Czech: high (z +2.1), narrow, slow: hopeful"
+    },
+    "sp-m-vymluva4": {
+      "speaker": "small",
+      "cz": "Můžem říkat, že na ostrově vybuchla sopka.",
+      "text": "We could say that a volcano erupted on the island.",
+      "tagged": "[excitedly] We could say that a volcano erupted on the island.",
+      "czSec": 3.18,
+      "note": "Czech: wide range, quick: excited"
+    },
+    "sp-v-nesmysl": {
+      "speaker": "big",
+      "cz": "To je pěkný nesmysl.",
+      "text": "That's utter nonsense.",
+      "tagged": "[scoffing] That's utter nonsense.",
+      "czSec": 2.09,
+      "note": "Czech: very wide range (z +2.5), loud: scoffing"
+    },
+    "sp-v-ven": {
+      "speaker": "big",
+      "cz": "Naším úkolem tentokrát bude dostat ven z místnosti ten špunt!",
+      "text": "This time our goal is to get that plug out.",
+      "tagged": "[determined] This time our goal is to get that plug out.",
+      "czSec": 4.39,
+      "note": "Czech: a little high and loud: the task, determined"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "sp-v-no0",
+        "sp-v-zahynuli",
+        "sp-m-vytazeny",
+        "sp-v-trapne"
+      ],
+      "delays": [
+        25,
+        5,
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — uvod (first attempt or 70%): one of no0/no1/kdoby/neopatrnost at nah(20,30), then addv(random(10), zahynuli), addm(random(8), vytazeny), addv(random(8), trapne)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "sp-m-no1",
+        "sp-v-kdoby",
+        "sp-m-neopatrnost"
+      ],
+      "delays": [
+        25,
+        5,
+        5
+      ],
+      "source": "src/rooms/spunt.ts — uvod: the other three openers (alternatives, voiced together for context)"
+    },
+    {
+      "id": "back-a",
+      "lines": [
+        "sp-m-costim",
+        "sp-v-vratit0",
+        "sp-m-vratit0"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/spunt.ts — vratit (1% per quiet tick): addm(random(5), costim), addv(random(5), vratit0), addm(random(5), vratit0)"
+    },
+    {
+      "id": "back-b",
+      "lines": [
+        "sp-m-costim",
+        "sp-v-vratit1",
+        "sp-m-vratit1"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/spunt.ts — vratit: the other answer pair (costim repeated for context)"
+    },
+    {
+      "id": "trouble",
+      "lines": [
+        "sp-m-kalet",
+        "sp-v-pocit",
+        "sp-m-potize",
+        "sp-v-vzit",
+        "sp-m-taky",
+        "sp-v-dotoho"
+      ],
+      "delays": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/spunt.ts — vratit, then one of four orders of kalet/pocit/potize/vzit (case 0 here), then 50%: addm(random(5), taky), addv(random(5), dotoho)"
+    },
+    {
+      "id": "leave-a",
+      "lines": [
+        "sp-m-nechat",
+        "sp-v-centrala"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/spunt.ts — nechat: addm(random(5), nechat), addv(random(5), centrala)"
+    },
+    {
+      "id": "leave-b",
+      "lines": [
+        "sp-v-jedno",
+        "sp-m-vydrz"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/spunt.ts — nechat, the other case: addv(random(5), jedno), addm(random(5), vydrz)"
+    },
+    {
+      "id": "excuse-a",
+      "lines": [
+        "sp-m-spunt",
+        "sp-v-co",
+        "sp-m-vymluva0",
+        "sp-v-nesmysl"
+      ],
+      "delays": [
+        3,
+        4,
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — zatraceny: addm(random(5), spunt), addv(random(7), co), addm(random(7), vymluva + random(5)), 50%: addv(random(7), nesmysl)"
+    },
+    {
+      "id": "excuse-b",
+      "lines": [
+        "sp-v-co",
+        "sp-m-vymluva1"
+      ],
+      "delays": [
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — zatraceny: another excuse (co repeated for context)"
+    },
+    {
+      "id": "excuse-c",
+      "lines": [
+        "sp-v-co",
+        "sp-m-vymluva2"
+      ],
+      "delays": [
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — zatraceny: another excuse (co repeated for context)"
+    },
+    {
+      "id": "excuse-d",
+      "lines": [
+        "sp-v-co",
+        "sp-m-vymluva3"
+      ],
+      "delays": [
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — zatraceny: another excuse (co repeated for context)"
+    },
+    {
+      "id": "excuse-e",
+      "lines": [
+        "sp-v-co",
+        "sp-m-vymluva4"
+      ],
+      "delays": [
+        4,
+        4
+      ],
+      "source": "src/rooms/spunt.ts — zatraceny: another excuse (co repeated for context)"
+    },
+    {
+      "id": "edge",
+      "lines": [
+        "sp-v-ven"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/spunt.ts — stdKrajniHlaska: addv(random(10)+5, ven)"
+    }
+  ]
+}

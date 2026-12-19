@@ -1,0 +1,57 @@
+{
+  "wc-m-coze": {
+    "take": "d21b4fb354",
+    "recipe": "68b0a4f291ab",
+    "approved": "2026-11-22T16:27:08.843Z"
+  },
+  "wc-m-hrbitov": {
+    "take": "3a0d522a72",
+    "recipe": "640e40222050",
+    "approved": "2026-12-06T20:37:21.700Z"
+  },
+  "wc-m-nevis": {
+    "take": "3a0d522a72",
+    "recipe": "18bda403fe8c",
+    "approved": "2026-12-06T20:37:28.320Z"
+  },
+  "wc-m-prasecinky": {
+    "take": "eb6472145e",
+    "recipe": "f79e92202595",
+    "approved": "2026-12-06T20:37:08.348Z"
+  },
+  "wc-m-sochar": {
+    "take": "38dea5d059",
+    "recipe": "72efaa736ee0",
+    "approved": "2026-12-06T20:36:59.976Z"
+  },
+  "wc-m-vlezt": {
+    "take": "8d1f82bed6",
+    "recipe": "d82c2d9e3160",
+    "approved": "2026-12-06T20:37:32.771Z"
+  },
+  "wc-v-coze": {
+    "take": "62cbde4a2b",
+    "recipe": "b59961ee5ef6",
+    "approved": "2026-11-22T16:27:47.799Z"
+  },
+  "wc-v-hygiena": {
+    "take": "eb6472145e",
+    "recipe": "5b6f7c742589",
+    "approved": "2026-12-06T20:37:14.946Z"
+  },
+  "wc-v-neznas": {
+    "take": "38dea5d059",
+    "recipe": "119a08a35b4e",
+    "approved": "2026-12-06T20:36:51.600Z"
+  },
+  "wc-v-oblibene": {
+    "take": "38dea5d059",
+    "recipe": "cdf5437de02e",
+    "approved": "2026-12-06T20:36:45.026Z"
+  },
+  "wc-v-zmatek": {
+    "take": "d21b4fb354",
+    "recipe": "d56599a1ede8",
+    "approved": "2026-11-22T16:27:25.883Z"
+  }
+}

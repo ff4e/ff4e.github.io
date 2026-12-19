@@ -1,0 +1,292 @@
+{
+  "room": 36,
+  "name": "JEDNICKY",
+  "lines": {
+    "jed-m-libi": {
+      "speaker": "small",
+      "cz": "Tady se mi líbí.",
+      "text": "It is lovely here.",
+      "tagged": "[delighted] It is lovely here.",
+      "czSec": 2.4,
+      "note": "Czech: low, loud (z +2.4), slow: delighted"
+    },
+    "jed-m-perly0": {
+      "speaker": "small",
+      "cz": "Takových perel.",
+      "text": "So many pearls.",
+      "tagged": "[awed] So many pearls.",
+      "czSec": 2.26,
+      "note": "Czech: high (z +1.4), slow: awed",
+      "gainDb": 6
+    },
+    "jed-m-perly1": {
+      "speaker": "small",
+      "cz": "Všude samé perly.",
+      "text": "There are so many pearls here.",
+      "tagged": "[excitedly] There are so many pearls here.",
+      "czSec": 2.06,
+      "note": "Czech: high (z +1.6), loud: excited"
+    },
+    "jed-v-poslani0": {
+      "speaker": "big",
+      "cz": "Poslechni... Nezapomínej na naše úkoly!",
+      "text": "Listen... Don't forget our mission!",
+      "tagged": "[sternly] Listen... Don't forget our mission!",
+      "czSec": 3.48,
+      "note": "Czech: low (z -1.2), wide, quick, a pause after Listen: stern"
+    },
+    "jed-v-poslani1": {
+      "speaker": "big",
+      "cz": "Nejsme tady na perlách.",
+      "text": "We're not here for pearls.",
+      "tagged": "[firmly] We're not here for pearls.",
+      "czSec": 2.03,
+      "note": "Czech: high for him (z +1.5), very narrow (z -1.7): firm"
+    },
+    "jed-v-poslani2": {
+      "speaker": "big",
+      "cz": "Nezapomeň! Máme poslání.",
+      "text": "Remember! We have a mission to complete.",
+      "tagged": "[earnestly] Remember! We have a mission to complete.",
+      "czSec": 2.74,
+      "note": "Czech: slow (z -1.5): earnest"
+    },
+    "jed-m-flakas": {
+      "speaker": "small",
+      "cz": "Ty se tam nahoře flákáš a já to tu musím oddřít všechno sama!",
+      "text": "You are just sitting up there and I have to do all the work myself!",
+      "tagged": "[resentfully] You are just sitting up there and I have to do all the work myself!",
+      "czSec": 4.34,
+      "note": "Czech: a wide range (z +1.6), quiet, quick: resentful"
+    },
+    "jed-v-uzivat0": {
+      "speaker": "big",
+      "cz": "Vždyť jsi říkala, že máš perly ráda.",
+      "text": "Didn't you say that you like pearls?",
+      "tagged": "[innocently] Didn't you say that you like pearls?",
+      "czSec": 3.19,
+      "note": "Czech: narrow, loud, slow: innocent"
+    },
+    "jed-v-uzivat1": {
+      "speaker": "big",
+      "cz": "Můžeš si do sytosti užívat perel.",
+      "text": "Aren't you happy with so many pearls?",
+      "tagged": "[teasing] Aren't you happy with so many pearls?",
+      "czSec": 3.26,
+      "note": "Czech: wide (z +1.2), quiet: teasing"
+    },
+    "jed-m-perlorodka0": {
+      "speaker": "small",
+      "cz": "Potřebuju ještě jednu perlu.",
+      "text": "I need one more pearl.",
+      "tagged": "[sweetly] I need one more pearl.",
+      "czSec": 2.67,
+      "note": "Czech: a very wide range (z +1.9): asking sweetly",
+      "gainDb": 1
+    },
+    "jed-x-nedam": {
+      "speaker": "pearl-clam",
+      "cz": "Nedám.",
+      "text": "Nope.",
+      "tagged": "[lazily] Nope.",
+      "czSec": 1.83,
+      "note": "Czech: ~197 Hz, very slow (1.45 syl/s), drawn out: a lazy, flat refusal"
+    },
+    "jed-m-perlorodka1": {
+      "speaker": "small",
+      "cz": "Prosím, ještě jednu perlu.",
+      "text": "One more pearl, please.",
+      "tagged": "[pleading] One more pearl, please.",
+      "czSec": 2.75,
+      "note": "Czech: high, narrow, slow: pleading"
+    },
+    "jed-m-perlorodka2": {
+      "speaker": "small",
+      "cz": "Má drahá přítelkyně, nemůžeš mi, prosím, na chvilku půjčit jednu perličku?",
+      "text": "My dearest friend, couldn't you possibly lend me just one little pearl?",
+      "tagged": "[ingratiatingly] My dearest friend, couldn't you possibly lend me just one little pearl?",
+      "czSec": 6.18,
+      "note": "Czech: long, a short pause: laying the flattery on"
+    },
+    "jed-m-trubka": {
+      "speaker": "small",
+      "cz": "Jestli by nebylo jednodušší tu ocelovou trubku zkrátit.",
+      "text": "I wonder if it wouldn't be easier to shorten that steel pipe.",
+      "tagged": "[thoughtfully] I wonder if it wouldn't be easier to shorten that steel pipe.",
+      "czSec": 3.78,
+      "note": "Czech: low (z -1.2), quick (z +1.9): thinking aloud",
+      "gainDb": 1
+    },
+    "jed-v-ocet": {
+      "speaker": "big",
+      "cz": "Kleopatra prý rozpouštěla perly v octě.",
+      "text": "Cleopatra is rumored to have dissolved pearls in vinegar.",
+      "tagged": "[knowingly] Cleopatra is rumored to have dissolved pearls in vinegar.",
+      "czSec": 3.32,
+      "note": "Czech: high for him (z +1.1), loud (z +1.3): a learned aside"
+    },
+    "jed-m-moc": {
+      "speaker": "small",
+      "cz": "Zdá se ti snad, že jich tu máme moc?",
+      "text": "Do you think we have too many of them?",
+      "tagged": "[suspiciously] Do you think we have too many of them?",
+      "czSec": 3.13,
+      "note": "Czech: low, slow: suspicious"
+    },
+    "jed-v-vzdelat": {
+      "speaker": "big",
+      "cz": "Jenom jsem tě chtěl trochu vzdělat.",
+      "text": "Well, I just wanted to educate you a little.",
+      "tagged": "[defensively] Well, I just wanted to educate you a little.",
+      "czSec": 2.4,
+      "note": "Czech: low (z -1.4), quiet (z -1.4): defensive"
+    },
+    "jed-v-poter": {
+      "speaker": "big",
+      "cz": "Když se na tebe dívám, vzpomínám, jak jsem hrál s potěrem kuličky.",
+      "text": "Watching you reminds me of playing marbles with the small fry.",
+      "tagged": "[nostalgically] Watching you reminds me of playing marbles with the small fry.",
+      "czSec": 4.59,
+      "note": "Czech: neutral: nostalgic"
+    },
+    "jed-m-kulicka": {
+      "speaker": "small",
+      "cz": "Předpokládám, že ti nějaká kulička nezbyla v kapse, co?",
+      "text": "You haven't got a spare marble in your pocket, have you?",
+      "tagged": "[dryly] You haven't got a spare marble in your pocket, have you?",
+      "czSec": 5.05,
+      "note": "Czech: low (z -1), very narrow (z -1.3): dry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "jed-m-libi",
+        "jed-m-perly0",
+        "jed-v-poslani0"
+      ],
+      "delays": [
+        110,
+        3,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — uvod: addm(random(200)+10, libi), addm(random(5), perly + random(2)), addv(random(5), poslani0/1/2) or nothing (case 6)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "jed-m-perly1",
+        "jed-v-poslani1"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — uvod: the other pair"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "jed-m-perly0",
+        "jed-v-poslani2"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — uvod: the third answer (perly0 repeated for context)"
+    },
+    {
+      "id": "slacking-a",
+      "lines": [
+        "jed-m-flakas",
+        "jed-v-uzivat0"
+      ],
+      "delays": [
+        1,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — the little fish has worked hard (fofr): addm(1, flakas), addv(random(5), uzivat + random(2))"
+    },
+    {
+      "id": "slacking-b",
+      "lines": [
+        "jed-m-flakas",
+        "jed-v-uzivat1"
+      ],
+      "delays": [
+        1,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — the other answer (flakas repeated for context)"
+    },
+    {
+      "id": "beg",
+      "lines": [
+        "jed-m-perlorodka0",
+        "jed-m-perlorodka1",
+        "jed-m-perlorodka2"
+      ],
+      "delays": [
+        1,
+        300,
+        300
+      ],
+      "source": "src/rooms/jednicky.ts — the little fish begs the giant clam for a pearl, more politely each time (the jestejednu timers): addm(1, perlorodka0/1/2), each answered by the clam's nedam. The fish's three requests together, so they need not wait for the clam's voice"
+    },
+    {
+      "id": "clam",
+      "lines": [
+        "jed-m-perlorodka2",
+        "jed-x-nedam"
+      ],
+      "delays": [
+        1,
+        10
+      ],
+      "source": "src/rooms/jednicky.ts — the clam's answer: addd(nah(1,20), nedam, 101/102) (perlorodka2 repeated for context)"
+    },
+    {
+      "id": "pipe",
+      "lines": [
+        "jed-m-trubka"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — after the slacking talk: addm(random(5), trubka)"
+    },
+    {
+      "id": "cleopatra",
+      "lines": [
+        "jed-v-ocet",
+        "jed-m-moc",
+        "jed-v-vzdelat"
+      ],
+      "delays": [
+        5,
+        2,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — kleopatra: addv(random(10), ocet), addm(random(4), moc), addv(random(5), vzdelat)"
+    },
+    {
+      "id": "marbles",
+      "lines": [
+        "jed-v-poter",
+        "jed-m-kulicka"
+      ],
+      "delays": [
+        5,
+        3
+      ],
+      "source": "src/rooms/jednicky.ts — opoteru: addv(random(10), poter); 60%: addm(random(5), kulicka)"
+    }
+  ],
+  "post": {
+    "pearl-clam": {
+      "gainDb": 3
+    }
+  }
+}

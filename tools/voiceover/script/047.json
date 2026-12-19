@@ -1,0 +1,138 @@
+{
+  "room": 47,
+  "name": "DELA",
+  "lines": {
+    "del-v-dve": {
+      "speaker": "big",
+      "cz": "Vidíš? Tahle loď měla dvě dělové paluby. To byla jistě řadová loď. Jako by se tu ve vzduchu ještě vznášela vůně střelného prachu.",
+      "text": "See? This ship had two gun decks. It must have been a man-of-war. The acrid smell of gunpowder still seems to linger in the air...",
+      "tagged": "[reverently] See? This ship had two gun decks. It must have been a man-of-war. The acrid smell of gunpowder still seems to linger in the air...",
+      "czSec": 10.73,
+      "note": "Czech: low (z -1.4), loud, three pauses: reverent, savouring the history"
+    },
+    "del-m-voda": {
+      "speaker": "small",
+      "cz": "Chceš říct ve vodě.",
+      "text": "You mean, in the water.",
+      "tagged": "[dryly] You mean, in the water.",
+      "czSec": 1.92,
+      "note": "Czech: very quiet (z -2), very narrow, slow (z -1.8): a dry correction"
+    },
+    "del-m-ci": {
+      "speaker": "small",
+      "cz": "Čípak to byla asi loď? Možná se na ní plavil admirál Nelson... nebo kapitán Hornblower.",
+      "text": "Whose ship was she? Maybe she served under Admiral Nelson... or Captain Hornblower.",
+      "tagged": "[dreamily] Whose ship was she? Maybe she served under Admiral Nelson... or Captain Hornblower.",
+      "czSec": 7.15,
+      "note": "Czech: high-ish, pauses before each name: dreamy"
+    },
+    "del-v-splet": {
+      "speaker": "big",
+      "cz": "V tom případě jsme se spletli nejméně o sto let.",
+      "text": "No, I think you're about a hundred years off.",
+      "tagged": "[dryly] No, I think you're about a hundred years off.",
+      "czSec": 3.76,
+      "note": "Czech: narrow (z -1.3), quiet, slow: dry"
+    },
+    "del-v-mec": {
+      "speaker": "big",
+      "cz": "Něco mi říká, že budeme potřebovat ten meč.",
+      "text": "I have a feeling we're going to need that sword.",
+      "tagged": "[thoughtfully] I have a feeling we're going to need that sword.",
+      "czSec": 3.66,
+      "note": "Czech: even: a thoughtful hunch"
+    },
+    "del-m-tus": {
+      "speaker": "small",
+      "cz": "Ty tvoje tušení. A vůbec, nenapovídej.",
+      "text": "You and your ‘feelings'. And don't go giving hints.",
+      "tagged": "[teasingly] You and your ‘feelings'. And don't go giving hints.",
+      "czSec": 4.25,
+      "note": "Czech: low (z -1.4), a pause before the second sentence: teasing"
+    },
+    "del-m-jedn0": {
+      "speaker": "small",
+      "cz": "To bylo nějak jednoduché, ne?",
+      "text": "That was a little too simple, wasn't it?",
+      "tagged": "[suspiciously] That was a little too simple, wasn't it?",
+      "czSec": 2.25,
+      "note": "Czech: even: suspicious"
+    },
+    "del-m-jedn1": {
+      "speaker": "small",
+      "cz": "Že by to bylo tak jednoduchý?",
+      "text": "Could it possibly be so simple?",
+      "tagged": "[incredulously] Could it possibly be so simple?",
+      "czSec": 2.15,
+      "note": "Czech: high (z +1.7), wide (z +1.6), quick: incredulous"
+    },
+    "del-m-jedn2": {
+      "speaker": "small",
+      "cz": "To se autoři asi spletli.",
+      "text": "The authors must have made a mistake.",
+      "tagged": "[wryly] The authors must have made a mistake.",
+      "czSec": 2.16,
+      "note": "Czech: quick, narrow: wry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "decks",
+      "lines": [
+        "del-v-dve",
+        "del-m-voda"
+      ],
+      "delays": [
+        35,
+        3
+      ],
+      "source": "src/rooms/dela.ts — uvod 0: addv(20+random(30), dve), addm(random(5), voda)"
+    },
+    {
+      "id": "nelson",
+      "lines": [
+        "del-m-ci",
+        "del-v-splet"
+      ],
+      "delays": [
+        35,
+        3
+      ],
+      "source": "src/rooms/dela.ts — uvod 1: addm(20+random(30), ci), addv(random(5), splet)"
+    },
+    {
+      "id": "sword",
+      "lines": [
+        "del-v-mec",
+        "del-m-tus"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/dela.ts — pocitadlo: addv(random(5), mec), addm(random(5), tus)"
+    },
+    {
+      "id": "simple-a",
+      "lines": [
+        "del-m-jedn0",
+        "del-m-jedn2"
+      ],
+      "delays": [
+        0,
+        3
+      ],
+      "source": "src/rooms/dela.ts — solved quickly: addm(0, jedn0 | jedn1), addm(random(5), jedn2)"
+    },
+    {
+      "id": "simple-b",
+      "lines": [
+        "del-m-jedn1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/dela.ts — the other opener"
+    }
+  ]
+}

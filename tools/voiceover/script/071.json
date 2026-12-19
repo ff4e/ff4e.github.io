@@ -1,0 +1,835 @@
+{
+  "room": 71,
+  "name": "ZAVER",
+  "lines": {
+    "z-v-doma": {
+      "speaker": "big",
+      "cz": "Jsem rád, že jsme zase doma.",
+      "text": "I am glad to be home again.",
+      "tagged": "[contentedly] I am glad to be home again.",
+      "czSec": 2.48,
+      "note": "Czech: low (z -1.5), narrow: content"
+    },
+    "z-m-pocit": {
+      "speaker": "small",
+      "cz": "Mám takový pěkný pocit dobře odvedené práce.",
+      "text": "It feels good to have done the job well.",
+      "tagged": "[satisfied] It feels good to have done the job well.",
+      "czSec": 3.84,
+      "note": "Czech: low, narrow, quick (z +1.1): satisfied"
+    },
+    "z-v-sef": {
+      "speaker": "big",
+      "cz": "Před chvílí volal šéf. Byl s námi moc spokojen.",
+      "text": "The boss called a moment ago. He was very satisfied with our performance.",
+      "tagged": "[proudly] The boss called a moment ago. He was very satisfied with our performance.",
+      "czSec": 4.44,
+      "note": "Czech: high, a pause: proud"
+    },
+    "z-m-nemluv": {
+      "speaker": "small",
+      "cz": "O šéfovi mi ani nemluv. On si sedí někde v teploučku, zatím co my jsme se dřely.",
+      "text": "Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+      "tagged": "[resentfully] Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+      "czSec": 5.87,
+      "note": "Czech: very wide (z +1.9), quiet (z -1.6): resentful"
+    },
+    "z-v-slyset": {
+      "speaker": "big",
+      "cz": "Pssst, může nás slyšet.",
+      "text": "Shhh, he could hear us.",
+      "tagged": "[whispering] Shhh, he could hear us.",
+      "czSec": 2.71,
+      "note": "Czech: narrow (z -1.4), quiet (z -1.6), slow (z -1.3), a pause after the hush: whispered",
+      "gainDb": 6
+    },
+    "z-m-netusi": {
+      "speaker": "small",
+      "cz": "Jak by nás mohl slyšet. Určitě ani netuší, jak dlouho nám to trvalo.",
+      "text": "How could he? He surely doesn't even know how long it took us.",
+      "tagged": "[dismissively] How could he? He surely doesn't even know how long it took us.",
+      "czSec": 5.62,
+      "note": "The boss's voice then cuts in with the hours. Czech: low (z -1.2), a pause: dismissive"
+    },
+    "z-m-dlouho": {
+      "speaker": "small",
+      "cz": "Jé, tak dlouho mi to ani nepřipadlo.",
+      "text": "Really? It didn't seem that long to me.",
+      "tagged": "[surprised] Really? It didn't seem that long to me.",
+      "czSec": 3.55,
+      "note": "After the hour count. Czech: high (z +1.3), slow (z -1.5): surprised"
+    },
+    "z-v-pozdrav": {
+      "speaker": "big",
+      "cz": "Hráči, máme ti vyřídit pozdrav a uznání od autorů hry. Jestli jsi to neřešil nějakým podvodem, tak jsi opravdu dobrej. Nebo dokonce dobrá? My tě tady odsud moc nevidíme.",
+      "text": "Dear player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say heroine? We can't really see you from here, but...",
+      "tagged": "[warmly] Dear player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say heroine? We can't really see you from here, but...",
+      "czSec": 14.12,
+      "note": "To the player. Czech: quick (z +1.6), four pauses: warm"
+    },
+    "z-m-oblicej": {
+      "speaker": "small",
+      "cz": "Mohl bys dát obličej před kontrolku harddisku? Možná to nevíš, ale to je takové oko počítače, kterým tě...",
+      "text": "Could you please put your face in front of the hard disk LED? You might not know it, but it's a kind of eye the computer uses to...",
+      "tagged": "[playfully] Could you please put your face in front of the hard disk LED? You might not know it, but it's a kind of eye the computer uses to...",
+      "czSec": 8.75,
+      "note": "Cut off by the big fish. Czech: loud (z +1.2), three pauses: playful"
+    },
+    "z-v-forky": {
+      "speaker": "big",
+      "cz": "Nech už těch fórků. Teď je slavnostní chvíle. Takže:",
+      "text": "Stop these jokes of yours. This is a very special moment. So:",
+      "tagged": "[ceremoniously] Stop these jokes of yours. This is a very special moment. So:",
+      "czSec": 5.78,
+      "note": "Before both fish say CONGRATULATIONS. Czech: high, wide (z +1.3), loud (z +1.5), two pauses: ceremonious"
+    },
+    "z-c-konkretne": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "To be specific, it took you...",
+      "tagged": "[cutting in, smugly] To be specific, it took you...",
+      "czSec": 1.45,
+      "note": "The boss cuts in: the fish just said he could hear them and that he has no idea how long it took. Czech: high (279 Hz), wide range: smug. Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-1": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "one",
+      "tagged": "one,",
+      "czSec": 1.02,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 12
+    },
+    "z-c-2": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "two",
+      "tagged": "two,",
+      "czSec": 0.82,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-3": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "three",
+      "tagged": "three,",
+      "czSec": 0.96,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 10
+    },
+    "z-c-4": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "four",
+      "tagged": "four,",
+      "czSec": 1.09,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-5": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "five",
+      "tagged": "five,",
+      "czSec": 0.84,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-6": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "six",
+      "tagged": "six,",
+      "czSec": 0.73,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-7": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "seven",
+      "tagged": "seven,",
+      "czSec": 0.86,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-8": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "eight",
+      "tagged": "eight,",
+      "czSec": 0.74,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-9": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "nine",
+      "tagged": "nine,",
+      "czSec": 0.91,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-10": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "ten",
+      "tagged": "ten,",
+      "czSec": 0.94,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-11": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "eleven",
+      "tagged": "eleven,",
+      "czSec": 1.18,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-12": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "twelve",
+      "tagged": "twelve,",
+      "czSec": 1.07,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-13": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "thirteen",
+      "tagged": "thirteen,",
+      "czSec": 1.13,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-14": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "fourteen",
+      "tagged": "fourteen,",
+      "czSec": 1.1,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-15": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "fifteen",
+      "tagged": "fifteen,",
+      "czSec": 1.15,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-16": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "sixteen",
+      "tagged": "sixteen,",
+      "czSec": 1.28,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-17": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "seventeen",
+      "tagged": "seventeen,",
+      "czSec": 1.21,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-18": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "eighteen",
+      "tagged": "eighteen,",
+      "czSec": 1.17,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-19": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "nineteen",
+      "tagged": "nineteen,",
+      "czSec": 1.27,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-20": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "twenty",
+      "tagged": "twenty,",
+      "czSec": 1.04,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-30": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "thirty",
+      "tagged": "thirty,",
+      "czSec": 1.04,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-40": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "forty",
+      "tagged": "forty,",
+      "czSec": 1.35,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-50": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "fifty",
+      "tagged": "fifty,",
+      "czSec": 1.19,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 3
+    },
+    "z-c-60": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "sixty",
+      "tagged": "sixty,",
+      "czSec": 1.42,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 4
+    },
+    "z-c-70": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "seventy",
+      "tagged": "seventy,",
+      "czSec": 1.47,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-80": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "eighty",
+      "tagged": "eighty,",
+      "czSec": 1.38,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-90": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "ninety",
+      "tagged": "ninety,",
+      "czSec": 1.34,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-100": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "one hundred",
+      "tagged": "one hundred,",
+      "czSec": 1.17,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-200": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "two hundred",
+      "tagged": "two hundred,",
+      "czSec": 1.42,
+      "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-sta": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "hundred",
+      "tagged": "hundred,",
+      "czSec": 1.18,
+      "note": "Czech \"sta\" after 3 and 4 (tři sta): \"three hundred\". Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-set": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "hundred",
+      "tagged": "hundred,",
+      "czSec": 1.06,
+      "note": "Czech \"set\" after 5-9 (pět set): \"five hundred\". Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-tisíc": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "thousand",
+      "tagged": "thousand,",
+      "czSec": 1.1,
+      "note": "Czech \"tisíc\": alone for 1000-1999 (said \"thousand\", the game has no \"one\"), and after 5-9. Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-tisíce": {
+      "speaker": "fdto-boss",
+      "cz": "(hour-count word, no subtitle)",
+      "text": "thousand",
+      "tagged": "thousand,",
+      "czSec": 1.19,
+      "note": "Czech \"tisíce\" after 2-4. Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-c-hodin": {
+      "speaker": "fdto-boss",
+      "cz": " Konkrétně @ hodin!",
+      "text": "hours!",
+      "tagged": "[triumphantly] hours!",
+      "czSec": 1.04,
+      "note": "Ends the count; the subtitle \"To be specific, it took you @ hours!\" is shown on this one. Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+    },
+    "z-o-blahoprejeme": {
+      "speaker": "both",
+      "cz": "BLAHOPŘEJEME!!!",
+      "text": "CONGRATULATIONS!!!",
+      "tagged": "[cheering] CONGRATULATIONS!!!",
+      "czSec": 2.29,
+      "note": "Both fish together (talker 3), the game's last line."
+    }
+  },
+  "scenes": [
+    {
+      "id": "home-a",
+      "lines": [
+        "z-v-doma",
+        "z-m-pocit",
+        "z-v-sef",
+        "z-m-nemluv"
+      ],
+      "delays": [
+        20,
+        10,
+        30,
+        5
+      ],
+      "source": "src/rooms/zaver.ts — uvod: addv(20, doma), addm(10, pocit), the blob slurps (random(10)+5), addv(random(20)+10, sef), addm(5, nemluv)"
+    },
+    {
+      "id": "home-b",
+      "lines": [
+        "z-m-nemluv",
+        "z-v-slyset",
+        "z-m-netusi"
+      ],
+      "delays": [
+        5,
+        2,
+        6
+      ],
+      "source": "src/rooms/zaver.ts — addv(2, slyset), addm(6, netusi), then the boss: addd(5, z-c-konkretne) and the hours (nemluv repeated for context)"
+    },
+    {
+      "id": "ending-a",
+      "lines": [
+        "z-m-dlouho",
+        "z-v-pozdrav",
+        "z-m-oblicej"
+      ],
+      "delays": [
+        10,
+        10,
+        5
+      ],
+      "source": "src/rooms/zaver.ts — after the hours: adddel(5), addm(5, dlouho), addv(10, pozdrav), addm(5, oblicej)"
+    },
+    {
+      "id": "ending-b",
+      "lines": [
+        "z-v-forky"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — addv(0, forky), cutting her off; then adddel(2), addd(2, z-o-blahoprejeme, both fish)"
+    },
+    {
+      "id": "token-z-c-konkretne",
+      "lines": [
+        "z-c-konkretne"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-1",
+      "lines": [
+        "z-c-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-2",
+      "lines": [
+        "z-c-2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-3",
+      "lines": [
+        "z-c-3"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-hodin",
+      "lines": [
+        "z-c-hodin"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-4",
+      "lines": [
+        "z-c-4"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-5",
+      "lines": [
+        "z-c-5"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-6",
+      "lines": [
+        "z-c-6"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-7",
+      "lines": [
+        "z-c-7"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-sta",
+      "lines": [
+        "z-c-sta"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-8",
+      "lines": [
+        "z-c-8"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-9",
+      "lines": [
+        "z-c-9"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-10",
+      "lines": [
+        "z-c-10"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-11",
+      "lines": [
+        "z-c-11"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-set",
+      "lines": [
+        "z-c-set"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-12",
+      "lines": [
+        "z-c-12"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-13",
+      "lines": [
+        "z-c-13"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-14",
+      "lines": [
+        "z-c-14"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-15",
+      "lines": [
+        "z-c-15"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-tisíc",
+      "lines": [
+        "z-c-tisíc"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-16",
+      "lines": [
+        "z-c-16"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-17",
+      "lines": [
+        "z-c-17"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-18",
+      "lines": [
+        "z-c-18"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-19",
+      "lines": [
+        "z-c-19"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-tisíce",
+      "lines": [
+        "z-c-tisíce"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-20",
+      "lines": [
+        "z-c-20"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-30",
+      "lines": [
+        "z-c-30"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-40",
+      "lines": [
+        "z-c-40"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-50",
+      "lines": [
+        "z-c-50"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-60",
+      "lines": [
+        "z-c-60"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-70",
+      "lines": [
+        "z-c-70"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-80",
+      "lines": [
+        "z-c-80"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-90",
+      "lines": [
+        "z-c-90"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-100",
+      "lines": [
+        "z-c-100"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-z-c-200",
+      "lines": [
+        "z-c-200"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zaver.ts — the boss counts the hours token by token (talkNow, talker 10); each token generated alone so no cut runs into the next"
+    },
+    {
+      "id": "ending-c",
+      "lines": [
+        "z-o-blahoprejeme"
+      ],
+      "delays": [
+        2
+      ],
+      "source": "src/rooms/zaver.ts — addd(2, z-o-blahoprejeme, 3): both fish"
+    }
+  ],
+  "post": {
+    "both": {
+      "gainDb": 4
+    }
+  }
+}

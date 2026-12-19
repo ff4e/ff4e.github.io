@@ -1,0 +1,80 @@
+{
+  "vl-leb-kecy0": {
+    "take": "e084018b85",
+    "recipe": "d2bc554a9946",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  },
+  "vl-leb-kecy1": {
+    "take": "e084018b85",
+    "recipe": "569043fea3f9",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  },
+  "vl-leb-kecy2": {
+    "take": "e084018b85",
+    "recipe": "21b9ee809f96",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  },
+  "vl-leb-kecy3": {
+    "take": "8358fbd1b9",
+    "recipe": "56167044f69d",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  },
+  "vl-leb-kecy4": {
+    "take": "8358fbd1b9",
+    "recipe": "9a2d14434125",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  },
+  "vl-m-hak": {
+    "take": "c80587b85f",
+    "recipe": "848e82c202c9",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-m-hara": {
+    "take": "8cf7e083ce",
+    "recipe": "637ae407229f",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-m-oko": {
+    "take": "eca25ea4cd",
+    "recipe": "c8cf06dce764",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-v-kaj1": {
+    "take": "9c2e49535e",
+    "recipe": "a0bcc0d362d8",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-v-kaj2": {
+    "take": "8cf7e083ce",
+    "recipe": "f0014a7536cd",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-v-lodni": {
+    "take": "c80587b85f",
+    "recipe": "efdb902916bb",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-v-silha": {
+    "take": "eca25ea4cd",
+    "recipe": "c439e29ae8fc",
+    "auto": true,
+    "approved": "2026-12-07T17:22:05.038Z"
+  },
+  "vl-x-site": {
+    "take": "65d1024d0c",
+    "recipe": "1438c92ef7dd",
+    "auto": true,
+    "approved": "2026-12-18T18:52:01.861Z"
+  }
+}

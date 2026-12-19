@@ -1,0 +1,757 @@
+{
+  "room": 17,
+  "name": "DRAKAR",
+  "lines": {
+    "dr1-m-dlouho": {
+      "speaker": "small",
+      "cz": "Tahle loď tu asi leží už dlouho.",
+      "text": "This ship must have sunk a long time ago.",
+      "tagged": "This ship must have sunk a LONG time ago.",
+      "czSec": 2.39,
+      "note": "Czech: low for her (z -1.1), quiet, narrow range, fast: a quiet first look. No tag, SANK in capitals and a comma after it: the FFT's grammar slip was heard as \"sink\" six times with [quietly] (Whisper follows a prompt either way, so the vowel is ambiguous)",
+      "gainDb": 1
+    },
+    "dr1-v-urcite": {
+      "speaker": "big",
+      "cz": "Určitě. Je to jeden z raných drakarů. Podle tvaru hlavy, počtu závitů a barvy vody soudím, že patřil dědečkovi Erika Rudého.",
+      "text": "Definitely. It's one of the earliest drakkars. Judging by the shape of the head, the number of spirals and the color of the water, I'd say it belonged to the grandfather of Eric the Red.",
+      "tagged": "[matter-of-fact] Definitely. It's one of the earliest drakkars. Judging by the shape of the head, the number of spirals and the color of the water, I'd say it belonged to the grandfather of Eric the Red.",
+      "czSec": 10.91,
+      "note": "Czech: three pauses, even: the expert's pedantic verdict"
+    },
+    "dr1-v-olaf": {
+      "speaker": "big",
+      "cz": "Nebo tchánovi Olafa Udatného.",
+      "text": "Or to the father-in-law of Olaf the Brave.",
+      "tagged": "[deadpan] Or to the father-in-law of Olaf the Brave.",
+      "czSec": 2.55,
+      "note": "Czech: low (z -1.3), quiet, fast: the first deadpan afterthought"
+    },
+    "dr1-v-leif": {
+      "speaker": "big",
+      "cz": "Nebo možná prastrýci Leifa Smělého.",
+      "text": "Or maybe to the great-uncle of Leif the Skillful.",
+      "tagged": "[thoughtfully] Or maybe to the great-uncle of Leif the Skillful.",
+      "czSec": 3.25,
+      "note": "Czech: low (z -1.3), slow (z -1.4): musing on"
+    },
+    "dr1-v-harold": {
+      "speaker": "big",
+      "cz": "Není vyloučeno, že neteři Harolda Velkého.",
+      "text": "It could also belong to the niece of Harold the Great.",
+      "tagged": "[eagerly] It could also belong to the niece of Harold the Great.",
+      "czSec": 3.48,
+      "note": "Czech: high for him (z +1.3), fast: getting into it"
+    },
+    "dr1-v-snorr": {
+      "speaker": "big",
+      "cz": "Je možné, že i tetě Snorra Statečného.",
+      "text": "Or possibly to the aunt of Snorr the Courageous.",
+      "tagged": "[musing] Or possibly to the aunt of Snorr the Courageous.",
+      "czSec": 3.41,
+      "note": "Czech: wide range (z +1.4): musing",
+      "gainDb": 1
+    },
+    "dr1-v-thorson": {
+      "speaker": "big",
+      "cz": "Nedá se vyloučit ani Thorson Tvrdý.",
+      "text": "It is even possible it belonged to Thorson the Hard.",
+      "tagged": "It is even possible it belonged to Thorson the Hard.",
+      "czSec": 2.77,
+      "note": "Czech: plain, narrow range: no tag"
+    },
+    "dr1-x-erik": {
+      "speaker": "dragon-head",
+      "cz": "Vždycky jsem si myslel, že jsem byl rybářský člun Erika Nepřipraveného... Ale dnes jsem se konečně dozvěděl pravdu. Nu což, nikdy není pozdě začít nový život!",
+      "text": "I always thought I was the fishing boat of Eric the Unready... But today I learned the truth. Oh well, it's never too late to start a new life!",
+      "tagged": "[matter-of-fact] I always thought I was the fishing boat of Eric the Unready... But today I learned the truth. Oh well, it's never too late to start a new life!",
+      "czSec": 8.67,
+      "note": "Czech: the dragon figurehead answers the big fish's guesses: deep (85 Hz), monotone (3 st), very fast (6.8 syl/s), two pauses"
+    },
+    "dr-m-podivej": {
+      "speaker": "small",
+      "cz": "Podívej, ten chudáček pejsek.",
+      "text": "Look at that poor dog.",
+      "tagged": "[sympathetic] Look at that poor dog.",
+      "czSec": 2.43,
+      "note": "Czech: high (z +1.3), slowish: pitying",
+      "gainDb": 6
+    },
+    "dr-m-nedycha": {
+      "speaker": "small",
+      "cz": "Nedýchá nějak nemocně?",
+      "text": "Isn't he breathing kind of strangely?",
+      "tagged": "[worried] Isn't he breathing kind of strangely?",
+      "czSec": 2.14,
+      "note": "Czech: wide range (z +1.4), loud: worried",
+      "gainDb": 5
+    },
+    "dr-v-napsa": {
+      "speaker": "big",
+      "cz": "Na psa pod vodou dýchá celkem slušně.",
+      "text": "For a dog under water I think he's doing rather well.",
+      "tagged": "[dryly] For a dog under water I think he's doing rather well.",
+      "czSec": 3.25,
+      "note": "Czech: high for him, loud, slow: dry"
+    },
+    "dr-v-nato": {
+      "speaker": "big",
+      "cz": "Na to, že tu musí být několik století, je celkem čilý.",
+      "text": "He doesn't look all that bad for a dog who's been here a few centuries.",
+      "tagged": "[deadpan] He doesn't look all that bad for a dog who's been here a few centuries.",
+      "czSec": 3.92,
+      "note": "Czech: flattest of his (range z -2), loud, fast: deadpan",
+      "gainDb": 1
+    },
+    "dr-8-ztichni1": {
+      "speaker": "viking-grump",
+      "cz": "Ztichni!",
+      "text": "Shut up!",
+      "tagged": "[through clenched teeth] Shut up!",
+      "czSec": 2.1,
+      "note": "Czech: hissed, barely voiced, loud: irritated with the sniggering oarsman"
+    },
+    "dr-8-ztichni2": {
+      "speaker": "viking-grump",
+      "cz": "Buď už zticha!",
+      "text": "Will you shut up already!",
+      "tagged": "[through clenched teeth] Will you shut up already!",
+      "czSec": 2.26,
+      "note": "Czech: hissed, barely voiced: irritated"
+    },
+    "dr-8-nenechas": {
+      "speaker": "viking-grump",
+      "cz": "Tak ty toho nenecháš?!",
+      "text": "So, you're not going to shut up, are you?",
+      "tagged": "[menacingly] So, you're not going to shut up, are you?",
+      "czSec": 2.8,
+      "note": "Czech: hissed, quiet (z -1.6), fast: the last warning",
+      "gainDb": 3
+    },
+    "dr-8-aaa": {
+      "speaker": "viking-grump",
+      "cz": "Ááááá…",
+      "text": "Aaaaargh...",
+      "tagged": "[roaring] Aaaaargh...",
+      "czSec": 2.64,
+      "unchecked": "a cry, no words",
+      "note": "Czech: voiced (214 Hz), wide range, long: a battle cry as he whacks him"
+    },
+    "dr-6-checheche": {
+      "speaker": "viking-laugher",
+      "cz": "Chééééchechech… chéééchecheche… chechechechéééchéé…",
+      "text": "He-he-he-he-he... Eh-eh-eh-eh...",
+      "tagged": "[grotesque, snorting cackle] He-he-he-he-he... Eh-eh-eh-eh...",
+      "czSec": 7.99,
+      "unchecked": "a laugh, no words",
+      "note": "Czech: 8 s of giggling, ~190 Hz, huge range (33 st): laughing at the whacked oarsman | 2026-12-04: user: \"Tohle by mělo znít jako takovej groteskní smích\" — tag [giggling] -> [grotesque, snorting cackle]."
+    },
+    "dr-5-srab1": {
+      "speaker": "viking-coward",
+      "cz": "Už je po všem?",
+      "text": "Is it over?",
+      "tagged": "[timidly] Is it over?",
+      "czSec": 1.46,
+      "note": "Czech: low for him, wide range: timid",
+      "gainDb": 8
+    },
+    "dr-5-srab2": {
+      "speaker": "viking-coward",
+      "cz": "Je tady bezpečno?",
+      "text": "Are we safe now?",
+      "tagged": "[nervously] Are we safe now?",
+      "czSec": 2.19,
+      "note": "Czech: low for him, widest range (37 st, z +1.9), quiet: nervous",
+      "gainDb": 5
+    },
+    "dr-5-srab3": {
+      "speaker": "viking-coward",
+      "cz": "Už skončil boj?",
+      "text": "Is the fight over?",
+      "tagged": "[timidly] Is the fight over?",
+      "czSec": 2.02,
+      "note": "Czech: high (z +1.3), slow (z -1.9): timid",
+      "gainDb": 7
+    },
+    "dr-5-srab4": {
+      "speaker": "viking-coward",
+      "cz": "Už jsou nepřátelé pryč?",
+      "text": "Is the enemy finally gone?",
+      "tagged": "[nervously] Is the enemy finally gone?",
+      "czSec": 2.4,
+      "note": "Czech: mid, wide range: nervous",
+      "gainDb": 4
+    },
+    "dr-5-srab5": {
+      "speaker": "viking-coward",
+      "cz": "Ještě se bojuje?",
+      "text": "Are we still fighting?",
+      "tagged": "[anxiously] Are we still fighting?",
+      "czSec": 2.07,
+      "note": "Czech: high, loud (z +1.8): anxious",
+      "gainDb": 2
+    },
+    "dr-2-uzbudeme1": {
+      "speaker": "viking-impatient",
+      "cz": "Už jsme ve Valhale, náčelníku?",
+      "text": "Are we in Valhalla yet, chief?",
+      "tagged": "[whiny] Are we in Valhalla yet, chief?",
+      "czSec": 3.25,
+      "note": "Czech: hoarse and rough (barely voiced), loud: the whiny back-seat question",
+      "gainDb": 1
+    },
+    "dr-2-uzbudeme2": {
+      "speaker": "viking-impatient",
+      "cz": "Už budeme ve Valhale?",
+      "text": "When are we going to get to Valhalla?",
+      "tagged": "[impatiently] When are we going to get to Valhalla?",
+      "czSec": 2.32,
+      "note": "Czech: hoarse, fastish: impatient"
+    },
+    "dr-1-aztambudem": {
+      "speaker": "viking-chief",
+      "cz": "Až tam budem, tak ti řeknu.",
+      "text": "I'll let you know once we get there.",
+      "tagged": "[patiently] I'll let you know once we get there.",
+      "czSec": 3.36,
+      "note": "Czech: high for him (z +1.5), narrow range, slow: patient"
+    },
+    "dr-2-odskocit": {
+      "speaker": "viking-impatient",
+      "cz": "Náčelníku, můžu si odskočit?",
+      "text": "Can I go relieve myself, sir?",
+      "tagged": "[sheepishly] Can I go relieve myself, sir?",
+      "czSec": 3.78,
+      "note": "Czech: ~157 Hz, quiet (z -1.5), slow: sheepish",
+      "gainDb": 4
+    },
+    "dr-1-pockej": {
+      "speaker": "viking-chief",
+      "cz": "Počkej, až budeme ve Valhale.",
+      "text": "Wait till we get to Valhalla.",
+      "tagged": "[firmly] Wait till we get to Valhalla.",
+      "czSec": 3.41,
+      "note": "Czech: loud (z +1.2), narrow range: firm",
+      "gainDb": 2
+    },
+    "dr-2-netrva": {
+      "speaker": "viking-impatient",
+      "cz": "Netrvá ta cesta do Valhaly už nějak dlouho?",
+      "text": "Isn't this journey to Valhalla taking a bit too long?",
+      "tagged": "[doubtfully] Isn't this journey to Valhalla taking a bit too long?",
+      "czSec": 4.11,
+      "note": "Czech: ~155 Hz, wide range: doubtful",
+      "gainDb": 3
+    },
+    "dr-1-trpelivost": {
+      "speaker": "viking-chief",
+      "cz": "Trpělivost, to je odznak bojovníka.",
+      "text": "Patience is the sign of a true warrior.",
+      "tagged": "[sagely] Patience is the sign of a true warrior.",
+      "czSec": 3.72,
+      "note": "Czech: mid, loudish: a proverb",
+      "gainDb": 3
+    },
+    "dr-2-urcite": {
+      "speaker": "viking-impatient",
+      "cz": "Určitě se takhle dostaneme do Valhaly?",
+      "text": "Are you sure this is how to get to Valhalla?",
+      "tagged": "[suspiciously] Are you sure this is how to get to Valhalla?",
+      "czSec": 3.17,
+      "note": "Czech: hoarse, fast (z +1.7), loud: suspicious",
+      "gainDb": 4
+    },
+    "dr-1-bojovnik": {
+      "speaker": "viking-chief",
+      "cz": "Bojovník musí svému veliteli důvěřovat!",
+      "text": "A warrior has to trust his commander!",
+      "tagged": "[sternly] A warrior has to trust his commander!",
+      "czSec": 3.83,
+      "note": "Czech: fastest of his (z +2.1), loud: stern",
+      "gainDb": 1
+    },
+    "dr-1-achjo": {
+      "speaker": "viking-chief",
+      "cz": "Ach jo, velím lodi plné zbabělců.",
+      "text": "Ahhh, I'm in charge of a ship full of cowards.",
+      "tagged": "[wearily] Ahhh, I'm in charge of a ship full of cowards.",
+      "czSec": 3.97,
+      "note": "Czech: his lowest (z -1.3), widest range (z +2): a weary groan at the coward",
+      "gainDb": 2
+    },
+    "dr-1-procja": {
+      "speaker": "viking-chief",
+      "cz": "Proč zrovna já musím mít loď plnou chechtajících se kreténů.",
+      "text": "Why did I have to get a ship full of laughing buffoons?",
+      "tagged": "[muttering] Why did I have to get a ship full of laughing buffoons?",
+      "czSec": 5.25,
+      "note": "Czech: low (z -1.2), quietest (z -1.7), wide range: muttering after the laughing fit",
+      "gainDb": 5
+    },
+    "dr-1-chechtajici": {
+      "speaker": "viking-chief",
+      "cz": "Chechtající se kreténi, slintající pes. Já se snad utopím.",
+      "text": "Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
+      "tagged": "[gloomily] Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
+      "czSec": 5.88,
+      "note": "Czech: low-ish, quiet: gloomy, the second time",
+      "gainDb": 3
+    },
+    "dr-3-spravny": {
+      "speaker": "viking-elder",
+      "cz": "Správný viking má mít vous.",
+      "text": "Real Vikings have beards.",
+      "tagged": "[gruffly] Real Vikings have beards.",
+      "czSec": 3.72,
+      "note": "Czech: his lowest (84 Hz, z -1.8), quietest (z -2), slow: a gruff opening"
+    },
+    "dr-4-copy": {
+      "speaker": "viking-youngster",
+      "cz": "C-c-copy jsou teď v m-módě.",
+      "text": "B-b-braids are in n-nowadays.",
+      "tagged": "[eagerly] B-b-braids are in n-nowadays.",
+      "czSec": 3.07,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: ~165 Hz, huge range (39 st), loud: eager, stuttering"
+    },
+    "dr-3-cojeto": {
+      "speaker": "viking-elder",
+      "cz": "Co je tohle za módu. Copy. To snad ne.",
+      "text": "What kind of fad is that? Braids? For crying out loud.",
+      "tagged": "[disapproving] What kind of fad is that? Braids? For crying out loud.",
+      "czSec": 5.36,
+      "note": "Czech: quiet, plain: disapproving",
+      "gainDb": 1
+    },
+    "dr-4-magazin": {
+      "speaker": "viking-youngster",
+      "cz": "M-m-magazín Vikingská m-m-móda d-doporučuje k tmavé helmě a m-modrému štítu právě světlý c-c-cop.",
+      "text": "V-v-viking Fashion M-m-monthly r-recommends a blonde braid to complement a d-d-dark helmet and b-blue shield.",
+      "tagged": "[earnestly] V-v-viking Fashion M-m-monthly r-recommends a blonde braid to complement a d-d-dark helmet and b-blue shield.",
+      "czSec": 9.61,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: long (9.6 s), fastish, wide range: earnestly quoting the magazine"
+    },
+    "dr-3-stakovou": {
+      "speaker": "viking-elder",
+      "cz": "S takovou módou zásadně nesouhlasím.",
+      "text": "I simply don't agree with such a fad.",
+      "tagged": "[firmly] I simply don't agree with such a fad.",
+      "czSec": 4.41,
+      "note": "Czech: loud (z +1.5), wide range (z +2): firm",
+      "gainDb": 5
+    },
+    "dr-3-radeji": {
+      "speaker": "viking-elder",
+      "cz": "Raději kdyby ses držel vikingských tradic.",
+      "text": "You should stick to the Viking traditions instead.",
+      "tagged": "[sternly] You should stick to the Viking traditions instead.",
+      "czSec": 4.5,
+      "note": "Czech: loud (z +1.3), narrow range: stern",
+      "gainDb": 4
+    },
+    "dr-4-moderni": {
+      "speaker": "viking-youngster",
+      "cz": "N-n-náhodou, jsem m-moderní!",
+      "text": "B-b-but I'm c-c-cool!",
+      "tagged": "[defensively] B-b-but I'm c-c-cool!",
+      "czSec": 3.62,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: quiet, slow, huge range: defensive"
+    },
+    "dr-4-erik": {
+      "speaker": "viking-youngster",
+      "cz": "Už v-v-velký Erik měl c-c-cop!",
+      "text": "Even the g-g-great Eric had a b-b-braid!",
+      "tagged": "[insisting] Even the g-g-great Eric had a b-b-braid!",
+      "czSec": 4.55,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: low for him (z -1.1), slow: insisting"
+    },
+    "dr-3-nesmysl": {
+      "speaker": "viking-elder",
+      "cz": "Nesmysl. Měl vousy.",
+      "text": "Nonsense. He had a beard.",
+      "tagged": "[curtly] Nonsense. He had a beard.",
+      "czSec": 3.95,
+      "note": "Czech: slow (z -1.8): curt",
+      "gainDb": 2
+    },
+    "dr-4-taky": {
+      "speaker": "viking-youngster",
+      "cz": "Ale c-c-cop měl t-t-taky.",
+      "text": "But h-he also h-had a b-b-braid.",
+      "tagged": "[insisting] But h-he also h-had a b-b-braid.",
+      "czSec": 3.48,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: his highest (242 Hz, z +2.5): insisting, voice cracking up",
+      "gainDb": 1
+    },
+    "dr-3-nemel": {
+      "speaker": "viking-elder",
+      "cz": "Neměl. A dost řečí.",
+      "text": "He did not. And that's final.",
+      "tagged": "[firmly] He did not. And that's final.",
+      "czSec": 3.74,
+      "note": "Czech: high for him (z +2.4), slow: final",
+      "gainDb": 3
+    },
+    "dr-4-myslis": {
+      "speaker": "viking-youngster",
+      "cz": "M-m-myslíš, že by mi v-v-vous slušel l-lépe?",
+      "text": "D-d-do you think that a b-b-beard would suit me b-b-better?",
+      "tagged": "[hesitantly] D-d-do you think that a b-b-beard would suit me b-b-better?",
+      "czSec": 5.09,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: lowish, wide range: a hesitant question",
+      "gainDb": 2
+    },
+    "dr-3-samozrejme": {
+      "speaker": "viking-elder",
+      "cz": "Samozřejmě.",
+      "text": "Definitely.",
+      "tagged": "Definitely.",
+      "czSec": 2.44,
+      "note": "Czech: flat (1.5 st, z -1.9): no tag",
+      "gainDb": 2
+    },
+    "dr-4-budu": {
+      "speaker": "viking-youngster",
+      "cz": "B-b-budu o tom u-uvažovat.",
+      "text": "I'll th-th-think it o-over.",
+      "tagged": "[a little reluctant] I'll th-th-think it o-over.",
+      "czSec": 3.16,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: fast (z +1.4): a quick, reluctant answer"
+    },
+    "dr-4-hmmm": {
+      "speaker": "viking-youngster",
+      "cz": "Hmmm… Ehmmm… Hahmmm…",
+      "text": "Hmmm... Ehmmm... Hahmmm...",
+      "tagged": "[pondering] Hmmm... Ehmmm... Hahmmm...",
+      "czSec": 6.5,
+      "unchecked": "humming, no words",
+      "note": "Czech: very slow (6.5 s), quietest (z -2): pondering the beard",
+      "gainDb": 8
+    },
+    "dr-4-ne": {
+      "speaker": "viking-youngster",
+      "cz": "N-ne, c-c-copy jsou určitě l-l-lepší.",
+      "text": "N-no, b-b-braids are d-definitely b-b-better.",
+      "tagged": "[decisively] N-no, b-b-braids are d-definitely b-b-better.",
+      "czSec": 4.41,
+      "unchecked": "a stutter (Whisper drops it)",
+      "note": "Czech: loud (z +1.6), narrow range (z -1.6): decided",
+      "gainDb": 1
+    },
+    "dr-3-mladez": {
+      "speaker": "viking-elder",
+      "cz": "Ta dnešní mládež je příšerná.",
+      "text": "Today's youth - absolutely unbelievable.",
+      "tagged": "[grumbling] Today's youth - absolutely unbelievable.",
+      "czSec": 3.6,
+      "note": "Czech: wide range (z +1.1), fast: grumbling",
+      "gainDb": 4
+    },
+    "dr-3-chlap": {
+      "speaker": "viking-elder",
+      "cz": "Chlap a copy. Kdo to kdy slyšel!?",
+      "text": "A warrior with braids. It's unheard of.",
+      "tagged": "[scoffing] A warrior with braids. It's unheard of.",
+      "czSec": 4.46,
+      "note": "Czech: plain, narrow range: scoffing",
+      "gainDb": 2
+    },
+    "dr-3-mladi": {
+      "speaker": "viking-elder",
+      "cz": "Dnes si ti mladí dovolí snad cokoliv.",
+      "text": "You youngsters just think you can get away with anything today.",
+      "tagged": "[grumbling] You youngsters just think you can get away with anything today.",
+      "czSec": 4.22,
+      "note": "Czech: fast (z +1.7), narrow range: grumbling",
+      "gainDb": 3
+    },
+    "dr-4-stejne": {
+      "speaker": "viking-youngster",
+      "cz": "Stejně mi to sluší…",
+      "text": "Well, I still look cool.",
+      "tagged": "[smugly] Well, I still look cool.",
+      "czSec": 2.79,
+      "note": "Czech: narrow range (z -2.1), fastish: to himself, unconvinced by the old man",
+      "gainDb": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "dr1-m-dlouho",
+        "dr1-v-urcite",
+        "dr1-v-olaf",
+        "dr1-v-leif",
+        "dr1-v-harold"
+      ],
+      "delays": [
+        5,
+        5,
+        45,
+        45,
+        45
+      ],
+      "source": "src/rooms/drakar.ts — room_quvod (first attempt or 40%, after random(10)+10): addm(5, dlouho), addv(5, urcite), then each of olaf/leif/harold/snorr/thorson at 75% with addv(30+random(30))"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "dr1-v-harold",
+        "dr1-v-snorr",
+        "dr1-v-thorson",
+        "dr1-x-erik"
+      ],
+      "delays": [
+        45,
+        45,
+        45,
+        65
+      ],
+      "source": "src/rooms/drakar.ts — room_quvod continued (harold repeated for context): snorr, thorson, then the dragon head at 5/6: addd(50+random(30), dr1-x-erik, 116)"
+    },
+    {
+      "id": "row-1",
+      "lines": [
+        "dr-2-uzbudeme1",
+        "dr-1-aztambudem",
+        "dr-2-uzbudeme2"
+      ],
+      "delays": [
+        6,
+        3,
+        25
+      ],
+      "source": "src/rooms/drakar.ts — rowing chants (0.4% per tick, never the same twice in a row): addset(viking2), addd(5, uzbudeme + random(2)), addd(3, aztambudem); the next chant is a separate trigger (gap 25)"
+    },
+    {
+      "id": "row-2",
+      "lines": [
+        "dr-2-odskocit",
+        "dr-1-pockej",
+        "dr-2-netrva",
+        "dr-1-trpelivost"
+      ],
+      "delays": [
+        6,
+        3,
+        25,
+        3
+      ],
+      "source": "src/rooms/drakar.ts — rowing chants: odskocit/pockej and netrva/trpelivost, each pair its own trigger"
+    },
+    {
+      "id": "row-3",
+      "lines": [
+        "dr-2-urcite",
+        "dr-1-bojovnik"
+      ],
+      "delays": [
+        6,
+        3
+      ],
+      "source": "src/rooms/drakar.ts — rowing chants: urcite/bojovnik"
+    },
+    {
+      "id": "beard-1",
+      "lines": [
+        "dr-3-spravny",
+        "dr-4-copy",
+        "dr-3-radeji",
+        "dr-4-moderni"
+      ],
+      "delays": [
+        10,
+        6,
+        25,
+        3
+      ],
+      "source": "src/rooms/drakar.ts — the beard argument (random, room_pravvousy): addd(10, spravny or cojeto), addd(6, magazin or copy); a later round: addd(6, radeji), addd(3, moderni)"
+    },
+    {
+      "id": "beard-2",
+      "lines": [
+        "dr-3-cojeto",
+        "dr-4-magazin",
+        "dr-4-erik",
+        "dr-3-nesmysl",
+        "dr-4-taky",
+        "dr-3-nemel"
+      ],
+      "delays": [
+        10,
+        6,
+        25,
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/drakar.ts — the beard argument: the other opening; a later round: addd(6, erik), addd(0, nesmysl), addd(0, taky), addd(0, nemel)"
+    },
+    {
+      "id": "beard-3",
+      "lines": [
+        "dr-4-myslis",
+        "dr-3-samozrejme",
+        "dr-4-budu",
+        "dr-4-hmmm",
+        "dr-4-ne"
+      ],
+      "delays": [
+        6,
+        0,
+        10,
+        5,
+        2
+      ],
+      "source": "src/rooms/drakar.ts — the beard argument, a later round: addd(6, myslis), addd(0, samozrejme), addd(10, budu), addd(5, hmmm), addd(2, ne)"
+    },
+    {
+      "id": "beard-4",
+      "lines": [
+        "dr-3-mladez",
+        "dr-3-chlap",
+        "dr-3-mladi",
+        "dr-4-stejne"
+      ],
+      "delays": [
+        10,
+        25,
+        25,
+        25
+      ],
+      "source": "src/rooms/drakar.ts — the beard argument after three rounds: now and then one of mladez/chlap/mladi/stejne, addd(10, …), each its own trigger"
+    },
+    {
+      "id": "beard-fad",
+      "lines": [
+        "dr-3-stakovou"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/drakar.ts — never queued: the room script has no addd for dr-3-stakovou (it is in the FFT and the sound package only)"
+    },
+    {
+      "id": "coward-a",
+      "lines": [
+        "dr-5-srab1",
+        "dr-5-srab2",
+        "dr-5-srab3",
+        "dr-1-achjo"
+      ],
+      "delays": [
+        0,
+        25,
+        25,
+        12
+      ],
+      "source": "src/rooms/drakar.ts — viking5 (0.7%, then 0.3%) peeks out: addd(0, srab + random(4), never the same twice); after his 3rd, 8th, 15th… question the chief: addd(2+random(20), achjo)"
+    },
+    {
+      "id": "coward-b",
+      "lines": [
+        "dr-5-srab4",
+        "dr-5-srab5"
+      ],
+      "delays": [
+        0,
+        25
+      ],
+      "source": "src/rooms/drakar.ts — viking5: the other two questions, separate triggers"
+    },
+    {
+      "id": "whack-a",
+      "lines": [
+        "dr-8-ztichni1",
+        "dr-8-nenechas",
+        "dr-8-aaa",
+        "dr-6-checheche",
+        "dr-1-procja"
+      ],
+      "delays": [
+        0,
+        25,
+        20,
+        13,
+        15
+      ],
+      "source": "src/rooms/drakar.ts — viking8 loses patience with viking7's sniggering (talkNow, outside the queue): ztichni + random(2) at mira1, nenechas at mira2, then after 20 ticks aaa and 9 later the whack; 4 ticks on viking6 clears the queue and laughs (addd(0, checheche)); after it the chief: addd(5+random(20), procja) the first time"
+    },
+    {
+      "id": "whack-b",
+      "lines": [
+        "dr-8-ztichni2",
+        "dr-8-nenechas",
+        "dr-8-aaa",
+        "dr-6-checheche",
+        "dr-1-chechtajici"
+      ],
+      "delays": [
+        0,
+        25,
+        20,
+        13,
+        15
+      ],
+      "source": "src/rooms/drakar.ts — the next whack cycle (600-1800 ticks later): the other ztichni, and the chief's chechtajici the second time"
+    },
+    {
+      "id": "dog-a",
+      "lines": [
+        "dr-m-podivej",
+        "dr-m-nedycha",
+        "dr-v-napsa"
+      ],
+      "delays": [
+        25,
+        3,
+        6
+      ],
+      "source": "src/rooms/drakar.ts — room_qpejsek (300-900 ticks) while the dog barks: addm(10+random(30), podivej), then addm(3, nedycha) and addv(6, napsa)"
+    },
+    {
+      "id": "dog-b",
+      "lines": [
+        "dr-m-podivej",
+        "dr-v-nato"
+      ],
+      "delays": [
+        25,
+        7
+      ],
+      "source": "src/rooms/drakar.ts — room_qpejsek: the other ending, addv(7, nato) (nedycha 50%)"
+    }
+  ],
+  "post": {
+    "viking-elder": {
+      "matchCzech": false
+    },
+    "viking-coward": {
+      "matchCzech": false
+    },
+    "viking-chief": {
+      "gainDb": 0,
+      "matchCzech": false
+    },
+    "viking-youngster": {
+      "matchCzech": false
+    },
+    "viking-grump": {
+      "gainDb": 0,
+      "matchCzech": false
+    },
+    "viking-laugher": {
+      "matchCzech": false
+    },
+    "viking-impatient": {
+      "matchCzech": false
+    }
+  }
+}

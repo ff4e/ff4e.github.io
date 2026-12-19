@@ -1,0 +1,122 @@
+{
+  "room": 101,
+  "name": "x01",
+  "lines": {
+    "cil-v-hlaska0": {
+      "speaker": "big",
+      "cz": "Myslím, že tu ještě máme práci.",
+      "text": "I think we still have a job to do here.",
+      "tagged": "[firmly] I think we still have a job to do here.",
+      "czSec": 2.52
+    },
+    "cil-m-hlaska0": {
+      "speaker": "small",
+      "cz": "Myslím, že tu ještě máme práci.",
+      "text": "I think we still have a job to do here.",
+      "tagged": "[insistently] I think we still have a job to do here.",
+      "czSec": 2.59
+    },
+    "cil-v-hlaska1": {
+      "speaker": "big",
+      "cz": "Ještě jsme nesplnili svoje poslání.",
+      "text": "We haven't fulfilled our mission yet.",
+      "tagged": "[reproachfully] We haven't fulfilled our mission yet.",
+      "czSec": 2.72
+    },
+    "cil-m-hlaska1": {
+      "speaker": "small",
+      "cz": "Ještě jsme nesplnili svoje poslání.",
+      "text": "We haven't fulfilled our mission yet.",
+      "tagged": "[reproachfully] We haven't fulfilled our mission yet.",
+      "czSec": 2.53
+    },
+    "cil-m-hlaska2": {
+      "speaker": "small",
+      "cz": "Agentura se na nás spoléhá, nemůžeme ji zklamat.",
+      "text": "The Agency relies upon us. We must not fail.",
+      "tagged": "[earnestly] The Agency relies upon us. We must not fail.",
+      "czSec": 3.48
+    },
+    "cil-v-hlaska2": {
+      "speaker": "big",
+      "cz": "Agentura se na nás spoléhá, nemůžeme ji zklamat.",
+      "text": "The Agency relies upon us. We must not fail.",
+      "tagged": "[earnestly] The Agency relies upon us. We must not fail.",
+      "czSec": 3.75
+    },
+    "cil-v-hlaska3": {
+      "speaker": "big",
+      "cz": "Přece neutečem těsně před koncem.",
+      "text": "We can't run away this close to the end.",
+      "tagged": "[firmly] We can't run away this close to the end.",
+      "czSec": 2.43,
+      "note": "2026-12-18 studio: tags \"[quietly, firmly] We can't run away this close to the end.\" -> \"[firmly] We can't run away this close to the end.\""
+    },
+    "cil-m-hlaska3": {
+      "speaker": "small",
+      "cz": "Přece neutečem těsně před koncem.",
+      "text": "We can't run away this close to the end.",
+      "tagged": "We can't run away this close to the end.",
+      "czSec": 2.39,
+      "note": "2026-12-18 studio: tags \"[quietly] We can't run away this close to the end.\" -> \"We can't run away this close to the end.\""
+    }
+  },
+  "scenes": [
+    {
+      "id": "cil-v-hlaska0",
+      "lines": [
+        "cil-v-hlaska0"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-m-hlaska0",
+      "lines": [
+        "cil-m-hlaska0"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-v-hlaska1",
+      "lines": [
+        "cil-v-hlaska1"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-m-hlaska1",
+      "lines": [
+        "cil-m-hlaska1"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-m-hlaska2",
+      "lines": [
+        "cil-m-hlaska2"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-v-hlaska2",
+      "lines": [
+        "cil-v-hlaska2"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-v-hlaska3",
+      "lines": [
+        "cil-v-hlaska3"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    },
+    {
+      "id": "cil-m-hlaska3",
+      "lines": [
+        "cil-m-hlaska3"
+      ],
+      "source": "src/app/roomLoad.ts loadBorderLines + stdKrajniHlaska: one edge remark at a time"
+    }
+  ]
+}

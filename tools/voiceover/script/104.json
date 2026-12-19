@@ -1,0 +1,36 @@
+{
+  "room": 104,
+  "name": "restored",
+  "lines": {
+    "pyr-m-nudi": {
+      "speaker": "small",
+      "cz": "Podívej, ta ženská se snad nudí!",
+      "text": "Look, that woman seems bored!",
+      "tagged": "[amused] Look, that woman seems bored!",
+      "czSec": 3.26
+    },
+    "jes-v-potvora2": {
+      "speaker": "big",
+      "cz": "To je hlavoun duhový.",
+      "text": "It is called the Rainbow bighead.",
+      "tagged": "[knowingly] It is called the Rainbow bighead.",
+      "czSec": 2.12
+    }
+  },
+  "scenes": [
+    {
+      "id": "pyr-m-nudi",
+      "lines": [
+        "pyr-m-nudi"
+      ],
+      "source": "src/app/boot.ts: the two lines the 1998 release referenced but never shipped (rooms 25 and 63)"
+    },
+    {
+      "id": "jes-v-potvora2",
+      "lines": [
+        "jes-v-potvora2"
+      ],
+      "source": "src/app/boot.ts: the two lines the 1998 release referenced but never shipped (rooms 25 and 63)"
+    }
+  ]
+}

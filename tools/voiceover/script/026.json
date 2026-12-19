@@ -1,0 +1,154 @@
+{
+  "room": 26,
+  "name": "VES",
+  "lines": {
+    "ves-v-veci": {
+      "speaker": "big",
+      "cz": "V tomhle městě se teda najdou věci!",
+      "text": "You find the most interesting things in this city!",
+      "tagged": "[amused] You find the most interesting things in this city!",
+      "czSec": 3.13,
+      "note": "Czech: high for him (z +0.8), a wide range (z +1.3): amused"
+    },
+    "ves-m-krab": {
+      "speaker": "small",
+      "cz": "Chudáček krab!",
+      "text": "Poor crab!",
+      "tagged": "[pityingly] Poor crab!",
+      "czSec": 2.21,
+      "note": "Czech: very high (401 Hz, z +1.4), flat, loud, slow: pity for the dancing crab",
+      "gainDb": 7
+    },
+    "ves-v-vyp": {
+      "speaker": "big",
+      "cz": "Měli bychom to vypnout!",
+      "text": "We should turn it off!",
+      "tagged": "[firmly] We should turn it off!",
+      "czSec": 2.5,
+      "note": "Czech: narrow (z -1.2), slowish: firm"
+    },
+    "ves-m-uz": {
+      "speaker": "small",
+      "cz": "Už né...",
+      "text": "Oh, noo...",
+      "tagged": "[groaning] Oh, noo...",
+      "czSec": 1.64,
+      "note": "Czech: slow, quiet: a groan as the head starts singing again"
+    },
+    "ves-v-pokoj": {
+      "speaker": "big",
+      "cz": "A je pokoj.",
+      "text": "And it's over.",
+      "tagged": "[relieved] And it's over.",
+      "czSec": 1.35,
+      "note": "Czech: quiet (z -1.7), unvoiced: a relieved mutter"
+    },
+    "ves-m-dik": {
+      "speaker": "small",
+      "cz": "Děkujeme ti, hráči. Už se to nedalo vydržet.",
+      "text": "Thank you, player. We couldn't bear it any longer.",
+      "tagged": "[gratefully] Thank you, player. We couldn't bear it any longer.",
+      "czSec": 3.69,
+      "note": "Czech: a huge range (26 st), fast: grateful",
+      "gainDb": 3
+    },
+    "ves-v-stejne": {
+      "speaker": "big",
+      "cz": "Stejně je ale budeme muset shodit.",
+      "text": "But we have to push it down anyway.",
+      "tagged": "[dryly] But we have to push it down anyway.",
+      "czSec": 2.6,
+      "note": "Czech: low (z -1.4), fast (z +1.7): dry"
+    },
+    "ves-hs-hrajeme": {
+      "speaker": "city-ruler",
+      "cz": "Hrajeme vám pro potěšení!",
+      "text": "We play for your listening pleasure!",
+      "tagged": "[cheerfully] We play for your listening pleasure!",
+      "czSec": 2.81,
+      "note": "Czech: ~120 Hz, a showman's announcement | 2026-12-04: user: \"jukebox-head should have the same voice as city-ruler\" — spoken by city-ruler."
+    },
+    "ves-hs-papa": {
+      "speaker": "city-ruler",
+      "cz": "Pa pada pa pápa pa pada pa pá...",
+      "text": "Pa pada pa paaapa pa pada pa paaa...",
+      "tagged": "[singing] Pa pada pa paaapa pa pada pa paaa...",
+      "czSec": 13.17,
+      "unchecked": "a scat song, nonsense syllables",
+      "note": "Czech: 13 s sung (~123 Hz) with three short breaths: the farewell song | 2026-12-04: user: \"jukebox-head should have the same voice as city-ruler\" — spoken by city-ruler."
+    }
+  },
+  "scenes": [
+    {
+      "id": "during-music",
+      "lines": [
+        "ves-m-krab",
+        "ves-v-veci",
+        "ves-v-vyp"
+      ],
+      "delays": [
+        10,
+        25,
+        25
+      ],
+      "source": "src/rooms/ves.ts — while an amplifier plays: addm(10, krab) (0.1%), addv(10, veci or vyp) (0.2%); separate triggers (gap 25 nominal)"
+    },
+    {
+      "id": "volume",
+      "lines": [
+        "ves-m-dik",
+        "ves-v-stejne"
+      ],
+      "delays": [
+        15,
+        20
+      ],
+      "source": "src/rooms/ves.ts — the music volume turned below 16: addm(15, dik), addv(random(20)+10, stejne)"
+    },
+    {
+      "id": "broken-fish",
+      "lines": [
+        "ves-v-pokoj",
+        "ves-m-uz"
+      ],
+      "delays": [
+        10,
+        50
+      ],
+      "source": "src/rooms/ves.ts — three amplifiers broken: addv(10, pokoj); ~47 ticks later the head sings its farewell (ves-hs-papa, talkNow) and the small fish groans addm(3, uz) over it (the fish alone, so they need not wait for the head's voice)"
+    },
+    {
+      "id": "show-start",
+      "lines": [
+        "ves-hs-hrajeme"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/ves.ts — the singing head at count zac1: snd(hrajeme, 301), then the amplifiers start their loops (Czech music)"
+    },
+    {
+      "id": "farewell",
+      "lines": [
+        "ves-v-pokoj",
+        "ves-hs-papa",
+        "ves-m-uz"
+      ],
+      "delays": [
+        10,
+        47,
+        3
+      ],
+      "source": "src/rooms/ves.ts — the farewell: pokoj, talkNow(papa, 302), and uz over the song"
+    }
+  ],
+  "post": {
+    "city-ruler": {
+      "rt60": 0.5,
+      "wet": 0.15,
+      "echoMs": 300,
+      "echoGain": 0.28
+    }
+  },
+  "postNote": "this is more similar to the original voice"
+}

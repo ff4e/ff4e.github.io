@@ -1,0 +1,171 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Acoustics</title>
+<!-- Served by `npm run vo -- studio` at /acoustics (tools/voiceover/lib/acoustics.ts). Tune a room's reverb and echo for one speaker by ear, then save it into the room script. -->
+<style>
+  body { font: 15px -apple-system, sans-serif; margin: 0; padding: 16px 24px; color: #222; max-width: 860px; }
+  nav { margin-bottom: 12px; } select { font-size: 14px; margin-right: 8px; }
+  .grid { display: grid; grid-template-columns: 190px 1fr 90px; gap: 6px 12px; align-items: center; margin: 14px 0; }
+  .grid h3 { grid-column: 1 / -1; margin: 12px 0 0; font-size: 15px; }
+  .grid .hint { grid-column: 1 / -1; color: #777; font-size: 12px; margin-top: -4px; }
+  input[type=range] { width: 100%; } .val { font-variant-numeric: tabular-nums; text-align: right; }
+  .changed { color: #1856b5; font-weight: 600; }
+  button { font-size: 14px; padding: 7px 12px; margin: 3px 4px 3px 0; border-radius: 6px; border: 1px solid #bbb; background: #fff; cursor: pointer; }
+  button.primary { background: #2a9d3a; color: #fff; border-color: #2a9d3a; } kbd { font-size: 11px; color: #888; }
+  .cz { color: #666; font-style: italic; } .en { font-size: 19px; margin: 4px 0 10px; }
+  .flag { padding: 6px 10px; border-radius: 4px; margin: 8px 0; background: #f4f6fa; }
+  textarea { width: 100%; font: 13px -apple-system, sans-serif; height: 44px; }
+  #status { color: #777; font-size: 13px; min-height: 18px; }
+</style>
+<link rel="stylesheet" href="/dark.css">
+<nav><a href="/">Lines</a> · <a href="/voices">Voices</a> · <b>Acoustics</b></nav>
+<div>
+  Room <select id="room"></select> Speaker <select id="speaker"></select> Line <select id="line"></select>
+</div>
+<div id="text"></div>
+<div>
+  <button onclick="playCz()">▶ Czech <kbd>C</kbd></button>
+  <button class="primary" onclick="playEn()">▶ English with these settings <kbd>Space</kbd></button>
+  <button onclick="playCz(() => setTimeout(playEn, 400))">▶ Czech, then English <kbd>B</kbd></button>
+  <button onclick="playEn(st.saved)">▶ English as saved</button>
+</div>
+<div id="status"></div>
+<div class="grid" id="grid"></div>
+<div>
+  <button onclick="setAll(st.saved)">Back to saved</button>
+  <button onclick="setAll(st.base)">Back to the usual sound (no room override)</button>
+</div>
+<p>Why (for whoever reads the room file later):</p>
+<textarea id="note"></textarea>
+<div>
+  <button class="primary" onclick="save()">Save for <span id="spk"></span> in this room</button>
+  <button onclick="pack()">Pack the room for the game</button>
+</div>
+<div class="flag">Saved settings apply to every line of this speaker in this room: in the line studio at once, and in the game after
+  <b>Pack the room</b> (or <code>npm run vo -- pack N</code>). No credits; nothing is re-recorded.</div>
+<audio id="player"></audio>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const player = $('#player');
+// key, label, min, max, step, unit, hint (0 = off where noted)
+const CONTROLS = [
+  ['Echo'],
+  ['echoMs', 'Delay', 0, 1000, 1, 'ms', 'How long until the echo comes back. 0 = no echo. 5-10 ms with repeats = a tinny, metallic ring.'],
+  ['echoGain', 'Level', 0, 1, 0.01, '', 'How loud the echo is against the voice. 0 = no echo.'],
+  ['echoFeedback', 'Repeats', 0, 0.9, 0.05, '', '0 = a single echo; higher = more repeats, each this share of the last.'],
+  ['echoToneHz', 'Darkness', 0, 11000, 100, 'Hz', 'Low-pass on the echo: lower = each repeat duller. 0 = off (as bright as the voice).'],
+  ['Room reverb'],
+  ['rt60', 'Length', 0.1, 6, 0.1, 's', 'How long the room rings (RT60).'],
+  ['wet', 'Amount', 0, 2, 0.05, '', 'How much reverb is mixed in.'],
+  ['Voice tone (loudspeaker)'],
+  ['highpassHz', 'Cut lows below', 0, 2000, 10, 'Hz', '0 = off. 300-600 Hz sounds like a horn or a small speaker.'],
+  ['lowpassHz', 'Cut highs above', 0, 11000, 100, 'Hz', '0 = off. 3000-4000 Hz sounds like an old loudspeaker or a phone.'],
+  ['Loudness'],
+  ['matchCzech', 'Match Czech loudness', 0, 1, 1, '', 'Each line as loud as its Czech original (a whisper stays a whisper). Off = the take\'s own loudness.'],
+  ['gainDb', 'Louder / quieter', -12, 12, 0.5, 'dB', 'Turns the voice up or down, also on top of Czech matching. 0 = unchanged.'],
+  ['Pitch'],
+  ['pitchSemitones', 'Pitch shift', -12, 12, 0.5, 'st', 'Semitones up or down, same speed. Up sounds smaller and thinner (a goblin); 0 = off.'],
+  ['Robot'],
+  ['robotHz', 'Buzz frequency', 0, 200, 1, 'Hz', 'Ring modulator. 30-60 Hz = the classic metallic robot; higher = more bell-like. 0 = off.'],
+  ['robotMix', 'Robot amount', 0, 1, 0.05, '', '0 = off, 1 = fully robotic.'],
+];
+const st = { rooms: [], info: null, sp: null, line: null, cur: {}, saved: {}, base: {} };
+
+async function api(path, body) {
+  const r = await fetch(path, body ? { method: 'POST', body: JSON.stringify(body) } : {});
+  if (!r.ok) throw new Error((await r.json()).error || r.statusText);
+  return r;
+}
+const status = (s) => ($('#status').textContent = s);
+
+function grid() {
+  $('#grid').innerHTML = CONTROLS.map((c) => c.length === 1 ? `<h3>${c[0]}</h3>` : `
+    <label for="c-${c[0]}">${c[1]}</label>
+    ${c[0] === 'matchCzech' ? `<input type="checkbox" id="c-${c[0]}">` : `<input type="range" id="c-${c[0]}" min="${c[2]}" max="${c[3]}" step="${c[4]}">`}
+    <span class="val" id="v-${c[0]}"></span><div class="hint">${c[6]}</div>`).join('');
+  for (const c of CONTROLS.filter((c) => c.length > 1)) {
+    $('#c-' + c[0]).oninput = (e) => { st.cur[c[0]] = c[0] === 'matchCzech' ? e.target.checked : Number(e.target.value); show(); };
+  }
+}
+function show() {
+  for (const c of CONTROLS.filter((c) => c.length > 1)) {
+    const v = st.cur[c[0]] ?? (c[0] === 'matchCzech' ? false : 0);
+    if (c[0] === 'matchCzech') { $('#c-' + c[0]).checked = !!v; $('#v-' + c[0]).textContent = v ? 'on' : 'off'; $('#v-' + c[0]).className = 'val' + (!!st.saved.matchCzech !== !!v ? ' changed' : ''); continue; }
+    $('#c-' + c[0]).value = v;
+    const off = v === 0 && ['echoMs', 'echoGain', 'echoToneHz', 'highpassHz', 'lowpassHz', 'robotHz', 'robotMix', 'pitchSemitones'].includes(c[0]);
+    const el = $('#v-' + c[0]);
+    el.textContent = off ? 'off' : `${v}${c[5] ? ' ' + c[5] : ''}`;
+    el.className = 'val' + ((st.saved[c[0]] ?? 0) !== v ? ' changed' : '');
+  }
+  $('#spk').textContent = st.sp?.speaker ?? '';
+}
+function setAll(p) { st.cur = { ...p }; show(); }
+
+async function loadRoom(room) {
+  st.info = await (await api('/api/acoustics?room=' + room)).json();
+  $('#speaker').innerHTML = st.info.speakers.map((s) => `<option>${esc(s.speaker)}</option>`).join('');
+  $('#note').value = st.info.note;
+  const pref = st.info.speakers.find((s) => s.override) ?? st.info.speakers.find((s) => !['big', 'small'].includes(s.speaker)) ?? st.info.speakers[0];
+  $('#speaker').value = pref?.speaker ?? '';
+  pickSpeaker();
+}
+function pickSpeaker() {
+  st.sp = st.info.speakers.find((s) => s.speaker === $('#speaker').value);
+  if (!st.sp) return;
+  st.base = st.sp.base; st.saved = st.sp.saved; setAll(st.saved);
+  $('#line').innerHTML = st.sp.lines.map((l) => `<option value="${esc(l.line)}">${esc(l.text.slice(0, 60))}</option>`).join('');
+  pickLine();
+}
+function pickLine() {
+  st.line = st.sp.lines.find((l) => l.line === $('#line').value) ?? st.sp.lines[0];
+  $('#text').innerHTML = st.line ? `<div class="cz">${esc(st.line.cz)}</div><div class="en">${esc(st.line.text)}</div>` : '';
+}
+function playCz(then) {
+  player.src = `/audio/cz?room=${st.info.room}&line=${encodeURIComponent(st.line.line)}`;
+  player.onended = then || null;
+  player.play();
+}
+async function playEn(post) {
+  status('rendering…');
+  try {
+    const r = await api('/api/acoustics/preview', { room: st.info.room, line: st.line.line, post: post ?? st.cur });
+    player.src = URL.createObjectURL(await r.blob());
+    player.onended = null;
+    player.play();
+    status('');
+  } catch (e) { status(e.message); }
+}
+async function save() {
+  try {
+    const r = await (await api('/api/acoustics/save', { room: st.info.room, speaker: st.sp.speaker, post: st.cur, note: $('#note').value })).json();
+    status(Object.keys(r.override).length ? 'Saved: ' + JSON.stringify(r.override) : 'Saved: no override (the usual sound).');
+    const keep = [st.sp.speaker, st.line.line];
+    await loadRoom(st.info.room);
+    $('#speaker').value = keep[0]; pickSpeaker(); $('#line').value = keep[1]; pickLine();
+  } catch (e) { status(e.message); }
+}
+async function pack() {
+  status('packing the room… (10-60 s)');
+  try { const r = await (await api('/api/acoustics/pack', { room: st.info.room })).json(); status(`Packed: ${r.english} English lines. Reload the game with ?voice=en.`); }
+  catch (e) { status(e.message); }
+}
+document.addEventListener('keydown', (e) => {
+  if (['TEXTAREA', 'SELECT'].includes(e.target.tagName) || e.metaKey || e.ctrlKey) return;
+  const k = e.key.toLowerCase();
+  if (k === ' ') { e.preventDefault(); playEn(); }
+  else if (k === 'c') playCz();
+  else if (k === 'b') playCz(() => setTimeout(playEn, 400));
+});
+(async () => {
+  grid();
+  st.rooms = await (await api('/api/rooms')).json();
+  $('#room').innerHTML = st.rooms.map((r) => `<option value="${r.room}">${String(r.room).padStart(3, '0')} ${esc(r.name)}</option>`).join('');
+  $('#room').onchange = (e) => loadRoom(Number(e.target.value));
+  $('#speaker').onchange = pickSpeaker;
+  $('#line').onchange = pickLine;
+  const want = Number(new URLSearchParams(location.search).get('room')) || st.rooms[0]?.room;
+  $('#room').value = want;
+  await loadRoom(want);
+})();
+</script>

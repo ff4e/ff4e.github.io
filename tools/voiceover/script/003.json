@@ -1,0 +1,406 @@
+{
+  "room": 3,
+  "name": "PRAVIDLA",
+  "lines": {
+    "pra-m-pravidla": {
+      "speaker": "small",
+      "cz": "Pravidla už znáš. Teď si je můžeš vyzkoušet v praxi. Budeme ti trochu radit.",
+      "text": "You know the rules already. Now you can put them into practice. We'll give you hints now and then.",
+      "tagged": "[friendly] You know the rules already. Now you can put them into practice. We'll give you hints now and then.",
+      "czSec": 5.39,
+      "note": "Czech: lowish for her (z -0.9), wide range, brisk, one pause: a friendly welcome to the player"
+    },
+    "pra-v-klesnout": {
+      "speaker": "big",
+      "cz": "Já například teď nesmím podklesnout dolů. A nahoru to také moc nejde.",
+      "text": "I mustn't swim down now. And I can't go up, either.",
+      "tagged": "[explaining] I mustn't swim down now. And I can't go up, either.",
+      "czSec": 5.74,
+      "note": "Czech: higher, widest range (22.5 st, z +2.2), louder: an animated explanation of his predicament"
+    },
+    "pra-v-nahore": {
+      "speaker": "big",
+      "cz": "Hej, urovnej mi to tam nahoře nějak. Ale opatrně!",
+      "text": "Hey, sort it out up there somehow. But be careful!",
+      "tagged": "[calling out] Hey, sort it out up there somehow. [warning] But be careful!",
+      "czSec": 4.81,
+      "note": "Czech: higher (z +0.9), louder, two pauses: calls up, then a quick warning"
+    },
+    "pra-m-nepohnu": {
+      "speaker": "small",
+      "cz": "S tímhle já nepohnu, to je ocel.",
+      "text": "I can't move this. It's steel.",
+      "tagged": "[indignant] I can't move this. It's steel.",
+      "czSec": 2.89,
+      "note": "Czech: very high (z +2.1), wide range (z +1.9): indignant"
+    },
+    "pra-m-zpatky": {
+      "speaker": "small",
+      "cz": "Pojeď zpátky, dál nemůžeš!",
+      "text": "Come back! You can't go any further!",
+      "tagged": "[calling after him] Come back! You can't go any further!",
+      "czSec": 3.15,
+      "note": "Czech: high (z +1.4), slow (rate z -1.6), louder: calling out to him"
+    },
+    "pra-v-zapeklita": {
+      "speaker": "big",
+      "cz": "Hmmm... zapeklitá věc. Jakmile odstrčíme med, spadne na nás meruňková marmeláda.",
+      "text": "Hmm... This is tricky. If we push aside the honey, we will be smashed by that can of apricot jam.",
+      "tagged": "[thoughtfully] Hmm... This is tricky. If we push aside the honey, we will be smashed by that can of apricot jam.",
+      "czSec": 7.79,
+      "note": "Czech: slow (rate z -1.2), slightly quiet, long pause after \"Hmmm\": pondering"
+    },
+    "pra-m-vyrazit": {
+      "speaker": "small",
+      "cz": "Co takhle to vyrazit tou sekyrou?",
+      "text": "Couldn't we push it aside with that axe?",
+      "tagged": "[suggesting] Couldn't we push it aside with that axe?",
+      "czSec": 2.43,
+      "note": "Czech: low (z -1.3), quiet (z -1.4), fast: a quick tentative suggestion",
+      "gainDb": 1
+    },
+    "pra-v-dobrynapad": {
+      "speaker": "big",
+      "cz": "Dobrý nápad.",
+      "text": "That's a good idea.",
+      "tagged": "That's a good idea.",
+      "czSec": 1.64,
+      "note": "Czech: average pitch and level, slowish, plain: a flat agreement, untagged"
+    },
+    "pra-m-chytit": {
+      "speaker": "small",
+      "cz": "Teď už tu sekeru nemůžu chytit, když jsme tam dali sklenici.",
+      "text": "Now I can't catch the axe. The can is in the way.",
+      "tagged": "[frustrated] Now I can't catch the axe. The can is in the way.",
+      "czSec": 4.34,
+      "note": "Czech: loud (z +1.9), narrow range, fast: frustrated"
+    },
+    "pra-v-vzit": {
+      "speaker": "big",
+      "cz": "Tu sekeru nemůžeš vzít!",
+      "text": "You can't pick up the axe!",
+      "tagged": "[warning] You can't pick up the axe!",
+      "czSec": 2.24,
+      "note": "Czech: wide range (z +1.3), louder: a sharp warning"
+    },
+    "pra-m-prisun": {
+      "speaker": "small",
+      "cz": "Když mi sem přisuneš sklenici, hodím ji na ni, to bude v pohodě.",
+      "text": "Push that can over to me. I'll shove the axe onto it and we'll be fine.",
+      "tagged": "[confidently] Push that can over to me. I'll shove the axe onto it and we'll be fine.",
+      "czSec": 4.39,
+      "note": "Czech: high (z +1.1), loud (z +1.4): confident, reassuring"
+    },
+    "pra-v-problem": {
+      "speaker": "big",
+      "cz": "Když vyřešíš nějaký ucelený problém, můžeš si pozici uložit.",
+      "text": "Once you've solved part of the puzzle, you can save your game.",
+      "tagged": "[explaining] Once you've solved part of the puzzle, you can save your game.",
+      "czSec": 4.97,
+      "note": "Czech: brisk (rate z +0.8), a little quiet: an explanation to the player"
+    },
+    "pra-m-reseni": {
+      "speaker": "small",
+      "cz": "Ale jen pokud jsi přesvědčen, že řešení je správné.",
+      "text": "But only if you are sure of your solution.",
+      "tagged": "[explaining] But only if you are sure of your solution.",
+      "czSec": 3.9,
+      "note": "Czech: very quiet (z -2), low, narrow: a caveat added under her breath | 2026-11-22 studio: tags \"[quietly] But only if you are sure of your solution.\" -> \"[explaining] But only if you are sure of your solution.\""
+    },
+    "pra-v-ukladani": {
+      "speaker": "big",
+      "cz": "Nezapomeň, co jsme ti říkali o ukládání pozice.",
+      "text": "Remember what we said about saving the game.",
+      "tagged": "Remember what we said about saving the game.",
+      "czSec": 4.11,
+      "note": "Czech: low (z -1.4), narrowest range (z -1.6): a flat dry reminder, untagged"
+    },
+    "pra-m-uvazovat": {
+      "speaker": "small",
+      "cz": "O tomhle bych ani neměla uvažovat.",
+      "text": "I shouldn't be thinking about this.",
+      "tagged": "[quickly, to herself] I shouldn't be thinking about this.",
+      "czSec": 2.39,
+      "note": "Czech: fastest (rate z +2.5), narrow: muttered to herself",
+      "gainDb": 6
+    },
+    "pra-v-spatne": {
+      "speaker": "big",
+      "cz": "Tohle vypadá špatně. Asi budeš muset místnost restartovat.",
+      "text": "This looks bad. You'll probably have to restart the level.",
+      "tagged": "[resigned] This looks bad. You'll probably have to restart the level.",
+      "czSec": 4.9,
+      "note": "Czech: narrow (z -1.1), slightly quiet, one pause: resigned"
+    },
+    "pra-m-pustis": {
+      "speaker": "small",
+      "cz": "Jestli to pustíš a já zůstanu tady, nedostanu se už nikdy ven.",
+      "text": "If you drop this and I stay here, I will never get out.",
+      "tagged": "[worried] If you drop this and I stay here, I will never get out.",
+      "czSec": 5.34,
+      "note": "Czech: narrow range, even level: worried"
+    },
+    "pra-v-zavazis": {
+      "speaker": "big",
+      "cz": "Tam mi zavazíš, zkus se schovat jinde.",
+      "text": "You're in my way there. Try to hide somewhere else.",
+      "tagged": "[mildly annoyed] You're in my way there. Try to hide somewhere else.",
+      "czSec": 3.44,
+      "note": "Czech: higher (z +1.4), slowish: mildly annoyed"
+    },
+    "pra-m-strach": {
+      "speaker": "small",
+      "cz": "Tady? Mám trochu strach. Dostanu se pak ven?",
+      "text": "Here? I'm a little bit afraid. Will I get out?",
+      "tagged": "[nervously] Here? I'm... a little bit afraid. Will I get out?",
+      "czSec": 4.6,
+      "note": "Czech: narrow (z -1.3), slow (rate z -1.3), two pauses: hesitant, timid | 2026-11-21: the model said \"I'm a little bit\" in 3/3 takes; a hesitation before \"little\" instead.",
+      "gainDb": 3
+    },
+    "pra-v-prekvapit": {
+      "speaker": "big",
+      "cz": "Nech se překvapit.",
+      "text": "Just wait and see.",
+      "tagged": "[mysteriously] Just wait and see.",
+      "czSec": 2.11,
+      "note": "Czech: very low (z -2.2), very quiet (z -3), very slow: a sly, deadpan tease",
+      "gainDb": 2
+    },
+    "pra-m-kniha": {
+      "speaker": "small",
+      "cz": "Tady ti, hráči, poradíme - tu knihu musíš dostat támhle vlevo.",
+      "text": "Here's a hint, player. You have to get that book over there on the left.",
+      "tagged": "[confidingly] Here's a hint, player. You have to get that book over there on the left.",
+      "czSec": 5.52,
+      "note": "Czech: average, narrow, one pause: an aside to the player",
+      "gainDb": 3
+    },
+    "pra-v-valec": {
+      "speaker": "big",
+      "cz": "Aby se na ní zachytil ten ocelový válec, až do něj strčím.",
+      "text": "So that it will catch that steel cylinder when I push it.",
+      "tagged": "[explaining] So that it will catch that steel cylinder when I push it.",
+      "czSec": 4.23,
+      "note": "Czech: higher (z +1.1), brisk (rate z +1.2): finishing her explanation"
+    },
+    "pra-m-jakudelat": {
+      "speaker": "small",
+      "cz": "Ale jak to udělat, v tom ti nebudeme radit.",
+      "text": "But we will not tell you how to do it.",
+      "tagged": "[teasing] But we will NOT tell you how to do it.",
+      "czSec": 3.4,
+      "note": "Czech: low (z -1), quiet (z -1.3): teasing"
+    },
+    "pra-v-nezapomen": {
+      "speaker": "big",
+      "cz": "Jen nezapomeň, že i když po sobě nemůžeme předměty posouvat, můžeme je na něco nasouvat a nebo je ze sebe shazovat.",
+      "text": "Just remember that although we cannot push objects along each other's backs, we can push them off our backs or onto a solid support.",
+      "tagged": "[earnestly] Just remember that although we cannot push objects along each other's backs, we can push them off our backs or onto a solid support.",
+      "czSec": 8.34,
+      "note": "Czech: higher (z +1.1), louder, fast (rate z +1.5): an earnest tip"
+    },
+    "pra-v-objet": {
+      "speaker": "big",
+      "cz": "Co kdybych to objel vrchem.",
+      "text": "What if I go over the top?",
+      "tagged": "[musing] What if I go over the top?",
+      "czSec": 2.28,
+      "note": "Czech: wide range (z +0.9), slowish, a little quiet: thinking aloud",
+      "gainDb": 2
+    },
+    "pra-m-neradit": {
+      "speaker": "small",
+      "cz": "Pssst. Řekli jsme neradit.",
+      "text": "Shhhh. We said no hints.",
+      "tagged": "Shhhh. We said no hints.",
+      "czSec": 3.04,
+      "note": "Czech: flattest (3.2 st, z -1.5), slow, long 0.82 s pause after \"Pssst\": hushing him | 2026-11-21: \"[hushing him] Shhhh.\" said \"Shh! Shh!\" in 3/3 takes; tag dropped (the Czech is flat anyway).",
+      "gainDb": 2
+    },
+    "pra-m-stava": {
+      "speaker": "small",
+      "cz": "To se tak někdy stává.",
+      "text": "Things like that happen sometimes.",
+      "tagged": "[sympathetically] Things like that happen sometimes.",
+      "czSec": 2.35,
+      "note": "Czech: widest range (25.4 st, z +2), slowish: consoling",
+      "gainDb": 4
+    },
+    "pra-v-dopredu": {
+      "speaker": "big",
+      "cz": "V téhle hře je potřeba myslet móc daleko dopředu.",
+      "text": "Sometimes you have to think faaar ahead.",
+      "tagged": "[dryly] Sometimes you have to think faaar ahead.",
+      "czSec": 3.97,
+      "note": "Czech: average, drawn-out \"móc\": dry wisdom"
+    },
+    "pra-m-restart": {
+      "speaker": "small",
+      "cz": "Často se pak stává, že musíš místnost restartovat.",
+      "text": "And then you often have to restart the level.",
+      "tagged": "[cheekily] And then you often have to restart the level.",
+      "czSec": 4.11,
+      "note": "Czech: high (z +1.4), a little quiet: a cheeky follow-up"
+    },
+    "pra-v-schvalne": {
+      "speaker": "big",
+      "cz": "Přiznáváme, tohle jsme na tebe narafičili schválně.",
+      "text": "We admit that we did this on purpose.",
+      "tagged": "[deadpan] We admit that we did this on purpose.",
+      "czSec": 4.1,
+      "note": "Czech: low (z -1.2), narrow, brisk: a deadpan admission"
+    },
+    "pra-m-znovu": {
+      "speaker": "small",
+      "cz": "Aby sis to zkusil znovu - a tentokrát už bez našich rad.",
+      "text": "So that you could try it again - this time without any hints.",
+      "tagged": "[cheekily] So that you could try it again - this time without ANY hints.",
+      "czSec": 4.14,
+      "note": "Czech: lowish, slightly louder, brisk: a cheeky challenge"
+    }
+  },
+  "scenes": [
+    {
+      "id": "start",
+      "lines": [
+        "pra-m-pravidla",
+        "pra-v-klesnout",
+        "pra-v-nahore"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; the opening line, then two plate hints as the big fish gets under the plate"
+    },
+    {
+      "id": "steel",
+      "lines": [
+        "pra-m-nepohnu",
+        "pra-m-zpatky"
+      ],
+      "delays": [
+        5,
+        25
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; two separate hints at the roller and the axe"
+    },
+    {
+      "id": "tricky",
+      "lines": [
+        "pra-v-zapeklita",
+        "pra-m-vyrazit",
+        "pra-v-dobrynapad",
+        "pra-v-vzit",
+        "pra-m-prisun"
+      ],
+      "delays": [
+        15,
+        22,
+        5,
+        25,
+        5
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; vzit/prisun fire later, when the small fish stands under the axe"
+    },
+    {
+      "id": "axe-wrong",
+      "lines": [
+        "pra-m-chytit",
+        "pra-v-spatne"
+      ],
+      "delays": [
+        10,
+        50
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; the wrong-order branch. pra-v-spatne is also queued alone (10+random(30)) by three other restart warnings"
+    },
+    {
+      "id": "save",
+      "lines": [
+        "pra-v-problem",
+        "pra-m-reseni",
+        "pra-v-ukladani"
+      ],
+      "delays": [
+        5,
+        5,
+        25
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; pra-v-ukladani is a later, separate trigger (random(40))"
+    },
+    {
+      "id": "soup",
+      "lines": [
+        "pra-m-uvazovat",
+        "pra-m-pustis",
+        "pra-v-zavazis",
+        "pra-m-strach",
+        "pra-v-prekvapit"
+      ],
+      "delays": [
+        2,
+        25,
+        25,
+        25,
+        5
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; separate triggers around the soup pot, strach/prekvapit queued together"
+    },
+    {
+      "id": "book",
+      "lines": [
+        "pra-m-kniha",
+        "pra-v-valec",
+        "pra-m-jakudelat",
+        "pra-v-nezapomen"
+      ],
+      "delays": [
+        20,
+        2,
+        10,
+        5
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart"
+    },
+    {
+      "id": "book-reminder",
+      "lines": [
+        "pra-v-objet",
+        "pra-m-neradit"
+      ],
+      "delays": [
+        10,
+        0
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; repeated reminders also replay pra-v-nezapomen alone (addv 10)"
+    },
+    {
+      "id": "candle",
+      "lines": [
+        "pra-m-stava",
+        "pra-v-dopredu",
+        "pra-m-restart"
+      ],
+      "delays": [
+        10,
+        0,
+        5
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; the candle is stuck: the fish tell you to restart"
+    },
+    {
+      "id": "after-restart",
+      "lines": [
+        "pra-v-schvalne",
+        "pra-m-znovu"
+      ],
+      "delays": [
+        10,
+        5
+      ],
+      "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; queued after that restart (roompole[0] latch)"
+    }
+  ]
+}

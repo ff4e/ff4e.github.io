@@ -1,0 +1,182 @@
+{
+  "room": 62,
+  "name": "KNIHOVNA",
+  "lines": {
+    "kni-m-svicny": {
+      "speaker": "small",
+      "cz": "Z pokladnice do skladu svícnů. Tomu říkám pokrok.",
+      "text": "From the treasury to the candlestick warehouse. Now, this is what I call progress.",
+      "tagged": "[sarcastically] From the treasury to the candlestick warehouse. Now, this is what I call progress.",
+      "czSec": 4.2,
+      "note": "Czech: wide, a pause: sarcastic"
+    },
+    "kni-v-ber": {
+      "speaker": "big",
+      "cz": "Ber to z té lepší stránky. Tady například není nic, co by se podobalo grálu.",
+      "text": "You have to look on the bright side. There is nothing that looks like the Grail here.",
+      "tagged": "[reassuringly] You have to look on the bright side. There is nothing that looks like the Grail here.",
+      "czSec": 5.6,
+      "note": "Czech: loud (z +1.1), quick (z +1.1), a pause: reassuring"
+    },
+    "kni-v-prolezt": {
+      "speaker": "big",
+      "cz": "Zdá se, že budu muset prolézt tím strašným bludištěm.",
+      "text": "It seems that I'll have to go through that horrible maze.",
+      "tagged": "[dismayed] It seems that I'll have to go through that horrible maze.",
+      "czSec": 4.12,
+      "note": "Czech: high (z +1.1): dismayed"
+    },
+    "kni-m-tloustka": {
+      "speaker": "small",
+      "cz": "Ta tvoje tloušťka. Ta nás vždycky zdržuje.",
+      "text": "It's that bulk of yours. It always slows us down.",
+      "tagged": "[teasing] It's that bulk of yours. It always slows us down.",
+      "czSec": 3.85,
+      "note": "Czech: very wide (z +1.9), slow (z -1.1), a pause: teasing"
+    },
+    "kni-v-padavko": {
+      "speaker": "big",
+      "cz": "Nezačínej s tím zase, ty padavko.",
+      "text": "Just leave me alone, you emaciated pollywog.",
+      "tagged": "[grumbling] Just leave me alone, you emaciated pollywog.",
+      "czSec": 2.75,
+      "note": "Czech: very low (z -1.8), narrow (z -1.8): grumbling"
+    },
+    "kni-m-hromado": {
+      "speaker": "small",
+      "cz": "Na ty tvoje řeči jsem tak akorát zvědavá, ty hromado svalů a ploutví.",
+      "text": "Cut it out, you heap of muscles and fins, will you?",
+      "tagged": "[irritated] Cut it out, you heap of muscles and fins, will you?",
+      "czSec": 5.06,
+      "note": "Czech: low (z -1), loud: irritated"
+    },
+    "kni-v-vypni": {
+      "speaker": "big",
+      "cz": "Mohl bys, prosím tě, restartovat level? Zdá se, že nám to teď spolu moc nejde.",
+      "text": "Could you restart the level, please? We don't seem to be getting along very well now.",
+      "tagged": "[exasperated] Could you restart the level, please? We don't seem to be getting along very well now.",
+      "czSec": 5.13,
+      "note": "To the player, after the quarrel. Czech: loud (z +1.4), quick, a pause: exasperated"
+    },
+    "kni-m-hrncirstvi": {
+      "speaker": "small",
+      "cz": "Připadám si tu jako ve skladu hrnčířství.",
+      "text": "I feel like I'm in a pottery warehouse.",
+      "tagged": "[wryly] I feel like I'm in a pottery warehouse.",
+      "czSec": 2.69,
+      "note": "Czech: narrow (z -1.1), quickish: wry",
+      "gainDb": 2
+    },
+    "kni-v-amforstvi": {
+      "speaker": "big",
+      "cz": "Chceš říci: amfórství.",
+      "text": "You mean an amphory warehouse.",
+      "tagged": "[pedantically] You mean an amphory warehouse.",
+      "czSec": 2.33,
+      "note": "Correcting her. Czech: wide (z +1.3), slow: pedantic"
+    },
+    "kni-m-amfornictvi": {
+      "speaker": "small",
+      "cz": "Když už, tak: amfórnictví.",
+      "text": "No, it should be amphoraware.",
+      "tagged": "[smugly] No, it should be amphoraware.",
+      "czSec": 2.67,
+      "note": "Out-correcting him. Czech: quiet (z -1.5), very slow (z -1.9): smug"
+    },
+    "kni-m-mise": {
+      "speaker": "small",
+      "cz": "Víš, myslím, že tahle celá jeskynní mise mi hodně pomohla.",
+      "text": "You know what? I think that this mission really helped me.",
+      "tagged": "[earnestly] You know what? I think that this mission really helped me.",
+      "czSec": 4.6,
+      "note": "Czech: narrow, loud: earnest",
+      "gainDb": 2
+    },
+    "kni-v-proc": {
+      "speaker": "big",
+      "cz": "A proč?",
+      "text": "And why?",
+      "tagged": "[curious] And why?",
+      "czSec": 1.29,
+      "note": "Czech: quiet (z -1.4), slow (z -1.7): curious"
+    },
+    "kni-m-cetky": {
+      "speaker": "small",
+      "cz": "Pochopila jsem, že šperky a zlato jsou jenom laciné cetky.",
+      "text": "I grew to understand that jewels and gold are just cheap trinkets.",
+      "tagged": "[sincerely] I grew to understand that jewels and gold are just cheap trinkets.",
+      "czSec": 3.92,
+      "note": "Czech: high, quick: sincere"
+    },
+    "kni-m-kramy": {
+      "speaker": "small",
+      "cz": "Už ty krámy nemůžu ani vidět!",
+      "text": "I can't bear the darned stuff any longer!",
+      "tagged": "[fed up] I can't bear the darned stuff any longer!",
+      "czSec": 2.41,
+      "note": "Czech: very high (z +2), very loud (z +2), quick (z +1.2): fed up"
+    }
+  },
+  "scenes": [
+    {
+      "id": "candlesticks",
+      "lines": [
+        "kni-m-svicny",
+        "kni-v-ber"
+      ],
+      "delays": [
+        7,
+        7
+      ],
+      "source": "src/rooms/knihovna.ts — case 0: addm(7, svicny), addv(7, ber) (first two attempts, then 2/3)"
+    },
+    {
+      "id": "bulk",
+      "lines": [
+        "kni-v-prolezt",
+        "kni-m-tloustka",
+        "kni-v-padavko",
+        "kni-m-hromado",
+        "kni-v-vypni"
+      ],
+      "delays": [
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      "source": "src/rooms/knihovna.ts — case 1: addv(7, prolezt), addm(7, tloustka), addv(7, padavko), addm(7, hromado), adddel(7), addv(1, vypni)"
+    },
+    {
+      "id": "pottery",
+      "lines": [
+        "kni-m-hrncirstvi",
+        "kni-v-amforstvi",
+        "kni-m-amfornictvi"
+      ],
+      "delays": [
+        7,
+        7,
+        7
+      ],
+      "source": "src/rooms/knihovna.ts — case 2: addm(7, hrncirstvi), addv(7, amforstvi), addm(7, amfornictvi)"
+    },
+    {
+      "id": "mission",
+      "lines": [
+        "kni-m-mise",
+        "kni-v-proc",
+        "kni-m-cetky",
+        "kni-m-kramy"
+      ],
+      "delays": [
+        7,
+        7,
+        7,
+        15
+      ],
+      "source": "src/rooms/knihovna.ts — case 3: addm(7, mise), addv(7, proc), addm(7, cetky), adddel(14), addm(1, kramy)"
+    }
+  ]
+}

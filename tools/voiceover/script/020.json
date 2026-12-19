@@ -1,0 +1,279 @@
+{
+  "room": 20,
+  "name": "ZDVIZ1",
+  "lines": {
+    "zd1-v-civil": {
+      "speaker": "big",
+      "cz": "Jaká to byla vyspělá civilizace. Staletí pod vodou a jejich výtahy ještě jezdí.",
+      "text": "What an advanced civilization. So many centuries under water and their elevators still work.",
+      "tagged": "[admiringly] What an advanced civilization. So many centuries under water and their elevators still work.",
+      "czSec": 6.5,
+      "note": "Czech: fast (z +1.9), 0.73 s pause: admiring"
+    },
+    "zd1-m-tlac": {
+      "speaker": "small",
+      "cz": "Zvláště, když zatlačíme.",
+      "text": "Especially when we push them.",
+      "tagged": "[dryly] Especially when we push them.",
+      "czSec": 2.05,
+      "note": "Czech: quiet (z -1.7), narrow: a dry aside",
+      "gainDb": 4
+    },
+    "zd1-m-dolu": {
+      "speaker": "small",
+      "cz": "Ale jenom dolů.",
+      "text": "But only down.",
+      "tagged": "[wryly] But only down.",
+      "czSec": 1.79,
+      "note": "Czech: low for her (z -1.4), wide range: a wry correction",
+      "gainDb": 3
+    },
+    "zd1-m-last": {
+      "speaker": "small",
+      "cz": "Vidíš tu lasturu?",
+      "text": "Do you see that shell?",
+      "tagged": "[curiously] Do you see that shell?",
+      "czSec": 1.9,
+      "note": "Czech: wide range, slowish: curious",
+      "gainDb": 3
+    },
+    "zd1-v-talis": {
+      "speaker": "big",
+      "cz": "To je prastarý talisman stavitelů zdviží. Aby jim výtah skvěle Shell.",
+      "text": "It's an age-old talisman for elevator builders. Their motto? ‘Build well. Build with Shell.'",
+      "tagged": "[matter-of-fact] It's an age-old talisman for elevator builders. Their motto? ‘Build well. Build with Shell.'",
+      "czSec": 5.92,
+      "note": "Czech: higher for him, wide range, 0.69 s pause before the slogan: a pedantic explanation"
+    },
+    "zd1-m-poved": {
+      "speaker": "small",
+      "cz": "Není ti ta lastura nějak povědomá?",
+      "text": "Isn't that shell a little bit familiar?",
+      "tagged": "[slyly] Isn't that shell a little bit familiar?",
+      "czSec": 2.71,
+      "note": "Czech: fast (z +1.9), wide range (23 st), quiet: a sly hint",
+      "gainDb": 4
+    },
+    "zd1-v-styd": {
+      "speaker": "big",
+      "cz": "Že se nestydí. Taková zjevná skrytá reklama!",
+      "text": "They should be ashamed of themselves. This is obvious subliminal advertising!",
+      "tagged": "[disapprovingly] They should be ashamed of themselves. This is obvious subliminal advertising!",
+      "czSec": 4.37,
+      "note": "Czech: low (z -1.5), narrow, slow: dry disapproval"
+    },
+    "zd1-v-lebka": {
+      "speaker": "big",
+      "cz": "Ta lebka je mi nějak povědomá.",
+      "text": "That skull looks familiar.",
+      "tagged": "[puzzled] That skull looks familiar.",
+      "czSec": 2.84,
+      "note": "Czech: high for him (z +1.4), loud (z +1.8): puzzled",
+      "gainDb": 1
+    },
+    "zd1-m-stejne": {
+      "speaker": "small",
+      "cz": "Všechny lidské lebky vypadají stejně... Na rozdíl od rybích kostřiček.",
+      "text": "All human skulls look the same... Unlike fish skeletons.",
+      "tagged": "[dismissively] All human skulls look the same... Unlike fish skeletons.",
+      "czSec": 5.2,
+      "note": "Czech: low (z -0.9), loud, fast, 0.53 s pause: dismissive"
+    },
+    "zd1-m-cesta": {
+      "speaker": "small",
+      "cz": "To je ale cesta.",
+      "text": "What a trek!",
+      "tagged": "[sighs] What a trek!",
+      "czSec": 1.82,
+      "note": "Czech: high (z +1.5), narrow: a weary remark after many rides"
+    },
+    "zd1-v-krecek": {
+      "speaker": "big",
+      "cz": "Připadám si jako křeček ve šlapacím kole.",
+      "text": "I feel like a mouse on a treadmill.",
+      "tagged": "[wearily] I feel like a mouse on a treadmill.",
+      "czSec": 3.67,
+      "note": "Czech: narrow (z -1.5): weary"
+    },
+    "zd1-m-slap": {
+      "speaker": "small",
+      "cz": "Šlapací kolo na ryby? Vždyť máme jen ploutve.",
+      "text": "A treadmill for fish? But we only have fins.",
+      "tagged": "[wryly] A treadmill for fish? But we only have fins.",
+      "czSec": 4.13,
+      "note": "Czech: low (z -1), 0.51 s pause: a wry retort"
+    },
+    "zd1-x-huhu1": {
+      "speaker": "elevator-old-man",
+      "cz": "Hu húúú húúúúú… Já jsem táádýýý…",
+      "text": "Hoo, hooooo, hoooo... I'm over heeeere...",
+      "tagged": "[wailing] Hoo, hooooo, hoooo... I'm over heeeere...",
+      "czSec": 5.32,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~214 Hz, slow (1.5 syl/s), narrow, loud: a ghostly wail"
+    },
+    "zd1-x-huhu2": {
+      "speaker": "elevator-old-man",
+      "cz": "Húúú, jestli chcete, prozradím vám řešení všech místností…",
+      "text": "Hoooo, if you want I'll tell you how to solve all the levels...",
+      "tagged": "[enticingly] Hoooo, if you want I'll tell you how to solve all the levels...",
+      "czSec": 6.57,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~214 Hz, wide range: a tempting offer"
+    },
+    "zd1-x-huhu3": {
+      "speaker": "elevator-old-man",
+      "cz": "Húúúú hu húúúú, já vím, proč se potopilo město!",
+      "text": "Hooo, ho, hooo, I know why the city sank!",
+      "tagged": "[mysteriously] Hooo, ho, hooo, I know why the city sank!",
+      "czSec": 5.94,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~216 Hz, wide range: a mysterious secret"
+    },
+    "zd1-x-huhu4": {
+      "speaker": "elevator-old-man",
+      "cz": "Húúúú, proč si mě nikdo nevšímá?",
+      "text": "Hoooo, why isn't anyone paying attention to me?",
+      "tagged": "[plaintively] Hoooo, why isn't anyone paying attention to me?",
+      "czSec": 4.88,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~272 Hz, quiet (z -1.6): plaintive"
+    },
+    "zd1-x-huhu5": {
+      "speaker": "elevator-old-man",
+      "cz": "Húúúú hu húúú húúú! Proč mě ignorujete?",
+      "text": "Hoooo ho hooo! Why are you ignoring me?",
+      "tagged": "[whining] Hoooo ho hooo! Why are you ignoring me?",
+      "czSec": 5.94,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~315 Hz (z +1.3): whining"
+    },
+    "zd1-x-huhu6": {
+      "speaker": "elevator-old-man",
+      "cz": "Hahúúú, holahúúúú, ryby! Všimněte si mě!",
+      "text": "Hooooo, hooooo, fish! Pay attention to me!",
+      "tagged": "[calling out] Hooooo, hooooo, fish! Pay attention to me!",
+      "czSec": 6.04,
+      "unchecked": "drawn-out ghostly hoots (Whisper spells them at random)",
+      "note": "Czech: ~315 Hz (z +1.3): calling out to the fish. The room script never picks it (huhuh is 1-5); voiced for completeness",
+      "gainDb": -1
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "zd1-v-civil",
+        "zd1-m-tlac"
+      ],
+      "delays": [
+        60,
+        5
+      ],
+      "source": "src/rooms/zdviz1.ts — room_uvod (70% of attempts): addv(random(20)+50, civil), then addm(random(10), tlac or dolu) by roompole"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "zd1-v-civil",
+        "zd1-m-dolu"
+      ],
+      "delays": [
+        60,
+        5
+      ],
+      "source": "src/rooms/zdviz1.ts — room_uvod: the other answer"
+    },
+    {
+      "id": "shell-a",
+      "lines": [
+        "zd1-m-last",
+        "zd1-v-talis"
+      ],
+      "delays": [
+        0,
+        5
+      ],
+      "source": "src/rooms/zdviz1.ts — room_lastura (the small fish looks at the shell, 1%): addm(0, last or poved), addv(random(10), talis) or addv(random(3), styd)"
+    },
+    {
+      "id": "shell-b",
+      "lines": [
+        "zd1-m-poved",
+        "zd1-v-styd"
+      ],
+      "delays": [
+        0,
+        1
+      ],
+      "source": "src/rooms/zdviz1.ts — room_lastura: the other pair"
+    },
+    {
+      "id": "skull",
+      "lines": [
+        "zd1-v-lebka",
+        "zd1-m-stejne"
+      ],
+      "delays": [
+        20,
+        4
+      ],
+      "source": "src/rooms/zdviz1.ts — room_lebzna (the big fish looks at the skull, 1%): addv(20, lebka), addm(random(8), stejne)"
+    },
+    {
+      "id": "ride-small",
+      "lines": [
+        "zd1-m-cesta"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/zdviz1.ts — the small fish's lift ride count reaches jizdam: addm(0, cesta)"
+    },
+    {
+      "id": "ride-big",
+      "lines": [
+        "zd1-v-krecek",
+        "zd1-m-slap"
+      ],
+      "delays": [
+        0,
+        3
+      ],
+      "source": "src/rooms/zdviz1.ts — the big fish's lift ride count reaches jizdav: addv(0, krecek), addm(3, slap)"
+    },
+    {
+      "id": "old-man-a",
+      "lines": [
+        "zd1-x-huhu1",
+        "zd1-x-huhu2",
+        "zd1-x-huhu3"
+      ],
+      "delays": [
+        5,
+        25,
+        25
+      ],
+      "source": "src/rooms/zdviz1.ts — the old man (dedek), 0.8% per quiet tick: addd(5, huhu + 1..4, never the same twice: then 5); separate triggers (gap 25 nominal)"
+    },
+    {
+      "id": "old-man-b",
+      "lines": [
+        "zd1-x-huhu4",
+        "zd1-x-huhu5",
+        "zd1-x-huhu6"
+      ],
+      "delays": [
+        5,
+        25,
+        25
+      ],
+      "source": "src/rooms/zdviz1.ts — the old man: the other grumbles, separate triggers"
+    }
+  ],
+  "post": {
+    "elevator-old-man": {
+      "gainDb": 3
+    }
+  }
+}

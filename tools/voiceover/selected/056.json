@@ -1,0 +1,265 @@
+{
+  "ch-m-blik0": {
+    "take": "7cae6f9053",
+    "recipe": "a6e7f7a78d30",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-blik1": {
+    "take": "e440a538e0",
+    "recipe": "1546d8e28b2a",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-blik2": {
+    "take": "e440a538e0",
+    "recipe": "669bc176c42a",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-bojim0": {
+    "take": "5457b96de1",
+    "recipe": "78c098520bf8",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-bojim1": {
+    "take": "d82c148f03",
+    "recipe": "fdc5cf329dcd",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-bojim2": {
+    "take": "bc059d3610",
+    "recipe": "debabfd45e60",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-doufam": {
+    "take": "0c84d15ceb",
+    "recipe": "9e2cab9c79e7",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-odpoved0": {
+    "take": "7163b71e94",
+    "recipe": "776c408e5028",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-odpoved1": {
+    "take": "f07be771c8",
+    "recipe": "82c7a679e814",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-odpoved2": {
+    "take": "efbfc7f56d",
+    "recipe": "efeddd4b1609",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-odpoved3": {
+    "take": "8d7f689bca",
+    "recipe": "482e3df4c113",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-rozsvit0": {
+    "take": "0f2b04b3f0",
+    "recipe": "a78b4ee49e1e",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-rozsvit1": {
+    "take": "c43b0ae58e",
+    "recipe": "9d8961a40bb3",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-rozsvit2": {
+    "take": "3dff0f3799",
+    "recipe": "ffb35121831c",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-tady0": {
+    "take": "148d970ffe",
+    "recipe": "10c130ebdb60",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-tady1": {
+    "take": "c0e1e12470",
+    "recipe": "5cdc2e284fd2",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-tady2": {
+    "take": "3ddef9f352",
+    "recipe": "d14e48ecdde1",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-ten": {
+    "take": "7163b71e94",
+    "recipe": "4fbad5a39a94",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-m-vubec": {
+    "take": "47306e8cb3",
+    "recipe": "c0dea905eef3",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-r-anavic0": {
+    "take": "f723279b99",
+    "recipe": "e066c278c507",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-anavic1": {
+    "take": "c975ba09bd",
+    "recipe": "07cb9f1a963a",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-anavic2": {
+    "take": "e96ea91cfc",
+    "recipe": "27e546cd31a9",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-anavic3": {
+    "take": "e653919c09",
+    "recipe": "2bc0c1465040",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-hracka": {
+    "take": "517be01e64",
+    "recipe": "b07b6c167876",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-ikdyz0": {
+    "take": "1f4ab6fcbc",
+    "recipe": "1e1cdc3dfb2f",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-ikdyz1": {
+    "take": "fa6ca60e9a",
+    "recipe": "ef58e73ec21b",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-ikdyz2": {
+    "take": "5938d1dd4a",
+    "recipe": "fce3d0d67b22",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-ikdyz3": {
+    "take": "04ecce22d8",
+    "recipe": "35e09adec51d",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-nevsimej0": {
+    "take": "2e3c32aeb9",
+    "recipe": "ec35557eac6c",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-nevsimej1": {
+    "take": "dfc903a5f6",
+    "recipe": "2ab29de42385",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-r-nevsimej2": {
+    "take": "f85e0517df",
+    "recipe": "f5b69ce71aed",
+    "auto": true,
+    "approved": "2026-12-18T19:44:27.925Z"
+  },
+  "ch-v-halo0": {
+    "take": "148d970ffe",
+    "recipe": "897ab4218ef4",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-halo1": {
+    "take": "c0e1e12470",
+    "recipe": "0e71e4c18bf8",
+    "approved": "2026-12-07T20:50:21.670Z"
+  },
+  "ch-v-halo2": {
+    "take": "3ddef9f352",
+    "recipe": "4d3a73417416",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-neboj0": {
+    "take": "5457b96de1",
+    "recipe": "626421faf120",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-neboj1": {
+    "take": "d82c148f03",
+    "recipe": "0ef75e936b9e",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-neboj2": {
+    "take": "bc059d3610",
+    "recipe": "70887a07f379",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-pockej0": {
+    "take": "0f2b04b3f0",
+    "recipe": "bbd814ee0645",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-pockej1": {
+    "take": "c43b0ae58e",
+    "recipe": "37067865b428",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-pockej2": {
+    "take": "3dff0f3799",
+    "recipe": "4d03be40b322",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-pozor": {
+    "take": "414fc09cf4",
+    "recipe": "04c221ef4b11",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-robopes": {
+    "take": "7163b71e94",
+    "recipe": "c125dc42f75b",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-smysl": {
+    "take": "47306e8cb3",
+    "recipe": "6325dca7e562",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  },
+  "ch-v-zapada": {
+    "take": "8d7f689bca",
+    "recipe": "fb8ba24150b7",
+    "auto": true,
+    "approved": "2026-12-07T20:50:10.627Z"
+  }
+}

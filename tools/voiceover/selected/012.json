@@ -1,0 +1,127 @@
+{
+  "pot-m-dik": {
+    "take": "1980c4fb93",
+    "recipe": "8fe98a7b1a28",
+    "approved": "2026-12-04T21:13:48.347Z"
+  },
+  "pot-m-dovn": {
+    "take": "cb73b8ffae",
+    "recipe": "fa1081067da1",
+    "approved": "2026-12-04T21:14:58.331Z"
+  },
+  "pot-m-hnil": {
+    "take": "25b14dfd8e",
+    "recipe": "ce25a2a6b7bd",
+    "approved": "2026-12-04T21:15:42.060Z"
+  },
+  "pot-m-klob": {
+    "take": "ebe06eb8a4",
+    "recipe": "e9e279d243cb",
+    "approved": "2026-12-06T20:40:45.612Z"
+  },
+  "pot-m-moc": {
+    "take": "a627b1c61f",
+    "recipe": "58cd9bb785e4",
+    "approved": "2026-12-04T21:15:13.294Z"
+  },
+  "pot-m-nezb": {
+    "take": "6e9f62e512",
+    "recipe": "145eca03974e",
+    "approved": "2026-12-04T21:14:51.791Z"
+  },
+  "pot-m-pujc": {
+    "take": "cca838070e",
+    "recipe": "ddb6a616ea9f",
+    "approved": "2026-12-04T21:14:35.157Z"
+  },
+  "pot-m-soud": {
+    "take": "1980c4fb93",
+    "recipe": "9af1f63f608a",
+    "approved": "2026-12-04T21:13:54.625Z"
+  },
+  "pot-m-velik": {
+    "take": "c9b0c15cba",
+    "recipe": "391aaa7c2b50",
+    "approved": "2026-12-04T21:14:42.268Z"
+  },
+  "pot-m-vidis": {
+    "take": "2662a2991d",
+    "recipe": "6096b59842df",
+    "approved": "2026-12-04T21:15:18.779Z"
+  },
+  "pot-m-zatuch": {
+    "take": "e2560a996b",
+    "recipe": "64910627ef0c",
+    "approved": "2026-12-06T20:40:57.020Z"
+  },
+  "pot-m-zima": {
+    "take": "34450a7c8b",
+    "recipe": "5791f9ac53a1",
+    "approved": "2026-12-04T21:14:27.648Z"
+  },
+  "pot-v-cepic": {
+    "take": "7380773e84",
+    "recipe": "5142e9d51d72",
+    "approved": "2026-12-04T21:14:02.671Z"
+  },
+  "pot-v-hlave": {
+    "take": "34450a7c8b",
+    "recipe": "76b4b651f931",
+    "approved": "2026-12-04T21:14:19.105Z"
+  },
+  "pot-v-jmeno": {
+    "take": "1980c4fb93",
+    "recipe": "23851b191d42",
+    "approved": "2026-12-04T21:13:58.846Z"
+  },
+  "pot-v-kras": {
+    "take": "648e874d61",
+    "recipe": "d83f49f44b46",
+    "approved": "2026-12-06T20:40:51.395Z"
+  },
+  "pot-v-leda": {
+    "take": "cca838070e",
+    "recipe": "59a8506722e1",
+    "approved": "2026-12-04T21:14:38.862Z"
+  },
+  "pot-v-lod": {
+    "take": "1980c4fb93",
+    "recipe": "6cf6a0841e54",
+    "approved": "2026-12-04T21:13:51.037Z"
+  },
+  "pot-v-nehnu": {
+    "take": "6e9f62e512",
+    "recipe": "ae5cdb92fe02",
+    "approved": "2026-12-04T21:14:48.551Z"
+  },
+  "pot-v-nikdo": {
+    "take": "a419f07cd9",
+    "recipe": "da1204411a05",
+    "approved": "2026-12-04T21:15:16.663Z"
+  },
+  "pot-v-plav": {
+    "take": "a627b1c61f",
+    "recipe": "5111c0a99c0e",
+    "approved": "2026-12-04T21:15:10.159Z"
+  },
+  "pot-v-ponur": {
+    "take": "25b14dfd8e",
+    "recipe": "732959ca3941",
+    "approved": "2026-12-04T21:15:38.222Z"
+  },
+  "pot-v-slus": {
+    "take": "ce8cad736a",
+    "recipe": "47897474da9e",
+    "approved": "2026-12-06T20:40:40.436Z"
+  },
+  "pot-v-trub": {
+    "take": "cb73b8ffae",
+    "recipe": "6e8e39ff53a1",
+    "approved": "2026-12-04T21:14:54.874Z"
+  },
+  "pot-v-vidim": {
+    "take": "2662a2991d",
+    "recipe": "268ee68555c0",
+    "approved": "2026-12-04T21:15:29.810Z"
+  }
+}

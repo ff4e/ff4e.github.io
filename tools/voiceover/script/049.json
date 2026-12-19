@@ -1,0 +1,389 @@
+{
+  "room": 49,
+  "name": "KAJUTA2",
+  "lines": {
+    "k1-pap-3xkruty": {
+      "speaker": "silver-parrot",
+      "cz": "Krrrutý, krrrutý, krrrutý kapitán Silverrrr…",
+      "text": "Crrruel, crrruel, crrruel Captain Silverrrr...",
+      "tagged": "[croaking] Crrruel, crrruel, crrruel Captain Silverrrr...",
+      "czSec": 4.1,
+      "note": "Parrot. Czech: raspy, mostly unvoiced, very wide (~37 st), slow: a croaked chant",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-kruty": {
+      "speaker": "silver-parrot",
+      "cz": "Krrrutý kapitán Silverrrr…",
+      "text": "Crrruel Captain Silverrrr...",
+      "tagged": "[muttering] Crrruel Captain Silverrrr...",
+      "czSec": 2.25,
+      "note": "Parrot. Czech: low, quiet (z -1.3): muttered",
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 6
+    },
+    "k1-pap-kruci": {
+      "speaker": "silver-parrot",
+      "cz": "Krrruci!",
+      "text": "Good grrrief!",
+      "tagged": "[grumpily] Good grrrief!",
+      "czSec": 1.16,
+      "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 3
+    },
+    "k1-pap-problem": {
+      "speaker": "silver-parrot",
+      "cz": "Zatrrraceny prrroblém, není-liž prrravda?",
+      "text": "Trrricky prrroblem, isn't it?",
+      "tagged": "[mockingly] Trrricky prrroblem, isn't it?",
+      "czSec": 2.79,
+      "note": "Parrot. Czech: quiet (z -1.3), quick: mocking",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-sakris": {
+      "speaker": "silver-parrot",
+      "cz": "Sákrrriš",
+      "text": "Darrrn!",
+      "tagged": "[cursing] Darrrn!",
+      "czSec": 1.38,
+      "note": "Parrot. Room 49 has its own reviewed English (room 45: \"Dang it!\"). Czech: unvoiced, slow: a croaked curse",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-sucharek": {
+      "speaker": "silver-parrot",
+      "cz": "Lórrra chce suchárrrek!",
+      "text": "Polly wants a crrracker!",
+      "tagged": "[squawks] Polly wants a crrracker!",
+      "czSec": 1.75,
+      "note": "Parrot. Czech: loud, quick: the classic squawk",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "k1-pap-trhnisi": {
+      "speaker": "silver-parrot",
+      "cz": "Trrrhni si…",
+      "text": "Beat it, sirrr...",
+      "tagged": "[rudely] Beat it, sirrr...",
+      "czSec": 1.09,
+      "note": "Parrot. Czech: slow (z -1.3): rude",
+      "unchecked": "the parrot's rolled Rs, spelled out"
+    },
+    "ka2-v-nekde": {
+      "speaker": "big",
+      "cz": "To jsme už někde viděli, ne?",
+      "text": "Haven't we seen this somewhere before?",
+      "tagged": "[puzzled] Haven't we seen this somewhere before?",
+      "czSec": 2.33,
+      "note": "Czech: loud (z +1.2), a little wide: puzzled déjà vu",
+      "gainDb": 2
+    },
+    "ka2-m-kdepak": {
+      "speaker": "small",
+      "cz": "Kdepak, tahle kajuta je o sto čtyřicet čtyři políček větší...",
+      "text": "No, you're wrong. This cabin is one hundred and forty-four squares larger...",
+      "tagged": "[smugly] No, you're wrong. This cabin is one hundred and forty-four squares larger...",
+      "czSec": 4.62,
+      "note": "Czech: high (z +1): a smug correction"
+    },
+    "ka2-v-papousek": {
+      "speaker": "big",
+      "cz": "Podívej, ten papoušek!!!",
+      "text": "Look at that parrot!!!",
+      "tagged": "[excited] Look at that parrot!!!",
+      "czSec": 2.35,
+      "note": "Czech: high (z +1.2), loud (z +1.5), slow: excited"
+    },
+    "ka2-m-kostra": {
+      "speaker": "small",
+      "cz": "No co, obyčejná kostřička.",
+      "text": "So what? Just a little skeleton.",
+      "tagged": "[unimpressed] So what? Just a little skeleton.",
+      "czSec": 2.57,
+      "note": "When she looks at the parrot. Czech: high (z +1.3), loud, narrow: unimpressed"
+    },
+    "ka2-m-posledni": {
+      "speaker": "small",
+      "cz": "Hele, tahle místnost už je skoro poslední v řadě. Že by v té truhle byl přece jenom ten poklad?",
+      "text": "Look, this room is almost the last one. Could the treasure really be in that chest?",
+      "tagged": "[hopeful] Look, this room is almost the last one. Could the treasure really be in that chest?",
+      "czSec": 6.66,
+      "note": "At the chest. Czech: even, a pause before the question: hopeful"
+    },
+    "ka2-v-mapa0": {
+      "speaker": "big",
+      "cz": "Co by bylo v těch dalších dvou?",
+      "text": "And what would be in the last two rooms?",
+      "tagged": "[flatly] And what would be in the last two rooms?",
+      "czSec": 2.47,
+      "note": "Czech: low (z -1.1), narrow, slow: flat"
+    },
+    "ka2-v-mapa1": {
+      "speaker": "big",
+      "cz": "Říkali nám jasně: najděte mapu. O pokladu řeč nebyla.",
+      "text": "They told us clearly to find the map. Nobody mentioned a treasure.",
+      "tagged": "[firmly] They told us clearly to find the map. Nobody mentioned a treasure.",
+      "czSec": 4.62,
+      "note": "Czech: high (z +1.1), wide: firm"
+    },
+    "ka2-v-mapa2": {
+      "speaker": "big",
+      "cz": "Neotravuj pořád. Autoři hry jistě nenechají hráče v nejistotě!",
+      "text": "Stop pestering me. Surely the game's authors wouldn't leave the player guessing!",
+      "tagged": "[irritated] Stop pestering me. Surely the game's authors wouldn't leave the player guessing!",
+      "czSec": 4.99,
+      "note": "Czech: low (z -1.1), narrow (z -1.3), quick (z +1.1): irritated"
+    },
+    "ka2-m-chapadlo": {
+      "speaker": "small",
+      "cz": "Ta chobotnice má nepříjemně zasukovaná chapadla. Nevejdu se mezi ně.",
+      "text": "This octopus has its tentacles all knotted up. I won't fit between them.",
+      "tagged": "[frustrated] This octopus has its tentacles all knotted up. I won't fit between them.",
+      "czSec": 4.57,
+      "note": "Czech: loud (z +1.6), wide, quick (z +1.3): frustrated"
+    },
+    "ka2-v-fik": {
+      "speaker": "big",
+      "cz": "... a co kdybychom jí nějaké ufikli?!",
+      "text": "... so what if we cut one off?!",
+      "tagged": "[slyly] ... so what if we cut one off?!",
+      "czSec": 2.46,
+      "note": "Czech: high (z +1.1), quiet, quick (z +1.5): a sly suggestion"
+    },
+    "ka2-v-napad": {
+      "speaker": "big",
+      "cz": "Promiň, to byl jen takový nápad.",
+      "text": "I'm sorry. It was just an idea.",
+      "tagged": "[sheepishly] I'm sorry. It was just an idea.",
+      "czSec": 2.43,
+      "note": "After the octopus's angry noise. Czech: low (z -1.6), very quiet (z -1.9): sheepish"
+    },
+    "ka2-m-hej": {
+      "speaker": "small",
+      "cz": "Hej, chobotničko, nemohla bys kousek uhnout?",
+      "text": "Hey, little octopus, could you move over a bit, please?",
+      "tagged": "[sweetly] Hey, little octopus, could you move over a bit, please?",
+      "czSec": 3.78,
+      "note": "Czech: high (z +1.1), wide: sweetly asking"
+    },
+    "ka2-m-diky": {
+      "speaker": "small",
+      "cz": "Hmmm... tak díky.",
+      "text": "Hmm... thanks a lot.",
+      "tagged": "[sarcastically] Hmm... thanks a lot.",
+      "czSec": 1.81,
+      "note": "30-50 ticks later, the octopus has not moved. Czech: flat (z -1.5), slow (z -1.4): sarcastic",
+      "gainDb": 3
+    },
+    "ka2-v-kostry": {
+      "speaker": "big",
+      "cz": "Kostry jsou asi oblíbeným motivem autorů této hry.",
+      "text": "Skeletons seem to be a favorite motif with the game's authors.",
+      "tagged": "[dryly] Skeletons seem to be a favorite motif with the game's authors.",
+      "czSec": 4.02,
+      "note": "Czech: even, narrow: dry"
+    },
+    "ka2-m-patrne": {
+      "speaker": "small",
+      "cz": "Patrně jsou to suchozemci. Ty kostry jsou zřejmým důsledkem snahy nacpat pod vodu co nejvíce tvorů, kteří tam nemají co dělat.",
+      "text": "They probably live on land. These skeletons are what you get when you stuff the ocean with creatures that don't belong there.",
+      "tagged": "[lecturing] They probably live on land. These skeletons are what you get when you stuff the ocean with creatures that don't belong there.",
+      "czSec": 8.45,
+      "note": "Czech: very wide (z +1.7), a pause after the first sentence: lecturing"
+    },
+    "ka2-v-myslet": {
+      "speaker": "big",
+      "cz": "Zkusme se zamyslet. Nedalo by se nějak vyjít z toho, jak jsme projeli tu předchozí",
+      "text": "Let's think. Could we use what we learned getting through the last room?",
+      "tagged": "[thoughtfully] Let's think. Could we use what we learned getting through the last room?",
+      "czSec": 7.2,
+      "note": "The 1998 subtitle was empty; the review supplied the English. Czech: very wide (z +2.2), quiet, long pauses: thinking aloud"
+    },
+    "ka2-m-tezko": {
+      "speaker": "small",
+      "cz": "Hmmm... těžko.",
+      "text": "Hmm... I don't think so.",
+      "tagged": "[doubtfully] Hmm... I don't think so.",
+      "czSec": 1.94,
+      "note": "Czech: low, quiet (z -1.4), very slow (z -2): doubtful",
+      "gainDb": 4
+    },
+    "ka2-m-svitit": {
+      "speaker": "small",
+      "cz": "Tak si na to posvítíme.",
+      "text": "So, let's shed some light on it.",
+      "tagged": "[quietly] So, let's shed some light on it.",
+      "czSec": 1.74,
+      "note": "When the lamp moves. Czech: low (z -2.1), quiet (z -1.3), quick: under her breath",
+      "gainDb": 8
+    },
+    "ka2-v-hrbet": {
+      "speaker": "big",
+      "cz": "Už mě bolí hřbet.",
+      "text": "My back aches.",
+      "tagged": "[wearily] My back aches.",
+      "czSec": 2.04,
+      "note": "Under the hatch. Czech: loud, very slow (z -1.8): weary"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "ka2-v-nekde",
+        "ka2-m-kdepak"
+      ],
+      "delays": [
+        25,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — uvod: addv(nah(20,30), nekde), addm(random(5), kdepak) (40%)"
+    },
+    {
+      "id": "parrot",
+      "lines": [
+        "ka2-v-papousek",
+        "ka2-m-kostra"
+      ],
+      "delays": [
+        0,
+        10
+      ],
+      "source": "src/rooms/kajuta2.ts — the live parrot shows: addv(0, papousek); the small fish looks at it within 50 ticks: addm(0, kostra)"
+    },
+    {
+      "id": "chest-a",
+      "lines": [
+        "ka2-m-posledni",
+        "ka2-v-mapa0"
+      ],
+      "delays": [
+        2,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — at the chest (10%): addm(random(5), posledni), then addv(random(5), mapa0 | mapa1 | mapa2 | none)"
+    },
+    {
+      "id": "chest-b",
+      "lines": [
+        "ka2-m-posledni",
+        "ka2-v-mapa1"
+      ],
+      "delays": [
+        2,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — the other answer (posledni repeated for context)"
+    },
+    {
+      "id": "chest-c",
+      "lines": [
+        "ka2-m-posledni",
+        "ka2-v-mapa2"
+      ],
+      "delays": [
+        2,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — the third answer (posledni repeated for context)"
+    },
+    {
+      "id": "tentacles",
+      "lines": [
+        "ka2-m-chapadlo",
+        "ka2-v-fik",
+        "ka2-v-napad"
+      ],
+      "delays": [
+        1,
+        12,
+        7
+      ],
+      "source": "src/rooms/kajuta2.ts — above the octopus: addm(1, chapadlo), addv(random(5)+10, fik), addd(5, k1-chob-p) (octopus sound), addv(random(5), napad)"
+    },
+    {
+      "id": "octopus",
+      "lines": [
+        "ka2-m-hej",
+        "ka2-m-diky"
+      ],
+      "delays": [
+        1,
+        40
+      ],
+      "source": "src/rooms/kajuta2.ts — facing the octopus: addm(1, hej), addm(nah(30,50), diky) (2 in 3)"
+    },
+    {
+      "id": "skeletons",
+      "lines": [
+        "ka2-v-kostry",
+        "ka2-m-patrne"
+      ],
+      "delays": [
+        2,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — both fish on the right: addv(random(5), kostry), addm(random(5), patrne) (70%)"
+    },
+    {
+      "id": "think",
+      "lines": [
+        "ka2-v-myslet",
+        "ka2-m-tezko"
+      ],
+      "delays": [
+        5,
+        2
+      ],
+      "source": "src/rooms/kajuta2.ts — both idle 40 ticks: addv(random(10), myslet), addm(random(5), tezko)"
+    },
+    {
+      "id": "lamp",
+      "lines": [
+        "ka2-m-svitit"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/kajuta2.ts — the lamp moves (40%): addm(10, svitit)"
+    },
+    {
+      "id": "hatch",
+      "lines": [
+        "ka2-v-hrbet"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/kajuta2.ts — the big fish under the raised hatch: addv(0, hrbet)"
+    },
+    {
+      "id": "parrot-idle-a",
+      "lines": [
+        "k1-pap-sucharek",
+        "k1-pap-kruty",
+        "k1-pap-3xkruty",
+        "k1-pap-kruci"
+      ],
+      "delays": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta2.ts — papouch idle (1 in 250): one of seven, addd(0, …, 101); the same lines and tags as room 45"
+    },
+    {
+      "id": "parrot-idle-b",
+      "lines": [
+        "k1-pap-sakris",
+        "k1-pap-trhnisi",
+        "k1-pap-problem"
+      ],
+      "delays": [
+        0,
+        0,
+        0
+      ],
+      "source": "src/rooms/kajuta2.ts — papouch idle: the other three"
+    }
+  ]
+}

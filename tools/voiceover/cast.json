@@ -1,0 +1,933 @@
+{
+  "model": "eleven_v4",
+  "dialogue": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "post": {
+    "rt60": 1.5,
+    "wet": 0.4,
+    "endTrimDb": 40,
+    "fadeMs": 60
+  },
+  "voices": {
+    "big": {
+      "version": 1,
+      "name": "FF4E big fish (pilot)",
+      "description": "A man in his thirties with a clear, natural, mid-range male voice, warm and a little raspy; not deep, no vocal fry. Calm, unhurried and dry, with a laconic deadpan sense of humour; a little world-weary but good-natured. Natural, relaxed, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "I have no idea. We should go and have a look outside. Darn it, I can't get through. I must have gained some weight.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "Nsahzr8Mt2b6MILw1Dhv",
+      "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+      "note": "Pilot 2026-11-21: ~100 Hz median (Czech ~118 Hz).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:14.920Z"
+      }
+    },
+    "small": {
+      "version": 1,
+      "name": "FF4E small fish (pilot)",
+      "description": "A young woman in her twenties with a bright, clear, fairly high voice. Quick, lively and cheeky, with a playful sarcastic streak and lots of natural pitch movement. Spontaneous, expressive, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "What was that? Hey, wait for me, I'm going with you! Oh, stop it. Humans call it a backspace key. Wow, you moved it! I could never do that! Thanks, now I can go with you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "note": "Pilot 2026-11-21: ~292-298 Hz median (Czech ~270 Hz). A lower v2 (~220 Hz) was tried and rejected: \"I like the previous small fish voice\".",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.266Z"
+      }
+    },
+    "steel-cylinder": {
+      "version": 1,
+      "name": "FF4E steel cylinder (pilot)",
+      "description": "A huge older man with an extremely deep, low, rumbling basso profundo voice, booming and resonant. Slow, pompous and self-important, savouring every word with smug, mock-menacing pride, like a pantomime villain. Theatrical but natural. Received Pronunciation British accent. Clean, close-miked studio recording.",
+      "designText": "I am a heavy steel cylinder. It is not easy to move me around. Such a tiny fish has simply no chance.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "iT6hbX2SlrpmI7qzQOab",
+      "voiceId": "iT6hbX2SlrpmI7qzQOab",
+      "note": "Pilot 2026-11-21: ~64 Hz median (Czech ~83 Hz).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.860Z"
+      }
+    },
+    "fdto-boss": {
+      "version": 1,
+      "name": "FF4E fdto-boss",
+      "description": "A mature man in his fifties with a clear, crisp, fairly high, bright baritone voice; not deep, not gravelly. An authoritative secret-agency chief recording a mission briefing: brisk, precise and grave, with a dry tongue-in-cheek gravity, as if every absurd detail were a matter of national security. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "Good evening, agents. What you are about to hear is classified at the very highest level. Three days ago, a submarine full of rubber ducks vanished without a trace. We have reason to believe it was no accident. Your orders are simple: find the ducks, find out who took them, and tell no one. As always, should you be caught, this agency has never heard of you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 4242,
+      "generatedVoiceId": "4sEbYVtKU9xduULbvOht",
+      "voiceId": "4sEbYVtKU9xduULbvOht",
+      "note": "2026-11-21: Czech KD narrator ~205 Hz median (176-269; the quiet last line 131), range ~11 st, ~5 syl/s; formants point to a man with a raised announcer pitch. Previews of seed 4242: 114 / 113 / 121 Hz (range 15 / 20 / 17.5 st); picked #2, the highest and closest. One design run only: it cost ~360 credits.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T16:12:15.565Z"
+      }
+    },
+    "torpedo-bay": {
+      "version": 1,
+      "name": "FF4E torpedo-bay",
+      "description": "A man in his forties with a low-mid, even, clear voice: the automated announcement system of an old military submarine. Flat, measured and mechanical, every word evenly spaced, no emotion at all, like a recorded status message over a ship's intercom. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "First torpedo bay loaded. Second torpedo bay loaded. Pressure stable. Periscope depth reached. All systems ready. Awaiting firing command.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 909,
+      "generatedVoiceId": "vK28pyAKfHq2AGAtCb6m",
+      "voiceId": "vK28pyAKfHq2AGAtCb6m",
+      "note": "2026-12-04: room 9 (ZRC) — the submarine's automatic announcement when the torpedo charge is seated (zr-x-nabito, outside the dialogue queue). Czech ~111 Hz median, narrow range (8 st), slow and even (3.1 syl/s): a man's machine-like announcement. Previews of seed 909 (pitch tracked 60-300 Hz): 97 / 86 / 99 Hz; #0 dropped a word, #1 the lowest and slowest; picked #2, the closest to the Czech pitch. Neutral American: the Czech is a neutral announcer. One design run (138 credits).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:02:49.154Z"
+      }
+    },
+    "parrot": {
+      "version": 1,
+      "name": "FF4E parrot",
+      "description": "A middle-aged man playing a parrot that served as an orderly on a German U-boat: a scratchy, raspy, slightly nasal tenor voice with a hint of a bird's squawk. Clipped, brisk and eager to please, with comic military zeal; obsequious when offering tea. Native German speaker with a natural German accent. Characterful but natural, not cartoonish. Clean, close-miked studio recording.",
+      "designText": "Jawohl, mein Herr! Sofort, mein Herr! Der Tee ist fertig, Herr Kapitän. Alles in Ordnung! Schnell, schnell, wir haben keine Zeit! Zum Wohl, meine Herren!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1101,
+      "generatedVoiceId": "yZjNDjq0NLlLaFeN4xS6",
+      "voiceId": "yZjNDjq0NLlLaFeN4xS6",
+      "note": "2026-12-04: room 11 (DEUTSCHE) — the U-boat's parrot (papouch), a German orderly barking orders and serving tea; all lines German. Czech: raspy and mostly unvoiced (the pitch tracker finds voice only on a few lines: ~133-212 Hz), clipped. German accent because the lines are German. Previews of seed 1101: 302 / 253 / 302 Hz; picked #1, the lowest and the only one Whisper heard as a foreign language rather than English-like gibberish. One design run (153 credits).",
+      "history": [],
+      "original": "user, 2026-12-04: the German-speaking parrot stays with the original voice"
+    },
+    "elk": {
+      "version": 1,
+      "name": "FF4E elk",
+      "description": "A big, slow, middle-aged man playing a Russian elk: a mid-range, warm, slightly hoarse and chesty baritone, not very deep. Ponderous, drowsy and a little dim, mumbling to himself, then suddenly solemn and pompous like an old Soviet party orator. Native Russian speaker with a strong Russian accent. Characterful but natural, not cartoonish. Clean, close-miked studio recording.",
+      "designText": "Ya los... Ya nichevo nye znayu. Ya nichevo nye videl. Pozhalsta, izvinitye, tovarishchi. Zdes ochen kholodno i temno... Da zdravstvuyet rodina! Dorogiye druzya, ya prosto los.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1102,
+      "generatedVoiceId": "c1mROkVZyiclPUvUQhoc",
+      "voiceId": "c1mROkVZyiclPUvUQhoc",
+      "note": "2026-12-04: room 11 (DEUTSCHE) — the Russian elk (loos) mumbling transliterated Russian: I know nothing, long live the Soviet Union, a speech to the comrades. Czech: ~150-170 Hz typical (103-195), very slow (1.3-2.3 syl/s), mumbled, solemn in the slogans. Strong Russian accent because the lines are Russian. Previews of seed 1102: 150 / 232 / 115 Hz; picked #0, the Czech pitch and slow (19 s for the text). One design run (175 credits).",
+      "history": [],
+      "original": "user, 2026-12-04: the Russian elk stays with the original voice"
+    },
+    "band-keys": {
+      "version": 2,
+      "name": "FF4E band-keys",
+      "description": "A young man of about twenty with a high, raspy, scratchy voice, clearly high-pitched, not deep. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. One of a band of drowned Viking musicians in their sunken longship: complaining without much energy that the music has stopped. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "The music stopped. Again. They stopped playing up there, I tell you. How are we supposed to play without the music? It's always the same with them.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2600,
+      "generatedVoiceId": "G1OZEDVGnLTdsBKjKCo6",
+      "voiceId": "G1OZEDVGnLTdsBKjKCo6",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-keys",
+          "description": "A thin, wiry man in his thirties with a high, reedy, slightly nasal tenor voice; definitely not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: slow, flat and plaintive, mildly put out, complaining without much energy. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "The music stopped. Again. They stopped playing up there, I tell you. How are we supposed to play without the music? It's always the same with them.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1311,
+          "generatedVoiceId": "laz24WVaZX8tioQimCLe",
+          "voiceId": "laz24WVaZX8tioQimCLe",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
+          "feedback": {
+            "note": "more higher rattling and slightly hoarse voice",
+            "at": "2026-12-04T19:57:30.902Z"
+          },
+          "retired": "2026-12-04T20:42:45.329Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~220 Hz, picked 2026-12-04204217-s2600 #2 at 227 Hz. 2026-12-04: room 13 (DRAKAR1) — the drowned Viking band's lead keyboard (melodak1, d1-1: the music has stopped). Czech ~158 Hz (148-165), mostly narrow range, slow: flat and plaintive. Neutral American like the rest of the band: the Czech text gives no sign of an accent. Not the same characters as the longship crew of room 17 (different ship, roles and voices). Seed 1301 previews were 110 / 111 / 124 Hz, too low and too close to band-keys2; second run (seed 1311, a high reedy tenor): 134 / 168 / 195 Hz; picked #1, the closest. Two design runs (~290 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:50.951Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "band-keys2": {
+      "version": 2,
+      "name": "FF4E band-keys2",
+      "description": "A young man of about twenty with a high, raspy, squawky voice, clearly high-pitched, slightly grotesque and comical in a dim-witted way. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. One of a band of drowned Viking musicians in their sunken longship: groaning at yet another interruption. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "Oh, no. Not again. Again? Every single time. We were just getting into it, and now this. Oh, no, no, no. Not again, please.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2601,
+      "generatedVoiceId": "uEbe5uGpj2VYKB4bbH2o",
+      "voiceId": "uEbe5uGpj2VYKB4bbH2o",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-keys2",
+          "description": "A man in his thirties with a fairly high, light, slightly husky tenor voice; not deep. One of a band of drowned Viking musicians who have sat in their sunken longship for centuries: weary and long-suffering, groaning at yet another interruption. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Oh, no. Not again. Again? Every single time. We were just getting into it, and now this. Oh, no, no, no. Not again, please.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1312,
+          "generatedVoiceId": "rrQYZvwZmU25aNnrER2s",
+          "voiceId": "rrQYZvwZmU25aNnrER2s",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
+          "retired": "2026-12-04T20:43:48.192Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-. Více groteskní.\"): target ~220 Hz, picked 2026-12-04204305-s2601 #1 at 212 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's second keyboard (melodak2 by elimination: d1-2 is muttered from melodak1's counter, but d1-1 is melodak1's own voice and the Czech actors differ). Czech ~140 Hz (116-151), slow, weary groans. Seed 1302 previews came out at 76-83 Hz (a husky baritone read as bass); second run (seed 1312, a light tenor): 92 / 100 / 122 Hz; picked #2, the closest. Two design runs (~250 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:52.272Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "band-whistler": {
+      "version": 3,
+      "name": "FF4E band-whistler",
+      "description": "A man in his fifties with a deep, low, slightly mumbling voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The whistler in a band of drowned Viking musicians: phlegmatic, slow and dozy, as if just woken up. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2602,
+      "generatedVoiceId": "14wWPIFMpknCn6zxCXrp",
+      "voiceId": "14wWPIFMpknCn6zxCXrp",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-whistler",
+          "description": "A man in his fifties with a low-mid, soft, slightly mumbling baritone voice. The whistler in a band of drowned Viking musicians who have sat in their sunken longship for centuries: phlegmatic, slow and a little dozy, as if just woken up. Natural, understated and dry, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1303,
+          "generatedVoiceId": "MSKRnH2cqPKmIlknQHic",
+          "voiceId": "MSKRnH2cqPKmIlknQHic",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
+          "retired": "2026-12-04T20:44:48.014Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E band-whistler",
+          "description": "A man in his fifties with a deep, low, slightly mumbling voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The whistler in a band of drowned Viking musicians: phlegmatic, slow and dozy, as if just woken up. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+          "designText": "What happened? Again? Oh, no. I was just about to whistle the best part. What happened up there? Again? Oh, no.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2602,
+          "generatedVoiceId": "lkIpL5fBmynuqSYx7C1k",
+          "voiceId": "lkIpL5fBmynuqSYx7C1k",
+          "note": "2026-12-04 redesign after the user's review (\"Spíše hlubší hlas by to měl být.\"): target ~85 Hz, picked 2026-12-04204407-s2602 #2 at 96 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's whistler (piskac, d1-3). Czech ~117 Hz (109-123), narrow range, slow and phlegmatic. Previews of seed 1303: 76 / 96 / 155 Hz; picked #1, the closest below him and clearly apart from the keyboards (168, 122) and the singer (142). One design run (~110 credits).",
+          "retired": "2026-12-04T20:56:40.002Z"
+        }
+      ],
+      "note": "2026-12-04: switched to #0 (73 Hz) of the same run — the user asked for a deeper voice than v1 (96 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:02:53.691Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "band-bassist": {
+      "version": 3,
+      "name": "FF4E band-bassist",
+      "description": "A huge, heavy man in his fifties with an extremely deep, low, rumbling bass voice, the lowest voice in the band, gravelly and slow. A plain, simple-minded man like a regular at a village tavern: rough and unpolished, nothing trained or theatrical. The bass player in a band of drowned Viking musicians: monotone, slow and grumbling. Slightly rough, natural recording. Neutral American accent.",
+      "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2701,
+      "generatedVoiceId": "Oj3WoABsL1nULbkPcdEF",
+      "voiceId": "Oj3WoABsL1nULbkPcdEF",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E band-bassist",
+          "description": "A big, heavy man in his fifties with a very deep, dark, gravelly bass voice. The bass player in a band of drowned Viking musicians who have sat in their sunken longship for centuries: monotone, slow and grumbling, with a dry, sullen irritation. Natural, understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1304,
+          "generatedVoiceId": "yGwsRYeKFfiDgeE15xxX",
+          "voiceId": "yGwsRYeKFfiDgeE15xxX",
+          "note": "2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
+          "retired": "2026-12-04T20:46:42.701Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E band-bassist",
+          "description": "A big, heavy man in his fifties with a very deep, gravelly bass voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The bass player in a band of drowned Viking musicians: monotone, slow and grumbling. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+          "designText": "The bloody music stopped. What are they doing up there? How could it be? Every time. Every bloody time. Somebody should go up there and have a word.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2653,
+          "generatedVoiceId": "b5rYLZpqztuOdVluB5Mo",
+          "voiceId": "b5rYLZpqztuOdVluB5Mo",
+          "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~72 Hz, picked 2026-12-04204600-s2653 #1 at 100 Hz. 2026-12-04: room 13 (DRAKAR1) — the band's bass player (basak, d1-4). Czech ~87 Hz, almost monotone (1.5 st): the low grumbler of the band. Previews of seed 1304: 64 / 60 / 62 Hz (range 2.6 / 5.7 / 13 st); picked #0, the flattest. One design run (148 credits).",
+          "retired": "2026-12-04T20:57:48.012Z"
+        }
+      ],
+      "note": "2026-12-04: third design run, picked the deepest preview 2026-12-04205659-s2701 #1 at 77 Hz (Czech ~87 Hz; v1 was 64 Hz, the first redesign 100 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:02:55.289Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "snail": {
+      "version": 3,
+      "name": "FF4E snail",
+      "description": "An older, slight man in his sixties with a thin, light, breathy and slightly nasal reedy voice with a gentle quaver, clearly higher and softer than an ordinary baritone; not warm, not raspy, not deep. A shy, introverted, very polite snail who lives in a bathyscaph: bashful and withdrawn, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
+      "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2801,
+      "generatedVoiceId": "cGyhbCoUbfK9hfVir7UQ",
+      "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E snail",
+          "description": "A gentle middle-aged man with a soft, mid-low, even baritone voice. A very polite, timid and self-effacing snail who lives in a bathyscaph: apologetic and mild, a little monotonous, always worried that he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1501,
+          "generatedVoiceId": "61p8sm2iGjecxvbDyZJG",
+          "voiceId": "61p8sm2iGjecxvbDyZJG",
+          "note": "2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
+          "retired": "2026-12-04T20:41:43.570Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E snail",
+          "description": "A shy, introverted middle-aged man with a soft, quiet, slightly hesitant voice, mid-low. A very polite, timid snail who lives in a bathyscaph: withdrawn and bashful, speaking quietly and a little haltingly, always afraid he is in the way. Natural and understated, not cartoonish. Neutral American accent. Clean recording.",
+          "designText": "I hope I'm not in the way here. Really, I can easily crawl away, just say a word. I wouldn't want to be any trouble at all. That's probably my brother calling.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2611,
+          "generatedVoiceId": "UmKfc6TZV4YZgcOd73Sq",
+          "voiceId": "UmKfc6TZV4YZgcOd73Sq",
+          "note": "2026-12-04 redesign after the user's review (\"Ten hlas by měl být spíš takový introvertnější a plachý.\"): target ~115 Hz, picked 2026-12-04204049-s2611 #2 at 106 Hz. 2026-12-04: room 15 (BATYSKAF) — the polite snail living in the bathyscaph (snek, bat-s-*): hopes he is not in the way, expects his brother's call. Czech ~112 Hz (109-121), mostly monotone (3-6 st), even. Neutral American. Previews of seed 1501: 80 / 74 / 115 Hz; picked #2, the Czech pitch. One design run (~160 credits).",
+          "approved": {
+            "version": 2,
+            "at": "2026-12-04T21:02:58.281Z"
+          },
+          "retired": "2026-12-04T21:27:43.618Z"
+        }
+      ],
+      "note": "2026-12-04: v3 after the user's review (\"too similar to the big fish; find a different colour of the voice\"): thin, breathy, slightly nasal reedy timbre instead of the big fish's warm, raspy mid-range; picked 2026-12-04212702-s2801 #1 at 155 Hz (big fish ~100 Hz, v2 was 106 Hz). ",
+      "approved": {
+        "version": 3,
+        "at": "2026-12-04T21:29:02.854Z"
+      }
+    },
+    "snail-brother": {
+      "version": 1,
+      "name": "FF4E snail-brother",
+      "description": "A middle-aged man with a mid-range, slightly nasal voice, heard through an old telephone receiver: thin, band-limited and a little tinny. A snail calling his brother on a bad line: friendly, puzzled, saying hello into the silence. Natural, not cartoonish. Neutral American accent.",
+      "designText": "Hello? Hello? Is somebody there? Are you there, brother? This is your brother speaking. I can't hear you at all. Hello, hello! This line is terrible.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1502,
+      "generatedVoiceId": "KpYsyrztg30i3X4TCbQJ",
+      "voiceId": "KpYsyrztg30i3X4TCbQJ",
+      "note": "2026-12-04: room 15 (BATYSKAF) — the snail's brother on the phone (bat-p-0..5: Hello? Are you there, brother? The snail Escargot speaking). Czech: telephone band-limited (weak lows and highs), ~115-199 Hz (median ~145), wide range. The description asks for an old telephone receiver for the same reason. Neutral American. Previews of seed 1502: 200 / 174 / 152 Hz; picked #2, the closest. One design run (~150 credits).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:02:59.689Z"
+      }
+    },
+    "clouseau": {
+      "version": 1,
+      "name": "FF4E clouseau",
+      "description": "A man in his forties with a mid-range male voice, not high, heard through an old telephone receiver: thin and tinny. A pompous, bumbling police chief inspector from a classic comedy film parody: self-important, fast-talking and easily flustered, with a light French accent. Natural, not cartoonish.",
+      "designText": "Hello, this is the chief inspector speaking. I am looking for a very dangerous suspect, who... No, not now, not now! I am on the telephone. Where was I?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1513,
+      "generatedVoiceId": "BbvjK8WEctLhx1OiLzJG",
+      "voiceId": "BbvjK8WEctLhx1OiLzJG",
+      "note": "2026-12-04: room 15 (BATYSKAF) — a wrong number (bat-p-zhov0): Chief Inspector Clouseau from the Pink Panther, attacked by Kato mid-sentence. One line, but clearly not the snail's brother, so his own voice. Czech: over the telephone, ~174 Hz (stable across pitch ranges), very fast. A light French accent for the character. Seed 1503 previews tracked 245-315 Hz (unstable over the telephone filter); second run (seed 1513, mid-range): 208 / 245 / 253 Hz; picked #0, the closest and the most stable across pitch-tracker ranges. Two design runs (~300 credits).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:01.452Z"
+      }
+    },
+    "answering-machine": {
+      "version": 1,
+      "name": "FF4E answering-machine",
+      "description": "A middle-aged man with a calm, mid-low voice on an old answering-machine tape, heard over the telephone: thin and a little muffled. Reading his family's greeting slowly and carefully, stiff and formal, with long pauses; then puzzled when the beep does not come. Natural, not cartoonish. Neutral American accent.",
+      "designText": "Hello, you have reached the Roundfish family. Nobody is at home right now. Please leave a message after the beep. Hm. What happened to the beep?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1504,
+      "generatedVoiceId": "pSeGuye3QAA1ybFJCiGv",
+      "voiceId": "pSeGuye3QAA1ybFJCiGv",
+      "note": "2026-12-04: room 15 (BATYSKAF) — the Roundfish family's answering machine (bat-p-zhov1), the other gag call. One line, a different person from the snail's brother. Czech: over the telephone, ~132 Hz, slow (2.5 syl/s) with long pauses, stiff. Neutral American. Previews of seed 1504: 121 / 134 / 132 Hz; picked #1 (#2 lost its last words in the preview). One design run (~145 credits).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:03.094Z"
+      }
+    },
+    "viking-chief": {
+      "version": 2,
+      "name": "FF4E viking-chief",
+      "description": "A burly man in his fifties with a gruff, rough, mid-range baritone voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The chieftain of a drowned Viking longship crew still rowing to Valhalla: bossy, long-suffering and exasperated with his useless crew, but also a hearty, cheerful bandleader when he rallies his lads. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "Patience, men. Patience is the sign of a true warrior. I'll tell you when we get there. Now row! Why, oh why did I have to get a ship full of cowards?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2604,
+      "generatedVoiceId": "C7faZCZh2bySSz1q7CDT",
+      "voiceId": "C7faZCZh2bySSz1q7CDT",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-chief",
+          "description": "A man in his fifties with a mid-range, slightly rough baritone voice. The chieftain of a drowned Viking longship crew still rowing to Valhalla after centuries: gruff and authoritative, long-suffering, increasingly weary and exasperated with his useless crew. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Patience, men. Patience is the sign of a true warrior. I'll tell you when we get there. Now row! Why, oh why did I have to get a ship full of cowards?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1701,
+          "generatedVoiceId": "swKBG4raIgTLY2b71RKT",
+          "voiceId": "swKBG4raIgTLY2b71RKT",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits).",
+          "retired": "2026-12-04T20:48:45.857Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy. (Hlas sdílí i band-singer.)\"): target ~112 Hz, picked 2026-12-04204702-s2604 #2 at 134 Hz. 2026-12-04: room 17 (DRAKAR) — viking1, the longship's chieftain: patience, trust your commander, a ship full of cowards and laughing buffoons. Czech ~120 Hz (102-138), wide range in the laments. A different crew from room 13's drowned band (other ship, other roles, other Czech voices); neutral American like the band: the Czech text gives no sign of an accent. Previews of seed 1701: 104 / 92 / 147 Hz; picked #0, the closest. One design run (150 credits). 2026-12-18: the owner wants him louder in English: +2 dB over the Czech loudness match.",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:02:56.953Z"
+      },
+      "post": {
+        "gainDb": 2,
+        "matchCzech": true
+      }
+    },
+    "viking-impatient": {
+      "version": 2,
+      "name": "FF4E viking-impatient",
+      "description": "A young man of about twenty with a high, raspy, scratchy voice, clearly high-pitched. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A Viking oarsman in a drowned crew still rowing to Valhalla: impatient and whiny like a child in the back seat, forever asking whether they are there yet. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "Chief? Chief! Are we there yet? Is it much further to Valhalla? I'm getting tired of rowing. Can we stop for a bit? Chief? Are we nearly there?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2605,
+      "generatedVoiceId": "3OVQ5nEr181Mp1SKtCeF",
+      "voiceId": "3OVQ5nEr181Mp1SKtCeF",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-impatient",
+          "description": "A man in his thirties with a hoarse, raspy, scratchy tenor voice, a little breathy. A Viking oarsman in a drowned crew still rowing to Valhalla: impatient and whiny like a child in the back seat, forever asking whether they are there yet. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Chief? Chief! Are we there yet? Is it much further to Valhalla? I'm getting tired of rowing. Can we stop for a bit? Chief? Are we nearly there?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1702,
+          "generatedVoiceId": "axuGAMiTJZl8fr3MqUa9",
+          "voiceId": "axuGAMiTJZl8fr3MqUa9",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits).",
+          "retired": "2026-12-04T20:49:48.592Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Měl by to být mnohem vyšší hlas, takový řazavý, od člověka kterýmu je 20+-.\"): target ~240 Hz, picked 2026-12-04204907-s2605 #1 at 253 Hz. 2026-12-04: room 17 (DRAKAR) — viking2, the oarsman forever asking whether they are in Valhalla yet. Czech: hoarse and rough (mostly unvoiced; ~155-161 Hz where voiced). Previews of seed 1702: 235 / 185 / 193 Hz; picked #1, the closest. One design run (143 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:04.567Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "viking-elder": {
+      "version": 2,
+      "name": "FF4E viking-elder",
+      "description": "An old man in his sixties with a low, dry, gravelly voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A grumpy old veteran in a drowned Viking longship crew: stern and set in his ways, grumbling about today's youth. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "In my day, a real Viking had a proper beard and no nonsense. Braids, indeed! Young people today have no respect for tradition. Mark my words, lad.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2606,
+      "generatedVoiceId": "F7ukH8Cx9PErYMpXLzjx",
+      "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-elder",
+          "description": "An old man in his sixties with a low, dry, gravelly baritone voice. A conservative veteran warrior in a drowned Viking longship crew: stern, disapproving and set in his ways, grumbling about today's youth. Slow and firm. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "In my day, a real Viking had a proper beard and no nonsense. Braids, indeed! Young people today have no respect for tradition. Mark my words, lad.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1703,
+          "generatedVoiceId": "mlSEUtSNOcpTeO2vk2yh",
+          "voiceId": "mlSEUtSNOcpTeO2vk2yh",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits).",
+          "retired": "2026-12-04T20:51:07.832Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~95 Hz, picked 2026-12-04205013-s2606 #1 at 100 Hz. 2026-12-04: room 17 (DRAKAR) — viking3, the old traditionalist of the beard argument (real Vikings have beards; today's youth). Czech ~110 Hz (84-149), mostly narrow range, firm. Previews of seed 1703: 86 / 84 / 88 Hz, all about 4 st below him; picked #2, the widest range, and kept: below the chief like the Czech. One design run (146 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:06.250Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "viking-youngster": {
+      "version": 2,
+      "name": "FF4E viking-youngster",
+      "description": "A young man around twenty with a light, fairly high voice with lots of pitch movement, who stutters on first consonants. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. A vain young Viking in a drowned longship crew who follows the latest fashion: earnest, eager and a little defensive. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "B-but I'm c-cool! Everybody's w-wearing b-braids n-now. It's in all the m-m-magazines. Y-you just d-don't get it. I'll th-think about the b-beard.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2607,
+      "generatedVoiceId": "WKlapyPAsurxKdfUOohs",
+      "voiceId": "WKlapyPAsurxKdfUOohs",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-youngster",
+          "description": "A young man around twenty with a light, fairly high, youthful voice with lots of pitch movement, who stutters heavily on first consonants. A vain, fashion-conscious young Viking in a drowned longship crew: earnest, eager and a little defensive. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "B-but I'm c-cool! Everybody's w-wearing b-braids n-now. It's in all the m-m-magazines. Y-you just d-don't get it. I'll th-think about the b-beard.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1704,
+          "generatedVoiceId": "oh3qvpzquL2C0hEwOUld",
+          "voiceId": "oh3qvpzquL2C0hEwOUld",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits).",
+          "retired": "2026-12-04T20:51:54.751Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~165 Hz, picked 2026-12-04205129-s2607 #2 at 165 Hz. 2026-12-04: room 17 (DRAKAR) — viking4, the stuttering young fashion follower (braids, Viking Fashion Monthly). Czech ~138 Hz median, a very wide range (24-39 st, up to 242 Hz). The design text stutters too; Whisper drops stutters, so his stuttered lines are unchecked. Previews of seed 1704: 168 / 188 / 272 Hz; picked #0, the closest. One design run (~146 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:07.619Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "viking-coward": {
+      "version": 2,
+      "name": "FF4E viking-coward",
+      "description": "A man in his thirties with a high, thin, wavering voice. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The coward of a drowned Viking longship crew: timid, peeking out from cover to ask in a small, trembling voice whether the fighting is over. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "Is it over? Are they gone? Is it safe to come out now? I wasn't hiding, I was guarding the back. Are we still fighting? Is it over yet? Really over?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2608,
+      "generatedVoiceId": "CUNlV8Y69GsAgBtHv1t4",
+      "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-coward",
+          "description": "A man in his thirties with a high, thin, wavering tenor voice with lots of pitch movement. The coward of a drowned Viking longship crew: timid and anxious, peeking out from cover to ask in a small, trembling voice whether the fighting is over. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Is it over? Are they gone? Is it safe to come out now? I wasn't hiding, I was guarding the back. Are we still fighting? Is it over yet? Really over?",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1705,
+          "generatedVoiceId": "uE2frEKhOcMls6TEXmZA",
+          "voiceId": "uE2frEKhOcMls6TEXmZA",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits).",
+          "retired": "2026-12-04T20:52:50.617Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~175 Hz, picked 2026-12-04205225-s2608 #0 at 174 Hz. 2026-12-04: room 17 (DRAKAR) — viking5, the coward peeking out to ask whether the fight is over. Czech ~170 Hz (142-204), very wide range. Previews of seed 1705: 163 / 269 / 242 Hz; picked #0, the closest. One design run (~148 credits). 2026-12-18: the owner wants him to sound like a \"skřítek\" (goblin), very thin: post-processed +6 semitones at the same speed with a 250 Hz low cut; all lines stay intelligible. 2026-12-18: the owner picked +8 semitones (low cut 300 Hz), as in the comparison sample.",
+      "post": {
+        "pitchSemitones": 8,
+        "highpassHz": 300,
+        "matchCzech": true
+      },
+      "approved": {
+        "version": 2,
+        "at": "2026-12-18T22:46:50.049Z"
+      }
+    },
+    "viking-laugher": {
+      "version": 2,
+      "name": "FF4E viking-laugher",
+      "description": "A dim-witted man in his thirties with a nasal, wheezy voice and a grotesque, braying, snorting cackle. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The village idiot of a drowned Viking longship crew, bursting into long, silly, grotesque fits of giggling and snorting at someone else's misfortune. Comical and grotesque. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "He-he-he-he! Ha-ha! Oh, that's a good one! Eh-heh-heh-heh! Did you see that? He-he-he! I can't stop, I just can't! Eh-eh-eh-eh-eh! Ha-ha-ha!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2659,
+      "generatedVoiceId": "rzvZsK0uz1TMlcVHNdsC",
+      "voiceId": "rzvZsK0uz1TMlcVHNdsC",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-laugher",
+          "description": "A man in his thirties with a mid-range male voice, not high, slightly nasal and wheezy. The dim-witted joker of a drowned Viking longship crew, who bursts into long fits of helpless, silly giggling and cackling at someone else's misfortune. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "He-he-he-he! Ha-ha! Oh, that's a good one! Eh-heh-heh-heh! Did you see that? He-he-he! I can't stop, I just can't! Eh-eh-eh-eh-eh! Ha-ha-ha!",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1716,
+          "generatedVoiceId": "56EJUSjdLF4EIhFhtSIg",
+          "voiceId": "56EJUSjdLF4EIhFhtSIg",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits).",
+          "retired": "2026-12-04T20:54:38.572Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Tohle by mělo znít jako takovej groteskní smích.\"): target ~230 Hz, picked 2026-12-04205342-s2659 #0 at 251 Hz. 2026-12-04: room 17 (DRAKAR) — viking6, who giggles for 8 s after viking7 gets whacked (dr-6-checheche, his only line, but clearly his own character). Czech laugh ~190 Hz. Seed 1706 previews (mostly laughter): 290 / 320 / 361 Hz; second run (seed 1716, a mid-range voice): 279 / 334 / 311 Hz; picked #0 of the second run, the lowest. Two design runs (~290 credits).",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:10.259Z"
+      },
+      "post": {
+        "matchCzech": true
+      }
+    },
+    "viking-grump": {
+      "version": 2,
+      "name": "FF4E viking-grump",
+      "description": "A big man in his forties with a hoarse, gravelly, growling voice, hissed through clenched teeth. A plain, simple-minded man, like a regular at a village tavern: rough, unpolished and unrefined, nothing trained or theatrical about him. The short-tempered oarsman of a drowned Viking longship crew, losing his patience with the sniggering man next to him. Slightly rough, natural recording, not a polished voice actor. Neutral American accent.",
+      "designText": "Shut up! Will you shut up already? I'm warning you. One more snigger and you'll be sorry. So you're not going to shut up, are you? Right. That's it.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2610,
+      "generatedVoiceId": "IAllyrUo9i6tki4j7069",
+      "voiceId": "IAllyrUo9i6tki4j7069",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E viking-grump",
+          "description": "A big man in his forties with a hoarse, gravelly, growling voice, mostly hissed through clenched teeth. The short-tempered oarsman of a drowned Viking longship crew, losing his patience with the sniggering man next to him: gruff, menacing and irritated. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+          "designText": "Shut up! Will you shut up already? I'm warning you. One more snigger and you'll be sorry. So you're not going to shut up, are you? Right. That's it.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 1707,
+          "generatedVoiceId": "jQBg7xZsfTSJcpPqwnMU",
+          "voiceId": "jQBg7xZsfTSJcpPqwnMU",
+          "note": "2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits).",
+          "retired": "2026-12-04T20:55:50.870Z"
+        }
+      ],
+      "note": "2026-12-04 redesign after the user's review (\"Obecně: hlasy vikingů příliš dokonalé, spíš hospodské typy.\"): target ~105 Hz, picked 2026-12-04205453-s2610 #0 at 101 Hz. 2026-12-04: room 17 (DRAKAR) — viking8, who hisses at the sniggering viking7 to shut up and then whacks him with a cry. Czech: hissed through the teeth, barely voiced (fragments ~84-146 Hz); the cry 214 Hz. Previews of seed 1707: 90 / 106 / 214 Hz (#0 with an erratic 29 st range); picked #1. One design run (148 credits). 2026-12-18: the owner wants him louder in English: +4 dB over the Czech loudness match.",
+      "approved": {
+        "version": 2,
+        "at": "2026-12-04T21:03:11.541Z"
+      },
+      "post": {
+        "gainDb": 4,
+        "matchCzech": true
+      }
+    },
+    "dragon-head": {
+      "version": 1,
+      "name": "FF4E dragon-head",
+      "description": "A man in his fifties with a deep, dark, woody bass voice. The carved dragon figurehead of a sunken Viking longship who has just had an identity crisis: quick, even and matter-of-fact, then quietly philosophical. Natural and understated, not cartoonish. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "I always thought I was just a simple fishing boat. Nets, herring, the occasional storm. But today I learned the truth about myself. Well, it's never too late to change.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1708,
+      "generatedVoiceId": "xKo5o4PYpP7nTl9Gcgcp",
+      "voiceId": "xKo5o4PYpP7nTl9Gcgcp",
+      "note": "2026-12-04: room 17 (DRAKAR) — the longship's dragon figurehead (dr1-x-erik), answering the big fish's guesses about the ship's owner. Czech ~85 Hz, monotone (3 st), very fast (6.8 syl/s). Previews of seed 1708: 77 / 77 / 78 Hz (range 6.6 / 8.7 / 10 st); picked #0, the flattest and the fastest. One design run (~168 credits).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T21:03:12.704Z"
+      }
+    },
+    "god-honest": {
+      "version": 1,
+      "name": "FF4E god-honest",
+      "description": "An old man in his seventies with a deep, slow, hollow and booming voice, resonant and a little worn, darker and older than an ordinary baritone; not raspy. An ancient god sitting on a cloud, playing Battleship with another god like a grumpy old man playing a board game in the park: drawing out every call, solemn and a bit pompous, proud of his own honesty. Characterful and natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Miss! ... Hit. Hmm. Sank! Well! I start! Shall we play another one? I won, you sissy! Ha! I don't cheat. I never cheat. It was a mistake, probably... These clouds are getting cold, and you are taking forever. Come on, call your square, I haven't got all eternity. Well... actually, I have.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1901,
+      "generatedVoiceId": "5LcAO6WyBt7t6MOI3s9e",
+      "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+      "history": [],
+      "note": "2026-12-04: room 19 (LODE) — buh1, the honest one of the two gods playing Battleship on a cloud (b1-*: Miss / Hit / Sank, I won you sissy, I don't cheat). Czech ~100 Hz (voiced medians 98-132; up to 166 when indignant), drawn-out, slow calls (1.2-2.5 s for one word). An old, hollow, booming timbre to keep him apart from the big fish at the same pitch. Previews of seed 1901: 104 / 93 / 102 Hz (all slow, 33-36 s); picked #0, the closest to the Czech pitch and the widest range (22 st); #2 garbled a phrase. One design run (~300 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T22:47:57.150Z"
+      }
+    },
+    "god-cheater": {
+      "version": 1,
+      "name": "FF4E god-cheater",
+      "description": "An old man in his sixties with a hoarse, scratchy, wheezy and slightly nasal voice, mid-pitched and often half-whispered; thinner and higher than an ordinary baritone, not deep, not warm. A sly, petulant god sitting on a cloud, playing Battleship and cheating, like a cranky old man at a board game in the park: muttering his answers, snickering when he wins, whining and accusing when he loses. Characterful and natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Miss. Miss! Hit... Sank. He, he, he... I won! Shall we try it again? You already tried this! You already said this! There can't be a miss on this space. You cheat! I have tried this, and you said miss! Don't look at me like that, I saw it with my own eyes. Everybody knows you move your little ships around when I'm not looking.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 1902,
+      "generatedVoiceId": "09hbkgmacU5Fp8ogMwRK",
+      "voiceId": "09hbkgmacU5Fp8ogMwRK",
+      "history": [],
+      "note": "2026-12-04: room 19 (LODE) — buh2, the cheating god (b2-*: You cheat!!!, You already said this!, He-he-he... I won!). Czech: hoarse and mostly unvoiced (half of the lines have no pitch at the standard threshold); where voiced ~110-175 Hz, median ~125, whiny when accusing (156), cackling 158. Previews of seed 1902: 166 / 143 / 204 Hz; picked #1, the closest to the Czech pitch. A hoarse, wheezy, thinner timbre than the honest god. One design run (~330 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T22:47:54.819Z"
+      }
+    },
+    "elevator-old-man": {
+      "version": 1,
+      "name": "FF4E elevator-old-man",
+      "description": "An old man in his seventies with a high, thin, reedy and crackly voice that keeps breaking into a wavering falsetto, clearly higher than an ordinary man's voice; not warm, not deep, not raspy-low. A lonely, cranky old man living in the elevator houses of a sunken city: in one he hoots and wails like a would-be ghost to get the visitors' attention; in another he is shrill and jumpy, shooing away the fish who crowd him and threatening to scream. A plain, characterful old man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Hoo, hooooo, hoooo... I'm over heeeere... Hoooo, if you want, I'll tell you how to solve all the levels... Hooo, I know why the city sank! Why isn't anyone paying attention to me? Hush, hush! Don't come near! I'll scream if you touch me. Help! Leave me alone and get lost! Yuck, don't nibble me! I'll initiate a dark ritual!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 2001,
+      "generatedVoiceId": "Y6q39dKIuW2Xbj9PvGhD",
+      "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+      "history": [],
+      "note": "2026-12-04: rooms 20 (ZDVIZ1) and 28 (ZDVIZ2) — the old man (dedek) of the city's elevator houses: in room 20 he hoots like a would-be ghost for attention (zd1-x-huhu*), in room 28 he shoos the crowding fish away and threatens to scream (zd2-x-*). The same role in both rooms' scripts (dedek, subtitle colour l) and an overlapping Czech pitch, so one voice. Czech: room 20 ~214-315 Hz, slow wailing; room 28 ~200-350 Hz, shrill, cracking, half unvoiced. Previews of seed 2001: 272 / 166 / 298 Hz; picked #0, the closest to the Czech (~250-290) and lively; #2 dropped a word, #1 far too low and slow. One design run (~330 credits).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-04T23:24:24.663Z"
+      }
+    },
+    "city-ruler": {
+      "version": 5,
+      "name": "FF4E city-ruler",
+      "description": "A big, heavy-set man in his fifties with a VERY DEEP, low bass voice, far deeper than an ordinary man: broad, wide and resonant, filling the room. He articulates every word crisply and precisely, clipped and sharp, never mumbling; the voice is clear and dry, not raspy, not husky, not breathy. The vain, pompous ruler of a small sunken city, talking in person: smug, self-satisfied, absolutely sure everything is under control. Present-day and natural: no announcer tone, no old radio cadence, no loudspeaker sound. Neutral American accent. Modern, clear, close recording.",
+      "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 3602,
+      "generatedVoiceId": "eheQ6OrMpl7Z1dvO9rDX",
+      "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E city-ruler",
+          "description": "A man in his fifties with a resonant, slightly nasal, mid-range official voice, a little higher than an ordinary baritone; not warm, not raspy, not deep. The giant stone head of a sunken city's ruler that still reads out the municipal announcements over the public address system, centuries after the city sank: slow, measured and bureaucratically cheerful, like a provincial town hall loudspeaker, pompous and absolutely sure everything is under control. Characterful and natural, not a polished voice actor. Neutral American accent. Clean recording.",
+          "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 2101,
+          "generatedVoiceId": "9MKMqucwYGREiDmteiaZ",
+          "voiceId": "9MKMqucwYGREiDmteiaZ",
+          "note": "2026-12-04: rooms 21 (VITEJTE1) and 24 (DIRY) — the giant stone head of the sunken city's ruler (vladce), still reading out municipal announcements (vit-hs-*) and, in DIRY, two-part hints (dir-hs-*); the same character and face machine in both rooms. He also plays both parties of the sword advert (vit-hs-reklama1-5; the Czech uses the same actor, 127-172 Hz). Czech: ~131-143 Hz in VITEJTE1, ~146-170 in DIRY, narrow range (5-9 st), slowish (3-4 syl/s): an official PA announcer. Previews of seed 2101: 163 / 149 / 119 Hz (range 15 / 11 / 31 st); picked #1, the closest pitch and the narrowest, most announcer-like range. One design run (~440 credits).",
+          "retired": "2026-12-04T23:00:17.827Z"
+        },
+        {
+          "version": 2,
+          "name": "FF4E city-ruler",
+          "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person with a natural, present-day conversational voice, slightly nasal, a little higher than an ordinary baritone. Smug, self-satisfied and absolutely sure everything is under control, with a petty bureaucrat's fussiness. Speaks like a real person in the room: no announcer or broadcaster tone, no old-fashioned radio or newsreel cadence, no loudspeaker or public-address sound, no vintage microphone. Characterful and natural, not a polished voice actor. Neutral American accent. Modern, clean, close recording.",
+          "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 3302,
+          "generatedVoiceId": "B6yjBUNKbdenjKA6cv4i",
+          "voiceId": "B6yjBUNKbdenjKA6cv4i",
+          "note": "2026-12-04 redesign after the user's review (\"city-ruler sounds too much like 60' radio voice\"; and the jukebox head now uses this voice too): no announcer/PA wording; a pompous ruler talking in person. In use: 2026-12-04225913-s3302 #0 162 Hz; alternative with samples: 2026-12-04225913-s3302 #1 168 Hz. ",
+          "retired": "2026-12-04T23:04:37.695Z"
+        },
+        {
+          "version": 3,
+          "name": "FF4E city-ruler",
+          "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person with a natural, present-day conversational voice: a LOW, full baritone, clearly deeper than an ordinary male voice, not nasal, not high. Smug, self-satisfied and absolutely sure everything is under control, with a petty bureaucrat's fussiness. Speaks like a real person in the room: no announcer or broadcaster tone, no old-fashioned radio or newsreel cadence, no loudspeaker or public-address sound. Characterful and natural, not a polished voice actor. Neutral American accent. Modern, clean, close recording.",
+          "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 3401,
+          "generatedVoiceId": "1ONvBcngHlpHk8PtNODW",
+          "voiceId": "1ONvBcngHlpHk8PtNODW",
+          "note": "2026-12-04: v3, lower after the user's review (\"i think we need to put the voice lower\"; v2 was ~162 Hz): in use 2026-12-04230314-s3401 #0 125 Hz; alternative with samples 2026-12-04230332-s3402 #0 139 Hz. ",
+          "retired": "2026-12-04T23:20:04.166Z"
+        },
+        {
+          "version": 4,
+          "name": "FF4E city-ruler",
+          "description": "A vain, pompous man in his fifties, the ruler of a small sunken city, talking in person. A DEEP, broad, resonant bass-baritone with a wide, full sound and lively, expressive intonation; crisp, sharp and precise diction with a bright, cutting edge on the consonants; not raspy, not husky, not muffled, not nasal. Smug, self-satisfied and absolutely sure everything is under control. Speaks like a real person in the room, present-day: no announcer or broadcaster tone, no old-fashioned radio cadence, no loudspeaker sound. Characterful and natural. Neutral American accent. Modern, crisp, close recording.",
+          "designText": "Welcome to our city - the city of unlimited opportunities. Citizens, please remain calm. There is no imminent danger. The sinking of the northern part of our island is only temporary. We have the situation completely under control. The City Court kindly invites you to the annual town festival of interrogations and executions. Proper attire required. Come visit our seafood restaurant located at the Main Square... Oh, excuse me.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 3502,
+          "generatedVoiceId": "Q6g4BiqYxVXWcV74B7rm",
+          "voiceId": "Q6g4BiqYxVXWcV74B7rm",
+          "note": "2026-12-05: v4 after the user's review (\"even deeper ... crispier and sharper and wider\"; v3 was ~125 Hz): deep, broad bass-baritone, crisp sharp diction, not raspy. In use 2026-12-04231858-s3502 #0 134 Hz (range 20.8 st); alternative with samples 2026-12-04231838-s3501 #0 141 Hz. ",
+          "retired": "2026-12-04T23:21:52.299Z"
+        }
+      ],
+      "note": "2026-12-05: v5: depth first, crispness only in the diction (v4 at 134 Hz was higher than wanted). In use 2026-12-04232045-s3602 #0 96 Hz (range 15 st); other deep preview with samples: 2026-12-04232026-s3601 #2 109 Hz. ",
+      "approved": {
+        "version": 5,
+        "at": "2026-12-04T23:35:56.839Z"
+      }
+    },
+    "sleepy-crab": {
+      "version": 1,
+      "name": "FF4E sleepy-crab",
+      "description": "A man in his forties with a high, thin, scratchy and nasal voice, clearly higher than an ordinary man's voice, tight and pinched; not deep, not warm, not booming. A grumpy crab who has just been woken from his nap among the corals: sleepy, irritable and cranky, grumbling at the fish who poke around him, snapping when they touch him, yelping when he tumbles down. Like a cranky neighbor woken in his armchair. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Mmm... who is waking me up? Leave me alone, I am sleeping here! What do you want from me?!? Can't a crab get a little peace and quiet around here? Every time I close my eyes, somebody comes swimming by. Don't touch me! Ouch. Go away. Go on, shoo! I was having such a nice dream.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 3002,
+      "generatedVoiceId": "9lLx4azyl8Jja2x4ksQv",
+      "voiceId": "9lLx4azyl8Jja2x4ksQv",
+      "history": [],
+      "note": "2026-12-06: room 30 (RECYCLED) — the grumpy crab (krab, re-k-*) the fish wake from his nap: groggy, snapping, yelping when he falls. Czech: ~210-225 Hz, hoarse, half of the lines unvoiced. Seed 3001 (hoarse, gravelly, groggy first): 147 / 76 / 119 Hz, far too low; seed 3002 (high, thin, scratchy, nasal first): 206 / 167 / 235 Hz; picked #0, the closest to the Czech. Two design runs (536 credits) and three samples (51).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-06T22:00:17.343Z"
+      }
+    },
+    "pearl-clam": {
+      "version": 1,
+      "name": "FF4E pearl-clam",
+      "description": "A plump middle-aged woman with a low, husky, smoky alto voice, deeper than an ordinary woman's voice, slow and lazy; not bright, not girlish. A huge, lazy and stingy giant clam guarding her pearls: smug and drawling, she turns down every request with a slow, flat, drawn-out refusal, without even looking up. Like a bored, heavy-lidded landlady who won't lend you a thing. A plain, characterful woman, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Nope. Nooope. Not a chance, sweetie. These pearls are mine, every last one of them, and I'm not lending a single one to anybody. One more pearl, she says. Hmm... no. I said nope. Go and find your own clam, darling. Now let me get back to my nap. Nope, nope, nope.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 3601,
+      "generatedVoiceId": "Ty4vglJMVkhhaTXYU0fx",
+      "voiceId": "Ty4vglJMVkhhaTXYU0fx",
+      "history": [],
+      "note": "2026-12-06: room 36 (JEDNICKY) — the giant clam (perlorodka) who refuses the little fish every pearl with one word, jed-x-nedam (\"Nope.\"). A woman: the little fish calls her \"má drahá přítelkyně\". Czech: 197 Hz, very slow and drawn out. Seed 3601: 195 / 170 / 166 Hz; picked #0, the closest to the Czech and word-perfect. One design run (263 credits); she has a single line, so one sample (6).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-06T22:00:19.632Z"
+      }
+    },
+    "jellyfish": {
+      "version": 1,
+      "name": "FF4E jellyfish",
+      "description": "A heavy-set middle-aged woman with a low, full, slightly husky voice, lower than an ordinary woman's voice; not bright, not girlish. A plump jellyfish jogging in place to lose weight: out of breath, sweaty and cranky, snapping at the nosy fish who stare at her. A plain, characterful woman, like a tired regular at a neighbourhood gym, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Huff... huff... I am jogging to lose weight, you fools! What are you staring at? Never seen a lady exercise before? Two more laps... huff... and then a salad. Just a small one. Go on, swim along, there is nothing to see here. Oh, my poor legs. All of them.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 4301,
+      "generatedVoiceId": "Vu4vljyKwE6KbDf6ZLYo",
+      "voiceId": "Vu4vljyKwE6KbDf6ZLYo",
+      "history": [],
+      "note": "2026-12-07: room 43 (SMETAK) — the plump jellyfish (meduza) jogging in place, who snaps at the fish philosophising about her: sm-x-meduza (\"I am jogging to lose weight, you fools!\"). A woman (\"abych zhubla\"). Czech: 185 Hz, slow (2.3 syl/s). Seed 4301: 192 / 227 / 227 Hz; picked #0, the closest to the Czech and word-perfect. One design run (256 credits); she has a single line, so one sample (26).",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:08:08.289Z"
+      }
+    },
+    "silver-parrot": {
+      "version": 1,
+      "name": "FF4E silver-parrot",
+      "description": "A wiry old man in his sixties with a dry, scratchy, croaking mid-range voice, only a little higher than an ordinary man's voice, often breaking into a harsh, raspy croak; not deep, not warm, not smooth, not falsetto. He plays the rude stuffed parrot of an old pirate captain, Polly, who heckles anyone who comes near: sarcastic, cranky and cheeky, rolling every R like a pirate. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Polly wants a crrracker! Crrruel, crrruel, crrruel Captain Silverrr... Don't push me! You're too fat to make it thrrrough. Trrreasure, you fools... Beat it, sirrr. Leave me alone and get lost! Trrricky prrroblem, isn't it? And it's currrtains forrr you! Ay... caramba!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 4502,
+      "generatedVoiceId": "FQaznowPxvBJG1YbHWwv",
+      "voiceId": "FQaznowPxvBJG1YbHWwv",
+      "history": [],
+      "note": "2026-12-07: room 45 (KAJUTA1) — Polly, the stuffed parrot in the first mate's cabin, who heckles the fish with rolled Rs (\"Crrruel Captain Silverrrr...\", \"Polly wants a crrracker!\"). Not the German orderly parrot of room 11 (\"parrot\", kept in Czech): a different bird speaking English. Czech: a man croaking, mostly unvoiced (the pitch tracker finds voice on 7 of 16 lines, 123-162 Hz), a very wide range (29-37 st). Seed 4501: 276 / 294 / 269 Hz; seed 4502 (\"only a little higher than an ordinary man's voice\", \"not falsetto\"): 302 / 286 / 269 Hz, the shouted design text keeps it high. Picked 4502 #2: the lowest, the widest range (31.8 st, like the Czech) and word-perfect. Two design runs (536 credits); three samples (79). Its rolled-R lines are unchecked.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:08:23.733Z"
+      }
+    },
+    "captain-skull": {
+      "version": 1,
+      "name": "FF4E captain-skull",
+      "description": "An old man in his sixties with a dry, hollow, slightly creaky mid-low voice, a little nasal and worn; not deep, not booming, not warm. He plays the talking skull of a dead pirate captain lying in his old cabin, with a scarf tied over one empty eye socket: chatty, vain and a bit sorry for himself, rambling to visitors in a confiding, gossipy tone. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "Have you seen my eye anywhere? This scarf is very important, you know. After that unfortunate accident with a teaspoon, I have a completely different view of the world. Why do I even have to be here? See my facial muscles at work? Not bad for a skeleton, is it?",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5001,
+      "generatedVoiceId": "5K1i56ntdHoa4bF6uICy",
+      "voiceId": "5K1i56ntdHoa4bF6uICy",
+      "note": "2026-12-07: room 50 (VLADOVA) — the talking skull in the captain's cabin, a scarf over its empty eye socket, chattering to the fish (vl-leb-kecy0-4). Czech: 108-125 Hz (median ~118), 9-18 st, unhurried. Seed 5001: 99 / 159 / 130 Hz, all word-perfect. Picked #2: 130 Hz, 14.4 st, the nearest to the Czech that stays clear of the big fish (~100 Hz). One design run (~270 credits); three samples (145).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:05:40.896Z"
+      }
+    },
+    "ship-hook": {
+      "version": 1,
+      "name": "FF4E ship-hook",
+      "description": "A man in his fifties with a slow, drawling mid-range voice, a little nasal and hoarse, somewhat higher than an ordinary baritone; not deep, not booming, not warm. He plays the old iron boat hook hanging on the wall of a sunken pirate captain's cabin, who chimes in to finish somebody else's sentence: slow, drawn-out and dim, very pleased with himself. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "...and nets! Boats and nets, that's what I pull up. Boats... and nets. Nobody ever asks the hook, but I know a thing or two about nets. Big nets, small nets, old nets full of holes... and nets!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5012,
+      "generatedVoiceId": "yxl5kRFuKzmLRo4rTG9w",
+      "voiceId": "yxl5kRFuKzmLRo4rTG9w",
+      "note": "2026-12-07: room 50 (VLADOVA) — the boat hook on the cabin wall, which finishes the big fish's sentence (vl-x-site, '... and nets!'). Czech: 116 Hz, a wide 20.6 st, very slow and drawn out. Seed 5011 (mid-low): 108 / 108 / 91 Hz, too near the big fish; seed 5012 ('mid-range, a little nasal, somewhat higher than an ordinary baritone'): 122 / 144 / 119 Hz. Picked 5012 #2: 119 Hz, 15.8 st. Two design runs; one sample (11).",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-07T15:41:08.899Z"
+      }
+    },
+    "escargot": {
+      "version": 2,
+      "name": "FF4E escargot",
+      "description": "An adult cartoon voice actor doing a tiny, high-pitched, squeaky critter voice, like a small cartoon snail: bright, nasal and a little chirpy. Playing one of a gang of snails who cannot stand being called mere snails: prissy, offended, know-it-all, drawing out every word in a sing-song, mocking tone. Characterful, not polished. Neutral American accent. Clean recording.",
+      "designText": "Snails? You mean escargots, don't you? We are not just any snails, thank you very much. We are escargots, the finest in the whole sea, and we expect to be addressed properly. Escargots!",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5031,
+      "generatedVoiceId": "TUhY959eOV6Ai5GzoSdN",
+      "voiceId": "TUhY959eOV6Ai5GzoSdN",
+      "history": [
+        {
+          "version": 1,
+          "name": "FF4E escargot",
+          "description": "A fussy middle-aged man with a light, thin, nasal tenor voice that swoops up into an affected falsetto, clearly higher than an ordinary man's voice; not deep, not warm. He plays one of a group of snails in a pirate's hideout, a snobbish pedant who cannot stand being called a mere snail: prissy, offended and condescending, drawing out every word. A plain, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+          "designText": "You mean escargots, don't you? Snails, indeed! We are escargots, if you please. One does not simply call us snails. Escargots! Honestly, the manners of fish these days... Escargots, my dear, escargots.",
+          "designModel": "eleven_ttv_v3",
+          "designSeed": 5021,
+          "generatedVoiceId": "ZeW6vvuur7VOtfuRBFJ6",
+          "voiceId": "ZeW6vvuur7VOtfuRBFJ6",
+          "note": "2026-12-07: room 51 (MAPA) — one of the nine snails in Silver's hideout, who corrects the small fish's 'snails' (map-x-hlemyzdi, 'You mean escargots, don't you?'). Czech: 253 Hz with a very wide 26.8 st, slow: an affected, swooping voice. Seed 5021: 223 / 199 / 214 Hz, all saying 'escargots' (Whisper writes 'escargoes'). Picked #0: 223 Hz, 29.9 st, the nearest to the Czech. One design run; one sample (18).",
+          "retired": "2026-12-07T15:51:07.089Z"
+        }
+      ],
+      "crowd": [
+        {
+          "generatedVoiceId": "BQvgHq9XalqBvxHp9M7D",
+          "note": "design run 2026-12-07154557-s5031, preview 1"
+        },
+        {
+          "generatedVoiceId": "nNyt1nCPOpBETUonRkyo",
+          "note": "design run 2026-12-07154557-s5031, preview 2"
+        }
+      ],
+      "approved": {
+        "version": 2,
+        "at": "2026-12-07T15:51:07.150Z"
+      },
+      "note": " 2026-12-07: owner asked for a crowd of several kid-like voices. Child voices are blocked by ElevenLabs, so an adult squeaky cartoon-critter design (seed 5031: 356 / 334 / 345 Hz); preview 0 is the voice and previews 1 and 2 its crowd, mixed by crowdMix. The owner heard the crowd mix and approved the three voices together."
+    },
+    "robodog": {
+      "version": 1,
+      "name": "FF4E robodog",
+      "description": "A man in his forties with a flat, level, slightly nasal and tinny mid-range voice, a little higher than an ordinary baritone; not deep, not warm, not raspy. He plays a robot dog guarding a dark corridor, a cybernetic toy with a shady past: speaking slowly in a dull, even monotone, every word evenly spaced, deadpan and innocent, playing down his crimes. A plain, characterful man doing a robot, natural, not a polished announcer. Neutral American accent. Clean recording.",
+      "designText": "Don't listen to them, player. They're only teasing. I am but a humble cybernetic toy. Though originally I was to be a lawn-mower. And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 5031,
+      "generatedVoiceId": "jErm8O6XzUfnh2HiIVtt",
+      "voiceId": "jErm8O6XzUfnh2HiIVtt",
+      "note": "2026-12-07: room 56 (CHODBA) — the robot dog in the dark corridor, a 'humble cybernetic toy' with a shady past (Cuba, a murder, a control rod), who answers the fishes' ROBODOG banter (ch-r-*). Czech: 101-114 Hz (median ~107), a very narrow 1.5-6 st monotone, slow. Seed 5031: 117 / 126 / 119 Hz, all word-perfect. Picked #2: 119 Hz with the narrowest range (11.4 st), clear of the big fish (~100 Hz) by its flat, tinny timbre. One design run; three samples (108). 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Zarvox (a flat robot monotone (0.2 st) like the Czech), rendered locally. 2026-12-18: the owner prefers Fred for both robots; switched from Zarvox.",
+      "history": [],
+      "local": {
+        "voice": "Fred"
+      },
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:34:08.659Z"
+      }
+    },
+    "grumpy-computer": {
+      "version": 1,
+      "name": "FF4E grumpy-computer",
+      "description": "A man in his forties with a flat, cold, light mid-high voice, a little nasal, clearly higher than an ordinary man's voice; not deep, not warm, not raspy. He plays an old computer whose circuits are full of fish, which he has always hated: speaking very slowly in a dull, sour monotone, dragging out every word with weary disgust, a resentful machine. A plain, characterful man, natural, not a polished announcer. Neutral American accent. Clean recording.",
+      "designText": "Fish. I've always hated them. Slimy, wet, flapping things, dripping all over my motherboard. I was built to calculate, not to look after a pair of fish. And now my circuits are overloaded with them. Every bus, every register, every last byte of memory... full of fish. Disgusting.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 6902,
+      "generatedVoiceId": "Uwzen6lZnlTc3JyEH6CN",
+      "voiceId": "Uwzen6lZnlTc3JyEH6CN",
+      "note": "2026-12-07: room 69 (PUZZLE) — the computer the fish are stuck inside, who answers the small fish ('Computers. They've always fascinated me...') with his mirror line pz-x-pocitac ('Fish. I've always hated them...'), the screen wobbling as he talks. Czech: 156 Hz, a very narrow 3.6 st monotone, very slow (2.4 syl/s). Seed 6901 ('a little higher than an ordinary baritone'): 123 / 97 / 123 Hz, too low; seed 6902 ('light mid-high, a little nasal, clearly higher than an ordinary man'): 115 / 107 / 134 Hz. Picked 6902 #2: 134 Hz, 14 st, the closest to the Czech, word-perfect. Two design runs. 2026-12-08: the owner wants a robot; the redesign (seed 6903) cannot be picked until the monthly voice-edit limit resets, and he will not pay for more, so the robot is a local effect on this voice instead (ring modulator 50 Hz at 0.8 plus a 7 ms metallic comb); the sample stays word-perfect through it. Tunable on the Acoustics page. 2026-12-18: out of ElevenLabs voice edits, the owner asked for a robot voice without ElevenLabs: macOS say voice Fred (the classic computer voice; the ElevenLabs ring-modulator post is dropped), rendered locally.",
+      "history": [],
+      "local": {
+        "voice": "Fred"
+      },
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:18:59.321Z"
+      }
+    },
+    "disk-cockroach": {
+      "version": 1,
+      "name": "FF4E disk-cockroach",
+      "description": "A man in his fifties with a croaky, creaky, gurgling mid-range voice full of vocal fry, a little higher than an ordinary baritone and a little muffled; not deep, not booming, not warm. He plays a tiny cockroach living on a giant floppy disk: cocky and stubborn when pushed around, then whiny and grumpy when trodden on. A plain, rough, characterful man, natural, not a polished voice actor. Neutral American accent. Clean recording.",
+      "designText": "You won't move me easily! Go on, push all you like, I've lived on this disk since before you were hatched. Oops! Darn! Hey, watch where you're putting your fins... Ow. Ouch! All right, all right, that was smart, I'll give you that. Now leave me alone, will you? A bug needs his rest.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": 7001,
+      "generatedVoiceId": "NTujrbmsvGHd239sQ7zT",
+      "voiceId": "NTujrbmsvGHd239sQ7zT",
+      "note": "2026-12-07: room 70 (DISKETA) — the cockroach on the giant floppy disk (talker 120: disk-x-nepohnes, mazany, jejda, au, uzne), cocky, then squeaking when trodden on; the big fish threatens to break off its pins. Czech: no measurable pitch at all (no voiced frames; energy below ~600 Hz in ~50 Hz pulses): a creaky, croaking vocal-fry voice. Seed 7001: 204 / 137 / 235 Hz, #0 and #2 bright and cartoonish. Picked #1: 137 Hz, the creakiest (32% voiced frames, against 47 / 38%), clear of the big fish (~100 Hz). One design run.",
+      "history": [],
+      "approved": {
+        "version": 1,
+        "at": "2026-12-07T15:38:16.015Z"
+      }
+    },
+    "both": {
+      "version": 1,
+      "name": "FF4E small (both fish)",
+      "description": "A young woman in her twenties with a bright, clear, fairly high voice. Quick, lively and cheeky, with a playful sarcastic streak and lots of natural pitch movement. Spontaneous, expressive, conversational delivery, like a seasoned voice actor in a classic animated adventure game. Neutral American accent. Clean, close-miked studio recording.",
+      "designText": "What was that? Hey, wait for me, I'm going with you! Oh, stop it. Humans call it a backspace key. Wow, you moved it! I could never do that! Thanks, now I can go with you.",
+      "designModel": "eleven_ttv_v3",
+      "designSeed": null,
+      "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+      "crowd": [
+        {
+          "speaker": "big",
+          "note": "the big fish says it with her"
+        }
+      ],
+      "note": "2026-12-18: lines the two fish say together (talker 3/50: ob-o-*, smrt-x-obe, z-o-blahoprejeme). The small fish's voice with the big fish's mixed over it (crowd speaker, no new voice). Composed only of approved voices, so approved with them.",
+      "approved": {
+        "version": 1,
+        "at": "2026-12-18T16:37:25.447Z"
+      }
+    }
+  }
+}

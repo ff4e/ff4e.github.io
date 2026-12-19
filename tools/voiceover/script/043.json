@@ -1,0 +1,347 @@
+{
+  "room": 43,
+  "name": "SMETAK",
+  "lines": {
+    "sm-m-prolezame": {
+      "speaker": "small",
+      "cz": "Už šestou místnost prolézáme smetiště.",
+      "text": "We've been crawling through this dump for six levels now.",
+      "tagged": "[wearily] We've been crawling through this dump for six levels now.",
+      "czSec": 3.25,
+      "note": "Czech: a little loud, even: weary"
+    },
+    "sm-v-jine0": {
+      "speaker": "big",
+      "cz": "Tohle je obzvlášť vydařené.",
+      "text": "This one is a particularly fine dump.",
+      "tagged": "[dryly] This one is a particularly fine dump.",
+      "czSec": 2.51,
+      "note": "Czech: quiet (z -1.3): dry irony"
+    },
+    "sm-v-jine1": {
+      "speaker": "big",
+      "cz": "Ba ne, mám pocit, že tohle je něčím zvláštní.",
+      "text": "But no, I think that there is something strange about it.",
+      "tagged": "[thoughtfully] But no, I think that there is something strange about it.",
+      "czSec": 3.58,
+      "note": "Czech: slow-ish, even: thoughtful"
+    },
+    "sm-v-jine2": {
+      "speaker": "big",
+      "cz": "Ne, myslím, že tu je něco, co není nikde jinde.",
+      "text": "No, I think there's something here you won't find anywhere else.",
+      "tagged": "[intrigued] No, I think there's something here you won't find anywhere else.",
+      "czSec": 3.67,
+      "note": "Czech: even: intrigued"
+    },
+    "sm-v-budik": {
+      "speaker": "big",
+      "cz": "Podívej se na ten budík. Nepřipomíná ti něčím dudlík?",
+      "text": "Look at that alarm clock. Doesn't it look a little like a pacifier?",
+      "tagged": "[amused] Look at that alarm clock. Doesn't it look a little like a pacifier?",
+      "czSec": 4.64,
+      "note": "Czech: high and loud for him (z +1.5 / +1.9), a pause before the question: amused"
+    },
+    "sm-m-normalni": {
+      "speaker": "small",
+      "cz": "Jsi normální?",
+      "text": "Do you feel all right?",
+      "tagged": "[bluntly] Do you feel all right?",
+      "czSec": 1.93,
+      "note": "Czech: loud (z +1.6), slow, narrow: blunt"
+    },
+    "sm-m-kramy0": {
+      "speaker": "small",
+      "cz": "Tady je ale krámů.",
+      "text": "This is a pile of garbage.",
+      "tagged": "[glumly] This is a pile of garbage.",
+      "czSec": 1.89,
+      "note": "Czech: low (z -1.8), very narrow: glum",
+      "gainDb": 5
+    },
+    "sm-m-kramy1": {
+      "speaker": "small",
+      "cz": "Tady muselo ztroskotat vetešnictví.",
+      "text": "This must be the wreck of a junk shop.",
+      "tagged": "[wryly] This must be the wreck of a junk shop.",
+      "czSec": 2.54,
+      "note": "Czech: low, wide (z +1.6): wry",
+      "gainDb": 3
+    },
+    "sm-v-kramy2": {
+      "speaker": "big",
+      "cz": "Tady je to horší než v ropné skvrně.",
+      "text": "It's worse here than in an oil spill.",
+      "tagged": "[disgusted] It's worse here than in an oil spill.",
+      "czSec": 3.01,
+      "note": "Czech: high (z +2.1), very wide (z +2.2), loud, slow: disgusted"
+    },
+    "sm-v-kramy3": {
+      "speaker": "big",
+      "cz": "Tady je ale svinstva.",
+      "text": "There is so much filth here.",
+      "tagged": "[grumbling] There is so much filth here.",
+      "czSec": 1.75,
+      "note": "Czech: quick (z +1.4): grumbling",
+      "gainDb": 2
+    },
+    "sm-v-lod": {
+      "speaker": "big",
+      "cz": "Vidíš tu loďku?",
+      "text": "Can you see that boat?",
+      "tagged": "[quietly] Can you see that boat?",
+      "czSec": 1.52,
+      "note": "Czech: very quiet (z -2.1), narrow (z -1.5): quiet",
+      "gainDb": 4
+    },
+    "sm-m-dedek": {
+      "speaker": "small",
+      "cz": "Tu s tím dědkem?",
+      "text": "The one with that old man?",
+      "tagged": "[curious] The one with that old man?",
+      "czSec": 1.85,
+      "note": "Czech: narrow, slow: curious"
+    },
+    "sm-v-charon": {
+      "speaker": "big",
+      "cz": "To je starý Cháron, převozník mrtvých.",
+      "text": "It's old Charon, ferryman of the dead.",
+      "tagged": "[solemnly] It's old Charon, ferryman of the dead.",
+      "czSec": 3.72,
+      "note": "Czech: very slow (z -2.1), narrow, a pause after Charon: solemn"
+    },
+    "sm-m-codela": {
+      "speaker": "small",
+      "cz": "A co dělá na smetišti?",
+      "text": "And what is he doing in a dump?",
+      "tagged": "[puzzled] And what is he doing in a dump?",
+      "czSec": 2.08,
+      "note": "Czech: wide (z +1.4): puzzled"
+    },
+    "sm-v-duchodce0": {
+      "speaker": "big",
+      "cz": "Asi je z něj dneska důchodce.",
+      "text": "He's probably retired.",
+      "tagged": "[amused] He's probably retired.",
+      "czSec": 2.35,
+      "note": "Czech: high (z +1.5), wide (z +1.6), quiet: amused"
+    },
+    "sm-v-duchodce1": {
+      "speaker": "big",
+      "cz": "Mrtvoly nevynášely dost, tak se s mladým dali na odpadky.",
+      "text": "Corpses didn't pay, so he and the kid went into recycling.",
+      "tagged": "[dryly] Corpses didn't pay, so he and the kid went into recycling.",
+      "czSec": 3.97,
+      "note": "Czech: narrow (z -1.1), loud, quick (z +1.4): dry"
+    },
+    "sm-v-sbirka": {
+      "speaker": "big",
+      "cz": "Vidíš tu sbírku neužitečností, podivností a odpadků... Všechno to kdysi byly užitečné věci, které někdo pracně vyrobil.",
+      "text": "Can you see that collection of useless stuff, weird objects and refuse... They were all useful things once, painstakingly made by someone.",
+      "tagged": "[philosophically] Can you see that collection of useless stuff, weird objects and refuse... They were all useful things once, painstakingly made by someone.",
+      "czSec": 9.57,
+      "note": "Czech: low, narrow, a pause after the list: philosophical"
+    },
+    "sm-m-namaloval": {
+      "speaker": "small",
+      "cz": "Nebo namaloval.",
+      "text": "Or painted.",
+      "tagged": "[brightly] Or painted.",
+      "czSec": 1.46,
+      "note": "Czech: high (z +1.5), quick: a bright addition"
+    },
+    "sm-v-marnost": {
+      "speaker": "big",
+      "cz": "Je to všechno marnost, jako ta medúza.",
+      "text": "All is vanity, like that jelly-fish over there.",
+      "tagged": "[gravely] All is vanity, like that jelly-fish over there.",
+      "czSec": 3.09,
+      "note": "Czech: low (z -1.3): grave"
+    },
+    "sm-m-proc": {
+      "speaker": "small",
+      "cz": "Proč?",
+      "text": "Why?",
+      "tagged": "[flatly] Why?",
+      "czSec": 1.06,
+      "note": "Czech: very quiet (z -2.1), very slow (z -1.9), flat: unimpressed"
+    },
+    "sm-v-podivej": {
+      "speaker": "big",
+      "cz": "Podívej se na ni. Běží stále vpřed a zůstává na místě. Není to snad nejkrásnější příklad toho, o čem jsem mluvil?",
+      "text": "Just look at it. It keeps running forward but stays in one place. Isn't it the most fitting example of what I was speaking about?",
+      "tagged": "[earnestly] Just look at it. It keeps running forward but stays in one place. Isn't it the most fitting example of what I was speaking about?",
+      "czSec": 8.59,
+      "note": "Czech: quick, two pauses: an earnest little lecture"
+    },
+    "sm-x-meduza": {
+      "speaker": "jellyfish",
+      "cz": "Běhám, abych zhubla, vy troubové!",
+      "text": "I am jogging to lose weight, you fools!",
+      "tagged": "[panting, indignant] I am jogging to lose weight, you fools!",
+      "czSec": 5.25,
+      "note": "Czech: a woman, 185 Hz, slow (2.3 syl/s), even: out of breath and indignant",
+      "gainDb": -3
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "sm-m-prolezame",
+        "sm-v-jine0"
+      ],
+      "delays": [
+        22,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — uvod: addm(nah(15,30), prolezame), addv(random(5), jine + random(3))"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "sm-m-prolezame",
+        "sm-v-jine1"
+      ],
+      "delays": [
+        22,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — uvod: another answer (prolezame repeated for context)"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "sm-m-prolezame",
+        "sm-v-jine2"
+      ],
+      "delays": [
+        22,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — uvod: the third answer (prolezame repeated for context)"
+    },
+    {
+      "id": "clock",
+      "lines": [
+        "sm-v-budik",
+        "sm-m-normalni"
+      ],
+      "delays": [
+        0,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — looking at the alarm clock: addv(0, budik), addm(random(5), normalni) (50%)"
+    },
+    {
+      "id": "junk-a",
+      "lines": [
+        "sm-m-kramy0"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/smetak.ts — okramech: one of addm(random(10), kramy0 | kramy1), addv(random(10), kramy2 | kramy3)"
+    },
+    {
+      "id": "junk-b",
+      "lines": [
+        "sm-m-kramy1"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/smetak.ts — okramech"
+    },
+    {
+      "id": "junk-c",
+      "lines": [
+        "sm-v-kramy2"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/smetak.ts — okramech"
+    },
+    {
+      "id": "junk-d",
+      "lines": [
+        "sm-v-kramy3"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/smetak.ts — okramech"
+    },
+    {
+      "id": "boat-a",
+      "lines": [
+        "sm-v-lod",
+        "sm-m-dedek",
+        "sm-v-charon",
+        "sm-m-codela",
+        "sm-v-duchodce0"
+      ],
+      "delays": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — the boat moves: addv(random(7), lod), addm(dedek), addv(charon), addm(codela), then addv(random(7), duchodce + random(2))"
+    },
+    {
+      "id": "boat-b",
+      "lines": [
+        "sm-v-charon",
+        "sm-m-codela",
+        "sm-v-duchodce1"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — or from charon on, and the other answer"
+    },
+    {
+      "id": "collection",
+      "lines": [
+        "sm-v-sbirka",
+        "sm-m-namaloval"
+      ],
+      "delays": [
+        5,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — sbirka: addv(random(10), sbirka), addm(random(7), namaloval)"
+    },
+    {
+      "id": "vanity",
+      "lines": [
+        "sm-v-marnost",
+        "sm-m-proc",
+        "sm-v-podivej"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — the jellyfish jogging: addv(random(7), marnost), addm(random(7), proc), addv(random(7), podivej)"
+    },
+    {
+      "id": "jellyfish",
+      "lines": [
+        "sm-v-podivej",
+        "sm-x-meduza"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/smetak.ts — then the jellyfish: addd(random(7), meduza, 101) (podivej repeated for context)"
+    }
+  ]
+}

@@ -58,6 +58,7 @@
  * proved.
  */
 import { FFS_SAMPLE_RATE } from './ffs.js';
+import { boostVoices } from './voiceBoost.js';
 import { parseFfs2 } from './ffs2.js';
 import type { FftEntry } from '../data/fft.js';
 import type { AudioBackend, SoundBuffer } from './audioBackend.js';
@@ -104,5 +105,6 @@ export async function decodeFfs2(
       out.set(e.name, await backend.decodeSegment(ab, e.delka));
     }),
   );
+  boostVoices(out); // a few 1998 lines recorded too quietly (voiceBoost.ts)
   return out;
 }

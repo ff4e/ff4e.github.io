@@ -1,0 +1,499 @@
+{
+  "room": 4,
+  "name": "VRAK",
+  "lines": {
+    "vrak-v-vraky0": {
+      "speaker": "big",
+      "cz": "Ty vraky lodí jsou čím dál drzejší.",
+      "text": "These shipwrecks grow more and more arrogant.",
+      "tagged": "[grumbling] These shipwrecks grow more and more arrogant.",
+      "czSec": 4.74,
+      "note": "Czech: high for him (z +1.2), wide range, slow (rate z -1.2): a drawn-out grumble",
+      "gainDb": 2
+    },
+    "vrak-v-vraky1": {
+      "speaker": "big",
+      "cz": "Ty potopené lodě už mi jdou na nervy.",
+      "text": "These sunken ships really irritate me.",
+      "tagged": "[slightly annoyed] These sunken ships really irritate me.",
+      "czSec": 2.77,
+      "note": "Czech: louder (z +1.3), brisk (rate z +1.1): short, irritated"
+    },
+    "vrak-v-vraky2": {
+      "speaker": "big",
+      "cz": "Ach jo, zase se někde potopila loď. Už mám těch vraků dost!",
+      "text": "Oh my, another ship sank. I'm really fed up with these wrecks.",
+      "tagged": "[sighs] Oh my... another ship sank. I'm really fed up with these wrecks.",
+      "czSec": 6.18,
+      "note": "Czech: slow (rate z -1.2), 0.71 s pause after \"Ach jo\": a weary sigh, then fed up"
+    },
+    "vrak-m-vrak0": {
+      "speaker": "small",
+      "cz": "Podívej, jak nám poničily knihovničku!",
+      "text": "Look, it broke our bookcase!",
+      "tagged": "[dismayed] Look, it broke our bookcase!",
+      "czSec": 3.46,
+      "note": "Czech: high (z +0.9), loud: dismayed at the damage"
+    },
+    "vrak-m-vrak1": {
+      "speaker": "small",
+      "cz": "Podívej, rozbily nám poličky.",
+      "text": "Look, it smashed our shelves.",
+      "tagged": "[indignant] Look, it smashed our shelves!",
+      "czSec": 2.5,
+      "note": "Czech: high (z +1.3), loudest (z +2), wide range, brisk: indignant"
+    },
+    "vrak-m-vrak2": {
+      "speaker": "small",
+      "cz": "Podívej, vlezly nám až do knihovny.",
+      "text": "Look, it invaded our library.",
+      "tagged": "[indignant] Look, it invaded our library!",
+      "czSec": 2.67,
+      "note": "Czech: very wide range (23 st, z +1.8), brisk: indignant"
+    },
+    "vrak-m-kupovat0": {
+      "speaker": "small",
+      "cz": "To máš z toho, že kupuješ tolik knížek.",
+      "text": "See? You shouldn't have bought so many books.",
+      "tagged": "[smugly] See? You shouldn't have bought so many books.",
+      "czSec": 2.97,
+      "note": "Czech: low for her (z -1.3), narrow: a dry, told-you-so jab"
+    },
+    "vrak-m-kupovat1": {
+      "speaker": "small",
+      "cz": "To máš z toho, že koupíš každou knížku, kterou vidíš.",
+      "text": "That's what you get for buying every book you see.",
+      "tagged": "[teasing] That's what you get for buying every book you see.",
+      "czSec": 4.18,
+      "note": "Czech: widest range (30 st, z +2.8), slow: sing-song teasing"
+    },
+    "vrak-m-naco": {
+      "speaker": "small",
+      "cz": "Na co ti všechny jsou?",
+      "text": "Why do you need so many books?",
+      "tagged": "[incredulous] Why do you need so many books?",
+      "czSec": 1.75,
+      "note": "Czech: very high (z +3.3), quiet: an incredulous question"
+    },
+    "vrak-m-knihy0": {
+      "speaker": "small",
+      "cz": "Paranormální jevy.",
+      "text": "ESP",
+      "tagged": "[fondly] E.S.P.",
+      "czSec": 2.02,
+      "note": "Czech: loud (z +1.6), wider range: the first title, said with relish. Spelled with dots so it is read as letters"
+    },
+    "vrak-m-knihy1": {
+      "speaker": "small",
+      "cz": "Život po životě.",
+      "text": "Life after life.",
+      "tagged": "Life after life.",
+      "czSec": 1.78,
+      "note": "Czech: narrow (z -1.1), quiet: reading off a title, untagged",
+      "gainDb": 3
+    },
+    "vrak-m-knihy2": {
+      "speaker": "small",
+      "cz": "Vzpomínky na budoucnost.",
+      "text": "Memories of the future.",
+      "tagged": "Memories of the future.",
+      "czSec": 2.19,
+      "note": "Czech: low, narrow: reading off a title, untagged"
+    },
+    "vrak-m-knihy3": {
+      "speaker": "small",
+      "cz": "Holistické metody.",
+      "text": "Holistic methods.",
+      "tagged": "Holistic methods.",
+      "czSec": 2,
+      "note": "Czech: low, narrow: reading off a title, untagged"
+    },
+    "vrak-m-knihy4": {
+      "speaker": "small",
+      "cz": "Telepatem snadno a rychle.",
+      "text": "Teach yourself telepathy.",
+      "tagged": "Teach yourself telepathy.",
+      "czSec": 2.48,
+      "note": "Czech: low (z -1.2), narrow: reading off a title, untagged"
+    },
+    "vrak-m-knihy5": {
+      "speaker": "small",
+      "cz": "Jasnovidcem proti své vůli.",
+      "text": "Unwilling clairvoyant.",
+      "tagged": "Unwilling clairvoyant.",
+      "czSec": 2.59,
+      "note": "Czech: low, slow (rate z -1.3): reading off a title, untagged"
+    },
+    "vrak-m-knihy6": {
+      "speaker": "small",
+      "cz": "Co Daniken netušil.",
+      "text": "What Daniken Didn't Know.",
+      "tagged": "What Daniken Didn't Know.",
+      "czSec": 2.15,
+      "note": "Czech: low, narrow: reading off a title, untagged"
+    },
+    "vrak-v-vyhodit": {
+      "speaker": "big",
+      "cz": "Já bych vyhodil třeba támhlety.",
+      "text": "I'd throw out these, for example.",
+      "tagged": "[pointedly] I'd throw out these, for example.",
+      "czSec": 2.46,
+      "note": "Czech: high for him (z +1.7), loud (z +2.1), brisk: a pointed counter-proposal"
+    },
+    "vrak-v-knihy0": {
+      "speaker": "big",
+      "cz": "Jak Frk a Brk putovali za sumýškem.",
+      "text": "The Three Little Shrimp",
+      "tagged": "[dryly] The Three Little Shrimp.",
+      "czSec": 2.77,
+      "note": "Czech: wide range (z +1.5), quiet: a dry, faintly mocking title"
+    },
+    "vrak-v-knihy1": {
+      "speaker": "big",
+      "cz": "O perníkové ponorce.",
+      "text": "The Gingerbread Submarine",
+      "tagged": "The Gingerbread Submarine.",
+      "czSec": 1.85,
+      "note": "Czech: narrowest (z -1.7), brisk: a flat title, untagged"
+    },
+    "vrak-v-knihy2": {
+      "speaker": "big",
+      "cz": "Dlouhý, Široký a Hluboký.",
+      "text": "Goldilocks and the Three Lobsters",
+      "tagged": "Goldilocks and the Three Lobsters.",
+      "czSec": 1.97,
+      "note": "Czech: brisk (rate z +1.2): a flat title, untagged"
+    },
+    "vrak-v-knihy3": {
+      "speaker": "big",
+      "cz": "O rybce se zlatou mušlí na čele.",
+      "text": "Sharkerella",
+      "tagged": "Sharkerella.",
+      "czSec": 2.44,
+      "note": "Czech: average, brisk: a flat title, untagged"
+    },
+    "vrak-v-knihy4": {
+      "speaker": "big",
+      "cz": "Sépijka a sedm trpaslíků.",
+      "text": "Slimy Squid and the Seven Dwarfs",
+      "tagged": "Slimy Squid and the Seven Dwarfs.",
+      "czSec": 2.45,
+      "note": "Czech: average, slowish: a flat title, untagged"
+    },
+    "vrak-m-pohadky": {
+      "speaker": "small",
+      "cz": "Nikdy! Moje oblíbené pohádky!",
+      "text": "Never! My favourite fairy-tales!",
+      "tagged": "[indignant] Never! My favourite fairy-tales!",
+      "czSec": 3.25,
+      "note": "Czech: high (z +0.7), loud, slow: an indignant refusal"
+    },
+    "vrak-v-nevejdu0": {
+      "speaker": "big",
+      "cz": "Sem se neschovám.",
+      "text": "I can't hide here.",
+      "tagged": "I can't hide here.",
+      "czSec": 1.78,
+      "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself | 2026-11-22 studio: tags \"[quietly] I can't hide myself here.\" -> \"I can't hide myself here.\""
+    },
+    "vrak-v-nevejdu1": {
+      "speaker": "big",
+      "cz": "Sem se nevejdu.",
+      "text": "I can't fit in here.",
+      "tagged": "[mildly frustrated] I can't fit in here.",
+      "czSec": 1.72,
+      "note": "Czech: high for him (z +1.7), slow: a mild complaint",
+      "gainDb": 3
+    },
+    "vrak-m-cteni0": {
+      "speaker": "small",
+      "cz": "K čemu je nám tolik knížek, když stejně nejdou vytáhnout z poliček?",
+      "text": "Why do we have so many books if we cannot pull them out anyway?",
+      "tagged": "[a little exasperated] Why do we have so many books if we cannot pull them out anyway?",
+      "czSec": 4.76,
+      "note": "Czech: average, even: a mildly exasperated question"
+    },
+    "vrak-m-cteni1": {
+      "speaker": "small",
+      "cz": "Kdybys místo čtení o nesmyslech trochu sportoval, vešel by ses tam.",
+      "text": "If you worked out instead of reading nonsense, you'd fit in there.",
+      "tagged": "[cheekily] If you worked out instead of reading nonsense, you'd fit in there.",
+      "czSec": 4.34,
+      "note": "Czech: fast (rate z +1.4), wider range: a cheeky dig at his size"
+    },
+    "vrak-m-cteni2": {
+      "speaker": "small",
+      "cz": "Říkala jsem ti, ať nekupuješ ten Velký slovník abnormálních výrazů.",
+      "text": "I told you not to buy that Complete Dictionary of Abnormal Terms.",
+      "tagged": "[reproachfully] I told you not to buy that Complete Dictionary of Abnormal Terms.",
+      "czSec": 4.6,
+      "note": "Czech: fast (rate z +1.8), narrow (z -1.2), louder: a reproachful told-you-so"
+    },
+    "vrak-v-policky": {
+      "speaker": "big",
+      "cz": "Zamysleme se. Ty knihy nedostaneme z poliček.",
+      "text": "Let's think. We can't get these books off the shelf.",
+      "tagged": "[thinking aloud] Let's think. We can't get these books off the shelf.",
+      "czSec": 3.88,
+      "note": "Czech: brisk (rate z +1.2), 0.55 s pause after \"Zamysleme se\": thinking aloud",
+      "gainDb": 3
+    },
+    "vrak-m-predmety": {
+      "speaker": "small",
+      "cz": "Jsou tu jen dva předměty, se kterými má smysl hýbat.",
+      "text": "There are only two objects here worth moving.",
+      "tagged": "[matter-of-fact] There are only two objects here worth moving.",
+      "czSec": 3.83,
+      "note": "Czech: average, even: a matter-of-fact hint"
+    },
+    "vrak-m-ostnatec": {
+      "speaker": "small",
+      "cz": "Kde se tady vzal ten ostnatec?",
+      "text": "How did that prickler get here?",
+      "tagged": "[puzzled] How did that prickler get here?",
+      "czSec": 2.32,
+      "note": "Czech: a little high (z +0.7), quietish: a puzzled question",
+      "gainDb": 1
+    },
+    "vrak-m-zivocich": {
+      "speaker": "small",
+      "cz": "Živočichu, zavazíš!",
+      "text": "You are in the way, strange life form!",
+      "tagged": "[slightly annoyed] You are in the way, strange life form!",
+      "czSec": 1.96,
+      "note": "Czech: low for her (z -0.9), brisk: shooing the creature"
+    },
+    "vrak-v-potvurka": {
+      "speaker": "big",
+      "cz": "Zavazíš, potvůrko!",
+      "text": "You are an obstacle, strange creature!",
+      "tagged": "[firmly] You are an obstacle, strange creature!",
+      "czSec": 2.24,
+      "note": "Czech: high for him (z +1.1), loud, narrowest (z -1.8), slow: firm, deliberate"
+    },
+    "vrak-v-snek": {
+      "speaker": "big",
+      "cz": "Nemůžeš toho šneka posunout sem ke mně?",
+      "text": "Could you push that snail over to me?",
+      "tagged": "Could you push that snail over to me?",
+      "czSec": 2.77,
+      "note": "Czech: average, brisk: a plain request, untagged"
+    },
+    "vrak-m-ocel": {
+      "speaker": "small",
+      "cz": "Jak se tam mám asi dostat, přes tu ocel?!",
+      "text": "How am I supposed to get past that steel?!",
+      "tagged": "[muttering] How am I supposed to get past that steel?!",
+      "czSec": 3.27,
+      "note": "Czech: very quiet (z -2.1), 0.28 s pause: a grumbled objection"
+    },
+    "vrak-m-restart": {
+      "speaker": "small",
+      "cz": "Co takhle restartovat a zkusit to znovu?",
+      "text": "How about we restart and try again?",
+      "tagged": "[lightly] How about we restart and try again?",
+      "czSec": 2.61,
+      "note": "Czech: quiet (z -1.6), fastest (rate z +2.5): a light, offhand suggestion"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-0",
+      "lines": [
+        "vrak-v-vraky0",
+        "vrak-m-vrak0"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_uvod: addv(10, vraky + random(3)), addm(10, vrak + random(3)); one of three pairs is picked at random (each line 70% after the first visit)"
+    },
+    {
+      "id": "intro-1",
+      "lines": [
+        "vrak-v-vraky1",
+        "vrak-m-vrak1"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_uvod: the second of the three random intro pairs"
+    },
+    {
+      "id": "intro-2",
+      "lines": [
+        "vrak-v-vraky2",
+        "vrak-m-vrak2"
+      ],
+      "delays": [
+        10,
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_uvod: the third of the three random intro pairs"
+    },
+    {
+      "id": "keep-a",
+      "lines": [
+        "vrak-v-nevejdu0",
+        "vrak-m-kupovat0",
+        "vrak-m-naco",
+        "vrak-m-knihy0",
+        "vrak-m-knihy1",
+        "vrak-m-knihy2"
+      ],
+      "delays": [
+        3,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_oknihach: addv(3, nevejdu + random(2)) if the big fish is at x>=12, addm(10, kupovat + random(2)), addm(10, naco), then 3-4 distinct random knihy titles at random(10)+5 each (midpoint 10)"
+    },
+    {
+      "id": "keep-b",
+      "lines": [
+        "vrak-v-nevejdu1",
+        "vrak-m-kupovat1",
+        "vrak-m-naco",
+        "vrak-m-knihy3",
+        "vrak-m-knihy4",
+        "vrak-m-knihy5"
+      ],
+      "delays": [
+        3,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_oknihach: the other nevejdu/kupovat variants with three more of her titles"
+    },
+    {
+      "id": "toss-a",
+      "lines": [
+        "vrak-m-knihy6",
+        "vrak-v-vyhodit",
+        "vrak-v-knihy0",
+        "vrak-v-knihy1",
+        "vrak-v-knihy2",
+        "vrak-m-pohadky"
+      ],
+      "delays": [
+        10,
+        30,
+        10,
+        10,
+        10,
+        0
+      ],
+      "source": "src/rooms/vrak.ts — room_oknihach: her last title, then addv(20+random(20), vyhodit), 2-3 distinct random v-knihy titles at random(10)+5, addm(0, pohadky)"
+    },
+    {
+      "id": "toss-b",
+      "lines": [
+        "vrak-v-vyhodit",
+        "vrak-v-knihy3",
+        "vrak-v-knihy4",
+        "vrak-m-pohadky"
+      ],
+      "delays": [
+        30,
+        10,
+        10,
+        0
+      ],
+      "source": "src/rooms/vrak.ts — room_oknihach: vyhodit with the other two v-knihy titles, then pohadky"
+    },
+    {
+      "id": "advice",
+      "lines": [
+        "vrak-v-policky",
+        "vrak-m-predmety"
+      ],
+      "delays": [
+        30,
+        30
+      ],
+      "source": "src/rooms/vrak.ts — room_rada (1000-2000 ticks in): policky and/or predmety, each at random(20)+20"
+    },
+    {
+      "id": "cteni0",
+      "lines": [
+        "vrak-m-cteni0"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/vrak.ts — ~100 ticks after the book talk, if the big fish is at x>=12: addm(5, cteni + random(3)); one of three"
+    },
+    {
+      "id": "cteni1",
+      "lines": [
+        "vrak-m-cteni1"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/vrak.ts — the second random cteni variant (answers his \"I can't fit in here\")"
+    },
+    {
+      "id": "cteni2",
+      "lines": [
+        "vrak-m-cteni2"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/vrak.ts — the third random cteni variant"
+    },
+    {
+      "id": "ostnatec",
+      "lines": [
+        "vrak-m-ostnatec"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/vrak.ts — room_oost: small fish within 5 of the snail, 3% chance: addm(random(10)+5)"
+    },
+    {
+      "id": "zivocich",
+      "lines": [
+        "vrak-m-zivocich"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/vrak.ts — room_zavazim: snail at (10,31) next to the small fish: addm(3)"
+    },
+    {
+      "id": "potvurka",
+      "lines": [
+        "vrak-v-potvurka"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/vrak.ts — room_zavaziv: snail at (8,5) or (10,31) next to the big fish: addm(3) (the original queues his line with addm)"
+    },
+    {
+      "id": "snail-left",
+      "lines": [
+        "vrak-v-snek",
+        "vrak-m-ocel",
+        "vrak-m-restart"
+      ],
+      "delays": [
+        5,
+        3,
+        60
+      ],
+      "source": "src/rooms/vrak.ts — room_vlevo: addv(5, snek); if the pipe is untouched addm(3, ocel), addm(40+random(40), restart). restart is also queued alone (40+random(40)) when the snail is pushed the wrong way"
+    }
+  ]
+}

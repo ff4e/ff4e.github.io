@@ -1,0 +1,2035 @@
+{
+  "creditsPerChar": 0.46,
+  "runs": [
+    {
+      "at": "2026-11-21T21:21:17.844Z",
+      "command": "generate 1 --max-credits 300 (first run of the pipeline: 7 lines)",
+      "usedBefore": 3626,
+      "usedAfter": 3761,
+      "charsSent": 614
+    },
+    {
+      "at": "2026-11-21T21:23:13.758Z",
+      "command": "generate 1 --max-credits 100",
+      "usedBefore": 3761,
+      "usedAfter": 3845,
+      "charsSent": 387
+    },
+    {
+      "at": "2026-11-21T21:23:46.407Z",
+      "command": "generate 1 --max-credits 100",
+      "usedBefore": 3845,
+      "usedAfter": 3869,
+      "charsSent": 110
+    },
+    {
+      "at": "2026-11-21T21:53:24.442Z",
+      "command": "voice design fdto-boss",
+      "usedBefore": 3869,
+      "usedAfter": 4229,
+      "charsSent": 360
+    },
+    {
+      "at": "2026-11-21T21:56:49.375Z",
+      "command": "generate 2 --max-credits 1400",
+      "usedBefore": 4229,
+      "usedAfter": 5601,
+      "charsSent": 6241
+    },
+    {
+      "at": "2026-11-21T21:58:51.353Z",
+      "command": "generate 2 --attempts 1 --max-credits 185",
+      "usedBefore": 5601,
+      "usedAfter": 5749,
+      "charsSent": 670
+    },
+    {
+      "at": "2026-11-21T22:00:30.291Z",
+      "command": "generate 2 --attempts 1 --max-credits 200",
+      "usedBefore": 5749,
+      "usedAfter": 5898,
+      "charsSent": 678
+    },
+    {
+      "at": "2026-11-21T22:05:59.705Z",
+      "command": "generate 3 --max-credits 800",
+      "usedBefore": 5898,
+      "usedAfter": 6571,
+      "charsSent": 3063
+    },
+    {
+      "at": "2026-11-21T22:07:25.383Z",
+      "command": "generate 3 --attempts 2 --max-credits 220",
+      "usedBefore": 6571,
+      "usedAfter": 6674,
+      "charsSent": 472
+    },
+    {
+      "at": "2026-11-21T22:27:04.094Z",
+      "command": "studio 001 1st-m-diky",
+      "usedBefore": 6674,
+      "usedAfter": 6685,
+      "charsSent": 49
+    },
+    {
+      "at": "2026-11-21T22:28:02.940Z",
+      "command": "studio 001 1st-m-diky",
+      "usedBefore": 6685,
+      "usedAfter": 6694,
+      "charsSent": 39
+    },
+    {
+      "at": "2026-11-21T22:37:02.691Z",
+      "command": "generate 2 --max-credits 700",
+      "usedBefore": 6694,
+      "usedAfter": 7175,
+      "charsSent": 2189
+    },
+    {
+      "at": "2026-11-21T23:38:52.438Z",
+      "command": "studio 001 1st-m-cotobylo",
+      "usedBefore": 7175,
+      "usedAfter": 7189,
+      "charsSent": 64
+    },
+    {
+      "at": "2026-11-21T23:40:00.296Z",
+      "command": "studio 001 1st-m-cotobylo",
+      "usedBefore": 7189,
+      "usedAfter": 7203,
+      "charsSent": 64
+    },
+    {
+      "at": "2026-11-21T23:42:49.940Z",
+      "command": "studio 001 1st-m-pockej",
+      "usedBefore": 7203,
+      "usedAfter": 7225,
+      "charsSent": 99
+    },
+    {
+      "at": "2026-11-21T23:46:44.886Z",
+      "command": "studio 001 1st-m-pockej",
+      "usedBefore": 7225,
+      "usedAfter": 7244,
+      "charsSent": 88
+    },
+    {
+      "at": "2026-11-21T23:47:35.475Z",
+      "command": "studio 001 1st-m-proc",
+      "usedBefore": 7225,
+      "usedAfter": 7263,
+      "charsSent": 85
+    },
+    {
+      "at": "2026-11-21T23:55:01.512Z",
+      "command": "studio 002 KD-gral",
+      "usedBefore": 7263,
+      "usedAfter": 7319,
+      "charsSent": 257
+    },
+    {
+      "at": "2026-11-21T23:55:23.678Z",
+      "command": "studio 002 KD-gral",
+      "usedBefore": 7263,
+      "usedAfter": 7319,
+      "charsSent": 257
+    },
+    {
+      "at": "2026-11-21T23:58:07.284Z",
+      "command": "studio 002 kuf-v-dotoho",
+      "usedBefore": 7375,
+      "usedAfter": 7416,
+      "charsSent": 188
+    },
+    {
+      "at": "2026-11-21T23:59:14.233Z",
+      "command": "studio 002 kuf-v-dotoho",
+      "usedBefore": 7416,
+      "usedAfter": 7456,
+      "charsSent": 182
+    },
+    {
+      "at": "2026-11-22T00:00:48.239Z",
+      "command": "studio 002 kuf-m-dodilny",
+      "usedBefore": 7456,
+      "usedAfter": 7483,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-11-22T00:21:01.146Z",
+      "command": "studio 002 help13",
+      "usedBefore": 7483,
+      "usedAfter": 7527,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-11-22T00:21:58.670Z",
+      "command": "studio 002 help15",
+      "usedBefore": 7527,
+      "usedAfter": 7594,
+      "charsSent": 304
+    },
+    {
+      "at": "2026-11-22T00:26:11.660Z",
+      "command": "studio 003 pra-m-reseni",
+      "usedBefore": 7594,
+      "usedAfter": 7633,
+      "charsSent": 176
+    },
+    {
+      "at": "2026-11-22T00:34:16.370Z",
+      "command": "generate 4 --max-credits 800 --attempts 1",
+      "usedBefore": 7633,
+      "usedAfter": 8025,
+      "charsSent": 1779
+    },
+    {
+      "at": "2026-11-22T00:36:17.104Z",
+      "command": "generate 5 --max-credits 800",
+      "usedBefore": 8025,
+      "usedAfter": 8174,
+      "charsSent": 674
+    },
+    {
+      "at": "2026-11-22T00:38:06.173Z",
+      "command": "generate 6 --max-credits 800",
+      "usedBefore": 8174,
+      "usedAfter": 8347,
+      "charsSent": 782
+    },
+    {
+      "at": "2026-11-22T00:40:19.480Z",
+      "command": "generate 7 --max-credits 800",
+      "usedBefore": 8347,
+      "usedAfter": 8778,
+      "charsSent": 1968
+    },
+    {
+      "at": "2026-11-22T00:42:53.771Z",
+      "command": "generate 8 --max-credits 772",
+      "usedBefore": 8778,
+      "usedAfter": 9027,
+      "charsSent": 1135
+    },
+    {
+      "at": "2026-11-22T16:20:00.395Z",
+      "command": "studio 004 vrak-v-nevejdu0",
+      "usedBefore": 9027,
+      "usedAfter": 9044,
+      "charsSent": 79
+    },
+    {
+      "at": "2026-12-04T14:02:58.562Z",
+      "command": "voice design torpedo-bay",
+      "usedBefore": 0,
+      "usedAfter": 138,
+      "charsSent": 138
+    },
+    {
+      "at": "2026-12-04T14:04:56.987Z",
+      "command": "generate 9 --max-credits 3000",
+      "usedBefore": 138,
+      "usedAfter": 531,
+      "charsSent": 894
+    },
+    {
+      "at": "2026-12-04T14:06:43.507Z",
+      "command": "generate 10 --max-credits 3000",
+      "usedBefore": 531,
+      "usedAfter": 846,
+      "charsSent": 719
+    },
+    {
+      "at": "2026-12-04T14:09:29.416Z",
+      "command": "voice design parrot",
+      "usedBefore": 846,
+      "usedAfter": 999,
+      "charsSent": 153
+    },
+    {
+      "at": "2026-12-04T14:10:27.095Z",
+      "command": "voice design elk",
+      "usedBefore": 999,
+      "usedAfter": 1174,
+      "charsSent": 175
+    },
+    {
+      "at": "2026-12-04T14:12:53.681Z",
+      "command": "generate 11 --max-credits 3000",
+      "usedBefore": 1174,
+      "usedAfter": 1654,
+      "charsSent": 1091
+    },
+    {
+      "at": "2026-12-04T14:15:37.759Z",
+      "command": "generate 12 --max-credits 3000",
+      "usedBefore": 1654,
+      "usedAfter": 2122,
+      "charsSent": 1064
+    },
+    {
+      "at": "2026-12-04T14:16:54.418Z",
+      "command": "voice design band-keys",
+      "usedBefore": 2122,
+      "usedAfter": 2269,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T14:17:45.994Z",
+      "command": "voice design band-keys2",
+      "usedBefore": 2269,
+      "usedAfter": 2392,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T14:18:44.669Z",
+      "command": "voice design band-whistler",
+      "usedBefore": 2392,
+      "usedAfter": 2392,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-04T14:19:51.994Z",
+      "command": "voice design band-keys2",
+      "usedBefore": 2503,
+      "usedAfter": 2626,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T14:20:43.703Z",
+      "command": "voice design band-bassist",
+      "usedBefore": 2626,
+      "usedAfter": 2774,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:21:30.483Z",
+      "command": "voice design band-singer",
+      "usedBefore": 2774,
+      "usedAfter": 2912,
+      "charsSent": 138
+    },
+    {
+      "at": "2026-12-04T14:22:39.838Z",
+      "command": "voice design band-keys",
+      "usedBefore": 2912,
+      "usedAfter": 3059,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T14:25:10.836Z",
+      "command": "generate 13 --max-credits 3000",
+      "usedBefore": 3059,
+      "usedAfter": 3703,
+      "charsSent": 1461
+    },
+    {
+      "at": "2026-12-04T14:27:03.288Z",
+      "command": "generate 14 --max-credits 3000",
+      "usedBefore": 3703,
+      "usedAfter": 4066,
+      "charsSent": 826
+    },
+    {
+      "at": "2026-12-04T14:29:11.145Z",
+      "command": "voice design snail",
+      "usedBefore": 4066,
+      "usedAfter": 4066,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T14:29:39.120Z",
+      "command": "voice design snail-brother",
+      "usedBefore": 4066,
+      "usedAfter": 4374,
+      "charsSent": 149
+    },
+    {
+      "at": "2026-12-04T14:30:37.964Z",
+      "command": "voice design clouseau",
+      "usedBefore": 4374,
+      "usedAfter": 4526,
+      "charsSent": 152
+    },
+    {
+      "at": "2026-12-04T14:31:36.094Z",
+      "command": "voice design answering-machine",
+      "usedBefore": 4526,
+      "usedAfter": 4670,
+      "charsSent": 144
+    },
+    {
+      "at": "2026-12-04T14:32:44.085Z",
+      "command": "voice design clouseau",
+      "usedBefore": 4670,
+      "usedAfter": 4822,
+      "charsSent": 152
+    },
+    {
+      "at": "2026-12-04T14:36:00.381Z",
+      "command": "generate 15 --max-credits 3000",
+      "usedBefore": 4822,
+      "usedAfter": 5559,
+      "charsSent": 1670
+    },
+    {
+      "at": "2026-12-04T14:38:41.226Z",
+      "command": "generate 16 --max-credits 3000",
+      "usedBefore": 5559,
+      "usedAfter": 6531,
+      "charsSent": 2205
+    },
+    {
+      "at": "2026-12-04T14:39:52.880Z",
+      "command": "generate 16 --max-credits 1000",
+      "usedBefore": 6531,
+      "usedAfter": 7032,
+      "charsSent": 1137
+    },
+    {
+      "at": "2026-12-04T14:40:41.561Z",
+      "command": "generate 16 --max-credits 700",
+      "usedBefore": 7032,
+      "usedAfter": 7200,
+      "charsSent": 382
+    },
+    {
+      "at": "2026-12-04T14:42:19.604Z",
+      "command": "voice design viking-chief",
+      "usedBefore": 7200,
+      "usedAfter": 7350,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T14:43:19.246Z",
+      "command": "voice design viking-impatient",
+      "usedBefore": 7350,
+      "usedAfter": 7493,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-04T14:44:20.590Z",
+      "command": "voice design viking-elder",
+      "usedBefore": 7493,
+      "usedAfter": 7639,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T14:45:23.118Z",
+      "command": "voice design viking-youngster",
+      "usedBefore": 7639,
+      "usedAfter": 7639,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T14:46:34.395Z",
+      "command": "voice design viking-coward",
+      "usedBefore": 7785,
+      "usedAfter": 7785,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:46:59.427Z",
+      "command": "voice design viking-laugher",
+      "usedBefore": 7785,
+      "usedAfter": 8073,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T14:47:52.163Z",
+      "command": "voice design viking-grump",
+      "usedBefore": 8073,
+      "usedAfter": 8221,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T14:48:51.681Z",
+      "command": "voice design dragon-head",
+      "usedBefore": 8221,
+      "usedAfter": 8221,
+      "charsSent": 168
+    },
+    {
+      "at": "2026-12-04T14:49:26.471Z",
+      "command": "voice design viking-laugher",
+      "usedBefore": 8221,
+      "usedAfter": 8529,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T14:55:31.248Z",
+      "command": "generate 17 --max-credits 5000",
+      "usedBefore": 8529,
+      "usedAfter": 10780,
+      "charsSent": 5114
+    },
+    {
+      "at": "2026-12-04T14:56:56.488Z",
+      "command": "generate 17 --max-credits 2000",
+      "usedBefore": 10780,
+      "usedAfter": 11457,
+      "charsSent": 1538
+    },
+    {
+      "at": "2026-12-04T14:57:47.628Z",
+      "command": "generate 17 --max-credits 800 --attempts 2",
+      "usedBefore": 11457,
+      "usedAfter": 11637,
+      "charsSent": 409
+    },
+    {
+      "at": "2026-12-04T15:00:25.449Z",
+      "command": "generate 18 --max-credits 3000",
+      "usedBefore": 11637,
+      "usedAfter": 12095,
+      "charsSent": 1045
+    },
+    {
+      "at": "2026-12-04T15:00:50.391Z",
+      "command": "generate 18 --max-credits 500",
+      "usedBefore": 11637,
+      "usedAfter": 12169,
+      "charsSent": 169
+    },
+    {
+      "at": "2026-12-04T15:01:45.926Z",
+      "command": "generate 18 --max-credits 400 --attempts 2",
+      "usedBefore": 12169,
+      "usedAfter": 12317,
+      "charsSent": 338
+    },
+    {
+      "at": "2026-12-04T15:02:30.837Z",
+      "command": "generate 18 --max-credits 400 --attempts 2",
+      "usedBefore": 12317,
+      "usedAfter": 12465,
+      "charsSent": 338
+    },
+    {
+      "at": "2026-12-04T16:13:55.646Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 12465,
+      "usedAfter": 12538,
+      "charsSent": 166
+    },
+    {
+      "at": "2026-12-04T19:51:47.603Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12538,
+      "usedAfter": 12685,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T19:58:29.424Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12685,
+      "usedAfter": 12685,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:01:28.673Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12832,
+      "usedAfter": 12979,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:03:54.436Z",
+      "command": "voice studio: design band-keys",
+      "usedBefore": 12979,
+      "usedAfter": 13126,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:41:39.681Z",
+      "command": "redesign snail",
+      "usedBefore": 13126,
+      "usedAfter": 13285,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T20:42:01.784Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 13285,
+      "usedAfter": 13358,
+      "charsSent": 166
+    },
+    {
+      "at": "2026-12-04T20:42:41.337Z",
+      "command": "redesign band-keys",
+      "usedBefore": 13285,
+      "usedAfter": 13505,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-04T20:43:04.009Z",
+      "command": "voice studio: samples band-keys",
+      "usedBefore": 13505,
+      "usedAfter": 13550,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:43:45.011Z",
+      "command": "redesign band-keys2",
+      "usedBefore": 13505,
+      "usedAfter": 13673,
+      "charsSent": 123
+    },
+    {
+      "at": "2026-12-04T20:44:06.143Z",
+      "command": "voice studio: samples band-keys2",
+      "usedBefore": 13673,
+      "usedAfter": 13700,
+      "charsSent": 62
+    },
+    {
+      "at": "2026-12-04T20:44:44.870Z",
+      "command": "redesign band-whistler",
+      "usedBefore": 13673,
+      "usedAfter": 13784,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-04T20:45:05.629Z",
+      "command": "voice studio: samples band-whistler",
+      "usedBefore": 13811,
+      "usedAfter": 13832,
+      "charsSent": 48
+    },
+    {
+      "at": "2026-12-04T20:45:59.079Z",
+      "command": "redesign band-bassist",
+      "usedBefore": 13811,
+      "usedAfter": 13980,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:46:38.674Z",
+      "command": "redesign band-bassist",
+      "usedBefore": 13980,
+      "usedAfter": 14128,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:47:01.510Z",
+      "command": "voice studio: samples band-bassist",
+      "usedBefore": 14128,
+      "usedAfter": 14173,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:47:47.819Z",
+      "command": "redesign viking-chief",
+      "usedBefore": 14128,
+      "usedAfter": 14278,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T20:48:40.833Z",
+      "command": "redesign viking-chief",
+      "usedBefore": 14323,
+      "usedAfter": 14323,
+      "charsSent": 150
+    },
+    {
+      "at": "2026-12-04T20:49:06.207Z",
+      "command": "voice studio: samples viking-chief",
+      "usedBefore": 14473,
+      "usedAfter": 14567,
+      "charsSent": 214
+    },
+    {
+      "at": "2026-12-04T20:49:42.672Z",
+      "command": "redesign viking-impatient",
+      "usedBefore": 14473,
+      "usedAfter": 14616,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-04T20:50:07.944Z",
+      "command": "voice studio: samples viking-impatient",
+      "usedBefore": 14710,
+      "usedAfter": 14787,
+      "charsSent": 176
+    },
+    {
+      "at": "2026-12-04T20:51:03.441Z",
+      "command": "redesign viking-elder",
+      "usedBefore": 14710,
+      "usedAfter": 14933,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T20:51:28.000Z",
+      "command": "voice studio: samples viking-elder",
+      "usedBefore": 14933,
+      "usedAfter": 15022,
+      "charsSent": 204
+    },
+    {
+      "at": "2026-12-04T20:51:51.410Z",
+      "command": "redesign viking-youngster",
+      "usedBefore": 14933,
+      "usedAfter": 15079,
+      "charsSent": 146
+    },
+    {
+      "at": "2026-12-04T20:52:20.044Z",
+      "command": "voice studio: samples viking-youngster",
+      "usedBefore": 15168,
+      "usedAfter": 15278,
+      "charsSent": 250
+    },
+    {
+      "at": "2026-12-04T20:52:46.944Z",
+      "command": "redesign viking-coward",
+      "usedBefore": 15168,
+      "usedAfter": 15278,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:53:13.963Z",
+      "command": "voice studio: samples viking-coward",
+      "usedBefore": 15278,
+      "usedAfter": 15322,
+      "charsSent": 100
+    },
+    {
+      "at": "2026-12-04T20:53:41.650Z",
+      "command": "redesign viking-laugher",
+      "usedBefore": 15278,
+      "usedAfter": 15610,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T20:54:34.660Z",
+      "command": "redesign viking-laugher",
+      "usedBefore": 15610,
+      "usedAfter": 15610,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T20:54:52.407Z",
+      "command": "voice studio: samples viking-laugher",
+      "usedBefore": 15610,
+      "usedAfter": 15769,
+      "charsSent": 43
+    },
+    {
+      "at": "2026-12-04T20:55:46.125Z",
+      "command": "redesign viking-grump",
+      "usedBefore": 15769,
+      "usedAfter": 15917,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:56:09.708Z",
+      "command": "voice studio: samples viking-grump",
+      "usedBefore": 15917,
+      "usedAfter": 15972,
+      "charsSent": 125
+    },
+    {
+      "at": "2026-12-04T20:56:58.535Z",
+      "command": "voice studio: samples band-whistler",
+      "usedBefore": 15972,
+      "usedAfter": 15993,
+      "charsSent": 48
+    },
+    {
+      "at": "2026-12-04T20:57:44.742Z",
+      "command": "redesign band-bassist (deeper)",
+      "usedBefore": 15972,
+      "usedAfter": 16141,
+      "charsSent": 148
+    },
+    {
+      "at": "2026-12-04T20:58:05.710Z",
+      "command": "voice studio: samples band-bassist",
+      "usedBefore": 16141,
+      "usedAfter": 16186,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T20:58:37.640Z",
+      "command": "voice studio: samples viking-laugher",
+      "usedBefore": 16141,
+      "usedAfter": 16168,
+      "charsSent": 61
+    },
+    {
+      "at": "2026-12-04T21:06:42.677Z",
+      "command": "generate 13 15 17 --max-credits 3000",
+      "usedBefore": 16213,
+      "usedAfter": 17858,
+      "charsSent": 3737
+    },
+    {
+      "at": "2026-12-04T21:10:39.695Z",
+      "command": "studio 013 dr-m-musela",
+      "usedBefore": 17858,
+      "usedAfter": 17953,
+      "charsSent": 216
+    },
+    {
+      "at": "2026-12-04T21:26:45.525Z",
+      "command": "generate 15 --line bat-p-zhov1 --max-credits 200",
+      "usedBefore": 17953,
+      "usedAfter": 18040,
+      "charsSent": 197
+    },
+    {
+      "at": "2026-12-04T21:27:40.425Z",
+      "command": "redesign snail (different timbre)",
+      "usedBefore": 18040,
+      "usedAfter": 18199,
+      "charsSent": 159
+    },
+    {
+      "at": "2026-12-04T21:28:02.268Z",
+      "command": "voice studio: samples snail",
+      "usedBefore": 18199,
+      "usedAfter": 18272,
+      "charsSent": 166
+    },
+    {
+      "at": "2026-12-04T21:29:48.319Z",
+      "command": "generate 15 --max-credits 400",
+      "usedBefore": 18272,
+      "usedAfter": 18447,
+      "charsSent": 394
+    },
+    {
+      "at": "2026-12-04T21:50:58.895Z",
+      "command": "grotesque candidate viking-chief",
+      "usedBefore": 18447,
+      "usedAfter": 18662,
+      "charsSent": 364
+    },
+    {
+      "at": "2026-12-04T21:51:51.082Z",
+      "command": "grotesque candidate band-keys",
+      "usedBefore": 18662,
+      "usedAfter": 18838,
+      "charsSent": 250
+    },
+    {
+      "at": "2026-12-04T21:52:46.909Z",
+      "command": "grotesque candidate band-keys2",
+      "usedBefore": 18838,
+      "usedAfter": 19084,
+      "charsSent": 308
+    },
+    {
+      "at": "2026-12-04T21:53:41.199Z",
+      "command": "grotesque candidate band-whistler",
+      "usedBefore": 19156,
+      "usedAfter": 19378,
+      "charsSent": 270
+    },
+    {
+      "at": "2026-12-04T21:54:47.717Z",
+      "command": "grotesque candidate band-bassist",
+      "usedBefore": 19378,
+      "usedAfter": 19740,
+      "charsSent": 399
+    },
+    {
+      "at": "2026-12-04T21:55:39.464Z",
+      "command": "grotesque candidate viking-chief",
+      "usedBefore": 19740,
+      "usedAfter": 20040,
+      "charsSent": 514
+    },
+    {
+      "at": "2026-12-04T21:56:38.526Z",
+      "command": "grotesque candidate viking-impatient",
+      "usedBefore": 20040,
+      "usedAfter": 20354,
+      "charsSent": 319
+    },
+    {
+      "at": "2026-12-04T21:57:40.594Z",
+      "command": "grotesque candidate viking-elder",
+      "usedBefore": 20354,
+      "usedAfter": 20500,
+      "charsSent": 350
+    },
+    {
+      "at": "2026-12-04T21:58:39.495Z",
+      "command": "grotesque candidate viking-youngster",
+      "usedBefore": 20589,
+      "usedAfter": 20991,
+      "charsSent": 542
+    },
+    {
+      "at": "2026-12-04T21:59:33.952Z",
+      "command": "grotesque candidate viking-coward",
+      "usedBefore": 20991,
+      "usedAfter": 21331,
+      "charsSent": 396
+    },
+    {
+      "at": "2026-12-04T22:00:36.390Z",
+      "command": "grotesque candidate viking-laugher",
+      "usedBefore": 21331,
+      "usedAfter": 21358,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-12-04T22:01:22.084Z",
+      "command": "grotesque candidate viking-grump",
+      "usedBefore": 21331,
+      "usedAfter": 21619,
+      "charsSent": 273
+    },
+    {
+      "at": "2026-12-04T22:11:01.411Z",
+      "command": "voice design god-honest",
+      "usedBefore": 21701,
+      "usedAfter": 21990,
+      "charsSent": 289
+    },
+    {
+      "at": "2026-12-04T22:11:47.239Z",
+      "command": "voice design god-cheater",
+      "usedBefore": 21990,
+      "usedAfter": 22318,
+      "charsSent": 328
+    },
+    {
+      "at": "2026-12-04T22:12:37.525Z",
+      "command": "voice studio: samples god-honest",
+      "usedBefore": 22318,
+      "usedAfter": 22362,
+      "charsSent": 102
+    },
+    {
+      "at": "2026-12-04T22:12:55.926Z",
+      "command": "voice studio: samples god-cheater",
+      "usedBefore": 22318,
+      "usedAfter": 22385,
+      "charsSent": 140
+    },
+    {
+      "at": "2026-12-04T22:14:24.452Z",
+      "command": "generate 19 --max-credits 3000",
+      "usedBefore": 22385,
+      "usedAfter": 23418,
+      "charsSent": 2354
+    },
+    {
+      "at": "2026-12-04T22:15:18.112Z",
+      "command": "generate 19 --line lod-v-micky --attempts 2 --max-credits 800",
+      "usedBefore": 23456,
+      "usedAfter": 23756,
+      "charsSent": 680
+    },
+    {
+      "at": "2026-12-04T22:16:10.223Z",
+      "command": "generate 19 --line lod-v-micky --attempts 2 --max-credits 800",
+      "usedBefore": 23456,
+      "usedAfter": 23900,
+      "charsSent": 656
+    },
+    {
+      "at": "2026-12-04T22:18:42.882Z",
+      "command": "voice design elevator-old-man",
+      "usedBefore": 24044,
+      "usedAfter": 24368,
+      "charsSent": 324
+    },
+    {
+      "at": "2026-12-04T22:19:17.014Z",
+      "command": "voice studio: samples elevator-old-man",
+      "usedBefore": 24368,
+      "usedAfter": 24453,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-04T22:20:00.730Z",
+      "command": "generate 20 --max-credits 3000",
+      "usedBefore": 24368,
+      "usedAfter": 24711,
+      "charsSent": 779
+    },
+    {
+      "at": "2026-12-04T22:21:35.423Z",
+      "command": "voice design city-ruler",
+      "usedBefore": 24634,
+      "usedAfter": 24796,
+      "charsSent": 430
+    },
+    {
+      "at": "2026-12-04T22:23:34.223Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 25226,
+      "usedAfter": 25401,
+      "charsSent": 396
+    },
+    {
+      "at": "2026-12-04T22:23:59.432Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 25401,
+      "usedAfter": 25478,
+      "charsSent": 174
+    },
+    {
+      "at": "2026-12-04T22:24:44.018Z",
+      "command": "generate 21 --max-credits 3000",
+      "usedBefore": 25401,
+      "usedAfter": 25778,
+      "charsSent": 856
+    },
+    {
+      "at": "2026-12-04T22:26:20.029Z",
+      "command": "generate 22 --max-credits 3000",
+      "usedBefore": 25855,
+      "usedAfter": 26459,
+      "charsSent": 1374
+    },
+    {
+      "at": "2026-12-04T22:27:49.739Z",
+      "command": "generate 23 --max-credits 3000",
+      "usedBefore": 26459,
+      "usedAfter": 26895,
+      "charsSent": 994
+    },
+    {
+      "at": "2026-12-04T22:30:19.172Z",
+      "command": "generate 24 --max-credits 3000",
+      "usedBefore": 26895,
+      "usedAfter": 27263,
+      "charsSent": 835
+    },
+    {
+      "at": "2026-12-04T22:32:15.579Z",
+      "command": "generate 25 --max-credits 3000",
+      "usedBefore": 27263,
+      "usedAfter": 27605,
+      "charsSent": 774
+    },
+    {
+      "at": "2026-12-04T22:32:42.446Z",
+      "command": "generate 25 --line pyr-v-druha --attempts 2 --max-credits 400",
+      "usedBefore": 27263,
+      "usedAfter": 27713,
+      "charsSent": 244
+    },
+    {
+      "at": "2026-12-04T22:33:15.757Z",
+      "command": "generate 25 --line pyr-v-druha --attempts 2 --max-credits 500",
+      "usedBefore": 27713,
+      "usedAfter": 27768,
+      "charsSent": 125
+    },
+    {
+      "at": "2026-12-04T22:34:47.656Z",
+      "command": "voice design jukebox-head",
+      "usedBefore": 27768,
+      "usedAfter": 28031,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-04T22:35:47.888Z",
+      "command": "voice design jukebox-head",
+      "usedBefore": 28031,
+      "usedAfter": 28294,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-04T22:36:21.811Z",
+      "command": "voice studio: samples jukebox-head",
+      "usedBefore": 28294,
+      "usedAfter": 28333,
+      "charsSent": 90
+    },
+    {
+      "at": "2026-12-04T22:36:52.356Z",
+      "command": "generate 26 --max-credits 3000",
+      "usedBefore": 28294,
+      "usedAfter": 28450,
+      "charsSent": 356
+    },
+    {
+      "at": "2026-12-04T22:39:34.183Z",
+      "command": "generate 27 --max-credits 3000",
+      "usedBefore": 28489,
+      "usedAfter": 29434,
+      "charsSent": 2151
+    },
+    {
+      "at": "2026-12-04T22:40:12.957Z",
+      "command": "generate 27 --line sec-m-krab,sec-v-normalni1 --attempts 2 --max-credits 800",
+      "usedBefore": 29434,
+      "usedAfter": 29668,
+      "charsSent": 528
+    },
+    {
+      "at": "2026-12-04T22:41:21.544Z",
+      "command": "generate 27 --line sec-v-normalni1 --attempts 2 --max-credits 500",
+      "usedBefore": 29668,
+      "usedAfter": 29758,
+      "charsSent": 206
+    },
+    {
+      "at": "2026-12-04T22:41:36.602Z",
+      "command": "generate 27 --max-credits 50",
+      "usedBefore": 29668,
+      "usedAfter": 29803,
+      "charsSent": 103
+    },
+    {
+      "at": "2026-12-04T22:43:35.250Z",
+      "command": "generate 28 --max-credits 3000",
+      "usedBefore": 29803,
+      "usedAfter": 30335,
+      "charsSent": 1211
+    },
+    {
+      "at": "2026-12-04T23:00:13.479Z",
+      "command": "redesign city-ruler (not a 60s radio voice)",
+      "usedBefore": 30335,
+      "usedAfter": 31195,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:04:34.248Z",
+      "command": "city-ruler lower",
+      "usedBefore": 31699,
+      "usedAfter": 32559,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:19:59.911Z",
+      "command": "city-ruler deeper, crisper",
+      "usedBefore": 33063,
+      "usedAfter": 34175,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:21:48.614Z",
+      "command": "city-ruler deeper (2)",
+      "usedBefore": 34175,
+      "usedAfter": 35287,
+      "charsSent": 2000
+    },
+    {
+      "at": "2026-12-04T23:28:32.673Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 35791,
+      "usedAfter": 35976,
+      "charsSent": 420
+    },
+    {
+      "at": "2026-12-04T23:28:55.718Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 35976,
+      "usedAfter": 36058,
+      "charsSent": 186
+    },
+    {
+      "at": "2026-12-04T23:31:50.041Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36171,
+      "charsSent": 256
+    },
+    {
+      "at": "2026-12-04T23:32:05.208Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36156,
+      "charsSent": 222
+    },
+    {
+      "at": "2026-12-04T23:32:19.017Z",
+      "command": "voice studio: samples city-ruler",
+      "usedBefore": 36058,
+      "usedAfter": 36153,
+      "charsSent": 215
+    },
+    {
+      "at": "2026-12-04T23:42:46.420Z",
+      "command": "generate 19 20 21 24 26 28 --max-credits 4000",
+      "usedBefore": 36364,
+      "usedAfter": 39141,
+      "charsSent": 6305
+    },
+    {
+      "at": "2026-12-04T23:46:02.803Z",
+      "command": "generate 19 20 21 24 26 28 --max-credits 2500",
+      "usedBefore": 39141,
+      "usedAfter": 40234,
+      "charsSent": 2483
+    },
+    {
+      "at": "2026-12-04T23:48:33.730Z",
+      "command": "generate 26 28 --max-credits 1000",
+      "usedBefore": 40234,
+      "usedAfter": 40526,
+      "charsSent": 669
+    },
+    {
+      "at": "2026-12-05T00:01:39.010Z",
+      "command": "generate 21 --max-credits 400",
+      "usedBefore": 40526,
+      "usedAfter": 40718,
+      "charsSent": 436
+    },
+    {
+      "at": "2026-12-05T00:02:39.745Z",
+      "command": "generate 21 --max-credits 400",
+      "usedBefore": 40718,
+      "usedAfter": 40896,
+      "charsSent": 405
+    },
+    {
+      "at": "2026-12-05T00:03:09.648Z",
+      "command": "generate 21 --max-credits 300",
+      "usedBefore": 40896,
+      "usedAfter": 41077,
+      "charsSent": 412
+    },
+    {
+      "at": "2026-12-06T20:10:42.578Z",
+      "command": "generate --max-credits 16000",
+      "usedBefore": 41077,
+      "usedAfter": 54847,
+      "charsSent": 32370
+    },
+    {
+      "at": "2026-12-06T20:13:52.591Z",
+      "command": "generate 28 --line zd2-x-hus0 --max-credits 150 --attempts 2",
+      "usedBefore": 55329,
+      "usedAfter": 55413,
+      "charsSent": 190
+    },
+    {
+      "at": "2026-12-06T21:23:49.102Z",
+      "command": "generate 29 --max-credits 2000",
+      "usedBefore": 55413,
+      "usedAfter": 57138,
+      "charsSent": 3913
+    },
+    {
+      "at": "2026-12-06T21:26:45.078Z",
+      "command": "voice design sleepy-crab",
+      "usedBefore": 57138,
+      "usedAfter": 57416,
+      "charsSent": 278
+    },
+    {
+      "at": "2026-12-06T21:27:39.236Z",
+      "command": "voice design sleepy-crab",
+      "usedBefore": 57416,
+      "usedAfter": 57694,
+      "charsSent": 278
+    },
+    {
+      "at": "2026-12-06T21:28:29.977Z",
+      "command": "samples sleepy-crab",
+      "usedBefore": 57694,
+      "usedAfter": 57745,
+      "charsSent": 116
+    },
+    {
+      "at": "2026-12-06T21:29:20.252Z",
+      "command": "generate 30 --max-credits 1500 --attempts 1",
+      "usedBefore": 57745,
+      "usedAfter": 58026,
+      "charsSent": 637
+    },
+    {
+      "at": "2026-12-06T21:30:56.580Z",
+      "command": "generate 31 --max-credits 1500 --attempts 1",
+      "usedBefore": 58026,
+      "usedAfter": 58536,
+      "charsSent": 1159
+    },
+    {
+      "at": "2026-12-06T21:32:03.734Z",
+      "command": "generate 31 --max-credits 600 --attempts 2",
+      "usedBefore": 58536,
+      "usedAfter": 58673,
+      "charsSent": 310
+    },
+    {
+      "at": "2026-12-06T21:33:35.794Z",
+      "command": "generate 32 --max-credits 1000 --attempts 1",
+      "usedBefore": 58673,
+      "usedAfter": 58920,
+      "charsSent": 561
+    },
+    {
+      "at": "2026-12-06T21:35:00.792Z",
+      "command": "generate 33 --max-credits 1000 --attempts 1",
+      "usedBefore": 58920,
+      "usedAfter": 59181,
+      "charsSent": 597
+    },
+    {
+      "at": "2026-12-06T21:37:26.920Z",
+      "command": "generate 34 --max-credits 1500 --attempts 1",
+      "usedBefore": 59181,
+      "usedAfter": 59926,
+      "charsSent": 1694
+    },
+    {
+      "at": "2026-12-06T21:38:03.169Z",
+      "command": "generate 35 --max-credits 100 --attempts 2",
+      "usedBefore": 59926,
+      "usedAfter": 59940,
+      "charsSent": 31
+    },
+    {
+      "at": "2026-12-06T21:39:41.780Z",
+      "command": "voice design pearl-clam",
+      "usedBefore": 59940,
+      "usedAfter": 60203,
+      "charsSent": 263
+    },
+    {
+      "at": "2026-12-06T21:40:08.038Z",
+      "command": "samples pearl-clam",
+      "usedBefore": 60203,
+      "usedAfter": 60209,
+      "charsSent": 14
+    },
+    {
+      "at": "2026-12-06T21:41:09.773Z",
+      "command": "generate 36 --max-credits 1000 --attempts 1",
+      "usedBefore": 60203,
+      "usedAfter": 60668,
+      "charsSent": 1058
+    },
+    {
+      "at": "2026-12-06T21:43:38.307Z",
+      "command": "generate 37 --max-credits 1500 --attempts 1",
+      "usedBefore": 60674,
+      "usedAfter": 61360,
+      "charsSent": 1559
+    },
+    {
+      "at": "2026-12-06T21:43:58.399Z",
+      "command": "generate 37 --line zel-m-fotky1 --max-credits 200 --attempts 2",
+      "usedBefore": 61360,
+      "usedAfter": 61413,
+      "charsSent": 120
+    },
+    {
+      "at": "2026-12-06T21:46:02.741Z",
+      "command": "generate 38 --max-credits 1500 --attempts 1",
+      "usedBefore": 61413,
+      "usedAfter": 62092,
+      "charsSent": 1544
+    },
+    {
+      "at": "2026-12-06T21:46:32.818Z",
+      "command": "generate 38 --line poc-v-pssst --max-credits 300 --attempts 3",
+      "usedBefore": 62016,
+      "usedAfter": 62076,
+      "charsSent": 136
+    },
+    {
+      "at": "2026-12-06T22:00:58.268Z",
+      "command": "generate 30 36 --max-credits 600",
+      "usedBefore": 62152,
+      "usedAfter": 62266,
+      "charsSent": 258
+    },
+    {
+      "at": "2026-12-06T23:22:54.892Z",
+      "command": "generate 39 --max-credits 400",
+      "usedBefore": 62266,
+      "usedAfter": 62379,
+      "charsSent": 257
+    },
+    {
+      "at": "2026-12-06T23:24:45.813Z",
+      "command": "generate 40 --max-credits 1200",
+      "usedBefore": 62379,
+      "usedAfter": 62910,
+      "charsSent": 1207
+    },
+    {
+      "at": "2026-12-06T23:26:21.861Z",
+      "command": "generate 41 --max-credits 800",
+      "usedBefore": 62892,
+      "usedAfter": 63207,
+      "charsSent": 719
+    },
+    {
+      "at": "2026-12-06T23:27:43.836Z",
+      "command": "generate 42 --max-credits 800",
+      "usedBefore": 63225,
+      "usedAfter": 63569,
+      "charsSent": 780
+    },
+    {
+      "at": "2026-12-06T23:29:35.794Z",
+      "command": "voice design jellyfish",
+      "usedBefore": 63569,
+      "usedAfter": 63825,
+      "charsSent": 256
+    },
+    {
+      "at": "2026-12-06T23:30:24.872Z",
+      "command": "voice studio: samples jellyfish",
+      "usedBefore": 63825,
+      "usedAfter": 63851,
+      "charsSent": 60
+    },
+    {
+      "at": "2026-12-06T23:32:03.700Z",
+      "command": "generate 43 --max-credits 1500",
+      "usedBefore": 63825,
+      "usedAfter": 64659,
+      "charsSent": 1891
+    },
+    {
+      "at": "2026-12-06T23:35:01.900Z",
+      "command": "generate 44 --max-credits 2000",
+      "usedBefore": 64685,
+      "usedAfter": 65940,
+      "charsSent": 2856
+    },
+    {
+      "at": "2026-12-06T23:35:44.588Z",
+      "command": "generate 44 --line bar-m-pobit --attempts 1 --max-credits 250",
+      "usedBefore": 65591,
+      "usedAfter": 66082,
+      "charsSent": 323
+    },
+    {
+      "at": "2026-12-06T23:37:41.115Z",
+      "command": "voice design silver-parrot",
+      "usedBefore": 66082,
+      "usedAfter": 66350,
+      "charsSent": 268
+    },
+    {
+      "at": "2026-12-06T23:38:29.302Z",
+      "command": "voice design silver-parrot",
+      "usedBefore": 66350,
+      "usedAfter": 66618,
+      "charsSent": 268
+    },
+    {
+      "at": "2026-12-06T23:40:09.235Z",
+      "command": "voice studio: samples silver-parrot",
+      "usedBefore": 66618,
+      "usedAfter": 66697,
+      "charsSent": 178
+    },
+    {
+      "at": "2026-12-06T23:41:26.554Z",
+      "command": "generate 45 --max-credits 1200",
+      "usedBefore": 66618,
+      "usedAfter": 67244,
+      "charsSent": 1424
+    },
+    {
+      "at": "2026-12-06T23:42:52.267Z",
+      "command": "generate 46 --max-credits 500",
+      "usedBefore": 67323,
+      "usedAfter": 67496,
+      "charsSent": 391
+    },
+    {
+      "at": "2026-12-06T23:43:42.567Z",
+      "command": "generate 47 --max-credits 500",
+      "usedBefore": 67496,
+      "usedAfter": 67758,
+      "charsSent": 594
+    },
+    {
+      "at": "2026-12-06T23:46:08.564Z",
+      "command": "generate 48 --max-credits 1600",
+      "usedBefore": 67758,
+      "usedAfter": 68575,
+      "charsSent": 1862
+    },
+    {
+      "at": "2026-12-07T11:36:47.827Z",
+      "command": "generate 49 --max-credits 1000",
+      "usedBefore": 68575,
+      "usedAfter": 69296,
+      "charsSent": 1638
+    },
+    {
+      "at": "2026-12-07T11:38:51.677Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 69296,
+      "usedAfter": 69557,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T11:39:45.409Z",
+      "command": "voice design ship-hook",
+      "usedBefore": 69557,
+      "usedAfter": 69750,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-07T11:40:54.051Z",
+      "command": "voice design ship-hook",
+      "usedBefore": 69750,
+      "usedAfter": 69750,
+      "charsSent": 193
+    },
+    {
+      "at": "2026-12-07T11:42:06.627Z",
+      "command": "voice design escargot",
+      "usedBefore": 69943,
+      "usedAfter": 69943,
+      "charsSent": 201
+    },
+    {
+      "at": "2026-12-07T11:42:59.162Z",
+      "command": "voice design robodog",
+      "usedBefore": 70144,
+      "usedAfter": 70362,
+      "charsSent": 218
+    },
+    {
+      "at": "2026-12-07T11:44:15.779Z",
+      "command": "generate 50 --max-credits 600",
+      "usedBefore": 70362,
+      "usedAfter": 70489,
+      "charsSent": 285
+    },
+    {
+      "at": "2026-12-07T11:44:44.862Z",
+      "command": "generate 50 --max-credits 300",
+      "usedBefore": 70377,
+      "usedAfter": 70440,
+      "charsSent": 143
+    },
+    {
+      "at": "2026-12-07T11:45:16.825Z",
+      "command": "voice studio: samples captain-skull",
+      "usedBefore": 70552,
+      "usedAfter": 70697,
+      "charsSent": 329
+    },
+    {
+      "at": "2026-12-07T11:45:30.316Z",
+      "command": "voice studio: samples ship-hook",
+      "usedBefore": 70552,
+      "usedAfter": 70563,
+      "charsSent": 24
+    },
+    {
+      "at": "2026-12-07T11:47:18.680Z",
+      "command": "generate 51 --max-credits 1000",
+      "usedBefore": 70708,
+      "usedAfter": 71138,
+      "charsSent": 976
+    },
+    {
+      "at": "2026-12-07T11:47:40.292Z",
+      "command": "voice studio: samples escargot",
+      "usedBefore": 70964,
+      "usedAfter": 70982,
+      "charsSent": 42
+    },
+    {
+      "at": "2026-12-07T11:49:28.010Z",
+      "command": "generate 52 --max-credits 1000",
+      "usedBefore": 71156,
+      "usedAfter": 71801,
+      "charsSent": 1468
+    },
+    {
+      "at": "2026-12-07T11:51:28.000Z",
+      "command": "generate 53 --max-credits 1000",
+      "usedBefore": 71801,
+      "usedAfter": 72339,
+      "charsSent": 1222
+    },
+    {
+      "at": "2026-12-07T11:53:31.227Z",
+      "command": "generate 54 --max-credits 1000",
+      "usedBefore": 72339,
+      "usedAfter": 72923,
+      "charsSent": 1323
+    },
+    {
+      "at": "2026-12-07T11:54:10.230Z",
+      "command": "generate 55 --max-credits 200",
+      "usedBefore": 72923,
+      "usedAfter": 72950,
+      "charsSent": 62
+    },
+    {
+      "at": "2026-12-07T11:56:46.058Z",
+      "command": "generate 56 --max-credits 1200",
+      "usedBefore": 72950,
+      "usedAfter": 73677,
+      "charsSent": 1655
+    },
+    {
+      "at": "2026-12-07T11:57:21.948Z",
+      "command": "voice studio: samples robodog",
+      "usedBefore": 73677,
+      "usedAfter": 73785,
+      "charsSent": 245
+    },
+    {
+      "at": "2026-12-07T12:00:24.568Z",
+      "command": "generate 57 --max-credits 1200",
+      "usedBefore": 73785,
+      "usedAfter": 74680,
+      "charsSent": 2037
+    },
+    {
+      "at": "2026-12-07T12:02:26.087Z",
+      "command": "generate 58 --max-credits 1200",
+      "usedBefore": 74680,
+      "usedAfter": 75329,
+      "charsSent": 1472
+    },
+    {
+      "at": "2026-12-07T13:08:59.614Z",
+      "command": "generate 59 --max-credits 1500",
+      "usedBefore": 75329,
+      "usedAfter": 75742,
+      "charsSent": 942
+    },
+    {
+      "at": "2026-12-07T13:11:03.807Z",
+      "command": "generate 60 --max-credits 1500",
+      "usedBefore": 75742,
+      "usedAfter": 76374,
+      "charsSent": 1431
+    },
+    {
+      "at": "2026-12-07T13:13:13.782Z",
+      "command": "generate 61 --max-credits 1500",
+      "usedBefore": 76374,
+      "usedAfter": 77020,
+      "charsSent": 1465
+    },
+    {
+      "at": "2026-12-07T13:13:34.543Z",
+      "command": "generate 61 --line tru-v-zrak --max-credits 300",
+      "usedBefore": 77020,
+      "usedAfter": 77068,
+      "charsSent": 108
+    },
+    {
+      "at": "2026-12-07T13:15:34.217Z",
+      "command": "generate 62 --max-credits 1500",
+      "usedBefore": 77020,
+      "usedAfter": 78067,
+      "charsSent": 2271
+    },
+    {
+      "at": "2026-12-07T13:17:53.106Z",
+      "command": "generate 63 --max-credits 1500 --attempts 1",
+      "usedBefore": 78067,
+      "usedAfter": 78619,
+      "charsSent": 1252
+    },
+    {
+      "at": "2026-12-07T13:19:38.999Z",
+      "command": "generate 64 --max-credits 1500 --attempts 1",
+      "usedBefore": 78619,
+      "usedAfter": 79132,
+      "charsSent": 1163
+    },
+    {
+      "at": "2026-12-07T13:20:59.232Z",
+      "command": "generate 65 --max-credits 1500 --attempts 1",
+      "usedBefore": 79132,
+      "usedAfter": 79588,
+      "charsSent": 1037
+    },
+    {
+      "at": "2026-12-07T13:22:30.001Z",
+      "command": "generate 66 --max-credits 1500 --attempts 1",
+      "usedBefore": 79588,
+      "usedAfter": 80044,
+      "charsSent": 1034
+    },
+    {
+      "at": "2026-12-07T13:24:08.321Z",
+      "command": "generate 67 --max-credits 1500 --attempts 1",
+      "usedBefore": 80044,
+      "usedAfter": 80564,
+      "charsSent": 1185
+    },
+    {
+      "at": "2026-12-07T13:26:37.165Z",
+      "command": "generate 68 --max-credits 1500 --attempts 1",
+      "usedBefore": 80564,
+      "usedAfter": 81456,
+      "charsSent": 2028
+    },
+    {
+      "at": "2026-12-07T13:27:03.107Z",
+      "command": "generate 68 --line win-m-blok --max-credits 300 --attempts 1",
+      "usedBefore": 81456,
+      "usedAfter": 81522,
+      "charsSent": 149
+    },
+    {
+      "at": "2026-12-07T13:30:59.682Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 81522,
+      "usedAfter": 81802,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T13:31:59.974Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 81802,
+      "usedAfter": 82082,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T13:32:45.440Z",
+      "command": "voice design disk-cockroach",
+      "usedBefore": 82082,
+      "usedAfter": 82365,
+      "charsSent": 283
+    },
+    {
+      "at": "2026-12-07T13:34:45.802Z",
+      "command": "generate 69 --max-credits 1500 --attempts 1",
+      "usedBefore": 82365,
+      "usedAfter": 82628,
+      "charsSent": 600
+    },
+    {
+      "at": "2026-12-07T13:35:06.568Z",
+      "command": "generate 69 --max-credits 300 --attempts 1",
+      "usedBefore": 82612,
+      "usedAfter": 82645,
+      "charsSent": 76
+    },
+    {
+      "at": "2026-12-07T13:35:25.352Z",
+      "command": "generate 69 --line pz-m-pocitace --max-credits 200 --attempts 2",
+      "usedBefore": 82612,
+      "usedAfter": 82645,
+      "charsSent": 76
+    },
+    {
+      "at": "2026-12-07T13:36:09.772Z",
+      "command": "voice samples grumpy-computer",
+      "usedBefore": 82694,
+      "usedAfter": 82734,
+      "charsSent": 90
+    },
+    {
+      "at": "2026-12-07T13:36:36.051Z",
+      "command": "voice samples grumpy-computer",
+      "usedBefore": 82694,
+      "usedAfter": 82771,
+      "charsSent": 84
+    },
+    {
+      "at": "2026-12-07T13:38:44.808Z",
+      "command": "generate 70 --max-credits 1500 --attempts 1",
+      "usedBefore": 82771,
+      "usedAfter": 83475,
+      "charsSent": 1604
+    },
+    {
+      "at": "2026-12-07T13:39:18.255Z",
+      "command": "voice samples disk-cockroach",
+      "usedBefore": 83475,
+      "usedAfter": 83513,
+      "charsSent": 89
+    },
+    {
+      "at": "2026-12-07T13:40:44.967Z",
+      "command": "generate 71 --max-credits 1500 --attempts 1",
+      "usedBefore": 83513,
+      "usedAfter": 83940,
+      "charsSent": 969
+    },
+    {
+      "at": "2026-12-07T13:41:58.796Z",
+      "command": "generate 72 --max-credits 1500 --attempts 1",
+      "usedBefore": 83940,
+      "usedAfter": 84263,
+      "charsSent": 734
+    },
+    {
+      "at": "2026-12-07T13:53:07.447Z",
+      "command": "generate 19 71 --max-credits 900",
+      "usedBefore": 84263,
+      "usedAfter": 85071,
+      "charsSent": 1816
+    },
+    {
+      "at": "2026-12-07T13:55:30.989Z",
+      "command": "generate 19 71 --max-credits 600",
+      "usedBefore": 85037,
+      "usedAfter": 85178,
+      "charsSent": 291
+    },
+    {
+      "at": "2026-12-07T13:56:21.453Z",
+      "command": "generate 19 --max-credits 100",
+      "usedBefore": 85202,
+      "usedAfter": 85278,
+      "charsSent": 176
+    },
+    {
+      "at": "2026-12-07T13:56:40.805Z",
+      "command": "generate 19 --max-credits 200",
+      "usedBefore": 85202,
+      "usedAfter": 85240,
+      "charsSent": 88
+    },
+    {
+      "at": "2026-12-07T13:56:56.994Z",
+      "command": "generate 19 --max-credits 100",
+      "usedBefore": 85202,
+      "usedAfter": 85221,
+      "charsSent": 44
+    },
+    {
+      "at": "2026-12-07T15:39:53.923Z",
+      "command": "voice design grumpy-computer",
+      "usedBefore": 85335,
+      "usedAfter": 85615,
+      "charsSent": 280
+    },
+    {
+      "at": "2026-12-07T15:41:03.005Z",
+      "command": "grumpy-computer robot candidates",
+      "usedBefore": 85615,
+      "usedAfter": 85726,
+      "charsSent": 252
+    },
+    {
+      "at": "2026-12-07T15:46:16.044Z",
+      "command": "voice design escargot",
+      "usedBefore": 85726,
+      "usedAfter": 85948,
+      "charsSent": 185
+    },
+    {
+      "at": "2026-12-07T15:46:55.556Z",
+      "command": "escargot crowd candidates",
+      "usedBefore": 85948,
+      "usedAfter": 86002,
+      "charsSent": 126
+    },
+    {
+      "at": "2026-12-07T15:51:21.599Z",
+      "command": "generate 51 --max-credits 150",
+      "usedBefore": 86002,
+      "usedAfter": 86038,
+      "charsSent": 82
+    },
+    {
+      "at": "2026-12-07T15:52:31.472Z",
+      "command": "generate 51 --max-credits 200",
+      "usedBefore": 86038,
+      "usedAfter": 86218,
+      "charsSent": 414
+    },
+    {
+      "at": "2026-12-07T15:55:23.307Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 86218,
+      "usedAfter": 86479,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T15:56:18.435Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 86479,
+      "usedAfter": 86740,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T15:57:52.789Z",
+      "command": "captain-skull candidates 2",
+      "usedBefore": 87057,
+      "usedAfter": 87213,
+      "charsSent": 355
+    },
+    {
+      "at": "2026-12-07T16:00:26.966Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 87213,
+      "usedAfter": 87474,
+      "charsSent": 261
+    },
+    {
+      "at": "2026-12-07T16:01:19.423Z",
+      "command": "captain-skull accent candidates",
+      "usedBefore": 87474,
+      "usedAfter": 87786,
+      "charsSent": 710
+    },
+    {
+      "at": "2026-12-07T16:03:35.905Z",
+      "command": "voice design captain-skull",
+      "usedBefore": 87786,
+      "usedAfter": 87786,
+      "charsSent": 289
+    },
+    {
+      "at": "2026-12-07T16:04:37.129Z",
+      "command": "captain-skull strong accent",
+      "usedBefore": 88075,
+      "usedAfter": 88443,
+      "charsSent": 836
+    },
+    {
+      "at": "2026-12-08T14:18:54.375Z",
+      "command": "captain-skull accent samples (current voice)",
+      "usedBefore": 88443,
+      "usedAfter": 88583,
+      "charsSent": 319
+    },
+    {
+      "at": "2026-12-18T16:15:11.696Z",
+      "command": "generate 43 45 49 50 70 --max-credits 1500",
+      "usedBefore": 88583,
+      "usedAfter": 89556,
+      "charsSent": 2218
+    },
+    {
+      "at": "2026-12-18T16:15:44.775Z",
+      "command": "generate 50 --line vl-x-site --max-credits 200",
+      "usedBefore": 89460,
+      "usedAfter": 89542,
+      "charsSent": 186
+    },
+    {
+      "at": "2026-12-18T16:46:38.694Z",
+      "command": "generate 71 101 102 103 104 --max-credits 4000",
+      "usedBefore": 89638,
+      "usedAfter": 91821,
+      "charsSent": 4970
+    },
+    {
+      "at": "2026-12-18T16:55:15.131Z",
+      "command": "studio 101 cil-v-hlaska3",
+      "usedBefore": 91821,
+      "usedAfter": 91843,
+      "charsSent": 49
+    },
+    {
+      "at": "2026-12-18T16:55:50.144Z",
+      "command": "studio 101 cil-m-hlaska3",
+      "usedBefore": 91821,
+      "usedAfter": 91861,
+      "charsSent": 40
+    },
+    {
+      "at": "2026-12-18T16:57:20.019Z",
+      "command": "studio 102 smrt-v-4",
+      "usedBefore": 91861,
+      "usedAfter": 91891,
+      "charsSent": 70
+    },
+    {
+      "at": "2026-12-18T17:04:41.782Z",
+      "command": "studio 103 ob-o-halo",
+      "usedBefore": 91891,
+      "usedAfter": 91956,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-18T17:05:12.586Z",
+      "command": "studio 103 ob-o-halo",
+      "usedBefore": 91956,
+      "usedAfter": 92021,
+      "charsSent": 147
+    },
+    {
+      "at": "2026-12-18T18:47:58.140Z",
+      "command": "studio 071 z-o-blahoprejeme",
+      "usedBefore": 92021,
+      "usedAfter": 92047,
+      "charsSent": 58
+    },
+    {
+      "at": "2026-12-18T18:48:37.794Z",
+      "command": "studio 071 z-o-blahoprejeme",
+      "usedBefore": 92021,
+      "usedAfter": 92047,
+      "charsSent": 58
+    },
+    {
+      "at": "2026-12-18T19:46:25.682Z",
+      "command": "studio 102 smrt-v-1",
+      "usedBefore": 92073,
+      "usedAfter": 92075,
+      "charsSent": 5
+    },
+    {
+      "at": "2026-12-18T19:47:22.103Z",
+      "command": "studio 102 smrt-v-1",
+      "usedBefore": 92075,
+      "usedAfter": 92082,
+      "charsSent": 16
+    },
+    {
+      "at": "2026-12-18T19:54:53.408Z",
+      "command": "studio 103 ob-m-pokracuj",
+      "usedBefore": 92082,
+      "usedAfter": 92131,
+      "charsSent": 111
+    },
+    {
+      "at": "2026-12-18T20:00:48.822Z",
+      "command": "generate 1 2 60 61 65 70 72 103 --line 1st-m-nechtoho,kuf-m-dodilny,zav-m-hrac,zav-v-zachranit,tru-v-stacit,tru-m-zpochybnit,tet-m-usudek,disk-v-pozor,sc-v-casopis,ob-m-pst,ob-m-ceka --max-credits 2000",
+      "usedBefore": 92131,
+      "usedAfter": 93708,
+      "charsSent": 3583
+    },
+    {
+      "at": "2026-12-18T20:16:31.710Z",
+      "command": "studio 103 ob-m-vsechno",
+      "usedBefore": 93708,
+      "usedAfter": 93766,
+      "charsSent": 132
+    },
+    {
+      "at": "2026-12-18T20:17:16.110Z",
+      "command": "studio 103 ob-m-vsechno",
+      "usedBefore": 93766,
+      "usedAfter": 93821,
+      "charsSent": 125
+    },
+    {
+      "at": "2026-12-18T20:18:53.554Z",
+      "command": "studio 103 ob-m-vsechno",
+      "usedBefore": 93821,
+      "usedAfter": 93879,
+      "charsSent": 132
+    },
+    {
+      "at": "2026-12-18T20:42:28.824Z",
+      "command": "generate 100 23 --max-credits 400",
+      "usedBefore": 93879,
+      "usedAfter": 93986,
+      "charsSent": 245
+    },
+    {
+      "at": "2026-12-18T20:54:40.943Z",
+      "command": "studio 100 jo-v-3",
+      "usedBefore": 93986,
+      "usedAfter": 93997,
+      "charsSent": 25
+    },
+    {
+      "at": "2026-12-19T01:18:27.034Z",
+      "command": "studio 033 mik-v-tak",
+      "usedBefore": 93997,
+      "usedAfter": 94014,
+      "charsSent": 38
+    }
+  ]
+}

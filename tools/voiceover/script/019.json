@@ -1,0 +1,1686 @@
+{
+  "room": 19,
+  "name": "LODE",
+  "lines": {
+    "lod-v-silenost0": {
+      "speaker": "big",
+      "cz": "Mám takové tušení, že jsme na stopě něčeho strašného.",
+      "text": "I have a suspicion that we are about to discover something terrible.",
+      "tagged": "[gravely] I have a suspicion that we are about to discover something terrible.",
+      "czSec": 4.46,
+      "note": "Czech: low for him (z -1.1), narrow range: a quiet, ominous opening"
+    },
+    "lod-v-silenost1": {
+      "speaker": "big",
+      "cz": "Vědel jsem to už dávno: bohové musí být šílení.",
+      "text": "I always knew it: the gods must be crazy.",
+      "tagged": "[knowingly] I always knew it: the gods must be crazy.",
+      "czSec": 4.53,
+      "note": "Czech: wider range, 0.47 s pause after \"dávno\": a knowing verdict"
+    },
+    "lod-v-silenost2": {
+      "speaker": "big",
+      "cz": "Bůh je šílený a celý svět je jeho hračka.",
+      "text": "God is mad and the whole world is his plaything.",
+      "tagged": "[darkly] God is mad and the whole world is his plaything.",
+      "czSec": 3.1,
+      "note": "Czech: higher for him (z +0.7), brisk: a dark pronouncement",
+      "gainDb": 1
+    },
+    "lod-m-pravda0": {
+      "speaker": "small",
+      "cz": "Myslím, že máš výjímečně pravdu.",
+      "text": "I think you're right for once.",
+      "tagged": "[wryly] I think you're right for once.",
+      "czSec": 2.86,
+      "note": "Czech: high, narrow, slow — \"for once you are right\": a wry concession",
+      "gainDb": 3
+    },
+    "lod-m-pravda1": {
+      "speaker": "small",
+      "cz": "Dnes ti bohužel musím dát za pravdu.",
+      "text": "I'm afraid you're right this time.",
+      "tagged": "[reluctantly] I'm afraid you're right this time.",
+      "czSec": 2.6,
+      "note": "Czech: low for her (z -1), narrow: a reluctant concession",
+      "gainDb": 3
+    },
+    "lod-m-pravda2": {
+      "speaker": "small",
+      "cz": "Ano, je to otřesné.",
+      "text": "Yes, it is shocking.",
+      "tagged": "[quietly] Yes, it is shocking.",
+      "czSec": 2,
+      "note": "Czech: low (z -1.3), quiet (z -1.9): subdued",
+      "gainDb": 8
+    },
+    "lod-m-costim": {
+      "speaker": "small",
+      "cz": "Co s tím uděláme?",
+      "text": "What are we to do about it?",
+      "tagged": "What are we to do about it?",
+      "czSec": 1.84,
+      "note": "Czech: average, a little slow: a plain question, untagged"
+    },
+    "lod-v-internovat": {
+      "speaker": "big",
+      "cz": "Takhle to nemůže zůstat. Musíme je internovat.",
+      "text": "We can't leave it this way. We must incarcerate them.",
+      "tagged": "[firmly] We can't leave it this way. We must incarcerate them.",
+      "czSec": 3.76,
+      "note": "Czech: brisk (z +1.1), short pause: firm resolution"
+    },
+    "lod-m-co": {
+      "speaker": "small",
+      "cz": "Cože je musíme?",
+      "text": "We must do what?",
+      "tagged": "[puzzled] We must do what?",
+      "czSec": 1.75,
+      "note": "Czech: high (z +1.1), wide range, quiet: puzzled by the big word",
+      "gainDb": 2
+    },
+    "lod-v-cvok": {
+      "speaker": "big",
+      "cz": "Zavřít do cvok... chci říct do nápravně-výchovného zařízení FDTO.",
+      "text": "Put them in the nuthou... I mean, in the FDTO detention facility.",
+      "tagged": "Put them in the nuthou... [catching himself] I mean, in the FDTO detention facility.",
+      "czSec": 6.11,
+      "note": "Czech: slow (z -1), pause after \"cvok...\": catches himself and rephrases officially"
+    },
+    "lod-m-oba": {
+      "speaker": "small",
+      "cz": "Máš pravdu. Vezmem je oba?",
+      "text": "You are right. Shall we take both of them?",
+      "tagged": "You are right... Shall we take both of them?",
+      "czSec": 2.98,
+      "note": "Czech: widest range (z +1.6), slow, 0.49 s pause: untagged, the pause written as \"...\"",
+      "gainDb": 2
+    },
+    "lod-v-golf": {
+      "speaker": "big",
+      "cz": "Samozřejmě. Kdyby tu jeden zůstal, kdo ví, co by ho napadlo. Třeba by chtěl začít hrát golf.",
+      "text": "Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
+      "tagged": "[matter-of-fact] Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
+      "czSec": 7.34,
+      "note": "Czech: average, two pauses: a deadpan explanation"
+    },
+    "lod-m-jednoho": {
+      "speaker": "small",
+      "cz": "S touhle holí těžko. Myslím, že budeme rádi, když dostaneme jednoho. Ten druhý už nebude nebezpečný.",
+      "text": "Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
+      "tagged": "[skeptically] Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
+      "czSec": 7.29,
+      "note": "Czech: fast (z +1.8), loud (z +1.1): a quick, skeptical objection"
+    },
+    "lod-v-koho": {
+      "speaker": "big",
+      "cz": "Tak dobře. A koho?",
+      "text": "Okay. Which one?",
+      "tagged": "[quietly] Okay. Which one?",
+      "czSec": 2.12,
+      "note": "Czech: very quiet (z -3.1), slow: a muttered question",
+      "gainDb": 7
+    },
+    "lod-m-zluty": {
+      "speaker": "small",
+      "cz": "Toho žlutého.",
+      "text": "The yellow one.",
+      "tagged": "[decisively] The yellow one.",
+      "czSec": 1.7,
+      "note": "Czech: high (z +1.6), wide range: a quick pick. The big fish says the other colour at the same moment (talkNow)"
+    },
+    "lod-m-modry": {
+      "speaker": "small",
+      "cz": "Toho modrého.",
+      "text": "The blue one.",
+      "tagged": "[decisively] The blue one.",
+      "czSec": 1.59,
+      "note": "Czech: high (z +1), narrow: a quick pick"
+    },
+    "lod-v-zluty": {
+      "speaker": "big",
+      "cz": "Toho žlutého.",
+      "text": "That yellow one.",
+      "tagged": "[firmly] That yellow one.",
+      "czSec": 1.57,
+      "note": "Czech: average, said over her line: contradicting her",
+      "gainDb": 1
+    },
+    "lod-v-modry": {
+      "speaker": "big",
+      "cz": "Toho modrého.",
+      "text": "That blue one.",
+      "tagged": "[insisting] That blue one!",
+      "czSec": 1.49,
+      "note": "Czech: high for him (z +2.3), loud, flat: blurted over her line"
+    },
+    "lod-m-hrac": {
+      "speaker": "small",
+      "cz": "Necháme to na hráči.",
+      "text": "We will leave this to the player.",
+      "tagged": "[cheerfully] We will leave this to the player.",
+      "czSec": 1.96,
+      "note": "Czech: high (z +1.2), loud: settling it cheerfully"
+    },
+    "lod-v-hrac": {
+      "speaker": "big",
+      "cz": "Necháme to na hráči.",
+      "text": "We shall leave this to the player.",
+      "tagged": "[decisively] We shall leave this to the player.",
+      "czSec": 1.97,
+      "note": "Czech: high for him (z +1.9), loud: a firm verdict"
+    },
+    "lod-v-hul": {
+      "speaker": "big",
+      "cz": "Podívej se na tu hůl: té se stalo něco strašného.",
+      "text": "Look at that club: something terrible happened to it.",
+      "tagged": "[gravely] Look at that club: something terrible happened to it.",
+      "czSec": 4.74,
+      "note": "Czech: wide range, 0.64 s pause after \"hůl\": mock-grave",
+      "gainDb": 2
+    },
+    "lod-m-ozizlana": {
+      "speaker": "small",
+      "cz": "Asi ji ožižlával pld.",
+      "text": "A pld probably chewed on it.",
+      "tagged": "[wryly] A pld probably chewed on it.",
+      "czSec": 2.21,
+      "note": "Czech: high (z +1.1), narrow: a dry guess",
+      "gainDb": 5
+    },
+    "lod-v-hravost": {
+      "speaker": "big",
+      "cz": "Maminka měla pravdu: Příčinou všeho zla je chorobná hravost.",
+      "text": "Mother was right. Abnormal playfulness is the root of all evil.",
+      "tagged": "[solemnly] Mother was right. Abnormal playfulness is the root of all evil.",
+      "czSec": 4.34,
+      "note": "Czech: brisk (z +0.9), loud: a solemn maxim"
+    },
+    "lod-m-palka": {
+      "speaker": "small",
+      "cz": "To je pravda. Oč by to bylo snadnější, kdyby támhle nebyla ta ping-pongová pálka.",
+      "text": "That's true. It would be much easier if that table tennis bat was somewhere else.",
+      "tagged": "That's true. It would be much easier if that table tennis bat was somewhere else.",
+      "czSec": 5.71,
+      "note": "Czech: average: untagged",
+      "gainDb": 1
+    },
+    "lod-v-micky": {
+      "speaker": "big",
+      "cz": "Všimla sis mimochodem, že skutečný golfový míček je vlevo nahoře, zatímco vpravo dole je míček na kriket?",
+      "text": "By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
+      "tagged": "[casually] By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
+      "czSec": 7.06,
+      "note": "Czech: fast (z +1.1): a casual aside. The FFT repeats \"in the\"; written as a restart so it is spoken. Fix round 1: \"in the...\" alone was skipped in 3 of 3 takes; a [hesitates] tag before the repeat, still skipped (2 of 2: \"in the... lower\"). Fix round 2: the repeat in CAPS, no mid-line tag"
+    },
+    "lod-m-vyznam": {
+      "speaker": "small",
+      "cz": "Myslíš, že to má nějaký skrytý význam?",
+      "text": "Is there some hidden symbolism?",
+      "tagged": "[intrigued] Is there some hidden symbolism?",
+      "czSec": 2.72,
+      "note": "Czech: low (z -1.3), narrow, quiet: a hushed question",
+      "gainDb": 1
+    },
+    "lod-v-kdovi": {
+      "speaker": "big",
+      "cz": "Kdo ví?",
+      "text": "Who knows.",
+      "tagged": "[mysteriously] Who knows.",
+      "czSec": 1.35,
+      "note": "Czech: very slow (z -2.8), huge range (24 st): a drawn-out, mysterious \"Kdo ví?\"",
+      "gainDb": 3
+    },
+    "lod-m-micek": {
+      "speaker": "small",
+      "cz": "Měla jsem pocit, že to nahoře je ping-pongový míček.",
+      "text": "I thought that was a table tennis ball up there.",
+      "tagged": "I thought that was a table tennis ball up there.",
+      "czSec": 3.44,
+      "note": "Czech: very fast (z +2.4): a quick objection, untagged"
+    },
+    "lod-v-rozliseni": {
+      "speaker": "big",
+      "cz": "Těžko říci, při tomhle rozlišení.",
+      "text": "It's hard to say with this screen resolution.",
+      "tagged": "[dryly] It's hard to say with this screen resolution.",
+      "czSec": 2.76,
+      "note": "Czech: low (z -1.5): dry"
+    },
+    "lod-m-bohove": {
+      "speaker": "small",
+      "cz": "Naším úkolem je tentokrát dostat ven z místnosti kteréhokoliv z těch bohů.",
+      "text": "This time our goal is to get either of those gods out.",
+      "tagged": "[matter-of-fact] This time our goal is to get either of those gods out.",
+      "czSec": 5.11,
+      "note": "Czech: low (z -1.5): a plain statement of the task"
+    },
+    "b1-voda1": {
+      "speaker": "god-honest",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "Miss!",
+      "czSec": 1.22,
+      "note": "Czech: low (~88 Hz), short: a plain call"
+    },
+    "b1-voda2": {
+      "speaker": "god-honest",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[booming] Miss!",
+      "czSec": 2.09,
+      "note": "Czech: loud, drawn out (2.1 s)"
+    },
+    "b1-voda3": {
+      "speaker": "god-honest",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[slowly] Miss!",
+      "czSec": 2.5,
+      "note": "Czech: the slowest (2.5 s): drawn out"
+    },
+    "b1-voda4": {
+      "speaker": "god-honest",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "Miss!",
+      "czSec": 1.42,
+      "note": "Czech: low, narrow, short: plain"
+    },
+    "b1-voda5": {
+      "speaker": "god-honest",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[satisfied] Miss!",
+      "czSec": 1.65,
+      "note": "Czech: average: a contented call"
+    },
+    "b1-zasah1": {
+      "speaker": "god-honest",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[grudgingly] Hit.",
+      "czSec": 1.48,
+      "note": "Czech: low, quiet (z -1.3), narrow: grudging"
+    },
+    "b1-zasah2": {
+      "speaker": "god-honest",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "Hit!",
+      "czSec": 1.72,
+      "note": "Czech: low, narrow, louder: plain"
+    },
+    "b1-zasah3": {
+      "speaker": "god-honest",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[annoyed] Hit!",
+      "czSec": 1.71,
+      "note": "Czech: low, narrow: annoyed"
+    },
+    "b1-zasah4": {
+      "speaker": "god-honest",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[indignant] Hit!",
+      "czSec": 2.03,
+      "note": "Czech: higher (124 Hz), loudest (z +1.6): indignant"
+    },
+    "b1-potop1": {
+      "speaker": "god-honest",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "[groaning] Sunk!",
+      "czSec": 1.71,
+      "note": "Czech: fast, a wider range: a groan"
+    },
+    "b1-potop2": {
+      "speaker": "god-honest",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "Sunk!",
+      "czSec": 1.63,
+      "note": "Czech: fast: plain"
+    },
+    "b1-potop3": {
+      "speaker": "god-honest",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "[dismayed] Sunk!",
+      "czSec": 1.97,
+      "note": "Czech: his highest (154 Hz, z +1.8), wide range: dismayed"
+    },
+    "b1-vyhral": {
+      "speaker": "god-honest",
+      "cz": "Vyhrál jsem, saláte!!!",
+      "text": "I won, you chump!!!",
+      "tagged": "[triumphantly] I won, you chump!!!",
+      "czSec": 3.48,
+      "note": "Czech: loud (z +1.7), wide range, slow: a triumphant gloat"
+    },
+    "b1-zacinam": {
+      "speaker": "god-honest",
+      "cz": "Začínám já!",
+      "text": "Me first!",
+      "tagged": "[eagerly] Me first!",
+      "czSec": 2.08,
+      "note": "Czech: fast: eager to begin"
+    },
+    "b1-dobre": {
+      "speaker": "god-honest",
+      "cz": "Dobře!",
+      "text": "Okay!",
+      "tagged": "Okay!",
+      "czSec": 1.36,
+      "note": "Czech: short: \"fine!\", untagged"
+    },
+    "b1-znovu": {
+      "speaker": "god-honest",
+      "cz": "Dáme si ještě jednou?",
+      "text": "Shall we play another one?",
+      "tagged": "Shall we play another one?",
+      "czSec": 2.61,
+      "note": "Czech: fast, narrow: untagged"
+    },
+    "b1-nepodvadim": {
+      "speaker": "god-honest",
+      "cz": "Nepodvádím!!!",
+      "text": "I'm not cheating!!!",
+      "tagged": "[indignantly] I'm not cheating!!!",
+      "czSec": 2.19,
+      "note": "Czech: his highest (166 Hz, z +2.3), loudest (z +2.4): indignant"
+    },
+    "b1-spletl": {
+      "speaker": "god-honest",
+      "cz": "Asi jsem se spletl...",
+      "text": "I probably made a mistake...",
+      "tagged": "[sheepishly] I probably made a mistake...",
+      "czSec": 1.89,
+      "note": "Czech: fast, mostly unvoiced: a sheepish mumble",
+      "gainDb": 1
+    },
+    "b2-voda1": {
+      "speaker": "god-cheater",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "Miss!",
+      "czSec": 1.65,
+      "note": "Czech: hoarse, mostly unvoiced: plain"
+    },
+    "b2-voda2": {
+      "speaker": "god-cheater",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "Miss!",
+      "czSec": 1.6,
+      "note": "Czech: hoarse: plain"
+    },
+    "b2-voda3": {
+      "speaker": "god-cheater",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[muttering] Miss.",
+      "czSec": 2.23,
+      "note": "Czech: quiet (z -2.1), slow: muttered",
+      "gainDb": 6
+    },
+    "b2-voda4": {
+      "speaker": "god-cheater",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[muttering] Miss.",
+      "czSec": 2.03,
+      "note": "Czech: quiet (z -1.7): muttered",
+      "gainDb": 3
+    },
+    "b2-voda5": {
+      "speaker": "god-cheater",
+      "cz": "Voda!",
+      "text": "Miss!",
+      "tagged": "[smugly] Miss!",
+      "czSec": 1.97,
+      "note": "Czech: average loudness: smug",
+      "gainDb": 1
+    },
+    "b2-zasah1": {
+      "speaker": "god-cheater",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[groaning] Hit!",
+      "czSec": 2.55,
+      "note": "Czech: slow, a huge range (31 st), quiet: a groaned \"hit\""
+    },
+    "b2-zasah2": {
+      "speaker": "god-cheater",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "Hit.",
+      "czSec": 1.42,
+      "note": "Czech: quiet, short: plain"
+    },
+    "b2-zasah3": {
+      "speaker": "god-cheater",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[sulkily] Hit.",
+      "czSec": 1.65,
+      "note": "Czech: quiet, flat: sulky",
+      "gainDb": 1
+    },
+    "b2-zasah4": {
+      "speaker": "god-cheater",
+      "cz": "Zásah!",
+      "text": "Hit!",
+      "tagged": "[reluctantly] Hit.",
+      "czSec": 2.49,
+      "note": "Czech: slow (2.5 s), quiet: reluctant",
+      "gainDb": 2
+    },
+    "b2-potop1": {
+      "speaker": "god-cheater",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "Sunk!",
+      "czSec": 1.82,
+      "note": "Czech: loud (z +0.9), fast: plain"
+    },
+    "b2-potop2": {
+      "speaker": "god-cheater",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "[groans] Sunk!",
+      "czSec": 2.44,
+      "note": "Czech: 0.37 s pause before the word: a groan, then the word"
+    },
+    "b2-potop3": {
+      "speaker": "god-cheater",
+      "cz": "Potopená!",
+      "text": "Sunk!",
+      "tagged": "[glumly] Sunk!",
+      "czSec": 1.66,
+      "note": "Czech: quiet, flat: glum",
+      "gainDb": 1
+    },
+    "b2-vyhral": {
+      "speaker": "god-cheater",
+      "cz": "Cha cha cha cha chá… vyhrál jsem!",
+      "text": "He, he, he... I won!",
+      "tagged": "[cackling] He, he, he... I won!",
+      "czSec": 4.01,
+      "note": "Czech: high (158 Hz, z +2), wide range: a gleeful cackle",
+      "unchecked": "a laugh before the words"
+    },
+    "b2-dobre": {
+      "speaker": "god-cheater",
+      "cz": "Dobře!",
+      "text": "Okay!",
+      "tagged": "Okay!",
+      "czSec": 1.82,
+      "note": "Czech: short: \"fine!\", untagged"
+    },
+    "b2-znovu": {
+      "speaker": "god-cheater",
+      "cz": "Zkusíme to ještě jednou?",
+      "text": "Shall we try it again?",
+      "tagged": "[eagerly] Shall we try it again?",
+      "czSec": 2.61,
+      "note": "Czech: fast (z +1.9): eager"
+    },
+    "b2-rikal1": {
+      "speaker": "god-cheater",
+      "cz": "To jsi už zkoušel!",
+      "text": "You already tried this!",
+      "tagged": "[impatiently] You already tried this!",
+      "czSec": 2.32,
+      "note": "Czech: quiet, fast: impatient"
+    },
+    "b2-rikal2": {
+      "speaker": "god-cheater",
+      "cz": "Tohle jsi už říkal!",
+      "text": "You already said this!",
+      "tagged": "[irritated] You already said this!",
+      "czSec": 2.69,
+      "note": "Czech: low, quiet, fast: irritated"
+    },
+    "b2-nemuze": {
+      "speaker": "god-cheater",
+      "cz": "Na tomhle poli nemůže být voda!",
+      "text": "That square can't be a miss!",
+      "tagged": "[indignantly] That square can't be a miss!",
+      "czSec": 4.35,
+      "note": "Czech: loud (z +1), wide range, fast: indignant objection"
+    },
+    "b2-podvadis": {
+      "speaker": "god-cheater",
+      "cz": "Ty podvádíš!!!",
+      "text": "You cheat!!!",
+      "tagged": "[outraged] You cheat!!!",
+      "czSec": 2.15,
+      "note": "Czech: loud, mostly unvoiced: an outraged shout"
+    },
+    "b2-spatne": {
+      "speaker": "god-cheater",
+      "cz": "Tohle jsem už zkoušel - a ty jsi řekl 'voda’!",
+      "text": "I already tried this - and you said ‘miss'!",
+      "tagged": "[accusingly] I already tried this - and you said ‘miss'!",
+      "czSec": 4.13,
+      "note": "Czech: high (156 Hz, z +1.9), fast: accusing"
+    },
+    "b1-a": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "A",
+      "tagged": "[calling out the letter of a grid square] A!",
+      "czSec": 2.15,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-1": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "one",
+      "tagged": "One!",
+      "czSec": 1.4,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-b": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "B",
+      "tagged": "[calling out] B...",
+      "czSec": 1.83,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-2": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "two",
+      "tagged": "Two!",
+      "czSec": 1.9,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-c": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "C",
+      "tagged": "[calling out] C...",
+      "czSec": 2.26,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-3": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "three",
+      "tagged": "Three!",
+      "czSec": 1.76,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-d": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "D",
+      "tagged": "[calling out] D...",
+      "czSec": 1.92,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-4": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "four",
+      "tagged": "Four!",
+      "czSec": 2,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-e": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "E",
+      "tagged": "[calling out the letter of a grid square] E!",
+      "czSec": 1.75,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-5": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "five",
+      "tagged": "Five!",
+      "czSec": 1.64,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-f": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "F",
+      "tagged": "[calling out the letter of a grid square] F!",
+      "czSec": 1.34,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-6": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "six",
+      "tagged": "Six!",
+      "czSec": 1.63,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-g": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "G",
+      "tagged": "[calling out] G...",
+      "czSec": 1.74,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-7": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "seven",
+      "tagged": "Seven!",
+      "czSec": 1.85,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-h": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "H",
+      "tagged": "[calling out] H...",
+      "czSec": 1.85,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-8": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "eight",
+      "tagged": "Eight!",
+      "czSec": 1.95,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-i": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "I",
+      "tagged": "[calling out] I...",
+      "czSec": 1.39,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-9": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "nine",
+      "tagged": "Nine!",
+      "czSec": 1.83,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-j": {
+      "speaker": "god-honest",
+      "cz": "@.",
+      "text": "J",
+      "tagged": "[calling out] J...",
+      "czSec": 2.1,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b1-10": {
+      "speaker": "god-honest",
+      "cz": "(column number, no subtitle)",
+      "text": "ten",
+      "tagged": "Ten!",
+      "czSec": 1.98,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-a": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "A",
+      "tagged": "[calling out the letter of a grid square] A!",
+      "czSec": 1.85,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-1": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "one",
+      "tagged": "One!",
+      "czSec": 1.75,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-b": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "B",
+      "tagged": "[calling out] B...",
+      "czSec": 1.91,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-2": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "two",
+      "tagged": "Two!",
+      "czSec": 1.51,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-c": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "C",
+      "tagged": "[calling out] C...",
+      "czSec": 2.14,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
+    },
+    "b2-3": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "three",
+      "tagged": "Three!",
+      "czSec": 1.39,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-d": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "D",
+      "tagged": "[calling out] D...",
+      "czSec": 2.15,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
+    },
+    "b2-4": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "four",
+      "tagged": "Four!",
+      "czSec": 1.6,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-e": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "E",
+      "tagged": "[calling out the letter of a grid square] E!",
+      "czSec": 1.72,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-5": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "five",
+      "tagged": "Five!",
+      "czSec": 1.57,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-f": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "F",
+      "tagged": "[calling out the letter of a grid square] F!",
+      "czSec": 1.51,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-6": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "six",
+      "tagged": "Six!",
+      "czSec": 1.7,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-g": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "G",
+      "tagged": "[calling out] G...",
+      "czSec": 1.86,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
+    },
+    "b2-7": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "seven",
+      "tagged": "Seven!",
+      "czSec": 1.58,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-h": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "H",
+      "tagged": "[calling out] H...",
+      "czSec": 2.13,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-8": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "eight",
+      "tagged": "Eight!",
+      "czSec": 1.46,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-i": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "I",
+      "tagged": "[calling out] I...",
+      "czSec": 1.57,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-9": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "nine",
+      "tagged": "Nine!",
+      "czSec": 1.61,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-j": {
+      "speaker": "god-cheater",
+      "cz": "@.",
+      "text": "J",
+      "tagged": "[calling out] J...",
+      "czSec": 1.96,
+      "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
+      "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    },
+    "b2-10": {
+      "speaker": "god-cheater",
+      "cz": "(column number, no subtitle)",
+      "text": "ten",
+      "tagged": "Ten!",
+      "czSec": 1.24,
+      "note": "Coordinate call, column number: follows the row letter at once.",
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "lod-v-silenost0",
+        "lod-m-pravda0"
+      ],
+      "delays": [
+        15,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_uvod (first time both fish are alive and silent): addv(nah(10,20), silenost + random(3)), addm(random(5), pravda + random(3))"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "lod-v-silenost1",
+        "lod-m-pravda1"
+      ],
+      "delays": [
+        15,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_uvod: the second pair of variants"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "lod-v-silenost2",
+        "lod-m-pravda2"
+      ],
+      "delays": [
+        15,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_uvod: the third pair of variants"
+    },
+    {
+      "id": "what-to-do-1",
+      "lines": [
+        "lod-m-costim",
+        "lod-v-internovat",
+        "lod-m-co",
+        "lod-v-cvok",
+        "lod-m-oba"
+      ],
+      "delays": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_costim (after nah(25,100) silent ticks), half the time: costim, internovat, co, cvok, oba, golf, jednoho, each addm/addv(random(5), …); the other half skips co/cvok"
+    },
+    {
+      "id": "what-to-do-2",
+      "lines": [
+        "lod-v-golf",
+        "lod-m-jednoho",
+        "lod-v-koho",
+        "lod-m-zluty",
+        "lod-v-modry",
+        "lod-m-hrac"
+      ],
+      "delays": [
+        2,
+        2,
+        3,
+        2,
+        0,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_costim continued: addv(random(7), koho); addset(velkar_hlaska) + addm(random(3), zluty or modry) — the set makes the big fish talkNow the other colour at the same moment; then hrac by either fish, addm/addv(random(5), …)"
+    },
+    {
+      "id": "what-to-do-3",
+      "lines": [
+        "lod-v-koho",
+        "lod-m-modry",
+        "lod-v-zluty",
+        "lod-v-hrac"
+      ],
+      "delays": [
+        3,
+        2,
+        0,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_costim: the other colour pair and the big fish's hrac (koho repeated for context)"
+    },
+    {
+      "id": "what-to-do-4",
+      "lines": [
+        "lod-m-costim",
+        "lod-v-internovat",
+        "lod-m-oba"
+      ],
+      "delays": [
+        2,
+        2,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_costim, the shorter variant: internovat answered directly by oba (repeats; kept for the transition)"
+    },
+    {
+      "id": "club",
+      "lines": [
+        "lod-v-hul",
+        "lod-m-ozizlana"
+      ],
+      "delays": [
+        0,
+        4
+      ],
+      "source": "src/rooms/lode.ts — room_oholi (the club moved, the big fish active, 1%): addv(0, hul), addm(random(7), ozizlana)"
+    },
+    {
+      "id": "playfulness",
+      "lines": [
+        "lod-v-hravost",
+        "lod-m-palka"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/lode.ts — room_opalce (0.1%): addv(random(10), hravost); addm(random(7), palka) only while the bat is at 23,2"
+    },
+    {
+      "id": "balls",
+      "lines": [
+        "lod-v-micky",
+        "lod-m-vyznam",
+        "lod-v-kdovi",
+        "lod-m-micek",
+        "lod-v-rozliseni"
+      ],
+      "delays": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source": "src/rooms/lode.ts — room_omicich (after nah(1200,4000) silent ticks): micky, vyznam, kdovi only with the cricket ball at the lower right, then micek, rozliseni, each random(5)"
+    },
+    {
+      "id": "hint",
+      "lines": [
+        "lod-m-bohove"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/lode.ts — stdKrajniHlaska (a fish at the room's edge): addm(random(10)+5, bohove)"
+    },
+    {
+      "id": "match-start",
+      "lines": [
+        "b1-zacinam",
+        "b2-voda1",
+        "b1-voda1",
+        "b2-voda2",
+        "b1-zasah1",
+        "b2-zasah1"
+      ],
+      "delays": [
+        0,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "source": "src/rooms/lode.ts — a new match: addd(0, b1-zacinam); then the gods take turns: a call (b1-/b2-<letter> + talkNow <number>, Czech) and the other god's answer addd(0, voda/zasah/potop + random(n)) after adddel(random(20)+20) — ~40 ticks between answers"
+    },
+    {
+      "id": "match-2",
+      "lines": [
+        "b1-voda2",
+        "b2-voda3",
+        "b1-zasah2",
+        "b2-zasah2",
+        "b1-potop1",
+        "b2-potop1"
+      ],
+      "delays": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "source": "src/rooms/lode.ts — the match: alternating answers (the coordinate calls between them stay Czech)"
+    },
+    {
+      "id": "match-3",
+      "lines": [
+        "b1-voda3",
+        "b2-voda4",
+        "b1-zasah3",
+        "b2-zasah3",
+        "b1-potop2",
+        "b2-potop2"
+      ],
+      "delays": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "source": "src/rooms/lode.ts — the match: alternating answers"
+    },
+    {
+      "id": "match-4",
+      "lines": [
+        "b1-voda4",
+        "b2-voda5",
+        "b1-zasah4",
+        "b2-zasah4",
+        "b1-potop3",
+        "b2-potop3"
+      ],
+      "delays": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "source": "src/rooms/lode.ts — the match: alternating answers"
+    },
+    {
+      "id": "cheat-miss",
+      "lines": [
+        "b1-voda5",
+        "b2-podvadis",
+        "b2-nemuze",
+        "b1-spletl",
+        "b1-potop1"
+      ],
+      "delays": [
+        30,
+        21,
+        30,
+        30,
+        7
+      ],
+      "source": "src/rooms/lode.ts — buh1 answers \"miss\" on a hit: addd(random(20)+20, voda), adddel(5), addset, addd(10+random(10), b2-podvadis), b2 repeats the square (Czech letter + number, ~25), addd(0, b2-nemuze), addd(random(30)+10, b1-spletl), addd(random(5)+5, potop)"
+    },
+    {
+      "id": "cheat-hit",
+      "lines": [
+        "b1-zasah2",
+        "b2-podvadis",
+        "b2-spatne",
+        "b1-spletl"
+      ],
+      "delays": [
+        30,
+        5,
+        5,
+        25
+      ],
+      "source": "src/rooms/lode.ts — buh1 answers on a square already tried: addd(random(20)+20, zasah), addd(random(10), b2-podvadis), addd(random(10), b2-spatne), then addd(random(30)+10, b1-spletl) or addd(random(5)+2, b1-nepodvadim)"
+    },
+    {
+      "id": "cheat-sank",
+      "lines": [
+        "b1-potop3",
+        "b2-podvadis",
+        "b2-spatne",
+        "b1-nepodvadim"
+      ],
+      "delays": [
+        30,
+        5,
+        5,
+        4
+      ],
+      "source": "src/rooms/lode.ts — the same with a sunk ship (potop) and b1-nepodvadim"
+    },
+    {
+      "id": "repeat",
+      "lines": [
+        "b2-rikal1",
+        "b2-voda1",
+        "b2-rikal2"
+      ],
+      "delays": [
+        25,
+        1,
+        40
+      ],
+      "source": "src/rooms/lode.ts — buh1 calls a square he already tried: adddel(10+random(10)), addset, addd(random(15)+10, b2-rikal + random(2)), and on a fresh miss addd(1, b2-voda1)"
+    },
+    {
+      "id": "end-b2",
+      "lines": [
+        "b2-vyhral",
+        "b2-znovu",
+        "b1-dobre"
+      ],
+      "delays": [
+        3,
+        30,
+        10
+      ],
+      "source": "src/rooms/lode.ts — buh1 has no ships left: addd(3, b2-vyhral); then addd(random(30)+10, b2-znovu), addd(random(10)+5, b1-dobre)"
+    },
+    {
+      "id": "end-b1",
+      "lines": [
+        "b1-vyhral",
+        "b1-znovu",
+        "b2-dobre",
+        "b1-zacinam"
+      ],
+      "delays": [
+        8,
+        30,
+        10,
+        150
+      ],
+      "source": "src/rooms/lode.ts — buh2 has no ships left: addd(8, b1-vyhral); addd(random(30)+10, b1-znovu), addd(random(10)+5, b2-dobre); after random(100)+100 quiet ticks addd(0, b1-zacinam)"
+    },
+    {
+      "id": "token-b1-a",
+      "lines": [
+        "b1-a"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-1",
+      "lines": [
+        "b1-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-b",
+      "lines": [
+        "b1-b"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-2",
+      "lines": [
+        "b1-2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-c",
+      "lines": [
+        "b1-c"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-3",
+      "lines": [
+        "b1-3"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-d",
+      "lines": [
+        "b1-d"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-4",
+      "lines": [
+        "b1-4"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-e",
+      "lines": [
+        "b1-e"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-5",
+      "lines": [
+        "b1-5"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-f",
+      "lines": [
+        "b1-f"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-6",
+      "lines": [
+        "b1-6"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-g",
+      "lines": [
+        "b1-g"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-7",
+      "lines": [
+        "b1-7"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-h",
+      "lines": [
+        "b1-h"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-8",
+      "lines": [
+        "b1-8"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-i",
+      "lines": [
+        "b1-i"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-9",
+      "lines": [
+        "b1-9"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-j",
+      "lines": [
+        "b1-j"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b1-10",
+      "lines": [
+        "b1-10"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-a",
+      "lines": [
+        "b2-a"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-1",
+      "lines": [
+        "b2-1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-b",
+      "lines": [
+        "b2-b"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-2",
+      "lines": [
+        "b2-2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-c",
+      "lines": [
+        "b2-c"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-3",
+      "lines": [
+        "b2-3"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-d",
+      "lines": [
+        "b2-d"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-4",
+      "lines": [
+        "b2-4"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-e",
+      "lines": [
+        "b2-e"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-5",
+      "lines": [
+        "b2-5"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-f",
+      "lines": [
+        "b2-f"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-6",
+      "lines": [
+        "b2-6"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-g",
+      "lines": [
+        "b2-g"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-7",
+      "lines": [
+        "b2-7"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-h",
+      "lines": [
+        "b2-h"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-8",
+      "lines": [
+        "b2-8"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-i",
+      "lines": [
+        "b2-i"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-9",
+      "lines": [
+        "b2-9"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-j",
+      "lines": [
+        "b2-j"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    },
+    {
+      "id": "token-b2-10",
+      "lines": [
+        "b2-10"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/lode.ts — a coordinate call is the row letter (addd) then the column number (talkNow), two sounds; each generated alone so no cut runs into the next"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "room": 15,
+  "name": "BATYSKAF",
+  "lines": {
+    "bat-m-tohle": {
+      "speaker": "small",
+      "cz": "Tohle vypadá na výzkumnický batyskaf.",
+      "text": "Looks like a research bathyscaph.",
+      "tagged": "[interested] Looks like a research bathyscaph.",
+      "czSec": 2.88,
+      "note": "Czech: high (z +1.4), loud, fast: interested",
+      "gainDb": 1
+    },
+    "bat-m-mikro": {
+      "speaker": "small",
+      "cz": "Pěkný mikroskop.",
+      "text": "A nice microscope.",
+      "tagged": "A nice microscope.",
+      "czSec": 1.97,
+      "note": "Czech: low, narrow range (z -1.4), slow: plain, no tag",
+      "gainDb": 2
+    },
+    "bat-v-zved0": {
+      "speaker": "big",
+      "cz": "Nemám to zvednout?",
+      "text": "Shouldn't I pick it up?",
+      "tagged": "Shouldn't I pick it up?",
+      "czSec": 1.8,
+      "note": "Czech: narrow range (z -1.3), plain: no tag"
+    },
+    "bat-v-zved1": {
+      "speaker": "big",
+      "cz": "Nechceš to zvednout?",
+      "text": "Don't you want to pick it up?",
+      "tagged": "Don't you want to pick it up?",
+      "czSec": 1.97,
+      "note": "Czech: mid, plain: no tag"
+    },
+    "bat-v-vyp": {
+      "speaker": "big",
+      "cz": "Nemám to vypnout?",
+      "text": "Shall I turn that off?",
+      "tagged": "[a little annoyed] Shall I turn that off?",
+      "czSec": 1.99,
+      "note": "Czech: high for him (z +1.4), loud: the alarm clock is ringing"
+    },
+    "bat-v-klid": {
+      "speaker": "big",
+      "cz": "Teď už bude klid.",
+      "text": "Now for some peace and quiet.",
+      "tagged": "[with relief] Now for some peace and quiet.",
+      "czSec": 1.58,
+      "note": "Czech: low (z -1.2), quiet (z -1.6), fast: relieved once the alarm stops",
+      "gainDb": 1
+    },
+    "bat-m-sluch": {
+      "speaker": "small",
+      "cz": "Odsud to sluchátko už nedostaneme.",
+      "text": "We can't get the phone handset out of there now.",
+      "tagged": "We can't get the phone handset out of there now.",
+      "czSec": 2.74,
+      "note": "Czech: low-ish, quiet, plain: no tag"
+    },
+    "bat-s-prome0": {
+      "speaker": "snail",
+      "cz": "To bude asi pro mě...",
+      "text": "That's probably for me...",
+      "tagged": "[hopefully] That's probably for me...",
+      "czSec": 1.62,
+      "note": "Czech: fast (z +1.8), wide range (z +1.4): the phone rings, he perks up"
+    },
+    "bat-s-prome1": {
+      "speaker": "snail",
+      "cz": "To asi volá můj brácha...",
+      "text": "That's probably my brother...",
+      "tagged": "[pleased] That's probably my brother...",
+      "czSec": 2.03,
+      "note": "Czech: widest range (z +1.7), loudish: pleased"
+    },
+    "bat-s-prome2": {
+      "speaker": "snail",
+      "cz": "Mohli byste zvednout ten telefon?",
+      "text": "Could you pick up the phone, please?",
+      "tagged": "[politely] Could you pick up the phone, please?",
+      "czSec": 2.29,
+      "note": "Czech: narrow range, plain: a polite request"
+    },
+    "bat-s-snek0": {
+      "speaker": "snail",
+      "cz": "Doufám, že vám tady moc nezavazím.",
+      "text": "I hope I am not in the way here.",
+      "tagged": "[politely] I hope I am not in the way here.",
+      "czSec": 2.79,
+      "note": "Czech: monotone (2.8 st), loud, slowish: polite"
+    },
+    "bat-s-snek1": {
+      "speaker": "snail",
+      "cz": "Opravdu, můžu klidně popolézt. Stačí říct.",
+      "text": "Really, I can easily crawl away. Just say the word.",
+      "tagged": "[apologetically] Really, I can easily crawl away. Just say the word.",
+      "czSec": 3.82,
+      "note": "Czech: his highest (z +2), a pause: eager to oblige"
+    },
+    "bat-s-snek2": {
+      "speaker": "snail",
+      "cz": "Nerad bych nějak překážel.",
+      "text": "I really don't want to be in the way.",
+      "tagged": "[timidly] I really don't want to be in the way.",
+      "czSec": 1.92,
+      "note": "Czech: monotone, fastish: timid"
+    },
+    "bat-s-snek3": {
+      "speaker": "snail",
+      "cz": "Klidně řekněte, jestli mám uhnout.",
+      "text": "Just tell me if you want me to move away.",
+      "tagged": "[quietly] Just tell me if you want me to move away.",
+      "czSec": 2.62,
+      "note": "Czech: quietest of his (z -1.8): quiet",
+      "gainDb": 4
+    },
+    "bat-p-0": {
+      "speaker": "snail-brother",
+      "cz": "Haló.",
+      "text": "Hello.",
+      "tagged": "Hello.",
+      "czSec": 1.64,
+      "note": "Czech (over the phone): flat (1.3 st), slow: plain, no tag"
+    },
+    "bat-p-1": {
+      "speaker": "snail-brother",
+      "cz": "Je tam někdo?",
+      "text": "Is anybody there?",
+      "tagged": "[puzzled] Is anybody there?",
+      "czSec": 1.5,
+      "note": "Czech: wide range (z +1.2): puzzled at the silence"
+    },
+    "bat-p-2": {
+      "speaker": "snail-brother",
+      "cz": "Brácho, seš tam?",
+      "text": "Are you there, brother?",
+      "tagged": "[hopefully] Are you there, brother?",
+      "czSec": 1.92,
+      "note": "Czech: high (z +1.5), slowish, quiet: hopeful"
+    },
+    "bat-p-3": {
+      "speaker": "snail-brother",
+      "cz": "Tady šnek Pižla.",
+      "text": "Escargot the snail speaking.",
+      "tagged": "[formally] Escargot the snail speaking.",
+      "czSec": 1.48,
+      "note": "Czech: mid, wide range, quiet: introducing himself"
+    },
+    "bat-p-4": {
+      "speaker": "snail-brother",
+      "cz": "Nic neslyším.",
+      "text": "I can't hear you.",
+      "tagged": "[puzzled] I can't hear you.",
+      "czSec": 1.56,
+      "note": "Czech: high (z +1.4): puzzled by the bad line"
+    },
+    "bat-p-5": {
+      "speaker": "snail-brother",
+      "cz": "Haló haló!",
+      "text": "Hello, hello!",
+      "tagged": "[loudly] Hello, hello!",
+      "czSec": 1.77,
+      "note": "Czech: by far his loudest (z +2.3): shouting down the line"
+    },
+    "bat-p-zhov0": {
+      "speaker": "clouseau",
+      "cz": "Haló, tady policejní šéfinspektor Clouseau. Hledám nebezpečné měkkýše, kteří... Kato, teď ne, ty žlutá opice!",
+      "text": "Hello, Chief Inspector Clouseau speaking. I am looking for dangerous shellfish who... Oh no, not now, Kato!",
+      "tagged": "[pompously] Hello, Chief Inspector Clouseau speaking. I am looking for dangerous shellfish who... [flustered] Oh no, not now, Kato!",
+      "czSec": 9.2,
+      "note": "Czech (over the phone, a wrong number from the Pink Panther): ~174 Hz, very fast (z +2), five short pauses: pompous, then flustered when Kato attacks"
+    },
+    "bat-p-zhov1": {
+      "speaker": "answering-machine",
+      "cz": "Dobrý den. Dovolali jste se na číslo 02 21913271. Z rodiny Okružáků nikdo není doma. Dokonce ani velkej brácha Eduard. Jestli chcete, můžete nám zanechat vzkaz, až pípne signál. Co je s tím signálem?",
+      "text": "Hello, you have reached the number 4202-21913271. Nobody in the Roundfish family is home, not even big brother Eduard. Please leave a message after the beep. What happened to the beep?",
+      "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody in the Roundfish family is home, not even big brother Eduard. Please leave a message after the beep. [puzzled] What happened to the beep?",
+      "czSec": 30.09,
+      "note": "Czech (over the phone): ~132 Hz, slow (2.5 syl/s) with long pauses: a stiff recorded greeting, then puzzled when no beep comes | 2026-12-04: user changed the English: \"What happened?\" -> \"What happened to the beep?\" (the FFT subtitle still says \"What happened?\")."
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "bat-m-tohle"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — at tick 20 of the first visit (then random(attempt) < 3): addm(5, tohle)"
+    },
+    {
+      "id": "microscope",
+      "lines": [
+        "bat-m-mikro"
+      ],
+      "delays": [
+        6
+      ],
+      "source": "src/rooms/batyskaf.ts — the small fish moves the microscope (10%): addm(6, mikro)"
+    },
+    {
+      "id": "receiver",
+      "lines": [
+        "bat-m-sluch"
+      ],
+      "delays": [
+        7
+      ],
+      "source": "src/rooms/batyskaf.ts — the yellow phone pushed out of reach: addm(7, sluch)"
+    },
+    {
+      "id": "ring-a",
+      "lines": [
+        "bat-s-prome0",
+        "bat-v-zved0"
+      ],
+      "delays": [
+        3,
+        25
+      ],
+      "source": "src/rooms/batyskaf.ts — while a phone rings: the snail's addd(3, prome + random(3)) and, separately (1% per tick, then a 200-400 pause), the big fish's addv(1, zved0 — he is nearer the phone — or zved1)"
+    },
+    {
+      "id": "ring-b",
+      "lines": [
+        "bat-s-prome1",
+        "bat-v-zved1"
+      ],
+      "delays": [
+        3,
+        25
+      ],
+      "source": "src/rooms/batyskaf.ts — while a phone rings: the other variants (zved1 when the small fish is nearer)"
+    },
+    {
+      "id": "ring-c",
+      "lines": [
+        "bat-s-prome2"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/batyskaf.ts — while a phone rings: the third prome variant"
+    },
+    {
+      "id": "alarm",
+      "lines": [
+        "bat-v-vyp",
+        "bat-v-klid"
+      ],
+      "delays": [
+        1,
+        25
+      ],
+      "source": "src/rooms/batyskaf.ts — the alarm clock rings: addv(1, vyp) (1%); once it is pushed and stops: addv(8, klid) (player-triggered gap 25)"
+    },
+    {
+      "id": "snail-a",
+      "lines": [
+        "bat-s-snek0",
+        "bat-s-snek1"
+      ],
+      "delays": [
+        12,
+        25
+      ],
+      "source": "src/rooms/batyskaf.ts — when nothing rings: addd(12, snek + random(4)) every 300-600 ticks (snek1 not the first time); separate triggers (gap 25 nominal)"
+    },
+    {
+      "id": "snail-b",
+      "lines": [
+        "bat-s-snek2",
+        "bat-s-snek3"
+      ],
+      "delays": [
+        12,
+        25
+      ],
+      "source": "src/rooms/batyskaf.ts — the other two snek remarks, separate triggers"
+    },
+    {
+      "id": "call-a",
+      "lines": [
+        "bat-p-0",
+        "bat-p-2",
+        "bat-p-4"
+      ],
+      "delays": [
+        5,
+        5,
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — a phone picked up: the caller's lines by a random bit mask, each addd(5, …); this is mask 1+4+16"
+    },
+    {
+      "id": "call-b",
+      "lines": [
+        "bat-p-0",
+        "bat-p-3"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — a phone picked up: mask 1+8"
+    },
+    {
+      "id": "call-c",
+      "lines": [
+        "bat-p-5",
+        "bat-p-4"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — a phone picked up: mask 32+16"
+    },
+    {
+      "id": "call-d",
+      "lines": [
+        "bat-p-0",
+        "bat-p-1"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — a phone picked up: mask 1+2"
+    },
+    {
+      "id": "wrong-number",
+      "lines": [
+        "bat-p-zhov0"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — a phone picked up after the fifth attempt (3 of 11): addd(5, zhov + random(2)), a gag call instead of the brother"
+    },
+    {
+      "id": "machine",
+      "lines": [
+        "bat-p-zhov1"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/batyskaf.ts — the other gag call: the Roundfish family's answering machine"
+    }
+  ],
+  "post": {
+    "snail": {
+      "gainDb": 1.5
+    }
+  }
+}

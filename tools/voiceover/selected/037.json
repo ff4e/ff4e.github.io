@@ -1,0 +1,160 @@
+{
+  "zel-m-cimtoje": {
+    "take": "74131dfe46",
+    "recipe": "9c933a9962f1",
+    "approved": "2026-12-06T23:21:13.367Z"
+  },
+  "zel-m-coto0": {
+    "take": "74131dfe46",
+    "recipe": "9f867fcea8ea",
+    "approved": "2026-12-06T23:21:07.260Z"
+  },
+  "zel-m-coto1": {
+    "take": "ba515ef465",
+    "recipe": "b8ed2bc0b43b",
+    "approved": "2026-12-06T23:21:15.894Z"
+  },
+  "zel-m-coto2": {
+    "take": "4c575dfa3d",
+    "recipe": "c3e98cb4ffa5",
+    "approved": "2026-12-06T23:21:20.439Z"
+  },
+  "zel-m-fotky0": {
+    "take": "eaa93895ff",
+    "recipe": "e27b9b9d8a0e",
+    "approved": "2026-12-06T23:20:31.193Z"
+  },
+  "zel-m-fotky1": {
+    "take": "3fe5f6659b",
+    "recipe": "03fa45b48f17",
+    "approved": "2026-12-06T23:20:44.202Z"
+  },
+  "zel-m-jasne": {
+    "take": "1d00770e94",
+    "recipe": "ed678d337185",
+    "approved": "2026-12-06T23:21:28.571Z"
+  },
+  "zel-m-jednoduse": {
+    "take": "e8eecd94bc",
+    "recipe": "2f979a9f9ebc",
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
+  },
+  "zel-m-nevim0": {
+    "take": "1b7de87489",
+    "recipe": "3533fe11edb2",
+    "approved": "2026-12-06T23:20:54.131Z"
+  },
+  "zel-m-nevim1": {
+    "take": "60537b0886",
+    "recipe": "4da7aeff19b9",
+    "approved": "2026-12-06T23:21:01.593Z"
+  },
+  "zel-m-potvora0": {
+    "take": "692983b36f",
+    "recipe": "61885e2dcfc3",
+    "approved": "2026-12-06T23:21:35.367Z"
+  },
+  "zel-m-potvora1": {
+    "take": "27daa30fc1",
+    "recipe": "1968236dcef3",
+    "approved": "2026-12-06T23:21:41.617Z"
+  },
+  "zel-m-priroda": {
+    "take": "a21a63304f",
+    "recipe": "8846c811cdb5",
+    "approved": "2026-12-06T23:22:00.379Z"
+  },
+  "zel-m-tazelva": {
+    "take": "cb10a206c4",
+    "recipe": "2218e570379d",
+    "approved": "2026-12-06T23:21:24.895Z"
+  },
+  "zel-v-bizarni": {
+    "take": "a21a63304f",
+    "recipe": "6381807e767b",
+    "approved": "2026-12-06T23:21:48.554Z"
+  },
+  "zel-v-cosedeje": {
+    "take": "3ec5de2c45",
+    "recipe": "9508ca3ccb3e",
+    "approved": "2026-12-06T23:20:56.426Z"
+  },
+  "zel-v-coto0": {
+    "take": "3ec5de2c45",
+    "recipe": "4c118baffe7a",
+    "approved": "2026-12-06T23:20:50.806Z"
+  },
+  "zel-v-coto1": {
+    "take": "60537b0886",
+    "recipe": "b08750b64305",
+    "approved": "2026-12-06T23:20:58.617Z"
+  },
+  "zel-v-coto2": {
+    "take": "1b7de87489",
+    "recipe": "a7cd48178253",
+    "approved": "2026-12-06T23:21:04.373Z"
+  },
+  "zel-v-nevim0": {
+    "take": "4c575dfa3d",
+    "recipe": "0ce204d87425",
+    "approved": "2026-12-06T23:21:10.622Z"
+  },
+  "zel-v-nevim1": {
+    "take": "ba515ef465",
+    "recipe": "4731e1d3ceef",
+    "approved": "2026-12-06T23:21:17.701Z"
+  },
+  "zel-v-pochyby": {
+    "take": "cb10a206c4",
+    "recipe": "611bc708c9fa",
+    "approved": "2026-12-06T23:21:32.189Z"
+  },
+  "zel-v-stacit0": {
+    "take": "692983b36f",
+    "recipe": "f35511758e3d",
+    "approved": "2026-12-06T23:21:38.505Z"
+  },
+  "zel-v-stacit1": {
+    "take": "27daa30fc1",
+    "recipe": "f7aa66593204",
+    "approved": "2026-12-06T23:21:44.308Z"
+  },
+  "zel-v-tazelva": {
+    "take": "1d00770e94",
+    "recipe": "030d6ac36a9c",
+    "approved": "2026-12-06T23:21:22.822Z"
+  },
+  "zel-v-tvary": {
+    "take": "e8eecd94bc",
+    "recipe": "69d789f9c59c",
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
+  },
+  "zel-v-ukol": {
+    "take": "b331f43530",
+    "recipe": "586ee6e646b3",
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
+  },
+  "zel-v-zelva0": {
+    "take": "eaa93895ff",
+    "recipe": "f110e5a3c9f9",
+    "approved": "2026-12-06T23:20:21.069Z"
+  },
+  "zel-v-zelva1": {
+    "take": "a91849e4c1",
+    "recipe": "83b60634cca2",
+    "approved": "2026-12-06T23:20:40.127Z"
+  },
+  "zel-v-zmistnosti0": {
+    "take": "eaa93895ff",
+    "recipe": "0927e23dcbfc",
+    "approved": "2026-12-06T23:20:35.603Z"
+  },
+  "zel-v-zmistnosti1": {
+    "take": "eaaed96208",
+    "recipe": "6a7403caa87c",
+    "approved": "2026-12-06T23:20:47.776Z"
+  }
+}

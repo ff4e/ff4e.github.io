@@ -1,0 +1,56 @@
+{
+  "del-m-ci": {
+    "take": "7040a92be6",
+    "recipe": "06e796f28c37",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-m-jedn0": {
+    "take": "aac9dff0d6",
+    "recipe": "17a492760b17",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-m-jedn1": {
+    "take": "18ef3eec1c",
+    "recipe": "e9139dafb83d",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-m-jedn2": {
+    "take": "aac9dff0d6",
+    "recipe": "e6a3d4a2f49a",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-m-tus": {
+    "take": "0eeaaa190d",
+    "recipe": "43b1047cbe92",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-m-voda": {
+    "take": "eb32f8102e",
+    "recipe": "b714a565fbda",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-v-dve": {
+    "take": "eb32f8102e",
+    "recipe": "0e00e4694a99",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-v-mec": {
+    "take": "0eeaaa190d",
+    "recipe": "8f7cd30663af",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  },
+  "del-v-splet": {
+    "take": "7040a92be6",
+    "recipe": "9a7c59e15655",
+    "auto": true,
+    "approved": "2026-12-07T20:48:55.072Z"
+  }
+}

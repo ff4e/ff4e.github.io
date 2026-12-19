@@ -1,0 +1,414 @@
+{
+  "room": 68,
+  "name": "WIN",
+  "lines": {
+    "win-v-plocha": {
+      "speaker": "big",
+      "cz": "Tak to vypadá, když si někdo neudržuje na ploše pořádek.",
+      "text": "This is how it looks when you don't keep your desktop tidy.",
+      "tagged": "[disapprovingly] This is how it looks when you don't keep your desktop tidy.",
+      "czSec": 4.11,
+      "note": "Czech: high, wide (z +1.2), loud: disapproving"
+    },
+    "win-m-costim0": {
+      "speaker": "small",
+      "cz": "Hele, nepomohlo by nám, kdybychom zvolili funkci: Vyrovnat ikony?",
+      "text": "Wouldn't it help if we chose “Line Up Icons” from the desktop menu?",
+      "tagged": "[thoughtfully] Wouldn't it help if we chose “Line Up Icons” from the desktop menu?",
+      "czSec": 5.27,
+      "note": "Czech: narrow: thinking aloud"
+    },
+    "win-m-costim1": {
+      "speaker": "small",
+      "cz": "Co kdybychom zkusili ta největší okna minimalizovat?",
+      "text": "What if we try to minimize the biggest windows?",
+      "tagged": "[eagerly] What if we try to minimize the biggest windows?",
+      "czSec": 3.13,
+      "note": "Czech: wide, very quick (z +2.5): eager"
+    },
+    "win-m-costim2": {
+      "speaker": "small",
+      "cz": "Co kdybychom některá z těch oken zavřeli?",
+      "text": "What if we try to close some of these windows?",
+      "tagged": "[helpfully] What if we try to close some of these windows?",
+      "czSec": 2.84,
+      "note": "Czech: even: a suggestion"
+    },
+    "win-m-costim3": {
+      "speaker": "small",
+      "cz": "Co takhle to celé vypnout a nabootovat v DOSu?",
+      "text": "What about shutting it all down and booting into DOS?",
+      "tagged": "[cheekily] What about shutting it all down and booting into DOS?",
+      "czSec": 3.18,
+      "note": "Czech: high: cheeky"
+    },
+    "win-m-costim4": {
+      "speaker": "small",
+      "cz": "Co takhle se na to vykašlat a odplavat do hospody?",
+      "text": "What about giving up altogether and swimming to the pub instead?",
+      "tagged": "[mischievously] What about giving up altogether and swimming to the pub instead?",
+      "czSec": 3.19,
+      "note": "Czech: quiet (z -1.3), quick (z +1.5): mischievous"
+    },
+    "win-v-pocitala": {
+      "speaker": "big",
+      "cz": "Počítala jsi ty okna všude kolem?",
+      "text": "Have you counted all these windows around us?",
+      "tagged": "[curiously] Have you counted all these windows around us?",
+      "czSec": 2.58,
+      "note": "Czech: quiet (z -1.2), quick (z +1.2): curious"
+    },
+    "win-m-nemusim": {
+      "speaker": "small",
+      "cz": "To nemusím počítat. Je jich devadesát pět.",
+      "text": "I don't need to count them. There are ninety five of them.",
+      "tagged": "[smugly] I don't need to count them. There are ninety five of them.",
+      "czSec": 3.53,
+      "note": "Czech: very quiet (z -2.1), a pause: smug"
+    },
+    "win-m-blok": {
+      "speaker": "small",
+      "cz": "Hele, vidíš ten Poznámkový blok? Vhodná chvíle poslat hráči nějaký vzkaz!",
+      "text": "Can you see that Notepad? Now it's a good time to send a message to the player!",
+      "tagged": "[mischievously] Can you see that Notepad? Now it's a good time to send a message to the player!",
+      "czSec": 6.39,
+      "note": "Czech: quiet, slow, a pause: mischievous"
+    },
+    "win-v-premyslej": {
+      "speaker": "big",
+      "cz": "Nech těch hloupostí a raději přemýšlej.",
+      "text": "Stop that nonsense and try to think instead.",
+      "tagged": "[sternly] Stop that nonsense and try to think instead.",
+      "czSec": 3.17,
+      "note": "After her message is typed. Czech: even: stern"
+    },
+    "win-m-dira": {
+      "speaker": "small",
+      "cz": "Někde ten systém přece musí mít díru.",
+      "text": "This system has to have a hole somewhere.",
+      "tagged": "[frustrated] This system has to have a hole somewhere.",
+      "czSec": 3.11,
+      "note": "Czech: very wide (z +2.7): frustrated"
+    },
+    "win-v-tamhle": {
+      "speaker": "big",
+      "cz": "Jistě, támhle vpravo dole.",
+      "text": "Sure, it's in the lower right corner.",
+      "tagged": "[deadpan] Sure, it's in the lower right corner.",
+      "czSec": 2.75,
+      "note": "Czech: narrow, quiet (z -1.1), slow (z -1.6): deadpan"
+    },
+    "win-m-okno": {
+      "speaker": "small",
+      "cz": "Vidíš to velké okno napravo?!",
+      "text": "Can you see this big window on the right?!",
+      "tagged": "[excitedly] Can you see this big window on the right?!",
+      "czSec": 2.21,
+      "note": "Czech: loud, quick: excited"
+    },
+    "win-v-hra": {
+      "speaker": "big",
+      "cz": "No to snad ne! To je původní verze této hry.",
+      "text": "Oh, no! This must be the original version of this game.",
+      "tagged": "[astonished] Oh, no! This must be the original version of this game.",
+      "czSec": 4.78,
+      "note": "Czech: very wide (z +2.1), two pauses: astonished"
+    },
+    "win-m-chodila": {
+      "speaker": "small",
+      "cz": "Ta chodila na předpotopních mašinách, ve standardním VGA rozlišení...",
+      "text": "It ran on antediluvian machines, in standard VGA resolution...",
+      "tagged": "[nostalgically] It ran on antediluvian machines, in standard VGA resolution...",
+      "czSec": 4.76,
+      "note": "Czech: narrow, loud: nostalgic"
+    },
+    "win-v-nic0": {
+      "speaker": "big",
+      "cz": "Žádné animace...",
+      "text": "No animation...",
+      "tagged": "[wistfully] No animation...",
+      "czSec": 1.99,
+      "note": "A back-and-forth list. Czech: low (z -1), slow: wistful",
+      "gainDb": 2
+    },
+    "win-m-nic1": {
+      "speaker": "small",
+      "cz": "Žádné namluvené texty...",
+      "text": "No talking...",
+      "tagged": "[flatly] No talking...",
+      "czSec": 2.03,
+      "note": "Czech: very narrow (z -1.7, a monotone), loud (z +1.4): flat",
+      "gainDb": 3
+    },
+    "win-v-nic2": {
+      "speaker": "big",
+      "cz": "Žádná hudba...",
+      "text": "No music...",
+      "tagged": "[mournfully] No music...",
+      "czSec": 1.63,
+      "note": "Czech: high (z +1.4), slow (z -1.8): mournful",
+      "gainDb": 3
+    },
+    "win-m-nic3": {
+      "speaker": "small",
+      "cz": "Jen sem tam nějaké pípnutí...",
+      "text": "Only a beep from time to time...",
+      "tagged": "[dryly] Only a beep from time to time...",
+      "czSec": 2.37,
+      "note": "Czech: low (z -1.3): dry",
+      "gainDb": 2
+    },
+    "win-v-hav": {
+      "speaker": "big",
+      "cz": "Ještě, že se k ní autoři po létech vrátili a dali jí tento moderní háv.",
+      "text": "But fortunately the authors got back to it and gave it this modern facelift.",
+      "tagged": "[proudly] But fortunately the authors got back to it and gave it this modern facelift.",
+      "czSec": 4.71,
+      "note": "Czech: very loud (z +2.5), quick (z +1.6): proud"
+    },
+    "win-m-zahrat": {
+      "speaker": "small",
+      "cz": "Stejně bych si to někdy zkusila zahrát!",
+      "text": "But I'd like to play it sometime, anyway!",
+      "tagged": "[wistfully] But I'd like to play it sometime, anyway!",
+      "czSec": 2.51,
+      "note": "Czech: low (z -1.6), wide, quiet (z -1.4), quick: wistful"
+    },
+    "win-m-vga": {
+      "speaker": "small",
+      "cz": "Já s tímhle oknem nepohnu. Támhle dole, to je ocelový válec, i když jen v šestnáctibarevném VGA.",
+      "text": "I can't move this window. That thing down there is a steel cylinder, even if it's only in sixteen-color VGA.",
+      "tagged": "[exasperated] I can't move this window. That thing down there is a steel cylinder, even if it's only in sixteen-color VGA.",
+      "czSec": 7.08,
+      "note": "Next to the old game's window. Czech: loud, two pauses: exasperated"
+    },
+    "win-v-pockej": {
+      "speaker": "big",
+      "cz": "Počkej, hráči. Musím si něco ujasnit. Támhle ty dvě rybičky, to jsme přece my zamlada.",
+      "text": "Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
+      "tagged": "[wondering] Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
+      "czSec": 7.66,
+      "note": "Starting the old game. Czech: high (z +1.1), long pauses: working it out"
+    },
+    "win-m-zavrene": {
+      "speaker": "small",
+      "cz": "Máš pravdu. Jsou tam chudinky zavřené.",
+      "text": "You are right. They are locked in there, poor souls.",
+      "tagged": "[sadly] You are right. They are locked in there, poor souls.",
+      "czSec": 3.54,
+      "note": "Czech: narrow (z -1.2), slow (z -1.1), a pause: sad",
+      "gainDb": 3
+    },
+    "win-v-osvobodit": {
+      "speaker": "big",
+      "cz": "Přece je tam nenecháme! Musíme je osvobodit.",
+      "text": "We can't leave them there. We have to get them out!",
+      "tagged": "[determined] We can't leave them there. We have to get them out!",
+      "czSec": 3.97,
+      "note": "Czech: narrow (z -1.4), loud, a pause: determined"
+    },
+    "win-m-ven": {
+      "speaker": "small",
+      "cz": "No jo, ale hráč má za úkol dostat ven nás.",
+      "text": "Yes, but the player has to get us out.",
+      "tagged": "[protesting] Yes, but the player has to get us out.",
+      "czSec": 3.92,
+      "note": "Czech: very high (z +2.2), loud (z +1.8), slow (z -1.4): protesting"
+    },
+    "win-v-citim": {
+      "speaker": "big",
+      "cz": "Tak budeme stávkovat. Já osobně plně cítím s tou velkou rybičkou uvnitř.",
+      "text": "So we'll go on strike. Personally, I fully sympathize with the bigger fish inside.",
+      "tagged": "[defiantly] So we'll go on strike. Personally, I fully sympathize with the bigger fish inside.",
+      "czSec": 5.76,
+      "note": "Czech: high (z +1.4), wide (z +1.2), a pause: defiant"
+    },
+    "win-m-vzit": {
+      "speaker": "small",
+      "cz": "Máš pravdu. Já se také dokážu vžít do té malé.",
+      "text": "You're right. I can imagine how the smaller one feels, too.",
+      "tagged": "[sympathetically] You're right. I can imagine how the smaller one feels, too.",
+      "czSec": 3.76,
+      "note": "Czech: low (z -1.5): sympathetic",
+      "gainDb": 2
+    },
+    "win-v-nehrajem": {
+      "speaker": "big",
+      "cz": "Dál nehrajeme, dokud ty dvě nezachráníš, hráči.",
+      "text": "We are not going to play until you save those two, player.",
+      "tagged": "[firmly] We are not going to play until you save those two, player.",
+      "czSec": 4.5,
+      "note": "To the player. Czech: high, a pause: firm"
+    },
+    "win-v-real": {
+      "speaker": "big",
+      "cz": "Hergot, to je ale realistická hra!",
+      "text": "Goodness, what a realistic game!",
+      "tagged": "[shocked] Goodness, what a realistic game!",
+      "czSec": 3.13,
+      "note": "The small old fish has died in the bonus level. Czech: very low (z -1.9), quiet (z -1.1): shocked"
+    },
+    "win-m-jejda": {
+      "speaker": "small",
+      "cz": "Jejda, ten se do toho nějak vžil!",
+      "text": "Oh my, he took the game too seriously!",
+      "tagged": "[surprised] Oh my, he took the game too seriously!",
+      "czSec": 3.18,
+      "note": "The big old fish has died in the bonus level. Czech: high (z +1.7), slow (z -1.5): surprised"
+    }
+  },
+  "scenes": [
+    {
+      "id": "suggest",
+      "lines": [
+        "win-m-costim0",
+        "win-m-costim1",
+        "win-m-costim2",
+        "win-m-costim3",
+        "win-m-costim4"
+      ],
+      "delays": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ],
+      "source": "src/rooms/win.ts — navrhy: addm(30, costim<random(4), or 4 when repeated>), adddel(30)"
+    },
+    {
+      "id": "vga",
+      "lines": [
+        "win-m-vga"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/win.ts — next to the bonus level: addm(5, vga)"
+    },
+    {
+      "id": "original-a",
+      "lines": [
+        "win-m-okno",
+        "win-v-hra",
+        "win-m-chodila"
+      ],
+      "delays": [
+        10,
+        8,
+        15
+      ],
+      "source": "src/rooms/win.ts — hlasky case 0: addm(10, okno), addv(8, hra), addm(random(10)+10, chodila)"
+    },
+    {
+      "id": "original-b",
+      "lines": [
+        "win-v-nic0",
+        "win-m-nic1",
+        "win-v-nic2",
+        "win-m-nic3",
+        "win-v-hav",
+        "win-m-zahrat"
+      ],
+      "delays": [
+        2,
+        2,
+        2,
+        5,
+        15,
+        25
+      ],
+      "source": "src/rooms/win.ts — addv(2, nic0), addm(2, nic1), addv(2, nic2), addm(5, nic3), addv(random(10)+10, hav), addm(random(30)+10, zahrat) (not after the bonus level)"
+    },
+    {
+      "id": "notepad",
+      "lines": [
+        "win-m-blok",
+        "win-v-premyslej"
+      ],
+      "delays": [
+        10,
+        50
+      ],
+      "source": "src/rooms/win.ts — case 1: addm(10, blok), four adddel(random(15)+5) while the message is typed, addv(10, premyslej)"
+    },
+    {
+      "id": "hole",
+      "lines": [
+        "win-m-dira",
+        "win-v-tamhle"
+      ],
+      "delays": [
+        30,
+        3
+      ],
+      "source": "src/rooms/win.ts — case 2: addm(30, dira), addv(3, tamhle)"
+    },
+    {
+      "id": "windows",
+      "lines": [
+        "win-v-pocitala",
+        "win-m-nemusim"
+      ],
+      "delays": [
+        20,
+        5
+      ],
+      "source": "src/rooms/win.ts — case 3: addv(20, pocitala), addm(5, nemusim)"
+    },
+    {
+      "id": "desktop",
+      "lines": [
+        "win-v-plocha"
+      ],
+      "delays": [
+        30
+      ],
+      "source": "src/rooms/win.ts — case 4: addv(30, plocha)"
+    },
+    {
+      "id": "bonus-a",
+      "lines": [
+        "win-v-pockej",
+        "win-m-zavrene",
+        "win-v-osvobodit",
+        "win-m-ven"
+      ],
+      "delays": [
+        0,
+        2,
+        5,
+        10
+      ],
+      "source": "src/rooms/win.ts — the old game starts: addv(0, pockej), addm(2, zavrene) (attempt 1), addv(5, osvobodit), addm(10, ven)"
+    },
+    {
+      "id": "bonus-b",
+      "lines": [
+        "win-m-ven",
+        "win-v-citim",
+        "win-m-vzit",
+        "win-v-nehrajem"
+      ],
+      "delays": [
+        10,
+        0,
+        10,
+        5
+      ],
+      "source": "src/rooms/win.ts — addv(0, citim), addm(random(10)+5, vzit) (attempts < 3 or 40%), addv(5, nehrajem) (ven repeated for context)"
+    },
+    {
+      "id": "old-fish",
+      "lines": [
+        "win-v-real",
+        "win-m-jejda"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/win.ts — in the bonus level, one old fish dead: addv(5, real) (the small one) or addm(5, jejda) (the big one)"
+    }
+  ]
+}

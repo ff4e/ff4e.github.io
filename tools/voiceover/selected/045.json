@@ -1,0 +1,214 @@
+{
+  "k1-m-chobotnice": {
+    "take": "ed5c13c8cc",
+    "recipe": "78b7037cc761",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-codelas": {
+    "take": "9e95bce257",
+    "recipe": "5196d5c77ae1",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-copak": {
+    "take": "54caaccee9",
+    "recipe": "fbacc6d17c4f",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-diky": {
+    "take": "7b6f1a5199",
+    "recipe": "4bc3c00cb38e",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-fuj": {
+    "take": "e02fd16749",
+    "recipe": "d49d63a0343e",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-kolebku": {
+    "take": "81cb10bb31",
+    "recipe": "d2c86f690e5c",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-lebku": {
+    "take": "1124340327",
+    "recipe": "8bd7dfc40972",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-mysli": {
+    "take": "1124340327",
+    "recipe": "f3594c6e97d1",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-myslis": {
+    "take": "f84d1635dd",
+    "recipe": "98cc8d502f50",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-podivin": {
+    "take": "1124340327",
+    "recipe": "419560a79bdd",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-m-tospisona": {
+    "take": "bdea963182",
+    "recipe": "2ad22b74132a",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-pap-3xkruty": {
+    "take": "a33e395e1a",
+    "recipe": "5e760a45d4c5",
+    "auto": true,
+    "retake": {
+      "note": "another take (studio)",
+      "at": "2026-12-19T00:45:17.223Z"
+    }
+  },
+  "k1-pap-drahokamy": {
+    "take": "f53e963138",
+    "recipe": "8371a18446e3",
+    "auto": true
+  },
+  "k1-pap-drahousek": {
+    "take": "d52d660c08",
+    "recipe": "575f01d6123b",
+    "auto": true
+  },
+  "k1-pap-karamba": {
+    "take": "30a296721d",
+    "recipe": "0595fd8671f3",
+    "auto": true
+  },
+  "k1-pap-kruci": {
+    "take": "a33e395e1a",
+    "recipe": "73446921f8fc",
+    "auto": true
+  },
+  "k1-pap-kruty": {
+    "take": "a33e395e1a",
+    "recipe": "dae1a00fca5b",
+    "auto": true
+  },
+  "k1-pap-nestrkej": {
+    "take": "ca5db8b6cd",
+    "recipe": "00fddc398c8c",
+    "auto": true
+  },
+  "k1-pap-noproto": {
+    "take": "465f177a43",
+    "recipe": "ac3c7b42fb91",
+    "auto": true
+  },
+  "k1-pap-prcice": {
+    "take": "ca5db8b6cd",
+    "recipe": "b1cd083d1f6d",
+    "auto": true
+  },
+  "k1-pap-prekazet": {
+    "take": "ca5db8b6cd",
+    "recipe": "0074847a5737",
+    "auto": true
+  },
+  "k1-pap-problem": {
+    "take": "79cbd607eb",
+    "recipe": "65a865ab0da3",
+    "auto": true
+  },
+  "k1-pap-sakris": {
+    "take": "79cbd607eb",
+    "recipe": "aeca23f94e9b",
+    "auto": true,
+    "approved": "2026-12-19T00:44:23.418Z"
+  },
+  "k1-pap-sestlustej": {
+    "take": "ca5db8b6cd",
+    "recipe": "076338a3efbe",
+    "auto": true
+  },
+  "k1-pap-sucharek": {
+    "take": "a33e395e1a",
+    "recipe": "be42a7960dbf",
+    "auto": true
+  },
+  "k1-pap-trhnisi": {
+    "take": "79cbd607eb",
+    "recipe": "f75584778dfe",
+    "auto": true
+  },
+  "k1-pap-vodprejskni": {
+    "take": "465f177a43",
+    "recipe": "7d4303356e62",
+    "auto": true,
+    "approved": "2026-12-19T00:44:23.418Z"
+  },
+  "k1-v-bedna": {
+    "take": "f84d1635dd",
+    "recipe": "40501cb4799c",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-cit": {
+    "take": "81cb10bb31",
+    "recipe": "70f7080e4263",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-citis": {
+    "take": "81cb10bb31",
+    "recipe": "1cf95099a8f3",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-jejeho": {
+    "take": "1124340327",
+    "recipe": "e27e7d8d3dbf",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-kdovi": {
+    "take": "54caaccee9",
+    "recipe": "07766a531d22",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-opatrne": {
+    "take": "bdea963182",
+    "recipe": "b999e2a44120",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-patrila": {
+    "take": "ed5c13c8cc",
+    "recipe": "63962219b007",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-proc": {
+    "take": "1124340327",
+    "recipe": "e2adb0eae995",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-promin": {
+    "take": "9e95bce257",
+    "recipe": "e5574774cf31",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  },
+  "k1-v-radose": {
+    "take": "7b6f1a5199",
+    "recipe": "b908ad96aca7",
+    "auto": true,
+    "approved": "2026-12-07T20:48:16.746Z"
+  }
+}

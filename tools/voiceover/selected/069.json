@@ -1,0 +1,97 @@
+{
+  "pz-m-co": {
+    "take": "438a7346c8",
+    "recipe": "6deaed8f14cc",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-nech": {
+    "take": "f29d1056c6",
+    "recipe": "cdbe9a281659",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-nepasuje": {
+    "take": "758e2c1a7f",
+    "recipe": "c06735db716a",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-pocitace": {
+    "take": "a3511f7e9f",
+    "recipe": "55583b6e6338",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-spoje1": {
+    "take": "c5877ee23e",
+    "recipe": "d2205c106202",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-spoje2": {
+    "take": "c5877ee23e",
+    "recipe": "5a4d4f171041",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-spoje3": {
+    "take": "c5877ee23e",
+    "recipe": "fba0e10a4256",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-m-vylez": {
+    "take": "7e511b552b",
+    "recipe": "df3fa3637a79",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-co1": {
+    "take": "c5877ee23e",
+    "recipe": "459cd29f7282",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-co2": {
+    "take": "c5877ee23e",
+    "recipe": "c13860dc7763",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-dat": {
+    "take": "7e511b552b",
+    "recipe": "aec977e1e1a1",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-hej": {
+    "take": "f29d1056c6",
+    "recipe": "39da87485e9a",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-klice1": {
+    "take": "438a7346c8",
+    "recipe": "d6e2b36140d4",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-klice2": {
+    "take": "438a7346c8",
+    "recipe": "87eb9be195cc",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-v-zaskladanej": {
+    "take": "438a7346c8",
+    "recipe": "9aa357b8a1ec",
+    "auto": true,
+    "approved": "2026-12-07T16:58:55.495Z"
+  },
+  "pz-x-pocitac": {
+    "take": "2bf225aef9",
+    "recipe": "23e81c65bd3e",
+    "approved": "2026-12-18T17:06:17.412Z"
+  }
+}

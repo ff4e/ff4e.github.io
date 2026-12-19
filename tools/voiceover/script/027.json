@@ -1,0 +1,296 @@
+{
+  "room": 27,
+  "name": "SECRET",
+  "lines": {
+    "sec-v-ven0": {
+      "speaker": "big",
+      "cz": "Jsem tu zavřený.",
+      "text": "I'm trapped in here.",
+      "tagged": "[calling out] I'm trapped in here.",
+      "czSec": 2.79,
+      "note": "Czech: loud, slow (z -1.3): calling out from the closed room"
+    },
+    "sec-v-ven1": {
+      "speaker": "big",
+      "cz": "Já chci ven.",
+      "text": "I want to get out.",
+      "tagged": "[shouting] I want to get out.",
+      "czSec": 2.24,
+      "note": "Czech: very high for him (253 Hz, z +2.3), loud, slow: a shout"
+    },
+    "sec-v-ven2": {
+      "speaker": "big",
+      "cz": "Jak se odtud mám dostat?",
+      "text": "How can I get out of here?",
+      "tagged": "[calling out] How can I get out of here?",
+      "czSec": 3.01,
+      "note": "Czech: a wide range (z +1.8), loud: calling out"
+    },
+    "sec-m-ven0": {
+      "speaker": "small",
+      "cz": "No vidíš, jsi venku.",
+      "text": "See, you're out now.",
+      "tagged": "[pleased] See, you're out now.",
+      "czSec": 2.96,
+      "note": "Czech: slow (z -1.9), a wide range, short pause: pleased"
+    },
+    "sec-m-ven1": {
+      "speaker": "small",
+      "cz": "Tak, a jsme zase spolu.",
+      "text": "So, we are together again.",
+      "tagged": "[warmly] So, we are together again.",
+      "czSec": 2.64,
+      "note": "Czech: low (z -1.2), quietest (z -2.6), a wide range: warm"
+    },
+    "sec-v-zavreny": {
+      "speaker": "big",
+      "cz": "Jsem zavřený v místnosti bez dveří!",
+      "text": "I am trapped in a room without doors!",
+      "tagged": "[frustrated] I am trapped in a room without doors!",
+      "czSec": 3.54,
+      "note": "Czech: high for him, loud: frustrated"
+    },
+    "sec-m-kamen": {
+      "speaker": "small",
+      "cz": "Zkus, jestli neuvolníš nějaký kámen ve zdi!",
+      "text": "Try to loosen a stone in the wall.",
+      "tagged": "[calling back] Try to loosen a stone in the wall.",
+      "czSec": 4.23,
+      "note": "Czech: high (z +1.6), loud: calling back to him"
+    },
+    "sec-m-krab": {
+      "speaker": "small",
+      "cz": "Nezdá se ti ten krab poněkud úchylný?",
+      "text": "Isn't that crab a little bit strange?",
+      "tagged": "[suspiciously] Isn't that crab a little bit strange?",
+      "czSec": 3.45,
+      "note": "Czech: low for her, average: suspicious. Fix round 1: the model added \"a\" before \"little\" in 3 of 3 takes (the FFT leaves it out); a pause and LITTLE in capitals, as for room 25's \"of... WALL\"",
+      "unchecked": "Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\"",
+      "gainDb": 3
+    },
+    "sec-v-ktery": {
+      "speaker": "big",
+      "cz": "A kterého myslíš?",
+      "text": "Which one do you mean?",
+      "tagged": "[puzzled] Which one do you mean?",
+      "czSec": 2.05,
+      "note": "Czech: low (z -1.1), a wide range, quiet: puzzled"
+    },
+    "sec-m-dole0": {
+      "speaker": "small",
+      "cz": "Toho nahoře, přece.",
+      "text": "The upper one, of course.",
+      "tagged": "[impatiently] The upper one, of course.",
+      "czSec": 1.9,
+      "note": "Czech: high (z +1.6), fast, narrow: impatient"
+    },
+    "sec-m-dole1": {
+      "speaker": "small",
+      "cz": "Samozřejmě, že toho dole.",
+      "text": "The lower one, of course.",
+      "tagged": "[impatiently] The lower one, of course.",
+      "czSec": 2.4,
+      "note": "Czech: fast (z +1.2): impatient"
+    },
+    "sec-v-normalni0": {
+      "speaker": "big",
+      "cz": "Mně připadne normální.",
+      "text": "I think it's normal.",
+      "tagged": "[unconcerned] I think it's normal.",
+      "czSec": 2.22,
+      "note": "Czech: average: unconcerned"
+    },
+    "sec-v-normalni1": {
+      "speaker": "big",
+      "cz": "Je trochu zvláštní...",
+      "text": "Yes, it's a little weird.",
+      "tagged": "[flatly] Yes, it's a little weird.",
+      "czSec": 2.19,
+      "note": "Czech: very low (93 Hz, z -1.8), flat (z -2), quiet (z -2.3): flat. Fix round 1: \"a little\" in 3 of 3 takes; a pause and LITTLE in capitals, still \"a little\" (2 of 2, no pause made). Fix round 2: hyphenated LITTLE-weird"
+    },
+    "sec-m-balonky": {
+      "speaker": "small",
+      "cz": "Ještě, že tu jsou všechny ty balónky.",
+      "text": "Good thing all those balloons are here.",
+      "tagged": "[cheerfully] Good thing all those balloons are here.",
+      "czSec": 2.76,
+      "note": "Czech: a wide range (z +1.8), brisk: cheerful"
+    },
+    "sec-v-mesto": {
+      "speaker": "big",
+      "cz": "To město je podezřele zachovalé...",
+      "text": "This city looks suspiciously well preserved...",
+      "tagged": "[suspiciously] This city looks suspiciously well preserved...",
+      "czSec": 3.32,
+      "note": "Czech: a wider range: suspicious"
+    },
+    "sec-v-pocit": {
+      "speaker": "big",
+      "cz": "Mám pocit, že nám něco uniká.",
+      "text": "I have a feeling that we're missing something.",
+      "tagged": "[uneasily] I have a feeling that we're missing something.",
+      "czSec": 3.04,
+      "note": "Czech: loud (z +1): uneasy"
+    },
+    "sec-m-pocity": {
+      "speaker": "small",
+      "cz": "Tvoje pocity... radši přemýšlej jak ven.",
+      "text": "You and your feelings... Think about how to get us out.",
+      "tagged": "[dismissively] You and your feelings... Think about how to get us out.",
+      "czSec": 4.34,
+      "note": "Czech: slowish, 0.28 s pause after \"Tvoje pocity...\": dismissive"
+    },
+    "sec-v-pockej": {
+      "speaker": "big",
+      "cz": "Ne, počkej, sleduj chvíli všechny ty kraby... podívej se na jejich oči...",
+      "text": "No, wait, watch all these crabs for a moment... look into their eyes...",
+      "tagged": "[intently] No, wait, watch all these crabs for a moment... look into their eyes...",
+      "czSec": 6.04,
+      "note": "Czech: fast, two pauses: intent"
+    },
+    "sec-v-oci": {
+      "speaker": "big",
+      "cz": "Jejich oči se pohybují společně. Jako by je řídila nějaká společná superinteligence.",
+      "text": "Their eyes move in unison. As if they are controlled by some shared superintelligence.",
+      "tagged": "[ominously] Their eyes move in unison. As if they are controlled by some shared superintelligence.",
+      "czSec": 6.48,
+      "note": "Czech: fast (z +1.7), 0.49 s pause: an X-Files-style revelation"
+    },
+    "sec-m-program": {
+      "speaker": "small",
+      "cz": "Jistě, řídí je počítačový program. Stejně jako to vlnění vody kolem a tvoje hloupé řeči.",
+      "text": "But of course, they are controlled by a computer program. Just like the ripples in the water and your silly talk.",
+      "tagged": "[dryly] But of course, they are controlled by a computer program. Just like the ripples in the water and your silly talk.",
+      "czSec": 7.5,
+      "note": "Czech: average, 0.43 s pause: dry mockery"
+    },
+    "sec-v-socha": {
+      "speaker": "big",
+      "cz": "To se ještě nestalo, aby ta socha celou dobu mlčela.",
+      "text": "That statue has never stayed silent for so long.",
+      "tagged": "[puzzled] That statue has never stayed silent for so long.",
+      "czSec": 3.78,
+      "note": "Czech: low (z -1.2), fast (z +1.4): puzzled"
+    },
+    "sec-m-situace": {
+      "speaker": "small",
+      "cz": "Myslím, že jen vyčkává vhodné situace.",
+      "text": "I think it's only waiting for the best opportunity.",
+      "tagged": "[darkly] I think it's only waiting for the best opportunity.",
+      "czSec": 3.25,
+      "note": "Czech: low (z -1.5), narrow (z -1.4): dark"
+    }
+  },
+  "scenes": [
+    {
+      "id": "shouts",
+      "lines": [
+        "sec-v-ven0",
+        "sec-v-ven1",
+        "sec-v-ven2"
+      ],
+      "delays": [
+        3,
+        200,
+        200
+      ],
+      "source": "src/rooms/secret.ts — while the brick is still in place, every 100+random(200) quiet ticks: addv(3, ven + random(2), not the same twice: then 2)"
+    },
+    {
+      "id": "shout-closed",
+      "lines": [
+        "sec-v-zavreny",
+        "sec-m-kamen"
+      ],
+      "delays": [
+        3,
+        10
+      ],
+      "source": "src/rooms/secret.ts — the 5th, 11th and 16th shout instead: addv(3, zavreny), addm(10, kamen)"
+    },
+    {
+      "id": "out",
+      "lines": [
+        "sec-m-ven0",
+        "sec-m-ven1"
+      ],
+      "delays": [
+        15,
+        25
+      ],
+      "source": "src/rooms/secret.ts — the brick moved, the big fish free: addm(random(10)+10, ven + random(2)); alternatives (gap 25 nominal)"
+    },
+    {
+      "id": "remarks",
+      "lines": [
+        "sec-m-balonky",
+        "sec-v-mesto"
+      ],
+      "delays": [
+        5,
+        25
+      ],
+      "source": "src/rooms/secret.ts — after the balls have been pushed enough: addm(5, balonky); later (1 in 3000 per tick): addv(10, mesto); separate triggers"
+    },
+    {
+      "id": "crab-a",
+      "lines": [
+        "sec-m-krab",
+        "sec-v-ktery",
+        "sec-m-dole0",
+        "sec-v-normalni0"
+      ],
+      "delays": [
+        20,
+        10,
+        5,
+        15
+      ],
+      "source": "src/rooms/secret.ts — 1 in 2000 per tick: addm(20, krab), addv(10, ktery), addm(5, dole + random(2)), addv(5+random(20), normalni + random(2))"
+    },
+    {
+      "id": "crab-b",
+      "lines": [
+        "sec-v-ktery",
+        "sec-m-dole1",
+        "sec-v-normalni1"
+      ],
+      "delays": [
+        10,
+        5,
+        15
+      ],
+      "source": "src/rooms/secret.ts — the other variants (ktery repeated for context)"
+    },
+    {
+      "id": "statue",
+      "lines": [
+        "sec-v-socha",
+        "sec-m-situace"
+      ],
+      "delays": [
+        40,
+        9
+      ],
+      "source": "src/rooms/secret.ts — after osose quiet ticks: addv(40, socha), addm(random(10)+4, situace), then the statue's mouth comes alive (addset drzka)"
+    },
+    {
+      "id": "feelings",
+      "lines": [
+        "sec-v-pocit",
+        "sec-m-pocity",
+        "sec-v-pockej",
+        "sec-v-oci",
+        "sec-m-program"
+      ],
+      "delays": [
+        20,
+        5,
+        0,
+        55,
+        4
+      ],
+      "source": "src/rooms/secret.ts — from the second attempt (50%), after random(1500)+1000 ticks: addv(20, pocit), addm(5, pocity), addv(0, pockej), addv(random(30)+40, oci), addm(4, program)"
+    }
+  ]
+}

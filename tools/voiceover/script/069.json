@@ -1,0 +1,232 @@
+{
+  "room": 69,
+  "name": "PUZZLE",
+  "lines": {
+    "pz-v-zaskladanej": {
+      "speaker": "big",
+      "cz": "Jsem tady úplně zaskládanej.",
+      "text": "I'm completely blocked in here.",
+      "tagged": "[complaining] I'm completely blocked in here.",
+      "czSec": 2.67,
+      "note": "Czech: loud (z +1.1): complaining"
+    },
+    "pz-m-co": {
+      "speaker": "small",
+      "cz": "Co to tam nahoře máš?",
+      "text": "What do you have up there?",
+      "tagged": "[curiously] What do you have up there?",
+      "czSec": 2.08,
+      "note": "Czech: narrow (z -1.2): curious"
+    },
+    "pz-v-klice1": {
+      "speaker": "big",
+      "cz": "To jsou asi nějaké hardwarové klíče.",
+      "text": "These must be some hardware keys.",
+      "tagged": "[matter-of-factly] These must be some hardware keys.",
+      "czSec": 3.09,
+      "note": "Czech: narrow (z -1.2), very quick (z +1.8): matter-of-fact"
+    },
+    "pz-v-klice2": {
+      "speaker": "big",
+      "cz": "Je tu spousta hardwarových klíčů.",
+      "text": "There are many hardware keys here.",
+      "tagged": "[flatly] There are many hardware keys here.",
+      "czSec": 2.74,
+      "note": "Czech: very low (z -1.9): flat"
+    },
+    "pz-v-co1": {
+      "speaker": "big",
+      "cz": "Co to tam dole máš, nevidím tam...",
+      "text": "What's down there? I can't see...",
+      "tagged": "[calling down] What's down there? I can't see...",
+      "czSec": 3.37,
+      "note": "Czech: wide, slow: calling down to her"
+    },
+    "pz-v-co2": {
+      "speaker": "big",
+      "cz": "Co je tam dole?",
+      "text": "What's down there?",
+      "tagged": "[curiously] What's down there?",
+      "czSec": 2.01,
+      "note": "Czech: high (z +1.1), narrow (z -1.1), slow: curious"
+    },
+    "pz-m-spoje1": {
+      "speaker": "small",
+      "cz": "Je tu několik plošných spojů.",
+      "text": "There are some circuit boards here.",
+      "tagged": "[calling up] There are some circuit boards here.",
+      "czSec": 2.71,
+      "note": "Czech: high: calling up to him"
+    },
+    "pz-m-spoje2": {
+      "speaker": "small",
+      "cz": "Jsou tu nějaké integrované obvody.",
+      "text": "There are some integrated circuits here.",
+      "tagged": "[interested] There are some integrated circuits here.",
+      "czSec": 3.11,
+      "note": "Czech: high (z +1.2), loud (z +1.3): interested"
+    },
+    "pz-m-spoje3": {
+      "speaker": "small",
+      "cz": "Jsem tu obklopena elektronikou...",
+      "text": "I am surrounded by electronics here.",
+      "tagged": "[uneasily] I am surrounded by electronics here.",
+      "czSec": 2.61,
+      "note": "Czech: very wide (z +1.8): uneasy"
+    },
+    "pz-m-pocitace": {
+      "speaker": "small",
+      "cz": "Počítače. Vždycky jsem jimi byla fascinována. Teď jich už ale mám plný zuby.",
+      "text": "Computers. They've always fascinated me. But now I'm sick of them.",
+      "tagged": "[wearily] Computers. They've always fascinated me. But now I'm sick of them.",
+      "czSec": 6.73,
+      "note": "Czech: two pauses: weary"
+    },
+    "pz-x-pocitac": {
+      "speaker": "grumpy-computer",
+      "cz": "Ryby. Vždycky jsem je nenáviděl. A teď jich tady mám plný obvody.",
+      "text": "Fish. I've always hated them. And now my circuits are overloaded with them.",
+      "tagged": "[coldly] Fish. I've always hated them. And now my circuits are overloaded with them.",
+      "czSec": 8.97,
+      "note": "The computer answers her with a mirror of her line. Czech: a very narrow monotone (3.6 st), very slow (2.4 syl/s): cold disgust. [with disgust] said \"Fish, fish\" in a sample"
+    },
+    "pz-v-hej": {
+      "speaker": "big",
+      "cz": "Hej, jak je tam dole? Tady je celkem nuda.",
+      "text": "Hey, how is it down there? It's quite boring here.",
+      "tagged": "[bored] Hey, how is it down there? It's quite boring here.",
+      "czSec": 4.39,
+      "note": "While she does all the moving. Czech: high, wide (z +1.1), slow (z -1.2): bored"
+    },
+    "pz-m-nech": {
+      "speaker": "small",
+      "cz": "Nech si to.",
+      "text": "Can it, will you?",
+      "tagged": "[irritably] Can it, will you?",
+      "czSec": 1.27,
+      "note": "Czech: very low (z -2.1), narrow, very quiet (z -2.3), slow: irritable, under her breath"
+    },
+    "pz-m-vylez": {
+      "speaker": "small",
+      "cz": "Vylez!",
+      "text": "Get out!",
+      "tagged": "[impatiently] Get out!",
+      "czSec": 1.27,
+      "note": "Czech: slow, no measurable pitch: impatient"
+    },
+    "pz-v-dat": {
+      "speaker": "big",
+      "cz": "Musíme někam dát ty klíče.",
+      "text": "We have to put these keys somewhere.",
+      "tagged": "[thoughtfully] We have to put these keys somewhere.",
+      "czSec": 2.56,
+      "note": "Czech: narrow (z -1.1), very quiet (z -2.2): thinking aloud",
+      "gainDb": 1
+    },
+    "pz-m-nepasuje": {
+      "speaker": "small",
+      "cz": "Nějak to tam nepasuje.",
+      "text": "It doesn't seem to fit.",
+      "tagged": "[frustrated] It doesn't seem to fit.",
+      "czSec": 1.86,
+      "note": "A key dropped into the wrong place. Czech: quick (z +1.1): frustrated"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "pz-v-zaskladanej",
+        "pz-m-co",
+        "pz-v-klice1",
+        "pz-v-klice2"
+      ],
+      "delays": [
+        15,
+        7,
+        2,
+        2
+      ],
+      "source": "src/rooms/puzzle.ts — uvod: addv(random(20)+5, zaskladanej) (30%), then (40%) addm(random(8)+3, co), addv(random(4), klice<1|2>)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "pz-v-co1",
+        "pz-v-co2",
+        "pz-m-spoje1",
+        "pz-m-spoje2",
+        "pz-m-spoje3"
+      ],
+      "delays": [
+        7,
+        7,
+        2,
+        2,
+        2
+      ],
+      "source": "src/rooms/puzzle.ts — or (60%) addv(random(8)+3, co<1|2>), addm(random(4), spoje<1..3>)"
+    },
+    {
+      "id": "out",
+      "lines": [
+        "pz-m-vylez",
+        "pz-v-dat"
+      ],
+      "delays": [
+        8,
+        10
+      ],
+      "source": "src/rooms/puzzle.ts — uvod countdown: addm(8, vylez), addv(10, dat)"
+    },
+    {
+      "id": "computers-fish",
+      "lines": [
+        "pz-m-pocitace"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/puzzle.ts — hlaska: addm(20, pocitace); on its own so it can be made before the computer voice is approved"
+    },
+    {
+      "id": "computers",
+      "lines": [
+        "pz-m-pocitace",
+        "pz-x-pocitac"
+      ],
+      "delays": [
+        20,
+        40
+      ],
+      "source": "src/rooms/puzzle.ts — hlaska: addm(20, pocitace), addd(random(20)+30, pocitac, talker 5) while the screen wobbles (pocitace repeated for context)"
+    },
+    {
+      "id": "bored",
+      "lines": [
+        "pz-v-hej",
+        "pz-m-nech"
+      ],
+      "delays": [
+        20,
+        0
+      ],
+      "source": "src/rooms/puzzle.ts — nudise: addv(20, hej), addm(0, nech)"
+    },
+    {
+      "id": "fit",
+      "lines": [
+        "pz-m-nepasuje"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/puzzle.ts — nepas: a key stuck halfway, addm(10, nepasuje)"
+    }
+  ],
+  "post": {
+    "grumpy-computer": {
+      "gainDb": 4.5
+    }
+  }
+}
