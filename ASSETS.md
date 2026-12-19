@@ -155,6 +155,10 @@ The `.BMP` originals stay in the repo for the reason the `.wav` and `.ffs` origi
 the palette and a hash of each pair. `tools/stage-pages-assets.mjs` simply stops
 publishing them.
 
+### Story pages
+
+`Menu/en/00N.$dv` and `enhanced-ai/_story/en/legN.webp` are the nine story pages with the Czech letters and labels retyped in English (`python3 tools/build-story-pages-en.py`), shown when the subtitles are English.
+
 ### Intro movies
 
 The startup **intro** (ALTAR logo → intro movie) and the map's top-left "watch intro"

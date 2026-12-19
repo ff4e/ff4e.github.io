@@ -68,33 +68,40 @@ afterEach(() => {
 
 describe('the leg story page is keyed by its leg', () => {
   it('a later leg replaces the slot, and the old leg reports nothing preloaded', async () => {
-    await preloadLegPage(1);
-    expect(preloadedLegPage(1)).not.toBeNull();
-    await preloadLegPage(2);
+    await preloadLegPage(1, 'cz');
+    expect(preloadedLegPage(1, 'cz')).not.toBeNull();
+    await preloadLegPage(2, 'cz');
     // The window this closes: `showLegImage(1)` handing back leg 2's picture. The slot is
     // deliberately single, so the check has to be on the KEY, not on the slot being full.
-    expect(preloadedLegPage(1)).toBeNull();
-    expect(preloadedLegPage(2)).not.toBeNull();
+    expect(preloadedLegPage(1, 'cz')).toBeNull();
+    expect(preloadedLegPage(2, 'cz')).not.toBeNull();
   });
 
   it('two legs in flight at once are two loads, not one joined by the wrong room', async () => {
-    await Promise.all([preloadLegPage(3), preloadLegPage(5)]);
+    await Promise.all([preloadLegPage(3, 'cz'), preloadLegPage(5, 'cz')]);
     expect(asked).toContain('/data/Menu/003.$dv');
     expect(asked).toContain('/data/Menu/005.$dv');
     // A bare single-flight would let the leg-5 entry await the leg-3 load and return
     // "done" — leaving leg 5's room with no page, to be fetched when it is won.
-    expect(preloadedLegPage(5)).not.toBeNull();
+    expect(preloadedLegPage(5, 'cz')).not.toBeNull();
+  });
+
+  it('a page preloaded in one language is not handed out in the other', async () => {
+    await preloadLegPage(9, 'en');
+    expect(asked).toContain('/data/Menu/en/009.$dv');
+    expect(preloadedLegPage(9, 'cz')).toBeNull();
+    expect(preloadedLegPage(9, 'en')).not.toBeNull();
   });
 });
 
 describe('a failed preload is not remembered', () => {
   it('re-fetches on the next entry rather than joining the rejection for ever', async () => {
     failOnce.add('/data/Menu/007.$dv');
-    await expect(preloadLegPage(7)).rejects.toThrow();
+    await expect(preloadLegPage(7, 'cz')).rejects.toThrow();
     expect(asked.filter((u) => u === '/data/Menu/007.$dv')).toHaveLength(1);
-    await preloadLegPage(7);
+    await preloadLegPage(7, 'cz');
     expect(asked.filter((u) => u === '/data/Menu/007.$dv')).toHaveLength(2);
-    expect(preloadedLegPage(7)).not.toBeNull();
+    expect(preloadedLegPage(7, 'cz')).not.toBeNull();
   });
 });
 

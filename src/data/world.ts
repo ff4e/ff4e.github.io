@@ -214,6 +214,12 @@ export const ZAVER_ROOM = 71;
  */
 export const ZAVER_LEG = 9;
 
+/** A story page's file, native or `ai`, in a subtitle language (English: tools/build-story-pages-en.py). */
+export const storyPageUrl = (leg: number, lang: 'cz' | 'en', ai = false): string => {
+  const en = lang === 'en' ? 'en/' : '';
+  return ai ? `/enhanced-ai/_story/${en}leg${leg}.webp` : `/data/Menu/${en}00${leg}.$dv`;
+};
+
 /**
  * Which story page (1..9) this room's PLAY can put on screen, or 0 for the 63 rooms whose
  * play can put none there.

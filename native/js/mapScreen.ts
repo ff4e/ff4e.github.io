@@ -40,7 +40,7 @@ import {
 } from '../../src/render/mapSelection.js';
 import { MAP_H, MAP_W, type MapAction } from '../../src/render/worldMap.js';
 import { AI_MAP_H, AI_MAP_W } from '../../src/render/worldMapAi.js';
-import { branchOfRoom, depthOfRoom } from '../../src/data/world.js';
+import { branchOfRoom, depthOfRoom, storyPageUrl } from '../../src/data/world.js';
 import { ui } from '../../src/app/screenState.js';
 import { subLang } from './seams/playerSettings.js';
 import { loadAiPlaque, loadDesky, loadMapArt, paintParchmentAi, type MapArt, type MapIo } from './mapArt.js';
@@ -369,7 +369,7 @@ function plaqueFor(room: number): Awaited<ReturnType<typeof loadAiPlaque>> {
 /** Open the AI story page for `leg`; false when it cannot be shown. */
 export async function openLegPage(leg: number): Promise<boolean> {
   try {
-    legPage = { img: decodeImage((await readBytes(`/enhanced-ai/_story/leg${leg}.webp`)).slice().buffer), surface: null };
+    legPage = { img: decodeImage((await readBytes(storyPageUrl(leg, subLang(), true))).slice().buffer), surface: null };
   } catch (e) {
     console.warn(`the story page for leg ${leg} did not load; going on without it`, e);
     return false;

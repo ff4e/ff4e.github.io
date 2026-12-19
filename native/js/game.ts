@@ -469,7 +469,7 @@ let legPending: { room: number; replay?: string | undefined } | null = null;
 /**
  * zobraz_obrazek (UMain.pas:831): a leg's story page, the AI-upscaled one. A page that
  * cannot be shown completes the transition without it, as the browser's does.
- * restates src/app/mapNav.ts `export async function showLegImage(` @ 376a76f28cb9
+ * restates src/app/mapNav.ts `export async function showLegImage(` @ 597d70969bec
  */
 export async function showLegImage(leg: number, pending?: { room: number; replay?: string | undefined }): Promise<void> {
   if (!(await openLegPage(leg))) {
