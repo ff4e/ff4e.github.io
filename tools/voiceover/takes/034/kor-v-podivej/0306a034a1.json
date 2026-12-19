@@ -1,0 +1,26 @@
+{
+  "take": "0306a034a1",
+  "line": "kor-v-podivej",
+  "scene": "still",
+  "recipe": "6fc23ec4b534",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 368398,
+  "tagged": "[somberly] Look, everything here is so still and quiet.",
+  "createdAt": "2026-12-06T21:36:17.408Z",
+  "cut": [
+    0,
+    3.78
+  ],
+  "dur": 3.77,
+  "check": {
+    "asr": "Look, everything here is so still and quiet.",
+    "ok": true
+  }
+}

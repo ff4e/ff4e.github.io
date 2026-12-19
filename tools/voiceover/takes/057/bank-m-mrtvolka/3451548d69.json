@@ -1,0 +1,26 @@
+{
+  "take": "3451548d69",
+  "line": "bank-m-mrtvolka",
+  "scene": "corpse-b",
+  "recipe": "8062018c4c54",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 746861,
+  "tagged": "[puzzled] This corpse looks familiar to me.",
+  "createdAt": "2026-12-07T12:00:09.022Z",
+  "cut": [
+    0,
+    2.45
+  ],
+  "dur": 2.48,
+  "check": {
+    "asr": "This corpse looks familiar to me.",
+    "ok": true
+  }
+}

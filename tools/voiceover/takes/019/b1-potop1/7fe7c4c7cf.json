@@ -1,0 +1,26 @@
+{
+  "take": "7fe7c4c7cf",
+  "line": "b1-potop1",
+  "scene": "cheat-miss",
+  "recipe": "d231ee359f0c",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 275625,
+  "tagged": "[groaning] Sunk!",
+  "createdAt": "2026-12-06T20:04:45.747Z",
+  "cut": [
+    8.35,
+    10.48
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "Ugh, sunk.",
+    "ok": true
+  }
+}

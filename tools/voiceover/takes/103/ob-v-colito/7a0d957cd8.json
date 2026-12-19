@@ -1,0 +1,26 @@
+{
+  "take": "7a0d957cd8",
+  "line": "ob-v-colito",
+  "scene": "m-ach",
+  "recipe": "b989299218b3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 725331,
+  "tagged": "[puzzled] Sorry for what?",
+  "createdAt": "2026-12-18T16:46:17.457Z",
+  "cut": [
+    6.24,
+    7.76
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "Sorry for what?",
+    "ok": true
+  }
+}

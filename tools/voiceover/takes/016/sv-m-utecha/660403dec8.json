@@ -1,0 +1,26 @@
+{
+  "take": "660403dec8",
+  "line": "sv-m-utecha",
+  "scene": "intro-1",
+  "recipe": "83b3286d1033",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 477121,
+  "tagged": "[flatly] That's little consolation.",
+  "createdAt": "2026-12-06T20:01:24.214Z",
+  "cut": [
+    10.32,
+    12.56
+  ],
+  "dur": 2.06,
+  "check": {
+    "asr": "That's little consolation.",
+    "ok": true
+  }
+}

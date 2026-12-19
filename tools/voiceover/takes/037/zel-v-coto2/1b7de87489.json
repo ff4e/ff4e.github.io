@@ -1,0 +1,26 @@
+{
+  "take": "1b7de87489",
+  "line": "zel-v-coto2",
+  "scene": "control-small-c",
+  "recipe": "a7cd48178253",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 60496,
+  "tagged": "[worried] What's happening to you?",
+  "createdAt": "2026-12-06T21:42:47.682Z",
+  "cut": [
+    0,
+    1.79
+  ],
+  "dur": 1.65,
+  "check": {
+    "asr": "What's happening to you?",
+    "ok": true
+  }
+}

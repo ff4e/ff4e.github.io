@@ -1,0 +1,26 @@
+{
+  "take": "f110fec981",
+  "line": "lod-v-golf",
+  "scene": "what-to-do-2",
+  "recipe": "ed49455cb76c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824518,
+  "tagged": "[matter-of-fact] Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
+  "createdAt": "2026-12-06T20:03:35.479Z",
+  "cut": [
+    0,
+    6.21
+  ],
+  "dur": 6.23,
+  "check": {
+    "asr": "Of course, if we leave one of them here, who knows what he might think of. He could take up golf, for example.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "16c857c2c3",
+  "line": "zr-v-opatrne",
+  "scene": "careful",
+  "recipe": "f19563a5f8fd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 279611,
+  "tagged": "[quietly] Careful...",
+  "createdAt": "2026-12-04T14:04:28.019Z",
+  "cut": [
+    0,
+    1.15
+  ],
+  "dur": 1.15,
+  "check": {
+    "asr": "Careful.",
+    "ok": true
+  }
+}

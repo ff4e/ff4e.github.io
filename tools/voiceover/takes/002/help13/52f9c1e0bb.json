@@ -1,0 +1,26 @@
+{
+  "take": "52f9c1e0bb",
+  "line": "help13",
+  "scene": "demo-4@help13",
+  "recipe": "2cdf5424059e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 648342,
+  "tagged": "[explaining] And unlike my bigger partner, I can't move or even carry steel objects.",
+  "createdAt": "2026-11-22T00:20:53.169Z",
+  "cut": [
+    0,
+    5.38
+  ],
+  "dur": 5.37,
+  "check": {
+    "asr": "And unlike my bigger partner, I can't move or even carry steel objects.",
+    "ok": true
+  }
+}

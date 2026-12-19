@@ -1,0 +1,26 @@
+{
+  "take": "ca63f4c7a7",
+  "line": "disk-m-depres",
+  "scene": "cross",
+  "recipe": "d0e623f506a0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 146094,
+  "tagged": "[exasperated] Don't be so gloomy all the time. I can't bear it.",
+  "createdAt": "2026-12-07T13:38:05.265Z",
+  "cut": [
+    4.3,
+    8
+  ],
+  "dur": 3.61,
+  "check": {
+    "asr": "Don't be so gloomy all the time! I can't bear it!",
+    "ok": true
+  }
+}

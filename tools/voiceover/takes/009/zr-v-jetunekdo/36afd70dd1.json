@@ -1,0 +1,26 @@
+{
+  "take": "36afd70dd1",
+  "line": "zr-v-jetunekdo",
+  "scene": "shout-c",
+  "recipe": "e4562029fe03",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 146690,
+  "tagged": "[calling out] Is anybody here?",
+  "createdAt": "2026-12-04T14:04:12.844Z",
+  "cut": [
+    0,
+    1.34
+  ],
+  "dur": 1.22,
+  "check": {
+    "asr": "Is anybody here?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "1a1e405a9d",
+  "line": "dir-v-rada4",
+  "scene": "replies-late",
+  "recipe": "92e7b1af1d93",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 274849,
+  "tagged": "[exasperated] I am fed up to my gills with its nonsense.",
+  "createdAt": "2026-12-06T20:07:16.216Z",
+  "cut": [
+    11.1,
+    14.24
+  ],
+  "dur": 3.12,
+  "check": {
+    "asr": "I am fed up to my gills with its nonsense.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "c7cd11a7e5",
+  "line": "bar-x-vypr",
+  "scene": "freakshow",
+  "recipe": "2e0bfc5eace8",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 669234,
+  "tagged": "[sternly] I can hear everything!",
+  "createdAt": "2026-12-06T23:34:17.013Z",
+  "cut": [
+    7.76,
+    9.59
+  ],
+  "dur": 1.76,
+  "check": {
+    "asr": "I can hear everything!",
+    "ok": true
+  }
+}

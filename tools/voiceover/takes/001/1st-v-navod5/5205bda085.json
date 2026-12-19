@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-v-navod5",
+  "scene": "tutorial",
+  "recipe": "b14e0b468286",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[continuing her sentence, carefully] ...if we can get there without moving anything...",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    15.74,
+    18.74
+  ],
+  "dur": 2.99,
+  "check": {
+    "asr": "If we can get there without moving anything...",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

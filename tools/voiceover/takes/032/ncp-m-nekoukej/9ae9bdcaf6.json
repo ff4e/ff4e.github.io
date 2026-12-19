@@ -1,0 +1,26 @@
+{
+  "take": "9ae9bdcaf6",
+  "line": "ncp-m-nekoukej",
+  "scene": "seahorse",
+  "recipe": "52e4f5e73b42",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 900922,
+  "tagged": "[uneasily] Don't stare.",
+  "createdAt": "2026-12-06T21:33:08.704Z",
+  "cut": [
+    0,
+    1.76
+  ],
+  "dur": 1.77,
+  "check": {
+    "asr": "Don't stare.",
+    "ok": true
+  }
+}

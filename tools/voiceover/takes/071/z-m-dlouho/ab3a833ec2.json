@@ -1,0 +1,26 @@
+{
+  "take": "ab3a833ec2",
+  "line": "z-m-dlouho",
+  "scene": "ending-a",
+  "recipe": "0c4db7cb5f6c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464816,
+  "tagged": "[surprised] Really? It didn't seem that long to me.",
+  "createdAt": "2026-12-07T13:40:30.991Z",
+  "cut": [
+    0,
+    3.02
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "Really? It didn't seem that long to me.",
+    "ok": true
+  }
+}

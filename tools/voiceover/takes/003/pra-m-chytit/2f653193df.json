@@ -1,0 +1,26 @@
+{
+  "take": "2f653193df",
+  "line": "pra-m-chytit",
+  "scene": "axe-wrong",
+  "recipe": "fff64a933128",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 792606,
+  "tagged": "[frustrated] Now I can't catch the axe. The can is in the way.",
+  "createdAt": "2026-12-06T19:54:56.047Z",
+  "cut": [
+    0,
+    3.63
+  ],
+  "dur": 3.54,
+  "check": {
+    "asr": "Now I can't catch the axe! The can is in the way!",
+    "ok": true
+  }
+}

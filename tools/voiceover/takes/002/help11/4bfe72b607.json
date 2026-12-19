@@ -1,0 +1,26 @@
+{
+  "take": "4bfe72b607",
+  "line": "help11",
+  "scene": "demo-3",
+  "recipe": "06f4af1e9292",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 442768,
+  "tagged": "[firmly] We'll load the saved game again by pressing the F3 key.",
+  "createdAt": "2026-12-06T19:54:00.412Z",
+  "cut": [
+    10.41,
+    14.02
+  ],
+  "dur": 3.43,
+  "check": {
+    "asr": "We'll load the saved game again by pressing the F3 key.",
+    "ok": true
+  }
+}

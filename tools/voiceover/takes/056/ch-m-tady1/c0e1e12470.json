@@ -1,0 +1,26 @@
+{
+  "take": "c0e1e12470",
+  "line": "ch-m-tady1",
+  "scene": "dark-b",
+  "recipe": "5cdc2e284fd2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 31158,
+  "tagged": "[eagerly] Here I am.",
+  "createdAt": "2026-12-07T11:55:50.579Z",
+  "cut": [
+    1.28,
+    2.56
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "Here I am!",
+    "ok": true
+  }
+}

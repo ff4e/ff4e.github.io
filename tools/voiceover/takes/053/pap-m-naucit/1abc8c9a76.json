@@ -1,0 +1,26 @@
+{
+  "take": "1abc8c9a76",
+  "line": "pap-m-naucit",
+  "scene": "steel",
+  "recipe": "82b156e18755",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 892954,
+  "tagged": "[eagerly] Maybe I could learn how to move these steel cylinders.",
+  "createdAt": "2026-12-07T11:50:54.357Z",
+  "cut": [
+    5.99,
+    9.02
+  ],
+  "dur": 2.84,
+  "check": {
+    "asr": "Maybe I could learn how to move these steel cylinders.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7648c34bb2",
+  "line": "ufo-v-dovnitr",
+  "scene": "inside-a",
+  "recipe": "1c3ce61ca18e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 727562,
+  "tagged": "[wondering] What do you think we'll find if we manage to get inside?",
+  "createdAt": "2026-12-06T20:06:43.901Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "What do you think we'll find if we manage to get inside?",
+    "ok": true
+  }
+}

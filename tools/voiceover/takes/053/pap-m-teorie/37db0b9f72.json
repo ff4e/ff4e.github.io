@@ -1,0 +1,26 @@
+{
+  "take": "37db0b9f72",
+  "line": "pap-m-teorie",
+  "scene": "strange",
+  "recipe": "b4f393b9a89a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 53412,
+  "tagged": "[impatiently] Enough theories. Let's solve this instead.",
+  "createdAt": "2026-12-07T11:50:42.147Z",
+  "cut": [
+    6.74,
+    9.92
+  ],
+  "dur": 3.11,
+  "check": {
+    "asr": "Enough theories. Let's solve this instead.",
+    "ok": true
+  }
+}

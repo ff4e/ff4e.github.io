@@ -1,0 +1,26 @@
+{
+  "take": "5ea1b8482d",
+  "line": "help8",
+  "scene": "demo-2",
+  "recipe": "8e8a67e65d35",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471805,
+  "tagged": "[matter-of-fact] And now we're back where we last saved the game.",
+  "createdAt": "2026-11-21T22:36:19.216Z",
+  "cut": [
+    13.54,
+    16.24
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "And now we're back where we last saved the game.",
+    "ok": true
+  }
+}

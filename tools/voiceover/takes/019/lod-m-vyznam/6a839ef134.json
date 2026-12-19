@@ -1,0 +1,26 @@
+{
+  "take": "6a839ef134",
+  "line": "lod-m-vyznam",
+  "scene": "balls",
+  "recipe": "5adf663945e3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 158768,
+  "tagged": "[intrigued] Is there some hidden symbolism?",
+  "createdAt": "2026-12-06T20:03:48.729Z",
+  "cut": [
+    6.3,
+    8.55
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "Is there some hidden symbolism?",
+    "ok": true
+  }
+}

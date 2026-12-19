@@ -1,0 +1,26 @@
+{
+  "take": "9d5e5c03b7",
+  "line": "dr-3-radeji",
+  "scene": "beard-1",
+  "recipe": "cde754e5e35e",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825853,
+  "tagged": "[sternly] You should stick to the Viking traditions instead.",
+  "createdAt": "2026-12-04T21:05:19.141Z",
+  "cut": [
+    5.48,
+    8.79
+  ],
+  "dur": 3.39,
+  "check": {
+    "asr": "You should stick to the Viking traditions instead.",
+    "ok": true
+  }
+}

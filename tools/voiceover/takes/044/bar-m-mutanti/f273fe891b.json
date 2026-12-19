@@ -1,0 +1,26 @@
+{
+  "take": "f273fe891b",
+  "line": "bar-m-mutanti",
+  "scene": "souls",
+  "recipe": "e6de9d16ff6d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236991,
+  "tagged": "[earnestly] You know, I finally realized that even mutants have a soul.",
+  "createdAt": "2026-12-06T23:34:10.542Z",
+  "cut": [
+    0,
+    4.5
+  ],
+  "dur": 4.45,
+  "check": {
+    "asr": "You know, I finally realized that even mutants have a soul.",
+    "ok": true
+  }
+}

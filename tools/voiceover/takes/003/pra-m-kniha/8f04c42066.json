@@ -1,0 +1,26 @@
+{
+  "take": "8f04c42066",
+  "line": "pra-m-kniha",
+  "scene": "book",
+  "recipe": "af1c873cc912",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27546,
+  "tagged": "[confidingly] Here's a hint, player. You have to get that book over there on the left.",
+  "createdAt": "2026-12-06T19:55:16.391Z",
+  "cut": [
+    0,
+    4.32
+  ],
+  "dur": 4.28,
+  "check": {
+    "asr": "Here's a hint, player. You have to get that book over there on the left.",
+    "ok": true
+  }
+}

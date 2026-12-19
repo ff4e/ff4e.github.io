@@ -1,0 +1,26 @@
+{
+  "take": "bf9ad8f2d2",
+  "line": "kuf-m-ven",
+  "scene": "to-work-2",
+  "recipe": "4264782d8609",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 47628,
+  "tagged": "[enthusiastic] Our first task is to get OUT of this room.",
+  "createdAt": "2026-11-21T21:55:25.511Z",
+  "cut": [
+    2.82,
+    6.02
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "Our first task is to get out of this room!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "834bef2bc7",
+  "line": "win-m-zavrene",
+  "scene": "bonus-a",
+  "recipe": "13dbc2ed34b5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 199280,
+  "tagged": "[sadly] You are right. They are locked in there, poor souls.",
+  "createdAt": "2026-12-07T13:26:16.018Z",
+  "cut": [
+    6.21,
+    10.32
+  ],
+  "dur": 4.01,
+  "check": {
+    "asr": "You are right. They are locked in there, poor souls.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "6c5a47fa05",
+  "line": "bot-v-vsim",
+  "scene": "totem",
+  "recipe": "d5c26faec0cc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 984795,
+  "tagged": "[grandly] Did you notice that totem? This is the Mexican god Shelloxuatl.",
+  "createdAt": "2026-12-07T13:08:37.128Z",
+  "cut": [
+    0,
+    4.89
+  ],
+  "dur": 4.83,
+  "check": {
+    "asr": "Did you notice that totem? This is the Mexican god, Sheloxuatl.",
+    "ok": true
+  }
+}

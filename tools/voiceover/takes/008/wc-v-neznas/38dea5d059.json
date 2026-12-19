@@ -1,0 +1,26 @@
+{
+  "take": "38dea5d059",
+  "line": "wc-v-neznas",
+  "scene": "david",
+  "recipe": "119a08a35b4e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896299,
+  "tagged": "[matter-of-fact] You don't know David? He's one of the artists who worked on this game.",
+  "createdAt": "2026-12-06T19:57:48.037Z",
+  "cut": [
+    3.59,
+    7.15
+  ],
+  "dur": 3.49,
+  "check": {
+    "asr": "You don't know David? He's one of the artists who worked on this game.",
+    "ok": true
+  }
+}

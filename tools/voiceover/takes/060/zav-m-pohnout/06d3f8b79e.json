@@ -1,0 +1,26 @@
+{
+  "take": "06d3f8b79e",
+  "line": "zav-m-pohnout",
+  "scene": "objects",
+  "recipe": "9f3e6a16a8ac",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 609801,
+  "tagged": "[indignantly] Please note that I can't move a fin here.",
+  "createdAt": "2026-12-07T13:10:20.442Z",
+  "cut": [
+    6.57,
+    9.6
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "Please note that I can't move a fin here.",
+    "ok": true
+  }
+}

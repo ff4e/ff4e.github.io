@@ -1,0 +1,26 @@
+{
+  "take": "f46cdbc88b",
+  "line": "jes-m-netopyr2",
+  "scene": "bat-what-b",
+  "recipe": "dc9f32f1f570",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 509214,
+  "tagged": "[playfully] It's a stalagmite shaped like a bat.",
+  "createdAt": "2026-12-07T13:17:39.050Z",
+  "cut": [
+    4.42,
+    7.03
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "It's a stalagmite shaped like a bat!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b16504e9cf",
+  "line": "kor-m-podivej",
+  "scene": "sleep",
+  "recipe": "83f7ffc82654",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 822416,
+  "tagged": "[awed] Look at all these crabs...",
+  "createdAt": "2026-12-06T21:36:24.970Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "Look at all these crabs!",
+    "ok": true
+  }
+}

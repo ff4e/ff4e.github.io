@@ -1,0 +1,26 @@
+{
+  "take": "fb5c98a5c7",
+  "line": "bank-v-pokusy1",
+  "scene": "intro-a",
+  "recipe": "6a4e109bfbfe",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290927,
+  "tagged": "[suspiciously] These experiments seem quite suspicious to me.",
+  "createdAt": "2026-12-07T11:58:46.497Z",
+  "cut": [
+    2.73,
+    6
+  ],
+  "dur": 3.2,
+  "check": {
+    "asr": "These experiments seem quite suspicious to me.",
+    "ok": true
+  }
+}

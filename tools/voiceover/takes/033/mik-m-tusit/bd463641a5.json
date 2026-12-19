@@ -1,0 +1,26 @@
+{
+  "take": "bd463641a5",
+  "line": "mik-m-tusit",
+  "scene": "crabs-b",
+  "recipe": "7cf0aaf8e5c2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 951195,
+  "tagged": "[thoughtfully] I had no idea that hermit crabs could be so talkative.",
+  "createdAt": "2026-12-06T21:34:45.228Z",
+  "cut": [
+    0,
+    3.6
+  ],
+  "dur": 3.65,
+  "check": {
+    "asr": "I had no idea that hermit crabs could be so talkative.",
+    "ok": true
+  }
+}

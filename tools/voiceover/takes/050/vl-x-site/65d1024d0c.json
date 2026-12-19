@@ -1,0 +1,26 @@
+{
+  "take": "65d1024d0c",
+  "line": "vl-x-site",
+  "scene": "hook-nets",
+  "recipe": "1438c92ef7dd",
+  "model": "eleven_v4",
+  "speaker": "ship-hook",
+  "voiceVersion": 1,
+  "voiceId": "yxl5kRFuKzmLRo4rTG9w",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 164258,
+  "tagged": "[slowly, smugly] ... and nets!",
+  "createdAt": "2026-12-18T16:15:36.316Z",
+  "cut": [
+    3.47,
+    5.36
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "And nets!",
+    "ok": true
+  }
+}

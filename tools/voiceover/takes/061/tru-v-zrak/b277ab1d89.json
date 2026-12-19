@@ -1,0 +1,26 @@
+{
+  "take": "b277ab1d89",
+  "line": "tru-v-zrak",
+  "scene": "glitter",
+  "recipe": "69ff9354ca6b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 216967,
+  "tagged": "[squinting] All this glitter is blinding me.",
+  "createdAt": "2026-12-07T13:13:26.381Z",
+  "cut": [
+    0,
+    2.85
+  ],
+  "dur": 2.67,
+  "check": {
+    "asr": "All this glitter is blinding me.",
+    "ok": true
+  }
+}

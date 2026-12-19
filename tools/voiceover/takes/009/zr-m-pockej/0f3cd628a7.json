@@ -1,0 +1,26 @@
+{
+  "take": "0f3cd628a7",
+  "line": "zr-m-pockej",
+  "scene": "left-c",
+  "recipe": "1b4acc1bb1f1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 553258,
+  "tagged": "[plaintively] Wait! What about me? I want to get out of here, too!",
+  "createdAt": "2026-12-04T14:04:44.105Z",
+  "cut": [
+    0,
+    4.32
+  ],
+  "dur": 4.18,
+  "check": {
+    "asr": "Wait, what about me? I want to get out of here too!",
+    "ok": true
+  }
+}

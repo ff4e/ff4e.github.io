@@ -1,0 +1,26 @@
+{
+  "take": "e25d0626df",
+  "line": "jed-m-perly1",
+  "scene": "intro-b",
+  "recipe": "03a36a9b21c1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 160073,
+  "tagged": "[excitedly] There are so many pearls here.",
+  "createdAt": "2026-12-06T21:40:26.556Z",
+  "cut": [
+    0,
+    2.37
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "There are so many pearls here!",
+    "ok": true
+  }
+}

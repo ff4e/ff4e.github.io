@@ -1,0 +1,26 @@
+{
+  "take": "6ad2121b23",
+  "line": "smrt-v-7",
+  "scene": "smrt-v-7",
+  "recipe": "bf32cc458846",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 190190,
+  "tagged": "[musing] What's the half-life of a fish skeleton?",
+  "createdAt": "2026-12-18T16:40:15.053Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 2.94,
+  "check": {
+    "asr": "What's the half-life of a fish skeleton?",
+    "ok": true
+  }
+}

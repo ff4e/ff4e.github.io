@@ -1,0 +1,26 @@
+{
+  "take": "b7d523c12e",
+  "line": "zx-m-pixel",
+  "scene": "pixels",
+  "recipe": "38f9fd4b1382",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 781109,
+  "tagged": "[wistfully] Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
+  "createdAt": "2026-12-07T13:21:54.438Z",
+  "cut": [
+    0,
+    6.14
+  ],
+  "dur": 6.04,
+  "check": {
+    "asr": "Can you see those pixel graphics all around us? I must confess, I feel nostalgic.",
+    "ok": true
+  }
+}

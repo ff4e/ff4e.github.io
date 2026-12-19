@@ -1,0 +1,26 @@
+{
+  "take": "9225c38cc9",
+  "line": "ob-m-strach",
+  "scene": "ob-m-strach",
+  "recipe": "121ffec44055",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 708181,
+  "tagged": "[pleading] When you stop playing, don't turn off the computer, please. It's so dark and scary here if you do.",
+  "createdAt": "2026-12-18T16:45:51.522Z",
+  "cut": [
+    0,
+    6.8
+  ],
+  "dur": 6.7,
+  "check": {
+    "asr": "When you stop playing, don't turn off the computer, please! It's so dark and scary here if you do.",
+    "ok": true
+  }
+}

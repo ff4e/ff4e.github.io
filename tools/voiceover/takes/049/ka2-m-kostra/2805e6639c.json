@@ -1,0 +1,26 @@
+{
+  "take": "2805e6639c",
+  "line": "ka2-m-kostra",
+  "scene": "parrot",
+  "recipe": "ce189dfc1e5b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 176568,
+  "tagged": "[unimpressed] So what? Just a little skeleton.",
+  "createdAt": "2026-12-07T11:35:55.806Z",
+  "cut": [
+    1.74,
+    4.64
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "So what? Just a little skeleton.",
+    "ok": true
+  }
+}

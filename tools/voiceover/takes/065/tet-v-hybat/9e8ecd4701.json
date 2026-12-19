@@ -1,0 +1,26 @@
+{
+  "take": "9e8ecd4701",
+  "line": "tet-v-hybat",
+  "scene": "idea-b",
+  "recipe": "e2fa4e59f72e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 663598,
+  "tagged": "[emphatically] For one thing, you could move the pieces left as well as right.",
+  "createdAt": "2026-12-07T13:20:38.652Z",
+  "cut": [
+    0,
+    3.92
+  ],
+  "dur": 3.9,
+  "check": {
+    "asr": "For one thing, you could move the pieces left as well as right.",
+    "ok": true
+  }
+}

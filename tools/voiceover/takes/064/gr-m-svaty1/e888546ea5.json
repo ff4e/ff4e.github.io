@@ -1,0 +1,26 @@
+{
+  "take": "e888546ea5",
+  "line": "gr-m-svaty1",
+  "scene": "edge",
+  "recipe": "0002c5f47d98",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 589964,
+  "tagged": "[explaining] Our goal in this level is to push the Holy Grail out.",
+  "createdAt": "2026-12-07T13:19:22.615Z",
+  "cut": [
+    0,
+    3.45
+  ],
+  "dur": 3.5,
+  "check": {
+    "asr": "Our goal in this level is to push the Holy Grail out.",
+    "ok": true
+  }
+}

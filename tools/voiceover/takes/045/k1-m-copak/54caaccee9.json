@@ -1,0 +1,26 @@
+{
+  "take": "54caaccee9",
+  "line": "k1-m-copak",
+  "scene": "chest-a",
+  "recipe": "fbacc6d17c4f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 852370,
+  "tagged": "[curious] What could be inside?",
+  "createdAt": "2026-12-06T23:40:21.114Z",
+  "cut": [
+    0,
+    1.77
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "What could be inside?",
+    "ok": true
+  }
+}

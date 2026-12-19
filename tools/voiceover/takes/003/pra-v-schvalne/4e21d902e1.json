@@ -1,0 +1,26 @@
+{
+  "take": "4e21d902e1",
+  "line": "pra-v-schvalne",
+  "scene": "after-restart",
+  "recipe": "fca9399a34bb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 307800,
+  "tagged": "[deadpan] We admit that we did this on purpose.",
+  "createdAt": "2026-11-21T22:07:18.216Z",
+  "cut": [
+    0,
+    2.57
+  ],
+  "dur": 2.57,
+  "check": {
+    "asr": "We admit that we did this on purpose.",
+    "ok": true
+  }
+}

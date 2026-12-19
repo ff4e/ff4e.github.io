@@ -1,0 +1,26 @@
+{
+  "take": "cffc69df2c",
+  "line": "mot-v-konecne0",
+  "scene": "off-small",
+  "recipe": "20a50583d051",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 149952,
+  "tagged": "[relieved] Finally.",
+  "createdAt": "2026-12-07T11:53:20.105Z",
+  "cut": [
+    0,
+    1.38
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "Finally.",
+    "ok": true
+  }
+}

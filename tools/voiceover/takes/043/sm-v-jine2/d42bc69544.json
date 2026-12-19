@@ -1,0 +1,26 @@
+{
+  "take": "d42bc69544",
+  "line": "sm-v-jine2",
+  "scene": "intro-c",
+  "recipe": "bedd938b2305",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 634294,
+  "tagged": "[intrigued] No, I think there's something here you won't find anywhere else.",
+  "createdAt": "2026-12-06T23:30:54.126Z",
+  "cut": [
+    3.92,
+    8.24
+  ],
+  "dur": 4.35,
+  "check": {
+    "asr": "No, I think there's something here you won't find anywhere else.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "27daa30fc1",
+  "line": "zel-v-stacit1",
+  "scene": "annoyed-b",
+  "recipe": "f7aa66593204",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 733510,
+  "tagged": "[sarcastically] Are you enjoying yourself?",
+  "createdAt": "2026-12-06T21:43:17.114Z",
+  "cut": [
+    2.15,
+    4.08
+  ],
+  "dur": 1.88,
+  "check": {
+    "asr": "Are you enjoying yourself?",
+    "ok": true
+  }
+}

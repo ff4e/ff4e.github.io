@@ -1,0 +1,26 @@
+{
+  "take": "74131dfe46",
+  "line": "zel-m-cimtoje",
+  "scene": "control-big-a",
+  "recipe": "9c933a9962f1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 851226,
+  "tagged": "[puzzled] What could cause it?",
+  "createdAt": "2026-12-06T21:42:51.790Z",
+  "cut": [
+    3.98,
+    5.68
+  ],
+  "dur": 1.66,
+  "check": {
+    "asr": "What could cause it?",
+    "ok": true
+  }
+}

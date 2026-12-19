@@ -1,0 +1,26 @@
+{
+  "take": "cf9dbaea89",
+  "line": "smrt-m-zahrobi",
+  "scene": "smrt-m-zahrobi",
+  "recipe": "41e68e68dd09",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 865392,
+  "tagged": "[spooked] Restart the level! It's too scary here in the afterlife.",
+  "createdAt": "2026-12-18T16:41:48.712Z",
+  "cut": [
+    0,
+    4.24
+  ],
+  "dur": 4.1,
+  "check": {
+    "asr": "Restart the level! It's too scary here in the afterlife.",
+    "ok": true
+  }
+}

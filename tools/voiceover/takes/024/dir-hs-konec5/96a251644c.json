@@ -1,0 +1,26 @@
+{
+  "take": "96a251644c",
+  "line": "dir-hs-konec5",
+  "scene": "hints-c",
+  "recipe": "911b1e68e24e",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 601451,
+  "tagged": "[proclaiming, slowly, savoring every word] rearrange the objects so that you can swim out.",
+  "createdAt": "2026-12-04T23:44:21.215Z",
+  "cut": [
+    8.72,
+    12.08
+  ],
+  "dur": 3.36,
+  "check": {
+    "asr": "Rearrange the objects so that you can swim out.",
+    "ok": true
+  }
+}

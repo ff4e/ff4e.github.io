@@ -1,0 +1,27 @@
+{
+  "take": "1f4ab6fcbc",
+  "line": "ch-r-ikdyz0",
+  "scene": "local",
+  "recipe": "1e1cdc3dfb2f",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Though originally I was to be a scooter.",
+  "createdAt": "2026-12-18T16:32:44.060Z",
+  "cut": [
+    0,
+    2.73
+  ],
+  "dur": 2.73,
+  "check": {
+    "asr": "Though originally I was to be a scooter.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

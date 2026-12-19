@@ -1,0 +1,26 @@
+{
+  "take": "5929b2773a",
+  "line": "gr-m-gral",
+  "scene": "grail-a",
+  "recipe": "9524c371a04e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 42676,
+  "tagged": "[excitedly] That thing in the middle must be the Holy Grail!",
+  "createdAt": "2026-12-07T13:18:50.285Z",
+  "cut": [
+    0,
+    3.03
+  ],
+  "dur": 2.96,
+  "check": {
+    "asr": "That thing in the middle must be the Holy Grail!",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "d52d660c08",
+  "line": "k1-pap-drahousek",
+  "scene": "octopus-parrot",
+  "recipe": "575f01d6123b",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 213462,
+  "tagged": "[indignantly] That's rrrrrridiculous! Polly is his masterrr's darrrling.",
+  "createdAt": "2026-12-18T16:13:29.784Z",
+  "cut": [
+    2.68,
+    7.6
+  ],
+  "dur": 4.86,
+  "check": {
+    "asr": "That's ridiculous! Polly is his master's darling!",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

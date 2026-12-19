@@ -1,0 +1,27 @@
+{
+  "take": "579766c412",
+  "line": "map-x-hlemyzdi",
+  "scene": "snails-escargot",
+  "recipe": "263da9bf3a70",
+  "model": "eleven_v4",
+  "speaker": "escargot",
+  "voiceVersion": 2,
+  "voiceId": "TUhY959eOV6Ai5GzoSdN",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 124917,
+  "tagged": "[haughtily] You mean escargots, don't you?",
+  "createdAt": "2026-12-07T15:52:17.020Z",
+  "cut": [
+    2.48,
+    5.44
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "You mean Escout goes, don't you?",
+    "ok": true,
+    "reason": "not checked: \"escargots\" in a squeaky French-ish voice: Whisper splits it differently every take (\"Escargos\", \"Escot goes\", \"Eskov goes\")"
+  }
+}

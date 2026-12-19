@@ -1,0 +1,26 @@
+{
+  "take": "9cb95e1233",
+  "line": "bl-v-nevim1",
+  "scene": "coral-b",
+  "recipe": "c719040a8995",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 238917,
+  "tagged": "[hesitantly] I don't know. Do we really have to take it down?",
+  "createdAt": "2026-12-06T21:30:27.856Z",
+  "cut": [
+    5.02,
+    8.4
+  ],
+  "dur": 3.3,
+  "check": {
+    "asr": "I don't know. Do we really have to take it down?",
+    "ok": true
+  }
+}

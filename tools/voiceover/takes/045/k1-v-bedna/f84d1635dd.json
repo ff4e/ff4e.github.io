@@ -1,0 +1,26 @@
+{
+  "take": "f84d1635dd",
+  "line": "k1-v-bedna",
+  "scene": "chest-b",
+  "recipe": "40501cb4799c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 7118,
+  "tagged": "[skeptically] In such a small chest? Surely the boss wouldn't contact us about one little box.",
+  "createdAt": "2026-12-06T23:40:26.096Z",
+  "cut": [
+    2.7,
+    8.16
+  ],
+  "dur": 5.27,
+  "check": {
+    "asr": "In such a small chest? Surely the boss wouldn't contact us about one little box.",
+    "ok": true
+  }
+}

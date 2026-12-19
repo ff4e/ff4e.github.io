@@ -1,0 +1,26 @@
+{
+  "take": "f0247f5e9b",
+  "line": "z-c-18",
+  "scene": "token-z-c-18",
+  "recipe": "dcadf1ead93d",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 385309,
+  "tagged": "eighteen,",
+  "createdAt": "2026-12-07T13:55:13.856Z",
+  "cut": [
+    0,
+    1.04
+  ],
+  "dur": 0.98,
+  "check": {
+    "asr": "18",
+    "ok": true
+  }
+}

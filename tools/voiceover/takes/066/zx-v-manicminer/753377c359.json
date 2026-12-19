@@ -1,0 +1,26 @@
+{
+  "take": "753377c359",
+  "line": "zx-v-manicminer",
+  "scene": "miner",
+  "recipe": "6639d6c1a689",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 582092,
+  "tagged": "[delighted] And that must be the Manic Miner.",
+  "createdAt": "2026-12-07T13:22:22.277Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.59,
+  "check": {
+    "asr": "And that must be the manic minor!",
+    "ok": true
+  }
+}

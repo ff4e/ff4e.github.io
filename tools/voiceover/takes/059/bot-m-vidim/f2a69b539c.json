@@ -1,0 +1,26 @@
+{
+  "take": "f2a69b539c",
+  "line": "bot-m-vidim",
+  "scene": "skull",
+  "recipe": "a6fbac3a54ae",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 298663,
+  "tagged": "[wryly] Finally, a skull I haven't seen before.",
+  "createdAt": "2026-12-07T13:08:21.652Z",
+  "cut": [
+    3.36,
+    6.72
+  ],
+  "dur": 3.33,
+  "check": {
+    "asr": "Finally, a skull I haven't seen before.",
+    "ok": true
+  }
+}

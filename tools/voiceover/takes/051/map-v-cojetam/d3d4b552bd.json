@@ -1,0 +1,26 @@
+{
+  "take": "d3d4b552bd",
+  "line": "map-v-cojetam",
+  "scene": "treasure",
+  "recipe": "063f7464fce3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 617942,
+  "tagged": "[musing] What could be on that map?",
+  "createdAt": "2026-12-07T11:46:51.384Z",
+  "cut": [
+    0,
+    1.95
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "What could be on that map?",
+    "ok": true
+  }
+}

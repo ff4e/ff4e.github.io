@@ -1,0 +1,26 @@
+{
+  "take": "c61474005d",
+  "line": "kor-m-budesmuset",
+  "scene": "left",
+  "recipe": "48e581553309",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 451610,
+  "tagged": "[helpfully] Well, you'll have to go between those anemones over there.",
+  "createdAt": "2026-12-06T21:37:14.529Z",
+  "cut": [
+    4.43,
+    7.76
+  ],
+  "dur": 3.37,
+  "check": {
+    "asr": "Well, you'll have to go between those anemones over there.",
+    "ok": true
+  }
+}

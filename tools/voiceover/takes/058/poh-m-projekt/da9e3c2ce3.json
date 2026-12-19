@@ -1,0 +1,26 @@
+{
+  "take": "da9e3c2ce3",
+  "line": "poh-m-projekt",
+  "scene": "project-a",
+  "recipe": "7f2324574714",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 343282,
+  "tagged": "[seriously] Maybe someone will. FDTO is working on a project to make use of bioenergy.",
+  "createdAt": "2026-12-07T12:01:46.121Z",
+  "cut": [
+    2.57,
+    8.51
+  ],
+  "dur": 5.77,
+  "check": {
+    "asr": "Maybe someone will. FDTO is working on a project to make use of bioenergy.",
+    "ok": true
+  }
+}

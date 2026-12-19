@@ -1,0 +1,26 @@
+{
+  "take": "999450027d",
+  "line": "lod-v-hrac",
+  "scene": "what-to-do-3",
+  "recipe": "eb6c55f67873",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629160,
+  "tagged": "[decisively] We shall leave this to the player.",
+  "createdAt": "2026-12-04T22:13:37.201Z",
+  "cut": [
+    4.78,
+    6.8
+  ],
+  "dur": 1.92,
+  "check": {
+    "asr": "We shall leave this to the player.",
+    "ok": true
+  }
+}

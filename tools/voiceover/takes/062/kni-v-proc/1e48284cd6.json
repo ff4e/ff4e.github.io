@@ -1,0 +1,26 @@
+{
+  "take": "1e48284cd6",
+  "line": "kni-v-proc",
+  "scene": "mission",
+  "recipe": "3f0e60a7b266",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 30761,
+  "tagged": "[curious] And why?",
+  "createdAt": "2026-12-07T13:15:24.697Z",
+  "cut": [
+    3.84,
+    4.97
+  ],
+  "dur": 0.96,
+  "check": {
+    "asr": "And why?",
+    "ok": true
+  }
+}

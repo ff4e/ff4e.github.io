@@ -1,0 +1,26 @@
+{
+  "take": "718cf8bf7a",
+  "line": "tru-v-vkupe",
+  "scene": "together",
+  "recipe": "47bcf6946310",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 492736,
+  "tagged": "[satisfied] Here it all is in one place: the treasure and the Grail.",
+  "createdAt": "2026-12-07T13:12:26.728Z",
+  "cut": [
+    0,
+    4.47
+  ],
+  "dur": 4.57,
+  "check": {
+    "asr": "Here it all is in one place, the treasure and the grail.",
+    "ok": true
+  }
+}

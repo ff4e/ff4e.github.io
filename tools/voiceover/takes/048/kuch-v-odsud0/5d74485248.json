@@ -1,0 +1,26 @@
+{
+  "take": "5d74485248",
+  "line": "kuch-v-odsud0",
+  "scene": "stuck-b",
+  "recipe": "3d2cfd05fcb6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 898010,
+  "tagged": "[panicked] I can't get out of here!",
+  "createdAt": "2026-12-06T23:45:11.236Z",
+  "cut": [
+    0,
+    1.78
+  ],
+  "dur": 1.79,
+  "check": {
+    "asr": "I can't get out of here!",
+    "ok": true
+  }
+}

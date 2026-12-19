@@ -1,0 +1,26 @@
+{
+  "take": "986553e345",
+  "line": "kor-v-kostice",
+  "scene": "fed-up-b",
+  "recipe": "2dd050d3bb3c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 359821,
+  "tagged": "[exasperated] I'm fed up to the gills with this.",
+  "createdAt": "2026-12-06T21:37:07.105Z",
+  "cut": [
+    2.15,
+    4.64
+  ],
+  "dur": 2.43,
+  "check": {
+    "asr": "I'm fed up to the gills with this.",
+    "ok": true
+  }
+}

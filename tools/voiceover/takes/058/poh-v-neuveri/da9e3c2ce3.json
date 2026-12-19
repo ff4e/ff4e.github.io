@@ -1,0 +1,26 @@
+{
+  "take": "da9e3c2ce3",
+  "line": "poh-v-neuveri",
+  "scene": "project-a",
+  "recipe": "bcbcf68d6fc6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 343282,
+  "tagged": "[amazed] Nobody is going to believe us.",
+  "createdAt": "2026-12-07T12:01:46.121Z",
+  "cut": [
+    0,
+    2.57
+  ],
+  "dur": 2.44,
+  "check": {
+    "asr": "Nobody is going to believe us!",
+    "ok": true
+  }
+}

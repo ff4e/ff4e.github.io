@@ -1,0 +1,26 @@
+{
+  "take": "018de53883",
+  "line": "poc-m-lezt2",
+  "scene": "intro-c",
+  "recipe": "67813f4ef47a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 385892,
+  "tagged": "[dryly] Wow, what a place.",
+  "createdAt": "2026-12-06T21:45:07.114Z",
+  "cut": [
+    0,
+    2.27
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "Wow, what a place.",
+    "ok": true
+  }
+}

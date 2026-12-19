@@ -1,0 +1,26 @@
+{
+  "take": "3e0bea14d3",
+  "line": "ves-v-veci",
+  "scene": "during-music",
+  "recipe": "4c635d32b649",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 878012,
+  "tagged": "[amused] You find the most interesting things in this city!",
+  "createdAt": "2026-12-06T20:08:20.740Z",
+  "cut": [
+    1.63,
+    4.81
+  ],
+  "dur": 2.99,
+  "check": {
+    "asr": "You find the most interesting things in this city.",
+    "ok": true
+  }
+}

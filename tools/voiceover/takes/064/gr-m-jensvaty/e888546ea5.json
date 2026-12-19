@@ -1,0 +1,26 @@
+{
+  "take": "e888546ea5",
+  "line": "gr-m-jensvaty",
+  "scene": "edge",
+  "recipe": "02b303832130",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 589964,
+  "tagged": "[stubbornly] The Holy one is enough.",
+  "createdAt": "2026-12-07T13:19:22.615Z",
+  "cut": [
+    5.55,
+    7.44
+  ],
+  "dur": 1.97,
+  "check": {
+    "asr": "The Holy One is enough.",
+    "ok": true
+  }
+}

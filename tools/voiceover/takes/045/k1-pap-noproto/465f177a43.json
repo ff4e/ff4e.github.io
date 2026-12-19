@@ -1,0 +1,27 @@
+{
+  "take": "465f177a43",
+  "line": "k1-pap-noproto",
+  "scene": "parrot-stare",
+  "recipe": "ac3c7b42fb91",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 314099,
+  "tagged": "[smugly] That's betterrr!",
+  "createdAt": "2026-12-18T16:13:38.470Z",
+  "cut": [
+    2.74,
+    4.72
+  ],
+  "dur": 1.79,
+  "check": {
+    "asr": "That's better.",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

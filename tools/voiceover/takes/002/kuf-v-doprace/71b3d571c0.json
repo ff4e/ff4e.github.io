@@ -1,0 +1,26 @@
+{
+  "take": "71b3d571c0",
+  "line": "kuf-v-doprace",
+  "scene": "to-work",
+  "recipe": "7dfe3b119366",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 487523,
+  "tagged": "[upbeat] Well... let's get to work.",
+  "createdAt": "2026-11-21T21:55:20.349Z",
+  "cut": [
+    0,
+    2.15
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "Well, let's get to work.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5ea1b8482d",
+  "line": "help5",
+  "scene": "demo-2",
+  "recipe": "c5c630b12c70",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471805,
+  "tagged": "[calmly] First of all, we shouldn't drop things on each other.",
+  "createdAt": "2026-11-21T22:36:19.216Z",
+  "cut": [
+    0,
+    3.24
+  ],
+  "dur": 3.22,
+  "check": {
+    "asr": "First of all, we shouldn't drop things on each other.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "2a3af0d92e",
+  "line": "mot-v-klic",
+  "scene": "wrench",
+  "recipe": "ab7bb7b2a723",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 920128,
+  "tagged": "[warningly] Careful with that wrench.",
+  "createdAt": "2026-12-07T11:52:57.054Z",
+  "cut": [
+    0,
+    1.72
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "Careful with that wrench!",
+    "ok": true
+  }
+}

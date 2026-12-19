@@ -1,0 +1,26 @@
+{
+  "take": "a8a89f6586",
+  "line": "jo-v-0",
+  "scene": "jo-v-0",
+  "recipe": "a1959f9bf940",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 457001,
+  "tagged": "[cheerfully] Yeah!",
+  "createdAt": "2026-12-18T20:42:06.976Z",
+  "cut": [
+    0,
+    1.04
+  ],
+  "dur": 1,
+  "check": {
+    "asr": "Yeah!",
+    "ok": true
+  }
+}

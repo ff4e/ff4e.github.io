@@ -1,0 +1,26 @@
+{
+  "take": "944662954d",
+  "line": "zd2-m-douf",
+  "scene": "ritual",
+  "recipe": "96e3633b7c37",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 406472,
+  "tagged": "[nervously] I just hope it won't drop on my head.",
+  "createdAt": "2026-12-04T22:43:21.638Z",
+  "cut": [
+    6.56,
+    9.36
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "I just hope it won't drop on my head.",
+    "ok": true
+  }
+}

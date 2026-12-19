@@ -1,0 +1,26 @@
+{
+  "take": "b801ce2c36",
+  "line": "1st-v-posunout",
+  "scene": "chair",
+  "recipe": "e5bec7ba19fb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687887,
+  "tagged": "[politely asking] Could you push the chair a little bit to the left?",
+  "createdAt": "2026-11-21T21:20:59.370Z",
+  "cut": [
+    5.2,
+    7.76
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "Could you push the chair a little bit to the left?",
+    "ok": true
+  }
+}

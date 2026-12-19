@@ -1,0 +1,26 @@
+{
+  "take": "bdc66c64d7",
+  "line": "kos-m-zamet3",
+  "scene": "sweep-3",
+  "recipe": "193918b9efb8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 484753,
+  "tagged": "[dismissively] Forget that coal bucket and just sweep it all down.",
+  "createdAt": "2026-12-06T19:56:54.206Z",
+  "cut": [
+    0,
+    3.09
+  ],
+  "dur": 3.19,
+  "check": {
+    "asr": "Forget that coal bucket and just sweep it all down.",
+    "ok": true
+  }
+}

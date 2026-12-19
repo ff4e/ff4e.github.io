@@ -1,0 +1,26 @@
+{
+  "take": "22eb7540bd",
+  "line": "sp-v-nesmysl",
+  "scene": "excuse-a",
+  "recipe": "d5ad21fb54fe",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 54445,
+  "tagged": "[scoffing] That's utter nonsense.",
+  "createdAt": "2026-12-06T21:23:17.711Z",
+  "cut": [
+    10.06,
+    12.24
+  ],
+  "dur": 2.11,
+  "check": {
+    "asr": "That's utter nonsense.",
+    "ok": true
+  }
+}

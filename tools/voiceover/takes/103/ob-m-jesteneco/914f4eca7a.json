@@ -1,0 +1,26 @@
+{
+  "take": "914f4eca7a",
+  "line": "ob-m-jesteneco",
+  "scene": "ob-m-jesteneco",
+  "recipe": "62f6cfd3a2ba",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 658216,
+  "tagged": "[impatiently] Anything else going to happen?",
+  "createdAt": "2026-12-18T16:44:03.237Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 1.98,
+  "check": {
+    "asr": "Anything else going to happen?",
+    "ok": true
+  }
+}

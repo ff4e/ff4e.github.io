@@ -1,0 +1,26 @@
+{
+  "take": "660403dec8",
+  "line": "sv-m-pomohli",
+  "scene": "intro-1",
+  "recipe": "af8d68652350",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 477121,
+  "tagged": "[sarcastically] Some improvement. From bathyscaph to tank. Out of the net and into the frying pan!",
+  "createdAt": "2026-12-06T20:01:24.214Z",
+  "cut": [
+    0,
+    6.4
+  ],
+  "dur": 6.39,
+  "check": {
+    "asr": "Some improvement. From bath-a-scaff to tank. Out of the net and into the frying pan!",
+    "ok": true
+  }
+}

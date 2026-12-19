@@ -1,0 +1,27 @@
+{
+  "take": "c0e1e12470",
+  "line": "ch-v-halo1",
+  "scene": "dark-b",
+  "recipe": "0e71e4c18bf8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 31158,
+  "tagged": "[calling out] Hello-o-o.",
+  "createdAt": "2026-12-07T11:55:50.579Z",
+  "cut": [
+    0,
+    1.28
+  ],
+  "dur": 1.27,
+  "check": {
+    "asr": "Hello!",
+    "ok": true,
+    "reason": "not checked: a drawn-out \"Hello-o-o\", which Whisper writes as \"Hello\""
+  }
+}

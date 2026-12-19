@@ -1,0 +1,27 @@
+{
+  "take": "bc685b69fe",
+  "line": "war-v-pohadka",
+  "scene": "registry",
+  "recipe": "11f7028a867a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 879129,
+  "tagged": "[confidentially] When MS Word or some other useless application is running on this machine, we game characters get together in the C:\\WINDOWS\\CONFIG directory and talk.",
+  "createdAt": "2026-12-07T13:23:49.800Z",
+  "cut": [
+    0,
+    10.67
+  ],
+  "dur": 10.56,
+  "check": {
+    "asr": "When MS Word or some other useless application is running on this machine, we game characters get together in the C colon backslash windows backslash config directory and talk.",
+    "ok": true,
+    "reason": "not checked: the path C:\\WINDOWS\\CONFIG, read out \"C colon backslash Windows backslash config\" (heard so, word for word), which the check cannot compare with the written path"
+  }
+}

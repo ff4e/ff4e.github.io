@@ -1,0 +1,26 @@
+{
+  "take": "795faf9673",
+  "line": "ob-m-jetam",
+  "scene": "m-jetam",
+  "recipe": "a464908eaf04",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 516860,
+  "tagged": "[suspiciously] Is the player there at all?",
+  "createdAt": "2026-12-18T16:44:33.390Z",
+  "cut": [
+    0,
+    1.94
+  ],
+  "dur": 1.95,
+  "check": {
+    "asr": "Is the player there at all?",
+    "ok": true
+  }
+}

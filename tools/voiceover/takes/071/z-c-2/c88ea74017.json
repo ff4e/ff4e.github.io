@@ -1,0 +1,26 @@
+{
+  "take": "c88ea74017",
+  "line": "z-c-2",
+  "scene": "token-z-c-2",
+  "recipe": "e2e0de7ade60",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 400389,
+  "tagged": "two,",
+  "createdAt": "2026-12-07T13:54:19.809Z",
+  "cut": [
+    0,
+    0.72
+  ],
+  "dur": 0.94,
+  "check": {
+    "asr": "2.",
+    "ok": true
+  }
+}

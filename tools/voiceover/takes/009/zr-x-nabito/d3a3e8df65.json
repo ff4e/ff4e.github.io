@@ -1,0 +1,26 @@
+{
+  "take": "d3a3e8df65",
+  "line": "zr-x-nabito",
+  "scene": "torpedo",
+  "recipe": "9a78fad31206",
+  "model": "eleven_v4",
+  "speaker": "torpedo-bay",
+  "voiceVersion": 1,
+  "voiceId": "vK28pyAKfHq2AGAtCb6m",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 447378,
+  "tagged": "[flat, mechanical] First torpedo bay loaded...",
+  "createdAt": "2026-12-04T14:04:49.261Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "First Torpedo Bay loaded.",
+    "ok": true
+  }
+}

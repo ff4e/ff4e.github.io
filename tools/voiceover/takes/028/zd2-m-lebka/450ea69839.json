@@ -1,0 +1,26 @@
+{
+  "take": "450ea69839",
+  "line": "zd2-m-lebka",
+  "scene": "skull",
+  "recipe": "81e2cfa2b4ca",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 293272,
+  "tagged": "[grimly] Another skull. It's worse than a morgue.",
+  "createdAt": "2026-12-06T20:09:50.873Z",
+  "cut": [
+    0,
+    3.69
+  ],
+  "dur": 3.68,
+  "check": {
+    "asr": "Another skull. It's worse than a morgue.",
+    "ok": true
+  }
+}

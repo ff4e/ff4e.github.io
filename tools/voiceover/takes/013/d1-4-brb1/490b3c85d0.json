@@ -1,0 +1,26 @@
+{
+  "take": "490b3c85d0",
+  "line": "d1-4-brb1",
+  "scene": "stop-b",
+  "recipe": "f9c2bbe7f220",
+  "model": "eleven_v4",
+  "speaker": "band-bassist",
+  "voiceVersion": 3,
+  "voiceId": "Oj3WoABsL1nULbkPcdEF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721489,
+  "tagged": "[a little irritated] What are they doing up there?",
+  "createdAt": "2026-12-04T21:04:23.568Z",
+  "cut": [
+    3.03,
+    5.27
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "What are they doing up there?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "91a1b276a1",
+  "line": "1st-v-najit",
+  "scene": "restart",
+  "recipe": "9b07d5a106b9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 396465,
+  "tagged": "[quickly, matter-of-fact] You can also find the restart option on the control panel.",
+  "createdAt": "2026-12-06T19:52:27.750Z",
+  "cut": [
+    12.54,
+    15.52
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "You can also find the \"Restart\" option on the control panel.",
+    "ok": true
+  }
+}

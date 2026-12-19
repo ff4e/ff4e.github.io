@@ -1,0 +1,26 @@
+{
+  "take": "f227f9ed87",
+  "line": "help15",
+  "scene": "demo-4@help15",
+  "recipe": "dd9a40ce290e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 791517,
+  "tagged": "[explaining] We can always pick up objects and then let them fall.",
+  "createdAt": "2026-11-22T00:21:50.392Z",
+  "cut": [
+    5.67,
+    8.91
+  ],
+  "dur": 3.04,
+  "check": {
+    "asr": "We can always pick up objects and then let them fall.",
+    "ok": true
+  }
+}

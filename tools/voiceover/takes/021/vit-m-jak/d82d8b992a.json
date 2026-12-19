@@ -1,0 +1,26 @@
+{
+  "take": "d82d8b992a",
+  "line": "vit-m-jak",
+  "scene": "unused-eternity",
+  "recipe": "a620b312f310",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 682325,
+  "tagged": "[indignant] Well, think about how these poor crabs must feel!",
+  "createdAt": "2026-12-06T20:05:29.581Z",
+  "cut": [
+    5.13,
+    8.4
+  ],
+  "dur": 3.33,
+  "check": {
+    "asr": "Well, think about how these poor crabs must feel.",
+    "ok": true
+  }
+}

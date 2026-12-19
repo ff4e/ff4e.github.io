@@ -1,0 +1,27 @@
+{
+  "take": "3a3cf57473",
+  "line": "dir-m-rada4",
+  "scene": "replies-late",
+  "recipe": "cb4d51623979",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 274848,
+  "tagged": "[fuming] Arrgh... I'll smash it to pieces.",
+  "createdAt": "2026-12-04T22:30:09.484Z",
+  "cut": [
+    8.93,
+    11.77
+  ],
+  "dur": 2.79,
+  "check": {
+    "asr": "Ugh! I'll smash it to pieces!",
+    "ok": true,
+    "reason": "not checked: a growl before the words (Whisper drops it or writes Ugh)"
+  }
+}

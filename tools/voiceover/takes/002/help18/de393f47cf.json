@@ -1,0 +1,26 @@
+{
+  "take": "de393f47cf",
+  "line": "help18",
+  "scene": "demo-5",
+  "recipe": "36789bb32d97",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 175343,
+  "tagged": "[playfully] I can even do this alone... swim down and let the support catch it... or push it onto that ledge.",
+  "createdAt": "2026-12-06T19:54:17.209Z",
+  "cut": [
+    2.01,
+    8.2
+  ],
+  "dur": 6.07,
+  "check": {
+    "asr": "I can even do this alone! Swim down and let the support catch it, or push it onto that ledge.",
+    "ok": true
+  }
+}

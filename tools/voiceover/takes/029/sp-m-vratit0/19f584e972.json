@@ -1,0 +1,26 @@
+{
+  "take": "19f584e972",
+  "line": "sp-m-vratit0",
+  "scene": "back-a",
+  "recipe": "82aa3d4ffc80",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 426385,
+  "tagged": "[sarcastically] And then? Shall we drink the water that poured in or what?",
+  "createdAt": "2026-12-06T21:22:02.265Z",
+  "cut": [
+    4.25,
+    8.4
+  ],
+  "dur": 3.97,
+  "check": {
+    "asr": "And then, shall we drink the water that poured in or what?",
+    "ok": true
+  }
+}

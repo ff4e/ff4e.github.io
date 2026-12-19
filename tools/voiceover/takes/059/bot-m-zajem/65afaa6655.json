@@ -1,0 +1,26 @@
+{
+  "take": "65afaa6655",
+  "line": "bot-m-zajem",
+  "scene": "intro",
+  "recipe": "b2235116bd81",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 732140,
+  "tagged": "[thoughtfully] I wonder if there is anything left in them.",
+  "createdAt": "2026-12-07T13:08:14.168Z",
+  "cut": [
+    6.17,
+    8.98
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "I wonder if there is anything left in them.",
+    "ok": true
+  }
+}

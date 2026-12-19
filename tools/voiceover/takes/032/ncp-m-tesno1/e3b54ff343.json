@@ -1,0 +1,26 @@
+{
+  "take": "e3b54ff343",
+  "line": "ncp-m-tesno1",
+  "scene": "intro-b",
+  "recipe": "71c00f2e0677",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 682123,
+  "tagged": "[uncomfortably] It's quite tight in here.",
+  "createdAt": "2026-12-06T21:33:03.151Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "It's quite tight in here.",
+    "ok": true
+  }
+}

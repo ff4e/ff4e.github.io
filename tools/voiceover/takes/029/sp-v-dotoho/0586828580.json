@@ -1,0 +1,26 @@
+{
+  "take": "0586828580",
+  "line": "sp-v-dotoho",
+  "scene": "trouble",
+  "recipe": "2c552f4fd6e2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 251998,
+  "tagged": "[resolutely] Let's get to work.",
+  "createdAt": "2026-12-06T21:23:01.883Z",
+  "cut": [
+    25.55,
+    26.8
+  ],
+  "dur": 1.09,
+  "check": {
+    "asr": "Let's get to work.",
+    "ok": true
+  }
+}

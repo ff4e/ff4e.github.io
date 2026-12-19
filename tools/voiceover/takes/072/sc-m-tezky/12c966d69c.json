@@ -1,0 +1,26 @@
+{
+  "take": "12c966d69c",
+  "line": "sc-m-tezky",
+  "scene": "magazine",
+  "recipe": "db72259c3106",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774857,
+  "tagged": "[slyly] This will be very difficult for the player.",
+  "createdAt": "2026-12-07T13:41:49.216Z",
+  "cut": [
+    0,
+    2.81
+  ],
+  "dur": 2.87,
+  "check": {
+    "asr": "This will be very difficult for the player.",
+    "ok": true
+  }
+}

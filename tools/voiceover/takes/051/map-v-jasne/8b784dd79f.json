@@ -1,0 +1,26 @@
+{
+  "take": "8b784dd79f",
+  "line": "map-v-jasne",
+  "scene": "intro-a",
+  "recipe": "b651bc45cd86",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 954399,
+  "tagged": "[sarcastically] Of course. It would be too easy if all we had to do was swim away.",
+  "createdAt": "2026-12-07T11:46:37.651Z",
+  "cut": [
+    7.38,
+    11.66
+  ],
+  "dur": 4.25,
+  "check": {
+    "asr": "Of course. It would be too easy if all we had to do was swim away.",
+    "ok": true
+  }
+}

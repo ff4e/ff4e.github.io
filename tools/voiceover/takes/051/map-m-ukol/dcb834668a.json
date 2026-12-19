@@ -1,0 +1,26 @@
+{
+  "take": "dcb834668a",
+  "line": "map-m-ukol",
+  "scene": "intro-b",
+  "recipe": "24af0a8be7ef",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 125765,
+  "tagged": "[matter-of-factly] So now our goal is to get that map out somehow.",
+  "createdAt": "2026-12-07T11:46:43.091Z",
+  "cut": [
+    1.97,
+    5.6
+  ],
+  "dur": 3.47,
+  "check": {
+    "asr": "So now our goal is to get that map out somehow.",
+    "ok": true
+  }
+}

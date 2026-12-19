@@ -1,0 +1,26 @@
+{
+  "take": "3451548d69",
+  "line": "bank-m-prehnal2",
+  "scene": "corpse-b",
+  "recipe": "f5ed35867c68",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 746861,
+  "tagged": "[disgusted] Now that's extremely morbid!",
+  "createdAt": "2026-12-07T12:00:09.022Z",
+  "cut": [
+    2.45,
+    5.2
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "Now that's extremely morbid!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "c55032c08e",
+  "line": "vrak-v-knihy3",
+  "scene": "toss-b",
+  "recipe": "64c3b818ce46",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 884187,
+  "tagged": "Sharkerella.",
+  "createdAt": "2026-11-22T00:33:45.818Z",
+  "cut": [
+    2.32,
+    3.59
+  ],
+  "dur": 1.15,
+  "check": {
+    "asr": "SharkaRella",
+    "ok": true
+  }
+}

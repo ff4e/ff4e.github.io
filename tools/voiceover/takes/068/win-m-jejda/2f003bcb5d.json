@@ -1,0 +1,26 @@
+{
+  "take": "2f003bcb5d",
+  "line": "win-m-jejda",
+  "scene": "old-fish",
+  "recipe": "8a326ea380d7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 809256,
+  "tagged": "[surprised] Oh my, he took the game too seriously!",
+  "createdAt": "2026-12-07T13:26:29.362Z",
+  "cut": [
+    2.88,
+    6.32
+  ],
+  "dur": 3.32,
+  "check": {
+    "asr": "Oh my! He took the game too seriously!",
+    "ok": true
+  }
+}

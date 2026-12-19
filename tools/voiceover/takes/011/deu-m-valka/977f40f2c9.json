@@ -1,0 +1,26 @@
+{
+  "take": "977f40f2c9",
+  "line": "deu-m-valka",
+  "scene": "intro",
+  "recipe": "1205c0ec3a06",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 549525,
+  "tagged": "[wistfully] The war goes on even here, on the ocean floor.",
+  "createdAt": "2026-12-04T14:11:54.195Z",
+  "cut": [
+    0,
+    3.86
+  ],
+  "dur": 3.75,
+  "check": {
+    "asr": "The war goes on even here on the ocean floor.",
+    "ok": true
+  }
+}

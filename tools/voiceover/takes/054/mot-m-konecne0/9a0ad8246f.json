@@ -1,0 +1,26 @@
+{
+  "take": "9a0ad8246f",
+  "line": "mot-m-konecne0",
+  "scene": "off-big",
+  "recipe": "89c33cce301d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 452057,
+  "tagged": "[relieved] Thanks.",
+  "createdAt": "2026-12-07T11:53:23.277Z",
+  "cut": [
+    0,
+    1.23
+  ],
+  "dur": 1.21,
+  "check": {
+    "asr": "Thanks.",
+    "ok": true
+  }
+}

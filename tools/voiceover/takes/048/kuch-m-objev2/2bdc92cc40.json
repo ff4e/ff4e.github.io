@@ -1,0 +1,26 @@
+{
+  "take": "2bdc92cc40",
+  "line": "kuch-m-objev2",
+  "scene": "tables-b",
+  "recipe": "d8257b64e9e7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 907547,
+  "tagged": "[grumbling] Darned kitchen.",
+  "createdAt": "2026-12-06T23:45:00.232Z",
+  "cut": [
+    1.94,
+    4.4
+  ],
+  "dur": 2.36,
+  "check": {
+    "asr": "Darned kitchen.",
+    "ok": true
+  }
+}

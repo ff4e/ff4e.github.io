@@ -1,0 +1,26 @@
+{
+  "take": "97267882da",
+  "line": "sv-m-ven",
+  "scene": "ladder",
+  "recipe": "8ae59b070aed",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 869791,
+  "tagged": "[doubtful] To climb out? But we only have fins.",
+  "createdAt": "2026-12-06T20:01:51.962Z",
+  "cut": [
+    2.25,
+    5.46
+  ],
+  "dur": 3.08,
+  "check": {
+    "asr": "to climb out? But we only have fins!",
+    "ok": true
+  }
+}

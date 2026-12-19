@@ -1,0 +1,26 @@
+{
+  "take": "ba9f009965",
+  "line": "ufo-m-zvlastni",
+  "scene": "security",
+  "recipe": "69a4d49a7be7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 60295,
+  "tagged": "[thoughtfully] It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
+  "createdAt": "2026-12-06T20:06:37.260Z",
+  "cut": [
+    0,
+    6
+  ],
+  "dur": 5.99,
+  "check": {
+    "asr": "It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
+    "ok": true
+  }
+}

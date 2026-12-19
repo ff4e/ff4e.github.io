@@ -1,0 +1,26 @@
+{
+  "take": "b2b45e5d70",
+  "line": "pra-v-problem",
+  "scene": "save",
+  "recipe": "21a70914620b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 393159,
+  "tagged": "[explaining] Once you've solved part of the puzzle, you can save your game.",
+  "createdAt": "2026-12-06T19:55:00.850Z",
+  "cut": [
+    0,
+    3.17
+  ],
+  "dur": 3.17,
+  "check": {
+    "asr": "Once you've solved part of the puzzle, you can save your game.",
+    "ok": true
+  }
+}

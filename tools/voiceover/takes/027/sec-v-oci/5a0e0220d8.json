@@ -1,0 +1,26 @@
+{
+  "take": "5a0e0220d8",
+  "line": "sec-v-oci",
+  "scene": "feelings",
+  "recipe": "556d95b47ad7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769917,
+  "tagged": "[ominously] Their eyes move in unison. As if they are controlled by some shared superintelligence.",
+  "createdAt": "2026-12-06T20:09:20.107Z",
+  "cut": [
+    11.7,
+    17.65
+  ],
+  "dur": 5.73,
+  "check": {
+    "asr": "Their eyes move in unison, as if they are controlled by some shared super intelligence.",
+    "ok": true
+  }
+}

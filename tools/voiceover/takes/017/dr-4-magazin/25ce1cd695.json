@@ -1,0 +1,27 @@
+{
+  "take": "25ce1cd695",
+  "line": "dr-4-magazin",
+  "scene": "beard-2",
+  "recipe": "142e7d4fdcc5",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810901,
+  "tagged": "[earnestly] V-v-viking Fashion M-m-monthly r-recommends a blonde braid to complement a d-d-dark helmet and b-blue shield.",
+  "createdAt": "2026-12-04T21:05:27.972Z",
+  "cut": [
+    5.08,
+    13.05
+  ],
+  "dur": 7.82,
+  "check": {
+    "asr": "Viking Fashion Monthly recommends a blonde braid to compliment a dark helmet and blue shield.",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

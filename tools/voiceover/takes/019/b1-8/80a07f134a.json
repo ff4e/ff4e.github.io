@@ -1,0 +1,26 @@
+{
+  "take": "80a07f134a",
+  "line": "b1-8",
+  "scene": "call-b1-h8",
+  "recipe": "311d1fe65160",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 598282,
+  "tagged": "Eight!",
+  "createdAt": "2026-12-07T13:48:35.985Z",
+  "cut": [
+    0.84,
+    1.92
+  ],
+  "dur": 1.16,
+  "check": {
+    "asr": "EIGHT!",
+    "ok": true
+  }
+}

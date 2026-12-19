@@ -1,0 +1,26 @@
+{
+  "take": "39f1061cfd",
+  "line": "bat-p-5",
+  "scene": "call-c",
+  "recipe": "9a763e988021",
+  "model": "eleven_v4",
+  "speaker": "snail-brother",
+  "voiceVersion": 1,
+  "voiceId": "KpYsyrztg30i3X4TCbQJ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 545656,
+  "tagged": "[loudly] Hello, hello!",
+  "createdAt": "2026-12-04T14:35:22.548Z",
+  "cut": [
+    0,
+    1.75
+  ],
+  "dur": 1.66,
+  "check": {
+    "asr": "Hello? Hello?",
+    "ok": true
+  }
+}

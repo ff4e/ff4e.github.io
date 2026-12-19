@@ -1,0 +1,26 @@
+{
+  "take": "7d6bb3eb86",
+  "line": "sl-m-trvat",
+  "scene": "intro",
+  "recipe": "f17dddc06a44",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 370615,
+  "tagged": "[doubtfully] But it may take us a little while.",
+  "createdAt": "2026-12-04T22:27:10.362Z",
+  "cut": [
+    10.09,
+    12.8
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "But it may take us a little while.",
+    "ok": true
+  }
+}

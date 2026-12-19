@@ -1,0 +1,26 @@
+{
+  "take": "2bf080ffe1",
+  "line": "puc-v-videl",
+  "scene": "intro-c",
+  "recipe": "deac0d3dac9d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 564487,
+  "tagged": "[puzzled] I am sure I have seen this woman somewhere.",
+  "createdAt": "2026-12-06T23:27:10.541Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "I am sure I have seen this woman somewhere.",
+    "ok": true
+  }
+}

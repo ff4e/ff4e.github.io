@@ -1,0 +1,26 @@
+{
+  "take": "6bca8e8c6d",
+  "line": "pt2-v-nemohou1",
+  "scene": "picnic-b",
+  "recipe": "76f0d6b161ac",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 694734,
+  "tagged": "[dryly] I think they are quite harmless now.",
+  "createdAt": "2026-12-04T15:00:04.090Z",
+  "cut": [
+    4.29,
+    6.72
+  ],
+  "dur": 2.07,
+  "check": {
+    "asr": "I think they are quite harmless now.",
+    "ok": true
+  }
+}

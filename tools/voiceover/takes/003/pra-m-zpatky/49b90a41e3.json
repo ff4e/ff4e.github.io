@@ -1,0 +1,26 @@
+{
+  "take": "49b90a41e3",
+  "line": "pra-m-zpatky",
+  "scene": "steel",
+  "recipe": "f64ee755c1fe",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 786316,
+  "tagged": "[calling after him] Come back! You can't go any further!",
+  "createdAt": "2026-12-06T19:54:38.632Z",
+  "cut": [
+    2.76,
+    5.6
+  ],
+  "dur": 2.62,
+  "check": {
+    "asr": "Come back! You can't go any further!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "33564de8dd",
+  "line": "zd2-v-odlis0",
+  "scene": "intro-a",
+  "recipe": "de9dba0fe48a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 483554,
+  "tagged": "[dryly] I can see some differences here... And somehow I don't think it's going to be easier.",
+  "createdAt": "2026-12-04T22:42:49.803Z",
+  "cut": [
+    4.09,
+    9.52
+  ],
+  "dur": 5.46,
+  "check": {
+    "asr": "I can see some differences here, and somehow I don't think it's going to be easier.",
+    "ok": true
+  }
+}

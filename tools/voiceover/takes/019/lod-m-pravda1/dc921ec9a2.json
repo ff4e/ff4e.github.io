@@ -1,0 +1,26 @@
+{
+  "take": "dc921ec9a2",
+  "line": "lod-m-pravda1",
+  "scene": "intro-b",
+  "recipe": "15a9d04406e6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 821278,
+  "tagged": "[reluctantly] I'm afraid you're right this time.",
+  "createdAt": "2026-12-06T20:03:01.742Z",
+  "cut": [
+    3.84,
+    6.64
+  ],
+  "dur": 2.59,
+  "check": {
+    "asr": "I'm afraid you're right this time.",
+    "ok": true
+  }
+}

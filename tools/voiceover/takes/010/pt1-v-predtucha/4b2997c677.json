@@ -1,0 +1,26 @@
+{
+  "take": "4b2997c677",
+  "line": "pt1-v-predtucha",
+  "scene": "intro",
+  "recipe": "77f20e10d2df",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481694,
+  "tagged": "[uneasy] I have a feeling that this is not going to be a normal picnic.",
+  "createdAt": "2026-12-04T14:06:11.118Z",
+  "cut": [
+    2.26,
+    6.26
+  ],
+  "dur": 3.86,
+  "check": {
+    "asr": "I have a feeling that this is not going to be a normal picnic.",
+    "ok": true
+  }
+}

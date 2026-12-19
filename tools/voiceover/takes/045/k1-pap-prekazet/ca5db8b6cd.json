@@ -1,0 +1,27 @@
+{
+  "take": "ca5db8b6cd",
+  "line": "k1-pap-prekazet",
+  "scene": "parrot-push",
+  "recipe": "0074847a5737",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 530460,
+  "tagged": "[cheekily] I'm going to be in yourrr way herrre.",
+  "createdAt": "2026-12-18T16:13:45.063Z",
+  "cut": [
+    2.1,
+    4.97
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "I'm going to be in your way here.",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

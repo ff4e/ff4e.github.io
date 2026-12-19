@@ -1,0 +1,27 @@
+{
+  "take": "7532598d96",
+  "line": "b2-f",
+  "scene": "token-b2-f",
+  "recipe": "fc7d9b078ee3",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 945832,
+  "tagged": "[calling out the letter of a grid square] F!",
+  "createdAt": "2026-12-07T13:56:33.049Z",
+  "cut": [
+    0,
+    1.04
+  ],
+  "dur": 0.82,
+  "check": {
+    "asr": "F",
+    "ok": true,
+    "reason": "not checked: a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+  }
+}

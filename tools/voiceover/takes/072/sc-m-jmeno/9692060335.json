@@ -1,0 +1,26 @@
+{
+  "take": "9692060335",
+  "line": "sc-m-jmeno",
+  "scene": "task",
+  "recipe": "196aba1cb00d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 367809,
+  "tagged": "[eagerly] A friend's name, for example.",
+  "createdAt": "2026-12-07T13:41:42.577Z",
+  "cut": [
+    7.89,
+    10.05
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "A friend's name, for example.",
+    "ok": true
+  }
+}

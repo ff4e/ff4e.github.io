@@ -1,0 +1,26 @@
+{
+  "take": "b469ed5382",
+  "line": "ob-v-nehybes",
+  "scene": "ob-v-nehybes",
+  "recipe": "1a6110c647fa",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 842633,
+  "tagged": "[complaining] Look, why don't you move us a little bit?",
+  "createdAt": "2026-12-18T16:45:06.548Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.6,
+  "check": {
+    "asr": "Look, why don't you move us a little bit?",
+    "ok": true
+  }
+}

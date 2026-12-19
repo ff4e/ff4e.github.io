@@ -1,0 +1,26 @@
+{
+  "take": "8daaa4d4bc",
+  "line": "kuch-v-svitek0",
+  "scene": "scroll-a",
+  "recipe": "9a21801bd832",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 42064,
+  "tagged": "[curious] There's some kind of recipe on that parchment.",
+  "createdAt": "2026-12-06T23:45:53.208Z",
+  "cut": [
+    0,
+    2.63
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "There's some kind of recipe on that parchment.",
+    "ok": true
+  }
+}

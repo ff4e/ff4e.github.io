@@ -1,0 +1,26 @@
+{
+  "take": "e76ab0286c",
+  "line": "vit-m-nechutne",
+  "scene": "restaurant-fish",
+  "recipe": "5fded8e676c2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 808519,
+  "tagged": "[disgusted] How disgusting!",
+  "createdAt": "2026-12-04T22:24:08.854Z",
+  "cut": [
+    3.91,
+    5.76
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "How disgusting!",
+    "ok": true
+  }
+}

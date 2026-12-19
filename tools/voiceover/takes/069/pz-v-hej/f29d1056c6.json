@@ -1,0 +1,26 @@
+{
+  "take": "f29d1056c6",
+  "line": "pz-v-hej",
+  "scene": "bored",
+  "recipe": "39da87485e9a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 489949,
+  "tagged": "[bored] Hey, how is it down there? It's quite boring here.",
+  "createdAt": "2026-12-07T13:34:34.426Z",
+  "cut": [
+    0,
+    3.87
+  ],
+  "dur": 3.89,
+  "check": {
+    "asr": "Hey, how is it down there? It's quite boring here.",
+    "ok": true
+  }
+}

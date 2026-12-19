@@ -1,0 +1,26 @@
+{
+  "take": "b41dbda299",
+  "line": "vit-hs-klid4",
+  "scene": "calm",
+  "recipe": "9ad4862227b4",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464867,
+  "tagged": "[proclaiming confidently, slowly, savoring every word] We have the situation completely under control.",
+  "createdAt": "2026-12-04T23:39:00.105Z",
+  "cut": [
+    11.35,
+    15.12
+  ],
+  "dur": 3.5,
+  "check": {
+    "asr": "We have the situation completely under control.",
+    "ok": true
+  }
+}

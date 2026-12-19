@@ -1,0 +1,26 @@
+{
+  "take": "71dcb955e0",
+  "line": "zx-v-otazka",
+  "scene": "thinking",
+  "recipe": "f7e8167d377f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829296,
+  "tagged": "[pointedly] Do you know that your question alone, as a WAV file, would fill the ZX Spectrum's RAM? And imagine how many such sounds are in this game.",
+  "createdAt": "2026-12-07T13:22:03.162Z",
+  "cut": [
+    9.6,
+    18.4
+  ],
+  "dur": 8.58,
+  "check": {
+    "asr": "Do you know that your question alone as a WAV file would fill the ZX Spectrum's RAM? And imagine how many such sounds are in this game.",
+    "ok": true
+  }
+}

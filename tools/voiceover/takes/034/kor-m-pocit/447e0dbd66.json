@@ -1,0 +1,26 @@
+{
+  "take": "447e0dbd66",
+  "line": "kor-m-pocit",
+  "scene": "remarks-b",
+  "recipe": "64c1cc248921",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 306605,
+  "tagged": "[uneasily] Do you get the feeling those corals are watching us?",
+  "createdAt": "2026-12-06T21:36:36.120Z",
+  "cut": [
+    0,
+    3.5
+  ],
+  "dur": 3.4,
+  "check": {
+    "asr": "Do you get the feeling those corals are watching us?",
+    "ok": true
+  }
+}

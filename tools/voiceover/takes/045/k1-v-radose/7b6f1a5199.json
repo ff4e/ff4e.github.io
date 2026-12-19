@@ -1,0 +1,26 @@
+{
+  "take": "7b6f1a5199",
+  "line": "k1-v-radose",
+  "scene": "thanks",
+  "recipe": "b908ad96aca7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2549,
+  "tagged": "[cheerfully] No problem.",
+  "createdAt": "2026-12-06T23:41:00.020Z",
+  "cut": [
+    1.18,
+    2.56
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "No problem.",
+    "ok": true
+  }
+}

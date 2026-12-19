@@ -1,0 +1,26 @@
+{
+  "take": "752c47cb14",
+  "line": "ob-m-co",
+  "scene": "v-vyzkousej",
+  "recipe": "68b0a4f291ab",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 52227,
+  "tagged": "[puzzled] What?",
+  "createdAt": "2026-12-18T16:43:22.650Z",
+  "cut": [
+    1.95,
+    2.95
+  ],
+  "dur": 0.83,
+  "check": {
+    "asr": "What?",
+    "ok": true
+  }
+}

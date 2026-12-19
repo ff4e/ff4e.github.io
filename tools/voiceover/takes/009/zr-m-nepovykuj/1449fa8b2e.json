@@ -1,0 +1,26 @@
+{
+  "take": "1449fa8b2e",
+  "line": "zr-m-nepovykuj",
+  "scene": "shout-b",
+  "recipe": "792c8da4b8b2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 32462,
+  "tagged": "[annoyed] Stop your screaming and help me get out of here.",
+  "createdAt": "2026-12-04T14:04:07.658Z",
+  "cut": [
+    1.91,
+    4.96
+  ],
+  "dur": 2.99,
+  "check": {
+    "asr": "Stop your screaming and help me get out of here!",
+    "ok": true
+  }
+}

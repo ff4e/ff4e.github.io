@@ -1,0 +1,26 @@
+{
+  "take": "e3075ebd20",
+  "line": "jed-v-vzdelat",
+  "scene": "cleopatra",
+  "recipe": "2252cac7ee1f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 348738,
+  "tagged": "[defensively] Well, I just wanted to educate you a little.",
+  "createdAt": "2026-12-06T21:40:56.007Z",
+  "cut": [
+    6.23,
+    8.96
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "Well, I just wanted to educate you a little.",
+    "ok": true
+  }
+}

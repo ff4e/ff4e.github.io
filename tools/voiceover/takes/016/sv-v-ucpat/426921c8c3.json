@@ -1,0 +1,26 @@
+{
+  "take": "426921c8c3",
+  "line": "sv-v-ucpat",
+  "scene": "ladder",
+  "recipe": "b4928fc074a5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 869790,
+  "tagged": "[dryly] No. To plug that hole.",
+  "createdAt": "2026-12-04T14:38:32.149Z",
+  "cut": [
+    5.96,
+    8.48
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "No. To plug that hole.",
+    "ok": true
+  }
+}

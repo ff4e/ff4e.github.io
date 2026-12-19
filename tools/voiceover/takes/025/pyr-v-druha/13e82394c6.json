@@ -1,0 +1,26 @@
+{
+  "take": "13e82394c6",
+  "line": "pyr-v-druha",
+  "scene": "worm",
+  "recipe": "1b6dc8e73448",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 159959,
+  "tagged": "[patiently] You can't see it from here. It's on the other side of the wall.",
+  "createdAt": "2026-12-06T20:08:11.647Z",
+  "cut": [
+    2.38,
+    5.84
+  ],
+  "dur": 3.33,
+  "check": {
+    "asr": "You can't see it from here. It's on the other side of the wall.",
+    "ok": true
+  }
+}

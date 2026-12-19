@@ -1,0 +1,26 @@
+{
+  "take": "a94a312466",
+  "line": "vrak-v-nevejdu1",
+  "scene": "keep-b",
+  "recipe": "53fd2e7676bb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 867638,
+  "tagged": "[mildly frustrated] I can't fit in here.",
+  "createdAt": "2026-11-22T00:33:33.265Z",
+  "cut": [
+    0,
+    1.89
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "I can't fit in here.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f5fcbf223d",
+  "line": "bank-m-bojim",
+  "scene": "door",
+  "recipe": "3da56b4ba77a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 932526,
+  "tagged": "[nervously] I'm a little bit afraid of that thing behind the door...",
+  "createdAt": "2026-12-07T11:59:12.849Z",
+  "cut": [
+    0,
+    3.55
+  ],
+  "dur": 3.67,
+  "check": {
+    "asr": "I'm a little bit afraid of that thing behind the door.",
+    "ok": true
+  }
+}

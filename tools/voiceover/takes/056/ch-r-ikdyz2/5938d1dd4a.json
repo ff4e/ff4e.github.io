@@ -1,0 +1,27 @@
+{
+  "take": "5938d1dd4a",
+  "line": "ch-r-ikdyz2",
+  "scene": "local",
+  "recipe": "fce3d0d67b22",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Though originally I was to be an orbital station.",
+  "createdAt": "2026-12-18T16:32:45.561Z",
+  "cut": [
+    0,
+    3.4
+  ],
+  "dur": 3.4,
+  "check": {
+    "asr": "Though originally I was to be an orbital station.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

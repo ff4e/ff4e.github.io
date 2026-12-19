@@ -1,0 +1,26 @@
+{
+  "take": "38dea5d059",
+  "line": "wc-v-oblibene",
+  "scene": "david",
+  "recipe": "cdf5437de02e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896299,
+  "tagged": "[dryly] The toilet is David's favorite place.",
+  "createdAt": "2026-12-06T19:57:48.037Z",
+  "cut": [
+    0,
+    2.67
+  ],
+  "dur": 2.7,
+  "check": {
+    "asr": "The toilet is David's favorite place.",
+    "ok": true
+  }
+}

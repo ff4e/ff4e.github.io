@@ -1,0 +1,26 @@
+{
+  "take": "cb73b8ffae",
+  "line": "pot-m-dovn",
+  "scene": "steel-b",
+  "recipe": "fa1081067da1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 425653,
+  "tagged": "It looks like we have to go inside.",
+  "createdAt": "2026-12-04T14:15:03.721Z",
+  "cut": [
+    2.59,
+    4.8
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "It looks like we have to go inside.",
+    "ok": true
+  }
+}

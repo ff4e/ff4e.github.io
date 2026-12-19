@@ -1,0 +1,26 @@
+{
+  "take": "68dd58d9e4",
+  "line": "br-m-ahoj",
+  "scene": "whirlpool",
+  "recipe": "fad24f585d4a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 285679,
+  "tagged": "[playfully] Hello in there.",
+  "createdAt": "2026-12-06T23:24:34.534Z",
+  "cut": [
+    0,
+    1.53
+  ],
+  "dur": 1.62,
+  "check": {
+    "asr": "Hello in there!",
+    "ok": true
+  }
+}

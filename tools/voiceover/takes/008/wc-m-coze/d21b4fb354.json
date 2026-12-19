@@ -1,0 +1,26 @@
+{
+  "take": "d21b4fb354",
+  "line": "wc-m-coze",
+  "scene": "david",
+  "recipe": "68b0a4f291ab",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896298,
+  "tagged": "[puzzled] What?",
+  "createdAt": "2026-11-22T00:42:23.621Z",
+  "cut": [
+    2.57,
+    3.57
+  ],
+  "dur": 0.82,
+  "check": {
+    "asr": "What?",
+    "ok": true
+  }
+}

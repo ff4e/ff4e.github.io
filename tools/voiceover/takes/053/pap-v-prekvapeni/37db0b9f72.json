@@ -1,0 +1,26 @@
+{
+  "take": "37db0b9f72",
+  "line": "pap-v-prekvapeni",
+  "scene": "strange",
+  "recipe": "e6ee087d9e39",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 53412,
+  "tagged": "[knowingly] I think that UFO is going to be full of such surprises.",
+  "createdAt": "2026-12-07T11:50:42.147Z",
+  "cut": [
+    2.71,
+    6.74
+  ],
+  "dur": 3.84,
+  "check": {
+    "asr": "I think that UFO is going to be full of such surprises.",
+    "ok": true
+  }
+}

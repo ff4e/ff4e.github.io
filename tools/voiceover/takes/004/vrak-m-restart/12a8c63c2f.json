@@ -1,0 +1,26 @@
+{
+  "take": "12a8c63c2f",
+  "line": "vrak-m-restart",
+  "scene": "snail-left",
+  "recipe": "a2c675d2cb6b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 841016,
+  "tagged": "[lightly] How about we restart and try again?",
+  "createdAt": "2026-12-06T19:56:32.492Z",
+  "cut": [
+    5.08,
+    7.68
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "How about we restart and try again?",
+    "ok": true
+  }
+}

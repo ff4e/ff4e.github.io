@@ -1,0 +1,26 @@
+{
+  "take": "e7e4497c0a",
+  "line": "zr-m-prestan",
+  "scene": "mirror",
+  "recipe": "05430aab2857",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 643228,
+  "tagged": "[dryly] Stop looking at yourself in the mirror and make yourself useful.",
+  "createdAt": "2026-12-04T14:04:23.244Z",
+  "cut": [
+    2.64,
+    6.32
+  ],
+  "dur": 3.43,
+  "check": {
+    "asr": "Stop looking at yourself in the mirror and make yourself useful.",
+    "ok": true
+  }
+}

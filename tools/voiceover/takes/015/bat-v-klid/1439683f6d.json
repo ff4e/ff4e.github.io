@@ -1,0 +1,26 @@
+{
+  "take": "1439683f6d",
+  "line": "bat-v-klid",
+  "scene": "alarm",
+  "recipe": "eeba8ccc45dd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 502284,
+  "tagged": "[with relief] Now for some peace and quiet.",
+  "createdAt": "2026-12-06T20:00:11.216Z",
+  "cut": [
+    1.62,
+    3.92
+  ],
+  "dur": 2.29,
+  "check": {
+    "asr": "Now for some peace and quiet.",
+    "ok": true
+  }
+}

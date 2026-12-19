@@ -1,0 +1,26 @@
+{
+  "take": "07e58088cb",
+  "line": "ob-v-akvarium",
+  "scene": "m-resit",
+  "recipe": "612a1c4b4b39",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290120,
+  "tagged": "[mocking] Buy yourself a fish tank if you just want to watch.",
+  "createdAt": "2026-12-18T16:45:15.282Z",
+  "cut": [
+    3.15,
+    6.48
+  ],
+  "dur": 3.14,
+  "check": {
+    "asr": "Buy yourself a fish tank if you just want to watch.",
+    "ok": true
+  }
+}

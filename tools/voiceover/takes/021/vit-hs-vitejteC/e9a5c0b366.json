@@ -1,0 +1,26 @@
+{
+  "take": "e9a5c0b366",
+  "line": "vit-hs-vitejteC",
+  "scene": "welcome",
+  "recipe": "102d577af7f0",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 544724,
+  "tagged": "[proclaiming formally, slowly, savoring every word] On behalf of the citizens of this town I welcome you.",
+  "createdAt": "2026-12-04T23:38:52.005Z",
+  "cut": [
+    10.08,
+    14.46
+  ],
+  "dur": 3.87,
+  "check": {
+    "asr": "On behalf of the citizens of this town, I welcome you.",
+    "ok": true
+  }
+}

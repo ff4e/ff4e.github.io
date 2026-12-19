@@ -1,0 +1,26 @@
+{
+  "take": "f46cdbc88b",
+  "line": "jes-m-netopyr3",
+  "scene": "bat-what-b",
+  "recipe": "5f7de34cb25c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 509214,
+  "tagged": "[flatly] It's just an ordinary piece of rock.",
+  "createdAt": "2026-12-07T13:17:39.050Z",
+  "cut": [
+    7.03,
+    9.68
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "It's just an ordinary piece of rock.",
+    "ok": true
+  }
+}

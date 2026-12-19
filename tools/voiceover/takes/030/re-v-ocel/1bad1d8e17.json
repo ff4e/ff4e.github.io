@@ -1,0 +1,26 @@
+{
+  "take": "1bad1d8e17",
+  "line": "re-v-ocel",
+  "scene": "steel",
+  "recipe": "032e12960a94",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 521033,
+  "tagged": "[thoughtfully] We will have to lift this steel...",
+  "createdAt": "2026-12-06T21:28:57.084Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "We will have to lift this steel.",
+    "ok": true
+  }
+}

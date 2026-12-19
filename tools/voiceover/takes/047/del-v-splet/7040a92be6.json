@@ -1,0 +1,26 @@
+{
+  "take": "7040a92be6",
+  "line": "del-v-splet",
+  "scene": "nelson",
+  "recipe": "9a7c59e15655",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 482,
+  "tagged": "[dryly] No, I think you're about a hundred years off.",
+  "createdAt": "2026-12-06T23:43:22.978Z",
+  "cut": [
+    6.9,
+    10.56
+  ],
+  "dur": 3.37,
+  "check": {
+    "asr": "No, I think you're about a hundred years off.",
+    "ok": true
+  }
+}

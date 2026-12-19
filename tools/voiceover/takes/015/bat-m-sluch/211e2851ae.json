@@ -1,0 +1,26 @@
+{
+  "take": "211e2851ae",
+  "line": "bat-m-sluch",
+  "scene": "receiver",
+  "recipe": "e9c3c352a599",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 104973,
+  "tagged": "We can't get the phone handset out of there now.",
+  "createdAt": "2026-12-06T19:59:54.597Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "We can't get the phone handset out of there now!",
+    "ok": true
+  }
+}

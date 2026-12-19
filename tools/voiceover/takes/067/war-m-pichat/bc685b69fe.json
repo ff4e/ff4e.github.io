@@ -1,0 +1,26 @@
+{
+  "take": "bc685b69fe",
+  "line": "war-m-pichat",
+  "scene": "registry",
+  "recipe": "e697899e4786",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 879129,
+  "tagged": "[conspiratorially] When we have nothing to do, we play hide-and-seek in the registry. That's why Windows sometimes crashes if you go too long without playing a game.",
+  "createdAt": "2026-12-07T13:23:49.800Z",
+  "cut": [
+    10.67,
+    18.86
+  ],
+  "dur": 8.07,
+  "check": {
+    "asr": "When we have nothing to do, we play hide and seek in the registry. That's why Windows sometimes crashes if you go too long without playing a game.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bf1378d410",
+  "line": "dr-v-nato",
+  "scene": "dog-b",
+  "recipe": "4f60c8df73a7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 975359,
+  "tagged": "[deadpan] He doesn't look all that bad for a dog who's been here a few centuries.",
+  "createdAt": "2026-12-06T20:02:31.829Z",
+  "cut": [
+    2.26,
+    6.08
+  ],
+  "dur": 3.53,
+  "check": {
+    "asr": "He doesn't look all that bad for a dog who's been here a few centuries.",
+    "ok": true
+  }
+}

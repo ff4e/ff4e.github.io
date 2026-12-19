@@ -1,0 +1,26 @@
+{
+  "take": "0a082ce1cd",
+  "line": "vit-hs-kacir",
+  "scene": "heretic",
+  "recipe": "7d2d736ccec5",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 805252,
+  "tagged": "[proclaiming pleasantly, slowly, savoring every word] This evening in the small auditorium, our chief heretic Demilukes will present a lecture entitled ‘Do the gods really exist? Or: Rest assured, they cannot harm you!'",
+  "createdAt": "2026-12-06T20:06:18.716Z",
+  "cut": [
+    0,
+    12.64
+  ],
+  "dur": 12.69,
+  "check": {
+    "asr": "This evening in the small auditorium, our chief heretic Demelux will present a lecture entitled, \"Do the Gods Really Exist?\" Or, rest assured, they cannot harm you.",
+    "ok": true
+  }
+}

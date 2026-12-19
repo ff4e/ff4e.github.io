@@ -1,0 +1,26 @@
+{
+  "take": "d42bc69544",
+  "line": "sm-m-prolezame",
+  "scene": "intro-c",
+  "recipe": "6c91b7590e72",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 634294,
+  "tagged": "[wearily] We've been crawling through this dump for six levels now.",
+  "createdAt": "2026-12-06T23:30:54.126Z",
+  "cut": [
+    0,
+    3.92
+  ],
+  "dur": 3.85,
+  "check": {
+    "asr": "We've been crawling through this dump for six levels now.",
+    "ok": true
+  }
+}

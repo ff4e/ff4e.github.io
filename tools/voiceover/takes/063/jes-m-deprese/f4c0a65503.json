@@ -1,0 +1,26 @@
+{
+  "take": "f4c0a65503",
+  "line": "jes-m-deprese",
+  "scene": "grail",
+  "recipe": "698b0abb2a39",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 223648,
+  "tagged": "[encouragingly] Don't get depressed. We will solve this in no time.",
+  "createdAt": "2026-12-07T13:17:15.079Z",
+  "cut": [
+    3.44,
+    7.12
+  ],
+  "dur": 3.49,
+  "check": {
+    "asr": "Don't get depressed. We will solve this in no time.",
+    "ok": true
+  }
+}

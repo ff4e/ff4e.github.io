@@ -1,0 +1,26 @@
+{
+  "take": "2f653193df",
+  "line": "pra-v-spatne",
+  "scene": "axe-wrong",
+  "recipe": "0b2853ea8a1c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 792606,
+  "tagged": "[resigned] This looks bad. You'll probably have to restart the level.",
+  "createdAt": "2026-12-06T19:54:56.047Z",
+  "cut": [
+    3.63,
+    7.52
+  ],
+  "dur": 3.82,
+  "check": {
+    "asr": "This looks bad. You'll probably have to restart the level.",
+    "ok": true
+  }
+}

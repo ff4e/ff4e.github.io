@@ -1,0 +1,26 @@
+{
+  "take": "cb66c912a2",
+  "line": "sv-v-nevim",
+  "scene": "ammo",
+  "recipe": "edbe649c1607",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 420175,
+  "tagged": "[warily] I don't know. Either way, I'd rather keep my distance from it.",
+  "createdAt": "2026-12-06T20:01:47.051Z",
+  "cut": [
+    2.91,
+    7.36
+  ],
+  "dur": 4.38,
+  "check": {
+    "asr": "I don't know. Either way, I'd rather keep my distance from it.",
+    "ok": true
+  }
+}

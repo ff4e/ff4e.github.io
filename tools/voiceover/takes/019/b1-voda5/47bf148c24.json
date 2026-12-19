@@ -1,0 +1,26 @@
+{
+  "take": "47bf148c24",
+  "line": "b1-voda5",
+  "scene": "cheat-miss",
+  "recipe": "33e945412a6f",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 275624,
+  "tagged": "[satisfied] Miss!",
+  "createdAt": "2026-12-04T23:37:50.925Z",
+  "cut": [
+    0,
+    1.23
+  ],
+  "dur": 1.14,
+  "check": {
+    "asr": "Miss!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "4acf9f0023",
+  "line": "sec-m-kamen",
+  "scene": "shout-closed",
+  "recipe": "3e7abe938222",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 724316,
+  "tagged": "[calling back] Try to loosen a stone in the wall.",
+  "createdAt": "2026-12-06T20:08:41.164Z",
+  "cut": [
+    2.71,
+    5.04
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "Try to loosen a stone in the wall!",
+    "ok": true
+  }
+}

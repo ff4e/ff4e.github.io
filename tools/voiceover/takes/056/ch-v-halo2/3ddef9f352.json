@@ -1,0 +1,26 @@
+{
+  "take": "3ddef9f352",
+  "line": "ch-v-halo2",
+  "scene": "dark-c",
+  "recipe": "4d3a73417416",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 750424,
+  "tagged": "[worried] Say something.",
+  "createdAt": "2026-12-07T11:55:54.365Z",
+  "cut": [
+    0,
+    1.53
+  ],
+  "dur": 1.49,
+  "check": {
+    "asr": "Say something.",
+    "ok": true
+  }
+}

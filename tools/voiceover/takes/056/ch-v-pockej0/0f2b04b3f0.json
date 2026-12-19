@@ -1,0 +1,26 @@
+{
+  "take": "0f2b04b3f0",
+  "line": "ch-v-pockej0",
+  "scene": "lights-a",
+  "recipe": "bbd814ee0645",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 742243,
+  "tagged": "[hastily] Wait, I'll try to find the switch.",
+  "createdAt": "2026-12-07T11:55:19.741Z",
+  "cut": [
+    1.96,
+    4.24
+  ],
+  "dur": 2.06,
+  "check": {
+    "asr": "Wait, I'll try to find the switch.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "12a8c63c2f",
+  "line": "vrak-m-ocel",
+  "scene": "snail-left",
+  "recipe": "df74a80404d4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 841016,
+  "tagged": "[muttering] How am I supposed to get past that steel?!",
+  "createdAt": "2026-12-06T19:56:32.492Z",
+  "cut": [
+    2.12,
+    5.08
+  ],
+  "dur": 2.78,
+  "check": {
+    "asr": "How am I supposed to get past that steel?!",
+    "ok": true
+  }
+}

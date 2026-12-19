@@ -1,0 +1,26 @@
+{
+  "take": "48ed542102",
+  "line": "sm-v-marnost",
+  "scene": "vanity",
+  "recipe": "9da56436e4e3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 871431,
+  "tagged": "[gravely] All is vanity, like that jelly-fish over there.",
+  "createdAt": "2026-12-06T23:31:55.137Z",
+  "cut": [
+    0,
+    3.76
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "All is vanity, like that jellyfish over there.",
+    "ok": true
+  }
+}

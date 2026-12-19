@@ -1,0 +1,26 @@
+{
+  "take": "0306a034a1",
+  "line": "kor-m-vzdyt",
+  "scene": "still",
+  "recipe": "390d19c1422e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 368398,
+  "tagged": "[quietly] But the anemones are moving.",
+  "createdAt": "2026-12-06T21:36:17.408Z",
+  "cut": [
+    3.78,
+    5.91
+  ],
+  "dur": 1.96,
+  "check": {
+    "asr": "But the anemones are moving.",
+    "ok": true
+  }
+}

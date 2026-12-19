@@ -1,0 +1,26 @@
+{
+  "take": "e440a538e0",
+  "line": "ch-m-blik2",
+  "scene": "back-on",
+  "recipe": "669bc176c42a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 171742,
+  "tagged": "[relieved] Finally, the lights are back on...",
+  "createdAt": "2026-12-07T11:55:33.269Z",
+  "cut": [
+    3.45,
+    6.16
+  ],
+  "dur": 2.49,
+  "check": {
+    "asr": "Finally, the lights are back on!",
+    "ok": true
+  }
+}

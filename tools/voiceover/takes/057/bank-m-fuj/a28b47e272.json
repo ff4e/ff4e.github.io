@@ -1,0 +1,26 @@
+{
+  "take": "a28b47e272",
+  "line": "bank-m-fuj",
+  "scene": "eyes",
+  "recipe": "697933c9d4b0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 710856,
+  "tagged": "[disgusted] Yuck.",
+  "createdAt": "2026-12-07T11:59:40.373Z",
+  "cut": [
+    2.34,
+    3.52
+  ],
+  "dur": 1.37,
+  "check": {
+    "asr": "Yuck!",
+    "ok": true
+  }
+}

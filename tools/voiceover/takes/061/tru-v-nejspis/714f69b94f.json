@@ -1,0 +1,26 @@
+{
+  "take": "714f69b94f",
+  "line": "tru-v-nejspis",
+  "scene": "doubt",
+  "recipe": "53437e9b6c41",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 514204,
+  "tagged": "[grudgingly] Well, all right. This PROBABLY isn't what we are looking for.",
+  "createdAt": "2026-12-07T13:12:33.663Z",
+  "cut": [
+    6.28,
+    10.78
+  ],
+  "dur": 4.46,
+  "check": {
+    "asr": "Well, alright. This probably isn't what we are looking for.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7d83299357",
+  "line": "vrak-m-vrak1",
+  "scene": "intro-1",
+  "recipe": "e8fd651bc40b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 38942,
+  "tagged": "[indignant] Look, it smashed our shelves!",
+  "createdAt": "2026-11-22T00:33:17.694Z",
+  "cut": [
+    2.74,
+    5.44
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "Look! It smashed our shelves!",
+    "ok": true
+  }
+}

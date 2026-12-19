@@ -1,0 +1,26 @@
+{
+  "take": "7d6bb3eb86",
+  "line": "sl-v-vkapse",
+  "scene": "intro",
+  "recipe": "34259b9ca3f0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 370615,
+  "tagged": "[confidently] Now we only have to find out why it sank and we are done.",
+  "createdAt": "2026-12-04T22:27:10.362Z",
+  "cut": [
+    5.88,
+    10.09
+  ],
+  "dur": 4.11,
+  "check": {
+    "asr": "Now we only have to find out why it sank and we are done.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b2a045cebc",
+  "line": "kuch-v-kreslo0",
+  "scene": "chair-a",
+  "recipe": "190dcd8c30c0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 901418,
+  "tagged": "[complaining] If that chair weren't here, it would save us a lot of work.",
+  "createdAt": "2026-12-06T23:45:26.508Z",
+  "cut": [
+    0,
+    3.37
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "If that chair weren't here, it would save us a lot of work.",
+    "ok": true
+  }
+}

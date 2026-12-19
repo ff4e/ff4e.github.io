@@ -1,0 +1,26 @@
+{
+  "take": "933f1bf845",
+  "line": "let-v-oko",
+  "scene": "eye",
+  "recipe": "ee992397d9bf",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 157772,
+  "tagged": "[solemnly] Can you see that eye? The silent witness to the tragedy... Somebody trusted this airplane - and the glass eye is all that's left of him.",
+  "createdAt": "2026-12-06T19:59:42.552Z",
+  "cut": [
+    0,
+    9.27
+  ],
+  "dur": 9.16,
+  "check": {
+    "asr": "Can you see that eye? The silent witness to the tragedy. Somebody trusted this airplane, and the glass eye is all that's left of him.",
+    "ok": true
+  }
+}

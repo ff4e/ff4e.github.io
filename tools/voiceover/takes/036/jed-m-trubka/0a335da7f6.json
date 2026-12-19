@@ -1,0 +1,26 @@
+{
+  "take": "0a335da7f6",
+  "line": "jed-m-trubka",
+  "scene": "pipe",
+  "recipe": "2103092a9b42",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 108547,
+  "tagged": "[thoughtfully] I wonder if it wouldn't be easier to shorten that steel pipe.",
+  "createdAt": "2026-12-06T21:40:51.612Z",
+  "cut": [
+    0,
+    3.76
+  ],
+  "dur": 3.66,
+  "check": {
+    "asr": "I wonder if it wouldn't be easier to shorten that steel pipe.",
+    "ok": true
+  }
+}

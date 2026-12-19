@@ -1,0 +1,26 @@
+{
+  "take": "bd53a423c2",
+  "line": "pt2-m-piknik3",
+  "scene": "picnic-c",
+  "recipe": "0d9ed6d5fe93",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 390540,
+  "tagged": "They had a kind of picnic down at the bottom.",
+  "createdAt": "2026-12-06T20:02:48.542Z",
+  "cut": [
+    2.08,
+    4.72
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "They had a kind of picnic down at the bottom.",
+    "ok": true
+  }
+}

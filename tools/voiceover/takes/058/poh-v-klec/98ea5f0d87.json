@@ -1,0 +1,26 @@
+{
+  "take": "98ea5f0d87",
+  "line": "poh-v-klec",
+  "scene": "project-b",
+  "recipe": "389f7a8dd08a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 826943,
+  "tagged": "[eagerly] The cage in the middle is probably the most important.",
+  "createdAt": "2026-12-07T12:01:52.457Z",
+  "cut": [
+    6.91,
+    9.97
+  ],
+  "dur": 2.99,
+  "check": {
+    "asr": "The cage in the middle is probably the most important.",
+    "ok": true
+  }
+}

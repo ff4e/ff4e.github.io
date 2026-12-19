@@ -1,0 +1,26 @@
+{
+  "take": "01c90fbfa2",
+  "line": "vrak-m-ostnatec",
+  "scene": "ostnatec",
+  "recipe": "98adf7c2efc0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 561600,
+  "tagged": "[puzzled] How did that prickler get here?",
+  "createdAt": "2026-11-22T00:34:00.541Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.21,
+  "check": {
+    "asr": "How did that prickler get here?",
+    "ok": true
+  }
+}

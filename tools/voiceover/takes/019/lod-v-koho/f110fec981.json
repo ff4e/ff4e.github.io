@@ -1,0 +1,26 @@
+{
+  "take": "f110fec981",
+  "line": "lod-v-koho",
+  "scene": "what-to-do-2",
+  "recipe": "c1c0e588c6c0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824518,
+  "tagged": "[quietly] Okay. Which one?",
+  "createdAt": "2026-12-06T20:03:35.479Z",
+  "cut": [
+    12.14,
+    14.25
+  ],
+  "dur": 1.97,
+  "check": {
+    "asr": "Okay, which one?",
+    "ok": true
+  }
+}

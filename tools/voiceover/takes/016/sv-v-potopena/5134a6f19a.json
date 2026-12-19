@@ -1,0 +1,26 @@
+{
+  "take": "5134a6f19a",
+  "line": "sv-v-potopena",
+  "scene": "tank-b",
+  "recipe": "71cc9281a53e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 405406,
+  "tagged": "Maybe there is a sunken landing craft nearby.",
+  "createdAt": "2026-12-06T20:01:42.560Z",
+  "cut": [
+    0,
+    2.85
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "Maybe there is a sunken landing craft nearby.",
+    "ok": true
+  }
+}

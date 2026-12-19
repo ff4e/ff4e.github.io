@@ -1,0 +1,26 @@
+{
+  "take": "d82c148f03",
+  "line": "ch-v-neboj1",
+  "scene": "afraid-b",
+  "recipe": "0ef75e936b9e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 415090,
+  "tagged": "[gruffly] Stop whining. We'll manage.",
+  "createdAt": "2026-12-07T11:56:02.122Z",
+  "cut": [
+    2.25,
+    4.8
+  ],
+  "dur": 2.46,
+  "check": {
+    "asr": "Stop whining. We'll manage.",
+    "ok": true
+  }
+}

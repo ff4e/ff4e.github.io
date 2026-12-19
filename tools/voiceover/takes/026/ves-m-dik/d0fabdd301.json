@@ -1,0 +1,26 @@
+{
+  "take": "d0fabdd301",
+  "line": "ves-m-dik",
+  "scene": "volume",
+  "recipe": "0b033dc805ec",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 868404,
+  "tagged": "[gratefully] Thank you, player. We couldn't bear it any longer.",
+  "createdAt": "2026-12-06T20:08:25.460Z",
+  "cut": [
+    0,
+    3.86
+  ],
+  "dur": 3.85,
+  "check": {
+    "asr": "Thank you, player. We couldn't bear it any longer.",
+    "ok": true
+  }
+}

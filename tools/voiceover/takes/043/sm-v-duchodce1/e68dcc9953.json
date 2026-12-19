@@ -1,0 +1,26 @@
+{
+  "take": "e68dcc9953",
+  "line": "sm-v-duchodce1",
+  "scene": "boat-b",
+  "recipe": "eca2b6d48c12",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 586897,
+  "tagged": "[dryly] Corpses didn't pay, so he and the kid went into recycling.",
+  "createdAt": "2026-12-06T23:31:44.110Z",
+  "cut": [
+    5.52,
+    9.44
+  ],
+  "dur": 3.75,
+  "check": {
+    "asr": "Corpses didn't pay, so he and the kid went into recycling.",
+    "ok": true
+  }
+}

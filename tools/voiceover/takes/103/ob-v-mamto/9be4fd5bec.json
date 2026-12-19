@@ -1,0 +1,26 @@
+{
+  "take": "9be4fd5bec",
+  "line": "ob-v-mamto",
+  "scene": "v-mamto",
+  "recipe": "00ea61656062",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 279684,
+  "tagged": "[excitedly] I've got it. If we push that one...",
+  "createdAt": "2026-12-18T16:43:16.363Z",
+  "cut": [
+    0,
+    2.58
+  ],
+  "dur": 2.61,
+  "check": {
+    "asr": "I've got it! If we push that one...",
+    "ok": true
+  }
+}

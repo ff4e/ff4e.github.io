@@ -1,0 +1,26 @@
+{
+  "take": "32c3a9b3bc",
+  "line": "mot-m-tak",
+  "scene": "intro-b",
+  "recipe": "0350caa80ac4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 342116,
+  "tagged": "[satisfied] So. We found the engine. We could say that part of our mission is complete.",
+  "createdAt": "2026-12-07T11:52:32.923Z",
+  "cut": [
+    0,
+    5.62
+  ],
+  "dur": 5.64,
+  "check": {
+    "asr": "So, we found the engine! We could say that part of our mission is complete.",
+    "ok": true
+  }
+}

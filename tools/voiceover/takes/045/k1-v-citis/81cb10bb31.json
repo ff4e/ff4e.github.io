@@ -1,0 +1,26 @@
+{
+  "take": "81cb10bb31",
+  "line": "k1-v-citis",
+  "scene": "atmosphere",
+  "recipe": "1cf95099a8f3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 589629,
+  "tagged": "[ominously] Can you sense the oppressive atmosphere? The sunken wreck, the parrot's skeleton, the human skull, and the overturned cradle...",
+  "createdAt": "2026-12-06T23:40:46.979Z",
+  "cut": [
+    0,
+    8.86
+  ],
+  "dur": 8.88,
+  "check": {
+    "asr": "Can you sense the oppressive atmosphere? The sunken wreck, the parrot skeleton, the human skull, and the overturned cradle?",
+    "ok": true
+  }
+}

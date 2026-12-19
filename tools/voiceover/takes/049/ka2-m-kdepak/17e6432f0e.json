@@ -1,0 +1,26 @@
+{
+  "take": "17e6432f0e",
+  "line": "ka2-m-kdepak",
+  "scene": "intro",
+  "recipe": "51b8cc4feda2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326456,
+  "tagged": "[smugly] No, you're wrong. This cabin is one hundred and forty-four squares larger...",
+  "createdAt": "2026-12-07T11:35:51.870Z",
+  "cut": [
+    2.17,
+    7.52
+  ],
+  "dur": 5.27,
+  "check": {
+    "asr": "No, you're wrong. This cabin is 144 squares larger.",
+    "ok": true
+  }
+}

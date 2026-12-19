@@ -1,0 +1,26 @@
+{
+  "take": "24ea5a6a45",
+  "line": "win-m-costim4",
+  "scene": "suggest",
+  "recipe": "fc8b8daaf166",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774333,
+  "tagged": "[mischievously] What about giving up altogether and swimming to the pub instead?",
+  "createdAt": "2026-12-07T13:25:29.482Z",
+  "cut": [
+    12.6,
+    16.16
+  ],
+  "dur": 3.56,
+  "check": {
+    "asr": "What about giving up altogether and swimming to the pub instead?",
+    "ok": true
+  }
+}

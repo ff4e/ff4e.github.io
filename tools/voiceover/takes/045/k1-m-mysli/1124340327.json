@@ -1,0 +1,26 @@
+{
+  "take": "1124340327",
+  "line": "k1-m-mysli",
+  "scene": "weirdo",
+  "recipe": "f3594c6e97d1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 820910,
+  "tagged": "[uneasily] You think so?",
+  "createdAt": "2026-12-06T23:40:53.199Z",
+  "cut": [
+    8.61,
+    10.24
+  ],
+  "dur": 1.51,
+  "check": {
+    "asr": "You think so?",
+    "ok": true
+  }
+}

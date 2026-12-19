@@ -1,0 +1,26 @@
+{
+  "take": "593c3c0b2e",
+  "line": "kos-m-uklid0",
+  "scene": "intro-0",
+  "recipe": "cba8877e930d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 96027,
+  "tagged": "[wistfully] It's been a long time since we've been here...",
+  "createdAt": "2026-11-22T00:37:36.176Z",
+  "cut": [
+    0,
+    3.06
+  ],
+  "dur": 3.04,
+  "check": {
+    "asr": "It's been a long time since we've been here.",
+    "ok": true
+  }
+}

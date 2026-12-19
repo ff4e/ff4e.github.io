@@ -1,0 +1,26 @@
+{
+  "take": "e8101ac4c7",
+  "line": "odp-m-zda1",
+  "scene": "duck-b",
+  "recipe": "d32705d0a674",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 883863,
+  "tagged": "[matter-of-fact] I think it looks inflatable.",
+  "createdAt": "2026-12-06T23:26:13.973Z",
+  "cut": [
+    2.76,
+    4.88
+  ],
+  "dur": 1.92,
+  "check": {
+    "asr": "I think it looks inflatable.",
+    "ok": true
+  }
+}

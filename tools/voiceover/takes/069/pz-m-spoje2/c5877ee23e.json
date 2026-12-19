@@ -1,0 +1,26 @@
+{
+  "take": "c5877ee23e",
+  "line": "pz-m-spoje2",
+  "scene": "intro-b",
+  "recipe": "5a4d4f171041",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 628609,
+  "tagged": "[interested] There are some integrated circuits here.",
+  "createdAt": "2026-12-07T13:34:24.382Z",
+  "cut": [
+    5.85,
+    8.29
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "There are some integrated circuits here.",
+    "ok": true
+  }
+}

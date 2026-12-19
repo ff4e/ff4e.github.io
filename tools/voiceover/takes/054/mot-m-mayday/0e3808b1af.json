@@ -1,0 +1,26 @@
+{
+  "take": "0e3808b1af",
+  "line": "mot-m-mayday",
+  "scene": "mayday",
+  "recipe": "b8cc370efdef",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 473434,
+  "tagged": "[shouting] Mayday! Mayday!",
+  "createdAt": "2026-12-07T11:53:16.950Z",
+  "cut": [
+    0,
+    2
+  ],
+  "dur": 1.93,
+  "check": {
+    "asr": "Mayday! Mayday!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "800bb67bfa",
+  "line": "uts-m-chudak",
+  "scene": "door",
+  "recipe": "3716092d2adf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 165461,
+  "tagged": "[sympathetically] The poor snail...",
+  "createdAt": "2026-11-22T00:40:07.727Z",
+  "cut": [
+    2.34,
+    4.48
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "The poor snail.",
+    "ok": true
+  }
+}

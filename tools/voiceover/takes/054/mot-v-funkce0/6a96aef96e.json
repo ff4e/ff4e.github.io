@@ -1,0 +1,26 @@
+{
+  "take": "6a96aef96e",
+  "line": "mot-v-funkce0",
+  "scene": "tech-a",
+  "recipe": "a0dcee354bf0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471596,
+  "tagged": "[warily] Maybe it's better for us if it doesn't work.",
+  "createdAt": "2026-12-07T11:52:40.594Z",
+  "cut": [
+    4.36,
+    7.36
+  ],
+  "dur": 2.8,
+  "check": {
+    "asr": "Maybe it's better for us if it doesn't work.",
+    "ok": true
+  }
+}

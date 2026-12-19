@@ -1,0 +1,26 @@
+{
+  "take": "c98bf240be",
+  "line": "bl-v-proc",
+  "scene": "why",
+  "recipe": "67f0ce26affd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 6032,
+  "tagged": "[puzzled] Why do you want to take that coral down, anyway?",
+  "createdAt": "2026-12-06T21:30:32.637Z",
+  "cut": [
+    0,
+    2.67
+  ],
+  "dur": 2.7,
+  "check": {
+    "asr": "Why do you want to take that coral down anyway?",
+    "ok": true
+  }
+}

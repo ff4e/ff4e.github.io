@@ -1,0 +1,26 @@
+{
+  "take": "d018e7c5d8",
+  "line": "re-m-libi2",
+  "scene": "corals-c",
+  "recipe": "f3f56feda2ac",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 782061,
+  "tagged": "[hopefully] I hope the next levels have even more interesting corals.",
+  "createdAt": "2026-12-06T21:28:53.553Z",
+  "cut": [
+    0,
+    3.61
+  ],
+  "dur": 3.65,
+  "check": {
+    "asr": "I hope the next levels have even more interesting corals.",
+    "ok": true
+  }
+}

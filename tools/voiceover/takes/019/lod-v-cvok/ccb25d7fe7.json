@@ -1,0 +1,26 @@
+{
+  "take": "ccb25d7fe7",
+  "line": "lod-v-cvok",
+  "scene": "what-to-do-1",
+  "recipe": "47651d483332",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253986,
+  "tagged": "Put them in the nuthou... [catching himself] I mean, in the FDTO detention facility.",
+  "createdAt": "2026-12-06T20:03:25.512Z",
+  "cut": [
+    7.09,
+    11.85
+  ],
+  "dur": 4.57,
+  "check": {
+    "asr": "Put them in the nut how... I mean, in the FDTO detention facility.",
+    "ok": true
+  }
+}

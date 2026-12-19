@@ -1,0 +1,26 @@
+{
+  "take": "71dcb955e0",
+  "line": "zx-m-necodosebe",
+  "scene": "thinking",
+  "recipe": "56f9ab2f6983",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829296,
+  "tagged": "[defensively] Still, those games had something, didn't they?",
+  "createdAt": "2026-12-07T13:22:03.162Z",
+  "cut": [
+    18.4,
+    21.84
+  ],
+  "dur": 3.33,
+  "check": {
+    "asr": "Still, those games had something, didn't they?",
+    "ok": true
+  }
+}

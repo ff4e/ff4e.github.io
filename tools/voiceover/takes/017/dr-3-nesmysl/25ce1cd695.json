@@ -1,0 +1,26 @@
+{
+  "take": "25ce1cd695",
+  "line": "dr-3-nesmysl",
+  "scene": "beard-2",
+  "recipe": "7643db66d51d",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810901,
+  "tagged": "[curtly] Nonsense. He had a beard.",
+  "createdAt": "2026-12-04T21:05:27.972Z",
+  "cut": [
+    16.45,
+    18.85
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "Nonsense! He had a beard!",
+    "ok": true
+  }
+}

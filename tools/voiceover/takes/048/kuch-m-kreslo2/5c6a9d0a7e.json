@@ -1,0 +1,26 @@
+{
+  "take": "5c6a9d0a7e",
+  "line": "kuch-m-kreslo2",
+  "scene": "chair-b",
+  "recipe": "39e9eb7e694b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 835971,
+  "tagged": "[mildly] Everybody wants to rest sometimes.",
+  "createdAt": "2026-12-06T23:45:30.906Z",
+  "cut": [
+    2.42,
+    4.88
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "Everybody wants to rest sometimes.",
+    "ok": true
+  }
+}

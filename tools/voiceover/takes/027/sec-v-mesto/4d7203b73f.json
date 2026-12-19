@@ -1,0 +1,26 @@
+{
+  "take": "4d7203b73f",
+  "line": "sec-v-mesto",
+  "scene": "remarks",
+  "recipe": "6ac6ae8d3cdc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 309764,
+  "tagged": "[suspiciously] This city looks suspiciously well preserved...",
+  "createdAt": "2026-12-06T20:08:53.703Z",
+  "cut": [
+    2.13,
+    5.44
+  ],
+  "dur": 3.07,
+  "check": {
+    "asr": "This city looks suspiciously well preserved.",
+    "ok": true
+  }
+}

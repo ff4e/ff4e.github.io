@@ -1,0 +1,27 @@
+{
+  "take": "04ecce22d8",
+  "line": "ch-r-ikdyz3",
+  "scene": "local",
+  "recipe": "35e09adec51d",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Though originally I was to be a piece of cake.",
+  "createdAt": "2026-12-18T16:32:46.282Z",
+  "cut": [
+    0,
+    3.09
+  ],
+  "dur": 3.09,
+  "check": {
+    "asr": "Though originally I was to be a piece of cake.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

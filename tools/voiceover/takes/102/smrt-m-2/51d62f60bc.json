@@ -1,0 +1,26 @@
+{
+  "take": "51d62f60bc",
+  "line": "smrt-m-2",
+  "scene": "smrt-m-2",
+  "recipe": "9d6da4e4e660",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 934735,
+  "tagged": "[sadly] And now I am alone.",
+  "createdAt": "2026-12-18T16:40:43.941Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.21,
+  "check": {
+    "asr": "And now, I am alone.",
+    "ok": true
+  }
+}

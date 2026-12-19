@@ -1,0 +1,26 @@
+{
+  "take": "aa7a8ee47e",
+  "line": "ufo-v-znicilo",
+  "scene": "intro",
+  "recipe": "62ec93f1c28f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 598661,
+  "tagged": "[solemnly] We must be getting near the end of our mission. This is surely the UFO that destroyed our house.",
+  "createdAt": "2026-12-04T22:25:37.115Z",
+  "cut": [
+    0,
+    5.93
+  ],
+  "dur": 5.87,
+  "check": {
+    "asr": "We must be getting near the end of our mission. This is surely the UFO that destroyed our house.",
+    "ok": true
+  }
+}

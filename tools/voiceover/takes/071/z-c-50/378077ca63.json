@@ -1,0 +1,26 @@
+{
+  "take": "378077ca63",
+  "line": "z-c-50",
+  "scene": "hour-count-6",
+  "recipe": "230f5fbe3a52",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 118550,
+  "tagged": "fifty,",
+  "createdAt": "2026-12-07T13:52:52.425Z",
+  "cut": [
+    2.4,
+    3.34
+  ],
+  "dur": 0.93,
+  "check": {
+    "asr": "50",
+    "ok": true
+  }
+}

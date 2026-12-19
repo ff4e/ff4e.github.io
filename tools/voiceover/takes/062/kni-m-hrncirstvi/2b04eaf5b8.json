@@ -1,0 +1,26 @@
+{
+  "take": "2b04eaf5b8",
+  "line": "kni-m-hrncirstvi",
+  "scene": "pottery",
+  "recipe": "8defb63e0bf6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 277944,
+  "tagged": "[wryly] I feel like I'm in a pottery warehouse.",
+  "createdAt": "2026-12-07T13:15:04.964Z",
+  "cut": [
+    0,
+    2.76
+  ],
+  "dur": 2.81,
+  "check": {
+    "asr": "I feel like I'm in a pottery warehouse.",
+    "ok": true
+  }
+}

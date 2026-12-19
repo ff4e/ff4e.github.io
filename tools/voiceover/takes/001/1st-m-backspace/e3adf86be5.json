@@ -1,0 +1,27 @@
+{
+  "take": "e3adf86be5",
+  "line": "1st-m-backspace",
+  "scene": "restart",
+  "recipe": "004a456fe8d4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2003,
+  "tagged": "[dryly, correcting him, aside to the player] Humans call it a backspace key.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    6.41,
+    8.94
+  ],
+  "dur": 2.41,
+  "check": {
+    "asr": "Humans call it a backspace key.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

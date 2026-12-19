@@ -1,0 +1,26 @@
+{
+  "take": "a9ead370f9",
+  "line": "ob-v-ostani",
+  "scene": "v-ostani",
+  "recipe": "7bea93a98a68",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 775370,
+  "tagged": "[musing] How do you think the others are faring?",
+  "createdAt": "2026-12-18T16:46:10.826Z",
+  "cut": [
+    0,
+    2.27
+  ],
+  "dur": 2.27,
+  "check": {
+    "asr": "How do you think the others are faring?",
+    "ok": true
+  }
+}

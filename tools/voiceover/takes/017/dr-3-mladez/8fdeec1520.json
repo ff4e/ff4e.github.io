@@ -1,0 +1,26 @@
+{
+  "take": "8fdeec1520",
+  "line": "dr-3-mladez",
+  "scene": "beard-4",
+  "recipe": "e24067d7a31a",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 61264,
+  "tagged": "[grumbling] Today's youth - absolutely unbelievable.",
+  "createdAt": "2026-12-04T21:06:01.219Z",
+  "cut": [
+    0,
+    4.43
+  ],
+  "dur": 4.49,
+  "check": {
+    "asr": "Today's youth? Absolutely unbelievable!",
+    "ok": true
+  }
+}

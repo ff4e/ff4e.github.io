@@ -1,0 +1,26 @@
+{
+  "take": "2cdd38ec32",
+  "line": "bar-v-fotka",
+  "scene": "fishy",
+  "recipe": "5129069daa5a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 375169,
+  "tagged": "[musing] Maybe it was in that photo from the power plant.",
+  "createdAt": "2026-12-06T23:34:41.520Z",
+  "cut": [
+    2.55,
+    5.68
+  ],
+  "dur": 2.86,
+  "check": {
+    "asr": "Maybe it was in that photo from the power plant.",
+    "ok": true
+  }
+}

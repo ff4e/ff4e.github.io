@@ -1,0 +1,26 @@
+{
+  "take": "35c91a3a30",
+  "line": "zx-m-pametnici",
+  "scene": "intro-a",
+  "recipe": "9f615db184e8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 891003,
+  "tagged": "[wryly] So this is a level for real old-timers.",
+  "createdAt": "2026-12-07T13:21:44.634Z",
+  "cut": [
+    0,
+    3.54
+  ],
+  "dur": 3.43,
+  "check": {
+    "asr": "So this is a level for real old timers.",
+    "ok": true
+  }
+}

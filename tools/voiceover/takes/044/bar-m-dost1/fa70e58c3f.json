@@ -1,0 +1,26 @@
+{
+  "take": "fa70e58c3f",
+  "line": "bar-m-dost1",
+  "scene": "collection-b",
+  "recipe": "210202863d61",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 762267,
+  "tagged": "[teasingly] You are going to have plenty of time to enjoy them.",
+  "createdAt": "2026-12-06T23:34:27.275Z",
+  "cut": [
+    5.01,
+    8.24
+  ],
+  "dur": 3.18,
+  "check": {
+    "asr": "You are going to have plenty of time to enjoy them.",
+    "ok": true
+  }
+}

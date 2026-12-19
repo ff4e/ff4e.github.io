@@ -1,0 +1,26 @@
+{
+  "take": "846535cc14",
+  "line": "bar-v-kdyby0",
+  "scene": "creatures-a",
+  "recipe": "90a1f7cc08c8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 452414,
+  "tagged": "[grumbling] If only they didn't get in our way so much.",
+  "createdAt": "2026-12-06T23:34:01.271Z",
+  "cut": [
+    2.22,
+    5.6
+  ],
+  "dur": 3.4,
+  "check": {
+    "asr": "If only they didn't get in our way so much.",
+    "ok": true
+  }
+}

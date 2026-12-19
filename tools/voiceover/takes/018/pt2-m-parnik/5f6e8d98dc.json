@@ -1,0 +1,26 @@
+{
+  "take": "5f6e8d98dc",
+  "line": "pt2-m-parnik",
+  "scene": "intro",
+  "recipe": "a5ce38366b1d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 594345,
+  "tagged": "[uneasy] That ghostly boat, again.",
+  "createdAt": "2026-12-04T14:59:40.014Z",
+  "cut": [
+    0,
+    2.95
+  ],
+  "dur": 2.97,
+  "check": {
+    "asr": "That ghostly boat. Again.",
+    "ok": true
+  }
+}

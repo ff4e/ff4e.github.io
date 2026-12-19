@@ -1,0 +1,26 @@
+{
+  "take": "6ace70eae9",
+  "line": "pt2-v-zmena",
+  "scene": "intro",
+  "recipe": "3f0cb97be176",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 594346,
+  "tagged": "[suspicious] See? Something changed while we were away. I tell you, somebody is watching us.",
+  "createdAt": "2026-12-06T20:02:37.850Z",
+  "cut": [
+    2.86,
+    8.86
+  ],
+  "dur": 5.87,
+  "check": {
+    "asr": "See? Something changed while we were away. I tell you, somebody is watching us.",
+    "ok": true
+  }
+}

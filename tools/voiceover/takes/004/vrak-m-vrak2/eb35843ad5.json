@@ -1,0 +1,26 @@
+{
+  "take": "eb35843ad5",
+  "line": "vrak-m-vrak2",
+  "scene": "intro-2",
+  "recipe": "da455024d3b0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 525578,
+  "tagged": "[indignant] Look, it invaded our library!",
+  "createdAt": "2026-11-22T00:33:21.420Z",
+  "cut": [
+    5.71,
+    8.64
+  ],
+  "dur": 2.84,
+  "check": {
+    "asr": "Look! It invaded our library!",
+    "ok": true
+  }
+}

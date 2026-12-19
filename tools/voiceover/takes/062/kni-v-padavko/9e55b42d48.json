@@ -1,0 +1,26 @@
+{
+  "take": "9e55b42d48",
+  "line": "kni-v-padavko",
+  "scene": "bulk",
+  "recipe": "42e50eb19d21",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 346967,
+  "tagged": "[grumbling] Just leave me alone, you emaciated pollywog.",
+  "createdAt": "2026-12-07T13:14:27.442Z",
+  "cut": [
+    7.23,
+    10.61
+  ],
+  "dur": 3.31,
+  "check": {
+    "asr": "Just leave me alone, you emaciated polywog.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "84b592f2ba",
+  "line": "kor-m-vsimlsis",
+  "scene": "octopus-d",
+  "recipe": "ca3f86e6287a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 134965,
+  "tagged": "[amused] Did you see what the crabs were doing?",
+  "createdAt": "2026-12-06T21:36:57.570Z",
+  "cut": [
+    0,
+    2.54
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "Did you see what the crabs were doing?",
+    "ok": true
+  }
+}

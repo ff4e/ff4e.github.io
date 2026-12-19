@@ -1,0 +1,26 @@
+{
+  "take": "dd55b06186",
+  "line": "smrt-v-6",
+  "scene": "smrt-v-6",
+  "recipe": "14e21ce3d496",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 804479,
+  "tagged": "[mock-solemn] A terrible end for a little fish...",
+  "createdAt": "2026-12-18T16:40:06.858Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "A terrible end for a little fish.",
+    "ok": true
+  }
+}

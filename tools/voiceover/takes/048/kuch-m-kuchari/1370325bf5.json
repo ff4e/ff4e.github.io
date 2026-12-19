@@ -1,0 +1,26 @@
+{
+  "take": "1370325bf5",
+  "line": "kuch-m-kuchari",
+  "scene": "scroll-b",
+  "recipe": "4421a25e061b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 569228,
+  "tagged": "[nervously] We're lucky the cooks are gone. They might try to cook us.",
+  "createdAt": "2026-12-06T23:45:57.390Z",
+  "cut": [
+    3.42,
+    7.28
+  ],
+  "dur": 3.75,
+  "check": {
+    "asr": "We're lucky the cooks are gone. They might try to cook us.",
+    "ok": true
+  }
+}

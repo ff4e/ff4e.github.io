@@ -1,0 +1,26 @@
+{
+  "take": "f775c35c53",
+  "line": "dr-5-srab5",
+  "scene": "coward-b",
+  "recipe": "2112040f734a",
+  "model": "eleven_v4",
+  "speaker": "viking-coward",
+  "voiceVersion": 2,
+  "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 636437,
+  "tagged": "[anxiously] Are we still fighting?",
+  "createdAt": "2026-12-04T21:06:16.200Z",
+  "cut": [
+    2.12,
+    3.92
+  ],
+  "dur": 1.79,
+  "check": {
+    "asr": "Are we still fighting?",
+    "ok": true
+  }
+}

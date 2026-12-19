@@ -1,0 +1,26 @@
+{
+  "take": "81cb10bb31",
+  "line": "k1-m-kolebku",
+  "scene": "atmosphere",
+  "recipe": "d2c86f690e5c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 589629,
+  "tagged": "[puzzled] Where do you see the cradle?",
+  "createdAt": "2026-12-06T23:40:46.979Z",
+  "cut": [
+    8.86,
+    10.69
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "Where do you see the cradle?",
+    "ok": true
+  }
+}

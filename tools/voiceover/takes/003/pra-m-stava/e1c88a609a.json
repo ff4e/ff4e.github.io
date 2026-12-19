@@ -1,0 +1,26 @@
+{
+  "take": "e1c88a609a",
+  "line": "pra-m-stava",
+  "scene": "candle",
+  "recipe": "d340ee734b01",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 243636,
+  "tagged": "[sympathetically] Things like that happen sometimes.",
+  "createdAt": "2026-11-21T22:05:51.151Z",
+  "cut": [
+    0,
+    2.47
+  ],
+  "dur": 2.5,
+  "check": {
+    "asr": "Things like that happen sometimes.",
+    "ok": true
+  }
+}

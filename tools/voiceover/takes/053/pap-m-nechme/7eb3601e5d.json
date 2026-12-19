@@ -1,0 +1,26 @@
+{
+  "take": "7eb3601e5d",
+  "line": "pap-m-nechme",
+  "scene": "radio",
+  "recipe": "61b80d3b044e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 885002,
+  "tagged": "[resigned] Never mind.",
+  "createdAt": "2026-12-07T11:50:47.839Z",
+  "cut": [
+    4.04,
+    5.9
+  ],
+  "dur": 1.75,
+  "check": {
+    "asr": "Never mind.",
+    "ok": true
+  }
+}

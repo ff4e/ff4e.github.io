@@ -1,0 +1,27 @@
+{
+  "take": "3f095f57e6",
+  "line": "dr-6-checheche",
+  "scene": "whack-b",
+  "recipe": "fe3219fb23ac",
+  "model": "eleven_v4",
+  "speaker": "viking-laugher",
+  "voiceVersion": 2,
+  "voiceId": "rzvZsK0uz1TMlcVHNdsC",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326119,
+  "tagged": "[grotesque, snorting cackle] He-he-he-he-he... Eh-eh-eh-eh...",
+  "createdAt": "2026-12-04T21:06:31.565Z",
+  "cut": [
+    7.82,
+    12.95
+  ],
+  "dur": 4.94,
+  "check": {
+    "asr": "[Laughing]",
+    "ok": true,
+    "reason": "not checked: a laugh, no words"
+  }
+}

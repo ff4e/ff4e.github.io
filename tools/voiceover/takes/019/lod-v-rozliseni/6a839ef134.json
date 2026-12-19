@@ -1,0 +1,26 @@
+{
+  "take": "6a839ef134",
+  "line": "lod-v-rozliseni",
+  "scene": "balls",
+  "recipe": "61e3465a461e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 158768,
+  "tagged": "[dryly] It's hard to say with this screen resolution.",
+  "createdAt": "2026-12-06T20:03:48.729Z",
+  "cut": [
+    12.66,
+    15.36
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "It's hard to say with this screen resolution.",
+    "ok": true
+  }
+}

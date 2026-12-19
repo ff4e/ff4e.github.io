@@ -1,0 +1,26 @@
+{
+  "take": "800bb67bfa",
+  "line": "uts-v-konecne",
+  "scene": "door",
+  "recipe": "6ce05063b8cc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 165461,
+  "tagged": "[with relief] Finally, it's there.",
+  "createdAt": "2026-11-22T00:40:07.727Z",
+  "cut": [
+    0,
+    2.34
+  ],
+  "dur": 2.27,
+  "check": {
+    "asr": "Finally, it's there.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "cb10a206c4",
+  "line": "zel-v-pochyby",
+  "scene": "realize-b",
+  "recipe": "611bc708c9fa",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 886078,
+  "tagged": "[firmly] Doubtless, this is the turtle we are looking for!",
+  "createdAt": "2026-12-06T21:43:09.748Z",
+  "cut": [
+    1.96,
+    5.36
+  ],
+  "dur": 3.17,
+  "check": {
+    "asr": "Doubtless, this is the turtle we are looking for!",
+    "ok": true
+  }
+}

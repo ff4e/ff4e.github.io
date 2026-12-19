@@ -1,0 +1,26 @@
+{
+  "take": "620b6cc0e7",
+  "line": "bank-v-mnozeni",
+  "scene": "breeding",
+  "recipe": "2db55a9d735c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 145048,
+  "tagged": "[aghast] My goodness, look at those things reproduce!",
+  "createdAt": "2026-12-07T11:59:36.531Z",
+  "cut": [
+    3,
+    6.32
+  ],
+  "dur": 3.25,
+  "check": {
+    "asr": "My goodness! Look at those things reproduce!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7d60bd6465",
+  "line": "z-c-7",
+  "scene": "token-z-c-7",
+  "recipe": "ae2abd6072a0",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 530722,
+  "tagged": "seven,",
+  "createdAt": "2026-12-07T13:54:29.509Z",
+  "cut": [
+    0,
+    0.88
+  ],
+  "dur": 1.07,
+  "check": {
+    "asr": "7.",
+    "ok": true
+  }
+}

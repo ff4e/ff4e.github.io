@@ -1,0 +1,26 @@
+{
+  "take": "ce7d5d02ae",
+  "line": "kuf-m-kousek",
+  "scene": "higher",
+  "recipe": "bef0264d0928",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 420843,
+  "tagged": "[coaxing] Just a little bit higher so I can swim underneath you.",
+  "createdAt": "2026-11-21T21:55:40.258Z",
+  "cut": [
+    0,
+    3.84
+  ],
+  "dur": 3.69,
+  "check": {
+    "asr": "Just a little bit higher so I can swim underneath you.",
+    "ok": true
+  }
+}

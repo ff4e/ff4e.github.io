@@ -1,0 +1,26 @@
+{
+  "take": "7040a92be6",
+  "line": "del-m-ci",
+  "scene": "nelson",
+  "recipe": "06e796f28c37",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 482,
+  "tagged": "[dreamily] Whose ship was she? Maybe she served under Admiral Nelson... or Captain Hornblower.",
+  "createdAt": "2026-12-06T23:43:22.978Z",
+  "cut": [
+    0,
+    6.9
+  ],
+  "dur": 6.87,
+  "check": {
+    "asr": "Whose ship was she? Maybe she served under Admiral Nelson or Captain Hornblower.",
+    "ok": true
+  }
+}

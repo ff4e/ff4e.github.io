@@ -1,0 +1,26 @@
+{
+  "take": "aace4eadf0",
+  "line": "br-v-nerozvadet1",
+  "scene": "toilets-b",
+  "recipe": "62f7eb8bea64",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 596422,
+  "tagged": "[sternly] Please, no toilet jokes.",
+  "createdAt": "2026-12-06T23:24:12.746Z",
+  "cut": [
+    2.09,
+    4.48
+  ],
+  "dur": 2.38,
+  "check": {
+    "asr": "Please, no toilet jokes.",
+    "ok": true
+  }
+}

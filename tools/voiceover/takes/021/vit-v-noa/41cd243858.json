@@ -1,0 +1,26 @@
+{
+  "take": "41cd243858",
+  "line": "vit-v-noa",
+  "scene": "unused-eternity",
+  "recipe": "3e87bcf360d5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 682324,
+  "tagged": "[flatly] So what?",
+  "createdAt": "2026-12-04T22:24:35.235Z",
+  "cut": [
+    4.24,
+    5.38
+  ],
+  "dur": 1.01,
+  "check": {
+    "asr": "So what?",
+    "ok": true
+  }
+}

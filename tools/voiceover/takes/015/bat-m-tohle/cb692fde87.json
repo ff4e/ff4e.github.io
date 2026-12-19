@@ -1,0 +1,26 @@
+{
+  "take": "cb692fde87",
+  "line": "bat-m-tohle",
+  "scene": "intro",
+  "recipe": "c8b73e40ea38",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 900840,
+  "tagged": "[interested] Looks like a research bathyscaph.",
+  "createdAt": "2026-12-06T19:59:51.011Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "Looks like a research bath-a-scaph.",
+    "ok": true
+  }
+}

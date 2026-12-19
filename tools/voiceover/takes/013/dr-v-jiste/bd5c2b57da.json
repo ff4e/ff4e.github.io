@@ -1,0 +1,26 @@
+{
+  "take": "bd5c2b57da",
+  "line": "dr-v-jiste",
+  "scene": "intro",
+  "recipe": "4a7177e09eb0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752728,
+  "tagged": "[matter-of-fact] Sure, it's a drakkar.",
+  "createdAt": "2026-12-04T14:24:22.670Z",
+  "cut": [
+    2.13,
+    4.13
+  ],
+  "dur": 1.82,
+  "check": {
+    "asr": "Sure, it's a Drakar.",
+    "ok": true
+  }
+}

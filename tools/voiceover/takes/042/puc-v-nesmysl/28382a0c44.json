@@ -1,0 +1,26 @@
+{
+  "take": "28382a0c44",
+  "line": "puc-v-nesmysl",
+  "scene": "done",
+  "recipe": "4db4e9b0ba47",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 916684,
+  "tagged": "[scoffs] What nonsense!",
+  "createdAt": "2026-12-06T23:27:34.595Z",
+  "cut": [
+    7.68,
+    9.68
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "What nonsense!",
+    "ok": true
+  }
+}

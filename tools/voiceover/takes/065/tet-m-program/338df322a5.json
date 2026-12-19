@@ -1,0 +1,26 @@
+{
+  "take": "338df322a5",
+  "line": "tet-m-program",
+  "scene": "idea-c",
+  "recipe": "f443533ff105",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 597111,
+  "tagged": "[daring] Okay, try to program it.",
+  "createdAt": "2026-12-07T13:20:45.808Z",
+  "cut": [
+    0,
+    2.02
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "Okay, try to program it.",
+    "ok": true
+  }
+}

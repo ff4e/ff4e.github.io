@@ -1,0 +1,26 @@
+{
+  "take": "94dba6da22",
+  "line": "jo-m-4",
+  "scene": "jo-m-4",
+  "recipe": "92985ebd19db",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 438078,
+  "tagged": "[pleased] Nice!",
+  "createdAt": "2026-12-18T20:42:04.331Z",
+  "cut": [
+    0,
+    1.2
+  ],
+  "dur": 1.12,
+  "check": {
+    "asr": "Nice!",
+    "ok": true
+  }
+}

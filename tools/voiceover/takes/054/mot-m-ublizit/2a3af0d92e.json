@@ -1,0 +1,26 @@
+{
+  "take": "2a3af0d92e",
+  "line": "mot-m-ublizit",
+  "scene": "wrench",
+  "recipe": "ace363178be6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 920128,
+  "tagged": "[defensively] I can't harm anything here.",
+  "createdAt": "2026-12-07T11:52:57.054Z",
+  "cut": [
+    1.72,
+    3.92
+  ],
+  "dur": 2.15,
+  "check": {
+    "asr": "I can't harm anything here!",
+    "ok": true
+  }
+}

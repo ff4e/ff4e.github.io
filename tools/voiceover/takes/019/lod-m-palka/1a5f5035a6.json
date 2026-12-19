@@ -1,0 +1,26 @@
+{
+  "take": "1a5f5035a6",
+  "line": "lod-m-palka",
+  "scene": "playfulness",
+  "recipe": "d2df45c24d4c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 316427,
+  "tagged": "That's true. It would be much easier if that table tennis bat was somewhere else.",
+  "createdAt": "2026-12-04T22:13:47.678Z",
+  "cut": [
+    5.05,
+    10.24
+  ],
+  "dur": 5.05,
+  "check": {
+    "asr": "That's true. It would be much easier if that table tennis bat was somewhere else.",
+    "ok": true
+  }
+}

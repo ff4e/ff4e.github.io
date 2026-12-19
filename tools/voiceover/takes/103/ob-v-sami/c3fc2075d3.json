@@ -1,0 +1,26 @@
+{
+  "take": "c3fc2075d3",
+  "line": "ob-v-sami",
+  "scene": "ob-v-sami",
+  "recipe": "8985c16d0884",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 177410,
+  "tagged": "[grumbling] If the player keeps doing nothing, we'll solve it ourselves.",
+  "createdAt": "2026-12-18T16:43:37.953Z",
+  "cut": [
+    0,
+    4.32
+  ],
+  "dur": 4.31,
+  "check": {
+    "asr": "If the player keeps doing nothing, we'll solve it ourselves.",
+    "ok": true
+  }
+}

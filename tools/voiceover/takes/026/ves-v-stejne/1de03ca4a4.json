@@ -1,0 +1,26 @@
+{
+  "take": "1de03ca4a4",
+  "line": "ves-v-stejne",
+  "scene": "volume",
+  "recipe": "1a465b4f0472",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 868403,
+  "tagged": "[dryly] But we have to push it down anyway.",
+  "createdAt": "2026-12-04T22:36:33.389Z",
+  "cut": [
+    3.81,
+    6.48
+  ],
+  "dur": 2.63,
+  "check": {
+    "asr": "But we have to push it down anyway.",
+    "ok": true
+  }
+}

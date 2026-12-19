@@ -1,0 +1,26 @@
+{
+  "take": "9198665f34",
+  "line": "ka2-v-mapa0",
+  "scene": "chest-a",
+  "recipe": "d3449b1e9ebf",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 371804,
+  "tagged": "[flatly] And what would be in the last two rooms?",
+  "createdAt": "2026-12-07T11:36:00.628Z",
+  "cut": [
+    5.51,
+    7.84
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "And what would be in the last two rooms?",
+    "ok": true
+  }
+}

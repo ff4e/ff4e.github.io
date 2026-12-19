@@ -1,0 +1,26 @@
+{
+  "take": "1449fa8b2e",
+  "line": "zr-v-halo",
+  "scene": "shout-b",
+  "recipe": "07d150c054d8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 32462,
+  "tagged": "[calling out] Hello, can you hear me in there?",
+  "createdAt": "2026-12-04T14:04:07.658Z",
+  "cut": [
+    0,
+    1.91
+  ],
+  "dur": 1.99,
+  "check": {
+    "asr": "Hello, can you hear me in there?",
+    "ok": true
+  }
+}

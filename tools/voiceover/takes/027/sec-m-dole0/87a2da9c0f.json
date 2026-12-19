@@ -1,0 +1,26 @@
+{
+  "take": "87a2da9c0f",
+  "line": "sec-m-dole0",
+  "scene": "crab-a",
+  "recipe": "9f7b356895a2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 503138,
+  "tagged": "[impatiently] The upper one, of course.",
+  "createdAt": "2026-12-04T22:38:44.870Z",
+  "cut": [
+    4.56,
+    6.65
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "The upper one, of course!",
+    "ok": true
+  }
+}

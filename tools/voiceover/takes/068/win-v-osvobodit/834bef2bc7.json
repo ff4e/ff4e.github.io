@@ -1,0 +1,26 @@
+{
+  "take": "834bef2bc7",
+  "line": "win-v-osvobodit",
+  "scene": "bonus-a",
+  "recipe": "1e61962aa4f6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 199280,
+  "tagged": "[determined] We can't leave them there. We have to get them out!",
+  "createdAt": "2026-12-07T13:26:16.018Z",
+  "cut": [
+    10.32,
+    13.31
+  ],
+  "dur": 2.89,
+  "check": {
+    "asr": "We can't leave them there. We have to get them out!",
+    "ok": true
+  }
+}

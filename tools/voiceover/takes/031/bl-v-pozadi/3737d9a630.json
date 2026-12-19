@@ -1,0 +1,26 @@
+{
+  "take": "3737d9a630",
+  "line": "bl-v-pozadi",
+  "scene": "intro-a",
+  "recipe": "4c7eae802f3d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 729904,
+  "tagged": "[emphatically] Enough about how the game was made. Let's get to work.",
+  "createdAt": "2026-12-06T21:30:13.190Z",
+  "cut": [
+    9.45,
+    12.8
+  ],
+  "dur": 3.2,
+  "check": {
+    "asr": "Enough about how the game was made. Let's get to work.",
+    "ok": true
+  }
+}

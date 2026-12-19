@@ -1,0 +1,26 @@
+{
+  "take": "5457b96de1",
+  "line": "ch-v-neboj0",
+  "scene": "afraid-a",
+  "recipe": "626421faf120",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 26043,
+  "tagged": "[softly] Don't be afraid. I'm here.",
+  "createdAt": "2026-12-07T11:55:58.133Z",
+  "cut": [
+    2.88,
+    5.36
+  ],
+  "dur": 2.16,
+  "check": {
+    "asr": "Don't be afraid. I'm here.",
+    "ok": true
+  }
+}

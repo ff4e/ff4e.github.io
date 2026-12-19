@@ -1,0 +1,26 @@
+{
+  "take": "9bddfefc37",
+  "line": "kni-v-prolezt",
+  "scene": "bulk",
+  "recipe": "5d603b9be578",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 346969,
+  "tagged": "[dismayed] It seems that I'll have to go through that horrible maze.",
+  "createdAt": "2026-12-07T13:14:46.723Z",
+  "cut": [
+    0,
+    3.49
+  ],
+  "dur": 3.47,
+  "check": {
+    "asr": "It seems that I'll have to go through that horrible maze.",
+    "ok": true
+  }
+}

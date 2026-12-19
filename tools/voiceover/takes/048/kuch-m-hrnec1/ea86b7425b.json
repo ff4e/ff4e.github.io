@@ -1,0 +1,26 @@
+{
+  "take": "ea86b7425b",
+  "line": "kuch-m-hrnec1",
+  "scene": "pot-b",
+  "recipe": "bb0ed88edf26",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 54026,
+  "tagged": "[appalled] This pot hasn't even been washed.",
+  "createdAt": "2026-12-06T23:45:22.681Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "This pot hasn't even been washed!",
+    "ok": true
+  }
+}

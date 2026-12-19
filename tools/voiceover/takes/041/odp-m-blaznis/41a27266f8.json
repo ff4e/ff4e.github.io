@@ -1,0 +1,26 @@
+{
+  "take": "41a27266f8",
+  "line": "odp-m-blaznis",
+  "scene": "snowman",
+  "recipe": "44bb1f347726",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 474538,
+  "tagged": "[mockingly] Are you crazy? Snowmen belong in the Mess Hall.",
+  "createdAt": "2026-12-06T23:26:01.927Z",
+  "cut": [
+    1.7,
+    5.52
+  ],
+  "dur": 3.64,
+  "check": {
+    "asr": "Are you crazy? Snowmen belong in the mess hall!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f0728e0ea5",
+  "line": "vrak-v-knihy0",
+  "scene": "toss-a",
+  "recipe": "755d3b89361d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970899,
+  "tagged": "[dryly] The Three Little Shrimp.",
+  "createdAt": "2026-11-22T00:33:40.001Z",
+  "cut": [
+    4.01,
+    5.76
+  ],
+  "dur": 1.5,
+  "check": {
+    "asr": "The three little shrimp.",
+    "ok": true
+  }
+}

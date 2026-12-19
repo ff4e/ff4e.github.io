@@ -1,0 +1,26 @@
+{
+  "take": "3a0d522a72",
+  "line": "wc-m-nevis",
+  "scene": "hrbitov",
+  "recipe": "18bda403fe8c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 907900,
+  "tagged": "[darkly] Don't you know where so many aquarium fish end their lives?",
+  "createdAt": "2026-12-06T19:58:00.831Z",
+  "cut": [
+    5.49,
+    9.52
+  ],
+  "dur": 3.81,
+  "check": {
+    "asr": "Don't you know where so many aquarium fish end their lives?",
+    "ok": true
+  }
+}

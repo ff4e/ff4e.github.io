@@ -1,0 +1,26 @@
+{
+  "take": "d668a736ae",
+  "line": "uts-m-nezvedneme",
+  "scene": "nezvedneme",
+  "recipe": "a6a2cc5db527",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629078,
+  "tagged": "[ruefully] It will be difficult to pick up that snail from there.",
+  "createdAt": "2026-11-22T00:40:05.084Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.32,
+  "check": {
+    "asr": "It will be difficult to pick up that snail from there.",
+    "ok": true
+  }
+}

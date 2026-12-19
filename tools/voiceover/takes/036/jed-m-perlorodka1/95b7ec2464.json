@@ -1,0 +1,26 @@
+{
+  "take": "95b7ec2464",
+  "line": "jed-m-perlorodka1",
+  "scene": "beg",
+  "recipe": "a4d8c8afed51",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 183581,
+  "tagged": "[pleading] One more pearl, please.",
+  "createdAt": "2026-12-06T21:40:47.165Z",
+  "cut": [
+    1.98,
+    4.1
+  ],
+  "dur": 2.05,
+  "check": {
+    "asr": "One more pearl, please.",
+    "ok": true
+  }
+}

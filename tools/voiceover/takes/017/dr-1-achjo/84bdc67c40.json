@@ -1,0 +1,26 @@
+{
+  "take": "84bdc67c40",
+  "line": "dr-1-achjo",
+  "scene": "coward-a",
+  "recipe": "56b25f4f27cb",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 818543,
+  "tagged": "[wearily] Ahhh, I'm in charge of a ship full of cowards.",
+  "createdAt": "2026-12-04T21:06:11.202Z",
+  "cut": [
+    4.6,
+    8.96
+  ],
+  "dur": 4.28,
+  "check": {
+    "asr": "Ah, I'm in charge of a ship full of cowards.",
+    "ok": true
+  }
+}

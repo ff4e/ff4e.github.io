@@ -1,0 +1,27 @@
+{
+  "take": "a33e395e1a",
+  "line": "k1-pap-sucharek",
+  "scene": "parrot-idle-a",
+  "recipe": "be42a7960dbf",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611367,
+  "tagged": "[squawks] Polly wants a crrracker!",
+  "createdAt": "2026-12-18T16:13:52.811Z",
+  "cut": [
+    0,
+    2.89
+  ],
+  "dur": 2.92,
+  "check": {
+    "asr": "Aah! Polly wants a cracker!",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

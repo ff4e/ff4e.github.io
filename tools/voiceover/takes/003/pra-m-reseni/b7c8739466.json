@@ -1,0 +1,26 @@
+{
+  "take": "b7c8739466",
+  "line": "pra-m-reseni",
+  "scene": "save",
+  "recipe": "352c1d3e3b46",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 393158,
+  "tagged": "[explaining] But only if you are sure of your solution.",
+  "createdAt": "2026-11-22T00:26:03.918Z",
+  "cut": [
+    3.37,
+    6.16
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "but only if you are sure of your solution.",
+    "ok": true
+  }
+}

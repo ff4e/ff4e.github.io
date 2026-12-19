@@ -1,0 +1,26 @@
+{
+  "take": "f24cdee265",
+  "line": "nog-v-smetiste0",
+  "scene": "heap-a",
+  "recipe": "75ebe5dfe589",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 195730,
+  "tagged": "[puzzled] This trash heap is weird...",
+  "createdAt": "2026-12-06T23:22:39.171Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "This trash heap is weird.",
+    "ok": true
+  }
+}

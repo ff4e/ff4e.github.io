@@ -1,0 +1,26 @@
+{
+  "take": "fb5c98a5c7",
+  "line": "bank-m-labolator1",
+  "scene": "intro-a",
+  "recipe": "96ffd42069e3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290927,
+  "tagged": "[curiously] This must be some kind of laboratory.",
+  "createdAt": "2026-12-07T11:58:46.497Z",
+  "cut": [
+    0,
+    2.73
+  ],
+  "dur": 2.67,
+  "check": {
+    "asr": "This must be some kind of laboratory.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "2cdd38ec32",
+  "line": "bar-m-rybka",
+  "scene": "fishy",
+  "recipe": "ab58d0e9f349",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 375169,
+  "tagged": "[puzzled] This fish looks familiar to me.",
+  "createdAt": "2026-12-06T23:34:41.520Z",
+  "cut": [
+    0,
+    2.55
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "This fish looks familiar to me.",
+    "ok": true
+  }
+}

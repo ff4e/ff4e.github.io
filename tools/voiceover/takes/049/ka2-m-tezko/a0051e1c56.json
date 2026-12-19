@@ -1,0 +1,26 @@
+{
+  "take": "a0051e1c56",
+  "line": "ka2-m-tezko",
+  "scene": "think",
+  "recipe": "edd69a332555",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 145533,
+  "tagged": "[doubtfully] Hmm... I don't think so.",
+  "createdAt": "2026-12-07T11:36:33.034Z",
+  "cut": [
+    4.37,
+    7.28
+  ],
+  "dur": 2.87,
+  "check": {
+    "asr": "Hmm, I don't think so.",
+    "ok": true
+  }
+}

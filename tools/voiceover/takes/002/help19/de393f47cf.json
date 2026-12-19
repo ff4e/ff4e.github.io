@@ -1,0 +1,26 @@
+{
+  "take": "de393f47cf",
+  "line": "help19",
+  "scene": "demo-5",
+  "recipe": "46e397ae03df",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 175343,
+  "tagged": "[explaining] We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
+  "createdAt": "2026-12-06T19:54:17.209Z",
+  "cut": [
+    8.2,
+    15.18
+  ],
+  "dur": 6.77,
+  "check": {
+    "asr": "We can push one object along the top of another we're holding, but we can't slide the bottom one along our backs.",
+    "ok": true
+  }
+}

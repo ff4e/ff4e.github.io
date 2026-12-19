@@ -1,0 +1,26 @@
+{
+  "take": "c61cb157b4",
+  "line": "ka2-m-posledni",
+  "scene": "chest-c",
+  "recipe": "6fa326436f7b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 806793,
+  "tagged": "[hopeful] Look, this room is almost the last one. Could the treasure really be in that chest?",
+  "createdAt": "2026-12-07T11:36:12.034Z",
+  "cut": [
+    0,
+    5.36
+  ],
+  "dur": 5.4,
+  "check": {
+    "asr": "Look, this room is almost the last one. Could the treasure really be in that chest?",
+    "ok": true
+  }
+}

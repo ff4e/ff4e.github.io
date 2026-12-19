@@ -1,0 +1,26 @@
+{
+  "take": "b14ebef2ea",
+  "line": "jo-m-1",
+  "scene": "jo-m-1",
+  "recipe": "a0b402163113",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 844846,
+  "tagged": "[happily] Yes!",
+  "createdAt": "2026-12-18T20:41:53.259Z",
+  "cut": [
+    0,
+    1.12
+  ],
+  "dur": 1.05,
+  "check": {
+    "asr": "Yes!",
+    "ok": true
+  }
+}

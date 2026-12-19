@@ -1,0 +1,26 @@
+{
+  "take": "f0c0dd297f",
+  "line": "dir-hs-konec3",
+  "scene": "hints-b",
+  "recipe": "5a723103a7bc",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 372760,
+  "tagged": "[proclaiming, slowly, savoring every word] smash that pillar by the exit.",
+  "createdAt": "2026-12-04T23:44:13.674Z",
+  "cut": [
+    10.27,
+    12.96
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "Smash that pillar by the exit.",
+    "ok": true
+  }
+}

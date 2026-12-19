@@ -1,0 +1,26 @@
+{
+  "take": "9d5e5c03b7",
+  "line": "dr-3-spravny",
+  "scene": "beard-1",
+  "recipe": "0fa311775009",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825853,
+  "tagged": "[gruffly] Real Vikings have beards.",
+  "createdAt": "2026-12-04T21:05:19.141Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.62,
+  "check": {
+    "asr": "Real Vikings have beards.",
+    "ok": true
+  }
+}

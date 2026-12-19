@@ -1,0 +1,26 @@
+{
+  "take": "61a7a6ff41",
+  "line": "kor-m-neniono",
+  "scene": "hole",
+  "recipe": "7e456a5f3314",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721747,
+  "tagged": "[disappointed] That's not what I had in mind...",
+  "createdAt": "2026-12-06T21:37:18.882Z",
+  "cut": [
+    0,
+    2.38
+  ],
+  "dur": 2.38,
+  "check": {
+    "asr": "That's not what I had in mind.",
+    "ok": true
+  }
+}

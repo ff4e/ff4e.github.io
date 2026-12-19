@@ -1,0 +1,26 @@
+{
+  "take": "e8eecd94bc",
+  "line": "zel-v-tvary",
+  "scene": "shapes-b",
+  "recipe": "69d789f9c59c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774840,
+  "tagged": "[musing] Where do so many bizarre shapes come from?",
+  "createdAt": "2026-12-06T21:43:26.046Z",
+  "cut": [
+    0,
+    2.95
+  ],
+  "dur": 2.98,
+  "check": {
+    "asr": "Where do so many bizarre shapes come from?",
+    "ok": true
+  }
+}

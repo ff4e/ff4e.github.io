@@ -1,0 +1,26 @@
+{
+  "take": "d22e7cbe62",
+  "line": "gr-m-zare1",
+  "scene": "grail-b",
+  "recipe": "447e57a4ecc2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 12244,
+  "tagged": "[insistently] Can't you see how it glows among the others?",
+  "createdAt": "2026-12-07T13:18:57.272Z",
+  "cut": [
+    1.94,
+    4.75
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "Can't you see how it glows among the others?",
+    "ok": true
+  }
+}

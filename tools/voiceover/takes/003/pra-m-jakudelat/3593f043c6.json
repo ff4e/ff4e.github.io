@@ -1,0 +1,26 @@
+{
+  "take": "3593f043c6",
+  "line": "pra-m-jakudelat",
+  "scene": "book",
+  "recipe": "097afa748e61",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27545,
+  "tagged": "[teasing] But we will NOT tell you how to do it.",
+  "createdAt": "2026-11-21T22:05:31.011Z",
+  "cut": [
+    8,
+    10.73
+  ],
+  "dur": 2.62,
+  "check": {
+    "asr": "But we will NOT tell you how to do it.",
+    "ok": true
+  }
+}

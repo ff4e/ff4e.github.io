@@ -1,0 +1,26 @@
+{
+  "take": "76bb31a5d3",
+  "line": "smrt-m-autorest",
+  "scene": "smrt-m-autorest",
+  "recipe": "9bdf84ce4e1e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 814840,
+  "tagged": "[determined] I'm not going to solve it alone. Don't bother restarting. I'll do it myself.",
+  "createdAt": "2026-12-18T16:42:15.271Z",
+  "cut": [
+    0,
+    4.64
+  ],
+  "dur": 4.62,
+  "check": {
+    "asr": "I'm not going to solve it alone. Don't bother restarting. I'll do it myself.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ca63f4c7a7",
+  "line": "disk-v-kriz",
+  "scene": "cross",
+  "recipe": "04a2195a2da7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 146094,
+  "tagged": "[darkly] Can you see that steel cross? It marks the grave of our hopes.",
+  "createdAt": "2026-12-07T13:38:05.265Z",
+  "cut": [
+    0,
+    4.3
+  ],
+  "dur": 4.4,
+  "check": {
+    "asr": "Can you see that steel cross? It marks the grave of our hopes.",
+    "ok": true
+  }
+}

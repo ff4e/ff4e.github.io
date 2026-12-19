@@ -1,0 +1,26 @@
+{
+  "take": "57c8516172",
+  "line": "ob-m-proc",
+  "scene": "ob-m-proc",
+  "recipe": "1130460d0ded",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 569899,
+  "tagged": "[whining] Why are we idle?",
+  "createdAt": "2026-12-18T16:44:13.785Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 1.95,
+  "check": {
+    "asr": "Why are we idle?",
+    "ok": true
+  }
+}

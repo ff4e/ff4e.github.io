@@ -1,0 +1,27 @@
+{
+  "take": "dfc903a5f6",
+  "line": "ch-r-nevsimej1",
+  "scene": "local",
+  "recipe": "2ab29de42385",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Don't listen to them, player. They are trying to be funny.",
+  "createdAt": "2026-12-18T16:32:42.200Z",
+  "cut": [
+    0,
+    3.97
+  ],
+  "dur": 3.97,
+  "check": {
+    "asr": "Don't listen to them, player. They are trying to be funny.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

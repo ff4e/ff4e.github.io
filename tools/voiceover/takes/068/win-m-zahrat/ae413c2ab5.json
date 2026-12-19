@@ -1,0 +1,26 @@
+{
+  "take": "ae413c2ab5",
+  "line": "win-m-zahrat",
+  "scene": "original-b",
+  "recipe": "9885b732b8dd",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979910,
+  "tagged": "[wistfully] But I'd like to play it sometime, anyway!",
+  "createdAt": "2026-12-07T13:25:49.522Z",
+  "cut": [
+    11.3,
+    14.32
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "But I'd like to play it sometime. Anyway.",
+    "ok": true
+  }
+}

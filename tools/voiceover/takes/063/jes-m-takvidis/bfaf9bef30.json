@@ -1,0 +1,26 @@
+{
+  "take": "bfaf9bef30",
+  "line": "jes-m-takvidis",
+  "scene": "here",
+  "recipe": "031d7c275fd6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 745581,
+  "tagged": "[warmly] You're here already!",
+  "createdAt": "2026-12-07T13:17:19.171Z",
+  "cut": [
+    0,
+    1.68
+  ],
+  "dur": 1.88,
+  "check": {
+    "asr": "You're here already!",
+    "ok": true
+  }
+}

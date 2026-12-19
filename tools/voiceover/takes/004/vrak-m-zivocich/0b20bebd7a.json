@@ -1,0 +1,26 @@
+{
+  "take": "0b20bebd7a",
+  "line": "vrak-m-zivocich",
+  "scene": "zivocich",
+  "recipe": "4a7473fb74c9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 74462,
+  "tagged": "[slightly annoyed] You are in the way, strange life form!",
+  "createdAt": "2026-11-22T00:34:02.519Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.78,
+  "check": {
+    "asr": "You are in the way, strange lifeform!",
+    "ok": true
+  }
+}

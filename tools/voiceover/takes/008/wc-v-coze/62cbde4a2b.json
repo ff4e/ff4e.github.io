@@ -1,0 +1,26 @@
+{
+  "take": "62cbde4a2b",
+  "line": "wc-v-coze",
+  "scene": "hrbitov",
+  "recipe": "b59961ee5ef6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 907899,
+  "tagged": "[puzzled] What do you mean?",
+  "createdAt": "2026-11-22T00:42:43.953Z",
+  "cut": [
+    4.44,
+    5.76
+  ],
+  "dur": 1.12,
+  "check": {
+    "asr": "What do you mean?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7163b71e94",
+  "line": "ch-v-robopes",
+  "scene": "robodog-a",
+  "recipe": "c125dc42f75b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 610942,
+  "tagged": "[awestruck] Look! That must be... ROBODOG!",
+  "createdAt": "2026-12-07T11:56:12.764Z",
+  "cut": [
+    0,
+    3.62
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "Look! That must be Robodog!",
+    "ok": true
+  }
+}

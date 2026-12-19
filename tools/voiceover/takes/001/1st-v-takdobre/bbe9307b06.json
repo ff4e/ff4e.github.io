@@ -1,0 +1,26 @@
+{
+  "take": "bbe9307b06",
+  "line": "1st-v-takdobre",
+  "scene": "tutorial@1st-v-takdobre",
+  "recipe": "b98c2afc2d40",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 83021,
+  "tagged": "[sighs] Okay.",
+  "createdAt": "2026-11-21T21:23:39.275Z",
+  "cut": [
+    3.25,
+    5.12
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "Okay.",
+    "ok": true
+  }
+}

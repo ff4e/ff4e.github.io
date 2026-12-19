@@ -1,0 +1,26 @@
+{
+  "take": "4b1027ac29",
+  "line": "lod-m-pravda0",
+  "scene": "intro-a",
+  "recipe": "a1bb8f867dee",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 715551,
+  "tagged": "[wryly] I think you're right for once.",
+  "createdAt": "2026-12-06T20:02:57.176Z",
+  "cut": [
+    4.26,
+    6.72
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "I think you're right for once.",
+    "ok": true
+  }
+}

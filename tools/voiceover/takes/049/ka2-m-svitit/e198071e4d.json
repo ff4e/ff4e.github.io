@@ -1,0 +1,26 @@
+{
+  "take": "e198071e4d",
+  "line": "ka2-m-svitit",
+  "scene": "lamp",
+  "recipe": "28f3ebeae140",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 180537,
+  "tagged": "[quietly] So, let's shed some light on it.",
+  "createdAt": "2026-12-07T11:36:36.817Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.6,
+  "check": {
+    "asr": "So, let's shed some light on it.",
+    "ok": true
+  }
+}

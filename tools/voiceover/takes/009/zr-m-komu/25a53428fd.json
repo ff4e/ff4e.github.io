@@ -1,0 +1,26 @@
+{
+  "take": "25a53428fd",
+  "line": "zr-m-komu",
+  "scene": "eyes",
+  "recipe": "e1d30206adba",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 365369,
+  "tagged": "[curious] Whose eyes are those?",
+  "createdAt": "2026-12-04T14:04:18.041Z",
+  "cut": [
+    0,
+    1.71
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "Whose eyes are those?",
+    "ok": true
+  }
+}

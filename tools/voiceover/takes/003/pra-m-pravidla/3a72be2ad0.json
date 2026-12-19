@@ -1,0 +1,26 @@
+{
+  "take": "3a72be2ad0",
+  "line": "pra-m-pravidla",
+  "scene": "start",
+  "recipe": "2976d27bf27b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253375,
+  "tagged": "[friendly] You know the rules already. Now you can put them into practice. We'll give you hints now and then.",
+  "createdAt": "2026-12-06T19:54:33.546Z",
+  "cut": [
+    0,
+    5.32
+  ],
+  "dur": 5.34,
+  "check": {
+    "asr": "You know the rules already. Now you can put them into practice. We'll give you hints now and then.",
+    "ok": true
+  }
+}

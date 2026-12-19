@@ -1,0 +1,26 @@
+{
+  "take": "3ec5de2c45",
+  "line": "zel-v-coto0",
+  "scene": "control-small-a",
+  "recipe": "4c118baffe7a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 671027,
+  "tagged": "[puzzled] Where are you swimming?",
+  "createdAt": "2026-12-06T21:42:39.810Z",
+  "cut": [
+    0,
+    1.67
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "Where are you swimming?",
+    "ok": true
+  }
+}

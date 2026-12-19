@@ -1,0 +1,26 @@
+{
+  "take": "25a53428fd",
+  "line": "zr-v-nevim",
+  "scene": "eyes",
+  "recipe": "3cc73d86015b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 365369,
+  "tagged": "[thoughtfully] I don't know. Maybe the periscope is connected to some other dimension.",
+  "createdAt": "2026-12-04T14:04:18.041Z",
+  "cut": [
+    1.71,
+    6.32
+  ],
+  "dur": 4.49,
+  "check": {
+    "asr": "I don't know. Maybe the periscope is connected to some other dimension.",
+    "ok": true
+  }
+}

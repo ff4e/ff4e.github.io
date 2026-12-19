@@ -1,0 +1,26 @@
+{
+  "take": "e1cfe17ba0",
+  "line": "zd1-m-tlac",
+  "scene": "intro-a",
+  "recipe": "78085aee8882",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 111862,
+  "tagged": "[dryly] Especially when we push them.",
+  "createdAt": "2026-12-06T20:05:13.216Z",
+  "cut": [
+    6.34,
+    8.48
+  ],
+  "dur": 2.11,
+  "check": {
+    "asr": "especially when we push them.",
+    "ok": true
+  }
+}

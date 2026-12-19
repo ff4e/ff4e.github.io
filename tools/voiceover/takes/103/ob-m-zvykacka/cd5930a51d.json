@@ -1,0 +1,26 @@
+{
+  "take": "cd5930a51d",
+  "line": "ob-m-zvykacka",
+  "scene": "ob-m-zvykacka",
+  "recipe": "b0b1e2cb9809",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 670046,
+  "tagged": "[surprised] What, done already? But this chewing gum still tastes great.",
+  "createdAt": "2026-12-18T16:46:03.811Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 4.17,
+  "check": {
+    "asr": "What? Done already? But this chewing gum still tastes great!",
+    "ok": true
+  }
+}

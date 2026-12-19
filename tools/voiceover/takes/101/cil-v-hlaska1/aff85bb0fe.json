@@ -1,0 +1,26 @@
+{
+  "take": "aff85bb0fe",
+  "line": "cil-v-hlaska1",
+  "scene": "cil-v-hlaska1",
+  "recipe": "b2849be138b1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 456887,
+  "tagged": "[reproachfully] We haven't fulfilled our mission yet.",
+  "createdAt": "2026-12-18T16:39:02.803Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "We haven't fulfilled our mission yet.",
+    "ok": true
+  }
+}

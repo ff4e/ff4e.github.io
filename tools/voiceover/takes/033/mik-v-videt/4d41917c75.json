@@ -1,0 +1,26 @@
+{
+  "take": "4d41917c75",
+  "line": "mik-v-videt",
+  "scene": "eyes",
+  "recipe": "40987d2b355e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 728371,
+  "tagged": "[slyly] The better to see you with.",
+  "createdAt": "2026-12-06T21:34:48.836Z",
+  "cut": [
+    3.42,
+    5.44
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "the better to see you with.",
+    "ok": true
+  }
+}

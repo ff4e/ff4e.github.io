@@ -1,0 +1,26 @@
+{
+  "take": "3f1bb7737a",
+  "line": "dir-m-rada0",
+  "scene": "replies-early",
+  "recipe": "4e238ef93dfe",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 647269,
+  "tagged": "[annoyed] Keep your advice to yourself.",
+  "createdAt": "2026-12-06T20:07:09.179Z",
+  "cut": [
+    0,
+    1.87
+  ],
+  "dur": 2.05,
+  "check": {
+    "asr": "Keep your advice to yourself.",
+    "ok": true
+  }
+}

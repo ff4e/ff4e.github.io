@@ -1,0 +1,26 @@
+{
+  "take": "461eda2543",
+  "line": "ob-v-covsechno",
+  "scene": "m-vsechno",
+  "recipe": "0c49756736da",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 855006,
+  "tagged": "[baffled] What, everything?",
+  "createdAt": "2026-12-18T16:46:23.469Z",
+  "cut": [
+    2.24,
+    3.89
+  ],
+  "dur": 1.6,
+  "check": {
+    "asr": "What? Everything?",
+    "ok": true
+  }
+}

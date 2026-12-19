@@ -1,0 +1,26 @@
+{
+  "take": "9e8ecd4701",
+  "line": "tet-v-uprava",
+  "scene": "idea-b",
+  "recipe": "61b7e4239268",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 663598,
+  "tagged": "[seriously] I think a little patch to the code would let the player enjoy some original Tetris.",
+  "createdAt": "2026-12-07T13:20:38.652Z",
+  "cut": [
+    7.17,
+    11.86
+  ],
+  "dur": 4.54,
+  "check": {
+    "asr": "I think a little patch to the code would let the player enjoy some original Tetris.",
+    "ok": true
+  }
+}

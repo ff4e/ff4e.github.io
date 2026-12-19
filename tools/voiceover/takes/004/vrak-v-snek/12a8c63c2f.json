@@ -1,0 +1,26 @@
+{
+  "take": "12a8c63c2f",
+  "line": "vrak-v-snek",
+  "scene": "snail-left",
+  "recipe": "d5ba3729c937",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 841016,
+  "tagged": "Could you push that snail over to me?",
+  "createdAt": "2026-12-06T19:56:32.492Z",
+  "cut": [
+    0,
+    2.12
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "Could you push that snail over to me?",
+    "ok": true
+  }
+}

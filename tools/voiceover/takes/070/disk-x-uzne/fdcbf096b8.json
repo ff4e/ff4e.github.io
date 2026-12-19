@@ -1,0 +1,26 @@
+{
+  "take": "fdcbf096b8",
+  "line": "disk-x-uzne",
+  "scene": "cockroach-c",
+  "recipe": "9dac8d7f9a7c",
+  "model": "eleven_v4",
+  "speaker": "disk-cockroach",
+  "voiceVersion": 1,
+  "voiceId": "NTujrbmsvGHd239sQ7zT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 942892,
+  "tagged": "[grumpily] Leave me alone!",
+  "createdAt": "2026-12-18T16:14:57.977Z",
+  "cut": [
+    0,
+    1.42
+  ],
+  "dur": 1.51,
+  "check": {
+    "asr": "Leave me alone!",
+    "ok": true
+  }
+}

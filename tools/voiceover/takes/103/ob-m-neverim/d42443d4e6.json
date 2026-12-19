@@ -1,0 +1,26 @@
+{
+  "take": "d42443d4e6",
+  "line": "ob-m-neverim",
+  "scene": "ob-m-neverim",
+  "recipe": "fa978a754f99",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 976333,
+  "tagged": "[gloomily] I don't believe we can make it...",
+  "createdAt": "2026-12-18T16:42:27.554Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.24,
+  "check": {
+    "asr": "I don't believe we can make it.",
+    "ok": true
+  }
+}

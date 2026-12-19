@@ -1,0 +1,26 @@
+{
+  "take": "7c87432573",
+  "line": "bl-m-koral0",
+  "scene": "coral-a",
+  "recipe": "3e336eeb23d8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 711199,
+  "tagged": "[puzzled] This is a very strange coral.",
+  "createdAt": "2026-12-06T21:30:21.603Z",
+  "cut": [
+    0,
+    2.59
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "This is a very strange coral.",
+    "ok": true
+  }
+}

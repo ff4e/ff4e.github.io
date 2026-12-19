@@ -1,0 +1,26 @@
+{
+  "take": "7163b71e94",
+  "line": "ch-m-odpoved0",
+  "scene": "robodog-a",
+  "recipe": "776c408e5028",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 610942,
+  "tagged": "[excitedly] Including the Cuban missile crisis and Nostradamus' prophecies.",
+  "createdAt": "2026-12-07T11:56:12.764Z",
+  "cut": [
+    8.05,
+    12.16
+  ],
+  "dur": 4.11,
+  "check": {
+    "asr": "including the Cuban Missile Crisis and Nostradamus' prophecies.",
+    "ok": true
+  }
+}

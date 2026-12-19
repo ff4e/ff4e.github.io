@@ -1,0 +1,26 @@
+{
+  "take": "1f4edfc3a9",
+  "line": "bl-m-snecku0",
+  "scene": "rhyme",
+  "recipe": "6c2b26d0b934",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 132468,
+  "tagged": "[sing-song] Shalimuddy, shalimuddy, put your horns out...",
+  "createdAt": "2026-12-06T21:30:45.910Z",
+  "cut": [
+    0,
+    4.24
+  ],
+  "dur": 4.34,
+  "check": {
+    "asr": "Shally Moody, Shally Moody, put your horns out!",
+    "ok": true
+  }
+}

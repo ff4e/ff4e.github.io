@@ -1,0 +1,26 @@
+{
+  "take": "e72699689c",
+  "line": "vrak-m-naco",
+  "scene": "keep-b",
+  "recipe": "540ddf29263c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 867639,
+  "tagged": "[incredulous] Why do you need so many books?",
+  "createdAt": "2026-12-06T19:55:50.048Z",
+  "cut": [
+    4.87,
+    7.07
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "Why do you need so many books?",
+    "ok": true
+  }
+}

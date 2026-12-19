@@ -1,0 +1,26 @@
+{
+  "take": "490b3c85d0",
+  "line": "d1-2-brb1",
+  "scene": "stop-b",
+  "recipe": "594c016821e8",
+  "model": "eleven_v4",
+  "speaker": "band-keys2",
+  "voiceVersion": 2,
+  "voiceId": "uEbe5uGpj2VYKB4bbH2o",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721489,
+  "tagged": "[wearily] Again?",
+  "createdAt": "2026-12-04T21:04:23.568Z",
+  "cut": [
+    5.27,
+    6.66
+  ],
+  "dur": 1.42,
+  "check": {
+    "asr": "Again?",
+    "ok": true
+  }
+}

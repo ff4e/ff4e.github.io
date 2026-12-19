@@ -1,0 +1,26 @@
+{
+  "take": "5a2e12d3d8",
+  "line": "re-v-koraly0",
+  "scene": "corals-a",
+  "recipe": "732e644add81",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 164318,
+  "tagged": "[amazed] I have never seen such violet corals.",
+  "createdAt": "2026-12-06T21:28:44.774Z",
+  "cut": [
+    0,
+    3.52
+  ],
+  "dur": 3.48,
+  "check": {
+    "asr": "I have never seen such violet corals!",
+    "ok": true
+  }
+}

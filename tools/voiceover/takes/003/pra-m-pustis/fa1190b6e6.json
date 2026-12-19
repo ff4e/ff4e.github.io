@@ -1,0 +1,26 @@
+{
+  "take": "fa1190b6e6",
+  "line": "pra-m-pustis",
+  "scene": "soup",
+  "recipe": "3d426e9d1b12",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135762,
+  "tagged": "[worried] If you drop this and I stay here, I will never get out.",
+  "createdAt": "2026-12-06T19:55:07.508Z",
+  "cut": [
+    2.01,
+    5.86
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "If you drop this and I stay here, I will never get out.",
+    "ok": true
+  }
+}

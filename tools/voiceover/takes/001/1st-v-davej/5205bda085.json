@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-v-davej",
+  "scene": "tutorial",
+  "recipe": "db8352ce469d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[serious, warning] And be careful not to hurt us. [ominous] If you drop something on us or...",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    28.44,
+    33.09
+  ],
+  "dur": 4.8,
+  "check": {
+    "asr": "and be careful not to hurt us. If you drop something on us or...",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

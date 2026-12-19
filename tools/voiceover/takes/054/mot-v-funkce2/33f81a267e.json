@@ -1,0 +1,26 @@
+{
+  "take": "33f81a267e",
+  "line": "mot-v-funkce2",
+  "scene": "tech-c",
+  "recipe": "05bb57bb12fd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 966846,
+  "tagged": "[wryly] We should be happy that we can't switch anything on here.",
+  "createdAt": "2026-12-07T11:52:50.062Z",
+  "cut": [
+    2.91,
+    6.16
+  ],
+  "dur": 3.19,
+  "check": {
+    "asr": "We should be happy that we can't switch anything on here.",
+    "ok": true
+  }
+}

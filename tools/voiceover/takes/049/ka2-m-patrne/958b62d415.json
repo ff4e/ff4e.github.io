@@ -1,0 +1,26 @@
+{
+  "take": "958b62d415",
+  "line": "ka2-m-patrne",
+  "scene": "skeletons",
+  "recipe": "93eff6d8c972",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 571378,
+  "tagged": "[lecturing] They probably live on land. These skeletons are what you get when you stuff the ocean with creatures that don't belong there.",
+  "createdAt": "2026-12-07T11:36:28.299Z",
+  "cut": [
+    3.72,
+    10.8
+  ],
+  "dur": 7.17,
+  "check": {
+    "asr": "They probably live on land. These skeletons are what you get when you stuff the ocean with creatures that don't belong there.",
+    "ok": true
+  }
+}

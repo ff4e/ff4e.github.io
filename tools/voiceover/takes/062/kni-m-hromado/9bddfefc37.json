@@ -1,0 +1,26 @@
+{
+  "take": "9bddfefc37",
+  "line": "kni-m-hromado",
+  "scene": "bulk",
+  "recipe": "edb62a3e3715",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 346969,
+  "tagged": "[irritated] Cut it out, you heap of muscles and fins, will you?",
+  "createdAt": "2026-12-07T13:14:46.723Z",
+  "cut": [
+    10.89,
+    14.25
+  ],
+  "dur": 3.28,
+  "check": {
+    "asr": "Cut it out, you heap of muscles and fins, will you?",
+    "ok": true
+  }
+}

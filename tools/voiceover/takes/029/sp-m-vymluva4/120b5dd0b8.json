@@ -1,0 +1,26 @@
+{
+  "take": "120b5dd0b8",
+  "line": "sp-m-vymluva4",
+  "scene": "excuse-e",
+  "recipe": "729a4724ebdb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 101906,
+  "tagged": "[excitedly] We could say that a volcano erupted on the island.",
+  "createdAt": "2026-12-06T21:23:36.284Z",
+  "cut": [
+    2.37,
+    5.84
+  ],
+  "dur": 3.23,
+  "check": {
+    "asr": "We could say that a volcano erupted on the island!",
+    "ok": true
+  }
+}

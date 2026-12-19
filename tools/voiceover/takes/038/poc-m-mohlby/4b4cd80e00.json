@@ -1,0 +1,26 @@
+{
+  "take": "4b4cd80e00",
+  "line": "poc-m-mohlby",
+  "scene": "data",
+  "recipe": "c75d7a64212c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 997949,
+  "tagged": "[thoughtfully] This could be it.",
+  "createdAt": "2026-12-06T21:45:35.623Z",
+  "cut": [
+    4.75,
+    6.39
+  ],
+  "dur": 1.44,
+  "check": {
+    "asr": "This could be it.",
+    "ok": true
+  }
+}

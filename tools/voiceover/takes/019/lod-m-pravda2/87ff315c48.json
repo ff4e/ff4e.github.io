@@ -1,0 +1,26 @@
+{
+  "take": "87ff315c48",
+  "line": "lod-m-pravda2",
+  "scene": "intro-c",
+  "recipe": "63b270faeec3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 518171,
+  "tagged": "[quietly] Yes, it is shocking.",
+  "createdAt": "2026-12-04T22:13:14.506Z",
+  "cut": [
+    3.86,
+    6.24
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "Yes, it is shocking.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "71dcb955e0",
+  "line": "zx-v-pamet",
+  "scene": "thinking",
+  "recipe": "fd1f98e894b1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829296,
+  "tagged": "[musing] Well, I just realized our animations wouldn't even fit in the ZX Spectrum's RAM, let alone a game like this.",
+  "createdAt": "2026-12-07T13:22:03.162Z",
+  "cut": [
+    1.99,
+    9.6
+  ],
+  "dur": 7.3,
+  "check": {
+    "asr": "Well, I just realized our animations wouldn't even fit in the ZX Spectrum's RAM, let alone a game like this.",
+    "ok": true
+  }
+}

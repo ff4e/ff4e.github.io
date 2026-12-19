@@ -1,0 +1,26 @@
+{
+  "take": "2f4c821e28",
+  "line": "pt1-v-pryc1",
+  "scene": "chase-b",
+  "recipe": "1364018029b8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 190095,
+  "tagged": "[a little impatient] Stop thinking about it. Move your fins and let's get out of here!",
+  "createdAt": "2026-12-06T19:58:20.906Z",
+  "cut": [
+    2.55,
+    6.32
+  ],
+  "dur": 3.71,
+  "check": {
+    "asr": "Stop thinking about it! Move your fins and let's get out of here!",
+    "ok": true
+  }
+}

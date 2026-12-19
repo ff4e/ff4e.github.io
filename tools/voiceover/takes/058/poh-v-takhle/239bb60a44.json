@@ -1,0 +1,26 @@
+{
+  "take": "239bb60a44",
+  "line": "poh-v-takhle",
+  "scene": "intro-a",
+  "recipe": "9cdeaa349d21",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 6213,
+  "tagged": "[realizing] So that's how it is!",
+  "createdAt": "2026-12-07T12:01:33.724Z",
+  "cut": [
+    0,
+    1.83
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "So that's how it is.",
+    "ok": true
+  }
+}

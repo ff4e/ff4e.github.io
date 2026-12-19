@@ -1,0 +1,26 @@
+{
+  "take": "926dfa70e5",
+  "line": "kor-v-lezekrkem",
+  "scene": "fed-up-a",
+  "recipe": "f86969c7feff",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 198172,
+  "tagged": "[wearily] I'm sick and tired of it...",
+  "createdAt": "2026-12-06T21:37:02.690Z",
+  "cut": [
+    2.73,
+    5.2
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "I'm sick and tired of it.",
+    "ok": true
+  }
+}

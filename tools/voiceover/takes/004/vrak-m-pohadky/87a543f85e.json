@@ -1,0 +1,26 @@
+{
+  "take": "87a543f85e",
+  "line": "vrak-m-pohadky",
+  "scene": "toss-a",
+  "recipe": "32f4a59a123a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970902,
+  "tagged": "[indignant] Never! My favourite fairy-tales!",
+  "createdAt": "2026-12-06T19:56:13.593Z",
+  "cut": [
+    10.58,
+    13.68
+  ],
+  "dur": 3.06,
+  "check": {
+    "asr": "Never! My favorite fairy tales!",
+    "ok": true
+  }
+}

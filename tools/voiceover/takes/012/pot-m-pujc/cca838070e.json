@@ -1,0 +1,26 @@
+{
+  "take": "cca838070e",
+  "line": "pot-m-pujc",
+  "scene": "hat-d",
+  "recipe": "ddb6a616ea9f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 117249,
+  "tagged": "[delighted] That's some hat! Can I borrow it?",
+  "createdAt": "2026-12-04T14:14:50.121Z",
+  "cut": [
+    0,
+    2.9
+  ],
+  "dur": 2.89,
+  "check": {
+    "asr": "That's some hat! Can I borrow it?",
+    "ok": true
+  }
+}

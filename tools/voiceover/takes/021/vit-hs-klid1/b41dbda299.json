@@ -1,0 +1,26 @@
+{
+  "take": "b41dbda299",
+  "line": "vit-hs-klid1",
+  "scene": "calm",
+  "recipe": "a7f4906272e0",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464867,
+  "tagged": "[proclaiming soothingly, slowly, savoring every word] Citizens... please remain calm.",
+  "createdAt": "2026-12-04T23:39:00.105Z",
+  "cut": [
+    0,
+    3.75
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "Citizens, please remain calm.",
+    "ok": true
+  }
+}

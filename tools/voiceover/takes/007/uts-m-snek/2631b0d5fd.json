@@ -1,0 +1,26 @@
+{
+  "take": "2631b0d5fd",
+  "line": "uts-m-snek",
+  "scene": "snek",
+  "recipe": "c8382fcf73ba",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 504725,
+  "tagged": "[eagerly] Now we can drop the snail on the mattress.",
+  "createdAt": "2026-11-22T00:40:02.916Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "Now we can drop the snail on the mattress!",
+    "ok": true
+  }
+}

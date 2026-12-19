@@ -1,0 +1,26 @@
+{
+  "take": "eb32f8102e",
+  "line": "del-v-dve",
+  "scene": "decks",
+  "recipe": "0e00e4694a99",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 81807,
+  "tagged": "[reverently] See? This ship had two gun decks. It must have been a man-of-war. The acrid smell of gunpowder still seems to linger in the air...",
+  "createdAt": "2026-12-06T23:43:18.022Z",
+  "cut": [
+    0,
+    9.31
+  ],
+  "dur": 9.2,
+  "check": {
+    "asr": "See? This ship had two gun decks. It must have been a man of war. The acrid smell of gunpowder still seems to linger in the air.",
+    "ok": true
+  }
+}

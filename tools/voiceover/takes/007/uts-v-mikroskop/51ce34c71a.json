@@ -1,0 +1,26 @@
+{
+  "take": "51ce34c71a",
+  "line": "uts-v-mikroskop",
+  "scene": "corals",
+  "recipe": "e5aae9fed457",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 56355,
+  "tagged": "[doubtfully] Don't we need a microscope to investigate corals?",
+  "createdAt": "2026-11-22T00:39:47.723Z",
+  "cut": [
+    5.54,
+    8.57
+  ],
+  "dur": 2.92,
+  "check": {
+    "asr": "Don't we need a microscope to investigate corals?",
+    "ok": true
+  }
+}

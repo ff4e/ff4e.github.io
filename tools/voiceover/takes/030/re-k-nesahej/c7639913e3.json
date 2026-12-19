@@ -1,0 +1,26 @@
+{
+  "take": "c7639913e3",
+  "line": "re-k-nesahej",
+  "scene": "crab",
+  "recipe": "97e8cbf8acc2",
+  "model": "eleven_v4",
+  "speaker": "sleepy-crab",
+  "voiceVersion": 1,
+  "voiceId": "9lLx4azyl8Jja2x4ksQv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611321,
+  "tagged": "[snapping] Don't touch me!",
+  "createdAt": "2026-12-06T22:00:43.910Z",
+  "cut": [
+    6.95,
+    8.34
+  ],
+  "dur": 1.42,
+  "check": {
+    "asr": "Don't touch me!",
+    "ok": true
+  }
+}

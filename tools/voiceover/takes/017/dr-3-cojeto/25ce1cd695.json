@@ -1,0 +1,26 @@
+{
+  "take": "25ce1cd695",
+  "line": "dr-3-cojeto",
+  "scene": "beard-2",
+  "recipe": "66ec9a42eeb0",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810901,
+  "tagged": "[disapproving] What kind of fad is that? Braids? For crying out loud.",
+  "createdAt": "2026-12-04T21:05:27.972Z",
+  "cut": [
+    0,
+    5.08
+  ],
+  "dur": 4.99,
+  "check": {
+    "asr": "What kind of fad is that? Braids? For crying out loud!",
+    "ok": true
+  }
+}

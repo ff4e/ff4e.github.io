@@ -1,0 +1,26 @@
+{
+  "take": "a627b1c61f",
+  "line": "pot-v-plav",
+  "scene": "below-b",
+  "recipe": "5111c0a99c0e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 559229,
+  "tagged": "[dryly] Stop talking and swim. Old ship interiors are highly interesting places.",
+  "createdAt": "2026-12-04T14:15:15.790Z",
+  "cut": [
+    1.92,
+    7.2
+  ],
+  "dur": 5.23,
+  "check": {
+    "asr": "Stop talking and swim. Old ship interiors are highly interesting places.",
+    "ok": true
+  }
+}

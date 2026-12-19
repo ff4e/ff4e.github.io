@@ -1,0 +1,26 @@
+{
+  "take": "e8101ac4c7",
+  "line": "odp-v-kachna",
+  "scene": "duck-b",
+  "recipe": "060d31293549",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 883863,
+  "tagged": "[suspiciously] Doesn't this duck look suspicious to you?",
+  "createdAt": "2026-12-06T23:26:13.973Z",
+  "cut": [
+    0,
+    2.76
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "Doesn't this duck look suspicious to you?",
+    "ok": true
+  }
+}

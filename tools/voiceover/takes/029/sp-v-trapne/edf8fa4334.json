@@ -1,0 +1,26 @@
+{
+  "take": "edf8fa4334",
+  "line": "sp-v-trapne",
+  "scene": "intro-a",
+  "recipe": "4b3fcf930d34",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 459763,
+  "tagged": "[dryly] Embarrassing blunder.",
+  "createdAt": "2026-12-06T21:21:51.370Z",
+  "cut": [
+    9.99,
+    12
+  ],
+  "dur": 1.82,
+  "check": {
+    "asr": "embarrassing blunder.",
+    "ok": true
+  }
+}

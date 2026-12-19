@@ -1,0 +1,26 @@
+{
+  "take": "df5255fcff",
+  "line": "disk-v-mas",
+  "scene": "laptop-a",
+  "recipe": "69e8247f0b93",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 151549,
+  "tagged": "[mildly] Why not? Where is it?",
+  "createdAt": "2026-12-07T13:38:11.093Z",
+  "cut": [
+    3.79,
+    5.76
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "Why not? Where is it?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "174aa764e3",
+  "line": "ob-v-jit1",
+  "scene": "ob-v-jit1",
+  "recipe": "11b026c8be18",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 840822,
+  "tagged": "[encouragingly] There is a solution, only we cannot see it.",
+  "createdAt": "2026-12-18T16:42:49.902Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.43,
+  "check": {
+    "asr": "There is a solution. Only we cannot see it.",
+    "ok": true
+  }
+}

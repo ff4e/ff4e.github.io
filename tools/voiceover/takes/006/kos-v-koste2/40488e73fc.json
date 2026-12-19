@@ -1,0 +1,26 @@
+{
+  "take": "40488e73fc",
+  "line": "kos-v-koste2",
+  "scene": "koste2",
+  "recipe": "8238aa6daed5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 947965,
+  "tagged": "[politely] Could you please hand me that broom? [dryly] And try not to drop it on my head.",
+  "createdAt": "2026-11-22T00:37:50.227Z",
+  "cut": [
+    0,
+    4.32
+  ],
+  "dur": 4.27,
+  "check": {
+    "asr": "Could you please hand me that broom and try not to drop it on my head?",
+    "ok": true
+  }
+}

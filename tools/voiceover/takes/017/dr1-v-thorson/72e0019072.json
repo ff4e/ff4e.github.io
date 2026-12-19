@@ -1,0 +1,26 @@
+{
+  "take": "72e0019072",
+  "line": "dr1-v-thorson",
+  "scene": "intro-b",
+  "recipe": "a43a073829e7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 593567,
+  "tagged": "It is even possible it belonged to Thorson the Hard.",
+  "createdAt": "2026-12-04T14:52:49.905Z",
+  "cut": [
+    6.6,
+    9.67
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "It is even possible it belonged to Thorson the Hard.",
+    "ok": true
+  }
+}

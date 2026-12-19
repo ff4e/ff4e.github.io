@@ -1,0 +1,26 @@
+{
+  "take": "fd2518a65b",
+  "line": "1st-m-pockej",
+  "scene": "intro@1st-m-pockej",
+  "recipe": "941b396f73e1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 482901,
+  "tagged": "[urgent] Wait! I'm going with you!",
+  "createdAt": "2026-11-21T23:46:37.647Z",
+  "cut": [
+    1.86,
+    3.92
+  ],
+  "dur": 1.87,
+  "check": {
+    "asr": "Wait! I'm going with you!",
+    "ok": true
+  }
+}

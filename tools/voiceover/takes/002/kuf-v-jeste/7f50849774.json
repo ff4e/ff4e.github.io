@@ -1,0 +1,26 @@
+{
+  "take": "7f50849774",
+  "line": "kuf-v-jeste",
+  "scene": "again",
+  "recipe": "e555be11b297",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154902,
+  "tagged": "[casually] Should we watch it again?",
+  "createdAt": "2026-11-21T21:55:30.187Z",
+  "cut": [
+    0,
+    1.45
+  ],
+  "dur": 1.48,
+  "check": {
+    "asr": "Should we watch it again?",
+    "ok": true
+  }
+}

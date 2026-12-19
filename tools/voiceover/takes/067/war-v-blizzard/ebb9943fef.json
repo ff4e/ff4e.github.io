@@ -1,0 +1,26 @@
+{
+  "take": "ebb9943fef",
+  "line": "war-v-blizzard",
+  "scene": "blizzard",
+  "recipe": "2d8933ab0944",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896977,
+  "tagged": "[formally] The makers of this game would like to express their admiration for Blizzard Entertainment and wish it many more successful games.",
+  "createdAt": "2026-12-07T13:23:59.207Z",
+  "cut": [
+    0,
+    6.86
+  ],
+  "dur": 6.86,
+  "check": {
+    "asr": "The makers of this game would like to express their admiration for Blizzard Entertainment and wish it many more successful games.",
+    "ok": true
+  }
+}

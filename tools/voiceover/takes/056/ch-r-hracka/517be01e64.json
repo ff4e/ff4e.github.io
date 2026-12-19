@@ -1,0 +1,27 @@
+{
+  "take": "517be01e64",
+  "line": "ch-r-hracka",
+  "scene": "local",
+  "recipe": "b07b6c167876",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "I am but a humble cybernetic toy.",
+  "createdAt": "2026-12-18T16:32:43.319Z",
+  "cut": [
+    0,
+    2.72
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "I am but a humble cybernetic toy.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

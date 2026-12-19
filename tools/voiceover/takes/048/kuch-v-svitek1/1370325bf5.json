@@ -1,0 +1,26 @@
+{
+  "take": "1370325bf5",
+  "line": "kuch-v-svitek1",
+  "scene": "scroll-b",
+  "recipe": "a1f38ebdad20",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 569228,
+  "tagged": "[intrigued] There must be some culinary secret on that parchment.",
+  "createdAt": "2026-12-06T23:45:57.390Z",
+  "cut": [
+    0,
+    3.42
+  ],
+  "dur": 3.37,
+  "check": {
+    "asr": "There must be some culinary secret on that parchment.",
+    "ok": true
+  }
+}

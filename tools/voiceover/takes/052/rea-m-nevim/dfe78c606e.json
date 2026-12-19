@@ -1,0 +1,26 @@
+{
+  "take": "dfe78c606e",
+  "line": "rea-m-nevim",
+  "scene": "pink",
+  "recipe": "8f6755c2498d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824499,
+  "tagged": "[disgusted] I have no idea, but it's disgusting.",
+  "createdAt": "2026-12-07T11:48:37.507Z",
+  "cut": [
+    4.65,
+    8.08
+  ],
+  "dur": 3.34,
+  "check": {
+    "asr": "I have no idea, but it's disgusting!",
+    "ok": true
+  }
+}

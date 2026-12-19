@@ -1,0 +1,26 @@
+{
+  "take": "1980c4fb93",
+  "line": "pot-m-dik",
+  "scene": "hat-a",
+  "recipe": "8fe98a7b1a28",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 657693,
+  "tagged": "[pleased] Thanks, you too.",
+  "createdAt": "2026-12-04T14:14:31.302Z",
+  "cut": [
+    1.5,
+    3.25
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "Thanks, you too!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "097ac17bca",
+  "line": "bank-v-pokusy2",
+  "scene": "intro-b",
+  "recipe": "3e89c2162941",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752656,
+  "tagged": "[warily] I think someone's running some rather suspicious experiments here.",
+  "createdAt": "2026-12-07T11:58:51.405Z",
+  "cut": [
+    4.06,
+    8.16
+  ],
+  "dur": 3.94,
+  "check": {
+    "asr": "I think someone's running some rather suspicious experiments here.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "2b54f33a1c",
+  "line": "help2",
+  "scene": "demo-1",
+  "recipe": "8c4770dbfa56",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294970,
+  "tagged": "[matter-of-fact] Before we go into the workshop, let's save the game. Just press F2.",
+  "createdAt": "2026-12-06T19:53:44.097Z",
+  "cut": [
+    7.48,
+    12.11
+  ],
+  "dur": 4.42,
+  "check": {
+    "asr": "Before we go into the workshop, let's save the game. Just press F2.",
+    "ok": true
+  }
+}

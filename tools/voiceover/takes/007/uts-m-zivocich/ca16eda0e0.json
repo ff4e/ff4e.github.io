@@ -1,0 +1,26 @@
+{
+  "take": "ca16eda0e0",
+  "line": "uts-m-zivocich",
+  "scene": "corals",
+  "recipe": "ad3a43ad9bbf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 56358,
+  "tagged": "[conceding] Yes, they are small. But there could be other life forms.",
+  "createdAt": "2026-12-06T19:57:26.888Z",
+  "cut": [
+    8.18,
+    12.77
+  ],
+  "dur": 4.49,
+  "check": {
+    "asr": "Yes, they are small, but there could be other life forms.",
+    "ok": true
+  }
+}

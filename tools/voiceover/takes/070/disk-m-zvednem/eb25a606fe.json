@@ -1,0 +1,26 @@
+{
+  "take": "eb25a606fe",
+  "line": "disk-m-zvednem",
+  "scene": "lift",
+  "recipe": "5347e716dc5b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 350184,
+  "tagged": "[anxiously] How do you think we can lift it?",
+  "createdAt": "2026-12-07T13:37:59.764Z",
+  "cut": [
+    0,
+    2.19
+  ],
+  "dur": 2.07,
+  "check": {
+    "asr": "How do you think we can lift it?",
+    "ok": true
+  }
+}

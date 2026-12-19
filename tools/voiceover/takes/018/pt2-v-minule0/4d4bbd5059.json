@@ -1,0 +1,26 @@
+{
+  "take": "4d4bbd5059",
+  "line": "pt2-v-minule0",
+  "scene": "harder",
+  "recipe": "6ec27577c300",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 975490,
+  "tagged": "[a little grim] It won't be as easy as last time.",
+  "createdAt": "2026-12-06T20:02:52.603Z",
+  "cut": [
+    0,
+    2.47
+  ],
+  "dur": 2.29,
+  "check": {
+    "asr": "It won't be as easy as last time.",
+    "ok": true
+  }
+}

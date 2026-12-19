@@ -1,0 +1,26 @@
+{
+  "take": "57e0d5fdcd",
+  "line": "disk-v-nane",
+  "scene": "laptop-b",
+  "recipe": "3d9505f2b7b4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 304202,
+  "tagged": "[sarcastically] Suit yourself. Show us how you're going to do it, then.",
+  "createdAt": "2026-12-07T13:38:18.210Z",
+  "cut": [
+    7.25,
+    10.08
+  ],
+  "dur": 2.88,
+  "check": {
+    "asr": "Suit yourself. Show us how you're going to do it then.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "028437a060",
+  "line": "b2-h",
+  "scene": "call-b2-h8",
+  "recipe": "6f9baf01ed0b",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 733449,
+  "tagged": "[calling out] H...",
+  "createdAt": "2026-12-07T13:50:56.731Z",
+  "cut": [
+    0,
+    0.94
+  ],
+  "dur": 0.87,
+  "check": {
+    "asr": "H!",
+    "ok": true
+  }
+}

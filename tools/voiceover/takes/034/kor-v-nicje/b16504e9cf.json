@@ -1,0 +1,26 @@
+{
+  "take": "b16504e9cf",
+  "line": "kor-v-nicje",
+  "scene": "sleep",
+  "recipe": "3e20d38311e3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 822416,
+  "tagged": "[ominously] ...nothing can wake them up...",
+  "createdAt": "2026-12-06T21:36:24.970Z",
+  "cut": [
+    9.67,
+    11.65
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "Nothing can wake them up.",
+    "ok": true
+  }
+}

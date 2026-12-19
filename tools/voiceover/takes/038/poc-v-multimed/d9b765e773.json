@@ -1,0 +1,26 @@
+{
+  "take": "d9b765e773",
+  "line": "poc-v-multimed",
+  "scene": "prize",
+  "recipe": "40a9d792e74d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 271323,
+  "tagged": "[indignantly] Surely not! This is no powerful multimedia computer. This is just an XT machine with a twelve-inch display.",
+  "createdAt": "2026-12-06T21:45:25.722Z",
+  "cut": [
+    3.04,
+    10.57
+  ],
+  "dur": 7.44,
+  "check": {
+    "asr": "Surely not! This is no powerful multimedia computer. This is just an XT machine with a 12-inch display.",
+    "ok": true
+  }
+}

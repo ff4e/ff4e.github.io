@@ -1,0 +1,26 @@
+{
+  "take": "7f50849774",
+  "line": "kuf-v-restart",
+  "scene": "again",
+  "recipe": "9c4eff7747a5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154902,
+  "tagged": "[deadpan] We could restart the level.",
+  "createdAt": "2026-11-21T21:55:30.187Z",
+  "cut": [
+    4.4,
+    6.33
+  ],
+  "dur": 1.8,
+  "check": {
+    "asr": "We could restart the level.",
+    "ok": true
+  }
+}

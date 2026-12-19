@@ -1,0 +1,26 @@
+{
+  "take": "00c23f0a5e",
+  "line": "win-m-vga",
+  "scene": "vga",
+  "recipe": "09a1992ff753",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428422,
+  "tagged": "[exasperated] I can't move this window. That thing down there is a steel cylinder, even if it's only in sixteen-color VGA.",
+  "createdAt": "2026-12-07T13:25:36.801Z",
+  "cut": [
+    0,
+    7.6
+  ],
+  "dur": 7.56,
+  "check": {
+    "asr": "I can't move this window! That thing down there is a steel cylinder, even if it's only in 16-color VGA.",
+    "ok": true
+  }
+}

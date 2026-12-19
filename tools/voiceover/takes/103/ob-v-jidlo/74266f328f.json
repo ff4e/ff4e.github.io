@@ -1,0 +1,26 @@
+{
+  "take": "74266f328f",
+  "line": "ob-v-jidlo",
+  "scene": "ob-v-jidlo",
+  "recipe": "4f01ef519f81",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 163926,
+  "tagged": "[politely] Look, player, could you get us something to eat? Put it in the TEMP directory, we'll eat it right away.",
+  "createdAt": "2026-12-18T16:45:46.781Z",
+  "cut": [
+    0,
+    5.6
+  ],
+  "dur": 5.63,
+  "check": {
+    "asr": "Look, player, could you get us something to eat? Put it in the temp directory. We'll eat it right away.",
+    "ok": true
+  }
+}

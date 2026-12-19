@@ -1,0 +1,26 @@
+{
+  "take": "9d28981799",
+  "line": "sp-m-vymluva2",
+  "scene": "excuse-c",
+  "recipe": "ea8b49d65a3e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 201264,
+  "tagged": "[excitedly] An earthquake could have sunk the city, for example.",
+  "createdAt": "2026-12-06T21:23:27.381Z",
+  "cut": [
+    2.32,
+    5.44
+  ],
+  "dur": 3.07,
+  "check": {
+    "asr": "An earthquake could have sunk the city, for example.",
+    "ok": true
+  }
+}

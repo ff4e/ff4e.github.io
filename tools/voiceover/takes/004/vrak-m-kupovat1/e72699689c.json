@@ -1,0 +1,26 @@
+{
+  "take": "e72699689c",
+  "line": "vrak-m-kupovat1",
+  "scene": "keep-b",
+  "recipe": "7837d1fee8af",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 867639,
+  "tagged": "[teasing] That's what you get for buying every book you see.",
+  "createdAt": "2026-12-06T19:55:50.048Z",
+  "cut": [
+    1.67,
+    4.87
+  ],
+  "dur": 3.08,
+  "check": {
+    "asr": "That's what you get for buying every book you see!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "125525adda",
+  "line": "KD-pocitac",
+  "scene": "briefing-2",
+  "recipe": "3ef0c1a32384",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269795,
+  "tagged": "[emphatically] One of your MOST important tasks is to find the computer hidden in the deep by a certain criminal organization. It contains data about a project which could change the ENTIRE world.",
+  "createdAt": "2026-11-21T21:54:50.675Z",
+  "cut": [
+    13.69,
+    24.37
+  ],
+  "dur": 10.51,
+  "check": {
+    "asr": "One of your most important tasks is to find the computer hidden in the deep by a certain criminal organization. It contains data about a project which could change the entire world.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "98ea5f0d87",
+  "line": "poh-m-sest",
+  "scene": "project-b",
+  "recipe": "f54ca8f49eaa",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 826943,
+  "tagged": "[carefully] As far as I can see, it is composed of six parts.",
+  "createdAt": "2026-12-07T12:01:52.457Z",
+  "cut": [
+    2.51,
+    6.91
+  ],
+  "dur": 4.22,
+  "check": {
+    "asr": "As far as I can see, it is composed of six parts.",
+    "ok": true
+  }
+}

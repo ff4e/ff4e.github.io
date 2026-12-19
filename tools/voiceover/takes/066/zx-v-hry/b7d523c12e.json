@@ -1,0 +1,26 @@
+{
+  "take": "b7d523c12e",
+  "line": "zx-v-hry",
+  "scene": "pixels",
+  "recipe": "0b9766659108",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 781109,
+  "tagged": "[fondly] This is an opportunity to play the good old ZX Spectrum games.",
+  "createdAt": "2026-12-07T13:21:54.438Z",
+  "cut": [
+    6.14,
+    10.08
+  ],
+  "dur": 3.81,
+  "check": {
+    "asr": "This is an opportunity to play the good old ZX Spectrum games.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "41d004d973",
+  "line": "kuch-m-premyslim2",
+  "scene": "stuck-c",
+  "recipe": "cc4d3d54c53d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 505734,
+  "tagged": "[distractedly] I'm working on it.",
+  "createdAt": "2026-12-06T23:45:14.954Z",
+  "cut": [
+    2.06,
+    3.76
+  ],
+  "dur": 1.73,
+  "check": {
+    "asr": "I'm working on it.",
+    "ok": true
+  }
+}

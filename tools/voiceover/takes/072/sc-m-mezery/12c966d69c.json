@@ -1,0 +1,26 @@
+{
+  "take": "12c966d69c",
+  "line": "sc-m-mezery",
+  "scene": "magazine",
+  "recipe": "cc09b8027192",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774857,
+  "tagged": "[helpfully] And remember, there must be no spaces and all letters must be aligned.",
+  "createdAt": "2026-12-07T13:41:49.216Z",
+  "cut": [
+    9.43,
+    14.32
+  ],
+  "dur": 4.74,
+  "check": {
+    "asr": "And remember, there must be no spaces and all letters must be aligned.",
+    "ok": true
+  }
+}

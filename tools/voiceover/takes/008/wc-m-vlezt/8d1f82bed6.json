@@ -1,0 +1,26 @@
+{
+  "take": "8d1f82bed6",
+  "line": "wc-m-vlezt",
+  "scene": "vlezt",
+  "recipe": "d82c2d9e3160",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 436410,
+  "tagged": "[relieved] Glad I don't have to get in the bowl.",
+  "createdAt": "2026-12-06T19:58:05.028Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.41,
+  "check": {
+    "asr": "Glad I don't have to get in the bowl.",
+    "ok": true
+  }
+}

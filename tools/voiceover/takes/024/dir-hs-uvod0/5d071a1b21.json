@@ -1,0 +1,26 @@
+{
+  "take": "5d071a1b21",
+  "line": "dir-hs-uvod0",
+  "scene": "hints-a",
+  "recipe": "885b5494edc8",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 827347,
+  "tagged": "[proclaiming helpfully, slowly, savoring every word] The easiest thing to do is",
+  "createdAt": "2026-12-06T20:07:37.441Z",
+  "cut": [
+    0,
+    2.92
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "The easiest thing to do is...",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "251e823423",
+  "line": "poh-m-dobryden1",
+  "scene": "hello",
+  "recipe": "12b53c87cbec",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 898970,
+  "tagged": "[awkwardly] Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
+  "createdAt": "2026-12-07T12:02:08.218Z",
+  "cut": [
+    4.76,
+    10.88
+  ],
+  "dur": 5.94,
+  "check": {
+    "asr": "Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
+    "ok": true
+  }
+}

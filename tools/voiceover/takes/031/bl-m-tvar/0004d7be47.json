@@ -1,0 +1,26 @@
+{
+  "take": "0004d7be47",
+  "line": "bl-m-tvar",
+  "scene": "shape",
+  "recipe": "56cd5afe2e01",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 520772,
+  "tagged": "[astonished] How could that coral acquire such a bizarre shape?",
+  "createdAt": "2026-12-06T21:30:36.896Z",
+  "cut": [
+    0,
+    3.3
+  ],
+  "dur": 3.31,
+  "check": {
+    "asr": "How could that coral acquire such a bizarre shape?",
+    "ok": true
+  }
+}

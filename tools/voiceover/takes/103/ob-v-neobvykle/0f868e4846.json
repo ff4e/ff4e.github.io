@@ -1,0 +1,26 @@
+{
+  "take": "0f868e4846",
+  "line": "ob-v-neobvykle",
+  "scene": "v-neobvykle",
+  "recipe": "acf2deb2d99f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 55459,
+  "tagged": "[thoughtfully] There is something strange about it...",
+  "createdAt": "2026-12-18T16:43:09.543Z",
+  "cut": [
+    0,
+    2.47
+  ],
+  "dur": 2.46,
+  "check": {
+    "asr": "There is something strange about it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "2952930544",
+  "line": "ob-m-hlavu",
+  "scene": "ob-m-hlavu",
+  "recipe": "d3c883bc0b64",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 601583,
+  "tagged": "[soothingly] Keep calm.",
+  "createdAt": "2026-12-18T16:43:48.455Z",
+  "cut": [
+    0,
+    1.52
+  ],
+  "dur": 1.34,
+  "check": {
+    "asr": "Keep calm.",
+    "ok": true
+  }
+}

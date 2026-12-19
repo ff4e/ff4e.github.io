@@ -1,0 +1,26 @@
+{
+  "take": "f1f150e310",
+  "line": "sm-v-kramy2",
+  "scene": "junk-c",
+  "recipe": "f5c9fe313b3d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 408677,
+  "tagged": "[disgusted] It's worse here than in an oil spill.",
+  "createdAt": "2026-12-06T23:31:17.364Z",
+  "cut": [
+    0,
+    2.72
+  ],
+  "dur": 2.8,
+  "check": {
+    "asr": "It's worse here than in an oil spill.",
+    "ok": true
+  }
+}

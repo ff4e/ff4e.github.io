@@ -1,0 +1,26 @@
+{
+  "take": "2b63afb53d",
+  "line": "sm-v-sbirka",
+  "scene": "collection",
+  "recipe": "6b0793c4ffb3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 191604,
+  "tagged": "[philosophically] Can you see that collection of useless stuff, weird objects and refuse... They were all useful things once, painstakingly made by someone.",
+  "createdAt": "2026-12-06T23:31:49.570Z",
+  "cut": [
+    0,
+    9.16
+  ],
+  "dur": 9.14,
+  "check": {
+    "asr": "Can you see that collection of useless stuff? Weird objects and refuse? They were all useful things once, painstakingly made by someone.",
+    "ok": true
+  }
+}

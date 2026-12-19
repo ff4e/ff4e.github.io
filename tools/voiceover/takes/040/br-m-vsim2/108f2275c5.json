@@ -1,0 +1,26 @@
+{
+  "take": "108f2275c5",
+  "line": "br-m-vsim2",
+  "scene": "toilets-c",
+  "recipe": "44b2e78c9ba4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933401,
+  "tagged": "[curiously] Isn't it strange that...",
+  "createdAt": "2026-12-06T23:24:16.761Z",
+  "cut": [
+    0,
+    1.88
+  ],
+  "dur": 1.94,
+  "check": {
+    "asr": "Isn't it strange that...",
+    "ok": true
+  }
+}

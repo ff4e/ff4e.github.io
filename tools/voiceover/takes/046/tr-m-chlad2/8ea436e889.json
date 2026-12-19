@@ -1,0 +1,26 @@
+{
+  "take": "8ea436e889",
+  "line": "tr-m-chlad2",
+  "scene": "cold-b",
+  "recipe": "5bd47e3209f5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 751657,
+  "tagged": "[miserably] I'm cold.",
+  "createdAt": "2026-12-06T23:42:28.867Z",
+  "cut": [
+    0,
+    1.86
+  ],
+  "dur": 1.88,
+  "check": {
+    "asr": "I'm cold.",
+    "ok": true
+  }
+}

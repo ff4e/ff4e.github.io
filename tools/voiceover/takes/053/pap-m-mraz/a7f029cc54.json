@@ -1,0 +1,26 @@
+{
+  "take": "a7f029cc54",
+  "line": "pap-m-mraz",
+  "scene": "field-b",
+  "recipe": "fb4da763fda5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 596172,
+  "tagged": "[nervously] These magnets are giving me the creeps.",
+  "createdAt": "2026-12-07T11:51:05.059Z",
+  "cut": [
+    3.72,
+    6.72
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "These magnets are giving me the creeps.",
+    "ok": true
+  }
+}

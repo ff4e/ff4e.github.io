@@ -1,0 +1,26 @@
+{
+  "take": "e25d0626df",
+  "line": "jed-v-poslani1",
+  "scene": "intro-b",
+  "recipe": "99ada9065450",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 160073,
+  "tagged": "[firmly] We're not here for pearls.",
+  "createdAt": "2026-12-06T21:40:26.556Z",
+  "cut": [
+    2.37,
+    4.48
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "We're not here for pearls.",
+    "ok": true
+  }
+}

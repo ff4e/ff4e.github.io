@@ -1,0 +1,26 @@
+{
+  "take": "4a6e5c58ec",
+  "line": "let-v-budrada",
+  "scene": "seats",
+  "recipe": "7dc7beba29f9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 414144,
+  "tagged": "[dryly] Be thankful. How else would you get out?",
+  "createdAt": "2026-12-06T19:59:46.995Z",
+  "cut": [
+    3.46,
+    6.24
+  ],
+  "dur": 2.7,
+  "check": {
+    "asr": "Be thankful. How else would you get out?",
+    "ok": true
+  }
+}

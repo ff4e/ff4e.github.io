@@ -1,0 +1,26 @@
+{
+  "take": "b4262976b7",
+  "line": "pyr-m-nic",
+  "scene": "too-long",
+  "recipe": "a3844388cedc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 779462,
+  "tagged": "[grumbling] You don't have to carry anything.",
+  "createdAt": "2026-12-04T22:31:46.749Z",
+  "cut": [
+    6.44,
+    8.32
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "You don't have to carry anything.",
+    "ok": true
+  }
+}

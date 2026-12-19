@@ -1,0 +1,26 @@
+{
+  "take": "e294c7809c",
+  "line": "ob-m-naveky",
+  "scene": "ob-m-naveky",
+  "recipe": "355ae9ef6e70",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 758919,
+  "tagged": "[wailing] We are stuck here forever.",
+  "createdAt": "2026-12-18T16:42:39.129Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.26,
+  "check": {
+    "asr": "We are stuck here forever!",
+    "ok": true
+  }
+}

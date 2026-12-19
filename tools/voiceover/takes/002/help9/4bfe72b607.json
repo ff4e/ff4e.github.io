@@ -1,0 +1,26 @@
+{
+  "take": "4bfe72b607",
+  "line": "help9",
+  "scene": "demo-3",
+  "recipe": "392ff98b2a75",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 442768,
+  "tagged": "[warning] Another thing we mustn't do is push objects along each other's backs.",
+  "createdAt": "2026-12-06T19:54:00.412Z",
+  "cut": [
+    0,
+    4.32
+  ],
+  "dur": 4.3,
+  "check": {
+    "asr": "Another thing we mustn't do is push objects along each other's backs.",
+    "ok": true
+  }
+}

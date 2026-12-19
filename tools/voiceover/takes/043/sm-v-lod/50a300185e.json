@@ -1,0 +1,26 @@
+{
+  "take": "50a300185e",
+  "line": "sm-v-lod",
+  "scene": "boat-a",
+  "recipe": "95e4eac529bc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 296171,
+  "tagged": "[quietly] Can you see that boat?",
+  "createdAt": "2026-12-06T23:31:37.758Z",
+  "cut": [
+    0,
+    1.63
+  ],
+  "dur": 1.49,
+  "check": {
+    "asr": "Can you see that boat?",
+    "ok": true
+  }
+}

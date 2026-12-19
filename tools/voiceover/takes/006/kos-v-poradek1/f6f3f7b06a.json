@@ -1,0 +1,26 @@
+{
+  "take": "f6f3f7b06a",
+  "line": "kos-v-poradek1",
+  "scene": "intro-1",
+  "recipe": "863c2f8658cc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 89120,
+  "tagged": "[pleased] At least it'll finally be tidy in here.",
+  "createdAt": "2026-12-06T19:56:49.653Z",
+  "cut": [
+    3.39,
+    6.16
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "At least it'll finally be tidy in here.",
+    "ok": true
+  }
+}

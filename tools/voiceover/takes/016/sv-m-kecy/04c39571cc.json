@@ -1,0 +1,26 @@
+{
+  "take": "04c39571cc",
+  "line": "sv-m-kecy",
+  "scene": "tank-a",
+  "recipe": "f9b4c2895d92",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207927,
+  "tagged": "[mocking] A seagoing amphibious tank? [dramatic] Just imagine: on a moonless night, the bewildered defenders watch a forest of snorkels emerge from the surf... The first tanks roll onto the beach, but the defenders search in vain for the landing craft...",
+  "createdAt": "2026-12-06T20:01:37.041Z",
+  "cut": [
+    4.65,
+    20.29
+  ],
+  "dur": 15.53,
+  "check": {
+    "asr": "A sea-going amphibious tank? Just imagine. On a moonless night, the bewildered defenders watch a forest of snorkels emerge from the surf. The first tanks roll onto the beach, but the defenders search in vain for the landing craft.",
+    "ok": true
+  }
+}

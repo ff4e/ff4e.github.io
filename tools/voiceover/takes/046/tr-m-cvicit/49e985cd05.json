@@ -1,0 +1,26 @@
+{
+  "take": "49e985cd05",
+  "line": "tr-m-cvicit",
+  "scene": "big-dead",
+  "recipe": "4e75c537d1cc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 555907,
+  "tagged": "[reproachfully] Maybe you should practice moving the tables.",
+  "createdAt": "2026-12-06T23:42:35.086Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "Maybe you should practice moving the tables.",
+    "ok": true
+  }
+}

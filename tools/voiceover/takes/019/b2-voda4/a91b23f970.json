@@ -1,0 +1,26 @@
+{
+  "take": "a91b23f970",
+  "line": "b2-voda4",
+  "scene": "match-3",
+  "recipe": "c170c5c034c5",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 866386,
+  "tagged": "[muttering] Miss.",
+  "createdAt": "2026-12-04T23:37:10.218Z",
+  "cut": [
+    1.63,
+    3.15
+  ],
+  "dur": 1.21,
+  "check": {
+    "asr": "Miss.",
+    "ok": true
+  }
+}

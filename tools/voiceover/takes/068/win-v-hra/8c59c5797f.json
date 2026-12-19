@@ -1,0 +1,26 @@
+{
+  "take": "8c59c5797f",
+  "line": "win-v-hra",
+  "scene": "original-a",
+  "recipe": "0c857218503f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 678717,
+  "tagged": "[astonished] Oh, no! This must be the original version of this game.",
+  "createdAt": "2026-12-07T13:25:41.997Z",
+  "cut": [
+    2.54,
+    6.68
+  ],
+  "dur": 4.03,
+  "check": {
+    "asr": "Oh no! This must be the original version of this game.",
+    "ok": true
+  }
+}

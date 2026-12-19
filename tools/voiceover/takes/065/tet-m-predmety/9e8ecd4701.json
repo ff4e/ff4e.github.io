@@ -1,0 +1,26 @@
+{
+  "take": "9e8ecd4701",
+  "line": "tet-m-predmety",
+  "scene": "idea-b",
+  "recipe": "ce4cc81c880a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 663598,
+  "tagged": "[matter-of-factly] True, we've got plenty of suitable objects here.",
+  "createdAt": "2026-12-07T13:20:38.652Z",
+  "cut": [
+    3.92,
+    7.17
+  ],
+  "dur": 3.09,
+  "check": {
+    "asr": "True, we've got plenty of suitable objects here.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a94a312466",
+  "line": "vrak-m-knihy5",
+  "scene": "keep-b",
+  "recipe": "baf745b28ac6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 867638,
+  "tagged": "Unwilling clairvoyant.",
+  "createdAt": "2026-11-22T00:33:33.265Z",
+  "cut": [
+    12.12,
+    14.08
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "unwilling clairvoyant.",
+    "ok": true
+  }
+}

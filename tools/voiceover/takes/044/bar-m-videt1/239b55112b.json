@@ -1,0 +1,26 @@
+{
+  "take": "239b55112b",
+  "line": "bar-m-videt1",
+  "scene": "intro-b",
+  "recipe": "b5c9363f1761",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 901079,
+  "tagged": "[wryly] Somebody from Three Mile Island should see this.",
+  "createdAt": "2026-12-06T23:33:52.254Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.39,
+  "check": {
+    "asr": "Somebody from Three Mile Island should see this.",
+    "ok": true
+  }
+}

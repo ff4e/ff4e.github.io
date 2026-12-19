@@ -1,0 +1,26 @@
+{
+  "take": "efac85defe",
+  "line": "help22",
+  "scene": "demo-6",
+  "recipe": "1979d09263b2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428206,
+  "tagged": "[dryly] That's about it for the rules. If you want to know more, press F1 and read the help section.",
+  "createdAt": "2026-11-21T22:36:54.394Z",
+  "cut": [
+    5.59,
+    11.25
+  ],
+  "dur": 5.44,
+  "check": {
+    "asr": "That's about it for the rules. If you want to know more, press F1 and read the help section.",
+    "ok": true
+  }
+}

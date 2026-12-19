@@ -1,0 +1,26 @@
+{
+  "take": "22434d2544",
+  "line": "KD-silver",
+  "scene": "briefing-2",
+  "recipe": "b8bff041142e",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269796,
+  "tagged": "[with relish] One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
+  "createdAt": "2026-12-06T19:53:14.830Z",
+  "cut": [
+    0,
+    11.86
+  ],
+  "dur": 11.84,
+  "check": {
+    "asr": "One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "2e3c32aeb9",
+  "line": "ch-r-nevsimej0",
+  "scene": "local",
+  "recipe": "ec35557eac6c",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Don't listen to them, player. They're only teasing.",
+  "createdAt": "2026-12-18T16:32:41.603Z",
+  "cut": [
+    0,
+    3.55
+  ],
+  "dur": 3.55,
+  "check": {
+    "asr": "Don't listen to them, player. They're only teasing.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

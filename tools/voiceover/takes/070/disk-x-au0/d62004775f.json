@@ -1,0 +1,26 @@
+{
+  "take": "d62004775f",
+  "line": "disk-x-au0",
+  "scene": "squeak",
+  "recipe": "b7187cf9c253",
+  "model": "eleven_v4",
+  "speaker": "disk-cockroach",
+  "voiceVersion": 1,
+  "voiceId": "NTujrbmsvGHd239sQ7zT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 160260,
+  "tagged": "[in pain] Ow.",
+  "createdAt": "2026-12-18T16:15:02.676Z",
+  "cut": [
+    0,
+    1.05
+  ],
+  "dur": 1.09,
+  "check": {
+    "asr": "Ow!",
+    "ok": true
+  }
+}

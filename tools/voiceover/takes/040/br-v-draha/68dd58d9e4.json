@@ -1,0 +1,26 @@
+{
+  "take": "68dd58d9e4",
+  "line": "br-v-draha",
+  "scene": "whirlpool",
+  "recipe": "9f924d12c949",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 285679,
+  "tagged": "[amused] This must be better than a roller coaster.",
+  "createdAt": "2026-12-06T23:24:34.534Z",
+  "cut": [
+    1.53,
+    4.26
+  ],
+  "dur": 2.62,
+  "check": {
+    "asr": "This must be better than a roller coaster.",
+    "ok": true
+  }
+}

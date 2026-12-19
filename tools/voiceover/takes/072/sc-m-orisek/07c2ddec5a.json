@@ -1,0 +1,26 @@
+{
+  "take": "07c2ddec5a",
+  "line": "sc-m-orisek",
+  "scene": "intro",
+  "recipe": "81a8e3a69c84",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 203906,
+  "tagged": "[thoughtfully] Getting out of this level would be a tough nut to crack.",
+  "createdAt": "2026-12-07T13:41:35.058Z",
+  "cut": [
+    2.62,
+    6.07
+  ],
+  "dur": 3.24,
+  "check": {
+    "asr": "Getting out of this level would be a tough nut to crack.",
+    "ok": true
+  }
+}

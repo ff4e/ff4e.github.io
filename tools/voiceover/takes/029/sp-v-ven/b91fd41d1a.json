@@ -1,0 +1,26 @@
+{
+  "take": "b91fd41d1a",
+  "line": "sp-v-ven",
+  "scene": "edge",
+  "recipe": "40908cfe6288",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 678931,
+  "tagged": "[determined] This time our goal is to get that plug out.",
+  "createdAt": "2026-12-06T21:23:40.175Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 3.12,
+  "check": {
+    "asr": "This time our goal is to get that plug out.",
+    "ok": true
+  }
+}

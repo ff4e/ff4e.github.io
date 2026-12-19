@@ -1,0 +1,26 @@
+{
+  "take": "834bef2bc7",
+  "line": "win-v-pockej",
+  "scene": "bonus-a",
+  "recipe": "7c7f3f9873ed",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 199280,
+  "tagged": "[wondering] Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
+  "createdAt": "2026-12-07T13:26:16.018Z",
+  "cut": [
+    0,
+    6.21
+  ],
+  "dur": 6.08,
+  "check": {
+    "asr": "Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
+    "ok": true
+  }
+}

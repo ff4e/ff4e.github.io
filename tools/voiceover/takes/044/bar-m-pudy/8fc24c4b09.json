@@ -1,0 +1,26 @@
+{
+  "take": "8fc24c4b09",
+  "line": "bar-m-pudy",
+  "scene": "pld",
+  "recipe": "cea4f85375a5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 293850,
+  "tagged": "[touched] But even this one has motherly instincts. Look how it cares for the little one.",
+  "createdAt": "2026-12-06T23:34:36.648Z",
+  "cut": [
+    6.91,
+    12.05
+  ],
+  "dur": 4.94,
+  "check": {
+    "asr": "But even this one has motherly instincts. Look how it cares for the little one.",
+    "ok": true
+  }
+}

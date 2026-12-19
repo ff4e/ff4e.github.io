@@ -1,0 +1,26 @@
+{
+  "take": "251e823423",
+  "line": "poh-m-dobryden0",
+  "scene": "hello",
+  "recipe": "acf95a7aa908",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 898970,
+  "tagged": "[politely] Good afternoon. Excuse me, could you help us strip your engine for parts?",
+  "createdAt": "2026-12-07T12:02:08.218Z",
+  "cut": [
+    0,
+    4.76
+  ],
+  "dur": 4.7,
+  "check": {
+    "asr": "Good afternoon. Excuse me, could you help us strip your engine for parts?",
+    "ok": true
+  }
+}

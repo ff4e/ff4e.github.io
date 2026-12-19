@@ -1,0 +1,26 @@
+{
+  "take": "1e48284cd6",
+  "line": "kni-m-cetky",
+  "scene": "mission",
+  "recipe": "03a6981d49c0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 30761,
+  "tagged": "[sincerely] I grew to understand that jewels and gold are just cheap trinkets.",
+  "createdAt": "2026-12-07T13:15:24.697Z",
+  "cut": [
+    4.97,
+    9.35
+  ],
+  "dur": 4.18,
+  "check": {
+    "asr": "I grew to understand that jewels and gold are just cheap trinkets.",
+    "ok": true
+  }
+}

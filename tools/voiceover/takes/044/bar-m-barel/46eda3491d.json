@@ -1,0 +1,26 @@
+{
+  "take": "46eda3491d",
+  "line": "bar-m-barel",
+  "scene": "goal",
+  "recipe": "d7defb5d0020",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 297463,
+  "tagged": "[firmly] This time, our goal is to push out the barrel with that filth.",
+  "createdAt": "2026-12-06T23:34:53.757Z",
+  "cut": [
+    0,
+    3.85
+  ],
+  "dur": 3.99,
+  "check": {
+    "asr": "This time, our goal is to push out the barrel with that filth.",
+    "ok": true
+  }
+}

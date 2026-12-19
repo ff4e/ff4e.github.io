@@ -1,0 +1,26 @@
+{
+  "take": "75f26493be",
+  "line": "disk-m-tvorecci",
+  "scene": "viruses",
+  "recipe": "458e523b55af",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 186050,
+  "tagged": "[curiously] What kind of little creatures are those?",
+  "createdAt": "2026-12-07T13:38:31.842Z",
+  "cut": [
+    0,
+    2.51
+  ],
+  "dur": 2.47,
+  "check": {
+    "asr": "What kind of little creatures are those?",
+    "ok": true
+  }
+}

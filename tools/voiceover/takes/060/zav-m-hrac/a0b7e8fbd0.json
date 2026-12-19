@@ -1,0 +1,26 @@
+{
+  "take": "a0b7e8fbd0",
+  "line": "zav-m-hrac",
+  "scene": "player",
+  "recipe": "ade740d53a36",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 167681,
+  "tagged": "[mockingly] Look, our player's obviously had their fill of colors.",
+  "createdAt": "2026-12-18T19:59:54.769Z",
+  "cut": [
+    0,
+    4.18
+  ],
+  "dur": 4.21,
+  "check": {
+    "asr": "Look, our players obviously had their fill of colors.",
+    "ok": true
+  }
+}

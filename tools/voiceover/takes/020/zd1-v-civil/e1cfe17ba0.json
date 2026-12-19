@@ -1,0 +1,26 @@
+{
+  "take": "e1cfe17ba0",
+  "line": "zd1-v-civil",
+  "scene": "intro-a",
+  "recipe": "44e47eca68f8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 111862,
+  "tagged": "[admiringly] What an advanced civilization. So many centuries under water and their elevators still work.",
+  "createdAt": "2026-12-06T20:05:13.216Z",
+  "cut": [
+    0,
+    6.34
+  ],
+  "dur": 6.38,
+  "check": {
+    "asr": "What an advanced civilization. So many centuries underwater and their elevators still work.",
+    "ok": true
+  }
+}

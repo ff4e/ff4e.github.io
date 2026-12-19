@@ -1,0 +1,26 @@
+{
+  "take": "92f7ed6797",
+  "line": "jed-m-kulicka",
+  "scene": "marbles",
+  "recipe": "2fb64836d456",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 666693,
+  "tagged": "[dryly] You haven't got a spare marble in your pocket, have you?",
+  "createdAt": "2026-12-06T21:41:01.301Z",
+  "cut": [
+    3.74,
+    7.12
+  ],
+  "dur": 3.23,
+  "check": {
+    "asr": "You haven't got a spare marble in your pocket, have you?",
+    "ok": true
+  }
+}

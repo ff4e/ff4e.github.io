@@ -1,0 +1,26 @@
+{
+  "take": "657b64e99c",
+  "line": "gr-v-jiste",
+  "scene": "grail-c",
+  "recipe": "9a50a4d59aef",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27209,
+  "tagged": "[skeptically] How can you be so sure?",
+  "createdAt": "2026-12-07T13:19:03.884Z",
+  "cut": [
+    0,
+    1.96
+  ],
+  "dur": 1.96,
+  "check": {
+    "asr": "How can you be so sure?",
+    "ok": true
+  }
+}

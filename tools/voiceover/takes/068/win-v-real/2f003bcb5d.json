@@ -1,0 +1,26 @@
+{
+  "take": "2f003bcb5d",
+  "line": "win-v-real",
+  "scene": "old-fish",
+  "recipe": "787b74816b35",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 809256,
+  "tagged": "[shocked] Goodness, what a realistic game!",
+  "createdAt": "2026-12-07T13:26:29.362Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.86,
+  "check": {
+    "asr": "Goodness, what a realistic game!",
+    "ok": true
+  }
+}

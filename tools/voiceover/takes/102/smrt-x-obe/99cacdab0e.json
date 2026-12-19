@@ -1,0 +1,27 @@
+{
+  "take": "99cacdab0e",
+  "line": "smrt-x-obe",
+  "scene": "x-obe",
+  "recipe": "8ed79809455c",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 609081,
+  "tagged": "[squawking] Aye, caramba!",
+  "createdAt": "2026-12-18T16:41:25.456Z",
+  "cut": [
+    0,
+    2.69
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "AHH! Aye, caramba!",
+    "ok": true,
+    "reason": "not checked: the parrot squawks before \"Aye, caramba!\" (heard as \"Aaargh\", \"Ahh\")"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "599fe1da06",
+  "line": "map-v-ukol",
+  "scene": "edge",
+  "recipe": "5f3dfe6c31d0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 821360,
+  "tagged": "[firmly] Our goal is to get that map out somehow.",
+  "createdAt": "2026-12-07T11:46:46.678Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "Our goal is to get that map out somehow.",
+    "ok": true
+  }
+}

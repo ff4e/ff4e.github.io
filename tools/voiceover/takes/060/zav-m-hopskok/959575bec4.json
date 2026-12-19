@@ -1,0 +1,26 @@
+{
+  "take": "959575bec4",
+  "line": "zav-m-hopskok",
+  "scene": "cave-in",
+  "recipe": "632d404d74dc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 947302,
+  "tagged": "[warily] Don't speak too soon. We're still in here.",
+  "createdAt": "2026-12-07T13:10:30.597Z",
+  "cut": [
+    4.85,
+    8.32
+  ],
+  "dur": 3.53,
+  "check": {
+    "asr": "Don't speak too soon. We're still in here.",
+    "ok": true
+  }
+}

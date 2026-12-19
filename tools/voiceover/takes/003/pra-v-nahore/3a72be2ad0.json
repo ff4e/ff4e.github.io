@@ -1,0 +1,26 @@
+{
+  "take": "3a72be2ad0",
+  "line": "pra-v-nahore",
+  "scene": "start",
+  "recipe": "a7b4f285f971",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253375,
+  "tagged": "[calling out] Hey, sort it out up there somehow. [warning] But be careful!",
+  "createdAt": "2026-12-06T19:54:33.546Z",
+  "cut": [
+    8.96,
+    12.8
+  ],
+  "dur": 3.65,
+  "check": {
+    "asr": "Hey, sort it out up there somehow. But be careful!",
+    "ok": true
+  }
+}

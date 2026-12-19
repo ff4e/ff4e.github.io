@@ -1,0 +1,26 @@
+{
+  "take": "d62004775f",
+  "line": "disk-x-au2",
+  "scene": "squeak",
+  "recipe": "9a21c20bcf7a",
+  "model": "eleven_v4",
+  "speaker": "disk-cockroach",
+  "voiceVersion": 1,
+  "voiceId": "NTujrbmsvGHd239sQ7zT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 160260,
+  "tagged": "[whining] Ow.",
+  "createdAt": "2026-12-18T16:15:02.676Z",
+  "cut": [
+    2.16,
+    3.6
+  ],
+  "dur": 1.34,
+  "check": {
+    "asr": "Ow.",
+    "ok": true
+  }
+}

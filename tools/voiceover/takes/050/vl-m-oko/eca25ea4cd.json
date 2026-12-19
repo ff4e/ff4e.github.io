@@ -1,0 +1,26 @@
+{
+  "take": "eca25ea4cd",
+  "line": "vl-m-oko",
+  "scene": "eye",
+  "recipe": "c8cf06dce764",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687259,
+  "tagged": "[uneasily] I don't like the look of that eye.",
+  "createdAt": "2026-12-07T11:44:07.767Z",
+  "cut": [
+    0,
+    2.77
+  ],
+  "dur": 2.78,
+  "check": {
+    "asr": "I don't like the look of that eye.",
+    "ok": true
+  }
+}

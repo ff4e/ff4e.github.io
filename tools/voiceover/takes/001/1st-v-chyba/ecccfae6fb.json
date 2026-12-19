@@ -1,0 +1,26 @@
+{
+  "take": "ecccfae6fb",
+  "line": "1st-v-chyba",
+  "scene": "mistake",
+  "recipe": "14839c1164ec",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 630407,
+  "tagged": "[dismayed] Oops! [sighs] That was a mistake. [explaining] Both of us need a way out before we can go on.",
+  "createdAt": "2026-12-06T19:52:39.510Z",
+  "cut": [
+    0,
+    5.95
+  ],
+  "dur": 5.85,
+  "check": {
+    "asr": "Oops, that was a mistake. Both of us need a way out before we can go on.",
+    "ok": true
+  }
+}

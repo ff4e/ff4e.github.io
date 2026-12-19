@@ -1,0 +1,26 @@
+{
+  "take": "1d00770e94",
+  "line": "zel-m-jasne",
+  "scene": "realize-a",
+  "recipe": "ed678d337185",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 539062,
+  "tagged": "[triumphantly] So there's no doubt now: this is it. The one we're looking for!",
+  "createdAt": "2026-12-06T21:43:05.042Z",
+  "cut": [
+    3.69,
+    8.24
+  ],
+  "dur": 4.35,
+  "check": {
+    "asr": "So there's no doubt now. This is it. The one we're looking for.",
+    "ok": true
+  }
+}

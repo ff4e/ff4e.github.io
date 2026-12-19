@@ -1,0 +1,26 @@
+{
+  "take": "13939f8997",
+  "line": "dr-8-ztichni1",
+  "scene": "whack-a",
+  "recipe": "ffe0b0be0cc7",
+  "model": "eleven_v4",
+  "speaker": "viking-grump",
+  "voiceVersion": 2,
+  "voiceId": "IAllyrUo9i6tki4j7069",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970263,
+  "tagged": "[through clenched teeth] Shut up!",
+  "createdAt": "2026-12-04T21:06:22.557Z",
+  "cut": [
+    0,
+    1.91
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "Shut up!",
+    "ok": true
+  }
+}

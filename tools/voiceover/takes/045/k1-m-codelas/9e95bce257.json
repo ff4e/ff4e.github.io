@@ -1,0 +1,26 @@
+{
+  "take": "9e95bce257",
+  "line": "k1-m-codelas",
+  "scene": "shove",
+  "recipe": "5196d5c77ae1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 128310,
+  "tagged": "[alarmed] What are you doing?!",
+  "createdAt": "2026-12-06T23:41:13.948Z",
+  "cut": [
+    0,
+    1.54
+  ],
+  "dur": 1.51,
+  "check": {
+    "asr": "What are you doing?",
+    "ok": true
+  }
+}

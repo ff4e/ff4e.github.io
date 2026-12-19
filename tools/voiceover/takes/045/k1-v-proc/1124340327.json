@@ -1,0 +1,26 @@
+{
+  "take": "1124340327",
+  "line": "k1-v-proc",
+  "scene": "weirdo",
+  "recipe": "e2adb0eae995",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 820910,
+  "tagged": "[puzzled] Why?",
+  "createdAt": "2026-12-06T23:40:53.199Z",
+  "cut": [
+    2.75,
+    3.61
+  ],
+  "dur": 0.79,
+  "check": {
+    "asr": "Why?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "576cc72d95",
+  "line": "bat-p-zhov0",
+  "scene": "wrong-number",
+  "recipe": "e021ca951c32",
+  "model": "eleven_v4",
+  "speaker": "clouseau",
+  "voiceVersion": 1,
+  "voiceId": "BbvjK8WEctLhx1OiLzJG",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 931411,
+  "tagged": "[pompously] Hello, Chief Inspector Clouseau speaking. I am looking for dangerous shellfish who... [flustered] Oh no, not now, Kato!",
+  "createdAt": "2026-12-06T20:00:44.828Z",
+  "cut": [
+    0,
+    7.6
+  ],
+  "dur": 7.59,
+  "check": {
+    "asr": "Hello, Chief Inspector Cluso speaking. I am looking for dangerous shellfish who... Oh, no, not now, Kato!",
+    "ok": true
+  }
+}

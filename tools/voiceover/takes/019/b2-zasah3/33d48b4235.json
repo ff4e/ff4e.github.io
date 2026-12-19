@@ -1,0 +1,26 @@
+{
+  "take": "33d48b4235",
+  "line": "b2-zasah3",
+  "scene": "match-3",
+  "recipe": "86bcb484f386",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 866387,
+  "tagged": "[sulkily] Hit.",
+  "createdAt": "2026-12-04T23:37:20.534Z",
+  "cut": [
+    4.62,
+    5.59
+  ],
+  "dur": 1,
+  "check": {
+    "asr": "Hit.",
+    "ok": true
+  }
+}

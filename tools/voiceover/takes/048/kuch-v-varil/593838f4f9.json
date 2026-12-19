@@ -1,0 +1,26 @@
+{
+  "take": "593838f4f9",
+  "line": "kuch-v-varil",
+  "scene": "intro-c",
+  "recipe": "aefd1b9e31f3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 427447,
+  "tagged": "[dryly] I don't think he did his own cooking.",
+  "createdAt": "2026-12-06T23:44:50.678Z",
+  "cut": [
+    3.29,
+    5.55
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "I don't think he did his own cooking.",
+    "ok": true
+  }
+}

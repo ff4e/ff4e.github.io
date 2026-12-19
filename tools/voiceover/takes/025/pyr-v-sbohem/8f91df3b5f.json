@@ -1,0 +1,26 @@
+{
+  "take": "8f91df3b5f",
+  "line": "pyr-v-sbohem",
+  "scene": "tablets",
+  "recipe": "1de825a1bad9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294403,
+  "tagged": "[solemnly] So long and thanks for all the fish.",
+  "createdAt": "2026-12-04T22:32:07.417Z",
+  "cut": [
+    2.33,
+    5.44
+  ],
+  "dur": 3.18,
+  "check": {
+    "asr": "So long and thanks for all the fish.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "9cb95e1233",
+  "line": "bl-m-visi",
+  "scene": "coral-b",
+  "recipe": "800e2624b751",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 238917,
+  "tagged": "[curiously] And what's it hanging from?",
+  "createdAt": "2026-12-06T21:30:27.856Z",
+  "cut": [
+    2.83,
+    5.02
+  ],
+  "dur": 1.97,
+  "check": {
+    "asr": "And what's it hanging from?",
+    "ok": true
+  }
+}

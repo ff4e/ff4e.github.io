@@ -1,0 +1,26 @@
+{
+  "take": "96b13ad1ec",
+  "line": "disk-v-neverim",
+  "scene": "confuse",
+  "recipe": "2f4b194058c8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 369005,
+  "tagged": "[firmly] I don't believe that. Can you see anything here that'd be harder to get out?",
+  "createdAt": "2026-12-07T13:38:24.855Z",
+  "cut": [
+    5.3,
+    9.6
+  ],
+  "dur": 4.1,
+  "check": {
+    "asr": "I don't believe that. Can you see anything here that'd be harder to get out?",
+    "ok": true
+  }
+}

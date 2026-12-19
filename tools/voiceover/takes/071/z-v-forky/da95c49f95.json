@@ -1,0 +1,26 @@
+{
+  "take": "da95c49f95",
+  "line": "z-v-forky",
+  "scene": "ending-b",
+  "recipe": "7ac6d2fc0932",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 412281,
+  "tagged": "[ceremoniously] Stop these jokes of yours. This is a very special moment. So:",
+  "createdAt": "2026-12-07T13:40:37.312Z",
+  "cut": [
+    0,
+    4.8
+  ],
+  "dur": 4.77,
+  "check": {
+    "asr": "Stop these jokes of yours. This is a very special moment. So...",
+    "ok": true
+  }
+}

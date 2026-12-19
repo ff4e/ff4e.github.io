@@ -1,0 +1,26 @@
+{
+  "take": "7380773e84",
+  "line": "pot-v-cepic",
+  "scene": "hat-b",
+  "recipe": "5142e9d51d72",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 674294,
+  "tagged": "[dryly] A very nice hat.",
+  "createdAt": "2026-12-04T14:14:38.393Z",
+  "cut": [
+    0,
+    1.79
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "A very nice hat.",
+    "ok": true
+  }
+}

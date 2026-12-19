@@ -1,0 +1,26 @@
+{
+  "take": "c5877ee23e",
+  "line": "pz-v-co2",
+  "scene": "intro-b",
+  "recipe": "c13860dc7763",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 628609,
+  "tagged": "[curiously] What's down there?",
+  "createdAt": "2026-12-07T13:34:24.382Z",
+  "cut": [
+    2.45,
+    3.76
+  ],
+  "dur": 1.02,
+  "check": {
+    "asr": "What's down there?",
+    "ok": true
+  }
+}

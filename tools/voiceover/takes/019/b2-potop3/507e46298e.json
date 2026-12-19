@@ -1,0 +1,26 @@
+{
+  "take": "507e46298e",
+  "line": "b2-potop3",
+  "scene": "match-4",
+  "recipe": "1834e67e19ec",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 283024,
+  "tagged": "[glumly] Sunk!",
+  "createdAt": "2026-12-06T20:04:38.930Z",
+  "cut": [
+    5.51,
+    6.8
+  ],
+  "dur": 1.14,
+  "check": {
+    "asr": "Sunk.",
+    "ok": true
+  }
+}

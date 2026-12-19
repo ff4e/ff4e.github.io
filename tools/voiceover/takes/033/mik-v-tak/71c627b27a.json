@@ -1,0 +1,26 @@
+{
+  "take": "71c627b27a",
+  "line": "mik-v-tak",
+  "scene": "after-b",
+  "recipe": "a117817c44fa",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629376,
+  "tagged": "Good.",
+  "createdAt": "2026-12-19T01:18:13.387Z",
+  "cut": [
+    0,
+    0.75
+  ],
+  "dur": 0.78,
+  "check": {
+    "asr": "Good.",
+    "ok": true
+  }
+}

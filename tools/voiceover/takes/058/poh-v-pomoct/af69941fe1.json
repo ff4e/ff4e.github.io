@@ -1,0 +1,26 @@
+{
+  "take": "af69941fe1",
+  "line": "poh-v-pomoct",
+  "scene": "life-form",
+  "recipe": "da93a59a959e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 839597,
+  "tagged": "[grudgingly] All right. But they could at least help us.",
+  "createdAt": "2026-12-07T12:02:01.775Z",
+  "cut": [
+    12.81,
+    15.92
+  ],
+  "dur": 3.12,
+  "check": {
+    "asr": "Alright, but they could at least help us.",
+    "ok": true
+  }
+}

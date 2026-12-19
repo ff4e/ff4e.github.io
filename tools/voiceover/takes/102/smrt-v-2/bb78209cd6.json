@@ -1,0 +1,26 @@
+{
+  "take": "bb78209cd6",
+  "line": "smrt-v-2",
+  "scene": "smrt-v-2",
+  "recipe": "52110032aab5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 347038,
+  "tagged": "[exclaiming] Dang!",
+  "createdAt": "2026-12-18T16:39:31.658Z",
+  "cut": [
+    0,
+    1.2
+  ],
+  "dur": 1.04,
+  "check": {
+    "asr": "Dang!",
+    "ok": true
+  }
+}

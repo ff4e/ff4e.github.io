@@ -1,0 +1,26 @@
+{
+  "take": "ac4d0fbd12",
+  "line": "odp-v-coja",
+  "scene": "animated-c",
+  "recipe": "3bfc4d85814f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 16480,
+  "tagged": "[offended] And what about me?",
+  "createdAt": "2026-12-06T23:25:56.741Z",
+  "cut": [
+    3.15,
+    4.62
+  ],
+  "dur": 1.23,
+  "check": {
+    "asr": "And what about me?",
+    "ok": true
+  }
+}

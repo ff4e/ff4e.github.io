@@ -1,0 +1,26 @@
+{
+  "take": "b4262976b7",
+  "line": "pyr-v-sark",
+  "scene": "too-long",
+  "recipe": "28ff128e6650",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 779462,
+  "tagged": "[slightly annoyed] Do you think that this is taking us too long?",
+  "createdAt": "2026-12-04T22:31:46.749Z",
+  "cut": [
+    0,
+    2.3
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "Do you think that this is taking us too long?",
+    "ok": true
+  }
+}

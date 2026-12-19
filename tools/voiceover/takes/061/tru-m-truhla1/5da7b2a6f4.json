@@ -1,0 +1,26 @@
+{
+  "take": "5da7b2a6f4",
+  "line": "tru-m-truhla1",
+  "scene": "chest",
+  "recipe": "9070af1be73d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 784980,
+  "tagged": "[helpfully] What if we try to close that chest?",
+  "createdAt": "2026-12-07T13:12:41.511Z",
+  "cut": [
+    2.5,
+    4.84
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "What if we try to close that chest?",
+    "ok": true
+  }
+}

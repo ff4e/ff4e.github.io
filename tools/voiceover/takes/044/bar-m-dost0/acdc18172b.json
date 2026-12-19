@@ -1,0 +1,26 @@
+{
+  "take": "acdc18172b",
+  "line": "bar-m-dost0",
+  "scene": "collection-a",
+  "recipe": "b7c217773f5c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 529021,
+  "tagged": "[dryly] This won't happen any time soon.",
+  "createdAt": "2026-12-06T23:34:22.537Z",
+  "cut": [
+    4.89,
+    7.36
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "This won't happen anytime soon.",
+    "ok": true
+  }
+}

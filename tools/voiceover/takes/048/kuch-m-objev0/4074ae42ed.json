@@ -1,0 +1,26 @@
+{
+  "take": "4074ae42ed",
+  "line": "kuch-m-objev0",
+  "scene": "intro-a",
+  "recipe": "4c26053646d0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 282392,
+  "tagged": "[delighted] Oh my, what a nice kitchen.",
+  "createdAt": "2026-12-06T23:44:42.443Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 3.04,
+  "check": {
+    "asr": "Oh my, what a nice kitchen!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "6b33d59bb6",
+  "line": "deu-m-zvlastni",
+  "scene": "elk-sweden",
+  "recipe": "af0d94b63cda",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 900845,
+  "tagged": "[puzzled] Now, this is strange. I thought that elk only live in Sweden.",
+  "createdAt": "2026-12-06T19:58:31.868Z",
+  "cut": [
+    0,
+    4.58
+  ],
+  "dur": 4.63,
+  "check": {
+    "asr": "Now, this is strange. I thought that elk only live in Sweden.",
+    "ok": true
+  }
+}

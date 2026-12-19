@@ -1,0 +1,27 @@
+{
+  "take": "2bf225aef9",
+  "line": "pz-x-pocitac",
+  "scene": "local",
+  "recipe": "23e81c65bd3e",
+  "model": "macos-say:Fred",
+  "speaker": "grumpy-computer",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Fish. I've always hated them. And now my circuits are overloaded with them.",
+  "createdAt": "2026-12-18T16:12:51.354Z",
+  "cut": [
+    0,
+    6.19
+  ],
+  "dur": 6.19,
+  "check": {
+    "asr": "Fish. I've always hated them. And now my circuits are overloaded with them.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

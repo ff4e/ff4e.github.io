@@ -1,0 +1,26 @@
+{
+  "take": "44e69bcabb",
+  "line": "mik-m-nezlob",
+  "scene": "after-b",
+  "recipe": "45844ae17a79",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629375,
+  "tagged": "[coaxingly] Don't be mad at them.",
+  "createdAt": "2026-12-06T21:34:37.976Z",
+  "cut": [
+    0.91,
+    2.96
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "Don't be mad at them.",
+    "ok": true
+  }
+}

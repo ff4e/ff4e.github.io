@@ -1,0 +1,26 @@
+{
+  "take": "a71385490e",
+  "line": "sec-v-ven1",
+  "scene": "shouts",
+  "recipe": "1e7c9c9452c8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 419776,
+  "tagged": "[shouting] I want to get out.",
+  "createdAt": "2026-12-04T22:38:14.511Z",
+  "cut": [
+    1.53,
+    3.38
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "I want to get out!",
+    "ok": true
+  }
+}

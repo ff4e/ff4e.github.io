@@ -1,0 +1,26 @@
+{
+  "take": "ae6eb35ffb",
+  "line": "b2-voda2",
+  "scene": "match-start",
+  "recipe": "6a34beaafcc8",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 948414,
+  "tagged": "Miss!",
+  "createdAt": "2026-12-04T23:36:46.848Z",
+  "cut": [
+    2.66,
+    3.67
+  ],
+  "dur": 0.96,
+  "check": {
+    "asr": "Miss!",
+    "ok": true
+  }
+}

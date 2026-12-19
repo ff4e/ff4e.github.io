@@ -1,0 +1,26 @@
+{
+  "take": "61bea03198",
+  "line": "disk-v-metrova",
+  "scene": "intro-a",
+  "recipe": "9634d8a4828d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481422,
+  "tagged": "[impressed] Look at it! It's bigger than I am. More like a thirty-five-foot floppy.",
+  "createdAt": "2026-12-07T13:37:47.251Z",
+  "cut": [
+    7.46,
+    12.4
+  ],
+  "dur": 4.85,
+  "check": {
+    "asr": "Look at it! It's bigger than I am. More like a 35 foot floppy.",
+    "ok": true
+  }
+}

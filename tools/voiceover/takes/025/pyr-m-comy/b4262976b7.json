@@ -1,0 +1,26 @@
+{
+  "take": "b4262976b7",
+  "line": "pyr-m-comy",
+  "scene": "too-long",
+  "recipe": "6e4c7186ece9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 779462,
+  "tagged": "[indignant] What should we say?",
+  "createdAt": "2026-12-04T22:31:46.749Z",
+  "cut": [
+    2.3,
+    3.86
+  ],
+  "dur": 1.4,
+  "check": {
+    "asr": "What should we say?",
+    "ok": true
+  }
+}

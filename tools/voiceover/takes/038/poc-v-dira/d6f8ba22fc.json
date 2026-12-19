@@ -1,0 +1,26 @@
+{
+  "take": "d6f8ba22fc",
+  "line": "poc-v-dira",
+  "scene": "inside",
+  "recipe": "de99993d09ec",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 36882,
+  "tagged": "[helpfully] And what about getting in through that opening?",
+  "createdAt": "2026-12-06T21:45:43.779Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.32,
+  "check": {
+    "asr": "And what about getting in through that opening?",
+    "ok": true
+  }
+}

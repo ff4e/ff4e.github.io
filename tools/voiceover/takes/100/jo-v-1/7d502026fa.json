@@ -1,0 +1,26 @@
+{
+  "take": "7d502026fa",
+  "line": "jo-v-1",
+  "scene": "jo-v-1",
+  "recipe": "f33e8c4ca2e1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 201715,
+  "tagged": "[pleased] Splendid!",
+  "createdAt": "2026-12-18T20:42:09.985Z",
+  "cut": [
+    0,
+    1.6
+  ],
+  "dur": 1.53,
+  "check": {
+    "asr": "Splendid.",
+    "ok": true
+  }
+}

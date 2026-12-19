@@ -1,0 +1,26 @@
+{
+  "take": "795faf9673",
+  "line": "ob-v-leskne",
+  "scene": "m-jetam",
+  "recipe": "d76e01323298",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 516860,
+  "tagged": "[peering] I don't know. There's too much glare on this side of the screen.",
+  "createdAt": "2026-12-18T16:44:33.390Z",
+  "cut": [
+    1.94,
+    5.92
+  ],
+  "dur": 3.86,
+  "check": {
+    "asr": "I don't know. There's too much glare on this side of the screen.",
+    "ok": true
+  }
+}

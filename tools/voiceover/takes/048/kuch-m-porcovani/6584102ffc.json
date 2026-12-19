@@ -1,0 +1,26 @@
+{
+  "take": "6584102ffc",
+  "line": "kuch-m-porcovani",
+  "scene": "sword",
+  "recipe": "8b1b2a91852d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 604383,
+  "tagged": "[matter-of-fact] Maybe they used it to cut the meat.",
+  "createdAt": "2026-12-06T23:45:48.326Z",
+  "cut": [
+    1.96,
+    4.26
+  ],
+  "dur": 2.15,
+  "check": {
+    "asr": "Maybe they used it to cut the meat.",
+    "ok": true
+  }
+}

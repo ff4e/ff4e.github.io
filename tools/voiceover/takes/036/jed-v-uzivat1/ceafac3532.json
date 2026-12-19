@@ -1,0 +1,26 @@
+{
+  "take": "ceafac3532",
+  "line": "jed-v-uzivat1",
+  "scene": "slacking-b",
+  "recipe": "35a9c37074cc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 584486,
+  "tagged": "[teasing] Aren't you happy with so many pearls?",
+  "createdAt": "2026-12-06T21:40:41.840Z",
+  "cut": [
+    4.05,
+    6.72
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "Aren't you happy with so many pearls?",
+    "ok": true
+  }
+}

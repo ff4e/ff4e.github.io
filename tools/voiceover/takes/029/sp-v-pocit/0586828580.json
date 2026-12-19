@@ -1,0 +1,26 @@
+{
+  "take": "0586828580",
+  "line": "sp-v-pocit",
+  "scene": "trouble",
+  "recipe": "ce05c7c9a0d7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 251998,
+  "tagged": "[calmly] We are going to feel good about it.",
+  "createdAt": "2026-12-06T21:23:01.883Z",
+  "cut": [
+    6.78,
+    9.01
+  ],
+  "dur": 2.13,
+  "check": {
+    "asr": "We are going to feel good about it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "543c10437a",
+  "line": "bar-v-krab",
+  "scene": "crab",
+  "recipe": "314c57074ba0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 581312,
+  "tagged": "[pityingly] The poor crab. So many pincers and no head. Although... maybe he is better off than we are.",
+  "createdAt": "2026-12-06T23:34:46.000Z",
+  "cut": [
+    0,
+    7.84
+  ],
+  "dur": 7.78,
+  "check": {
+    "asr": "The poor crab. So many pincers and no head. Although, maybe he is better off than we are.",
+    "ok": true
+  }
+}

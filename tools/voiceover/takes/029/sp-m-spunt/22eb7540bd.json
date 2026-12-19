@@ -1,0 +1,26 @@
+{
+  "take": "22eb7540bd",
+  "line": "sp-m-spunt",
+  "scene": "excuse-a",
+  "recipe": "6f46942bd53e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 54445,
+  "tagged": "[irritably] That darned plug. What if we just make something up?",
+  "createdAt": "2026-12-06T21:23:17.711Z",
+  "cut": [
+    0,
+    3.89
+  ],
+  "dur": 3.91,
+  "check": {
+    "asr": "That darned plug! What if we just make something up?",
+    "ok": true
+  }
+}

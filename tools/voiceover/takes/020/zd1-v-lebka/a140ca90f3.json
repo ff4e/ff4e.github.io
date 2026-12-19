@@ -1,0 +1,26 @@
+{
+  "take": "a140ca90f3",
+  "line": "zd1-v-lebka",
+  "scene": "skull",
+  "recipe": "6d7f5e639dc1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 398429,
+  "tagged": "[puzzled] That skull looks familiar.",
+  "createdAt": "2026-12-04T22:19:45.360Z",
+  "cut": [
+    0,
+    2.19
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "That skull looks familiar.",
+    "ok": true
+  }
+}

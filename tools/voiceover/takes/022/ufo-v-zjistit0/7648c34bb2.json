@@ -1,0 +1,26 @@
+{
+  "take": "7648c34bb2",
+  "line": "ufo-v-zjistit0",
+  "scene": "inside-a",
+  "recipe": "2aa03b75ea76",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 727562,
+  "tagged": "[thoughtfully] First, let's find out why they came at all.",
+  "createdAt": "2026-12-06T20:06:43.901Z",
+  "cut": [
+    8.63,
+    11.65
+  ],
+  "dur": 2.97,
+  "check": {
+    "asr": "First, let's find out why they came at all.",
+    "ok": true
+  }
+}

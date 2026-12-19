@@ -1,0 +1,26 @@
+{
+  "take": "01d817e612",
+  "line": "zd1-m-cesta",
+  "scene": "ride-small",
+  "recipe": "61efdc4c84ca",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 858962,
+  "tagged": "[sighs] What a trek!",
+  "createdAt": "2026-12-06T20:05:25.654Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "What a trek!",
+    "ok": true
+  }
+}

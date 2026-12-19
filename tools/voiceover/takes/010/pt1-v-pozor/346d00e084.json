@@ -1,0 +1,26 @@
+{
+  "take": "346d00e084",
+  "line": "pt1-v-pozor",
+  "scene": "spill",
+  "recipe": "07c9e78147f7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 348860,
+  "tagged": "[dryly] Be careful not to spill it!",
+  "createdAt": "2026-12-04T14:06:35.881Z",
+  "cut": [
+    0,
+    2
+  ],
+  "dur": 1.92,
+  "check": {
+    "asr": "Be careful not to spill it.",
+    "ok": true
+  }
+}
