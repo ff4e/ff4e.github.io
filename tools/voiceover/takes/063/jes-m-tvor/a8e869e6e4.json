@@ -1,0 +1,26 @@
+{
+  "take": "a8e869e6e4",
+  "line": "jes-m-tvor",
+  "scene": "creature",
+  "recipe": "2a2fa7f1b696",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 97124,
+  "tagged": "[puzzled] That red creature has a slightly strange shape.",
+  "createdAt": "2026-12-07T13:17:01.183Z",
+  "cut": [
+    0,
+    3.64
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "That red creature has a slightly strange shape.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "14b24d5c02",
+  "line": "kuch-m-hrnec0",
+  "scene": "pot-a",
+  "recipe": "135b1ee66081",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 195907,
+  "tagged": "[disgusted] Yuck, there's something burnt onto this pot!",
+  "createdAt": "2026-12-06T23:45:19.338Z",
+  "cut": [
+    0,
+    3.32
+  ],
+  "dur": 3.29,
+  "check": {
+    "asr": "Yuck! There's something burnt onto this pot!",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "889635507e",
+  "line": "dr-4-hmmm",
+  "scene": "beard-3",
+  "recipe": "4b94368e4c66",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 58129,
+  "tagged": "[pondering] Hmmm... Ehmmm... Hahmmm...",
+  "createdAt": "2026-12-04T21:05:37.208Z",
+  "cut": [
+    8.68,
+    12.82
+  ],
+  "dur": 4.36,
+  "check": {
+    "asr": "Hmm... Umm... Umm...",
+    "ok": true,
+    "reason": "not checked: humming, no words"
+  }
+}

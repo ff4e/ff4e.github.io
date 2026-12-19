@@ -1,0 +1,26 @@
+{
+  "take": "2caaf158cd",
+  "line": "win-v-nehrajem",
+  "scene": "bonus-b",
+  "recipe": "bb2f8a123376",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860777,
+  "tagged": "[firmly] We are not going to play until you save those two, player.",
+  "createdAt": "2026-12-07T13:26:23.843Z",
+  "cut": [
+    12.56,
+    16
+  ],
+  "dur": 3.23,
+  "check": {
+    "asr": "We are not going to play until you save those two player.",
+    "ok": true
+  }
+}

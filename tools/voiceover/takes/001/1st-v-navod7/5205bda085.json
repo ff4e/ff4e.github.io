@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-v-navod7",
+  "scene": "tutorial",
+  "recipe": "c6afb2532bac",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[explaining, with a touch of bravado] And when you right-click somewhere, we'll try to get there, pushing aside ALL obstacles in our way.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    20.3,
+    25.51
+  ],
+  "dur": 5.15,
+  "check": {
+    "asr": "And when you right click somewhere, we'll try to get there, pushing aside all obstacles in our way.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

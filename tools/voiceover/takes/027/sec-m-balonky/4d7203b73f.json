@@ -1,0 +1,26 @@
+{
+  "take": "4d7203b73f",
+  "line": "sec-m-balonky",
+  "scene": "remarks",
+  "recipe": "5f26c7ff799d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 309764,
+  "tagged": "[cheerfully] Good thing all those balloons are here.",
+  "createdAt": "2026-12-06T20:08:53.703Z",
+  "cut": [
+    0,
+    2.13
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "Good thing all those balloons are here!",
+    "ok": true
+  }
+}

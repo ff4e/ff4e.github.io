@@ -1,0 +1,26 @@
+{
+  "take": "8f46bd5899",
+  "line": "rea-v-acoby",
+  "scene": "rods-c",
+  "recipe": "eaec593bd3c5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 373356,
+  "tagged": "[flatly] So what is it, then?",
+  "createdAt": "2026-12-07T11:49:06.967Z",
+  "cut": [
+    3.79,
+    5.48
+  ],
+  "dur": 1.47,
+  "check": {
+    "asr": "So what is it then?",
+    "ok": true
+  }
+}

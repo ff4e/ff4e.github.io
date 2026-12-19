@@ -1,0 +1,26 @@
+{
+  "take": "5a9638ac21",
+  "line": "bank-m-zkumavka",
+  "scene": "tube",
+  "recipe": "6b336d6ea543",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 229770,
+  "tagged": "[suspiciously] This test tube smells strange...",
+  "createdAt": "2026-12-07T11:59:47.091Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 3,
+  "check": {
+    "asr": "This test tube smells strange.",
+    "ok": true
+  }
+}

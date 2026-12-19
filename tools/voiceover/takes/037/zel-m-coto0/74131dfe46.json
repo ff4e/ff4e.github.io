@@ -1,0 +1,26 @@
+{
+  "take": "74131dfe46",
+  "line": "zel-m-coto0",
+  "scene": "control-big-a",
+  "recipe": "9f867fcea8ea",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 851226,
+  "tagged": "[alarmed] What are you doing?",
+  "createdAt": "2026-12-06T21:42:51.790Z",
+  "cut": [
+    0,
+    1.52
+  ],
+  "dur": 1.47,
+  "check": {
+    "asr": "What are you doing?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "06d3f8b79e",
+  "line": "zav-v-sto",
+  "scene": "objects",
+  "recipe": "8603176648df",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 609801,
+  "tagged": "[proudly] Please note that this level contains one hundred and nine objects!",
+  "createdAt": "2026-12-07T13:10:20.442Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 4.06,
+  "check": {
+    "asr": "Please note that this level contains 109 objects.",
+    "ok": true
+  }
+}

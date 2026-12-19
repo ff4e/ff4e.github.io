@@ -1,0 +1,26 @@
+{
+  "take": "3599a8435b",
+  "line": "dr-2-odskocit",
+  "scene": "row-2",
+  "recipe": "ab02ca4105d0",
+  "model": "eleven_v4",
+  "speaker": "viking-impatient",
+  "voiceVersion": 2,
+  "voiceId": "3OVQ5nEr181Mp1SKtCeF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 555439,
+  "tagged": "[sheepishly] Can I go relieve myself, sir?",
+  "createdAt": "2026-12-04T21:05:08.311Z",
+  "cut": [
+    0,
+    2.92
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "Can I go relieve myself, sir?",
+    "ok": true
+  }
+}

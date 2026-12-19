@@ -1,0 +1,26 @@
+{
+  "take": "bb77f1a84e",
+  "line": "sm-v-budik",
+  "scene": "clock",
+  "recipe": "5c935f979abc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 328594,
+  "tagged": "[amused] Look at that alarm clock. Doesn't it look a little like a pacifier?",
+  "createdAt": "2026-12-06T23:31:08.239Z",
+  "cut": [
+    0,
+    4.43
+  ],
+  "dur": 4.4,
+  "check": {
+    "asr": "Look at that alarm clock! Doesn't it look a little like a pacifier?",
+    "ok": true
+  }
+}

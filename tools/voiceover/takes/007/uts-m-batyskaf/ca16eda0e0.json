@@ -1,0 +1,26 @@
+{
+  "take": "ca16eda0e0",
+  "line": "uts-m-batyskaf",
+  "scene": "corals",
+  "recipe": "b0d194e586dd",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 56358,
+  "tagged": "[knowingly] Besides, I have a suspicion there's a microscope in a bathyscaph.",
+  "createdAt": "2026-12-06T19:57:26.888Z",
+  "cut": [
+    14.91,
+    19.28
+  ],
+  "dur": 4.3,
+  "check": {
+    "asr": "Besides, I have a suspicion there's a microscope in a bathyscaphe.",
+    "ok": true
+  }
+}

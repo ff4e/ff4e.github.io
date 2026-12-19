@@ -1,0 +1,26 @@
+{
+  "take": "7a0d957cd8",
+  "line": "ob-m-lito",
+  "scene": "m-ach",
+  "recipe": "7ea7de382421",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 725331,
+  "tagged": "[sadly] I just feel so sorry...",
+  "createdAt": "2026-12-18T16:46:17.457Z",
+  "cut": [
+    3.32,
+    6.24
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "I just feel so sorry.",
+    "ok": true
+  }
+}

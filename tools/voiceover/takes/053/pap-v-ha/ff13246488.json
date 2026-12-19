@@ -1,0 +1,26 @@
+{
+  "take": "ff13246488",
+  "line": "pap-v-ha",
+  "scene": "intro",
+  "recipe": "5be949592cba",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 426949,
+  "tagged": "[pleased] Look. Another energy source.",
+  "createdAt": "2026-12-07T11:50:36.650Z",
+  "cut": [
+    0,
+    2.57
+  ],
+  "dur": 2.57,
+  "check": {
+    "asr": "Look! Another energy source!",
+    "ok": true
+  }
+}

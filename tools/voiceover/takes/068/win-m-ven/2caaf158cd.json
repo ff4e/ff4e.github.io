@@ -1,0 +1,26 @@
+{
+  "take": "2caaf158cd",
+  "line": "win-m-ven",
+  "scene": "bonus-b",
+  "recipe": "d7e7da232ecd",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860777,
+  "tagged": "[protesting] Yes, but the player has to get us out.",
+  "createdAt": "2026-12-07T13:26:23.843Z",
+  "cut": [
+    0,
+    2.9
+  ],
+  "dur": 2.91,
+  "check": {
+    "asr": "Yes, but the player has to get us out!",
+    "ok": true
+  }
+}

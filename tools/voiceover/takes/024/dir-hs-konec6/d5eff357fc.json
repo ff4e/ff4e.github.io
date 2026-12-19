@@ -1,0 +1,26 @@
+{
+  "take": "d5eff357fc",
+  "line": "dir-hs-konec6",
+  "scene": "hints-d",
+  "recipe": "6689aefd3984",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 137514,
+  "tagged": "[proclaiming, slowly, savoring every word] solve it somehow and get to the next level.",
+  "createdAt": "2026-12-04T23:44:28.102Z",
+  "cut": [
+    2.45,
+    5.97
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "Solve it somehow and get to the next level.",
+    "ok": true
+  }
+}

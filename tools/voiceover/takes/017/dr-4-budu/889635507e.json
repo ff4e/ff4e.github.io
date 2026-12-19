@@ -1,0 +1,27 @@
+{
+  "take": "889635507e",
+  "line": "dr-4-budu",
+  "scene": "beard-3",
+  "recipe": "3c3dfc8c9450",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 58129,
+  "tagged": "[a little reluctant] I'll th-th-think it o-over.",
+  "createdAt": "2026-12-04T21:05:37.208Z",
+  "cut": [
+    6.03,
+    8.68
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "I'll think it all over.",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

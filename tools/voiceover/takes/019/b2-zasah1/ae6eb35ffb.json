@@ -1,0 +1,26 @@
+{
+  "take": "ae6eb35ffb",
+  "line": "b2-zasah1",
+  "scene": "match-start",
+  "recipe": "aada46960687",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 948414,
+  "tagged": "[groaning] Hit!",
+  "createdAt": "2026-12-04T23:36:46.848Z",
+  "cut": [
+    4.69,
+    6.88
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "Ugh... Hit!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8f46bd5899",
+  "line": "rea-m-cojavim",
+  "scene": "rods-c",
+  "recipe": "cb4ea9e70fdc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 373356,
+  "tagged": "[pondering] How should I know? A light show? A child's toy? A shooting gallery?",
+  "createdAt": "2026-12-07T11:49:06.967Z",
+  "cut": [
+    5.48,
+    10.64
+  ],
+  "dur": 5.01,
+  "check": {
+    "asr": "How should I know? A light show? A child's toy? A shooting gallery?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "4d9d897a2f",
+  "line": "tru-m-trpyt",
+  "scene": "glitter",
+  "recipe": "f5ee897bee3a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 216966,
+  "tagged": "[dazzled] Everything here gleams so brightly. It makes me dizzy.",
+  "createdAt": "2026-12-07T13:13:05.741Z",
+  "cut": [
+    2.81,
+    7.04
+  ],
+  "dur": 4.15,
+  "check": {
+    "asr": "Everything here gleams so brightly. It makes me dizzy.",
+    "ok": true
+  }
+}

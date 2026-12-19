@@ -20,7 +20,7 @@ import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
 import { fftEntries } from './czech.js';
-import { loadCast, loadScript, loadSelected } from './store.js';
+import { keepSelected, loadCast, loadScript, loadSelected } from './store.js';
 import { REPO_DIR, pkgFile, pkgId } from './types.js';
 
 export const PACK_DIR = join(REPO_DIR, 'public', 'data', 'Sound', 'en');
@@ -53,6 +53,7 @@ export const fftText = (s: string): string => s.replace(/\.\.\.|\u2026/g, '"').r
 const words = (s: string): string => s.replace(/["`'\u2018\u2019\u201c\u201d\u2026.]/g, '').replace(/\s+/g, ' ').trim();
 
 export function packRoom(room: number): { english: number; czech: number; file: string; subtitles: number } {
+  keepSelected(room); // the committed takes follow what the game is given
   buildRoom(room);
   const nnn = pkgId(room);
   // x00 still ships as the raw 1998 .ffs: its other sounds are decoded and encoded like the rest.

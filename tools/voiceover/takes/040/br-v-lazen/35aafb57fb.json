@@ -1,0 +1,26 @@
+{
+  "take": "35aafb57fb",
+  "line": "br-v-lazen",
+  "scene": "shower",
+  "recipe": "ea6e319e5f82",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769270,
+  "tagged": "[thoughtfully] Maybe it blows air, like a whirlpool bath.",
+  "createdAt": "2026-12-06T23:24:22.099Z",
+  "cut": [
+    4.34,
+    7.76
+  ],
+  "dur": 3.27,
+  "check": {
+    "asr": "Maybe it blows air, like a whirlpool bath.",
+    "ok": true
+  }
+}

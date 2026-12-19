@@ -1,0 +1,26 @@
+{
+  "take": "cca838070e",
+  "line": "pot-v-leda",
+  "scene": "hat-d",
+  "recipe": "59a8506722e1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 117249,
+  "tagged": "[teasing] If you lend me yours.",
+  "createdAt": "2026-12-04T14:14:50.121Z",
+  "cut": [
+    2.9,
+    4.72
+  ],
+  "dur": 1.64,
+  "check": {
+    "asr": "If you lend me yours...",
+    "ok": true
+  }
+}

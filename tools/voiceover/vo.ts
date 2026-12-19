@@ -10,6 +10,7 @@
  *   npm run vo -- build [room…]                       reverb + in-game preview of the selected takes
  *   npm run vo -- pack [room…]                        English room packages for the game's ?voice=en switch (public/data/Sound/en, not committed)
  *   npm run vo -- export [room…]                      archive the selected raw takes (out/voiceover/)
+ *   npm run vo -- keep [room…]                        copy the selected take of every line into takes/ (committed; studio and pack do it too)
  *   npm run vo -- voice list | ensure [speaker…] | drop <speaker> | approve <speaker…>
  *   npm run vo -- voice original <speaker> --reason "…"   keep the character's Czech recording (no --reason: undo)
  *   npm run vo -- voice local <speaker> [<macOS voice>] [--rate n]   speak with a macOS `say` voice, offline and free (no voice: undo)
@@ -29,7 +30,7 @@ import { ENGLISH_PATH, retag, reviewedEnglish } from './lib/english.js';
 import { accountVoices, Budget, creditRate, subscription } from './lib/eleven.js';
 import { generateRoom, generationPlan, roomLines } from './lib/generate.js';
 import { isApproved, isVoiceApproved } from './lib/recipe.js';
-import { loadCast, loadScript, loadSelected, saveCast, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
+import { keepSelected, loadCast, loadScript, loadSelected, saveCast, saveScript, saveSelected, scriptedRooms, scriptPath } from './lib/store.js';
 import { studio } from './lib/studio.js';
 import { packRoom } from './lib/pack.js';
 import { PACKAGES, type RoomScript } from './lib/types.js';
@@ -287,6 +288,10 @@ async function main(): Promise<void> {
       console.log('Play with ?voice=en on the game URL (npm run dev).');
       return;
     case 'export': console.log(exportSelected(rooms(rest))); return;
+    case 'keep':
+      for (const room of rooms(rest)) keepSelected(room);
+      console.log('takes/ holds the selected take of every line (commit it with selected/).');
+      return;
     case 'voice': return voice(rest[0], rest.slice(1));
     case 'init': return init(Number(rest[0]));
     case 'english': return english(rooms(rest), flags.has('dry-run'));

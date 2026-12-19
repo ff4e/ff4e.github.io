@@ -1,0 +1,26 @@
+{
+  "take": "7eb3601e5d",
+  "line": "pap-v-divny",
+  "scene": "radio",
+  "recipe": "2044100d76c7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 885002,
+  "tagged": "[flatly] This is a strange radio.",
+  "createdAt": "2026-12-07T11:50:47.839Z",
+  "cut": [
+    5.9,
+    8
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "This is a strange radio.",
+    "ok": true
+  }
+}

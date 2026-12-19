@@ -1,0 +1,26 @@
+{
+  "take": "57877c4382",
+  "line": "mik-v-sakra",
+  "scene": "snail-a",
+  "recipe": "c2b51b4fa097",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 953450,
+  "tagged": "[annoyed] Dang, that snail is blocking the way.",
+  "createdAt": "2026-12-06T21:34:22.504Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.81,
+  "check": {
+    "asr": "Dang! That snail is blocking the way!",
+    "ok": true
+  }
+}

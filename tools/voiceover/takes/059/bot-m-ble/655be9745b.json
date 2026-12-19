@@ -1,0 +1,26 @@
+{
+  "take": "655be9745b",
+  "line": "bot-m-ble",
+  "scene": "grimace",
+  "recipe": "b2722c80688c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 735741,
+  "tagged": "[disgusted] Yuck. The authors could have spared us that animation.",
+  "createdAt": "2026-12-07T13:08:41.724Z",
+  "cut": [
+    0,
+    3.77
+  ],
+  "dur": 3.73,
+  "check": {
+    "asr": "Yuck! The authors could have spared us that animation.",
+    "ok": true
+  }
+}

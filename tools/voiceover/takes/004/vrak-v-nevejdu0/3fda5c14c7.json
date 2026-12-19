@@ -1,0 +1,26 @@
+{
+  "take": "3fda5c14c7",
+  "line": "vrak-v-nevejdu0",
+  "scene": "keep-a",
+  "recipe": "b8c734438f0d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 434073,
+  "tagged": "I can't hide here.",
+  "createdAt": "2026-12-06T19:55:42.222Z",
+  "cut": [
+    0,
+    1.53
+  ],
+  "dur": 1.58,
+  "check": {
+    "asr": "I can't hide here.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3fe5f6659b",
+  "line": "zel-m-fotky1",
+  "scene": "intro-b",
+  "recipe": "03fa45b48f17",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 941204,
+  "tagged": "[skeptically] I am not sure... what about those telepathic powers?",
+  "createdAt": "2026-12-06T21:43:50.359Z",
+  "cut": [
+    3.48,
+    8.08
+  ],
+  "dur": 4.47,
+  "check": {
+    "asr": "I am not sure. What about those telepathic powers?",
+    "ok": true
+  }
+}

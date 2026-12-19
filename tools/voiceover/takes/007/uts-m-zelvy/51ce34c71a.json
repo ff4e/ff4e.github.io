@@ -1,0 +1,26 @@
+{
+  "take": "51ce34c71a",
+  "line": "uts-m-zelvy",
+  "scene": "corals",
+  "recipe": "ed9bc527b518",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 56355,
+  "tagged": "[slyly] Coral turtles, for example.",
+  "createdAt": "2026-11-22T00:39:47.723Z",
+  "cut": [
+    13.31,
+    15.53
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "Coral turtles, for example.",
+    "ok": true
+  }
+}

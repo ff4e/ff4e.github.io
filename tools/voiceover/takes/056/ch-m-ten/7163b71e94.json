@@ -1,0 +1,26 @@
+{
+  "take": "7163b71e94",
+  "line": "ch-m-ten",
+  "scene": "robodog-a",
+  "recipe": "4fbad5a39a94",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 610942,
+  "tagged": "[incredulous] What? THAT robodog?!?",
+  "createdAt": "2026-12-07T11:56:12.764Z",
+  "cut": [
+    3.62,
+    6.06
+  ],
+  "dur": 2.31,
+  "check": {
+    "asr": "What? That Robo Dog?",
+    "ok": true
+  }
+}

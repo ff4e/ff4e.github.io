@@ -1,0 +1,26 @@
+{
+  "take": "50d963dc16",
+  "line": "war-v-vesnicane",
+  "scene": "intro-b",
+  "recipe": "ca591dbc4cf8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979114,
+  "tagged": "[heroically] Hold on, I'll bring some peasants to help you.",
+  "createdAt": "2026-12-07T13:23:34.199Z",
+  "cut": [
+    5.48,
+    8.4
+  ],
+  "dur": 2.77,
+  "check": {
+    "asr": "Hold on, I'll bring some peasants to help you.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5f5b9d77b3",
+  "line": "puc-v-fuska0",
+  "scene": "work-a",
+  "recipe": "610c6a085290",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 202799,
+  "tagged": "[straining] This is hard work.",
+  "createdAt": "2026-12-06T23:27:27.017Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "This is hard work.",
+    "ok": true
+  }
+}

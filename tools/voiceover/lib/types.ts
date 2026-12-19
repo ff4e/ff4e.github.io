@@ -5,7 +5,8 @@
  * (cast.json, script/NNN.json, selected/NNN.json, ledger.json); everything ElevenLabs or ffmpeg
  * PRODUCES lives in cache/ (gitignored) and can be regenerated from the committed files. The
  * selected takes are the one exception — speech generation is not deterministic, so a lost
- * cache cannot reproduce them bit-exactly. `vo export` archives them for that reason.
+ * cache could not reproduce them — so the selected take of every line is committed too, in
+ * takes/NNN/<line>/ (kept in step with selected/ by `saveSelected`).
  */
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -15,6 +16,7 @@ export const REPO_DIR = join(VO_DIR, '..', '..');
 export const CACHE_DIR = process.env.VO_CACHE_DIR ?? join(VO_DIR, 'cache');
 export const SCRIPT_DIR = join(VO_DIR, 'script');
 export const SELECTED_DIR = join(VO_DIR, 'selected');
+export const KEPT_DIR = join(VO_DIR, 'takes');
 export const CAST_FILE = join(VO_DIR, 'cast.json');
 export const LEDGER_FILE = join(VO_DIR, 'ledger.json');
 

@@ -1,0 +1,26 @@
+{
+  "take": "0b9841251f",
+  "line": "re-m-libi1",
+  "scene": "corals-b",
+  "recipe": "43e07b7de973",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 332609,
+  "tagged": "[cheerfully] They look nice to me.",
+  "createdAt": "2026-12-06T21:28:49.293Z",
+  "cut": [
+    2.65,
+    4.4
+  ],
+  "dur": 1.54,
+  "check": {
+    "asr": "They look nice to me!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f4e517a63d",
+  "line": "sp-v-jedno",
+  "scene": "leave-b",
+  "recipe": "3d90bbd94a2d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 11547,
+  "tagged": "[wearily] I'm starting not to care what the boss thinks of me.",
+  "createdAt": "2026-12-06T21:23:12.550Z",
+  "cut": [
+    0,
+    3.34
+  ],
+  "dur": 3.24,
+  "check": {
+    "asr": "I'm starting not to care what the boss thinks of me.",
+    "ok": true
+  }
+}

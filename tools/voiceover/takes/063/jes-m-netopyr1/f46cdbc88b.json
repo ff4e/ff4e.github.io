@@ -1,0 +1,26 @@
+{
+  "take": "f46cdbc88b",
+  "line": "jes-m-netopyr1",
+  "scene": "bat-what-b",
+  "recipe": "d15f70405de8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 509214,
+  "tagged": "[knowingly] This is a stuffed bat.",
+  "createdAt": "2026-12-07T13:17:39.050Z",
+  "cut": [
+    2.16,
+    4.42
+  ],
+  "dur": 2.09,
+  "check": {
+    "asr": "This is a stuffed bat.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "d6f8ba22fc",
+  "line": "poc-m-zezadu",
+  "scene": "inside",
+  "recipe": "935a7405bd69",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 36882,
+  "tagged": "[determined] I have to get to the back of it.",
+  "createdAt": "2026-12-06T21:45:43.779Z",
+  "cut": [
+    4.86,
+    6.88
+  ],
+  "dur": 1.8,
+  "check": {
+    "asr": "I have to get to the back of it.",
+    "ok": true
+  }
+}

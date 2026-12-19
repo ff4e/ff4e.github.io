@@ -1,0 +1,26 @@
+{
+  "take": "7f50849774",
+  "line": "kuf-m-disk",
+  "scene": "again",
+  "recipe": "6c114669e48f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154902,
+  "tagged": "[sarcastic] How? The disk self-destructed.",
+  "createdAt": "2026-11-21T21:55:30.187Z",
+  "cut": [
+    1.45,
+    4.4
+  ],
+  "dur": 2.75,
+  "check": {
+    "asr": "How? The disk self-destructed.",
+    "ok": true
+  }
+}

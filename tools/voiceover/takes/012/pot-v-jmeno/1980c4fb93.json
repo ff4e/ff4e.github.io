@@ -1,0 +1,26 @@
+{
+  "take": "1980c4fb93",
+  "line": "pot-v-jmeno",
+  "scene": "hat-a",
+  "recipe": "23851b191d42",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 657693,
+  "tagged": "[deadpan] The title of this level.",
+  "createdAt": "2026-12-04T14:14:31.302Z",
+  "cut": [
+    7.04,
+    8.72
+  ],
+  "dur": 1.65,
+  "check": {
+    "asr": "the title of this level.",
+    "ok": true
+  }
+}

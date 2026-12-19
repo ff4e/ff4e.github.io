@@ -1,0 +1,26 @@
+{
+  "take": "3ed02adb31",
+  "line": "bl-m-snecku2",
+  "scene": "rhyme-c",
+  "recipe": "0ffe8026fbb2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 610662,
+  "tagged": "[teasing] Don't listen then. Shalimuddy, shalimuddy, put your...",
+  "createdAt": "2026-12-06T21:31:52.411Z",
+  "cut": [
+    3.01,
+    8.08
+  ],
+  "dur": 4.99,
+  "check": {
+    "asr": "Don't listen then! Shelly Moody! Shelly Moody! Put your...",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a4815dfd42",
+  "line": "z-c-1",
+  "scene": "hour-count-1",
+  "recipe": "ec9616441c63",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 284810,
+  "tagged": "one,",
+  "createdAt": "2026-12-07T13:51:36.916Z",
+  "cut": [
+    2.36,
+    3
+  ],
+  "dur": 0.88,
+  "check": {
+    "asr": "One.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5d72721158",
+  "line": "zd1-m-dolu",
+  "scene": "intro-b",
+  "recipe": "fadba0458079",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 419471,
+  "tagged": "[wryly] But only down.",
+  "createdAt": "2026-12-04T22:19:31.310Z",
+  "cut": [
+    6.26,
+    8.32
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "Huh, but only down.",
+    "ok": true
+  }
+}

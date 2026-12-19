@@ -1,0 +1,26 @@
+{
+  "take": "da9bafce28",
+  "line": "zd2-v-vlevo",
+  "scene": "symbol-b",
+  "recipe": "f0d541e11440",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 556917,
+  "tagged": "[intrigued] Can you see that thing in the lower left? That must be some ancient religious symbol.",
+  "createdAt": "2026-12-06T20:09:41.686Z",
+  "cut": [
+    0,
+    4.76
+  ],
+  "dur": 4.74,
+  "check": {
+    "asr": "Can you see that thing in the lower left? That must be some ancient religious symbol.",
+    "ok": true
+  }
+}

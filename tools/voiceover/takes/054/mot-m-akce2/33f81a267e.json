@@ -1,0 +1,26 @@
+{
+  "take": "33f81a267e",
+  "line": "mot-m-akce2",
+  "scene": "tech-c",
+  "recipe": "1474f3d755c7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 966846,
+  "tagged": "[curiously] I wonder if this engine could work under water.",
+  "createdAt": "2026-12-07T11:52:50.062Z",
+  "cut": [
+    0,
+    2.91
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "I wonder if this engine could work underwater.",
+    "ok": true
+  }
+}

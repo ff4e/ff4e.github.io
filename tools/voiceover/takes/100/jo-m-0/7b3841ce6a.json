@@ -1,0 +1,26 @@
+{
+  "take": "7b3841ce6a",
+  "line": "jo-m-0",
+  "scene": "jo-m-0",
+  "recipe": "f353441322ae",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 834725,
+  "tagged": "[cheering] Yahoo!",
+  "createdAt": "2026-12-18T20:41:50.452Z",
+  "cut": [
+    0,
+    1.52
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "Yahoo!",
+    "ok": true
+  }
+}

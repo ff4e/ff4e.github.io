@@ -1,0 +1,26 @@
+{
+  "take": "61807128b9",
+  "line": "poh-m-reaktor",
+  "scene": "intro-b",
+  "recipe": "a1dbbdac2b6f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 446403,
+  "tagged": "[curious] And what was that reactor for?",
+  "createdAt": "2026-12-07T12:01:39.871Z",
+  "cut": [
+    0,
+    2.13
+  ],
+  "dur": 2.15,
+  "check": {
+    "asr": "And what was that reactor for?",
+    "ok": true
+  }
+}

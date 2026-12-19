@@ -1,0 +1,26 @@
+{
+  "take": "8c59c5797f",
+  "line": "win-m-chodila",
+  "scene": "original-a",
+  "recipe": "3d7f8b74b812",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 678717,
+  "tagged": "[nostalgically] It ran on antediluvian machines, in standard VGA resolution...",
+  "createdAt": "2026-12-07T13:25:41.997Z",
+  "cut": [
+    6.68,
+    11.76
+  ],
+  "dur": 4.88,
+  "check": {
+    "asr": "It ran on anti-deluvian machines in standard VGA resolution.",
+    "ok": true
+  }
+}

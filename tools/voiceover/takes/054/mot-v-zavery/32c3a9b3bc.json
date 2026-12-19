@@ -1,0 +1,26 @@
+{
+  "take": "32c3a9b3bc",
+  "line": "mot-v-zavery",
+  "scene": "intro-b",
+  "recipe": "abb4381c8f42",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 342116,
+  "tagged": "[cautioning] Don't be hasty. We haven't searched the whole wreck yet.",
+  "createdAt": "2026-12-07T11:52:32.923Z",
+  "cut": [
+    5.62,
+    9.2
+  ],
+  "dur": 3.45,
+  "check": {
+    "asr": "Don't be hasty. We haven't searched the whole wreck yet.",
+    "ok": true
+  }
+}

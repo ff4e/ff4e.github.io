@@ -1,0 +1,26 @@
+{
+  "take": "9ea967e658",
+  "line": "ob-v-prestavka",
+  "scene": "ob-v-prestavka",
+  "recipe": "c1499e5fc28e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 966449,
+  "tagged": "[cheerfully] A little break won't hurt.",
+  "createdAt": "2026-12-18T16:44:37.851Z",
+  "cut": [
+    0,
+    1.76
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "A little break won't hurt.",
+    "ok": true
+  }
+}

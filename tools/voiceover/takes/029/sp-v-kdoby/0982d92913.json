@@ -1,0 +1,26 @@
+{
+  "take": "0982d92913",
+  "line": "sp-v-kdoby",
+  "scene": "intro-b",
+  "recipe": "abcf0295625c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 768500,
+  "tagged": "[dryly] Who could have guessed?!",
+  "createdAt": "2026-12-06T21:21:56.980Z",
+  "cut": [
+    1.82,
+    3.53
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "Who could have guessed?",
+    "ok": true
+  }
+}

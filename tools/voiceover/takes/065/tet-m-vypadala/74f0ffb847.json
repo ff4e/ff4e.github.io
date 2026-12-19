@@ -1,0 +1,26 @@
+{
+  "take": "74f0ffb847",
+  "line": "tet-m-vypadala",
+  "scene": "intro",
+  "recipe": "5b365f4eee0c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 906007,
+  "tagged": "[in mock awe] So this is what the most successful game of all time looked like.",
+  "createdAt": "2026-12-07T13:20:24.021Z",
+  "cut": [
+    0,
+    4.59
+  ],
+  "dur": 4.59,
+  "check": {
+    "asr": "So this is what the most successful game of all time looked like.",
+    "ok": true
+  }
+}

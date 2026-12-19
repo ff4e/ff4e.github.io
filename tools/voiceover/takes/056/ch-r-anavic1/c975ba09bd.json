@@ -1,0 +1,27 @@
+{
+  "take": "c975ba09bd",
+  "line": "ch-r-anavic1",
+  "scene": "local",
+  "recipe": "07cb9f1a963a",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+  "createdAt": "2026-12-18T16:32:47.743Z",
+  "cut": [
+    0,
+    6.6
+  ],
+  "dur": 6.6,
+  "check": {
+    "asr": "And somebody else was convicted of that murder. They can't prove a thing. Nobody saw me.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

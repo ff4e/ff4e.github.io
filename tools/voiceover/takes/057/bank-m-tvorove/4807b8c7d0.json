@@ -1,0 +1,26 @@
+{
+  "take": "4807b8c7d0",
+  "line": "bank-m-tvorove",
+  "scene": "genetics",
+  "recipe": "b906f654775c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 147339,
+  "tagged": "[seriously] I think that some of these creatures here are a result of genetic engineering.",
+  "createdAt": "2026-12-07T11:59:32.875Z",
+  "cut": [
+    0,
+    4.48
+  ],
+  "dur": 4.38,
+  "check": {
+    "asr": "I think that some of these creatures here are a result of genetic engineering.",
+    "ok": true
+  }
+}

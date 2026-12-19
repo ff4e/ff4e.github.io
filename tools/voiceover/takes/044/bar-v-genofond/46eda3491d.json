@@ -1,0 +1,26 @@
+{
+  "take": "46eda3491d",
+  "line": "bar-v-genofond",
+  "scene": "goal",
+  "recipe": "1bf5e7f8d6dc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 297463,
+  "tagged": "[sternly] But we have to leave all those creatures here. They mustn't contaminate the healthy population's gene pool.",
+  "createdAt": "2026-12-06T23:34:53.757Z",
+  "cut": [
+    3.85,
+    10
+  ],
+  "dur": 5.96,
+  "check": {
+    "asr": "But we have to leave all those creatures here. They mustn't contaminate the healthy population's gene pool.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3e245c5c6b",
+  "line": "kuf-v-hod",
+  "scene": "start",
+  "recipe": "aa7712195b14",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 88322,
+  "tagged": "[briskly] Let's push it down so we can take a look at it.",
+  "createdAt": "2026-11-21T21:55:15.285Z",
+  "cut": [
+    6.11,
+    8.48
+  ],
+  "dur": 2.08,
+  "check": {
+    "asr": "Let's push it down so we can take a look at it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5411f5182f",
+  "line": "pap-v-tesno",
+  "scene": "cramped",
+  "recipe": "704cc31154e8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 380648,
+  "tagged": "[muttering] It's a bit cramped in here.",
+  "createdAt": "2026-12-07T11:51:08.555Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.13,
+  "check": {
+    "asr": "It's a bit cramped in here.",
+    "ok": true
+  }
+}

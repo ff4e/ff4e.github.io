@@ -1,0 +1,26 @@
+{
+  "take": "2682412769",
+  "line": "sl-v-pust",
+  "scene": "careful",
+  "recipe": "cb099beebf70",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 948046,
+  "tagged": "[quietly] And now ease it down, carefully.",
+  "createdAt": "2026-12-04T22:27:37.052Z",
+  "cut": [
+    4.29,
+    6.96
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "And now ease it down carefully.",
+    "ok": true
+  }
+}

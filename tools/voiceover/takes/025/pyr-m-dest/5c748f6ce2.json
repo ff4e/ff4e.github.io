@@ -1,0 +1,26 @@
+{
+  "take": "5c748f6ce2",
+  "line": "pyr-m-dest",
+  "scene": "tablets",
+  "recipe": "98127b8eca4b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294404,
+  "tagged": "[curiously] What is written on these tablets?",
+  "createdAt": "2026-12-06T20:08:16.304Z",
+  "cut": [
+    0,
+    2.29
+  ],
+  "dur": 2.27,
+  "check": {
+    "asr": "What is written on these tablets?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "986553e345",
+  "line": "kor-m-neprehani",
+  "scene": "fed-up-b",
+  "recipe": "c4801c29d5a7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 359821,
+  "tagged": "[irritated] Don't you think he's overdoing it?",
+  "createdAt": "2026-12-06T21:37:07.105Z",
+  "cut": [
+    0,
+    2.15
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "Don't you think he's overdoing it?",
+    "ok": true
+  }
+}

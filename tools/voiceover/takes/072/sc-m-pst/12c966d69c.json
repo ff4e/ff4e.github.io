@@ -1,0 +1,26 @@
+{
+  "take": "12c966d69c",
+  "line": "sc-m-pst",
+  "scene": "magazine",
+  "recipe": "4b7afd35d8ea",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774857,
+  "tagged": "[hushed] Shhh... You almost gave it away.",
+  "createdAt": "2026-12-07T13:41:49.216Z",
+  "cut": [
+    6.67,
+    9.43
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "Shhh! You almost gave it away!",
+    "ok": true
+  }
+}

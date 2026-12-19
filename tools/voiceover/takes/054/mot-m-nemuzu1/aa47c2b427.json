@@ -1,0 +1,26 @@
+{
+  "take": "aa47c2b427",
+  "line": "mot-m-nemuzu1",
+  "scene": "small-on-b",
+  "recipe": "8b1717fe80e5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825458,
+  "tagged": "[desperately] I can't turn it off!",
+  "createdAt": "2026-12-07T11:53:04.892Z",
+  "cut": [
+    3.05,
+    4.88
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "I can't turn it off!",
+    "ok": true
+  }
+}

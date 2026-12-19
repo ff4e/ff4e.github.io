@@ -1,0 +1,26 @@
+{
+  "take": "dcb56ffa10",
+  "line": "zr-m-tojeon",
+  "scene": "left-b",
+  "recipe": "2f09f9a5a1ee",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 322467,
+  "tagged": "[resigned] As usual. He just leaves me behind.",
+  "createdAt": "2026-12-04T14:04:36.660Z",
+  "cut": [
+    0,
+    3.52
+  ],
+  "dur": 3.58,
+  "check": {
+    "asr": "As usual, he just leaves me behind.",
+    "ok": true
+  }
+}

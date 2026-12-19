@@ -1,0 +1,26 @@
+{
+  "take": "bc697936c2",
+  "line": "kuch-m-premyslim0",
+  "scene": "stuck-a",
+  "recipe": "109b713a4e51",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 365723,
+  "tagged": "[defensively] I'm just thinking about how to help you.",
+  "createdAt": "2026-12-06T23:45:07.194Z",
+  "cut": [
+    2.88,
+    5.28
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "I'm just thinking about how to help you.",
+    "ok": true
+  }
+}

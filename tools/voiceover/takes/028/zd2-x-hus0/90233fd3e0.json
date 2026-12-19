@@ -1,0 +1,27 @@
+{
+  "take": "90233fd3e0",
+  "line": "zd2-x-hus0",
+  "scene": "old-man-shoo",
+  "recipe": "9a26e4780593",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 898593,
+  "tagged": "[shooing] Shoo... shoo!",
+  "createdAt": "2026-12-06T20:13:44.257Z",
+  "cut": [
+    0,
+    2.05
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "Shoo! Shoo! Shoo!",
+    "ok": false,
+    "reason": "extra words: repeated text"
+  }
+}

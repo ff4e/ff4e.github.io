@@ -1,0 +1,26 @@
+{
+  "take": "07e58088cb",
+  "line": "ob-m-resit",
+  "scene": "m-resit",
+  "recipe": "e9b2bb5b67a7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290120,
+  "tagged": "[reproachfully] We're the game. You're supposed to play!",
+  "createdAt": "2026-12-18T16:45:15.282Z",
+  "cut": [
+    0,
+    3.15
+  ],
+  "dur": 3.13,
+  "check": {
+    "asr": "We're the game! You're supposed to play!",
+    "ok": true
+  }
+}

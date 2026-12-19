@@ -1,0 +1,26 @@
+{
+  "take": "74f0ffb847",
+  "line": "tet-v-ucta",
+  "scene": "intro",
+  "recipe": "c57a1c44e533",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 906007,
+  "tagged": "[solemnly] Only deep respect for its memory prevents me from saying what it looks like...",
+  "createdAt": "2026-12-07T13:20:24.021Z",
+  "cut": [
+    4.59,
+    9.09
+  ],
+  "dur": 4.41,
+  "check": {
+    "asr": "Only deep respect for its memory prevents me from saying what it looks like.",
+    "ok": true
+  }
+}

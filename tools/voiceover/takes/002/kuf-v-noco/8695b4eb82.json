@@ -1,0 +1,26 @@
+{
+  "take": "8695b4eb82",
+  "line": "kuf-v-noco",
+  "scene": "start",
+  "recipe": "5e10563e36c9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 88323,
+  "tagged": "[flatly] Well, there's nothing we can do about it.",
+  "createdAt": "2026-12-06T19:53:28.059Z",
+  "cut": [
+    3.41,
+    5.96
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "Well, there's nothing we can do about it.",
+    "ok": true
+  }
+}

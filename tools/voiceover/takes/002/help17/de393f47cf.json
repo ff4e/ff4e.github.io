@@ -1,0 +1,26 @@
+{
+  "take": "de393f47cf",
+  "line": "help17",
+  "scene": "demo-5",
+  "recipe": "94737aa08ceb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 175343,
+  "tagged": "[lively] ... and even drop it on each other.",
+  "createdAt": "2026-12-06T19:54:17.209Z",
+  "cut": [
+    0,
+    2.01
+  ],
+  "dur": 1.98,
+  "check": {
+    "asr": "and even drop it on each other.",
+    "ok": true
+  }
+}

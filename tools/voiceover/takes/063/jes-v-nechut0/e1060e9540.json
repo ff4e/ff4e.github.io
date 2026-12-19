@@ -1,0 +1,26 @@
+{
+  "take": "e1060e9540",
+  "line": "jes-v-nechut0",
+  "scene": "dislike",
+  "recipe": "72f55e4b77d5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 332288,
+  "tagged": "[pointedly] I think you are going to need that 'monster'.",
+  "createdAt": "2026-12-07T13:17:45.323Z",
+  "cut": [
+    0,
+    3.07
+  ],
+  "dur": 2.96,
+  "check": {
+    "asr": "I think you are going to need that monster.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a3511f7e9f",
+  "line": "pz-m-pocitace",
+  "scene": "computers-fish",
+  "recipe": "55583b6e6338",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 291583,
+  "tagged": "[wearily] Computers. They've always fascinated me. But now I'm sick of them.",
+  "createdAt": "2026-12-07T13:35:17.284Z",
+  "cut": [
+    0,
+    6.16
+  ],
+  "dur": 6.16,
+  "check": {
+    "asr": "Computers. They've always fascinated me. But now, I'm sick of them.",
+    "ok": true
+  }
+}

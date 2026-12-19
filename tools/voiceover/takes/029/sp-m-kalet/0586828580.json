@@ -1,0 +1,26 @@
+{
+  "take": "0586828580",
+  "line": "sp-m-kalet",
+  "scene": "trouble",
+  "recipe": "3cea91443533",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 251998,
+  "tagged": "[skeptically] Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
+  "createdAt": "2026-12-06T21:23:01.883Z",
+  "cut": [
+    0,
+    6.78
+  ],
+  "dur": 6.74,
+  "check": {
+    "asr": "Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
+    "ok": true
+  }
+}

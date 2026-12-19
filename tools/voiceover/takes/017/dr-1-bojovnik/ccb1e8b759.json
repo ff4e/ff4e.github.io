@@ -1,0 +1,26 @@
+{
+  "take": "ccb1e8b759",
+  "line": "dr-1-bojovnik",
+  "scene": "row-3",
+  "recipe": "3f3e5ded28be",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 798850,
+  "tagged": "[sternly] A warrior has to trust his commander!",
+  "createdAt": "2026-12-04T21:05:14.212Z",
+  "cut": [
+    2.86,
+    5.92
+  ],
+  "dur": 2.86,
+  "check": {
+    "asr": "A warrior has to trust his commander.",
+    "ok": true
+  }
+}

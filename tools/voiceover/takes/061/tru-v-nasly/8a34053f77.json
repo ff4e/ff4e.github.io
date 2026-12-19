@@ -1,0 +1,26 @@
+{
+  "take": "8a34053f77",
+  "line": "tru-v-nasly",
+  "scene": "found",
+  "recipe": "2f9197a22bbd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 181328,
+  "tagged": "[with satisfaction] So we have finally found it.",
+  "createdAt": "2026-12-07T13:12:18.840Z",
+  "cut": [
+    0,
+    2.42
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "So we have finally found it!",
+    "ok": true
+  }
+}

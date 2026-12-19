@@ -1,0 +1,26 @@
+{
+  "take": "8c0c0aa8bd",
+  "line": "map-m-uz",
+  "scene": "almost",
+  "recipe": "eeb644d16df8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 78604,
+  "tagged": "[eagerly] Yes, it's almost done.",
+  "createdAt": "2026-12-07T11:47:11.491Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 2.3,
+  "check": {
+    "asr": "Yes! It's almost done!",
+    "ok": true
+  }
+}

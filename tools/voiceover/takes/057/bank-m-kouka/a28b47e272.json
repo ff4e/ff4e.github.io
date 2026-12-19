@@ -1,0 +1,26 @@
+{
+  "take": "a28b47e272",
+  "line": "bank-m-kouka",
+  "scene": "eyes",
+  "recipe": "f0ca5e9efe0b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 710856,
+  "tagged": "[frightened] Help! It's looking at me!",
+  "createdAt": "2026-12-07T11:59:40.373Z",
+  "cut": [
+    0,
+    2.34
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "Help! It's looking at me!",
+    "ok": true
+  }
+}

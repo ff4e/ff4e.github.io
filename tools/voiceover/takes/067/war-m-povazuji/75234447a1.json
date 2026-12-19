@@ -1,0 +1,26 @@
+{
+  "take": "75234447a1",
+  "line": "war-m-povazuji",
+  "scene": "mines",
+  "recipe": "6eabf98083e9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 548604,
+  "tagged": "[primly] I consider this highly unlikely.",
+  "createdAt": "2026-12-07T13:23:39.825Z",
+  "cut": [
+    3.31,
+    5.84
+  ],
+  "dur": 2.44,
+  "check": {
+    "asr": "I consider this highly unlikely.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "6bf2d9ba40",
+  "line": "tr-m-ztuhl",
+  "scene": "frozen",
+  "recipe": "cc92f7ddd688",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 730784,
+  "tagged": "[shivering] Everything is so frozen here...",
+  "createdAt": "2026-12-06T23:42:32.280Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.35,
+  "check": {
+    "asr": "Everything is so frozen here.",
+    "ok": true
+  }
+}

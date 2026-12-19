@@ -1,0 +1,27 @@
+{
+  "take": "932edc4fc4",
+  "line": "1st-m-nepohnu",
+  "scene": "cylinder",
+  "recipe": "51eb1c9f15de",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2002,
+  "tagged": "[straining, effortful] I can't move that cylinder. [sweetly, asking for help] Can you help me?",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    4.12,
+    7.78
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "I can't move that cylinder! Can you help me?",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

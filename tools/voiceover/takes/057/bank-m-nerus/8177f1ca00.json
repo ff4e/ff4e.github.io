@@ -1,0 +1,26 @@
+{
+  "take": "8177f1ca00",
+  "line": "bank-m-nerus",
+  "scene": "research",
+  "recipe": "83fe7ba6939e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 112473,
+  "tagged": "[importantly] Shhhhh, I'm doing scientific research.",
+  "createdAt": "2026-12-07T11:59:07.555Z",
+  "cut": [
+    2.11,
+    5.44
+  ],
+  "dur": 3.27,
+  "check": {
+    "asr": "Shhh! I'm doing scientific research!",
+    "ok": true
+  }
+}

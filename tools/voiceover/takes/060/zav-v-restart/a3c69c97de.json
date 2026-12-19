@@ -1,0 +1,26 @@
+{
+  "take": "a3c69c97de",
+  "line": "zav-v-restart",
+  "scene": "restart",
+  "recipe": "c7644cdbc85f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 741036,
+  "tagged": "[thoughtfully] I think these jewels rearrange themselves after every restart.",
+  "createdAt": "2026-12-07T13:10:40.517Z",
+  "cut": [
+    0,
+    4.13
+  ],
+  "dur": 4.1,
+  "check": {
+    "asr": "I think these jewels rearrange themselves after every restart.",
+    "ok": true
+  }
+}

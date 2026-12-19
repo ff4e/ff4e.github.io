@@ -1,0 +1,26 @@
+{
+  "take": "414fc09cf4",
+  "line": "ch-v-pozor",
+  "scene": "dog-near-a",
+  "recipe": "04c221ef4b11",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 287061,
+  "tagged": "[warningly] Be careful. It bites!",
+  "createdAt": "2026-12-07T11:56:35.452Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "Be careful, it bites!",
+    "ok": true
+  }
+}

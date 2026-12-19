@@ -1,0 +1,27 @@
+{
+  "take": "f53e963138",
+  "line": "k1-pap-drahokamy",
+  "scene": "chest-parrot",
+  "recipe": "8371a18446e3",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 367105,
+  "tagged": "[sneering] Trrreasurre, you foools...",
+  "createdAt": "2026-12-18T16:13:24.439Z",
+  "cut": [
+    1.76,
+    4.72
+  ],
+  "dur": 2.87,
+  "check": {
+    "asr": "Trasher, you fools!",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs and drawn-out vowels, spelled out"
+  }
+}

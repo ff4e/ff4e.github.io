@@ -1,0 +1,26 @@
+{
+  "take": "ce8cad736a",
+  "line": "pot-v-slus",
+  "scene": "hat-a",
+  "recipe": "47897474da9e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 657694,
+  "tagged": "[dryly] It really suits you.",
+  "createdAt": "2026-12-06T19:58:36.980Z",
+  "cut": [
+    0,
+    1.71
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "It really suits you.",
+    "ok": true
+  }
+}

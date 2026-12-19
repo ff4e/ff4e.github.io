@@ -1,0 +1,26 @@
+{
+  "take": "fb782aedab",
+  "line": "bat-s-prome1",
+  "scene": "ring-b",
+  "recipe": "1f752c13f176",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 620838,
+  "tagged": "[pleased] That's probably my brother...",
+  "createdAt": "2026-12-06T20:00:01.563Z",
+  "cut": [
+    0,
+    2.33
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "That's probably my brother.",
+    "ok": true
+  }
+}

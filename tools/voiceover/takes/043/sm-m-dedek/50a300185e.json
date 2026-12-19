@@ -1,0 +1,26 @@
+{
+  "take": "50a300185e",
+  "line": "sm-m-dedek",
+  "scene": "boat-a",
+  "recipe": "1be42144e6cc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 296171,
+  "tagged": "[curious] The one with that old man?",
+  "createdAt": "2026-12-06T23:31:37.758Z",
+  "cut": [
+    1.63,
+    3.48
+  ],
+  "dur": 1.67,
+  "check": {
+    "asr": "The one with that old man?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f4c0a65503",
+  "line": "jes-v-gral",
+  "scene": "grail",
+  "recipe": "35cbacd55cc2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 223648,
+  "tagged": "[gloomily] I think that we should be looking for the Grail somewhere else...",
+  "createdAt": "2026-12-07T13:17:15.079Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.42,
+  "check": {
+    "asr": "I think that we should be looking for the grail somewhere else.",
+    "ok": true
+  }
+}

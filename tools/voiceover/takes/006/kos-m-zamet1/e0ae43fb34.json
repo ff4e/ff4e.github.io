@@ -1,0 +1,26 @@
+{
+  "take": "e0ae43fb34",
+  "line": "kos-m-zamet1",
+  "scene": "sweep-3",
+  "recipe": "02b2abcb076f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 484752,
+  "tagged": "[reassuringly] It should all fit.",
+  "createdAt": "2026-11-22T00:37:58.690Z",
+  "cut": [
+    2.92,
+    4.24
+  ],
+  "dur": 1.11,
+  "check": {
+    "asr": "It should all fit.",
+    "ok": true
+  }
+}

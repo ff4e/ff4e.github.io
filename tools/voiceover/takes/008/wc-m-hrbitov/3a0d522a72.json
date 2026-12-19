@@ -1,0 +1,26 @@
+{
+  "take": "3a0d522a72",
+  "line": "wc-m-hrbitov",
+  "scene": "hrbitov",
+  "recipe": "640e40222050",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 907900,
+  "tagged": "[uneasy] I feel uneasy here. It's like being in a cemetery.",
+  "createdAt": "2026-12-06T19:58:00.831Z",
+  "cut": [
+    0,
+    4.21
+  ],
+  "dur": 4.21,
+  "check": {
+    "asr": "I feel uneasy here. It's like being in a cemetery.",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "f4f64d6c3e",
+  "line": "dr-4-erik",
+  "scene": "beard-2",
+  "recipe": "fa205dbf8ee4",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810902,
+  "tagged": "[insisting] Even the g-g-great Eric had a b-b-braid!",
+  "createdAt": "2026-12-06T20:02:19.651Z",
+  "cut": [
+    12.13,
+    14.85
+  ],
+  "dur": 2.84,
+  "check": {
+    "asr": "Even the great Eric had a braid!",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

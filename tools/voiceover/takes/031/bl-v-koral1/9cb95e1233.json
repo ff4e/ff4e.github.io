@@ -1,0 +1,26 @@
+{
+  "take": "9cb95e1233",
+  "line": "bl-v-koral1",
+  "scene": "coral-b",
+  "recipe": "996464dad755",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 238917,
+  "tagged": "[impressed] This is a very jagged coral.",
+  "createdAt": "2026-12-06T21:30:27.856Z",
+  "cut": [
+    0,
+    2.83
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "This is a very jagged coral.",
+    "ok": true
+  }
+}

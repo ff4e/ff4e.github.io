@@ -1,0 +1,26 @@
+{
+  "take": "b16504e9cf",
+  "line": "kor-m-avlada",
+  "scene": "sleep",
+  "recipe": "3eef1c4515a8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 822416,
+  "tagged": "[conspiratorially] ...and the government's covering it up.",
+  "createdAt": "2026-12-06T21:36:24.970Z",
+  "cut": [
+    7.41,
+    9.67
+  ],
+  "dur": 2.15,
+  "check": {
+    "asr": "and the government's covering it up.",
+    "ok": true
+  }
+}

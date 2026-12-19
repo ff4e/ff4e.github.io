@@ -1,0 +1,26 @@
+{
+  "take": "315bba2a20",
+  "line": "br-v-dost",
+  "scene": "toilets-a",
+  "recipe": "8c71fda228eb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 68759,
+  "tagged": "[exasperated] Stop it, will you?",
+  "createdAt": "2026-12-06T23:24:08.020Z",
+  "cut": [
+    5.87,
+    7.6
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "Stop it, will you?",
+    "ok": true
+  }
+}

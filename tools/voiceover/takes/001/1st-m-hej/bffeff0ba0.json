@@ -1,0 +1,26 @@
+{
+  "take": "bffeff0ba0",
+  "line": "1st-m-hej",
+  "scene": "call",
+  "recipe": "817a59646f74",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 465943,
+  "tagged": "[calling out loudly, drawn out] Hey... player!",
+  "createdAt": "2026-11-21T21:20:54.871Z",
+  "cut": [
+    2.22,
+    4.64
+  ],
+  "dur": 2.16,
+  "check": {
+    "asr": "Hey, player!",
+    "ok": true
+  }
+}

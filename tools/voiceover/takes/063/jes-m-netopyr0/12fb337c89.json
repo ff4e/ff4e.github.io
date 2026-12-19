@@ -1,0 +1,26 @@
+{
+  "take": "12fb337c89",
+  "line": "jes-m-netopyr0",
+  "scene": "bat-what",
+  "recipe": "b2bfbb844ff3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 105979,
+  "tagged": "[curiously] This bat is kind of strange.",
+  "createdAt": "2026-12-07T13:17:32.820Z",
+  "cut": [
+    0,
+    2.55
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "This bat is kind of strange.",
+    "ok": true
+  }
+}

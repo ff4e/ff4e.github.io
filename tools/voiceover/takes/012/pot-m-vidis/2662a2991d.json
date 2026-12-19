@@ -1,0 +1,26 @@
+{
+  "take": "2662a2991d",
+  "line": "pot-m-vidis",
+  "scene": "look-a",
+  "recipe": "6096b59842df",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 618068,
+  "tagged": "[curious] What do you see?",
+  "createdAt": "2026-12-04T14:15:24.224Z",
+  "cut": [
+    0,
+    1.45
+  ],
+  "dur": 1.29,
+  "check": {
+    "asr": "What do you see?",
+    "ok": true
+  }
+}

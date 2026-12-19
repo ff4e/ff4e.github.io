@@ -1,0 +1,26 @@
+{
+  "take": "3a72be2ad0",
+  "line": "pra-v-klesnout",
+  "scene": "start",
+  "recipe": "fe8fdda431ab",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253375,
+  "tagged": "[explaining] I mustn't swim down now. And I can't go up, either.",
+  "createdAt": "2026-12-06T19:54:33.546Z",
+  "cut": [
+    5.32,
+    8.96
+  ],
+  "dur": 3.47,
+  "check": {
+    "asr": "I mustn't swim down now, and I can't go up either.",
+    "ok": true
+  }
+}

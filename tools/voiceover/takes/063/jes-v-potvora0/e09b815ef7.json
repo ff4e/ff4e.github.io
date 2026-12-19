@@ -1,0 +1,26 @@
+{
+  "take": "e09b815ef7",
+  "line": "jes-v-potvora0",
+  "scene": "monster",
+  "recipe": "b14343696858",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 21202,
+  "tagged": "[authoritatively] It is called the Flashy hammerhead.",
+  "createdAt": "2026-12-07T13:17:25.240Z",
+  "cut": [
+    7.51,
+    10.02
+  ],
+  "dur": 2.31,
+  "check": {
+    "asr": "It is called the flashy hammerhead.",
+    "ok": true
+  }
+}

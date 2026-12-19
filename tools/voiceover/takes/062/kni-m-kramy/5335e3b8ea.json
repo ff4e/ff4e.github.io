@@ -1,0 +1,26 @@
+{
+  "take": "5335e3b8ea",
+  "line": "kni-m-kramy",
+  "scene": "mission",
+  "recipe": "3f07ed357128",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 30759,
+  "tagged": "[fed up] I can't bear the darned stuff any longer!",
+  "createdAt": "2026-12-07T13:15:11.175Z",
+  "cut": [
+    9.24,
+    11.92
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "I can't bear the darn stuff any longer!",
+    "ok": true
+  }
+}

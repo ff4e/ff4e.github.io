@@ -1,0 +1,26 @@
+{
+  "take": "3ddef9f352",
+  "line": "ch-m-tady2",
+  "scene": "dark-c",
+  "recipe": "d14e48ecdde1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 750424,
+  "tagged": "[anxiously] I am right over here.",
+  "createdAt": "2026-12-07T11:55:54.365Z",
+  "cut": [
+    1.53,
+    3.68
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "I am right over here!",
+    "ok": true
+  }
+}

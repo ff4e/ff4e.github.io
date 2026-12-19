@@ -1,0 +1,26 @@
+{
+  "take": "1980c4fb93",
+  "line": "pot-v-lod",
+  "scene": "hat-a",
+  "recipe": "6cf6a0841e54",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 657693,
+  "tagged": "[intrigued] Could this be Captain Silver's ship?",
+  "createdAt": "2026-12-04T14:14:31.302Z",
+  "cut": [
+    3.25,
+    5.56
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "Could this be Captain Silver's ship?",
+    "ok": true
+  }
+}

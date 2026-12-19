@@ -1,0 +1,26 @@
+{
+  "take": "b9e3052f24",
+  "line": "z-c-17",
+  "scene": "token-z-c-17",
+  "recipe": "6a3e19246715",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 65045,
+  "tagged": "seventeen,",
+  "createdAt": "2026-12-07T13:55:06.381Z",
+  "cut": [
+    0,
+    1.12
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "17.",
+    "ok": true
+  }
+}

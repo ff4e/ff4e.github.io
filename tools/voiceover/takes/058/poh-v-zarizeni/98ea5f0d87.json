@@ -1,0 +1,26 @@
+{
+  "take": "98ea5f0d87",
+  "line": "poh-v-zarizeni",
+  "scene": "project-b",
+  "recipe": "55c8d510a1ce",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 826943,
+  "tagged": "[determined] We must get part of this device out.",
+  "createdAt": "2026-12-07T12:01:52.457Z",
+  "cut": [
+    0,
+    2.51
+  ],
+  "dur": 2.43,
+  "check": {
+    "asr": "We must get part of this device out!",
+    "ok": true
+  }
+}

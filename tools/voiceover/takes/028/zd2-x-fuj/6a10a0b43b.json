@@ -1,0 +1,26 @@
+{
+  "take": "6a10a0b43b",
+  "line": "zd2-x-fuj",
+  "scene": "old-man-crowded",
+  "recipe": "0339821a375d",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 414363,
+  "tagged": "[disgusted] Yuck, don't sniff me!",
+  "createdAt": "2026-12-06T20:10:29.921Z",
+  "cut": [
+    5.6,
+    7.92
+  ],
+  "dur": 2.2,
+  "check": {
+    "asr": "Yuck! Don't sniff me!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "461eda2543",
+  "line": "ob-m-uplnevse",
+  "scene": "m-vsechno",
+  "recipe": "2ba0610bb708",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 855006,
+  "tagged": "[snapping] Absolutely everything! And anyway, mind your own business!",
+  "createdAt": "2026-12-18T16:46:23.469Z",
+  "cut": [
+    3.89,
+    8.48
+  ],
+  "dur": 4.53,
+  "check": {
+    "asr": "Absolutely everything! And anyway, mind your own business.",
+    "ok": true
+  }
+}

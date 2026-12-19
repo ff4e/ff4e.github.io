@@ -1,0 +1,26 @@
+{
+  "take": "54caaccee9",
+  "line": "k1-v-kdovi",
+  "scene": "chest-a",
+  "recipe": "07766a531d22",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 852370,
+  "tagged": "[mysteriously] Who knows...",
+  "createdAt": "2026-12-06T23:40:21.114Z",
+  "cut": [
+    1.77,
+    3.52
+  ],
+  "dur": 1.65,
+  "check": {
+    "asr": "Who knows?",
+    "ok": true
+  }
+}

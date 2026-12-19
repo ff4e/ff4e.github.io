@@ -1,0 +1,26 @@
+{
+  "take": "6ae88f9b43",
+  "line": "kuf-m-dodilny",
+  "scene": "workshop",
+  "recipe": "fcf927e66658",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 888826,
+  "tagged": "[upbeat] Come on, let's take the player into the workshop and show them the safety rules.",
+  "createdAt": "2026-12-18T19:59:44.907Z",
+  "cut": [
+    0,
+    4.25
+  ],
+  "dur": 4.26,
+  "check": {
+    "asr": "Come on! Let's take the player into the workshop and show them the safety rules!",
+    "ok": true
+  }
+}

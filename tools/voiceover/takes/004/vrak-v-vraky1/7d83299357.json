@@ -1,0 +1,26 @@
+{
+  "take": "7d83299357",
+  "line": "vrak-v-vraky1",
+  "scene": "intro-1",
+  "recipe": "8bbae59f4076",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 38942,
+  "tagged": "[slightly annoyed] These sunken ships really irritate me.",
+  "createdAt": "2026-11-22T00:33:17.694Z",
+  "cut": [
+    0,
+    2.74
+  ],
+  "dur": 2.77,
+  "check": {
+    "asr": "These sunken ships really irritate me.",
+    "ok": true
+  }
+}

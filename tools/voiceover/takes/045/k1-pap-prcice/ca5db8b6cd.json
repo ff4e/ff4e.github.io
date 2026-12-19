@@ -1,0 +1,27 @@
+{
+  "take": "ca5db8b6cd",
+  "line": "k1-pap-prcice",
+  "scene": "parrot-push",
+  "recipe": "b1cd083d1f6d",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 530460,
+  "tagged": "[gleefully] And it's currrtains forrr you!",
+  "createdAt": "2026-12-18T16:13:45.063Z",
+  "cut": [
+    4.97,
+    7.39
+  ],
+  "dur": 2.31,
+  "check": {
+    "asr": "And it's curtains for you!",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

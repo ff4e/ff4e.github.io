@@ -1,0 +1,27 @@
+{
+  "take": "e3adf86be5",
+  "line": "1st-v-znovu",
+  "scene": "restart",
+  "recipe": "99723ee081a8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2003,
+  "tagged": "[helpfully explaining] You just have to press the long arrow on your keyboard.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    3.39,
+    6.41
+  ],
+  "dur": 2.86,
+  "check": {
+    "asr": "You just have to press the long arrow on your keyboard.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

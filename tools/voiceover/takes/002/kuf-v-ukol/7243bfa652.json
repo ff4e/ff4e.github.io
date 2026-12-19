@@ -1,0 +1,26 @@
+{
+  "take": "7243bfa652",
+  "line": "kuf-v-ukol",
+  "scene": "to-work",
+  "recipe": "1f375e577924",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 487524,
+  "tagged": "[dryly] That'll be our task in EVERY other room too, by the way.",
+  "createdAt": "2026-12-06T19:53:33.157Z",
+  "cut": [
+    5.26,
+    8.72
+  ],
+  "dur": 3.36,
+  "check": {
+    "asr": "That'll be our task in every other room too, by the way.",
+    "ok": true
+  }
+}

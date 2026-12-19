@@ -1,0 +1,26 @@
+{
+  "take": "dfe78c606e",
+  "line": "rea-m-proboha",
+  "scene": "pink",
+  "recipe": "d4820d32a12e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824499,
+  "tagged": "[alarmed] My God, can you see that pink thing over there?",
+  "createdAt": "2026-12-07T11:48:37.507Z",
+  "cut": [
+    0,
+    3.25
+  ],
+  "dur": 3.22,
+  "check": {
+    "asr": "My God! Can you see that pink thing over there?",
+    "ok": true
+  }
+}

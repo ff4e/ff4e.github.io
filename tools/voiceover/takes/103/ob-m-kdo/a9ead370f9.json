@@ -1,0 +1,26 @@
+{
+  "take": "a9ead370f9",
+  "line": "ob-m-kdo",
+  "scene": "v-ostani",
+  "recipe": "d5f93b2c58cb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 775370,
+  "tagged": "[puzzled] What others?",
+  "createdAt": "2026-12-18T16:46:10.826Z",
+  "cut": [
+    2.27,
+    3.56
+  ],
+  "dur": 1.26,
+  "check": {
+    "asr": "What others?",
+    "ok": true
+  }
+}

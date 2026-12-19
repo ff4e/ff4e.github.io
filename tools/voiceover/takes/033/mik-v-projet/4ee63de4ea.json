@@ -1,0 +1,26 @@
+{
+  "take": "4ee63de4ea",
+  "line": "mik-v-projet",
+  "scene": "snail-b",
+  "recipe": "84d25168b3fe",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 881950,
+  "tagged": "[frustrated] I can't swim through.",
+  "createdAt": "2026-12-06T21:34:25.500Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.11,
+  "check": {
+    "asr": "I can't swim through!",
+    "ok": true
+  }
+}

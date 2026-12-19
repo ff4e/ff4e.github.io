@@ -1,0 +1,26 @@
+{
+  "take": "8d7f689bca",
+  "line": "ch-v-zapada",
+  "scene": "robodog-d",
+  "recipe": "fb8ba24150b7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236305,
+  "tagged": "[knowingly] Well now it all makes sense.",
+  "createdAt": "2026-12-07T11:56:27.217Z",
+  "cut": [
+    0,
+    2.43
+  ],
+  "dur": 2.48,
+  "check": {
+    "asr": "Well, now it all makes sense.",
+    "ok": true
+  }
+}

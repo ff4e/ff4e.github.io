@@ -1,0 +1,26 @@
+{
+  "take": "1980c4fb93",
+  "line": "pot-m-soud",
+  "scene": "hat-a",
+  "recipe": "9af1f63f608a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 657693,
+  "tagged": "What makes you think so?",
+  "createdAt": "2026-12-04T14:14:31.302Z",
+  "cut": [
+    5.56,
+    7.04
+  ],
+  "dur": 1.39,
+  "check": {
+    "asr": "What makes you think so?",
+    "ok": true
+  }
+}

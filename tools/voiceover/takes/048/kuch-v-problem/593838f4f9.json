@@ -1,0 +1,26 @@
+{
+  "take": "593838f4f9",
+  "line": "kuch-v-problem",
+  "scene": "intro-c",
+  "recipe": "1ea28289d517",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 427447,
+  "tagged": "[dismissively] But that's not our problem.",
+  "createdAt": "2026-12-06T23:44:50.678Z",
+  "cut": [
+    5.55,
+    7.36
+  ],
+  "dur": 1.68,
+  "check": {
+    "asr": "But that's not our problem.",
+    "ok": true
+  }
+}

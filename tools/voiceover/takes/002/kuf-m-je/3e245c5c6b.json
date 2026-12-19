@@ -1,0 +1,26 @@
+{
+  "take": "3e245c5c6b",
+  "line": "kuf-m-je",
+  "scene": "start",
+  "recipe": "c48ffd83a6ce",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 88322,
+  "tagged": "[groans] Oh no, not again...",
+  "createdAt": "2026-11-21T21:55:15.285Z",
+  "cut": [
+    0,
+    3.56
+  ],
+  "dur": 3.59,
+  "check": {
+    "asr": "Oh no, not again.",
+    "ok": true
+  }
+}

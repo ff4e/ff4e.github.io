@@ -1,0 +1,26 @@
+{
+  "take": "8380dbb113",
+  "line": "d1-4-brb0",
+  "scene": "stop-a",
+  "recipe": "3db93d77a9c7",
+  "model": "eleven_v4",
+  "speaker": "band-bassist",
+  "voiceVersion": 3,
+  "voiceId": "Oj3WoABsL1nULbkPcdEF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 109693,
+  "tagged": "[grumbling] The bloody music stopped!",
+  "createdAt": "2026-12-04T21:04:16.233Z",
+  "cut": [
+    1.9,
+    5.13
+  ],
+  "dur": 3.11,
+  "check": {
+    "asr": "The bloody music stopped!",
+    "ok": true
+  }
+}

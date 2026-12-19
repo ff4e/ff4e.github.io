@@ -1,0 +1,27 @@
+{
+  "take": "5bc28b8f48",
+  "line": "zd1-x-huhu5",
+  "scene": "old-man-b",
+  "recipe": "4f252b4f051d",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 532627,
+  "tagged": "[whining] Hoooo ho hooo! Why are you ignoring me?",
+  "createdAt": "2026-12-04T23:38:43.703Z",
+  "cut": [
+    3.9,
+    7.73
+  ],
+  "dur": 3.79,
+  "check": {
+    "asr": "Ho, ho, ho, ho! Why are you ignoring me?",
+    "ok": true,
+    "reason": "not checked: drawn-out ghostly hoots (Whisper spells them at random)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "eb6472145e",
+  "line": "wc-m-prasecinky",
+  "scene": "prasecinky",
+  "recipe": "f79e92202595",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 159044,
+  "tagged": "[a little reproachful] Didn't I tell you that WE don't need a flushing toilet? And you've hung up your smut, too!",
+  "createdAt": "2026-12-06T19:57:55.441Z",
+  "cut": [
+    0,
+    5.48
+  ],
+  "dur": 5.35,
+  "check": {
+    "asr": "Didn't I tell you that we don't need a flushing toilet? And you've hung up your smut, too!",
+    "ok": true
+  }
+}

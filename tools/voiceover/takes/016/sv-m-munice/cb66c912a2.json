@@ -1,0 +1,26 @@
+{
+  "take": "cb66c912a2",
+  "line": "sv-m-munice",
+  "scene": "ammo",
+  "recipe": "b3de7babff28",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 420175,
+  "tagged": "[a little worried] Do you think this ammunition is still live?",
+  "createdAt": "2026-12-06T20:01:47.051Z",
+  "cut": [
+    0,
+    2.91
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "Do you think this ammunition is still live?",
+    "ok": true
+  }
+}

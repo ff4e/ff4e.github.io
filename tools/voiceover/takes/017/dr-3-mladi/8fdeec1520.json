@@ -1,0 +1,26 @@
+{
+  "take": "8fdeec1520",
+  "line": "dr-3-mladi",
+  "scene": "beard-4",
+  "recipe": "5d07887939fe",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 61264,
+  "tagged": "[grumbling] You youngsters just think you can get away with anything today.",
+  "createdAt": "2026-12-04T21:06:01.219Z",
+  "cut": [
+    8.75,
+    13.33
+  ],
+  "dur": 4.37,
+  "check": {
+    "asr": "You youngsters just think you can get away with anything today.",
+    "ok": true
+  }
+}

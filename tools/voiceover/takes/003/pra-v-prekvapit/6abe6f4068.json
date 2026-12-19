@@ -1,0 +1,26 @@
+{
+  "take": "6abe6f4068",
+  "line": "pra-v-prekvapit",
+  "scene": "soup",
+  "recipe": "a88b3c87f33d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135761,
+  "tagged": "[mysteriously] Just wait and see.",
+  "createdAt": "2026-11-21T22:07:09.010Z",
+  "cut": [
+    13.86,
+    15.68
+  ],
+  "dur": 1.65,
+  "check": {
+    "asr": "Just wait and see.",
+    "ok": true
+  }
+}

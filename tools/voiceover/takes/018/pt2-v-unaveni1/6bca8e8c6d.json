@@ -1,0 +1,26 @@
+{
+  "take": "6bca8e8c6d",
+  "line": "pt2-v-unaveni1",
+  "scene": "picnic-b",
+  "recipe": "d3e384444777",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 694734,
+  "tagged": "[dryly] Yes, they have had enough.",
+  "createdAt": "2026-12-04T15:00:04.090Z",
+  "cut": [
+    1.91,
+    4.29
+  ],
+  "dur": 2.11,
+  "check": {
+    "asr": "Yes, they have had enough.",
+    "ok": true
+  }
+}

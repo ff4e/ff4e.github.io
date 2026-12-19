@@ -1,0 +1,26 @@
+{
+  "take": "a0051e1c56",
+  "line": "ka2-v-myslet",
+  "scene": "think",
+  "recipe": "24ca84fe0a57",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 145533,
+  "tagged": "[thoughtfully] Let's think. Could we use what we learned getting through the last room?",
+  "createdAt": "2026-12-07T11:36:33.034Z",
+  "cut": [
+    0,
+    4.37
+  ],
+  "dur": 4.24,
+  "check": {
+    "asr": "Let's think. Could we use what we learned getting through the last room?",
+    "ok": true
+  }
+}

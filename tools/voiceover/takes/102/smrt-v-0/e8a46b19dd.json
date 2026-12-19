@@ -1,0 +1,26 @@
+{
+  "take": "e8a46b19dd",
+  "line": "smrt-v-0",
+  "scene": "smrt-v-0",
+  "recipe": "4cac169f27ae",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970488,
+  "tagged": "[dismayed] Oh, shoot!",
+  "createdAt": "2026-12-18T16:39:23.179Z",
+  "cut": [
+    0,
+    1.76
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "Oh, shoot.",
+    "ok": true
+  }
+}

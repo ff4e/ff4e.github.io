@@ -1,0 +1,26 @@
+{
+  "take": "3f095f57e6",
+  "line": "dr-8-nenechas",
+  "scene": "whack-b",
+  "recipe": "5d9cdcca443c",
+  "model": "eleven_v4",
+  "speaker": "viking-grump",
+  "voiceVersion": 2,
+  "voiceId": "IAllyrUo9i6tki4j7069",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326119,
+  "tagged": "[menacingly] So, you're not going to shut up, are you?",
+  "createdAt": "2026-12-04T21:06:31.565Z",
+  "cut": [
+    2.61,
+    6.03
+  ],
+  "dur": 3.25,
+  "check": {
+    "asr": "So, you're not going to shut up, are you?",
+    "ok": true
+  }
+}

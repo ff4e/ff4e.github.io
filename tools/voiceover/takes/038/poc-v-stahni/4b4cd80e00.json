@@ -1,0 +1,26 @@
+{
+  "take": "4b4cd80e00",
+  "line": "poc-v-stahni",
+  "scene": "data",
+  "recipe": "387f0d95beba",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 997949,
+  "tagged": "[eagerly] So what are we waiting for? Put that suspicious data on the diskette and off we go.",
+  "createdAt": "2026-12-06T21:45:35.623Z",
+  "cut": [
+    6.39,
+    11.24
+  ],
+  "dur": 4.69,
+  "check": {
+    "asr": "So what are we waiting for? Put that suspicious data on the diskette and off we go!",
+    "ok": true
+  }
+}

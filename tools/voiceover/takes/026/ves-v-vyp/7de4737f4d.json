@@ -1,0 +1,26 @@
+{
+  "take": "7de4737f4d",
+  "line": "ves-v-vyp",
+  "scene": "during-music",
+  "recipe": "99c76d25526d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 878011,
+  "tagged": "[firmly] We should turn it off!",
+  "createdAt": "2026-12-04T22:36:27.844Z",
+  "cut": [
+    4.93,
+    6.4
+  ],
+  "dur": 1.35,
+  "check": {
+    "asr": "We should turn it off.",
+    "ok": true
+  }
+}

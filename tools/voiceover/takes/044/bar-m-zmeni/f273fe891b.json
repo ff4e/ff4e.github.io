@@ -1,0 +1,26 @@
+{
+  "take": "f273fe891b",
+  "line": "bar-m-zmeni",
+  "scene": "souls",
+  "recipe": "db82defbf94f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236991,
+  "tagged": "[solemnly] I think that this level is going to change us forever.",
+  "createdAt": "2026-12-06T23:34:10.542Z",
+  "cut": [
+    7.28,
+    11.04
+  ],
+  "dur": 3.53,
+  "check": {
+    "asr": "I think that this level is going to change us forever.",
+    "ok": true
+  }
+}

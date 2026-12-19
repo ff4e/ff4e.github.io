@@ -1,0 +1,26 @@
+{
+  "take": "e2560a996b",
+  "line": "pot-m-zatuch",
+  "scene": "below-a",
+  "recipe": "64910627ef0c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 264396,
+  "tagged": "[a little disgusted] It smells musty in here.",
+  "createdAt": "2026-12-06T19:58:50.849Z",
+  "cut": [
+    0,
+    2.17
+  ],
+  "dur": 2.21,
+  "check": {
+    "asr": "It smells musty in here.",
+    "ok": true
+  }
+}

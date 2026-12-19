@@ -1,0 +1,26 @@
+{
+  "take": "efe0683dd7",
+  "line": "dr-m-musela",
+  "scene": "intro@dr-m-musela",
+  "recipe": "aed465a07b47",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 128588,
+  "tagged": "She must have sunk fast. The oarsmen are still in their places.",
+  "createdAt": "2026-12-04T21:10:30.466Z",
+  "cut": [
+    1.88,
+    6.27
+  ],
+  "dur": 4.22,
+  "check": {
+    "asr": "She must have sunk fast. The oarsmen are still in their places.",
+    "ok": true
+  }
+}

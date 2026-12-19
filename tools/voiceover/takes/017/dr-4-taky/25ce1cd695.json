@@ -1,0 +1,27 @@
+{
+  "take": "25ce1cd695",
+  "line": "dr-4-taky",
+  "scene": "beard-2",
+  "recipe": "be0833fbee43",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810901,
+  "tagged": "[insisting] But h-he also h-had a b-b-braid.",
+  "createdAt": "2026-12-04T21:05:27.972Z",
+  "cut": [
+    18.85,
+    21.7
+  ],
+  "dur": 2.8,
+  "check": {
+    "asr": "But he also had a braid!",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

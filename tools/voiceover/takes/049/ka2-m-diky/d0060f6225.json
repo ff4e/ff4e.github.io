@@ -1,0 +1,26 @@
+{
+  "take": "d0060f6225",
+  "line": "ka2-m-diky",
+  "scene": "octopus",
+  "recipe": "a9bc5903d52e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 641488,
+  "tagged": "[sarcastically] Hmm... thanks a lot.",
+  "createdAt": "2026-12-07T11:36:22.895Z",
+  "cut": [
+    3.76,
+    5.76
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "Hmm, thanks a lot.",
+    "ok": true
+  }
+}

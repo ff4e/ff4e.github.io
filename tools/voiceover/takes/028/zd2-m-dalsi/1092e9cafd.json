@@ -1,0 +1,26 @@
+{
+  "take": "1092e9cafd",
+  "line": "zd2-m-dalsi",
+  "scene": "intro-b",
+  "recipe": "ca7927ccc242",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 305823,
+  "tagged": "[wearily] Another elevator? How many more are there?",
+  "createdAt": "2026-12-06T20:09:32.339Z",
+  "cut": [
+    0,
+    3.79
+  ],
+  "dur": 3.76,
+  "check": {
+    "asr": "Another elevator? How many more are there?",
+    "ok": true
+  }
+}

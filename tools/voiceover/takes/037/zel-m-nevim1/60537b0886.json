@@ -1,0 +1,26 @@
+{
+  "take": "60537b0886",
+  "line": "zel-m-nevim1",
+  "scene": "control-small-b",
+  "recipe": "4da7aeff19b9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 654576,
+  "tagged": "[confused] I don't even know I'm doing it...",
+  "createdAt": "2026-12-06T21:42:43.835Z",
+  "cut": [
+    1.44,
+    3.68
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "I don't even know I'm doing it.",
+    "ok": true
+  }
+}

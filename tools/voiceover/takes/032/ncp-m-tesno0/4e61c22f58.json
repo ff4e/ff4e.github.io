@@ -1,0 +1,26 @@
+{
+  "take": "4e61c22f58",
+  "line": "ncp-m-tesno0",
+  "scene": "intro",
+  "recipe": "c0213ac745e3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 761773,
+  "tagged": "[frustrated] Look, how am I supposed to get out of here?",
+  "createdAt": "2026-12-06T21:32:59.390Z",
+  "cut": [
+    0,
+    3.02
+  ],
+  "dur": 2.81,
+  "check": {
+    "asr": "Look, how am I supposed to get out of here?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "61bea03198",
+  "line": "disk-m-vejit",
+  "scene": "intro-a",
+  "recipe": "b325514a5c1a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481422,
+  "tagged": "[skeptically] How could it all fit on one three-and-a-half-inch floppy?",
+  "createdAt": "2026-12-07T13:37:47.251Z",
+  "cut": [
+    4.07,
+    7.46
+  ],
+  "dur": 3.26,
+  "check": {
+    "asr": "How could it all fit on one three-and-a-half-inch floppy?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bdd6261a1f",
+  "line": "mik-m-konik",
+  "scene": "seahorse",
+  "recipe": "2fa74ba86379",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687239,
+  "tagged": "[puzzled] I've seen this seahorse somewhere before.",
+  "createdAt": "2026-12-06T21:34:52.350Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "I've seen this seahorse somewhere before.",
+    "ok": true
+  }
+}

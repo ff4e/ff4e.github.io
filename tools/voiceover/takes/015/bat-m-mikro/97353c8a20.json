@@ -1,0 +1,26 @@
+{
+  "take": "97353c8a20",
+  "line": "bat-m-mikro",
+  "scene": "microscope",
+  "recipe": "f7d9efe42bc8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 512898,
+  "tagged": "A nice microscope.",
+  "createdAt": "2026-12-04T14:34:19.763Z",
+  "cut": [
+    0,
+    1.68
+  ],
+  "dur": 1.67,
+  "check": {
+    "asr": "A nice microscope!",
+    "ok": true
+  }
+}

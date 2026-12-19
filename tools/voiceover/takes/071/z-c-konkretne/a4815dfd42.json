@@ -1,0 +1,26 @@
+{
+  "take": "a4815dfd42",
+  "line": "z-c-konkretne",
+  "scene": "hour-count-1",
+  "recipe": "58386c52e45b",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 284810,
+  "tagged": "[cutting in, smugly] To be specific, it took you...",
+  "createdAt": "2026-12-07T13:51:36.916Z",
+  "cut": [
+    0,
+    2.36
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "To be specific, it took you...",
+    "ok": true
+  }
+}

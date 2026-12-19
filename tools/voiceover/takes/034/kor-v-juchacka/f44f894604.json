@@ -1,0 +1,26 @@
+{
+  "take": "f44f894604",
+  "line": "kor-v-juchacka",
+  "scene": "octopus-a",
+  "recipe": "09c5447517df",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 766421,
+  "tagged": "[delighted] That was some number, wasn't it?",
+  "createdAt": "2026-12-06T21:36:45.214Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.46,
+  "check": {
+    "asr": "That was some number, wasn't it?",
+    "ok": true
+  }
+}

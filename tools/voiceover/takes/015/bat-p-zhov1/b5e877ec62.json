@@ -1,0 +1,26 @@
+{
+  "take": "b5e877ec62",
+  "line": "bat-p-zhov1",
+  "scene": "machine",
+  "recipe": "eea6d5a50655",
+  "model": "eleven_v4",
+  "speaker": "answering-machine",
+  "voiceVersion": 1,
+  "voiceId": "pSeGuye3QAA1ybFJCiGv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 245804,
+  "tagged": "[formally] Hello, you have reached the number 4202-21913271. Nobody in the Roundfish family is home, not even big brother Eduard. Please leave a message after the beep. [puzzled] What happened to the beep?",
+  "createdAt": "2026-12-06T20:01:05.888Z",
+  "cut": [
+    0,
+    14.32
+  ],
+  "dur": 14.15,
+  "check": {
+    "asr": "Hello. You have reached the number 420221913271. Nobody in the Roundfish family is home. Not even Big Brother Edward. Please leave a message after the beep. What happened to the beep?",
+    "ok": true
+  }
+}

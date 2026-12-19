@@ -1,0 +1,26 @@
+{
+  "take": "14b24d5c02",
+  "line": "kuch-m-hrnec2",
+  "scene": "pot-a",
+  "recipe": "8ceb2b482627",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 195907,
+  "tagged": "[indignantly] Nobody washes the dishes here.",
+  "createdAt": "2026-12-06T23:45:19.338Z",
+  "cut": [
+    3.32,
+    5.84
+  ],
+  "dur": 2.23,
+  "check": {
+    "asr": "Nobody washes the dishes here!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7dbd7fa4a6",
+  "line": "dr-v-napsa",
+  "scene": "dog-a",
+  "recipe": "90b657feea47",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 819113,
+  "tagged": "[dryly] For a dog under water I think he's doing rather well.",
+  "createdAt": "2026-12-04T14:56:42.656Z",
+  "cut": [
+    5.24,
+    8.72
+  ],
+  "dur": 3.39,
+  "check": {
+    "asr": "For a dog underwater, I think he's doing rather well.",
+    "ok": true
+  }
+}

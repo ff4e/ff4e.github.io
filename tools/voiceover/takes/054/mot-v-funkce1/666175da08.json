@@ -1,0 +1,26 @@
+{
+  "take": "666175da08",
+  "line": "mot-v-funkce1",
+  "scene": "tech-b",
+  "recipe": "b24814c7f08d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 233667,
+  "tagged": "[relieved] I am rather glad we cannot turn anything on here.",
+  "createdAt": "2026-12-07T11:52:45.517Z",
+  "cut": [
+    4.29,
+    7.68
+  ],
+  "dur": 3.48,
+  "check": {
+    "asr": "I am rather glad we cannot turn anything on here.",
+    "ok": true
+  }
+}

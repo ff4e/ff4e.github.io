@@ -1,0 +1,26 @@
+{
+  "take": "aa47c2b427",
+  "line": "mot-v-zvuky1",
+  "scene": "small-on-b",
+  "recipe": "82b8bc8479c7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825458,
+  "tagged": "[anxiously] What have you activated? Where is it taking us?",
+  "createdAt": "2026-12-07T11:53:04.892Z",
+  "cut": [
+    0,
+    3.05
+  ],
+  "dur": 3.06,
+  "check": {
+    "asr": "What have you activated? Where is it taking us?",
+    "ok": true
+  }
+}

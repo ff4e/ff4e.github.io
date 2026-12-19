@@ -1,0 +1,26 @@
+{
+  "take": "650702d070",
+  "line": "ob-v-klid",
+  "scene": "ob-v-klid",
+  "recipe": "b50c31e48d02",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 169675,
+  "tagged": "[calmly] Take it easy.",
+  "createdAt": "2026-12-18T16:43:00.939Z",
+  "cut": [
+    0,
+    1.36
+  ],
+  "dur": 1.33,
+  "check": {
+    "asr": "Take it easy.",
+    "ok": true
+  }
+}

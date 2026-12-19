@@ -1,0 +1,26 @@
+{
+  "take": "1b7de87489",
+  "line": "zel-m-nevim0",
+  "scene": "control-small-c",
+  "recipe": "3533fe11edb2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 60496,
+  "tagged": "[bewildered] I don't know...",
+  "createdAt": "2026-12-06T21:42:47.682Z",
+  "cut": [
+    1.79,
+    3.52
+  ],
+  "dur": 1.43,
+  "check": {
+    "asr": "I don't know.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ccb5eec7a1",
+  "line": "help21",
+  "scene": "demo-6",
+  "recipe": "922e68c24284",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428207,
+  "tagged": "[animated] And we can push an object off the other fish's back, as long as it falls right away.",
+  "createdAt": "2026-12-06T19:54:26.106Z",
+  "cut": [
+    0,
+    4.91
+  ],
+  "dur": 4.85,
+  "check": {
+    "asr": "And we can push an object off the other fish's back, as long as it falls right away.",
+    "ok": true
+  }
+}

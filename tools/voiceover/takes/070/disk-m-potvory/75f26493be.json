@@ -1,0 +1,26 @@
+{
+  "take": "75f26493be",
+  "line": "disk-m-potvory",
+  "scene": "viruses",
+  "recipe": "97b4dbb54add",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 186050,
+  "tagged": "[disgusted] Yuck. What nasty things!",
+  "createdAt": "2026-12-07T13:38:31.842Z",
+  "cut": [
+    4.83,
+    7.66
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "Yuck! What nasty things!",
+    "ok": true
+  }
+}

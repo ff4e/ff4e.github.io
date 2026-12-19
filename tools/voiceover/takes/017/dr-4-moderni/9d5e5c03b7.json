@@ -1,0 +1,27 @@
+{
+  "take": "9d5e5c03b7",
+  "line": "dr-4-moderni",
+  "scene": "beard-1",
+  "recipe": "c736bc627dc5",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825853,
+  "tagged": "[defensively] B-b-but I'm c-c-cool!",
+  "createdAt": "2026-12-04T21:05:19.141Z",
+  "cut": [
+    8.79,
+    11.12
+  ],
+  "dur": 2.09,
+  "check": {
+    "asr": "But I'm cool",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

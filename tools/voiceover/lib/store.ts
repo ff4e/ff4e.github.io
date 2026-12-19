@@ -1,8 +1,8 @@
 /** Reading and writing the committed files and the take cache. Writes are atomic (temp file + rename). */
-import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import {
-  CAST_FILE, SCRIPT_DIR, SELECTED_DIR, roomCache, roomId,
+  CAST_FILE, KEPT_DIR, SCRIPT_DIR, SELECTED_DIR, roomCache, roomId,
   type Cast, type RoomScript, type Selection, type TakeMeta,
 } from './types.js';
 
@@ -39,21 +39,57 @@ export const loadSelected = (room: number): Record<string, Selection> => readJso
 export function saveSelected(room: number, sel: Record<string, Selection>): void {
   const sorted = Object.fromEntries(Object.entries(sel).sort(([a], [b]) => a.localeCompare(b)));
   writeJson(selectedPath(room), sorted);
+  keepSelected(room, sorted);
 }
 
 export const takesDir = (room: number, line: string): string => join(roomCache(room), 'takes', line);
-export const takeAudio = (room: number, line: string, take: string): string => join(takesDir(room, line), `${take}.mp3`);
+const keptDir = (room: number, line: string): string => join(KEPT_DIR, roomId(room), line);
 
-/** Every cached take of a line, oldest first. */
+/** A take's file: the cache's copy, else the committed one (takes/); a new take is written to the cache. */
+export function takeFile(room: number, line: string, take: string, ext: 'mp3' | 'json'): string {
+  const cached = join(takesDir(room, line), `${take}.${ext}`);
+  if (existsSync(cached)) return cached;
+  const kept = join(keptDir(room, line), `${take}.${ext}`);
+  return existsSync(kept) ? kept : cached;
+}
+export const takeAudio = (room: number, line: string, take: string): string => takeFile(room, line, take, 'mp3');
+
+/** Every take of a line, cached or committed, oldest first. */
 export function loadTakes(room: number, line: string): TakeMeta[] {
-  const dir = takesDir(room, line);
-  if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .filter((f) => f.endsWith('.json'))
-    .map((f) => readJson<TakeMeta>(join(dir, f)))
-    .sort((a, b) => a.createdAt.localeCompare(b.createdAt));
+  const byTake = new Map<string, TakeMeta>();
+  for (const dir of [keptDir(room, line), takesDir(room, line)]) { // the cache's copy wins
+    if (!existsSync(dir)) continue;
+    for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+      const m = readJson<TakeMeta>(join(dir, f));
+      byTake.set(m.take, m);
+    }
+  }
+  return [...byTake.values()].sort((a, b) => a.createdAt.localeCompare(b.createdAt));
 }
 
 export function saveTake(room: number, meta: TakeMeta): void {
   writeJson(join(takesDir(room, meta.line), `${meta.take}.json`), meta);
+}
+
+/**
+ * Make takes/NNN/ hold exactly the selected take of each line (audio and metadata), copied from
+ * the cache. A line keeps its committed take until the newly selected one is in the cache.
+ */
+export function keepSelected(room: number, sel: Record<string, Selection> = loadSelected(room)): void {
+  const roomDir = join(KEPT_DIR, roomId(room));
+  for (const [line, s] of Object.entries(sel)) {
+    if (!s.take) continue;
+    const dir = keptDir(room, line);
+    let have = true;
+    for (const ext of ['mp3', 'json']) {
+      const from = join(takesDir(room, line), `${s.take}.${ext}`), to = join(dir, `${s.take}.${ext}`);
+      if (existsSync(from)) {
+        if (existsSync(to) && readFileSync(from).equals(readFileSync(to))) continue;
+        mkdirSync(dir, { recursive: true });
+        copyFileSync(from, to);
+      } else if (!existsSync(to)) have = false;
+    }
+    if (have) for (const f of readdirSync(dir)) if (!f.startsWith(`${s.take}.`)) rmSync(join(dir, f));
+  }
+  if (existsSync(roomDir)) for (const line of readdirSync(roomDir)) if (!sel[line]?.take) rmSync(join(roomDir, line), { recursive: true });
 }

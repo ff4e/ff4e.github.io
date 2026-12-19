@@ -1,0 +1,26 @@
+{
+  "take": "7648c34bb2",
+  "line": "ufo-m-tady",
+  "scene": "inside-a",
+  "recipe": "160b3b907842",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 727562,
+  "tagged": "[teasing] You saw it yourself. Everything happens right here.",
+  "createdAt": "2026-12-06T20:06:43.901Z",
+  "cut": [
+    11.65,
+    15.12
+  ],
+  "dur": 3.53,
+  "check": {
+    "asr": "You saw it yourself. Everything happens right here.",
+    "ok": true
+  }
+}

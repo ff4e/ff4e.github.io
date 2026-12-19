@@ -1,0 +1,26 @@
+{
+  "take": "315bba2a20",
+  "line": "br-m-vsim0",
+  "scene": "toilets-a",
+  "recipe": "3d8c2bdebd35",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 68759,
+  "tagged": "[hesitantly] Did you notice that...",
+  "createdAt": "2026-12-06T23:24:08.020Z",
+  "cut": [
+    0,
+    2.02
+  ],
+  "dur": 2.09,
+  "check": {
+    "asr": "Did you notice that?",
+    "ok": true
+  }
+}

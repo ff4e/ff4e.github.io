@@ -1,0 +1,26 @@
+{
+  "take": "b801ce2c36",
+  "line": "1st-v-nemuzu",
+  "scene": "chair",
+  "recipe": "c399d8652123",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687887,
+  "tagged": "[straining, exasperated] Darn it... I can't get through!",
+  "createdAt": "2026-11-21T21:20:59.370Z",
+  "cut": [
+    0,
+    3.08
+  ],
+  "dur": 2.89,
+  "check": {
+    "asr": "Darn it! I can't get through!",
+    "ok": true
+  }
+}

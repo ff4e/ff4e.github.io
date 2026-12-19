@@ -1,0 +1,26 @@
+{
+  "take": "a0b7e8fbd0",
+  "line": "zav-v-zachranit",
+  "scene": "player",
+  "recipe": "bde4ce35d061",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 167681,
+  "tagged": "[sarcastically] Maybe now they could try to save us for a change.",
+  "createdAt": "2026-12-18T19:59:54.769Z",
+  "cut": [
+    4.18,
+    7.28
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "Maybe now they could try to save us for a change.",
+    "ok": true
+  }
+}

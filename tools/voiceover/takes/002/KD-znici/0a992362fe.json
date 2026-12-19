@@ -1,0 +1,26 @@
+{
+  "take": "0a992362fe",
+  "line": "KD-znici",
+  "scene": "briefing-3",
+  "recipe": "1e0b9556de33",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611536,
+  "tagged": "[low, ominous] This disk will self-destruct in five seconds.",
+  "createdAt": "2026-11-21T23:54:53.466Z",
+  "cut": [
+    11.05,
+    14.48
+  ],
+  "dur": 3.17,
+  "check": {
+    "asr": "This disk will self-destruct in five seconds.",
+    "ok": true
+  }
+}

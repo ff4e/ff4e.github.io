@@ -1,0 +1,26 @@
+{
+  "take": "ae413c2ab5",
+  "line": "win-v-hav",
+  "scene": "original-b",
+  "recipe": "baa397b9442b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979910,
+  "tagged": "[proudly] But fortunately the authors got back to it and gave it this modern facelift.",
+  "createdAt": "2026-12-07T13:25:49.522Z",
+  "cut": [
+    7,
+    11.3
+  ],
+  "dur": 4.19,
+  "check": {
+    "asr": "But fortunately, the authors got back to it and gave it this modern facelift.",
+    "ok": true
+  }
+}

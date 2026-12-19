@@ -1,0 +1,26 @@
+{
+  "take": "692983b36f",
+  "line": "zel-v-stacit0",
+  "scene": "annoyed-a",
+  "recipe": "f35511758e3d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 410440,
+  "tagged": "[furious] Enough is enough!",
+  "createdAt": "2026-12-06T21:43:13.276Z",
+  "cut": [
+    1.57,
+    3.12
+  ],
+  "dur": 1.65,
+  "check": {
+    "asr": "Enough is enough!",
+    "ok": true
+  }
+}

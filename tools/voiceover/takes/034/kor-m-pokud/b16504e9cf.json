@@ -1,0 +1,26 @@
+{
+  "take": "b16504e9cf",
+  "line": "kor-m-pokud",
+  "scene": "sleep",
+  "recipe": "e7f6097332e9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 822416,
+  "tagged": "[mischievously] Unless we activate that octopus.",
+  "createdAt": "2026-12-06T21:36:24.970Z",
+  "cut": [
+    11.65,
+    14.32
+  ],
+  "dur": 2.61,
+  "check": {
+    "asr": "Unless we activate that octopus.",
+    "ok": true
+  }
+}

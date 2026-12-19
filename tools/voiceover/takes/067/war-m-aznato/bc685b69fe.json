@@ -1,0 +1,26 @@
+{
+  "take": "bc685b69fe",
+  "line": "war-m-aznato",
+  "scene": "registry",
+  "recipe": "639edc372881",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 879129,
+  "tagged": "[dryly] Except that it's not so difficult to get out of there.",
+  "createdAt": "2026-12-07T13:23:49.800Z",
+  "cut": [
+    26.46,
+    29.76
+  ],
+  "dur": 3.17,
+  "check": {
+    "asr": "Except that it's not so difficult to get out of there.",
+    "ok": true
+  }
+}

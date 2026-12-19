@@ -1,0 +1,27 @@
+{
+  "take": "56ef355633",
+  "line": "sp-m-potize",
+  "scene": "trouble",
+  "recipe": "fc5fce43cb22",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 251997,
+  "tagged": "[sarcastically] We'll get in trouble for it. Think the boss will believe us? A giant plug, pulled out. “And what did you do with it?” “We plugged the hole again.” Ha, ha, ha.",
+  "createdAt": "2026-12-06T21:22:50.989Z",
+  "cut": [
+    8.86,
+    19.34
+  ],
+  "dur": 10.31,
+  "check": {
+    "asr": "We'll get in trouble for it. Think the boss will believe us? A giant plug pulled out. And what did you do with it? We plugged the hole again.",
+    "ok": true,
+    "reason": "not checked: ends in a mock laugh, \"Ha, ha, ha\": the takes laugh it (Whisper word timings hear \"ha ha ha\" after \"again\"), but its plain transcript drops a laugh"
+  }
+}

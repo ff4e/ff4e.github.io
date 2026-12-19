@@ -1,0 +1,26 @@
+{
+  "take": "888cc0183c",
+  "line": "kor-v-bermudy",
+  "scene": "remarks-c",
+  "recipe": "dfd016aaf008",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 393889,
+  "tagged": "[intrigued] That's interesting. This type of coral normally grows only in the Bermuda Triangle.",
+  "createdAt": "2026-12-06T21:36:41.008Z",
+  "cut": [
+    3.37,
+    8.64
+  ],
+  "dur": 5.03,
+  "check": {
+    "asr": "That's interesting. This type of coral normally grows only in the Bermuda Triangle.",
+    "ok": true
+  }
+}

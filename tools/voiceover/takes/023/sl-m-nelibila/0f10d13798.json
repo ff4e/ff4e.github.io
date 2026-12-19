@@ -1,0 +1,26 @@
+{
+  "take": "0f10d13798",
+  "line": "sl-m-nelibila",
+  "scene": "smash",
+  "recipe": "d6dfba1d8d73",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 914072,
+  "tagged": "[sulkily] I didn't like this sculpture anyway.",
+  "createdAt": "2026-12-04T22:27:41.908Z",
+  "cut": [
+    4.03,
+    6.64
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "I didn't like this sculpture anyway.",
+    "ok": true
+  }
+}

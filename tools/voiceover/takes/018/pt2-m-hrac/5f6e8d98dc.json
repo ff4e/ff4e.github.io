@@ -1,0 +1,26 @@
+{
+  "take": "5f6e8d98dc",
+  "line": "pt2-m-hrac",
+  "scene": "intro",
+  "recipe": "c42a3c35ee80",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 594345,
+  "tagged": "[a little annoyed] Why do you keep looking at us? Can't you see it makes us nervous?",
+  "createdAt": "2026-12-04T14:59:40.014Z",
+  "cut": [
+    9.46,
+    13.44
+  ],
+  "dur": 3.87,
+  "check": {
+    "asr": "Why do you keep looking at us? Can't you see it makes us nervous?",
+    "ok": true
+  }
+}

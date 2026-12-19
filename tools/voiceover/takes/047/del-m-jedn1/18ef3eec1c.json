@@ -1,0 +1,26 @@
+{
+  "take": "18ef3eec1c",
+  "line": "del-m-jedn1",
+  "scene": "simple-b",
+  "recipe": "e9139dafb83d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 580154,
+  "tagged": "[incredulously] Could it possibly be so simple?",
+  "createdAt": "2026-12-06T23:43:35.195Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "Could it possibly be so simple?",
+    "ok": true
+  }
+}

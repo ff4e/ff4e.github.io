@@ -1,0 +1,26 @@
+{
+  "take": "8066fef9cc",
+  "line": "bar-v-videt0",
+  "scene": "intro-a",
+  "recipe": "8a1d02cc16de",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 347198,
+  "tagged": "[dryly] Somebody from Greenpeace should see this.",
+  "createdAt": "2026-12-06T23:33:46.549Z",
+  "cut": [
+    0,
+    2.63
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "Somebody from Greenpeace should see this.",
+    "ok": true
+  }
+}

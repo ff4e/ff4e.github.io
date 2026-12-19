@@ -1,0 +1,26 @@
+{
+  "take": "b0fbe9096c",
+  "line": "zd1-v-talis",
+  "scene": "shell-a",
+  "recipe": "90b81a26bce9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933241,
+  "tagged": "[matter-of-fact] It's an age-old talisman for elevator builders. Their motto? ‘Build well. Build with Shell.'",
+  "createdAt": "2026-12-06T20:05:17.843Z",
+  "cut": [
+    1.55,
+    8.08
+  ],
+  "dur": 6.24,
+  "check": {
+    "asr": "It's an age-old talisman for elevator builders. Their motto? Build well. Build with Shell.",
+    "ok": true
+  }
+}

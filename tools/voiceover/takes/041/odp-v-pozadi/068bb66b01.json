@@ -1,0 +1,26 @@
+{
+  "take": "068bb66b01",
+  "line": "odp-v-pozadi",
+  "scene": "animated-a",
+  "recipe": "e5c576f852d5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 582394,
+  "tagged": "[dryly] But the background ripples beautifully.",
+  "createdAt": "2026-12-06T23:25:47.867Z",
+  "cut": [
+    3.31,
+    5.76
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "But the background ripples beautifully.",
+    "ok": true
+  }
+}

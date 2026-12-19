@@ -1,0 +1,26 @@
+{
+  "take": "875884f939",
+  "line": "smrt-m-5",
+  "scene": "smrt-m-5",
+  "recipe": "43b8e14f9c2f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 66499,
+  "tagged": "[sighs] So, let's start again...",
+  "createdAt": "2026-12-18T16:41:02.584Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 2.84,
+  "check": {
+    "asr": "So, let's start again.",
+    "ok": true
+  }
+}

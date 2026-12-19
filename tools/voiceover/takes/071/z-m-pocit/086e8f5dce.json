@@ -1,0 +1,26 @@
+{
+  "take": "086e8f5dce",
+  "line": "z-m-pocit",
+  "scene": "home-a",
+  "recipe": "331598103047",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 205533,
+  "tagged": "[satisfied] It feels good to have done the job well.",
+  "createdAt": "2026-12-07T13:40:13.962Z",
+  "cut": [
+    2.57,
+    5.36
+  ],
+  "dur": 2.61,
+  "check": {
+    "asr": "It feels good to have done the job well.",
+    "ok": true
+  }
+}

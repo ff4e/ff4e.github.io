@@ -1,0 +1,26 @@
+{
+  "take": "b331f43530",
+  "line": "zel-v-ukol",
+  "scene": "edge",
+  "recipe": "586ee6e646b3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 990167,
+  "tagged": "[determined] Our goal in this room is to get that turtle out.",
+  "createdAt": "2026-12-06T21:43:29.774Z",
+  "cut": [
+    0,
+    3.12
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "Our goal in this room is to get that turtle out.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "417c6e7b29",
+  "line": "mot-m-zvuky0",
+  "scene": "big-on-a",
+  "recipe": "75237dc61626",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 271084,
+  "tagged": "[alarmed] What have you done? Turn off that racket!",
+  "createdAt": "2026-12-07T11:53:09.049Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.92,
+  "check": {
+    "asr": "What have you done? Turn off that racket!",
+    "ok": true
+  }
+}

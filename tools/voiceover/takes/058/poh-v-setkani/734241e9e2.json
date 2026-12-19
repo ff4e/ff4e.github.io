@@ -1,0 +1,26 @@
+{
+  "take": "734241e9e2",
+  "line": "poh-v-setkani",
+  "scene": "argument",
+  "recipe": "f517a59d4f52",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 392977,
+  "tagged": "[disappointed] I never imagined meeting aliens would be like this.",
+  "createdAt": "2026-12-07T12:02:13.851Z",
+  "cut": [
+    2.91,
+    6.26
+  ],
+  "dur": 3.2,
+  "check": {
+    "asr": "I never imagined meeting aliens would be like this.",
+    "ok": true
+  }
+}

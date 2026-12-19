@@ -1,0 +1,26 @@
+{
+  "take": "b2f1a3c8ab",
+  "line": "dir-hs-uvod3",
+  "scene": "hints-e",
+  "recipe": "a3f80defeed0",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 695436,
+  "tagged": "[proclaiming brightly, slowly, savoring every word] I have an idea. What if you",
+  "createdAt": "2026-12-04T23:44:34.265Z",
+  "cut": [
+    0,
+    3.57
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "I have an idea. What if you...",
+    "ok": true
+  }
+}

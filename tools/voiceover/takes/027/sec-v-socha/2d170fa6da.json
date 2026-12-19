@@ -1,0 +1,26 @@
+{
+  "take": "2d170fa6da",
+  "line": "sec-v-socha",
+  "scene": "statue",
+  "recipe": "618e569c2828",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 889103,
+  "tagged": "[puzzled] That statue has never stayed silent for so long.",
+  "createdAt": "2026-12-06T20:09:08.380Z",
+  "cut": [
+    0,
+    3.31
+  ],
+  "dur": 3.19,
+  "check": {
+    "asr": "That statue has never stayed silent for so long.",
+    "ok": true
+  }
+}

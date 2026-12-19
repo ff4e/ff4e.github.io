@@ -1,0 +1,26 @@
+{
+  "take": "91a1b276a1",
+  "line": "1st-m-pokud",
+  "scene": "restart",
+  "recipe": "f401ecb1e44c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 396465,
+  "tagged": "[reassuring, friendly] If you think you've gone wrong, no problem. You can restart the level.",
+  "createdAt": "2026-12-06T19:52:27.750Z",
+  "cut": [
+    0,
+    3.94
+  ],
+  "dur": 3.93,
+  "check": {
+    "asr": "If you think you've gone wrong, no problem. You can restart the level.",
+    "ok": true
+  }
+}

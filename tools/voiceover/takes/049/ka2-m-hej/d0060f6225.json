@@ -1,0 +1,26 @@
+{
+  "take": "d0060f6225",
+  "line": "ka2-m-hej",
+  "scene": "octopus",
+  "recipe": "7a6024ba5187",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 641488,
+  "tagged": "[sweetly] Hey, little octopus, could you move over a bit, please?",
+  "createdAt": "2026-12-07T11:36:22.895Z",
+  "cut": [
+    0,
+    3.76
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "Hey, little octopus. Could you move over a bit, please?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "41a27266f8",
+  "line": "odp-v-snehulak",
+  "scene": "snowman",
+  "recipe": "888ad2c2dcfb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 474538,
+  "tagged": "[excitedly] Can you see that snowman?",
+  "createdAt": "2026-12-06T23:26:01.927Z",
+  "cut": [
+    0,
+    1.7
+  ],
+  "dur": 1.79,
+  "check": {
+    "asr": "Can you see that snowman?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "4b4cd80e00",
+  "line": "poc-v-napad",
+  "scene": "data",
+  "recipe": "57a9aed5740e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 997949,
+  "tagged": "[tentatively] Hey, just a thought. Could this be the computer we're looking for?",
+  "createdAt": "2026-12-06T21:45:35.623Z",
+  "cut": [
+    0,
+    4.75
+  ],
+  "dur": 4.61,
+  "check": {
+    "asr": "Hey, just a thought. Could this be the computer we're looking for?",
+    "ok": true
+  }
+}

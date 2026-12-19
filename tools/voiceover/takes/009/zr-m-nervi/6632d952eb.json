@@ -1,0 +1,26 @@
+{
+  "take": "6632d952eb",
+  "line": "zr-m-nervi",
+  "scene": "shout-a",
+  "recipe": "0a652d0a0af5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 621234,
+  "tagged": "[a little annoyed] Stop shouting and just get me out of here.",
+  "createdAt": "2026-12-04T14:04:02.576Z",
+  "cut": [
+    2.01,
+    4.88
+  ],
+  "dur": 2.77,
+  "check": {
+    "asr": "Stop shouting and just get me out of here!",
+    "ok": true
+  }
+}

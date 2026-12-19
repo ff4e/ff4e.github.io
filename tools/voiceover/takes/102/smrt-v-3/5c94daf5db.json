@@ -1,0 +1,27 @@
+{
+  "take": "5c94daf5db",
+  "line": "smrt-v-3",
+  "scene": "smrt-v-3",
+  "recipe": "86d4e047dfea",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 946850,
+  "tagged": "[cursing] Scheisse!",
+  "createdAt": "2026-12-18T16:39:40.363Z",
+  "cut": [
+    0,
+    1.44
+  ],
+  "dur": 1.39,
+  "check": {
+    "asr": "Pfizer!",
+    "ok": true,
+    "reason": "not checked: German \"Scheisse!\", which the English check cannot spell"
+  }
+}

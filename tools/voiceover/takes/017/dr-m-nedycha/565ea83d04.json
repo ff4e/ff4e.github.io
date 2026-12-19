@@ -1,0 +1,26 @@
+{
+  "take": "565ea83d04",
+  "line": "dr-m-nedycha",
+  "scene": "dog-a",
+  "recipe": "f1158f1e9fdb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 819114,
+  "tagged": "[worried] Isn't he breathing kind of strangely?",
+  "createdAt": "2026-12-06T20:02:26.949Z",
+  "cut": [
+    2.11,
+    4.64
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "Isn't he breathing kind of strangely?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "cc101c4eb3",
+  "line": "kos-m-uklid1",
+  "scene": "intro-1",
+  "recipe": "6da840dc6e00",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 89119,
+  "tagged": "[disapprovingly] Nobody has cleaned up in here for a long time.",
+  "createdAt": "2026-11-22T00:37:39.579Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.16,
+  "check": {
+    "asr": "Nobody has cleaned up in here for a long time.",
+    "ok": true
+  }
+}

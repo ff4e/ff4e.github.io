@@ -1,0 +1,26 @@
+{
+  "take": "7f2d8d5b70",
+  "line": "nog-m-uvedom0",
+  "scene": "intro",
+  "recipe": "6fb583ab942c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 549190,
+  "tagged": "[matter-of-fact] Remember, the steel pipe around us is just an object.",
+  "createdAt": "2026-12-06T23:22:34.680Z",
+  "cut": [
+    2.59,
+    6.48
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "Remember, the steel pipe around us is just an object.",
+    "ok": true
+  }
+}

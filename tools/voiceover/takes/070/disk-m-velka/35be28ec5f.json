@@ -1,0 +1,26 @@
+{
+  "take": "35be28ec5f",
+  "line": "disk-m-velka",
+  "scene": "intro-b",
+  "recipe": "d336364ed6aa",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 708682,
+  "tagged": "[wryly] That's better. Big plan, big disk. This makes sense.",
+  "createdAt": "2026-12-07T13:37:54.019Z",
+  "cut": [
+    5.2,
+    10.18
+  ],
+  "dur": 4.8,
+  "check": {
+    "asr": "That's better. Big plan, big disc. This makes sense.",
+    "ok": true
+  }
+}

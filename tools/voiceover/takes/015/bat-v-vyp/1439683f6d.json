@@ -1,0 +1,26 @@
+{
+  "take": "1439683f6d",
+  "line": "bat-v-vyp",
+  "scene": "alarm",
+  "recipe": "21aebd3a473c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 502284,
+  "tagged": "[a little annoyed] Shall I turn that off?",
+  "createdAt": "2026-12-06T20:00:11.216Z",
+  "cut": [
+    0,
+    1.62
+  ],
+  "dur": 1.62,
+  "check": {
+    "asr": "Shall I turn that off?",
+    "ok": true
+  }
+}

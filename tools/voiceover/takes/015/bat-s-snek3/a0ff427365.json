@@ -1,0 +1,26 @@
+{
+  "take": "a0ff427365",
+  "line": "bat-s-snek3",
+  "scene": "snail-b",
+  "recipe": "5b4d1ff73b17",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 770628,
+  "tagged": "[quietly] Just tell me if you want me to move away.",
+  "createdAt": "2026-12-04T21:29:40.319Z",
+  "cut": [
+    2.97,
+    5.6
+  ],
+  "dur": 2.68,
+  "check": {
+    "asr": "Just tell me if you want me to move away.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bf654d3d1e",
+  "line": "pra-m-restart",
+  "scene": "candle",
+  "recipe": "59aab7ec928a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 243637,
+  "tagged": "[cheekily] And then you often have to restart the level.",
+  "createdAt": "2026-12-06T19:55:27.279Z",
+  "cut": [
+    5.57,
+    8.72
+  ],
+  "dur": 2.94,
+  "check": {
+    "asr": "And then you often have to restart the level.",
+    "ok": true
+  }
+}

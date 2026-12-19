@@ -1,0 +1,26 @@
+{
+  "take": "bc685b69fe",
+  "line": "war-v-prozradit",
+  "scene": "registry",
+  "recipe": "1e520656683b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 879129,
+  "tagged": "[annoyed] You shouldn't have given that away. I only wanted to say that it looks very similar to this level. So many computer game characters.",
+  "createdAt": "2026-12-07T13:23:49.800Z",
+  "cut": [
+    18.86,
+    26.46
+  ],
+  "dur": 7.47,
+  "check": {
+    "asr": "You shouldn't have given that away. I only wanted to say that it looks very similar to this level. So many computer game characters.",
+    "ok": true
+  }
+}

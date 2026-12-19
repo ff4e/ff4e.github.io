@@ -1,0 +1,26 @@
+{
+  "take": "3462341510",
+  "line": "b1-potop2",
+  "scene": "match-3",
+  "recipe": "5e60c6379575",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 866389,
+  "tagged": "Sunk!",
+  "createdAt": "2026-12-06T20:04:32.671Z",
+  "cut": [
+    5.45,
+    6.53
+  ],
+  "dur": 1.02,
+  "check": {
+    "asr": "SUNK!",
+    "ok": true
+  }
+}

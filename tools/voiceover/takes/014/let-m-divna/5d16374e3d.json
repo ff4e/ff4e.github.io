@@ -1,0 +1,26 @@
+{
+  "take": "5d16374e3d",
+  "line": "let-m-divna",
+  "scene": "intro-c",
+  "recipe": "a577cfb710e8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 173891,
+  "tagged": "What's that strange-looking ship?",
+  "createdAt": "2026-12-06T19:59:36.880Z",
+  "cut": [
+    0,
+    2.29
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "What's that strange looking ship?",
+    "ok": true
+  }
+}

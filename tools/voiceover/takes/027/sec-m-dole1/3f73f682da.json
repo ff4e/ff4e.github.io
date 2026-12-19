@@ -1,0 +1,26 @@
+{
+  "take": "3f73f682da",
+  "line": "sec-m-dole1",
+  "scene": "crab-b",
+  "recipe": "43197ee0ecc6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 573985,
+  "tagged": "[impatiently] The lower one, of course.",
+  "createdAt": "2026-12-04T22:39:00.147Z",
+  "cut": [
+    1.56,
+    3.62
+  ],
+  "dur": 1.92,
+  "check": {
+    "asr": "The lower one, of course!",
+    "ok": true
+  }
+}

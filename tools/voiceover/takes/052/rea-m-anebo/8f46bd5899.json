@@ -1,0 +1,26 @@
+{
+  "take": "8f46bd5899",
+  "line": "rea-m-anebo",
+  "scene": "rods-c",
+  "recipe": "114ba1e9f5f6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 373356,
+  "tagged": "[thoughtfully] Then again, maybe this isn't a nuclear reactor.",
+  "createdAt": "2026-12-07T11:49:06.967Z",
+  "cut": [
+    0,
+    3.79
+  ],
+  "dur": 3.72,
+  "check": {
+    "asr": "Then again, maybe this isn't a nuclear reactor.",
+    "ok": true
+  }
+}

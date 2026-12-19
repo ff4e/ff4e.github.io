@@ -1,0 +1,26 @@
+{
+  "take": "c98bf240be",
+  "line": "bl-m-zeptej",
+  "scene": "why",
+  "recipe": "ae11f08bc4c9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 6032,
+  "tagged": "[casually] I have no idea. Ask the player.",
+  "createdAt": "2026-12-06T21:30:32.637Z",
+  "cut": [
+    2.67,
+    5.52
+  ],
+  "dur": 2.7,
+  "check": {
+    "asr": "I have no idea. Ask the player.",
+    "ok": true
+  }
+}

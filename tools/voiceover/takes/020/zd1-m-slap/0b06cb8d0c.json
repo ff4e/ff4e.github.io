@@ -1,0 +1,26 @@
+{
+  "take": "0b06cb8d0c",
+  "line": "zd1-m-slap",
+  "scene": "ride-big",
+  "recipe": "9662bf8a4c49",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 53850,
+  "tagged": "[wryly] A treadmill for fish? But we only have fins.",
+  "createdAt": "2026-12-04T22:19:52.514Z",
+  "cut": [
+    2.71,
+    6.56
+  ],
+  "dur": 3.72,
+  "check": {
+    "asr": "A treadmill for fish? But we only have fins.",
+    "ok": true
+  }
+}

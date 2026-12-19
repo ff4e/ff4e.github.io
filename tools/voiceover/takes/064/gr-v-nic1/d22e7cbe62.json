@@ -1,0 +1,26 @@
+{
+  "take": "d22e7cbe62",
+  "line": "gr-v-nic1",
+  "scene": "grail-b",
+  "recipe": "f50f359d60da",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 12244,
+  "tagged": "[wisely] Not all that glitters is gold. No one ever said that the Holy Grail must glow.",
+  "createdAt": "2026-12-07T13:18:57.272Z",
+  "cut": [
+    4.75,
+    10.08
+  ],
+  "dur": 5.24,
+  "check": {
+    "asr": "Not all that glitters is gold. No one ever said that the Holy Grail must glow.",
+    "ok": true
+  }
+}

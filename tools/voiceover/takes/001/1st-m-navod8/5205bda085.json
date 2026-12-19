@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-m-navod8",
+  "scene": "tutorial",
+  "recipe": "ee0eedda62cd",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[earnest, encouraging] Your goal should be to get BOTH of us outside.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    25.51,
+    28.44
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "Your goal should be to get both of us outside.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

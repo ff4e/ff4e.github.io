@@ -1,0 +1,26 @@
+{
+  "take": "af69941fe1",
+  "line": "poh-m-princip",
+  "scene": "life-form",
+  "recipe": "0f51dbed020b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 839597,
+  "tagged": "[sternly] Our mission was clear: find out how interstellar propulsion works and how it's built. Not a word about contact.",
+  "createdAt": "2026-12-07T12:02:01.775Z",
+  "cut": [
+    5.19,
+    12.81
+  ],
+  "dur": 7.45,
+  "check": {
+    "asr": "Our mission was clear. Find out how interstellar propulsion works and how it's built. Not a word about contact.",
+    "ok": true
+  }
+}

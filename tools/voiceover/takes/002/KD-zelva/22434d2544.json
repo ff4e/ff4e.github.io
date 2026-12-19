@@ -1,0 +1,26 @@
+{
+  "take": "22434d2544",
+  "line": "KD-zelva",
+  "scene": "briefing-2",
+  "recipe": "f1090181599c",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269796,
+  "tagged": "[deadpan] You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
+  "createdAt": "2026-12-06T19:53:14.830Z",
+  "cut": [
+    22.3,
+    33.06
+  ],
+  "dur": 10.5,
+  "check": {
+    "asr": "You should also find and detain the mysterious coral turtle. It escaped from the FDTO Correctional Laboratory. It is not armed, but it supposedly has telepathic abilities.",
+    "ok": true
+  }
+}

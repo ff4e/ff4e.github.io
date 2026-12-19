@@ -1,0 +1,26 @@
+{
+  "take": "e3075ebd20",
+  "line": "jed-m-moc",
+  "scene": "cleopatra",
+  "recipe": "4fbda730d066",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 348738,
+  "tagged": "[suspiciously] Do you think we have too many of them?",
+  "createdAt": "2026-12-06T21:40:56.007Z",
+  "cut": [
+    3.86,
+    6.23
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Do you think we have too many of them?",
+    "ok": true
+  }
+}

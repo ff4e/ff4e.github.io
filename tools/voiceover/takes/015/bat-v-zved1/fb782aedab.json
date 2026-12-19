@@ -1,0 +1,26 @@
+{
+  "take": "fb782aedab",
+  "line": "bat-v-zved1",
+  "scene": "ring-b",
+  "recipe": "dd9c2433a06e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 620838,
+  "tagged": "Don't you want to pick it up?",
+  "createdAt": "2026-12-06T20:00:01.563Z",
+  "cut": [
+    2.33,
+    3.92
+  ],
+  "dur": 1.52,
+  "check": {
+    "asr": "Don't you want to pick it up?",
+    "ok": true
+  }
+}

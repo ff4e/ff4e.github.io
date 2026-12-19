@@ -1,0 +1,26 @@
+{
+  "take": "8892145b98",
+  "line": "tet-v-kostky",
+  "scene": "stack",
+  "recipe": "cd9056910499",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 469463,
+  "tagged": "[thoughtfully] We'll probably have to stack the pieces more efficiently.",
+  "createdAt": "2026-12-07T13:20:51.279Z",
+  "cut": [
+    0,
+    3.33
+  ],
+  "dur": 3.32,
+  "check": {
+    "asr": "We'll probably have to stack the pieces more efficiently.",
+    "ok": true
+  }
+}

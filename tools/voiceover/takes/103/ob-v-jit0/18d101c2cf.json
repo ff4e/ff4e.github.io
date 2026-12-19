@@ -1,0 +1,26 @@
+{
+  "take": "18d101c2cf",
+  "line": "ob-v-jit0",
+  "scene": "ob-v-jit0",
+  "recipe": "c0d29d062e71",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 499542,
+  "tagged": "[calmly] There must be a way out.",
+  "createdAt": "2026-12-18T16:42:42.172Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "There must be a way out.",
+    "ok": true
+  }
+}

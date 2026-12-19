@@ -1,0 +1,26 @@
+{
+  "take": "d6d1f66148",
+  "line": "gr-m-svaty0",
+  "scene": "take-holy",
+  "recipe": "f7dbfb07d549",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 220712,
+  "tagged": "[matter-of-factly] Let's take that glowing Grail in the middle, the one with the halo.",
+  "createdAt": "2026-12-07T13:19:13.589Z",
+  "cut": [
+    0,
+    3.75
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "Let's take that glowing grail in the middle. The one with the halo.",
+    "ok": true
+  }
+}

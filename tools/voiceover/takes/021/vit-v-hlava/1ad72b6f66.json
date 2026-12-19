@@ -1,0 +1,26 @@
+{
+  "take": "1ad72b6f66",
+  "line": "vit-v-hlava",
+  "scene": "comment-solo",
+  "recipe": "32ef7658e666",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 448852,
+  "tagged": "[irritated] That head is giving me a headache.",
+  "createdAt": "2026-12-04T22:24:24.240Z",
+  "cut": [
+    7.24,
+    9.52
+  ],
+  "dur": 2.17,
+  "check": {
+    "asr": "That head is giving me a headache.",
+    "ok": true
+  }
+}

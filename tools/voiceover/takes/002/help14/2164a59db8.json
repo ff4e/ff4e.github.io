@@ -1,0 +1,26 @@
+{
+  "take": "2164a59db8",
+  "line": "help14",
+  "scene": "demo-4",
+  "recipe": "40a13e358c81",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 331138,
+  "tagged": "[matter-of-fact] That's the last time we'll load our saved game. Now we'll show you what we can do.",
+  "createdAt": "2026-12-06T19:54:08.586Z",
+  "cut": [
+    5.19,
+    10.21
+  ],
+  "dur": 4.83,
+  "check": {
+    "asr": "That's the last time we'll load our saved game. Now, we'll show you what we can do.",
+    "ok": true
+  }
+}

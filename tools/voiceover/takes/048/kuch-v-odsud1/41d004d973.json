@@ -1,0 +1,26 @@
+{
+  "take": "41d004d973",
+  "line": "kuch-v-odsud1",
+  "scene": "stuck-c",
+  "recipe": "f8b74e2b0241",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 505734,
+  "tagged": "[pleading] Help me, will you?",
+  "createdAt": "2026-12-06T23:45:14.954Z",
+  "cut": [
+    0,
+    2.06
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "Help me, will you?",
+    "ok": true
+  }
+}

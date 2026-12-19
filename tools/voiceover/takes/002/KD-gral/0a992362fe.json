@@ -1,0 +1,26 @@
+{
+  "take": "0a992362fe",
+  "line": "KD-gral",
+  "scene": "briefing-3",
+  "recipe": "2855cb68f785",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611536,
+  "tagged": "[stern] AND don't forget to find the holy grail.",
+  "createdAt": "2026-11-21T23:54:53.466Z",
+  "cut": [
+    0,
+    2.6
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "And don't forget to find the Holy Grail.",
+    "ok": true
+  }
+}

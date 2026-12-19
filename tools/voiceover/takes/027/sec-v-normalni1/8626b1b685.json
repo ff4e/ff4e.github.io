@@ -1,0 +1,26 @@
+{
+  "take": "8626b1b685",
+  "line": "sec-v-normalni1",
+  "scene": "crab-b",
+  "recipe": "89e2e4543c99",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 573991,
+  "tagged": "[flatly] Yes, it's a little weird.",
+  "createdAt": "2026-12-06T20:09:03.718Z",
+  "cut": [
+    3.76,
+    6.24
+  ],
+  "dur": 2.31,
+  "check": {
+    "asr": "Yes, it's a little weird.",
+    "ok": true
+  }
+}

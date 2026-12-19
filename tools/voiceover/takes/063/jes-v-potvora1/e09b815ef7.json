@@ -1,0 +1,26 @@
+{
+  "take": "e09b815ef7",
+  "line": "jes-v-potvora1",
+  "scene": "monster",
+  "recipe": "483b9409c738",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 21202,
+  "tagged": "[deadpan] It is called the Glossy repulsor.",
+  "createdAt": "2026-12-07T13:17:25.240Z",
+  "cut": [
+    10.02,
+    12.48
+  ],
+  "dur": 2.3,
+  "check": {
+    "asr": "It is called the glossy repulsor.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3b88cf1c88",
+  "line": "re-m-uzitecny0",
+  "scene": "useful-a",
+  "recipe": "3b78bd08bba4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 621958,
+  "tagged": "[thoughtfully] That crab could be useful.",
+  "createdAt": "2026-12-06T21:29:03.006Z",
+  "cut": [
+    0,
+    2.15
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "That crab could be useful.",
+    "ok": true
+  }
+}

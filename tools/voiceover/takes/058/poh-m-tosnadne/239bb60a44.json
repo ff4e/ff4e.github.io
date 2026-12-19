@@ -1,0 +1,26 @@
+{
+  "take": "239bb60a44",
+  "line": "poh-m-tosnadne",
+  "scene": "intro-a",
+  "recipe": "06e80a99ac86",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 6213,
+  "tagged": "[dismayed] Oh, no!",
+  "createdAt": "2026-12-07T12:01:33.724Z",
+  "cut": [
+    1.83,
+    3.45
+  ],
+  "dur": 1.49,
+  "check": {
+    "asr": "Oh no!",
+    "ok": true
+  }
+}

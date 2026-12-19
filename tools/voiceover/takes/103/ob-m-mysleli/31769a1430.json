@@ -1,0 +1,26 @@
+{
+  "take": "31769a1430",
+  "line": "ob-m-mysleli",
+  "scene": "o-halo",
+  "recipe": "59f67776179e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 755556,
+  "tagged": "[innocently] We were just afraid that you might have forgotten about us.",
+  "createdAt": "2026-12-18T16:44:55.986Z",
+  "cut": [
+    2.71,
+    6.16
+  ],
+  "dur": 3.26,
+  "check": {
+    "asr": "We were just afraid that you might have forgotten about us.",
+    "ok": true
+  }
+}

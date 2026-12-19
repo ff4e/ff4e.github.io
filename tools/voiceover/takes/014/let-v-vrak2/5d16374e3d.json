@@ -1,0 +1,26 @@
+{
+  "take": "5d16374e3d",
+  "line": "let-v-vrak2",
+  "scene": "intro-c",
+  "recipe": "f8a7fd8e3b50",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 173891,
+  "tagged": "[matter-of-fact] This is the wreck of a Poseidon 737 airliner.",
+  "createdAt": "2026-12-06T19:59:36.880Z",
+  "cut": [
+    2.29,
+    6
+  ],
+  "dur": 3.52,
+  "check": {
+    "asr": "This is the wreck of a Poseidon 737 airliner.",
+    "ok": true
+  }
+}

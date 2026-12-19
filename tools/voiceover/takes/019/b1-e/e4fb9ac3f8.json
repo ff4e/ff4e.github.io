@@ -1,0 +1,27 @@
+{
+  "take": "e4fb9ac3f8",
+  "line": "b1-e",
+  "scene": "token-b1-e",
+  "recipe": "97c0f1a348ac",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 797927,
+  "tagged": "[calling out the letter of a grid square] E!",
+  "createdAt": "2026-12-07T13:56:07.516Z",
+  "cut": [
+    0,
+    0.96
+  ],
+  "dur": 0.84,
+  "check": {
+    "asr": "E",
+    "ok": true,
+    "reason": "not checked: a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+  }
+}

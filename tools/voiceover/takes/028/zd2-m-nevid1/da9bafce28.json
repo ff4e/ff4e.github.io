@@ -1,0 +1,26 @@
+{
+  "take": "da9bafce28",
+  "line": "zd2-m-nevid1",
+  "scene": "symbol-b",
+  "recipe": "1f3d5983a182",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 556917,
+  "tagged": "[uneasily] If you are right, I'd rather not know whose symbol it was.",
+  "createdAt": "2026-12-06T20:09:41.686Z",
+  "cut": [
+    4.76,
+    8.96
+  ],
+  "dur": 4.02,
+  "check": {
+    "asr": "If you are right, I'd rather not know whose symbol it was.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "1b1bfae9c9",
+  "line": "tr-v-jid1",
+  "scene": "cold-a",
+  "recipe": "60aea61884b7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 350132,
+  "tagged": "[matter-of-fact] No wonder. This is the Winter Mess Hall.",
+  "createdAt": "2026-12-06T23:42:24.671Z",
+  "cut": [
+    1.94,
+    5.04
+  ],
+  "dur": 3.16,
+  "check": {
+    "asr": "No wonder. This is the winter mess hall.",
+    "ok": true
+  }
+}

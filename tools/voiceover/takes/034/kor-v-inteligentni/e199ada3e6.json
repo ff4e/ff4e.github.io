@@ -1,0 +1,26 @@
+{
+  "take": "e199ada3e6",
+  "line": "kor-v-inteligentni",
+  "scene": "remarks-a",
+  "recipe": "26f870ce65b9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 327500,
+  "tagged": "[knowingly] Did you know that some types of coral are almost as intelligent as fish?",
+  "createdAt": "2026-12-06T21:36:31.613Z",
+  "cut": [
+    3.31,
+    7.6
+  ],
+  "dur": 4.09,
+  "check": {
+    "asr": "Did you know that some types of coral are almost as intelligent as fish?",
+    "ok": true
+  }
+}

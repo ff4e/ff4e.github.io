@@ -1,0 +1,26 @@
+{
+  "take": "7071fe45ea",
+  "line": "puc-m-pld0",
+  "scene": "pld-a",
+  "recipe": "65966d518763",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 282279,
+  "tagged": "[disgusted] Look at that thing.",
+  "createdAt": "2026-12-06T23:27:14.578Z",
+  "cut": [
+    0,
+    1.58
+  ],
+  "dur": 1.66,
+  "check": {
+    "asr": "Look at that thing!",
+    "ok": true
+  }
+}

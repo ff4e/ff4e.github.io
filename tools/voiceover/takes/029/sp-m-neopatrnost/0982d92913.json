@@ -1,0 +1,26 @@
+{
+  "take": "0982d92913",
+  "line": "sp-m-neopatrnost",
+  "scene": "intro-b",
+  "recipe": "69b013e8d605",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 768500,
+  "tagged": "[disapproving] Such carelessness.",
+  "createdAt": "2026-12-06T21:21:56.980Z",
+  "cut": [
+    3.53,
+    5.44
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "Such carelessness.",
+    "ok": true
+  }
+}

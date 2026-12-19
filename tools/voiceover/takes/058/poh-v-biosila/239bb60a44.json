@@ -1,0 +1,26 @@
+{
+  "take": "239bb60a44",
+  "line": "poh-v-biosila",
+  "scene": "intro-a",
+  "recipe": "ca8a25bf43d9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 6213,
+  "tagged": "[thoughtfully] Biological power. We should have thought about it earlier. Everything pointed to it.",
+  "createdAt": "2026-12-07T12:01:33.724Z",
+  "cut": [
+    3.45,
+    8.88
+  ],
+  "dur": 5.26,
+  "check": {
+    "asr": "Biological power. We should have thought about it earlier. Everything pointed to it.",
+    "ok": true
+  }
+}

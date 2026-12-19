@@ -1,0 +1,26 @@
+{
+  "take": "8066fef9cc",
+  "line": "bar-v-co",
+  "scene": "intro-a",
+  "recipe": "6dc2a56f8a72",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 347198,
+  "tagged": "[helplessly] What are we supposed to do with it?",
+  "createdAt": "2026-12-06T23:33:46.549Z",
+  "cut": [
+    2.63,
+    4.78
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "What are we supposed to do with it?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ae79ebe2d9",
+  "line": "pap-m-nedobre",
+  "scene": "field-a",
+  "recipe": "ebc40194a371",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 878868,
+  "tagged": "[grumpily] It's doing me no good.",
+  "createdAt": "2026-12-07T11:51:00.823Z",
+  "cut": [
+    3.66,
+    6.24
+  ],
+  "dur": 2.43,
+  "check": {
+    "asr": "It's doing me no good.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ebe06eb8a4",
+  "line": "pot-m-klob",
+  "scene": "hat-b",
+  "recipe": "e9e279d243cb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 674295,
+  "tagged": "[cheekily] Your stetson isn't bad, either.",
+  "createdAt": "2026-12-06T19:58:42.564Z",
+  "cut": [
+    1.79,
+    4.24
+  ],
+  "dur": 2.42,
+  "check": {
+    "asr": "Your Stetson isn't bad either.",
+    "ok": true
+  }
+}

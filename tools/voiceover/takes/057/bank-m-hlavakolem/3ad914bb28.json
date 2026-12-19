@@ -1,0 +1,26 @@
+{
+  "take": "3ad914bb28",
+  "line": "bank-m-hlavakolem",
+  "scene": "dizzy",
+  "recipe": "e9678acfb4bf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 448906,
+  "tagged": "[wearily] All of this is making my head spin...",
+  "createdAt": "2026-12-07T11:59:50.753Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "All of this is making my head spin.",
+    "ok": true
+  }
+}

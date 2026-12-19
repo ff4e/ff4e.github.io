@@ -1,0 +1,26 @@
+{
+  "take": "a21a63304f",
+  "line": "zel-v-bizarni",
+  "scene": "shapes-a",
+  "recipe": "6381807e767b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 820749,
+  "tagged": "[admiringly] So many bizarre shapes can only be found on a coral reef.",
+  "createdAt": "2026-12-06T21:43:21.488Z",
+  "cut": [
+    0,
+    4.19
+  ],
+  "dur": 4.26,
+  "check": {
+    "asr": "So many bizarre shapes can only be found on a coral reef.",
+    "ok": true
+  }
+}

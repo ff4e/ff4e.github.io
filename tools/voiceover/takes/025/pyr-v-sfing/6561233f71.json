@@ -1,0 +1,26 @@
+{
+  "take": "6561233f71",
+  "line": "pyr-v-sfing",
+  "scene": "sphinx",
+  "recipe": "c955b50ea3d8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 539435,
+  "tagged": "[soothingly] Don't be afraid.",
+  "createdAt": "2026-12-04T22:32:04.092Z",
+  "cut": [
+    0,
+    1.44
+  ],
+  "dur": 1.39,
+  "check": {
+    "asr": "Don't be afraid.",
+    "ok": true
+  }
+}

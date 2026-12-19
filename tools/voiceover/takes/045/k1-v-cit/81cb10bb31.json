@@ -1,0 +1,26 @@
+{
+  "take": "81cb10bb31",
+  "line": "k1-v-cit",
+  "scene": "atmosphere",
+  "recipe": "70f7080e4263",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 589629,
+  "tagged": "[sighs] Oh, you don't have any feeling for poetry at all...",
+  "createdAt": "2026-12-06T23:40:46.979Z",
+  "cut": [
+    10.69,
+    14.88
+  ],
+  "dur": 4.09,
+  "check": {
+    "asr": "Oh, you don't have any feeling for poetry at all.",
+    "ok": true
+  }
+}

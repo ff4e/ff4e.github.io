@@ -1,0 +1,26 @@
+{
+  "take": "7a0d957cd8",
+  "line": "ob-m-ach",
+  "scene": "m-ach",
+  "recipe": "68a9979d3890",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 725331,
+  "tagged": "[sighs] Oh, dear.",
+  "createdAt": "2026-12-18T16:46:17.457Z",
+  "cut": [
+    0,
+    2.07
+  ],
+  "dur": 2.08,
+  "check": {
+    "asr": "Oh dear...",
+    "ok": true
+  }
+}

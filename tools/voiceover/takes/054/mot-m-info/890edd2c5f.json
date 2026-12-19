@@ -1,0 +1,26 @@
+{
+  "take": "890edd2c5f",
+  "line": "mot-m-info",
+  "scene": "intro-a",
+  "recipe": "57e71eed4328",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 882776,
+  "tagged": "[hopefully] I think we can learn something about interstellar propulsion here.",
+  "createdAt": "2026-12-07T11:52:27.634Z",
+  "cut": [
+    0,
+    3.42
+  ],
+  "dur": 3.41,
+  "check": {
+    "asr": "I think we can learn something about interstellar propulsion here.",
+    "ok": true
+  }
+}

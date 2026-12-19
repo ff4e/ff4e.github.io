@@ -14,9 +14,11 @@ write the tags.
 | `cast.json` | one entry per character: voice description, design text and seed, the chosen design preview, the account voice id, and a **version**. Also the model, the dialogue settings and the cave reverb |
 | `script/NNN.json` | per line: speaker, Czech and English text, the **tagged** English that is sent, and a note on why. The lines are grouped into **scenes** in play order, with the room script's delays |
 | `selected/NNN.json` | which take of each line the game uses |
+| `takes/NNN/<line>/` | that take itself, audio and metadata — generation is not repeatable, so the chosen ones are kept. Saving a selection (studio, `generate`, `select`) and `pack` keep it in step; `keep` does it by hand |
 | `ledger.json` | credits spent per run, and the measured credits per character |
 
-Everything generated (scene audio, per-line takes, builds) lives in `cache/` (gitignored).
+Everything else generated (scene audio, takes not chosen, builds) lives in `cache/` (gitignored). A fresh clone
+needs no cache: the takes are read from `takes/`, and `pack` builds the same packages from them.
 
 Every take remembers its line's **recipe**: the model, the character's voice version, the dialogue settings and that
 line's tagged text. When one of these changes, the selected take becomes **stale**, and only those lines are made
@@ -42,7 +44,7 @@ take you already chose.
 | `corrections [room…]` | the notes you left in the studio, with each line's current tags, for the next tag edit |
 | `build [room…]` | adds the cave reverb to the selected takes and ends them like the Czech files. Also writes an in-game preview (`cache/NNN/build/_ingame_en.mp3` and `_cz.mp3`) spaced by the room script's delays |
 | `pack [room…]` | English room packages for the game's temporary `?voice=en` switch (below) |
-| `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/`. **Keep this archive.** |
+| `export [room…]` | zips the selected raw takes with cast/script/selection into `out/voiceover/` (a spare copy; `takes/` is the committed one) |
 
 ## New characters: approve the voice first
 
@@ -100,7 +102,7 @@ account's total usage (`--account-cap`, default 8000).
 In the studio: **T** (another take) or **E** (edit tags), then approve the take you like. Without the studio:
 1. `npm run vo -- retake 1st-v-takdobre --note "says Okay twice"`.
 2. `npm run vo -- generate 1`. A retake in a long scene sends only the line and its neighbours, so it costs a fraction of the scene.
-3. Choose the take in the studio. Then `build`, commit `selected/`, and re-export.
+3. Choose the take in the studio. Then `pack`, and commit `selected/` and `takes/`.
 
 If the same fault keeps coming back, the **tag** is usually the cause. Edit `tagged` in `script/NNN.json`. The line turns
 stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quietly] Okay.` came out as "Okay. Okay." in

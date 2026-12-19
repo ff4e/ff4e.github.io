@@ -1,0 +1,26 @@
+{
+  "take": "35d6d57909",
+  "line": "puc-v-podivej",
+  "scene": "intro-b",
+  "recipe": "8c7cd93a84b3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 550939,
+  "tagged": "[wryly] Funny what people will throw out.",
+  "createdAt": "2026-12-06T23:27:06.675Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.41,
+  "check": {
+    "asr": "Funny what people will throw out.",
+    "ok": true
+  }
+}

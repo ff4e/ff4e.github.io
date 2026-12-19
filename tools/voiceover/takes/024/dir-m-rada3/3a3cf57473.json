@@ -1,0 +1,26 @@
+{
+  "take": "3a3cf57473",
+  "line": "dir-m-rada3",
+  "scene": "replies-late",
+  "recipe": "6b4b6f0057c3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 274848,
+  "tagged": "[irritated] My patience is running out.",
+  "createdAt": "2026-12-04T22:30:09.484Z",
+  "cut": [
+    2.68,
+    4.94
+  ],
+  "dur": 2.04,
+  "check": {
+    "asr": "My patience is running out!",
+    "ok": true
+  }
+}

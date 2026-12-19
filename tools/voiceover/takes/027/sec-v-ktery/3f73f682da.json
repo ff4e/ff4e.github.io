@@ -1,0 +1,26 @@
+{
+  "take": "3f73f682da",
+  "line": "sec-v-ktery",
+  "scene": "crab-b",
+  "recipe": "dbec0cfa0594",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 573985,
+  "tagged": "[puzzled] Which one do you mean?",
+  "createdAt": "2026-12-04T22:39:00.147Z",
+  "cut": [
+    0,
+    1.56
+  ],
+  "dur": 1.58,
+  "check": {
+    "asr": "Which one do you mean?",
+    "ok": true
+  }
+}

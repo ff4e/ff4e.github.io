@@ -1,0 +1,26 @@
+{
+  "take": "4acf9f0023",
+  "line": "sec-v-zavreny",
+  "scene": "shout-closed",
+  "recipe": "3e257b99fe27",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 724316,
+  "tagged": "[frustrated] I am trapped in a room without doors!",
+  "createdAt": "2026-12-06T20:08:41.164Z",
+  "cut": [
+    0,
+    2.71
+  ],
+  "dur": 2.74,
+  "check": {
+    "asr": "I am trapped in a room without doors!",
+    "ok": true
+  }
+}

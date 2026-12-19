@@ -1,0 +1,26 @@
+{
+  "take": "0f868e4846",
+  "line": "ob-m-teorie",
+  "scene": "v-neobvykle",
+  "recipe": "db72f4cfa5bc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 55459,
+  "tagged": "[wearily] Just spare me your theories, please.",
+  "createdAt": "2026-12-18T16:43:09.543Z",
+  "cut": [
+    2.47,
+    5.44
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "Just spare me your theories, please.",
+    "ok": true
+  }
+}

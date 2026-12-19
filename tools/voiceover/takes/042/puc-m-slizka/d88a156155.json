@@ -1,0 +1,26 @@
+{
+  "take": "d88a156155",
+  "line": "puc-m-slizka",
+  "scene": "pld-c",
+  "recipe": "1b23993bd1f6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 719602,
+  "tagged": "[with distaste] Ugly, slimy, dirty... and always in the way.",
+  "createdAt": "2026-12-06T23:27:23.595Z",
+  "cut": [
+    3.01,
+    7.52
+  ],
+  "dur": 4.41,
+  "check": {
+    "asr": "ugly, slimy, dirty, and always in the way.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ccb25d7fe7",
+  "line": "lod-m-co",
+  "scene": "what-to-do-1",
+  "recipe": "a55e3ccbd880",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253986,
+  "tagged": "[puzzled] We must do what?",
+  "createdAt": "2026-12-06T20:03:25.512Z",
+  "cut": [
+    5.47,
+    7.09
+  ],
+  "dur": 1.47,
+  "check": {
+    "asr": "We must do what?",
+    "ok": true
+  }
+}

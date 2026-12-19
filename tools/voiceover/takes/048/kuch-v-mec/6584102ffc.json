@@ -1,0 +1,26 @@
+{
+  "take": "6584102ffc",
+  "line": "kuch-v-mec",
+  "scene": "sword",
+  "recipe": "9da67e6c5a29",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 604383,
+  "tagged": "[suspiciously] Why is that sword here?",
+  "createdAt": "2026-12-06T23:45:48.326Z",
+  "cut": [
+    0,
+    1.96
+  ],
+  "dur": 1.94,
+  "check": {
+    "asr": "Why is that sword here?",
+    "ok": true
+  }
+}

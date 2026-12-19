@@ -1,0 +1,26 @@
+{
+  "take": "853d8879c3",
+  "line": "bar-v-sud",
+  "scene": "intro-c",
+  "recipe": "db05ec092209",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 249312,
+  "tagged": "[decisively] And the cause is doubtless this giant barrel. We have to get it out somehow.",
+  "createdAt": "2026-12-06T23:33:56.904Z",
+  "cut": [
+    0,
+    4.89
+  ],
+  "dur": 4.87,
+  "check": {
+    "asr": "And the cause is doubtless this giant barrel. We have to get it out somehow.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "96099dbec2",
+  "line": "help4",
+  "scene": "demo-1",
+  "recipe": "43d1661e6857",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294969,
+  "tagged": "[gallantly] I'll volunteer to be the dummy.",
+  "createdAt": "2026-11-21T22:36:11.350Z",
+  "cut": [
+    16.04,
+    18.16
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "I'll volunteer to be the dummy.",
+    "ok": true
+  }
+}

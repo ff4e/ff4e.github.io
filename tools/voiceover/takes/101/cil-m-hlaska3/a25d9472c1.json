@@ -1,0 +1,26 @@
+{
+  "take": "a25d9472c1",
+  "line": "cil-m-hlaska3",
+  "scene": "cil-m-hlaska3",
+  "recipe": "7ca8c7adecca",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 72859,
+  "tagged": "We can't run away this close to the end.",
+  "createdAt": "2026-12-18T16:55:42.214Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "We can't run away this close to the end!",
+    "ok": true
+  }
+}

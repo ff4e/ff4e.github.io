@@ -1,0 +1,27 @@
+{
+  "take": "fa6ca60e9a",
+  "line": "ch-r-ikdyz1",
+  "scene": "local",
+  "recipe": "ef58e73ec21b",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "Though originally I was to be a lawn-mower.",
+  "createdAt": "2026-12-18T16:32:44.819Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.88,
+  "check": {
+    "asr": "Though originally I was to be a lawn-mower.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

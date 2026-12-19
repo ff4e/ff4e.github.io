@@ -1,0 +1,26 @@
+{
+  "take": "61807128b9",
+  "line": "poh-m-motor",
+  "scene": "intro-b",
+  "recipe": "de1cd727a132",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 446403,
+  "tagged": "[skeptically] And what about that engine?",
+  "createdAt": "2026-12-07T12:01:39.871Z",
+  "cut": [
+    6.29,
+    8.32
+  ],
+  "dur": 1.87,
+  "check": {
+    "asr": "And what about that engine?",
+    "ok": true
+  }
+}

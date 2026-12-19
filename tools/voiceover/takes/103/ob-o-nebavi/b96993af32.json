@@ -1,0 +1,26 @@
+{
+  "take": "b96993af32",
+  "line": "ob-o-nebavi",
+  "scene": "ob-o-nebavi",
+  "recipe": "13d3929d8072",
+  "model": "eleven_v4",
+  "speaker": "both",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 88693,
+  "tagged": "[impatiently] We are tired of waiting!",
+  "createdAt": "2026-12-18T16:44:45.233Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.13,
+  "check": {
+    "asr": "We are tired of waiting!",
+    "ok": true
+  }
+}

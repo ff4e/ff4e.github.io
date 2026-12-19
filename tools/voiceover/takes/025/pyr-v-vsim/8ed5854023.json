@@ -1,0 +1,26 @@
+{
+  "take": "8ed5854023",
+  "line": "pyr-v-vsim",
+  "scene": "intro",
+  "recipe": "23bdfb788566",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 7408,
+  "tagged": "[knowledgeably] The Pyramids... Notice how the classical motifs mix in this city.",
+  "createdAt": "2026-12-04T22:31:41.630Z",
+  "cut": [
+    1.37,
+    5.92
+  ],
+  "dur": 4.51,
+  "check": {
+    "asr": "The pyramids. Notice how the classical motifs mix in this city.",
+    "ok": true
+  }
+}

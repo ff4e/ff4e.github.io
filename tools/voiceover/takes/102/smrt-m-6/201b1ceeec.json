@@ -1,0 +1,26 @@
+{
+  "take": "201b1ceeec",
+  "line": "smrt-m-6",
+  "scene": "smrt-m-6",
+  "recipe": "db1accccc3c2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 672802,
+  "tagged": "[melodramatically] And I never told him I loved him.",
+  "createdAt": "2026-12-18T16:41:29.967Z",
+  "cut": [
+    0,
+    2.88
+  ],
+  "dur": 2.74,
+  "check": {
+    "asr": "And I never told him I loved him.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "999450027d",
+  "line": "lod-v-zluty",
+  "scene": "what-to-do-3",
+  "recipe": "f4c90849e336",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629160,
+  "tagged": "[firmly] That yellow one.",
+  "createdAt": "2026-12-04T22:13:37.201Z",
+  "cut": [
+    3.3,
+    4.78
+  ],
+  "dur": 1.35,
+  "check": {
+    "asr": "That yellow one.",
+    "ok": true
+  }
+}

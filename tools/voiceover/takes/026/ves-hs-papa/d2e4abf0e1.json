@@ -1,0 +1,27 @@
+{
+  "take": "d2e4abf0e1",
+  "line": "ves-hs-papa",
+  "scene": "farewell",
+  "recipe": "a280e7d3cbf9",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829069,
+  "tagged": "[singing] Pa pada pa paaapa pa pada pa paaa...",
+  "createdAt": "2026-12-04T23:46:26.059Z",
+  "cut": [
+    1.44,
+    5.41
+  ],
+  "dur": 3.79,
+  "check": {
+    "asr": "Pa-pa-da-pa-pa, pa-pa-pa-pa-pa-pa",
+    "ok": true,
+    "reason": "not checked: a scat song, nonsense syllables"
+  }
+}

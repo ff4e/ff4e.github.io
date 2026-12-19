@@ -1,0 +1,26 @@
+{
+  "take": "8ea436e889",
+  "line": "tr-v-jid2",
+  "scene": "cold-b",
+  "recipe": "317aa02e67b6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 751657,
+  "tagged": "[dryly] Well, what did you expect in a Winter Mess Hall?",
+  "createdAt": "2026-12-06T23:42:28.867Z",
+  "cut": [
+    1.86,
+    5.52
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "Well, what did you expect in a winter mess hall?",
+    "ok": true
+  }
+}

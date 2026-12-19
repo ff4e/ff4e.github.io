@@ -1,0 +1,26 @@
+{
+  "take": "35c91a3a30",
+  "line": "zx-v-osmibit",
+  "scene": "intro-a",
+  "recipe": "9534ca8c6d9e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 891003,
+  "tagged": "[nostalgically] Ah, I can feel the eight-bit breath of history.",
+  "createdAt": "2026-12-07T13:21:44.634Z",
+  "cut": [
+    3.54,
+    7.44
+  ],
+  "dur": 3.83,
+  "check": {
+    "asr": "Ah, I can feel the 8-bit breath of history.",
+    "ok": true
+  }
+}

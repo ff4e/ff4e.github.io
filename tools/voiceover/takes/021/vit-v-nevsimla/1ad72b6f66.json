@@ -1,0 +1,26 @@
+{
+  "take": "1ad72b6f66",
+  "line": "vit-v-nevsimla",
+  "scene": "comment-solo",
+  "recipe": "aac843d163a0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 448852,
+  "tagged": "[dryly] That sculpture obviously hasn't noticed that the city sank a long time ago.",
+  "createdAt": "2026-12-04T22:24:24.240Z",
+  "cut": [
+    0,
+    4.64
+  ],
+  "dur": 4.64,
+  "check": {
+    "asr": "That sculpture obviously hasn't noticed that the city sank a long time ago.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "e329fe4a8c",
+  "line": "tr-m-au1",
+  "scene": "hit-a",
+  "recipe": "c57a0e6f3865",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 302548,
+  "tagged": "[in pain] Ow!",
+  "createdAt": "2026-12-06T23:42:41.455Z",
+  "cut": [
+    0,
+    1.08
+  ],
+  "dur": 1.12,
+  "check": {
+    "asr": "Ow!",
+    "ok": true
+  }
+}

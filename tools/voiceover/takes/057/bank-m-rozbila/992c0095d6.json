@@ -1,0 +1,26 @@
+{
+  "take": "992c0095d6",
+  "line": "bank-m-rozbila",
+  "scene": "bottle",
+  "recipe": "6f9b831c7b34",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 828085,
+  "tagged": "[sheepishly] Ooops, it broke...",
+  "createdAt": "2026-12-07T12:00:13.546Z",
+  "cut": [
+    3.42,
+    5.92
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "Oops, it broke.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "0b06cb8d0c",
+  "line": "zd1-v-krecek",
+  "scene": "ride-big",
+  "recipe": "ed7cc688fbb9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 53850,
+  "tagged": "[wearily] I feel like a mouse on a treadmill.",
+  "createdAt": "2026-12-04T22:19:52.514Z",
+  "cut": [
+    0,
+    2.71
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "I feel like a mouse on a treadmill.",
+    "ok": true
+  }
+}

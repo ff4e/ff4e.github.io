@@ -1,0 +1,27 @@
+{
+  "take": "1a4c16c8e4",
+  "line": "b1-c",
+  "scene": "token-b1-c",
+  "recipe": "8059d2067fd8",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 984567,
+  "tagged": "[calling out] C...",
+  "createdAt": "2026-12-07T13:53:44.591Z",
+  "cut": [
+    0,
+    0.96
+  ],
+  "dur": 0.84,
+  "check": {
+    "asr": "See!",
+    "ok": true,
+    "reason": "not checked: a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+  }
+}

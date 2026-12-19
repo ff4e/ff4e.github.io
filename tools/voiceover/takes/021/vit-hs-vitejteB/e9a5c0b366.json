@@ -1,0 +1,26 @@
+{
+  "take": "e9a5c0b366",
+  "line": "vit-hs-vitejteB",
+  "scene": "welcome",
+  "recipe": "e8a32ee78435",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 544724,
+  "tagged": "[proclaiming grandly, slowly, savoring every word] Welcome to our city - the city of unlimited opportunities.",
+  "createdAt": "2026-12-04T23:38:52.005Z",
+  "cut": [
+    4.25,
+    10.08
+  ],
+  "dur": 5.25,
+  "check": {
+    "asr": "Welcome to our city. The city of unlimited opportunities.",
+    "ok": true
+  }
+}

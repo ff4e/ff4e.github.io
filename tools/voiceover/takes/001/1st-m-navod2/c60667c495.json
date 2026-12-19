@@ -1,0 +1,26 @@
+{
+  "take": "c60667c495",
+  "line": "1st-m-navod2",
+  "scene": "tutorial",
+  "recipe": "fc259b11f257",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50917,
+  "tagged": "[eagerly chiming in] Or you can use direct control -- the keys are shown on the control panel.",
+  "createdAt": "2026-12-06T19:52:15.283Z",
+  "cut": [
+    3.94,
+    8.14
+  ],
+  "dur": 4.09,
+  "check": {
+    "asr": "Or you can use direct control. The keys are shown on the control panel.",
+    "ok": true
+  }
+}

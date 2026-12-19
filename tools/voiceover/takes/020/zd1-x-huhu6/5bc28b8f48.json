@@ -1,0 +1,27 @@
+{
+  "take": "5bc28b8f48",
+  "line": "zd1-x-huhu6",
+  "scene": "old-man-b",
+  "recipe": "d5ef6816df6f",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 532627,
+  "tagged": "[calling out] Hooooo, hooooo, fish! Pay attention to me!",
+  "createdAt": "2026-12-04T23:38:43.703Z",
+  "cut": [
+    7.73,
+    11.76
+  ],
+  "dur": 4.17,
+  "check": {
+    "asr": "Ho! Ho! Fish! Pay attention to me!",
+    "ok": true,
+    "reason": "not checked: drawn-out ghostly hoots (Whisper spells them at random)"
+  }
+}

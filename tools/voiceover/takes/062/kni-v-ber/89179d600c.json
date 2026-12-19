@@ -1,0 +1,26 @@
+{
+  "take": "89179d600c",
+  "line": "kni-v-ber",
+  "scene": "candlesticks",
+  "recipe": "1532bf10971c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 484834,
+  "tagged": "[reassuringly] You have to look on the bright side. There is nothing that looks like the Grail here.",
+  "createdAt": "2026-12-07T13:14:19.932Z",
+  "cut": [
+    5.92,
+    10.4
+  ],
+  "dur": 4.31,
+  "check": {
+    "asr": "You have to look on the bright side. There is nothing that looks like the Grail here.",
+    "ok": true
+  }
+}

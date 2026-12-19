@@ -1,0 +1,26 @@
+{
+  "take": "760654389c",
+  "line": "ufo-m-valce",
+  "scene": "steel-a",
+  "recipe": "97276a97c94e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752952,
+  "tagged": "[annoyed] These steel cylinders are pretty obnoxious.",
+  "createdAt": "2026-12-04T22:25:44.074Z",
+  "cut": [
+    0,
+    3.05
+  ],
+  "dur": 3,
+  "check": {
+    "asr": "These steel cylinders are pretty obnoxious.",
+    "ok": true
+  }
+}

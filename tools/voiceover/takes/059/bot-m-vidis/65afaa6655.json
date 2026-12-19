@@ -1,0 +1,26 @@
+{
+  "take": "65afaa6655",
+  "line": "bot-m-vidis",
+  "scene": "intro",
+  "recipe": "f6e8d18259c6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 732140,
+  "tagged": "[curious] Can you see that seahorse?",
+  "createdAt": "2026-12-07T13:08:14.168Z",
+  "cut": [
+    0,
+    1.96
+  ],
+  "dur": 1.95,
+  "check": {
+    "asr": "Can you see that seahorse?",
+    "ok": true
+  }
+}

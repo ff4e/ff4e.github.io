@@ -1,0 +1,26 @@
+{
+  "take": "314ab505c2",
+  "line": "pt1-m-parnicek",
+  "scene": "intro",
+  "recipe": "9b2fcef87e6a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481695,
+  "tagged": "[mildly amused] Look. A party boat.",
+  "createdAt": "2026-12-06T19:58:15.358Z",
+  "cut": [
+    0,
+    2.28
+  ],
+  "dur": 2.2,
+  "check": {
+    "asr": "Look! A party boat!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "84bdc67c40",
+  "line": "dr-5-srab1",
+  "scene": "coward-a",
+  "recipe": "44305779966b",
+  "model": "eleven_v4",
+  "speaker": "viking-coward",
+  "voiceVersion": 2,
+  "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 818543,
+  "tagged": "[timidly] Is it over?",
+  "createdAt": "2026-12-04T21:06:11.202Z",
+  "cut": [
+    0,
+    1.37
+  ],
+  "dur": 1.24,
+  "check": {
+    "asr": "Is it over?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8380dbb113",
+  "line": "d1-3-brb0",
+  "scene": "stop-a",
+  "recipe": "0dc7746a59c4",
+  "model": "eleven_v4",
+  "speaker": "band-whistler",
+  "voiceVersion": 3,
+  "voiceId": "14wWPIFMpknCn6zxCXrp",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 109693,
+  "tagged": "What happened?",
+  "createdAt": "2026-12-04T21:04:16.233Z",
+  "cut": [
+    5.13,
+    6.43
+  ],
+  "dur": 1.16,
+  "check": {
+    "asr": "What happened?",
+    "ok": true
+  }
+}

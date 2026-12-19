@@ -1,0 +1,26 @@
+{
+  "take": "09dab87339",
+  "line": "vrak-m-cteni0",
+  "scene": "cteni0",
+  "recipe": "542d93f640d7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 453184,
+  "tagged": "[a little exasperated] Why do we have so many books if we cannot pull them out anyway?",
+  "createdAt": "2026-11-22T00:33:53.622Z",
+  "cut": [
+    0,
+    3.92
+  ],
+  "dur": 3.86,
+  "check": {
+    "asr": "Why do we have so many books if we cannot pull them out anyway?",
+    "ok": true
+  }
+}

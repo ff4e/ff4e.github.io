@@ -1,0 +1,26 @@
+{
+  "take": "9f0c8ebb9c",
+  "line": "vit-v-proc",
+  "scene": "comment-shut-up",
+  "recipe": "3bfc252f4968",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 259851,
+  "tagged": "[earnestly] Why? We're getting invaluable information about the everyday life of our ancestors.",
+  "createdAt": "2026-12-04T22:24:18.620Z",
+  "cut": [
+    2.44,
+    7.68
+  ],
+  "dur": 5.04,
+  "check": {
+    "asr": "Why? We're getting invaluable information about the everyday life of our ancestors.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "d82d8b992a",
+  "line": "vit-m-vecnost",
+  "scene": "unused-eternity",
+  "recipe": "19b37a655923",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 682325,
+  "tagged": "[sympathetically] Just imagine that head doing this for all eternity...",
+  "createdAt": "2026-12-06T20:05:29.581Z",
+  "cut": [
+    0,
+    3.92
+  ],
+  "dur": 3.93,
+  "check": {
+    "asr": "Just imagine that head doing this for all eternity.",
+    "ok": true
+  }
+}

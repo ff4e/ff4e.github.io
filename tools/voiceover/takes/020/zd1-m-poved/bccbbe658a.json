@@ -1,0 +1,26 @@
+{
+  "take": "bccbbe658a",
+  "line": "zd1-m-poved",
+  "scene": "shell-b",
+  "recipe": "625aac810ea9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 440590,
+  "tagged": "[slyly] Isn't that shell a little bit familiar?",
+  "createdAt": "2026-12-04T22:19:41.222Z",
+  "cut": [
+    0,
+    2.99
+  ],
+  "dur": 3.05,
+  "check": {
+    "asr": "Isn't that shell a little bit familiar?",
+    "ok": true
+  }
+}

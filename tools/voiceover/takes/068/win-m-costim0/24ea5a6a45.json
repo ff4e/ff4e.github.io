@@ -1,0 +1,26 @@
+{
+  "take": "24ea5a6a45",
+  "line": "win-m-costim0",
+  "scene": "suggest",
+  "recipe": "e0c1738f6ff9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774333,
+  "tagged": "[thoughtfully] Wouldn't it help if we chose “Line Up Icons” from the desktop menu?",
+  "createdAt": "2026-12-07T13:25:29.482Z",
+  "cut": [
+    0,
+    4.34
+  ],
+  "dur": 4.42,
+  "check": {
+    "asr": "Wouldn't it help if we chose lineup icons from the desktop menu?",
+    "ok": true
+  }
+}

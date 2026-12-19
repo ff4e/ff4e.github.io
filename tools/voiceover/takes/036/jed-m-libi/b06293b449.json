@@ -1,0 +1,26 @@
+{
+  "take": "b06293b449",
+  "line": "jed-m-libi",
+  "scene": "intro-a",
+  "recipe": "0e41ba43088d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269224,
+  "tagged": "[delighted] It is lovely here.",
+  "createdAt": "2026-12-06T21:40:21.725Z",
+  "cut": [
+    0,
+    1.91
+  ],
+  "dur": 2.02,
+  "check": {
+    "asr": "It is lovely here.",
+    "ok": true
+  }
+}

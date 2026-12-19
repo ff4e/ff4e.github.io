@@ -1,0 +1,26 @@
+{
+  "take": "b7264b9f80",
+  "line": "win-v-premyslej",
+  "scene": "notepad",
+  "recipe": "49e6748cfd2d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 497885,
+  "tagged": "[sternly] Stop that nonsense and try to think instead.",
+  "createdAt": "2026-12-07T13:25:56.980Z",
+  "cut": [
+    5.03,
+    8.16
+  ],
+  "dur": 3.21,
+  "check": {
+    "asr": "Stop that nonsense and try to think instead.",
+    "ok": true
+  }
+}

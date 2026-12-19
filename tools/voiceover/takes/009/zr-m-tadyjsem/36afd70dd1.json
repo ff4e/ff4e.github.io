@@ -1,0 +1,26 @@
+{
+  "take": "36afd70dd1",
+  "line": "zr-m-tadyjsem",
+  "scene": "shout-c",
+  "recipe": "643e71b75168",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 146690,
+  "tagged": "[a little helpless] Here I am. I can't get out.",
+  "createdAt": "2026-12-04T14:04:12.844Z",
+  "cut": [
+    1.34,
+    4.24
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "Here I am. I can't get out.",
+    "ok": true
+  }
+}

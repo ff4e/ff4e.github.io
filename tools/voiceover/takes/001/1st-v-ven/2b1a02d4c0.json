@@ -1,0 +1,27 @@
+{
+  "take": "2b1a02d4c0",
+  "line": "1st-v-ven",
+  "scene": "intro",
+  "recipe": "f29fa1f9623e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2000,
+  "tagged": "[matter-of-fact] We should go and have a look outside.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    3.6,
+    5.7
+  ],
+  "dur": 1.79,
+  "check": {
+    "asr": "We should go and have a look outside.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

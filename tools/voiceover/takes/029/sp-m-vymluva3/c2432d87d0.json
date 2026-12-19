@@ -1,0 +1,26 @@
+{
+  "take": "c2432d87d0",
+  "line": "sp-m-vymluva3",
+  "scene": "excuse-d",
+  "recipe": "747780f94a22",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 125743,
+  "tagged": "[hopefully] A tsunami might have swept it away, for example.",
+  "createdAt": "2026-12-06T21:23:31.892Z",
+  "cut": [
+    2.14,
+    5.52
+  ],
+  "dur": 3.13,
+  "check": {
+    "asr": "A tsunami might have swept it away, for example.",
+    "ok": true
+  }
+}

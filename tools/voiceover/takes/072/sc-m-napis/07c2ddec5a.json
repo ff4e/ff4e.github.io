@@ -1,0 +1,26 @@
+{
+  "take": "07c2ddec5a",
+  "line": "sc-m-napis",
+  "scene": "intro",
+  "recipe": "59c5b79cc896",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 203906,
+  "tagged": "[puzzled] It's hard to say what they are supposed to mean.",
+  "createdAt": "2026-12-07T13:41:35.058Z",
+  "cut": [
+    9.09,
+    11.84
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "It's hard to say what they are supposed to mean.",
+    "ok": true
+  }
+}

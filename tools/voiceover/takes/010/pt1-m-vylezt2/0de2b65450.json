@@ -1,0 +1,26 @@
+{
+  "take": "0de2b65450",
+  "line": "pt1-m-vylezt2",
+  "scene": "chase-c",
+  "recipe": "de44ba51d163",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 208817,
+  "tagged": "[anxious] What if they start chasing us?",
+  "createdAt": "2026-12-06T19:58:24.295Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 2,
+  "check": {
+    "asr": "What if they start chasing us?",
+    "ok": true
+  }
+}

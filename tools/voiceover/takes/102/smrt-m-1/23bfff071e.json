@@ -1,0 +1,26 @@
+{
+  "take": "23bfff071e",
+  "line": "smrt-m-1",
+  "scene": "smrt-m-1",
+  "recipe": "a51036c2d034",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 679433,
+  "tagged": "[wailing] Oh, nooo.",
+  "createdAt": "2026-12-18T16:40:36.753Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.24,
+  "check": {
+    "asr": "Oh no!",
+    "ok": true
+  }
+}

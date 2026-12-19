@@ -1,0 +1,26 @@
+{
+  "take": "e084018b85",
+  "line": "vl-leb-kecy0",
+  "scene": "skull-a",
+  "recipe": "d2bc554a9946",
+  "model": "eleven_v4",
+  "speaker": "captain-skull",
+  "voiceVersion": 1,
+  "voiceId": "5K1i56ntdHoa4bF6uICy",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 238903,
+  "tagged": "[thick pirate accent, loudly, plaintively] Have you seen my eye anywhere?",
+  "createdAt": "2026-12-18T16:14:36.895Z",
+  "cut": [
+    0,
+    2.23
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "Have you seen my eye anywhere?",
+    "ok": true
+  }
+}

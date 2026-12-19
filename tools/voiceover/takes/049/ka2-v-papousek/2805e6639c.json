@@ -1,0 +1,26 @@
+{
+  "take": "2805e6639c",
+  "line": "ka2-v-papousek",
+  "scene": "parrot",
+  "recipe": "9e5e034c1f4f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 176568,
+  "tagged": "[excited] Look at that parrot!!!",
+  "createdAt": "2026-12-07T11:35:55.806Z",
+  "cut": [
+    0,
+    1.74
+  ],
+  "dur": 1.76,
+  "check": {
+    "asr": "Look at that parrot!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "447e0dbd66",
+  "line": "kor-v-jedovate",
+  "scene": "remarks-b",
+  "recipe": "00e06f983d67",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 306605,
+  "tagged": "[warning] Be careful, most types of coral are poisonous.",
+  "createdAt": "2026-12-06T21:36:36.120Z",
+  "cut": [
+    3.5,
+    6.88
+  ],
+  "dur": 3.26,
+  "check": {
+    "asr": "Be careful, most types of coral are poisonous.",
+    "ok": true
+  }
+}

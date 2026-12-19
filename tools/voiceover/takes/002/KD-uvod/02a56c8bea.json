@@ -1,0 +1,26 @@
+{
+  "take": "02a56c8bea",
+  "line": "KD-uvod",
+  "scene": "briefing-1",
+  "recipe": "c57535b86949",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 823450,
+  "tagged": "[gravely] Good morning, fish. This is an affair of the GRAVEST importance and so we have chosen you, our ablest underwater agents.",
+  "createdAt": "2026-11-21T21:54:36.503Z",
+  "cut": [
+    0,
+    8.39
+  ],
+  "dur": 8.3,
+  "check": {
+    "asr": "Good morning, fish. This is an affair of the gravest importance, and so we have chosen you, our ablest underwater agents.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "e6e5a7d3f8",
+  "line": "bat-s-snek0",
+  "scene": "snail-a",
+  "recipe": "080436ee4374",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 759269,
+  "tagged": "[politely] I hope I am not in the way here.",
+  "createdAt": "2026-12-04T21:29:35.420Z",
+  "cut": [
+    0,
+    2.15
+  ],
+  "dur": 2.27,
+  "check": {
+    "asr": "I hope I am not in the way here.",
+    "ok": true
+  }
+}

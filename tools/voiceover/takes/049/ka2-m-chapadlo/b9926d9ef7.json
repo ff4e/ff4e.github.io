@@ -1,0 +1,26 @@
+{
+  "take": "b9926d9ef7",
+  "line": "ka2-m-chapadlo",
+  "scene": "tentacles",
+  "recipe": "485674f02d8e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 110908,
+  "tagged": "[frustrated] This octopus has its tentacles all knotted up. I won't fit between them.",
+  "createdAt": "2026-12-07T11:36:18.189Z",
+  "cut": [
+    0,
+    4.94
+  ],
+  "dur": 4.87,
+  "check": {
+    "asr": "This octopus has its tentacles all knotted up! I won't fit between them!",
+    "ok": true
+  }
+}

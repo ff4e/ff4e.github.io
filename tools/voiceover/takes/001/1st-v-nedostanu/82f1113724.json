@@ -1,0 +1,27 @@
+{
+  "take": "82f1113724",
+  "line": "1st-v-nedostanu",
+  "scene": "mistake",
+  "recipe": "3175b859799a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2004,
+  "tagged": "[resigned, a little gloomy] There's no way I can get out now. [matter-of-fact] You'll have to restart the level.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    6.66,
+    10.77
+  ],
+  "dur": 3.85,
+  "check": {
+    "asr": "There's no way I can get out now. You'll have to restart the level.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

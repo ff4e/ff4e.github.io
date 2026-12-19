@@ -1,0 +1,26 @@
+{
+  "take": "734241e9e2",
+  "line": "poh-m-pohadali",
+  "scene": "argument",
+  "recipe": "60a3683cd5e2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 392977,
+  "tagged": "[quietly] I have a feeling those two had an argument.",
+  "createdAt": "2026-12-07T12:02:13.851Z",
+  "cut": [
+    0,
+    2.91
+  ],
+  "dur": 2.86,
+  "check": {
+    "asr": "I have a feeling those two had an argument.",
+    "ok": true
+  }
+}

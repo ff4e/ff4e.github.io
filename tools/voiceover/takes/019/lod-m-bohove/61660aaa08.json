@@ -1,0 +1,26 @@
+{
+  "take": "61660aaa08",
+  "line": "lod-m-bohove",
+  "scene": "hint",
+  "recipe": "3d74398e2738",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 111598,
+  "tagged": "[matter-of-fact] This time our goal is to get either of those gods out.",
+  "createdAt": "2026-12-06T20:03:53.926Z",
+  "cut": [
+    0,
+    3.52
+  ],
+  "dur": 3.45,
+  "check": {
+    "asr": "This time, our goal is to get either of those gods out.",
+    "ok": true
+  }
+}

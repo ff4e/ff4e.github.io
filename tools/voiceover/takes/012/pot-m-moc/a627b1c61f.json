@@ -1,0 +1,26 @@
+{
+  "take": "a627b1c61f",
+  "line": "pot-m-moc",
+  "scene": "below-b",
+  "recipe": "58cd9bb785e4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 559229,
+  "tagged": "[uneasy] I don't like it here.",
+  "createdAt": "2026-12-04T14:15:15.790Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.94,
+  "check": {
+    "asr": "I don't like it here.",
+    "ok": true
+  }
+}

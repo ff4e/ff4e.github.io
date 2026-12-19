@@ -1,0 +1,26 @@
+{
+  "take": "9e75df3973",
+  "line": "mot-m-nemuzu0",
+  "scene": "small-on-a",
+  "recipe": "8228ee239df6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 31341,
+  "tagged": "[panicking] How can I turn it off?!",
+  "createdAt": "2026-12-07T11:53:00.953Z",
+  "cut": [
+    2.49,
+    4.24
+  ],
+  "dur": 1.58,
+  "check": {
+    "asr": "How can I turn it off?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b6042cc785",
+  "line": "b2-4",
+  "scene": "call-b2-d4",
+  "recipe": "ce973e1ed70c",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 346256,
+  "tagged": "Four!",
+  "createdAt": "2026-12-07T13:49:56.655Z",
+  "cut": [
+    0.85,
+    2.08
+  ],
+  "dur": 1.02,
+  "check": {
+    "asr": "Four!",
+    "ok": true
+  }
+}

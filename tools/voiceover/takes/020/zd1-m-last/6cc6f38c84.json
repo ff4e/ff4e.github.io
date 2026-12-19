@@ -1,0 +1,26 @@
+{
+  "take": "6cc6f38c84",
+  "line": "zd1-m-last",
+  "scene": "shell-a",
+  "recipe": "6e7f9ae9bd92",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933240,
+  "tagged": "[curiously] Do you see that shell?",
+  "createdAt": "2026-12-04T22:19:36.465Z",
+  "cut": [
+    0,
+    1.57
+  ],
+  "dur": 1.55,
+  "check": {
+    "asr": "Do you see that shell?",
+    "ok": true
+  }
+}

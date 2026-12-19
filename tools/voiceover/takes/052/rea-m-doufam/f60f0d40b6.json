@@ -1,0 +1,26 @@
+{
+  "take": "f60f0d40b6",
+  "line": "rea-m-doufam",
+  "scene": "push",
+  "recipe": "cee625ab89d9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933416,
+  "tagged": "[nervously] I hope we don't start some unpleasant reaction.",
+  "createdAt": "2026-12-07T11:49:19.637Z",
+  "cut": [
+    0,
+    3.48
+  ],
+  "dur": 3.52,
+  "check": {
+    "asr": "I hope we don't start some unpleasant reaction.",
+    "ok": true
+  }
+}

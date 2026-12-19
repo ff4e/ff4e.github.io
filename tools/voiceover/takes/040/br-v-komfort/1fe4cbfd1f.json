@@ -1,0 +1,26 @@
+{
+  "take": "1fe4cbfd1f",
+  "line": "br-v-komfort",
+  "scene": "intro",
+  "recipe": "20bcab2d14a6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 72834,
+  "tagged": "[approvingly] It's quite comfortable for a dump.",
+  "createdAt": "2026-12-06T23:23:51.249Z",
+  "cut": [
+    0,
+    2.22
+  ],
+  "dur": 2.16,
+  "check": {
+    "asr": "It's quite comfortable for a dump.",
+    "ok": true
+  }
+}

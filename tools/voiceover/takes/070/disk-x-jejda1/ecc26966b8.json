@@ -1,0 +1,26 @@
+{
+  "take": "ecc26966b8",
+  "line": "disk-x-jejda1",
+  "scene": "cockroach-b",
+  "recipe": "ca059286e501",
+  "model": "eleven_v4",
+  "speaker": "disk-cockroach",
+  "voiceVersion": 1,
+  "voiceId": "NTujrbmsvGHd239sQ7zT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 654246,
+  "tagged": "[muttering] Darn!",
+  "createdAt": "2026-12-18T16:14:53.045Z",
+  "cut": [
+    1.02,
+    2.19
+  ],
+  "dur": 1.28,
+  "check": {
+    "asr": "Darn.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8972707b8f",
+  "line": "bank-v-neproplavu1",
+  "scene": "blocked",
+  "recipe": "e750b2545817",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 736647,
+  "tagged": "[matter-of-factly] I can't swim through here. We're going to have to push this aside.",
+  "createdAt": "2026-12-07T11:59:56.299Z",
+  "cut": [
+    0,
+    3.82
+  ],
+  "dur": 3.58,
+  "check": {
+    "asr": "I can't swim through here. We're going to have to push this aside.",
+    "ok": true
+  }
+}

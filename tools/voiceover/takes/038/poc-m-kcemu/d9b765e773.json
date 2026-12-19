@@ -1,0 +1,26 @@
+{
+  "take": "d9b765e773",
+  "line": "poc-m-kcemu",
+  "scene": "prize",
+  "recipe": "aadb8f846608",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 271323,
+  "tagged": "[dismissively] And what good is it? I know plenty of games almost as good as this one that could easily run on this XT.",
+  "createdAt": "2026-12-06T21:45:25.722Z",
+  "cut": [
+    22.1,
+    28.59
+  ],
+  "dur": 6.43,
+  "check": {
+    "asr": "And what good is it? I know plenty of games almost as good as this one that could easily run on this XT.",
+    "ok": true
+  }
+}

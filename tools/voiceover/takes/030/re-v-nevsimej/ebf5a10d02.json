@@ -1,0 +1,26 @@
+{
+  "take": "ebf5a10d02",
+  "line": "re-v-nevsimej",
+  "scene": "cheer",
+  "recipe": "1cacc5d1faf7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 385238,
+  "tagged": "[quietly] Ignore it.",
+  "createdAt": "2026-12-06T21:29:12.439Z",
+  "cut": [
+    2.97,
+    4.32
+  ],
+  "dur": 1.12,
+  "check": {
+    "asr": "Ignore it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "1dd99dc419",
+  "line": "b2-c",
+  "scene": "token-b2-c",
+  "recipe": "ad89e9fba469",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 959370,
+  "tagged": "[calling out] C...",
+  "createdAt": "2026-12-07T13:54:00.027Z",
+  "cut": [
+    0,
+    0.88
+  ],
+  "dur": 0.89,
+  "check": {
+    "asr": "See!",
+    "ok": true,
+    "reason": "not checked: a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")"
+  }
+}

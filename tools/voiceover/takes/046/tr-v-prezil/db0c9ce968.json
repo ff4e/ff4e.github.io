@@ -1,0 +1,26 @@
+{
+  "take": "db0c9ce968",
+  "line": "tr-v-prezil",
+  "scene": "small-dead",
+  "recipe": "6390882f52ee",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 167035,
+  "tagged": "[bitterly] At least the snowman has survived.",
+  "createdAt": "2026-12-06T23:42:37.910Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "At least the snowman has survived.",
+    "ok": true
+  }
+}

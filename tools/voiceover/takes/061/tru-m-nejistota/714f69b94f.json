@@ -1,0 +1,26 @@
+{
+  "take": "714f69b94f",
+  "line": "tru-m-nejistota",
+  "scene": "doubt",
+  "recipe": "5611c43a884b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 514204,
+  "tagged": "[playfully] That's better. There's still a bit of uncertainty.",
+  "createdAt": "2026-12-07T13:12:33.663Z",
+  "cut": [
+    10.78,
+    14.16
+  ],
+  "dur": 3.25,
+  "check": {
+    "asr": "That's better. There's still a bit of uncertainty.",
+    "ok": true
+  }
+}

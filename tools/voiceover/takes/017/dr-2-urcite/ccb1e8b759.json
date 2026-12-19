@@ -1,0 +1,26 @@
+{
+  "take": "ccb1e8b759",
+  "line": "dr-2-urcite",
+  "scene": "row-3",
+  "recipe": "e27c288bd7bf",
+  "model": "eleven_v4",
+  "speaker": "viking-impatient",
+  "voiceVersion": 2,
+  "voiceId": "3OVQ5nEr181Mp1SKtCeF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 798850,
+  "tagged": "[suspiciously] Are you sure this is how to get to Valhalla?",
+  "createdAt": "2026-12-04T21:05:14.212Z",
+  "cut": [
+    0,
+    2.86
+  ],
+  "dur": 2.79,
+  "check": {
+    "asr": "Are you sure this is how to get to Valhalla?",
+    "ok": true
+  }
+}

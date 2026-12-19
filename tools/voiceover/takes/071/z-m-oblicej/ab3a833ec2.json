@@ -1,0 +1,26 @@
+{
+  "take": "ab3a833ec2",
+  "line": "z-m-oblicej",
+  "scene": "ending-a",
+  "recipe": "cede58ecb701",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464816,
+  "tagged": "[playfully] Could you please put your face in front of the hard disk LED? You might not know it, but it's a kind of eye the computer uses to...",
+  "createdAt": "2026-12-07T13:40:30.991Z",
+  "cut": [
+    16.24,
+    24.56
+  ],
+  "dur": 8.07,
+  "check": {
+    "asr": "Could you please put your face in front of the hard disk, LED? You might not know it, but it's a kind of eye the computer uses to...",
+    "ok": true
+  }
+}

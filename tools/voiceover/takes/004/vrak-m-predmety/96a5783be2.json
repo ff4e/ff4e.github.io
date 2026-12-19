@@ -1,0 +1,26 @@
+{
+  "take": "96a5783be2",
+  "line": "vrak-m-predmety",
+  "scene": "advice",
+  "recipe": "d65ef5f6ec4a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 623092,
+  "tagged": "[matter-of-fact] There are only two objects here worth moving.",
+  "createdAt": "2026-12-06T19:56:20.149Z",
+  "cut": [
+    3.71,
+    6.64
+  ],
+  "dur": 2.67,
+  "check": {
+    "asr": "There are only two objects here worth moving.",
+    "ok": true
+  }
+}

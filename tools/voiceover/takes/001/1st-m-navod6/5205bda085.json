@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-m-navod6",
+  "scene": "tutorial",
+  "recipe": "cf656fe1fa5e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[finishing the sentence, simply] ...we'll follow your clicks.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    18.74,
+    20.3
+  ],
+  "dur": 1.52,
+  "check": {
+    "asr": "We'll follow your clicks!",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

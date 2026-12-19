@@ -1,0 +1,27 @@
+{
+  "take": "932edc4fc4",
+  "line": "1st-m-neprojedu",
+  "scene": "cylinder",
+  "recipe": "a319e152c71c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2002,
+  "tagged": "[frustrated, complaining] I can't get through here. That steel cylinder is in the way.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    0,
+    4.12
+  ],
+  "dur": 3.94,
+  "check": {
+    "asr": "I can't get through here! That steel cylinder is in the way!",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

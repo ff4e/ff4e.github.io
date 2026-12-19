@@ -1,0 +1,26 @@
+{
+  "take": "2662a2991d",
+  "line": "pot-v-vidim",
+  "scene": "look-a",
+  "recipe": "268ee68555c0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 618068,
+  "tagged": "[deadpan] I can see many interesting levels which we'll have to solve.",
+  "createdAt": "2026-12-04T14:15:24.224Z",
+  "cut": [
+    1.45,
+    5.36
+  ],
+  "dur": 3.77,
+  "check": {
+    "asr": "I can see many interesting levels which we'll have to solve.",
+    "ok": true
+  }
+}

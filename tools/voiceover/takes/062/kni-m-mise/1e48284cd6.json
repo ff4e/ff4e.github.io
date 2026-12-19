@@ -1,0 +1,26 @@
+{
+  "take": "1e48284cd6",
+  "line": "kni-m-mise",
+  "scene": "mission",
+  "recipe": "66777e3bc3ea",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 30761,
+  "tagged": "[earnestly] You know what? I think that this mission really helped me.",
+  "createdAt": "2026-12-07T13:15:24.697Z",
+  "cut": [
+    0,
+    3.84
+  ],
+  "dur": 3.81,
+  "check": {
+    "asr": "You know what? I think that this mission really helped me.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "d72fcae20e",
+  "line": "ob-m-pst",
+  "scene": "ob-m-pst",
+  "recipe": "9db0a2fb32d9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 688371,
+  "tagged": "[whispering] Shhh, don't disturb the player. They're thinking again...",
+  "createdAt": "2026-12-18T20:00:38.543Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 3.92,
+  "check": {
+    "asr": "Shhh, don't disturb the player. They're thinking again.",
+    "ok": true
+  }
+}

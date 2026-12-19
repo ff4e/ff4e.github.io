@@ -1,0 +1,26 @@
+{
+  "take": "ba515ef465",
+  "line": "zel-m-coto1",
+  "scene": "control-big-b",
+  "recipe": "b8ed2bc0b43b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2469,
+  "tagged": "[confused] What have you done?",
+  "createdAt": "2026-12-06T21:42:56.043Z",
+  "cut": [
+    0,
+    1.67
+  ],
+  "dur": 1.62,
+  "check": {
+    "asr": "What have you done?",
+    "ok": true
+  }
+}

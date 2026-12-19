@@ -1,0 +1,26 @@
+{
+  "take": "b41dbda299",
+  "line": "vit-hs-klid3",
+  "scene": "calm",
+  "recipe": "2a7ce495880b",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464867,
+  "tagged": "[proclaiming reassuringly, slowly, savoring every word] The sinking of the northern part of our island is only temporary.",
+  "createdAt": "2026-12-04T23:39:00.105Z",
+  "cut": [
+    6.54,
+    11.35
+  ],
+  "dur": 4.35,
+  "check": {
+    "asr": "The sinking of the northern part of our island is only temporary.",
+    "ok": true
+  }
+}

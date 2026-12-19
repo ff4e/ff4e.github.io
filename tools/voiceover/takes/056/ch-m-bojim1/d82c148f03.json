@@ -1,0 +1,26 @@
+{
+  "take": "d82c148f03",
+  "line": "ch-m-bojim1",
+  "scene": "afraid-b",
+  "recipe": "fdc5cf329dcd",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 415090,
+  "tagged": "[trembling] I'm afraid of the dark.",
+  "createdAt": "2026-12-07T11:56:02.122Z",
+  "cut": [
+    0,
+    2.25
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "I'm afraid of the dark.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "732fa8773b",
+  "line": "dr-3-stakovou",
+  "scene": "beard-fad",
+  "recipe": "52aa4459ec72",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 373393,
+  "tagged": "[firmly] I simply don't agree with such a fad.",
+  "createdAt": "2026-12-04T21:06:06.892Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.1,
+  "check": {
+    "asr": "I simply don't agree with such a fad.",
+    "ok": true
+  }
+}

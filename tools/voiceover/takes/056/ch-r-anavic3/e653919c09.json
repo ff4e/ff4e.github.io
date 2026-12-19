@@ -1,0 +1,27 @@
+{
+  "take": "e653919c09",
+  "line": "ch-r-anavic3",
+  "scene": "local",
+  "recipe": "2bc0c1465040",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "And they told me that control rod in the reactor isn't important.",
+  "createdAt": "2026-12-18T16:32:49.057Z",
+  "cut": [
+    0,
+    4.16
+  ],
+  "dur": 4.16,
+  "check": {
+    "asr": "And they told me that control rod in the reactor isn't important.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

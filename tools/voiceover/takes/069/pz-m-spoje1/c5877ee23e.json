@@ -1,0 +1,26 @@
+{
+  "take": "c5877ee23e",
+  "line": "pz-m-spoje1",
+  "scene": "intro-b",
+  "recipe": "d2205c106202",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 628609,
+  "tagged": "[calling up] There are some circuit boards here.",
+  "createdAt": "2026-12-07T13:34:24.382Z",
+  "cut": [
+    3.76,
+    5.85
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "There are some circuit boards here.",
+    "ok": true
+  }
+}

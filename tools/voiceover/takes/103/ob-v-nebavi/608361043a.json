@@ -1,0 +1,26 @@
+{
+  "take": "608361043a",
+  "line": "ob-v-nebavi",
+  "scene": "ob-v-nebavi",
+  "recipe": "b78b187265b6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 942385,
+  "tagged": "[bored] I'm tired of it.",
+  "createdAt": "2026-12-18T16:43:26.767Z",
+  "cut": [
+    0,
+    1.84
+  ],
+  "dur": 1.76,
+  "check": {
+    "asr": "I'm tired of it.",
+    "ok": true
+  }
+}

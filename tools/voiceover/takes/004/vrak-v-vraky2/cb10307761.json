@@ -1,0 +1,26 @@
+{
+  "take": "cb10307761",
+  "line": "vrak-v-vraky2",
+  "scene": "intro-2",
+  "recipe": "f8a0c773429e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 525579,
+  "tagged": "[sighs] Oh my... another ship sank. I'm really fed up with these wrecks.",
+  "createdAt": "2026-12-06T19:55:36.989Z",
+  "cut": [
+    0,
+    6.12
+  ],
+  "dur": 6.15,
+  "check": {
+    "asr": "Oh my, another ship sank. I'm really fed up with these wrecks.",
+    "ok": true
+  }
+}

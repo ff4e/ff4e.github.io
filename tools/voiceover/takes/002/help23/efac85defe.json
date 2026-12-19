@@ -1,0 +1,26 @@
+{
+  "take": "efac85defe",
+  "line": "help23",
+  "scene": "demo-6",
+  "recipe": "78645db55809",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428206,
+  "tagged": "[summing up] In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
+  "createdAt": "2026-11-21T22:36:54.394Z",
+  "cut": [
+    11.25,
+    21.52
+  ],
+  "dur": 10,
+  "check": {
+    "asr": "In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3f095f57e6",
+  "line": "dr-8-ztichni2",
+  "scene": "whack-b",
+  "recipe": "3b657c7a76b1",
+  "model": "eleven_v4",
+  "speaker": "viking-grump",
+  "voiceVersion": 2,
+  "voiceId": "IAllyrUo9i6tki4j7069",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326119,
+  "tagged": "[through clenched teeth] Will you shut up already!",
+  "createdAt": "2026-12-04T21:06:31.565Z",
+  "cut": [
+    0,
+    2.61
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "Will you shut up already?",
+    "ok": true
+  }
+}

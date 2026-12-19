@@ -1,0 +1,27 @@
+{
+  "take": "66c6f33b68",
+  "line": "bar-m-pobit",
+  "scene": "intro-a",
+  "recipe": "bbb7a50876a3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 347199,
+  "tagged": "[coldly] We have to exterminate all of them. Such abominations have no right to breathe the same air... er, water, as we do.",
+  "createdAt": "2026-12-06T23:35:34.653Z",
+  "cut": [
+    4.7,
+    13.42
+  ],
+  "dur": 8.48,
+  "check": {
+    "asr": "We have to exterminate all of them. Such abominations have no right to breed the same air or water as we do.",
+    "ok": false,
+    "reason": "missing: breathe er"
+  }
+}

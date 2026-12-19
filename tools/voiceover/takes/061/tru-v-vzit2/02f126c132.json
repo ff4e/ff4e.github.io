@@ -1,0 +1,26 @@
+{
+  "take": "02f126c132",
+  "line": "tru-v-vzit2",
+  "scene": "take",
+  "recipe": "33fe563de27c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 317357,
+  "tagged": "[firmly] The treasure would only slow us down.",
+  "createdAt": "2026-12-07T13:12:48.965Z",
+  "cut": [
+    11.89,
+    14.08
+  ],
+  "dur": 2.14,
+  "check": {
+    "asr": "the treasure would only slow us down.",
+    "ok": true
+  }
+}

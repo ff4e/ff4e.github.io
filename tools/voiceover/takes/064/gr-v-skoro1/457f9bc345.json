@@ -1,0 +1,26 @@
+{
+  "take": "457f9bc345",
+  "line": "gr-v-skoro1",
+  "scene": "almost",
+  "recipe": "80f8beabc095",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860101,
+  "tagged": "[encouragingly] One more Grail and we are done!",
+  "createdAt": "2026-12-07T13:19:30.860Z",
+  "cut": [
+    2.35,
+    5.04
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "One more grail and we are done!",
+    "ok": true
+  }
+}

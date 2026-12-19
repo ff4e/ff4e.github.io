@@ -1,0 +1,26 @@
+{
+  "take": "3f095f57e6",
+  "line": "dr-1-chechtajici",
+  "scene": "whack-b",
+  "recipe": "8aa7119dc100",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326119,
+  "tagged": "[gloomily] Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
+  "createdAt": "2026-12-04T21:06:31.565Z",
+  "cut": [
+    12.95,
+    19.36
+  ],
+  "dur": 6.23,
+  "check": {
+    "asr": "Laughing buffoons. A slobbering dog. I think I'll go drown myself.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a864d0a1eb",
+  "line": "sch-m-spadlo",
+  "scene": "intro",
+  "recipe": "cc449046f137",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 908945,
+  "tagged": "[slightly weary] What fell down here this time?",
+  "createdAt": "2026-12-06T19:56:37.649Z",
+  "cut": [
+    0,
+    2.31
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "What fell down here this time?",
+    "ok": true
+  }
+}

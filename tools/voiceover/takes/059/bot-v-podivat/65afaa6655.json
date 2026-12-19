@@ -1,0 +1,26 @@
+{
+  "take": "65afaa6655",
+  "line": "bot-v-podivat",
+  "scene": "intro",
+  "recipe": "1c61984a56cd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 732140,
+  "tagged": "[dryly] You'll probably have to go check for yourself anyway.",
+  "createdAt": "2026-12-07T13:08:14.168Z",
+  "cut": [
+    8.98,
+    12
+  ],
+  "dur": 3.08,
+  "check": {
+    "asr": "You'll probably have to go check for yourself anyway.",
+    "ok": true
+  }
+}

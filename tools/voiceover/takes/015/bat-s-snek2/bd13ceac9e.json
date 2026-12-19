@@ -1,0 +1,26 @@
+{
+  "take": "bd13ceac9e",
+  "line": "bat-s-snek2",
+  "scene": "snail-b",
+  "recipe": "ada8a874626b",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 770629,
+  "tagged": "[timidly] I really don't want to be in the way.",
+  "createdAt": "2026-12-06T20:00:24.133Z",
+  "cut": [
+    0,
+    2.85
+  ],
+  "dur": 2.91,
+  "check": {
+    "asr": "I really don't want to be in the way.",
+    "ok": true
+  }
+}

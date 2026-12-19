@@ -1,0 +1,26 @@
+{
+  "take": "8c59c5797f",
+  "line": "win-m-okno",
+  "scene": "original-a",
+  "recipe": "8f492b70d772",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 678717,
+  "tagged": "[excitedly] Can you see this big window on the right?!",
+  "createdAt": "2026-12-07T13:25:41.997Z",
+  "cut": [
+    0,
+    2.54
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "Can you see this big window on the right?",
+    "ok": true
+  }
+}

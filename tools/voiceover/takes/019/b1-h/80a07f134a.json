@@ -1,0 +1,26 @@
+{
+  "take": "80a07f134a",
+  "line": "b1-h",
+  "scene": "call-b1-h8",
+  "recipe": "e62fb4224e0e",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 598282,
+  "tagged": "[calling out] H...",
+  "createdAt": "2026-12-07T13:48:35.985Z",
+  "cut": [
+    0,
+    0.84
+  ],
+  "dur": 0.82,
+  "check": {
+    "asr": "H!",
+    "ok": true
+  }
+}

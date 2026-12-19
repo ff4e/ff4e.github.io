@@ -1,0 +1,26 @@
+{
+  "take": "03852a30c1",
+  "line": "bat-p-1",
+  "scene": "call-d",
+  "recipe": "6eb0dd3b2374",
+  "model": "eleven_v4",
+  "speaker": "snail-brother",
+  "voiceVersion": 1,
+  "voiceId": "KpYsyrztg30i3X4TCbQJ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 348057,
+  "tagged": "[puzzled] Is anybody there?",
+  "createdAt": "2026-12-06T20:00:39.968Z",
+  "cut": [
+    0.83,
+    2.64
+  ],
+  "dur": 1.49,
+  "check": {
+    "asr": "Is anybody there?",
+    "ok": true
+  }
+}

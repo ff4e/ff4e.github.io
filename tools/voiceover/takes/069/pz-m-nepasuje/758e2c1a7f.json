@@ -1,0 +1,26 @@
+{
+  "take": "758e2c1a7f",
+  "line": "pz-m-nepasuje",
+  "scene": "fit",
+  "recipe": "c06735db716a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 91458,
+  "tagged": "[frustrated] It doesn't seem to fit.",
+  "createdAt": "2026-12-07T13:34:38.087Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 2.05,
+  "check": {
+    "asr": "It doesn't seem to fit!",
+    "ok": true
+  }
+}

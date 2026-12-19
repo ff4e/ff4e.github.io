@@ -1,0 +1,26 @@
+{
+  "take": "8daaa4d4bc",
+  "line": "kuch-m-recept",
+  "scene": "scroll-a",
+  "recipe": "26e3f8139017",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 42064,
+  "tagged": "[uneasily] Maybe a recipe for cooking fish.",
+  "createdAt": "2026-12-06T23:45:53.208Z",
+  "cut": [
+    2.63,
+    5.6
+  ],
+  "dur": 2.82,
+  "check": {
+    "asr": "Maybe a recipe for cooking fish.",
+    "ok": true
+  }
+}

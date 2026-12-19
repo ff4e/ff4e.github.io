@@ -1,0 +1,26 @@
+{
+  "take": "2b54f33a1c",
+  "line": "help1",
+  "scene": "demo-1",
+  "recipe": "0c8808aa16da",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294970,
+  "tagged": "[friendly] For now, don't touch anything. Just watch. We'll show you what not to do with us, and what we can do.",
+  "createdAt": "2026-12-06T19:53:44.097Z",
+  "cut": [
+    0,
+    7.48
+  ],
+  "dur": 7.45,
+  "check": {
+    "asr": "For now, don't touch anything. Just watch. We'll show you what not to do with us and what we can do.",
+    "ok": true
+  }
+}

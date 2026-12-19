@@ -1,0 +1,26 @@
+{
+  "take": "d8d20faa8a",
+  "line": "sp-m-vymluva1",
+  "scene": "excuse-b",
+  "recipe": "cd52b7ce8b5f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 142675,
+  "tagged": "[eagerly] Well, we could say that the city sank because the Arctic ice had melted.",
+  "createdAt": "2026-12-06T21:23:23.172Z",
+  "cut": [
+    2.42,
+    7.28
+  ],
+  "dur": 4.72,
+  "check": {
+    "asr": "Well, we could say that the city sank because the Arctic ice had melted.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f110fec981",
+  "line": "lod-m-jednoho",
+  "scene": "what-to-do-2",
+  "recipe": "9bc93d01c211",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824518,
+  "tagged": "[skeptically] Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
+  "createdAt": "2026-12-06T20:03:35.479Z",
+  "cut": [
+    6.21,
+    12.14
+  ],
+  "dur": 5.73,
+  "check": {
+    "asr": "Not with this club. I think we'll be lucky to get one. The other one will be harmless then.",
+    "ok": true
+  }
+}

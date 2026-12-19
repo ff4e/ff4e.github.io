@@ -1,0 +1,26 @@
+{
+  "take": "9579a6fcb2",
+  "line": "dr-m-hruza",
+  "scene": "intro",
+  "recipe": "de6390654d8f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752729,
+  "tagged": "[shuddering] That's awful. They look like they're still alive.",
+  "createdAt": "2026-12-04T14:24:33.421Z",
+  "cut": [
+    14.22,
+    18.32
+  ],
+  "dur": 4.03,
+  "check": {
+    "asr": "That's awful! They look like they're still alive!",
+    "ok": true
+  }
+}

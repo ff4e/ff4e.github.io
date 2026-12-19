@@ -1,0 +1,26 @@
+{
+  "take": "5da7b2a6f4",
+  "line": "tru-m-truhla0",
+  "scene": "chest",
+  "recipe": "3f242b94ce0b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 784980,
+  "tagged": "[nervously] What if that chest snaps shut?",
+  "createdAt": "2026-12-07T13:12:41.511Z",
+  "cut": [
+    0,
+    2.5
+  ],
+  "dur": 2.42,
+  "check": {
+    "asr": "What if that chest snaps shut?",
+    "ok": true
+  }
+}

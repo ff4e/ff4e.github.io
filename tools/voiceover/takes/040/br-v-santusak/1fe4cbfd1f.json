@@ -1,0 +1,26 @@
+{
+  "take": "1fe4cbfd1f",
+  "line": "br-v-santusak",
+  "scene": "intro",
+  "recipe": "7fff2f62b4bd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 72834,
+  "tagged": "[dryly] Some underwater hobo.",
+  "createdAt": "2026-12-06T23:23:51.249Z",
+  "cut": [
+    4.32,
+    6.27
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "Some underwater hobo.",
+    "ok": true
+  }
+}

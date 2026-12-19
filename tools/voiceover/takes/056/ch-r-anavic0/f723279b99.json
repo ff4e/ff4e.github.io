@@ -1,0 +1,27 @@
+{
+  "take": "f723279b99",
+  "line": "ch-r-anavic0",
+  "scene": "local",
+  "recipe": "e066c278c507",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "And I visited Cuba only once.",
+  "createdAt": "2026-12-18T16:32:46.934Z",
+  "cut": [
+    0,
+    2.45
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "And I visited Cuba only once.",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

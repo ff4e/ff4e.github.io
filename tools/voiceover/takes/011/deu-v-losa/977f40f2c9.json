@@ -1,0 +1,26 @@
+{
+  "take": "977f40f2c9",
+  "line": "deu-v-losa",
+  "scene": "intro",
+  "recipe": "2286bd0d001f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 549525,
+  "tagged": "[dryly] And elk.",
+  "createdAt": "2026-12-04T14:11:54.195Z",
+  "cut": [
+    9.5,
+    10.8
+  ],
+  "dur": 1.07,
+  "check": {
+    "asr": "and elk.",
+    "ok": true
+  }
+}

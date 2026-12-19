@@ -1,0 +1,26 @@
+{
+  "take": "68f8ae2d07",
+  "line": "zx-v-roboti",
+  "scene": "intro-b",
+  "recipe": "54d41053a0f5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 215518,
+  "tagged": "[eagerly] This line of robots looks familiar.",
+  "createdAt": "2026-12-07T13:21:49.076Z",
+  "cut": [
+    0,
+    2.38
+  ],
+  "dur": 2.42,
+  "check": {
+    "asr": "This line of robots looks familiar!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f273fe891b",
+  "line": "bar-v-ufouni",
+  "scene": "souls",
+  "recipe": "722e01c18dea",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236991,
+  "tagged": "[thoughtfully] Maybe even aliens can have a soul.",
+  "createdAt": "2026-12-06T23:34:10.542Z",
+  "cut": [
+    4.5,
+    7.28
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "Maybe even aliens can have a soul.",
+    "ok": true
+  }
+}

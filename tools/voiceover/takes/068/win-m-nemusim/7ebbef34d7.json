@@ -1,0 +1,26 @@
+{
+  "take": "7ebbef34d7",
+  "line": "win-m-nemusim",
+  "scene": "windows",
+  "recipe": "b7a83207faf1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 885939,
+  "tagged": "[smugly] I don't need to count them. There are ninety five of them.",
+  "createdAt": "2026-12-07T13:26:06.274Z",
+  "cut": [
+    2.52,
+    6.24
+  ],
+  "dur": 3.7,
+  "check": {
+    "asr": "I don't need to count them. There are 95 of them.",
+    "ok": true
+  }
+}

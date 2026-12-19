@@ -1,0 +1,26 @@
+{
+  "take": "018de53883",
+  "line": "poc-v-kam2",
+  "scene": "intro-c",
+  "recipe": "e057ba64998c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 385892,
+  "tagged": "[amazed] Look at the things people have flushed down the toilet.",
+  "createdAt": "2026-12-06T21:45:07.114Z",
+  "cut": [
+    2.27,
+    5.36
+  ],
+  "dur": 3.03,
+  "check": {
+    "asr": "Look at the things people have flushed down the toilet!",
+    "ok": true
+  }
+}

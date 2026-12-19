@@ -1,0 +1,26 @@
+{
+  "take": "fa1190b6e6",
+  "line": "pra-m-strach",
+  "scene": "soup",
+  "recipe": "7c793414342f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135762,
+  "tagged": "[nervously] Here? I'm... a little bit afraid. Will I get out?",
+  "createdAt": "2026-12-06T19:55:07.508Z",
+  "cut": [
+    8.99,
+    13.55
+  ],
+  "dur": 4.48,
+  "check": {
+    "asr": "Here? I'm a little bit afraid. Will I get out?",
+    "ok": true
+  }
+}

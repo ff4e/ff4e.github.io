@@ -1,0 +1,26 @@
+{
+  "take": "ae712acfe7",
+  "line": "pt1-v-pryc0",
+  "scene": "chase-a",
+  "recipe": "6f7320f70c26",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 261287,
+  "tagged": "[dryly] I don't think they could get us. Skeletons can't swim very well.",
+  "createdAt": "2026-12-04T14:06:18.410Z",
+  "cut": [
+    2.49,
+    6.8
+  ],
+  "dur": 4.19,
+  "check": {
+    "asr": "I don't think they could get us. Skeletons can't swim very well.",
+    "ok": true
+  }
+}

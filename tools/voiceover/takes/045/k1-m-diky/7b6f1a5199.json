@@ -1,0 +1,26 @@
+{
+  "take": "7b6f1a5199",
+  "line": "k1-m-diky",
+  "scene": "thanks",
+  "recipe": "4bc3c00cb38e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2549,
+  "tagged": "[gratefully] Thanks.",
+  "createdAt": "2026-12-06T23:41:00.020Z",
+  "cut": [
+    0,
+    1.18
+  ],
+  "dur": 1.25,
+  "check": {
+    "asr": "Thanks.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8cf7e083ce",
+  "line": "vl-v-kaj2",
+  "scene": "intro-c",
+  "recipe": "f0014a7536cd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 392060,
+  "tagged": "[dryly] What would you expect after so many years?",
+  "createdAt": "2026-12-07T11:44:03.555Z",
+  "cut": [
+    2.05,
+    4.64
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "What would you expect after so many years?",
+    "ok": true
+  }
+}

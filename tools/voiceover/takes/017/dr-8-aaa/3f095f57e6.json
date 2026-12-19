@@ -1,0 +1,27 @@
+{
+  "take": "3f095f57e6",
+  "line": "dr-8-aaa",
+  "scene": "whack-b",
+  "recipe": "d736203eb5ef",
+  "model": "eleven_v4",
+  "speaker": "viking-grump",
+  "voiceVersion": 2,
+  "voiceId": "IAllyrUo9i6tki4j7069",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 326119,
+  "tagged": "[roaring] Aaaaargh...",
+  "createdAt": "2026-12-04T21:06:31.565Z",
+  "cut": [
+    6.03,
+    7.82
+  ],
+  "dur": 1.66,
+  "check": {
+    "asr": "(growling)",
+    "ok": true,
+    "reason": "not checked: a cry, no words"
+  }
+}

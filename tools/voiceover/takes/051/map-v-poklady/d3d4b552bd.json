@@ -1,0 +1,26 @@
+{
+  "take": "d3d4b552bd",
+  "line": "map-v-poklady",
+  "scene": "treasure",
+  "recipe": "6583a027fbcd",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 617942,
+  "tagged": "[curious] Do you think that it really shows Silver's treasures?",
+  "createdAt": "2026-12-07T11:46:51.384Z",
+  "cut": [
+    1.95,
+    4.91
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "Do you think that it really shows Silver's treasures?",
+    "ok": true
+  }
+}

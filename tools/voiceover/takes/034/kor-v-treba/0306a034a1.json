@@ -1,0 +1,26 @@
+{
+  "take": "0306a034a1",
+  "line": "kor-v-treba",
+  "scene": "still",
+  "recipe": "e145aafafc64",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 368398,
+  "tagged": "[darkly] Maybe they're in the throes of death.",
+  "createdAt": "2026-12-06T21:36:17.408Z",
+  "cut": [
+    5.91,
+    8.29
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "Maybe they're in the throes of death.",
+    "ok": true
+  }
+}

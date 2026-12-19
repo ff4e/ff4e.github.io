@@ -1,0 +1,26 @@
+{
+  "take": "cc5ff5d5f3",
+  "line": "dir-hs-konec2",
+  "scene": "hints-b",
+  "recipe": "1dbe48b28196",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 372761,
+  "tagged": "[proclaiming, slowly, savoring every word] plug those holes with something so the hooked steel won't get stuck there.",
+  "createdAt": "2026-12-06T20:07:45.233Z",
+  "cut": [
+    1.84,
+    6.55
+  ],
+  "dur": 4.52,
+  "check": {
+    "asr": "Plug those holes with something so the hooked steel won't get stuck there.",
+    "ok": true
+  }
+}

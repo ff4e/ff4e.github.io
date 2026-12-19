@@ -1,0 +1,26 @@
+{
+  "take": "e60fcf17d2",
+  "line": "zav-v-venku",
+  "scene": "beauty",
+  "recipe": "75c2911d9685",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 394899,
+  "tagged": "[dryly] It'll be much nicer when we get out.",
+  "createdAt": "2026-12-07T13:10:25.418Z",
+  "cut": [
+    4.07,
+    6.56
+  ],
+  "dur": 2.27,
+  "check": {
+    "asr": "It'll be much nicer when we get out.",
+    "ok": true
+  }
+}

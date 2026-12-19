@@ -1,0 +1,26 @@
+{
+  "take": "01384d090e",
+  "line": "poc-v-nenajde",
+  "scene": "dump",
+  "recipe": "66c80ad332c6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 472727,
+  "tagged": "[musing] You can find many strange things in such a dump.",
+  "createdAt": "2026-12-06T21:45:15.055Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.41,
+  "check": {
+    "asr": "You can find many strange things in such a dump.",
+    "ok": true
+  }
+}

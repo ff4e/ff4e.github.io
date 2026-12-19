@@ -1,0 +1,26 @@
+{
+  "take": "09ab6ad8e9",
+  "line": "re-m-uzitecny1",
+  "scene": "useful-b",
+  "recipe": "5673cd16aaa3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 408386,
+  "tagged": "[confidently] I'm sure this crab can help us solve it.",
+  "createdAt": "2026-12-06T21:29:07.611Z",
+  "cut": [
+    0,
+    2.45
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "I'm sure this crab can help us solve it.",
+    "ok": true
+  }
+}

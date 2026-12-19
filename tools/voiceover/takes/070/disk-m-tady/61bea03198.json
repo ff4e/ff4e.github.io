@@ -1,0 +1,26 @@
+{
+  "take": "61bea03198",
+  "line": "disk-m-tady",
+  "scene": "intro-a",
+  "recipe": "d81c842f6717",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481422,
+  "tagged": "[doubtfully] Do you think this is it?",
+  "createdAt": "2026-12-07T13:37:47.251Z",
+  "cut": [
+    2.37,
+    4.07
+  ],
+  "dur": 1.53,
+  "check": {
+    "asr": "Do you think this is it?",
+    "ok": true
+  }
+}

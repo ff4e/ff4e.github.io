@@ -1,0 +1,26 @@
+{
+  "take": "04c39571cc",
+  "line": "sv-m-tank",
+  "scene": "tank-a",
+  "recipe": "81ee7fb99b14",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207927,
+  "tagged": "[curious] How did this tank get into the sea?",
+  "createdAt": "2026-12-06T20:01:37.041Z",
+  "cut": [
+    0,
+    2.47
+  ],
+  "dur": 2.42,
+  "check": {
+    "asr": "How did this tank get into the sea?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "95671e06c2",
+  "line": "sm-v-jine1",
+  "scene": "intro-b",
+  "recipe": "fe03ebf4607e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 26478,
+  "tagged": "[thoughtfully] But no, I think that there is something strange about it.",
+  "createdAt": "2026-12-06T23:30:49.456Z",
+  "cut": [
+    3.74,
+    7.84
+  ],
+  "dur": 3.84,
+  "check": {
+    "asr": "But no, I think that there is something strange about it.",
+    "ok": true
+  }
+}

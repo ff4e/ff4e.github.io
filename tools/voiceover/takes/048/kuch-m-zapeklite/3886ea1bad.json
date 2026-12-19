@@ -1,0 +1,26 @@
+{
+  "take": "3886ea1bad",
+  "line": "kuch-m-zapeklite",
+  "scene": "tricky",
+  "recipe": "f1b475fafc55",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970379,
+  "tagged": "[wryly] It seems that even this ship has some really tricky problems.",
+  "createdAt": "2026-12-06T23:46:01.242Z",
+  "cut": [
+    0,
+    4.24
+  ],
+  "dur": 4.19,
+  "check": {
+    "asr": "It seems that even this ship has some really tricky problems.",
+    "ok": true
+  }
+}

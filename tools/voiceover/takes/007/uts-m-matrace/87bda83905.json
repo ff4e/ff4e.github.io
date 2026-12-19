@@ -1,0 +1,26 @@
+{
+  "take": "87bda83905",
+  "line": "uts-m-matrace",
+  "scene": "matrace",
+  "recipe": "6021f059b88f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 895327,
+  "tagged": "[wryly] A mattress. The best thing you can get under water.",
+  "createdAt": "2026-12-06T19:57:36.163Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 4.14,
+  "check": {
+    "asr": "A mattress. The best thing you can get underwater.",
+    "ok": true
+  }
+}

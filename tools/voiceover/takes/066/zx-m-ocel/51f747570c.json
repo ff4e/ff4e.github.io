@@ -1,0 +1,26 @@
+{
+  "take": "51f747570c",
+  "line": "zx-m-ocel",
+  "scene": "steel",
+  "recipe": "61c586962a92",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 332661,
+  "tagged": "[cheerfully] The single biggest advantage of this room is that it contains no steel.",
+  "createdAt": "2026-12-07T13:22:15.582Z",
+  "cut": [
+    0,
+    4.56
+  ],
+  "dur": 4.4,
+  "check": {
+    "asr": "The single biggest advantage of this room is that it contains no steel.",
+    "ok": true
+  }
+}

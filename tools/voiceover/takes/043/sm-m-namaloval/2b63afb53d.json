@@ -1,0 +1,26 @@
+{
+  "take": "2b63afb53d",
+  "line": "sm-m-namaloval",
+  "scene": "collection",
+  "recipe": "0339e06d5e55",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 191604,
+  "tagged": "[brightly] Or painted.",
+  "createdAt": "2026-12-06T23:31:49.570Z",
+  "cut": [
+    9.16,
+    10.32
+  ],
+  "dur": 1.09,
+  "check": {
+    "asr": "or painted.",
+    "ok": true
+  }
+}

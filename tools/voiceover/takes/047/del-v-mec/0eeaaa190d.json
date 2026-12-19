@@ -1,0 +1,26 @@
+{
+  "take": "0eeaaa190d",
+  "line": "del-v-mec",
+  "scene": "sword",
+  "recipe": "8f7cd30663af",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 261501,
+  "tagged": "[thoughtfully] I have a feeling we're going to need that sword.",
+  "createdAt": "2026-12-06T23:43:27.203Z",
+  "cut": [
+    0,
+    2.94
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "I have a feeling we're going to need that sword.",
+    "ok": true
+  }
+}

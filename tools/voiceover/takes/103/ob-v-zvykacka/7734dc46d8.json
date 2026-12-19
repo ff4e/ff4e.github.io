@@ -1,0 +1,26 @@
+{
+  "take": "7734dc46d8",
+  "line": "ob-v-zvykacka",
+  "scene": "m-jakdlouho",
+  "recipe": "04af86894e0e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 619051,
+  "tagged": "[casually] Until this gum loses its flavor.",
+  "createdAt": "2026-12-18T16:45:55.631Z",
+  "cut": [
+    2.36,
+    4.72
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "until this gum loses its flavor.",
+    "ok": true
+  }
+}

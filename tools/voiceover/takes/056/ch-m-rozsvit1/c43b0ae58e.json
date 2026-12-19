@@ -1,0 +1,26 @@
+{
+  "take": "c43b0ae58e",
+  "line": "ch-m-rozsvit1",
+  "scene": "lights-b",
+  "recipe": "9d8961a40bb3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 289508,
+  "tagged": "[annoyed] What are you doing? Turn the lights on!",
+  "createdAt": "2026-12-07T11:55:24.281Z",
+  "cut": [
+    0,
+    2.78
+  ],
+  "dur": 2.81,
+  "check": {
+    "asr": "What are you doing? Turn the lights on!",
+    "ok": true
+  }
+}

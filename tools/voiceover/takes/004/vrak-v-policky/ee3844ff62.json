@@ -1,0 +1,26 @@
+{
+  "take": "ee3844ff62",
+  "line": "vrak-v-policky",
+  "scene": "advice",
+  "recipe": "a84bc041eb99",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 623091,
+  "tagged": "[thinking aloud] Let's think. We can't get these books off the shelf.",
+  "createdAt": "2026-11-22T00:33:50.552Z",
+  "cut": [
+    0,
+    3.67
+  ],
+  "dur": 3.67,
+  "check": {
+    "asr": "Let's think. We can't get these books off the shelf.",
+    "ok": true
+  }
+}

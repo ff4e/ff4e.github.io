@@ -1,0 +1,26 @@
+{
+  "take": "0a41eacd64",
+  "line": "ob-m-nedeje",
+  "scene": "ob-m-nedeje",
+  "recipe": "34d53b96a003",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 88803,
+  "tagged": "[bored] Why aren't we doing anything?",
+  "createdAt": "2026-12-18T16:44:06.408Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.17,
+  "check": {
+    "asr": "Why aren't we doing anything?",
+    "ok": true
+  }
+}

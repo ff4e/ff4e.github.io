@@ -1,0 +1,26 @@
+{
+  "take": "57e0d5fdcd",
+  "line": "disk-v-vratime",
+  "scene": "laptop-b",
+  "recipe": "b7d4874ee08c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 304202,
+  "tagged": "[dryly] Shall we return for it?",
+  "createdAt": "2026-12-07T13:38:18.210Z",
+  "cut": [
+    0,
+    1.63
+  ],
+  "dur": 1.64,
+  "check": {
+    "asr": "Shall we return for it?",
+    "ok": true
+  }
+}

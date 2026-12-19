@@ -1,0 +1,26 @@
+{
+  "take": "84b592f2ba",
+  "line": "kor-m-tovis",
+  "scene": "octopus-d",
+  "recipe": "d804501b2f11",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 134965,
+  "tagged": "[sympathetically] Well, they probably don't get much fun down here.",
+  "createdAt": "2026-12-06T21:36:57.570Z",
+  "cut": [
+    5.38,
+    8.8
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "Well, they probably don't get much fun down here.",
+    "ok": true
+  }
+}

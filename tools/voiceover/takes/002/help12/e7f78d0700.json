@@ -1,0 +1,26 @@
+{
+  "take": "e7f78d0700",
+  "line": "help12",
+  "scene": "demo-3",
+  "recipe": "7ab211e1c4c4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 442767,
+  "tagged": "[calmly] We also can't drop additional objects on a pile that one of us is carrying.",
+  "createdAt": "2026-11-21T22:36:27.940Z",
+  "cut": [
+    15.17,
+    19.76
+  ],
+  "dur": 4.46,
+  "check": {
+    "asr": "We also can't drop additional objects on a pile that one of us is carrying.",
+    "ok": true
+  }
+}

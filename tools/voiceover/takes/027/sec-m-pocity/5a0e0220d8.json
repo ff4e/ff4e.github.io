@@ -1,0 +1,26 @@
+{
+  "take": "5a0e0220d8",
+  "line": "sec-m-pocity",
+  "scene": "feelings",
+  "recipe": "a1590d52f4cf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769917,
+  "tagged": "[dismissively] You and your feelings... Think about how to get us out.",
+  "createdAt": "2026-12-06T20:09:20.107Z",
+  "cut": [
+    3.2,
+    6.84
+  ],
+  "dur": 3.56,
+  "check": {
+    "asr": "You and your feelings. Think about how to get us out.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3e78463a34",
+  "line": "kuch-v-serie",
+  "scene": "serving-tables",
+  "recipe": "d584cb259085",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236407,
+  "tagged": "[dryly] They are mass-produced, you know.",
+  "createdAt": "2026-12-06T23:45:36.140Z",
+  "cut": [
+    2.74,
+    4.95
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "They are mass-produced, you know.",
+    "ok": true
+  }
+}

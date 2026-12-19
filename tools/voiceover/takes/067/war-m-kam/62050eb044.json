@@ -1,0 +1,26 @@
+{
+  "take": "62050eb044",
+  "line": "war-m-kam",
+  "scene": "intro-a",
+  "recipe": "a28f1329d4a8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 711428,
+  "tagged": "[bewildered] Where have we ended up this time?",
+  "createdAt": "2026-12-07T13:23:27.955Z",
+  "cut": [
+    0,
+    2.38
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "Where have we ended up this time?",
+    "ok": true
+  }
+}

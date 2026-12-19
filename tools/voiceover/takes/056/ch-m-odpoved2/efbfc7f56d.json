@@ -1,0 +1,26 @@
+{
+  "take": "efbfc7f56d",
+  "line": "ch-m-odpoved2",
+  "scene": "robodog-c",
+  "recipe": "efeddd4b1609",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 418143,
+  "tagged": "[conspiratorially] Including the Challenger explosion and the Battle of Bull Run.",
+  "createdAt": "2026-12-07T11:56:22.665Z",
+  "cut": [
+    2.32,
+    6.64
+  ],
+  "dur": 4.12,
+  "check": {
+    "asr": "including the Challenger explosion and the Battle of Bull Run.",
+    "ok": true
+  }
+}

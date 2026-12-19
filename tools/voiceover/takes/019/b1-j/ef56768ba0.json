@@ -1,0 +1,26 @@
+{
+  "take": "ef56768ba0",
+  "line": "b1-j",
+  "scene": "call-b1-j10",
+  "recipe": "5ccc2fc02330",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825132,
+  "tagged": "[calling out] J...",
+  "createdAt": "2026-12-07T13:48:46.867Z",
+  "cut": [
+    0,
+    0.85
+  ],
+  "dur": 0.92,
+  "check": {
+    "asr": "J!",
+    "ok": true
+  }
+}

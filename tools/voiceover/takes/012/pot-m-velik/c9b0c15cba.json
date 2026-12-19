@@ -1,0 +1,26 @@
+{
+  "take": "c9b0c15cba",
+  "line": "pot-m-velik",
+  "scene": "hat-e",
+  "recipe": "391aaa7c2b50",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 976799,
+  "tagged": "[impressed] This sure is a big stetson.",
+  "createdAt": "2026-12-04T14:14:54.850Z",
+  "cut": [
+    0,
+    2.45
+  ],
+  "dur": 2.44,
+  "check": {
+    "asr": "This sure is a big Stetson!",
+    "ok": true
+  }
+}

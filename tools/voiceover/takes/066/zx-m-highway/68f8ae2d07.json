@@ -1,0 +1,26 @@
+{
+  "take": "68f8ae2d07",
+  "line": "zx-m-highway",
+  "scene": "intro-b",
+  "recipe": "221aa5a35217",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 215518,
+  "tagged": "[knowingly] Oh sure, they're from Highway Encounter.",
+  "createdAt": "2026-12-07T13:21:49.076Z",
+  "cut": [
+    2.38,
+    5.36
+  ],
+  "dur": 2.75,
+  "check": {
+    "asr": "Oh sure, they're from highway encounter.",
+    "ok": true
+  }
+}

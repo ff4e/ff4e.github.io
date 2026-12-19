@@ -1,0 +1,26 @@
+{
+  "take": "aace4eadf0",
+  "line": "br-m-vsim1",
+  "scene": "toilets-b",
+  "recipe": "2dcc3ec32926",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 596422,
+  "tagged": "[slyly] Don't you think that...",
+  "createdAt": "2026-12-06T23:24:12.746Z",
+  "cut": [
+    0,
+    2.09
+  ],
+  "dur": 2.04,
+  "check": {
+    "asr": "Don't you think that...",
+    "ok": true
+  }
+}

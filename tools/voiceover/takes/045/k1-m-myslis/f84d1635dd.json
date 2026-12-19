@@ -1,0 +1,26 @@
+{
+  "take": "f84d1635dd",
+  "line": "k1-m-myslis",
+  "scene": "chest-b",
+  "recipe": "98cc8d502f50",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 7118,
+  "tagged": "[eagerly] Could this be Silver's legendary treasure?",
+  "createdAt": "2026-12-06T23:40:26.096Z",
+  "cut": [
+    0,
+    2.7
+  ],
+  "dur": 2.74,
+  "check": {
+    "asr": "Could this be Silver's legendary treasure?",
+    "ok": true
+  }
+}

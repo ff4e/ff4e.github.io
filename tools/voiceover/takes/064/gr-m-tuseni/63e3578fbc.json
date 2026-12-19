@@ -1,0 +1,26 @@
+{
+  "take": "63e3578fbc",
+  "line": "gr-m-tuseni",
+  "scene": "hunch",
+  "recipe": "501fc641b851",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 923778,
+  "tagged": "[mockingly] You and your feelings.",
+  "createdAt": "2026-12-07T13:19:09.077Z",
+  "cut": [
+    3.31,
+    5.36
+  ],
+  "dur": 2.01,
+  "check": {
+    "asr": "You and your feelings.",
+    "ok": true
+  }
+}

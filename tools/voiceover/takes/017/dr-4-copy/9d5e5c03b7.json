@@ -1,0 +1,27 @@
+{
+  "take": "9d5e5c03b7",
+  "line": "dr-4-copy",
+  "scene": "beard-1",
+  "recipe": "8a145f0fa2d2",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825853,
+  "tagged": "[eagerly] B-b-braids are in n-nowadays.",
+  "createdAt": "2026-12-04T21:05:19.141Z",
+  "cut": [
+    2.64,
+    5.48
+  ],
+  "dur": 2.74,
+  "check": {
+    "asr": "B-b-brades are in nowadays.",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b70a6feae4",
+  "line": "smrt-v-5",
+  "scene": "smrt-v-5",
+  "recipe": "ba4927ff6da2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 147290,
+  "tagged": "[wryly] Did she know she has such a sexy skeleton?",
+  "createdAt": "2026-12-18T16:40:02.878Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.23,
+  "check": {
+    "asr": "Did she know she has such a sexy skeleton?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "c18b640e47",
+  "line": "puc-m-pld1",
+  "scene": "pld-b",
+  "recipe": "1953a24beac5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 600201,
+  "tagged": "[appalled] Look at that pld. What a monster.",
+  "createdAt": "2026-12-06T23:27:19.282Z",
+  "cut": [
+    0,
+    3.79
+  ],
+  "dur": 3.75,
+  "check": {
+    "asr": "Look at that PLD! What a monster!",
+    "ok": true
+  }
+}

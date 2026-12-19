@@ -1,0 +1,26 @@
+{
+  "take": "d4a6f2c42f",
+  "line": "1st-m-proc",
+  "scene": "call",
+  "recipe": "8c40a0b4f3f9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 465944,
+  "tagged": "[puzzled] Why isn't ANYTHING happening?",
+  "createdAt": "2026-11-21T23:47:28.122Z",
+  "cut": [
+    0,
+    2.26
+  ],
+  "dur": 2.3,
+  "check": {
+    "asr": "Why isn't anything happening?",
+    "ok": true
+  }
+}

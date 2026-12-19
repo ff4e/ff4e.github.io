@@ -1,0 +1,26 @@
+{
+  "take": "f29d1056c6",
+  "line": "pz-m-nech",
+  "scene": "bored",
+  "recipe": "cdbe9a281659",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 489949,
+  "tagged": "[irritably] Can it, will you?",
+  "createdAt": "2026-12-07T13:34:34.426Z",
+  "cut": [
+    3.87,
+    5.68
+  ],
+  "dur": 1.62,
+  "check": {
+    "asr": "Can it? Will you?",
+    "ok": true
+  }
+}

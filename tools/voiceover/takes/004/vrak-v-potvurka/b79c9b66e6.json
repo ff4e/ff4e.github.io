@@ -1,0 +1,26 @@
+{
+  "take": "b79c9b66e6",
+  "line": "vrak-v-potvurka",
+  "scene": "potvurka",
+  "recipe": "e4c456ae1c35",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 377507,
+  "tagged": "[firmly] You are an obstacle, strange creature!",
+  "createdAt": "2026-11-22T00:34:04.486Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 3,
+  "check": {
+    "asr": "You are an obstacle, strange creature.",
+    "ok": true
+  }
+}

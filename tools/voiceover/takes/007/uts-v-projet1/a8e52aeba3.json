@@ -1,0 +1,26 @@
+{
+  "take": "a8e52aeba3",
+  "line": "uts-v-projet1",
+  "scene": "projet1",
+  "recipe": "21901564aef7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 796085,
+  "tagged": "[dryly] This way looks blocked.",
+  "createdAt": "2026-12-06T19:57:01.949Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "This way looks blocked.",
+    "ok": true
+  }
+}

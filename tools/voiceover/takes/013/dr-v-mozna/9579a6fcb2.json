@@ -1,0 +1,26 @@
+{
+  "take": "9579a6fcb2",
+  "line": "dr-v-mozna",
+  "scene": "intro",
+  "recipe": "d5ef97470f0d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752729,
+  "tagged": "[thoughtfully] Maybe they sank her on purpose. Warriors would always accompany their leader on his way to Valhalla.",
+  "createdAt": "2026-12-04T14:24:33.421Z",
+  "cut": [
+    8.62,
+    14.22
+  ],
+  "dur": 5.48,
+  "check": {
+    "asr": "Maybe they sank her on purpose. Warriors would always accompany their leader on his way to Valhalla.",
+    "ok": true
+  }
+}

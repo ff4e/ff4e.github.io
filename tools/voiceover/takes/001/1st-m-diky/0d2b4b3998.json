@@ -1,0 +1,26 @@
+{
+  "take": "0d2b4b3998",
+  "line": "1st-m-diky",
+  "scene": "thanks",
+  "recipe": "82be24932590",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 191061,
+  "tagged": "[warmly, relieved] Thanks, now I can go with you.",
+  "createdAt": "2026-11-21T21:21:08.676Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "Thanks! Now I can go with you!",
+    "ok": true
+  }
+}

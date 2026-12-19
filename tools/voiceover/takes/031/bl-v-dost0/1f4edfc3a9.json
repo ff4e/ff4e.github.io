@@ -1,0 +1,26 @@
+{
+  "take": "1f4edfc3a9",
+  "line": "bl-v-dost0",
+  "scene": "rhyme",
+  "recipe": "ae32b3672d49",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 132468,
+  "tagged": "[irritated] Stop it! You know perfectly well nothing here moves unless we push it!",
+  "createdAt": "2026-12-06T21:30:45.910Z",
+  "cut": [
+    4.24,
+    8.68
+  ],
+  "dur": 4.47,
+  "check": {
+    "asr": "Stop it! You know perfectly well nothing here moves unless we push it!",
+    "ok": true
+  }
+}

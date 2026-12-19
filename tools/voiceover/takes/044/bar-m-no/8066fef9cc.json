@@ -1,0 +1,26 @@
+{
+  "take": "8066fef9cc",
+  "line": "bar-m-no",
+  "scene": "intro-a",
+  "recipe": "a92337486c53",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 347198,
+  "tagged": "[reluctantly] Well, you may be right.",
+  "createdAt": "2026-12-06T23:33:46.549Z",
+  "cut": [
+    17.43,
+    20.08
+  ],
+  "dur": 2.48,
+  "check": {
+    "asr": "Well, you may be right.",
+    "ok": true
+  }
+}

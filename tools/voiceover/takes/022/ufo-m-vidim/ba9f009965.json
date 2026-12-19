@@ -1,0 +1,26 @@
+{
+  "take": "ba9f009965",
+  "line": "ufo-m-vidim",
+  "scene": "security",
+  "recipe": "c9fc4b054134",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 60295,
+  "tagged": "[dryly] I can see that, too. But I'm not so sure it's higher.",
+  "createdAt": "2026-12-06T20:06:37.260Z",
+  "cut": [
+    10.73,
+    15.04
+  ],
+  "dur": 4.2,
+  "check": {
+    "asr": "I can see that too, but I'm not so sure it's higher.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "438a7346c8",
+  "line": "pz-m-co",
+  "scene": "intro-a",
+  "recipe": "6deaed8f14cc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 459328,
+  "tagged": "[curiously] What do you have up there?",
+  "createdAt": "2026-12-07T13:34:17.013Z",
+  "cut": [
+    2.45,
+    4.29
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "What do you have up there?",
+    "ok": true
+  }
+}

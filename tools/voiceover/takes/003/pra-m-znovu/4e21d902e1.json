@@ -1,0 +1,26 @@
+{
+  "take": "4e21d902e1",
+  "line": "pra-m-znovu",
+  "scene": "after-restart",
+  "recipe": "f399f0538452",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 307800,
+  "tagged": "[cheekily] So that you could try it again - this time without ANY hints.",
+  "createdAt": "2026-11-21T22:07:18.216Z",
+  "cut": [
+    2.57,
+    6.96
+  ],
+  "dur": 4.34,
+  "check": {
+    "asr": "so that you could try it again, this time without any hints.",
+    "ok": true
+  }
+}

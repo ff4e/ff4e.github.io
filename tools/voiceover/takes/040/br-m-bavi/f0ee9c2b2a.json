@@ -1,0 +1,26 @@
+{
+  "take": "f0ee9c2b2a",
+  "line": "br-m-bavi",
+  "scene": "whirlpool-b",
+  "recipe": "91258ccf69d9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 927709,
+  "tagged": "[amused] He seems to be enjoying himself.",
+  "createdAt": "2026-12-06T23:24:38.462Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "He seems to be enjoying himself.",
+    "ok": true
+  }
+}

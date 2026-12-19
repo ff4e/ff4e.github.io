@@ -1,0 +1,26 @@
+{
+  "take": "e9a5c0b366",
+  "line": "vit-hs-vitejteA",
+  "scene": "welcome",
+  "recipe": "f81bf8d7304d",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 544724,
+  "tagged": "[proclaiming proudly, slowly, savoring every word] Welcome to the most beautiful city under the sun.",
+  "createdAt": "2026-12-04T23:38:52.005Z",
+  "cut": [
+    0,
+    4.25
+  ],
+  "dur": 4.09,
+  "check": {
+    "asr": "Welcome to the most beautiful city under the sun.",
+    "ok": true
+  }
+}

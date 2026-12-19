@@ -1,0 +1,26 @@
+{
+  "take": "0e11933cbc",
+  "line": "br-m-nefunguje",
+  "scene": "broken",
+  "recipe": "dfef16e2b481",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 217981,
+  "tagged": "[glumly] And it doesn't work anyway.",
+  "createdAt": "2026-12-06T23:24:30.093Z",
+  "cut": [
+    2.3,
+    4.4
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "And it doesn't work anyway.",
+    "ok": true
+  }
+}

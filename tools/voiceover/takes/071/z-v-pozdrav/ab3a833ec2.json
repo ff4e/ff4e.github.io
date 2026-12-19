@@ -1,0 +1,26 @@
+{
+  "take": "ab3a833ec2",
+  "line": "z-v-pozdrav",
+  "scene": "ending-a",
+  "recipe": "38116a12abd4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 464816,
+  "tagged": "[warmly] Dear player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say heroine? We can't really see you from here, but...",
+  "createdAt": "2026-12-07T13:40:30.991Z",
+  "cut": [
+    3.02,
+    16.24
+  ],
+  "dur": 13.06,
+  "check": {
+    "asr": "Dear Player, the authors of this game send their regards and compliments. If you solved it without cheating, you're quite a hero. Or should I say, heroin. We can't really see you from here, but...",
+    "ok": true
+  }
+}

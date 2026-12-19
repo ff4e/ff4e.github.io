@@ -1,0 +1,26 @@
+{
+  "take": "9692060335",
+  "line": "sc-v-poskladat",
+  "scene": "task",
+  "recipe": "8b75f810d361",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 367809,
+  "tagged": "[solemnly] Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
+  "createdAt": "2026-12-07T13:41:42.577Z",
+  "cut": [
+    0,
+    7.89
+  ],
+  "dur": 7.85,
+  "check": {
+    "asr": "Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3bc21ea9a6",
+  "line": "pt2-v-nemohou0",
+  "scene": "picnic-a",
+  "recipe": "58ce4e9f790e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 113553,
+  "tagged": "[reassuring] I don't think they feel like harming us now.",
+  "createdAt": "2026-12-06T20:02:43.838Z",
+  "cut": [
+    6.37,
+    8.96
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "I don't think they feel like harming us now.",
+    "ok": true
+  }
+}

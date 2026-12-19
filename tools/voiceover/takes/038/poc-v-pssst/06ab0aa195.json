@@ -1,0 +1,26 @@
+{
+  "take": "06ab0aa195",
+  "line": "poc-v-pssst",
+  "scene": "prize@poc-v-pssst",
+  "recipe": "68650d755429",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 95019,
+  "tagged": "[whispers] Shhhh!",
+  "createdAt": "2026-12-06T21:46:24.935Z",
+  "cut": [
+    6.42,
+    7.68
+  ],
+  "dur": 1.08,
+  "check": {
+    "asr": "Shh.",
+    "ok": true
+  }
+}

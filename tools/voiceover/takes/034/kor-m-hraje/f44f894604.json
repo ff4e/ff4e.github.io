@@ -1,0 +1,26 @@
+{
+  "take": "f44f894604",
+  "line": "kor-m-hraje",
+  "scene": "octopus-a",
+  "recipe": "184a2e61dd20",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 766421,
+  "tagged": "[approvingly] Yeah, he's a great player.",
+  "createdAt": "2026-12-06T21:36:45.214Z",
+  "cut": [
+    2.4,
+    4.88
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "Yeah, he's a great player.",
+    "ok": true
+  }
+}

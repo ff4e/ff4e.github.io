@@ -1,0 +1,26 @@
+{
+  "take": "7cae6f9053",
+  "line": "ch-m-blik0",
+  "scene": "flicker",
+  "recipe": "a6e7f7a78d30",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 974992,
+  "tagged": "[complaining] All this flickering is making my eyes hurt.",
+  "createdAt": "2026-12-07T11:55:36.858Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 3.07,
+  "check": {
+    "asr": "All this flickering is making my eyes hurt.",
+    "ok": true
+  }
+}

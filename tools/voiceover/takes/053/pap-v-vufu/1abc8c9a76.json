@@ -1,0 +1,26 @@
+{
+  "take": "1abc8c9a76",
+  "line": "pap-v-vufu",
+  "scene": "steel",
+  "recipe": "3e718318952d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 892954,
+  "tagged": "[pointedly] Don't forget we're inside a flying saucer!",
+  "createdAt": "2026-12-07T11:50:54.357Z",
+  "cut": [
+    3.14,
+    5.99
+  ],
+  "dur": 2.74,
+  "check": {
+    "asr": "Don't forget we're inside a flying saucer!",
+    "ok": true
+  }
+}

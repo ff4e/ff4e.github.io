@@ -1,0 +1,26 @@
+{
+  "take": "b5efe40816",
+  "line": "odp-v-vtip",
+  "scene": "tap",
+  "recipe": "d7b8cc787641",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 37418,
+  "tagged": "[sarcastically] Another fine joke. Heh, heh.",
+  "createdAt": "2026-12-06T23:26:05.741Z",
+  "cut": [
+    2,
+    5.04
+  ],
+  "dur": 2.75,
+  "check": {
+    "asr": "Another fine joke. Heh heh.",
+    "ok": true
+  }
+}

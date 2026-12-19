@@ -1,0 +1,26 @@
+{
+  "take": "ca16eda0e0",
+  "line": "uts-m-tvorove",
+  "scene": "corals",
+  "recipe": "9b557e9d1c61",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 56358,
+  "tagged": "We're sure to find plenty of creatures to investigate there.",
+  "createdAt": "2026-12-06T19:57:26.888Z",
+  "cut": [
+    1.79,
+    5.16
+  ],
+  "dur": 3.27,
+  "check": {
+    "asr": "We're sure to find plenty of creatures to investigate there.",
+    "ok": true
+  }
+}

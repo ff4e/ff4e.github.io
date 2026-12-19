@@ -1,0 +1,26 @@
+{
+  "take": "d79595d972",
+  "line": "tru-m-zpochybnit",
+  "scene": "doubt",
+  "recipe": "8e5df7171d11",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 514205,
+  "tagged": "[pointedly] But I have cast doubt on it. This could confuse them.",
+  "createdAt": "2026-12-18T20:00:09.671Z",
+  "cut": [
+    2.76,
+    6.77
+  ],
+  "dur": 3.83,
+  "check": {
+    "asr": "But I have cast doubt on it. This could confuse them.",
+    "ok": true
+  }
+}

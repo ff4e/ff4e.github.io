@@ -1,0 +1,26 @@
+{
+  "take": "465f177a43",
+  "line": "k1-pap-vodprejskni",
+  "scene": "parrot-stare",
+  "recipe": "7d4303356e62",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 314099,
+  "tagged": "[snapping] Leave me alone and get lost!",
+  "createdAt": "2026-12-18T16:13:38.470Z",
+  "cut": [
+    0,
+    2.74
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "Leave me alone and get lost!",
+    "ok": true
+  }
+}

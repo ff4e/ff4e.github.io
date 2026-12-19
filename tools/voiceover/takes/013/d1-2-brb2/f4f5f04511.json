@@ -1,0 +1,26 @@
+{
+  "take": "f4f5f04511",
+  "line": "d1-2-brb2",
+  "scene": "stop-c",
+  "recipe": "211d53d5504d",
+  "model": "eleven_v4",
+  "speaker": "band-keys2",
+  "voiceVersion": 2,
+  "voiceId": "uEbe5uGpj2VYKB4bbH2o",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700311,
+  "tagged": "[exasperated] Oh, not again!",
+  "createdAt": "2026-12-04T21:04:31.988Z",
+  "cut": [
+    6.58,
+    8.87
+  ],
+  "dur": 2.32,
+  "check": {
+    "asr": "Oh, not again.",
+    "ok": true
+  }
+}

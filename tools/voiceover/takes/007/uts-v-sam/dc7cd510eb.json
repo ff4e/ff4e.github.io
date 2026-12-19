@@ -1,0 +1,26 @@
+{
+  "take": "dc7cd510eb",
+  "line": "uts-v-sam",
+  "scene": "sam",
+  "recipe": "31c4536342f8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 258681,
+  "tagged": "[calling out] I may need some help here.",
+  "createdAt": "2026-12-06T19:57:42.101Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.81,
+  "check": {
+    "asr": "I may need some help here.",
+    "ok": true
+  }
+}

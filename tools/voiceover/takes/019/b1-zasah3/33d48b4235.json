@@ -1,0 +1,26 @@
+{
+  "take": "33d48b4235",
+  "line": "b1-zasah3",
+  "scene": "match-3",
+  "recipe": "e4dbbb558178",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 866387,
+  "tagged": "[annoyed] Hit!",
+  "createdAt": "2026-12-04T23:37:20.534Z",
+  "cut": [
+    3.63,
+    4.62
+  ],
+  "dur": 0.8,
+  "check": {
+    "asr": "HIT!",
+    "ok": true
+  }
+}

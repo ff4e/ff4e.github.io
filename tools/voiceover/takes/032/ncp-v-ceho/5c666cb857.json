@@ -1,0 +1,26 @@
+{
+  "take": "5c666cb857",
+  "line": "ncp-v-ceho",
+  "scene": "coral-pun",
+  "recipe": "839d603c1c79",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 596803,
+  "tagged": "[confused] What?",
+  "createdAt": "2026-12-06T21:33:12.619Z",
+  "cut": [
+    2.49,
+    3.41
+  ],
+  "dur": 0.74,
+  "check": {
+    "asr": "What?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "7f50849774",
+  "line": "kuf-m-pravda",
+  "scene": "again",
+  "recipe": "40965dde4922",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154902,
+  "tagged": "[grudgingly] That's true...",
+  "createdAt": "2026-11-21T21:55:30.187Z",
+  "cut": [
+    6.33,
+    8.16
+  ],
+  "dur": 1.66,
+  "check": {
+    "asr": "That's true.",
+    "ok": true
+  }
+}

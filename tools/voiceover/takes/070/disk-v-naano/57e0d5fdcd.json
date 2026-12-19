@@ -1,0 +1,26 @@
+{
+  "take": "57e0d5fdcd",
+  "line": "disk-v-naano",
+  "scene": "laptop-b",
+  "recipe": "dc1a5619d397",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 304202,
+  "tagged": "[indignantly] No way. You may think it's fun, but after all that swimming, my fins are sore.",
+  "createdAt": "2026-12-07T13:38:18.210Z",
+  "cut": [
+    1.63,
+    7.25
+  ],
+  "dur": 5.47,
+  "check": {
+    "asr": "No way! You may think it's fun, but after all that swimming, my fins are sore.",
+    "ok": true
+  }
+}

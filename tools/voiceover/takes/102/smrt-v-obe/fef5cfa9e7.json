@@ -1,0 +1,26 @@
+{
+  "take": "fef5cfa9e7",
+  "line": "smrt-v-obe",
+  "scene": "x-obe",
+  "recipe": "abd6133ee831",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 609080,
+  "tagged": "[puzzled] But there is no parrot here!",
+  "createdAt": "2026-12-18T16:41:19.451Z",
+  "cut": [
+    2.68,
+    4.8
+  ],
+  "dur": 2.04,
+  "check": {
+    "asr": "But there is no parrot here.",
+    "ok": true
+  }
+}

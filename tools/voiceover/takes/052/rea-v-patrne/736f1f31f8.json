@@ -1,0 +1,26 @@
+{
+  "take": "736f1f31f8",
+  "line": "rea-v-patrne",
+  "scene": "rods-a",
+  "recipe": "df6c5f3eb309",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825401,
+  "tagged": "[confidently] They look like fuel rods or maybe control rods for the nuclear reactor.",
+  "createdAt": "2026-12-07T11:48:42.432Z",
+  "cut": [
+    2.01,
+    6.72
+  ],
+  "dur": 4.64,
+  "check": {
+    "asr": "They look like fuel rods, or maybe control rods for the nuclear reactor.",
+    "ok": true
+  }
+}

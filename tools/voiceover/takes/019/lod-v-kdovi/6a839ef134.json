@@ -1,0 +1,26 @@
+{
+  "take": "6a839ef134",
+  "line": "lod-v-kdovi",
+  "scene": "balls",
+  "recipe": "038ae4ac2445",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 158768,
+  "tagged": "[mysteriously] Who knows.",
+  "createdAt": "2026-12-06T20:03:48.729Z",
+  "cut": [
+    8.55,
+    10.05
+  ],
+  "dur": 1.43,
+  "check": {
+    "asr": "Who knows?",
+    "ok": true
+  }
+}

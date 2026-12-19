@@ -1,0 +1,26 @@
+{
+  "take": "620b6cc0e7",
+  "line": "bank-m-nesetkala",
+  "scene": "breeding",
+  "recipe": "2b8414f743d4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 145048,
+  "tagged": "[intrigued] I've never seen this kind of organism before.",
+  "createdAt": "2026-12-07T11:59:36.531Z",
+  "cut": [
+    0,
+    3
+  ],
+  "dur": 2.97,
+  "check": {
+    "asr": "I've never seen this kind of organism before.",
+    "ok": true
+  }
+}

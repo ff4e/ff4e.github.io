@@ -1,0 +1,26 @@
+{
+  "take": "65afaa6655",
+  "line": "bot-v-uveznen0",
+  "scene": "intro",
+  "recipe": "b767583d6710",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 732140,
+  "tagged": "[matter-of-factly] It's stuck among the amphoras.",
+  "createdAt": "2026-12-07T13:08:14.168Z",
+  "cut": [
+    1.96,
+    3.81
+  ],
+  "dur": 1.8,
+  "check": {
+    "asr": "It's stuck among the amphoras.",
+    "ok": true
+  }
+}

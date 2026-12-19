@@ -1,0 +1,26 @@
+{
+  "take": "5da7b2a6f4",
+  "line": "tru-v-truhla1",
+  "scene": "chest",
+  "recipe": "48c974b46b2a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 784980,
+  "tagged": "[encouragingly] Try pushing the lid.",
+  "createdAt": "2026-12-07T13:12:41.511Z",
+  "cut": [
+    7.3,
+    8.72
+  ],
+  "dur": 1.21,
+  "check": {
+    "asr": "Try pushing the lid.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "eaa93895ff",
+  "line": "zel-v-zmistnosti0",
+  "scene": "intro-a",
+  "recipe": "0927e23dcbfc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 586566,
+  "tagged": "[decisively] In any case we have to get it out of the room.",
+  "createdAt": "2026-12-06T21:42:27.745Z",
+  "cut": [
+    8.73,
+    11.52
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "In any case, we have to get it out of the room.",
+    "ok": true
+  }
+}

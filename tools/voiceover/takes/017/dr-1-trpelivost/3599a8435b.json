@@ -1,0 +1,26 @@
+{
+  "take": "3599a8435b",
+  "line": "dr-1-trpelivost",
+  "scene": "row-2",
+  "recipe": "7566463a56ca",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 555439,
+  "tagged": "[sagely] Patience is the sign of a true warrior.",
+  "createdAt": "2026-12-04T21:05:08.311Z",
+  "cut": [
+    8.79,
+    12.24
+  ],
+  "dur": 3.42,
+  "check": {
+    "asr": "Patience is the sign of a true warrior.",
+    "ok": true
+  }
+}

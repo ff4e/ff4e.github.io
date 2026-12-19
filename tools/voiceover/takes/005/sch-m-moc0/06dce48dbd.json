@@ -1,0 +1,26 @@
+{
+  "take": "06dce48dbd",
+  "line": "sch-m-moc0",
+  "scene": "moc0",
+  "recipe": "3e49b2815a92",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 61527,
+  "tagged": "[a little embarrassed] I'm sorry, I got a bit carried away.",
+  "createdAt": "2026-11-22T00:36:06.244Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "I'm sorry. I got a bit carried away.",
+    "ok": true
+  }
+}

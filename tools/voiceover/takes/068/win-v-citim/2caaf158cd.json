@@ -1,0 +1,26 @@
+{
+  "take": "2caaf158cd",
+  "line": "win-v-citim",
+  "scene": "bonus-b",
+  "recipe": "2909de6b8c27",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860777,
+  "tagged": "[defiantly] So we'll go on strike. Personally, I fully sympathize with the bigger fish inside.",
+  "createdAt": "2026-12-07T13:26:23.843Z",
+  "cut": [
+    2.9,
+    8.29
+  ],
+  "dur": 5.24,
+  "check": {
+    "asr": "So we'll go on strike. Personally, I fully sympathize with the bigger fish inside.",
+    "ok": true
+  }
+}

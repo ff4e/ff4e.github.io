@@ -1,0 +1,27 @@
+{
+  "take": "5205bda085",
+  "line": "1st-m-navod4",
+  "scene": "tutorial",
+  "recipe": "3a9e1fbb7daa",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2001,
+  "tagged": "[animated, enthusiastic] Or you can control us with the mouse -- left-click somewhere and...",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    11.56,
+    15.74
+  ],
+  "dur": 4.09,
+  "check": {
+    "asr": "Or you can control us with the mouse! Left click somewhere and...",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

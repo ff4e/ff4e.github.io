@@ -1,0 +1,26 @@
+{
+  "take": "9a12137bdc",
+  "line": "sl-v-nechme",
+  "scene": "admire",
+  "recipe": "fcc65252e4c8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 856354,
+  "tagged": "[dreamily] Leave me alone. I'm admiring the classic beauty of this temple.",
+  "createdAt": "2026-12-06T20:07:00.906Z",
+  "cut": [
+    0,
+    4.8
+  ],
+  "dur": 4.82,
+  "check": {
+    "asr": "Leave me alone. I'm admiring the classic beauty of this temple.",
+    "ok": true
+  }
+}

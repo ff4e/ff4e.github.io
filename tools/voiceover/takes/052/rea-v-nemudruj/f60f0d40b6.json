@@ -1,0 +1,26 @@
+{
+  "take": "f60f0d40b6",
+  "line": "rea-v-nemudruj",
+  "scene": "push",
+  "recipe": "0075a6baee9f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933416,
+  "tagged": "[impatiently] Less talk. Just push the rods in.",
+  "createdAt": "2026-12-07T11:49:19.637Z",
+  "cut": [
+    3.48,
+    6.08
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "Less talk. Just push the rods in.",
+    "ok": true
+  }
+}
