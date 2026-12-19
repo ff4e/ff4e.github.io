@@ -1,7 +1,8 @@
 # Deploy the public Web build to GitHub Pages.
 #
 # Runs when a version tag (v*) is pushed, and on demand (workflow_dispatch).
-# Builds the Vite site, stages the runtime assets from public/ into dist/ (vite is
+# Builds the Vite site, builds the English voice packages from tools/voiceover/takes,
+# stages the runtime assets from public/ into dist/ (vite is
 # configured with copyPublicDir:false), then publishes dist/ to GitHub Pages.
 #
 # Requires (set once, by a maintainer):
@@ -44,6 +45,14 @@ jobs:
         env:
           # Baked in at build time; empty when the secret is unset -> no beacon.
           VITE_CF_BEACON_TOKEN: ${{ secrets.CF_BEACON_TOKEN }}
+      # The English voice-over (?voice=en) is built from the committed takes in
+      # tools/voiceover/takes into public/data/Sound/en/, never committed itself.
+      # ffmpeg is the only tool it needs.
+      - name: Build the English voice packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm run build:voices-en > /tmp/voices-en.log || { cat /tmp/voices-en.log; exit 1; }
+          ls public/data/Sound/en/*.ffs2 | wc -l
       - name: Stage assets into dist/
         run: node tools/stage-pages-assets.mjs
       - uses: actions/configure-pages@v5
