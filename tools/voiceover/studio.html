@@ -244,4 +244,14 @@ document.addEventListener('keydown', (e) => {
   else if (k === '=' || k === '+') gain(1);
 });
 (async () => { await loadRooms(); st.room = st.rooms[0]?.room; if (st.room) await loadLines(); })();
+// Acoustics or Voices changed in another tab: measure again (cheap where nothing changed) and swap the meters in.
+window.addEventListener('focus', async () => {
+  const room = st.room, fresh = {};
+  for (const l of st.lines) {
+    try { fresh[l.line] = await api(`/api/level?room=${room}&line=${l.line}`); } catch { fresh[l.line] = { en: null, cz: null }; }
+    if (st.room !== room) return;
+  }
+  st.levels = fresh;
+  paintLevels();
+});
 </script>
