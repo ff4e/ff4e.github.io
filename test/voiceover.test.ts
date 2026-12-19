@@ -5,7 +5,13 @@ import { spokenWords } from '../tools/voiceover/lib/studio.js';
 import { lineRecipe, lineState, needsGeneration } from '../tools/voiceover/lib/recipe.js';
 import type { Cast, RoomScript, TakeMeta } from '../tools/voiceover/lib/types.js';
 import { matchesText } from '../tools/voiceover/lib/whisper.js';
-import { retag } from '../tools/voiceover/lib/english.js';
+import { REVIEWED_TABLE_PATH, retag, reviewedTableSource } from '../tools/voiceover/lib/english.js';
+import { scriptedRooms } from '../tools/voiceover/lib/store.js';
+import { pkgFile, pkgId } from '../tools/voiceover/lib/types.js';
+import { REVIEWED_ENGLISH } from '../src/data/reviewedEnglishText.js';
+import { withReviewedEnglish } from '../src/data/reviewedEnglish.js';
+import { parseFft } from '../src/data/fft.js';
+import { readFileSync } from 'node:fs';
 import { applyPost, postFor } from '../tools/voiceover/lib/reverb.js';
 import { speechLevel } from '../tools/voiceover/lib/audio.js';
 
@@ -244,5 +250,23 @@ describe('voice-over room acoustics', () => {
     expect(postFor(c, s, 'big', 'a').gainDb).toBe(5.5);
     expect(postFor(c, s, 'big', 'c').gainDb).toBe(4);
     expect(postFor(c, s, 'small', 'b').gainDb).toBeUndefined();
+  });
+});
+
+describe('reviewed English subtitles', () => {
+  it('the game table is english.json as it stands (regenerate with `npm run vo -- subtitles`)', () => {
+    expect(readFileSync(REVIEWED_TABLE_PATH, 'utf8')).toBe(reviewedTableSource());
+  });
+  it('every reviewed line reads back from its patched package, and nothing else changes', () => {
+    for (const room of scriptedRooms()) {
+      const fft = new Uint8Array(readFileSync(pkgFile(room, 'fft')));
+      const table = REVIEWED_ENGLISH[pkgId(room)] ?? {};
+      const before = parseFft(fft), after = parseFft(withReviewedEnglish(pkgId(room), fft));
+      after.forEach((e, i) => {
+        const lead = /^ */.exec(before[i]!.en.text)![0];
+        expect(e.en.text).toBe(e.name in table ? lead + table[e.name] : before[i]!.en.text);
+        expect([e.name, e.cz.text, e.delka, e.en.color]).toEqual([before[i]!.name, before[i]!.cz.text, before[i]!.delka, before[i]!.en.color]);
+      });
+    }
   });
 });

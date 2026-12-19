@@ -128,8 +128,8 @@
     "1st-m-nechtoho": {
       "speaker": "small",
       "cz": "Už toho nech, to mu řekneme v příští místnosti.",
-      "text": "Oh, stop it. We'll tell them in the next level.",
-      "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell them in the next level.",
+      "text": "Oh, stop it. We'll tell the player in the next level.",
+      "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell the player in the next level.",
       "czSec": 3.59,
       "note": "Czech: quiet (z -1.4), fast: cuts him off, conspiratorial",
       "gainDb": 4

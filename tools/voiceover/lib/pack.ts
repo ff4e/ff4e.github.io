@@ -50,7 +50,7 @@ function supplementFft(fft: Buffer, lengths: Readonly<Record<string, number>>): 
 /** Text as the voice says it, in the FFT's own characters: ASCII, ` for an apostrophe or closing quote, " for an ellipsis. */
 export const fftText = (s: string): string => s.replace(/\.\.\.|\u2026/g, '"').replace(/['\u2019\u201d]/g, '`').replace(/[\u2018\u201c]/g, "'");
 /** Wording only, so a subtitle is replaced only where the words changed, not its quote style. */
-const words = (s: string): string => s.replace(/["`'\u2018\u2019\u201c\u201d\u2026.]/g, '').replace(/\s+/g, ' ').trim();
+export const words = (s: string): string => s.replace(/["`'\u2018\u2019\u201c\u201d\u2026.]/g, '').replace(/\s+/g, ' ').trim();
 
 export function packRoom(room: number): { english: number; czech: number; file: string; subtitles: number } {
   keepSelected(room); // the committed takes follow what the game is given

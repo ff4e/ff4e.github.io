@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { parseFft } from '../src/data/fft.js';
-import { englishVoicesRequested, fetchEnglishVoices, withSubtitles, withVoiceLengths } from '../src/audio/voiceLanguage.js';
+import { englishVoicesRequested, fetchEnglishVoices, withVoiceLengths } from '../src/audio/voiceLanguage.js';
+import { withSubtitles } from '../src/data/reviewedEnglish.js';
 import { boostVoices, VOICE_BOOST_DB } from '../src/audio/voiceBoost.js';
 
 describe('temporary English voice switch', () => {
@@ -22,12 +23,12 @@ describe('temporary English voice switch', () => {
     expect(parseFft(fft)).toEqual(before); // the original bytes are untouched
   });
 
-  it('swaps the English subtitle of named lines, keeping their colour and everything else', () => {
+  it('swaps the English subtitle of named lines, keeping their colour, the 1998 lead-in and everything else', () => {
     const fft = new Uint8Array(readFileSync('public/data/Title/001.fft'));
     const before = parseFft(fft);
     const patched = parseFft(withSubtitles(fft, { '1st-m-cotobylo': 'What was `that`"', 'not-a-line': 'x' }));
     const changed = patched.filter((e, i) => e.en.text !== before[i]!.en.text);
-    expect(changed.map((e) => [e.name, e.en.text])).toEqual([['1st-m-cotobylo', 'What was `that`"']]);
+    expect(changed.map((e) => [e.name, e.en.raw])).toEqual([['1st-m-cotobylo', 'M: What was `that`"']]); // the 1998 lead-in kept
     expect(changed[0]!.en.color).toBe(before.find((e) => e.name === '1st-m-cotobylo')!.en.color);
     expect(patched.map((e) => [e.name, e.cz.text, e.delka])).toEqual(before.map((e) => [e.name, e.cz.text, e.delka]));
   });
