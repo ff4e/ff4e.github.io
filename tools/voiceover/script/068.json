@@ -128,7 +128,8 @@
       "text": "No animation...",
       "tagged": "[wistfully] No animation...",
       "czSec": 1.99,
-      "note": "A back-and-forth list. Czech: low (z -1), slow: wistful"
+      "note": "A back-and-forth list. Czech: low (z -1), slow: wistful",
+      "gainDb": 2
     },
     "win-m-nic1": {
       "speaker": "small",
@@ -136,7 +137,8 @@
       "text": "No talking...",
       "tagged": "[flatly] No talking...",
       "czSec": 2.03,
-      "note": "Czech: very narrow (z -1.7, a monotone), loud (z +1.4): flat"
+      "note": "Czech: very narrow (z -1.7, a monotone), loud (z +1.4): flat",
+      "gainDb": 3
     },
     "win-v-nic2": {
       "speaker": "big",
@@ -144,7 +146,8 @@
       "text": "No music...",
       "tagged": "[mournfully] No music...",
       "czSec": 1.63,
-      "note": "Czech: high (z +1.4), slow (z -1.8): mournful"
+      "note": "Czech: high (z +1.4), slow (z -1.8): mournful",
+      "gainDb": 3
     },
     "win-m-nic3": {
       "speaker": "small",
@@ -152,7 +155,8 @@
       "text": "Only a beep from time to time...",
       "tagged": "[dryly] Only a beep from time to time...",
       "czSec": 2.37,
-      "note": "Czech: low (z -1.3): dry"
+      "note": "Czech: low (z -1.3): dry",
+      "gainDb": 2
     },
     "win-v-hav": {
       "speaker": "big",
@@ -192,7 +196,8 @@
       "text": "You are right. They are locked in there, poor souls.",
       "tagged": "[sadly] You are right. They are locked in there, poor souls.",
       "czSec": 3.54,
-      "note": "Czech: narrow (z -1.2), slow (z -1.1), a pause: sad"
+      "note": "Czech: narrow (z -1.2), slow (z -1.1), a pause: sad",
+      "gainDb": 3
     },
     "win-v-osvobodit": {
       "speaker": "big",
@@ -224,7 +229,8 @@
       "text": "You're right. I can imagine how the smaller one feels, too.",
       "tagged": "[sympathetically] You're right. I can imagine how the smaller one feels, too.",
       "czSec": 3.76,
-      "note": "Czech: low (z -1.5): sympathetic"
+      "note": "Czech: low (z -1.5): sympathetic",
+      "gainDb": 2
     },
     "win-v-nehrajem": {
       "speaker": "big",

@@ -8,7 +8,8 @@
       "text": "Looks like a research bathyscaph.",
       "tagged": "[interested] Looks like a research bathyscaph.",
       "czSec": 2.88,
-      "note": "Czech: high (z +1.4), loud, fast: interested"
+      "note": "Czech: high (z +1.4), loud, fast: interested",
+      "gainDb": 1
     },
     "bat-m-mikro": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "A nice microscope.",
       "tagged": "A nice microscope.",
       "czSec": 1.97,
-      "note": "Czech: low, narrow range (z -1.4), slow: plain, no tag"
+      "note": "Czech: low, narrow range (z -1.4), slow: plain, no tag",
+      "gainDb": 2
     },
     "bat-v-zved0": {
       "speaker": "big",
@@ -48,7 +50,8 @@
       "text": "Now for some peace and quiet.",
       "tagged": "[with relief] Now for some peace and quiet.",
       "czSec": 1.58,
-      "note": "Czech: low (z -1.2), quiet (z -1.6), fast: relieved once the alarm stops"
+      "note": "Czech: low (z -1.2), quiet (z -1.6), fast: relieved once the alarm stops",
+      "gainDb": 1
     },
     "bat-m-sluch": {
       "speaker": "small",
@@ -112,7 +115,8 @@
       "text": "Just tell me if you want me to move away.",
       "tagged": "[quietly] Just tell me if you want me to move away.",
       "czSec": 2.62,
-      "note": "Czech: quietest of his (z -1.8): quiet"
+      "note": "Czech: quietest of his (z -1.8): quiet",
+      "gainDb": 4
     },
     "bat-p-0": {
       "speaker": "snail-brother",

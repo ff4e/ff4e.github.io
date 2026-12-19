@@ -9,7 +9,8 @@
       "tagged": "[croaking] Crrruel, crrruel, crrruel Captain Silverrrr...",
       "czSec": 4.1,
       "note": "Parrot. Czech: raspy, mostly unvoiced, very wide (~37 st), slow: a croaked chant",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": -2
     },
     "k1-pap-karamba": {
       "speaker": "silver-parrot",
@@ -27,7 +28,8 @@
       "tagged": "[muttering] Crrruel Captain Silverrrr...",
       "czSec": 2.25,
       "note": "Parrot. Czech: low, quiet (z -1.3): muttered",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 5
     },
     "k1-pap-drahokamy": {
       "speaker": "silver-parrot",
@@ -45,7 +47,8 @@
       "tagged": "[grumpily] Good grrrief!",
       "czSec": 1.16,
       "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 2
     },
     "k1-pap-drahousek": {
       "speaker": "silver-parrot",
@@ -72,7 +75,8 @@
       "tagged": "[smugly] That's betterrr!",
       "czSec": 1.27,
       "note": "Parrot, when the fish looks away again. Czech: quiet (z -1.4): smug",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 3
     },
     "k1-pap-prcice": {
       "speaker": "silver-parrot",
@@ -116,7 +120,8 @@
       "tagged": "[snidely] You'rrre too fat to make it thrrrrough.",
       "czSec": 2.22,
       "note": "Parrot, to the big fish at the gap. Czech: even: snide",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 1
     },
     "k1-pap-sucharek": {
       "speaker": "silver-parrot",
@@ -190,7 +195,8 @@
       "text": "Thanks.",
       "tagged": "[gratefully] Thanks.",
       "czSec": 1.24,
-      "note": "Czech: slow, narrow: grateful"
+      "note": "Czech: slow, narrow: grateful",
+      "gainDb": 4
     },
     "k1-v-radose": {
       "speaker": "big",
@@ -254,7 +260,8 @@
       "text": "Whoever lived here sure was weird.",
       "tagged": "[wryly] Whoever lived here sure was weird.",
       "czSec": 2.68,
-      "note": "Czech: low for her: wry"
+      "note": "Czech: low for her: wry",
+      "gainDb": 1
     },
     "k1-v-proc": {
       "speaker": "big",
@@ -286,7 +293,8 @@
       "text": "You think so?",
       "tagged": "[uneasily] You think so?",
       "czSec": 1.1,
-      "note": "Czech: low (z -1.7), very quiet (z -2.8), slow: uneasy"
+      "note": "Czech: low (z -1.7), very quiet (z -2.8), slow: uneasy",
+      "gainDb": 3
     },
     "k1-v-citis": {
       "speaker": "big",
@@ -302,7 +310,8 @@
       "text": "Where do you see the cradle?",
       "tagged": "[puzzled] Where do you see the cradle?",
       "czSec": 1.89,
-      "note": "Czech: high (z +1): puzzled"
+      "note": "Czech: high (z +1): puzzled",
+      "gainDb": 1
     },
     "k1-v-cit": {
       "speaker": "big",

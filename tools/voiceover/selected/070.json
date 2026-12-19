@@ -107,7 +107,8 @@
   "disk-v-pozor": {
     "take": "500b4a02ec",
     "recipe": "56badda97686",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:00.648Z"
   },
   "disk-v-tady": {
     "take": "61bea03198",
@@ -142,41 +143,49 @@
   "disk-x-au0": {
     "take": "d62004775f",
     "recipe": "b7187cf9c253",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-au1": {
     "take": "d62004775f",
     "recipe": "7f91705e1e05",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-au2": {
     "take": "d62004775f",
     "recipe": "9a21c20bcf7a",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-jejda0": {
     "take": "ecc26966b8",
     "recipe": "859c1b0d42b6",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-jejda1": {
     "take": "ecc26966b8",
     "recipe": "ca059286e501",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-mazany": {
     "take": "ecc26966b8",
     "recipe": "7c256f2558e8",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-nepohnes": {
     "take": "d510e9c550",
     "recipe": "57c428615de7",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   },
   "disk-x-uzne": {
     "take": "fdcbf096b8",
     "recipe": "9dac8d7f9a7c",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:59:06.862Z"
   }
 }

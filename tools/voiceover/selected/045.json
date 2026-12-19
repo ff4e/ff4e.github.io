@@ -68,7 +68,11 @@
   "k1-pap-3xkruty": {
     "take": "a33e395e1a",
     "recipe": "5e760a45d4c5",
-    "auto": true
+    "auto": true,
+    "retake": {
+      "note": "another take (studio)",
+      "at": "2026-12-19T00:45:17.223Z"
+    }
   },
   "k1-pap-drahokamy": {
     "take": "f53e963138",
@@ -123,7 +127,8 @@
   "k1-pap-sakris": {
     "take": "79cbd607eb",
     "recipe": "aeca23f94e9b",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:44:23.418Z"
   },
   "k1-pap-sestlustej": {
     "take": "ca5db8b6cd",
@@ -143,7 +148,8 @@
   "k1-pap-vodprejskni": {
     "take": "465f177a43",
     "recipe": "7d4303356e62",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:44:23.418Z"
   },
   "k1-v-bedna": {
     "take": "f84d1635dd",

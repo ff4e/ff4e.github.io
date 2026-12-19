@@ -40,7 +40,8 @@
       "text": "That's awful. They look like they're still alive.",
       "tagged": "[shuddering] That's awful. They look like they're still alive.",
       "czSec": 3.41,
-      "note": "Czech: low for her (z -1), wide range, slow, a pause: horrified"
+      "note": "Czech: low for her (z -1), wide range, slow, a pause: horrified",
+      "gainDb": 6
     },
     "d1-1-hudba0": {
       "speaker": "band-keys",
@@ -72,7 +73,8 @@
       "text": "Oh, no!",
       "tagged": "[groaning] Oh, no!",
       "czSec": 1.9,
-      "note": "Czech: low, loud (z +1.4), slow: a groan"
+      "note": "Czech: low, loud (z +1.4), slow: a groan",
+      "gainDb": 2
     },
     "d1-2-brb1": {
       "speaker": "band-keys2",
@@ -80,7 +82,8 @@
       "text": "Again?",
       "tagged": "[wearily] Again?",
       "czSec": 2.09,
-      "note": "Czech: quiet, flat (1.2 st), slow: weary"
+      "note": "Czech: quiet, flat (1.2 st), slow: weary",
+      "gainDb": 4
     },
     "d1-2-brb2": {
       "speaker": "band-keys2",
@@ -88,7 +91,8 @@
       "text": "Oh, not again!",
       "tagged": "[exasperated] Oh, not again!",
       "czSec": 2.33,
-      "note": "Czech: wide range (z +1.4), fast: exasperated"
+      "note": "Czech: wide range (z +1.4), fast: exasperated",
+      "gainDb": 4
     },
     "d1-3-brb0": {
       "speaker": "band-whistler",

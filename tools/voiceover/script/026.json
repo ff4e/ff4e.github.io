@@ -16,7 +16,8 @@
       "text": "Poor crab!",
       "tagged": "[pityingly] Poor crab!",
       "czSec": 2.21,
-      "note": "Czech: very high (401 Hz, z +1.4), flat, loud, slow: pity for the dancing crab"
+      "note": "Czech: very high (401 Hz, z +1.4), flat, loud, slow: pity for the dancing crab",
+      "gainDb": 7
     },
     "ves-v-vyp": {
       "speaker": "big",
@@ -48,7 +49,8 @@
       "text": "Thank you, player. We couldn't bear it any longer.",
       "tagged": "[gratefully] Thank you, player. We couldn't bear it any longer.",
       "czSec": 3.69,
-      "note": "Czech: a huge range (26 st), fast: grateful"
+      "note": "Czech: a huge range (26 st), fast: grateful",
+      "gainDb": 3
     },
     "ves-v-stejne": {
       "speaker": "big",

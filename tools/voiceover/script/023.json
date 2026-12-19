@@ -80,7 +80,8 @@
       "text": "Such a waste!",
       "tagged": "[regretfully] Such a waste!",
       "czSec": 1.75,
-      "note": "Czech: flat (2 st), short: regretful"
+      "note": "Czech: flat (2 st), short: regretful",
+      "gainDb": 4
     },
     "sl-v-pust": {
       "speaker": "big",
@@ -88,7 +89,8 @@
       "text": "And now ease it down, carefully.",
       "tagged": "[quietly] And now ease it down, carefully.",
       "czSec": 1.67,
-      "note": "Czech: low (z -1.1), flat (z -1.6), quiet: careful instructions"
+      "note": "Czech: low (z -1.1), flat (z -1.6), quiet: careful instructions",
+      "gainDb": 3
     },
     "sl-v-barbarka": {
       "speaker": "big",

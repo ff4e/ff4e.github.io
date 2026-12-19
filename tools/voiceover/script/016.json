@@ -24,7 +24,8 @@
       "text": "That's little consolation.",
       "tagged": "[flatly] That's little consolation.",
       "czSec": 2.22,
-      "note": "Czech: high, very narrow range (z -1.9), loud: flat"
+      "note": "Czech: high, very narrow range (z -1.9), loud: flat",
+      "gainDb": 3
     },
     "sv-v-chtel": {
       "speaker": "big",
@@ -32,7 +33,8 @@
       "text": "Come to think of it, I've always wanted to see the inside of a tank.",
       "tagged": "[thoughtfully] Come to think of it, I've always wanted to see the inside of a tank.",
       "czSec": 3.41,
-      "note": "Czech: his lowest (z -2.1), quiet (z -1.6), wide range: musing"
+      "note": "Czech: his lowest (z -2.1), quiet (z -1.6), wide range: musing",
+      "gainDb": 2
     },
     "sv-m-doscasu": {
       "speaker": "small",
@@ -88,7 +90,8 @@
       "text": "Sounds likely.",
       "tagged": "[grudgingly] Sounds likely.",
       "czSec": 1.67,
-      "note": "Czech: low (z -1.8), quiet, fast: grudging"
+      "note": "Czech: low (z -1.8), quiet, fast: grudging",
+      "gainDb": 6
     },
     "sv-m-munice": {
       "speaker": "small",
@@ -96,7 +99,8 @@
       "text": "Do you think this ammunition is still live?",
       "tagged": "[a little worried] Do you think this ammunition is still live?",
       "czSec": 2.74,
-      "note": "Czech: wide range: worried"
+      "note": "Czech: wide range: worried",
+      "gainDb": 1
     },
     "sv-v-nevim": {
       "speaker": "big",

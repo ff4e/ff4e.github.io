@@ -16,7 +16,8 @@
       "text": "Yes!",
       "tagged": "[happily] Yes!",
       "czSec": 1.79,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 1
     },
     "jo-m-2": {
       "speaker": "small",
@@ -24,7 +25,8 @@
       "text": "Great!",
       "tagged": "[delighted] Great!",
       "czSec": 1.58,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 1
     },
     "jo-m-3": {
       "speaker": "small",
@@ -32,7 +34,8 @@
       "text": "Mm-hmm!",
       "tagged": "[contented hum] Mm-hmm!",
       "czSec": 1.6,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 2
     },
     "jo-m-4": {
       "speaker": "small",
@@ -40,7 +43,8 @@
       "text": "Nice!",
       "tagged": "[pleased] Nice!",
       "czSec": 1.82,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 1
     },
     "jo-v-0": {
       "speaker": "big",
@@ -48,7 +52,8 @@
       "text": "Yeah!",
       "tagged": "[cheerfully] Yeah!",
       "czSec": 1.54,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 1
     },
     "jo-v-1": {
       "speaker": "big",
@@ -56,7 +61,8 @@
       "text": "Splendid!",
       "tagged": "[pleased] Splendid!",
       "czSec": 1.76,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 1
     },
     "jo-v-2": {
       "speaker": "big",
@@ -64,7 +70,8 @@
       "text": "Perfect.",
       "tagged": "[satisfied] Perfect.",
       "czSec": 1.79,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 3
     },
     "jo-v-3": {
       "speaker": "big",
@@ -72,7 +79,8 @@
       "text": "There we go.",
       "tagged": "[excitingly] There we go.",
       "czSec": 1.83,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs). | 2026-12-18 studio: tags \"[dryly] There we go.\" -> \"[excitingly] There we go.\""
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs). | 2026-12-18 studio: tags \"[dryly] There we go.\" -> \"[excitingly] There we go.\"",
+      "gainDb": 1
     },
     "jo-v-4": {
       "speaker": "big",
@@ -80,7 +88,8 @@
       "text": "That was really pretty good.",
       "tagged": "[contentedly] That was really pretty good.",
       "czSec": 3.36,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": 3
     }
   },
   "scenes": [

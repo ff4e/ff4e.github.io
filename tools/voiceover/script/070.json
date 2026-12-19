@@ -16,7 +16,8 @@
       "text": "Do you think this is it?",
       "tagged": "[doubtfully] Do you think this is it?",
       "czSec": 2,
-      "note": "Czech: high, quiet (z -1.3): doubtful"
+      "note": "Czech: high, quiet (z -1.3): doubtful",
+      "gainDb": 2
     },
     "disk-m-vejit": {
       "speaker": "small",
@@ -208,7 +209,8 @@
       "text": "That was smart!",
       "tagged": "[grudgingly] That was smart!",
       "czSec": 2.44,
-      "note": "Czech: a grudging compliment"
+      "note": "Czech: a grudging compliment",
+      "gainDb": 3
     },
     "disk-x-jejda0": {
       "speaker": "disk-cockroach",
@@ -224,7 +226,8 @@
       "text": "Darn!",
       "tagged": "[muttering] Darn!",
       "czSec": 1.53,
-      "note": "Czech: very quiet (z -2): muttered"
+      "note": "Czech: very quiet (z -2): muttered",
+      "gainDb": 7
     },
     "disk-x-au0": {
       "speaker": "disk-cockroach",
@@ -256,7 +259,8 @@
       "text": "Leave me alone!",
       "tagged": "[grumpily] Leave me alone!",
       "czSec": 2.5,
-      "note": "Czech: quick (z +1.4): grumpy"
+      "note": "Czech: quick (z +1.4): grumpy",
+      "gainDb": -2
     }
   },
   "scenes": [

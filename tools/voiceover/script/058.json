@@ -32,7 +32,8 @@
       "text": "And what was that reactor for?",
       "tagged": "[curious] And what was that reactor for?",
       "czSec": 2.41,
-      "note": "Czech: high (z +1.1), loud (z +1.5): curious"
+      "note": "Czech: high (z +1.1), loud (z +1.5): curious",
+      "gainDb": 3
     },
     "poh-v-automat": {
       "speaker": "big",
@@ -88,7 +89,8 @@
       "text": "As far as I can see, it is composed of six parts.",
       "tagged": "[carefully] As far as I can see, it is composed of six parts.",
       "czSec": 4.2,
-      "note": "Czech: a little wide, a pause: looking carefully"
+      "note": "Czech: a little wide, a pause: looking carefully",
+      "gainDb": 2
     },
     "poh-v-klec": {
       "speaker": "big",
@@ -160,7 +162,8 @@
       "text": "I have a feeling those two had an argument.",
       "tagged": "[quietly] I have a feeling those two had an argument.",
       "czSec": 3.26,
-      "note": "About the two aliens. Czech: low (z -1.2), flat, very quiet (z -1.7): hushed"
+      "note": "About the two aliens. Czech: low (z -1.2), flat, very quiet (z -1.7): hushed",
+      "gainDb": 8
     },
     "poh-v-setkani": {
       "speaker": "big",

@@ -40,7 +40,8 @@
       "text": "Shhh, he could hear us.",
       "tagged": "[whispering] Shhh, he could hear us.",
       "czSec": 2.71,
-      "note": "Czech: narrow (z -1.4), quiet (z -1.6), slow (z -1.3), a pause after the hush: whispered"
+      "note": "Czech: narrow (z -1.4), quiet (z -1.6), slow (z -1.3), a pause after the hush: whispered",
+      "gainDb": 6
     },
     "z-m-netusi": {
       "speaker": "small",
@@ -98,7 +99,8 @@
       "tagged": "one,",
       "czSec": 1.02,
       "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
-      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 12
     },
     "z-c-2": {
       "speaker": "fdto-boss",
@@ -116,7 +118,8 @@
       "tagged": "three,",
       "czSec": 0.96,
       "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
-      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 10
     },
     "z-c-4": {
       "speaker": "fdto-boss",
@@ -296,7 +299,8 @@
       "tagged": "fifty,",
       "czSec": 1.19,
       "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
-      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 3
     },
     "z-c-60": {
       "speaker": "fdto-boss",
@@ -305,7 +309,8 @@
       "tagged": "sixty,",
       "czSec": 1.42,
       "note": "Hour count, one word-token: zaver.ts talks the tokens one after another (talker 10) after \"z-c-konkretne\"; the subtitle sits on z-c-hodin.",
-      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game"
+      "ownText": "a token of the spoken hour count: the subtitle \"@ hours\" is spliced by the game",
+      "gainDb": 4
     },
     "z-c-70": {
       "speaker": "fdto-boss",

@@ -8,7 +8,8 @@
       "text": "Doesn't this duck look suspicious to you?",
       "tagged": "[suspiciously] Doesn't this duck look suspicious to you?",
       "czSec": 3.76,
-      "note": "Czech: quiet (z -1.4): suspicious, half to himself"
+      "note": "Czech: quiet (z -1.4): suspicious, half to himself",
+      "gainDb": 3
     },
     "odp-m-zda0": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "I think it looks dumb.",
       "tagged": "[flatly] I think it looks dumb.",
       "czSec": 2.81,
-      "note": "Czech: low (z -1.3), very narrow: flat"
+      "note": "Czech: low (z -1.3), very narrow: flat",
+      "gainDb": 4
     },
     "odp-m-zda1": {
       "speaker": "small",
@@ -24,7 +26,8 @@
       "text": "I think it looks inflatable.",
       "tagged": "[matter-of-fact] I think it looks inflatable.",
       "czSec": 2.65,
-      "note": "Czech: high (z +1.7), narrow: matter-of-fact"
+      "note": "Czech: high (z +1.7), narrow: matter-of-fact",
+      "gainDb": 1
     },
     "odp-v-snehulak": {
       "speaker": "big",

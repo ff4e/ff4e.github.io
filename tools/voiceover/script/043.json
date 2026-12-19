@@ -56,7 +56,8 @@
       "text": "This is a pile of garbage.",
       "tagged": "[glumly] This is a pile of garbage.",
       "czSec": 1.89,
-      "note": "Czech: low (z -1.8), very narrow: glum"
+      "note": "Czech: low (z -1.8), very narrow: glum",
+      "gainDb": 5
     },
     "sm-m-kramy1": {
       "speaker": "small",
@@ -64,7 +65,8 @@
       "text": "This must be the wreck of a junk shop.",
       "tagged": "[wryly] This must be the wreck of a junk shop.",
       "czSec": 2.54,
-      "note": "Czech: low, wide (z +1.6): wry"
+      "note": "Czech: low, wide (z +1.6): wry",
+      "gainDb": 3
     },
     "sm-v-kramy2": {
       "speaker": "big",
@@ -80,7 +82,8 @@
       "text": "There is so much filth here.",
       "tagged": "[grumbling] There is so much filth here.",
       "czSec": 1.75,
-      "note": "Czech: quick (z +1.4): grumbling"
+      "note": "Czech: quick (z +1.4): grumbling",
+      "gainDb": 2
     },
     "sm-v-lod": {
       "speaker": "big",
@@ -88,7 +91,8 @@
       "text": "Can you see that boat?",
       "tagged": "[quietly] Can you see that boat?",
       "czSec": 1.52,
-      "note": "Czech: very quiet (z -2.1), narrow (z -1.5): quiet"
+      "note": "Czech: very quiet (z -2.1), narrow (z -1.5): quiet",
+      "gainDb": 4
     },
     "sm-m-dedek": {
       "speaker": "small",
@@ -176,7 +180,8 @@
       "text": "I am jogging to lose weight, you fools!",
       "tagged": "[panting, indignant] I am jogging to lose weight, you fools!",
       "czSec": 5.25,
-      "note": "Czech: a woman, 185 Hz, slow (2.3 syl/s), even: out of breath and indignant"
+      "note": "Czech: a woman, 185 Hz, slow (2.3 syl/s), even: out of breath and indignant",
+      "gainDb": -3
     }
   },
   "scenes": [

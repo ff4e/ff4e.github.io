@@ -73,7 +73,8 @@
       "text": "Say something.",
       "tagged": "[worried] Say something.",
       "czSec": 1.95,
-      "note": "Czech: high (z +1.6), slow: worried"
+      "note": "Czech: high (z +1.6), slow: worried",
+      "gainDb": 5
     },
     "ch-m-tady0": {
       "speaker": "small",
@@ -81,7 +82,8 @@
       "text": "Here.",
       "tagged": "[timidly] Here.",
       "czSec": 1.13,
-      "note": "Czech: very high (z +2), quiet (z -1.8), narrow: timid"
+      "note": "Czech: very high (z +2), quiet (z -1.8), narrow: timid",
+      "gainDb": 4
     },
     "ch-m-tady1": {
       "speaker": "small",
@@ -105,7 +107,8 @@
       "text": "Where are you? I'm scared...",
       "tagged": "[fearfully] Where are you? I'm scared...",
       "czSec": 3.2,
-      "note": "Czech: slow (z -1.6), a long pause: fearful"
+      "note": "Czech: slow (z -1.6), a long pause: fearful",
+      "gainDb": 4
     },
     "ch-m-bojim1": {
       "speaker": "small",
@@ -113,7 +116,8 @@
       "text": "I'm afraid of the dark.",
       "tagged": "[trembling] I'm afraid of the dark.",
       "czSec": 1.97,
-      "note": "Czech: very wide (z +2.8): a trembling voice"
+      "note": "Czech: very wide (z +2.8): a trembling voice",
+      "gainDb": 3
     },
     "ch-m-bojim2": {
       "speaker": "small",
@@ -121,7 +125,8 @@
       "text": "Please don't leave. It's so dark in here.",
       "tagged": "[pleading] Please don't leave. It's so dark in here.",
       "czSec": 3.54,
-      "note": "Czech: quiet, slow: pleading"
+      "note": "Czech: quiet, slow: pleading",
+      "gainDb": 3
     },
     "ch-v-neboj0": {
       "speaker": "big",
@@ -129,7 +134,8 @@
       "text": "Don't be afraid. I'm here.",
       "tagged": "[softly] Don't be afraid. I'm here.",
       "czSec": 2.24,
-      "note": "Czech: low (z -1.4), flat (z -1.5), very quiet (z -2.3): soft"
+      "note": "Czech: low (z -1.4), flat (z -1.5), very quiet (z -2.3): soft",
+      "gainDb": 5
     },
     "ch-v-neboj1": {
       "speaker": "big",
@@ -153,7 +159,8 @@
       "text": "I hope it doesn't shock me...",
       "tagged": "[nervously] I hope it doesn't shock me...",
       "czSec": 2.31,
-      "note": "Near a robot dog. Czech: flat (z -1.4), quiet (z -1.2): nervous"
+      "note": "Near a robot dog. Czech: flat (z -1.4), quiet (z -1.2): nervous",
+      "gainDb": 5
     },
     "ch-m-blik0": {
       "speaker": "small",
@@ -161,7 +168,8 @@
       "text": "All this flickering is making my eyes hurt.",
       "tagged": "[complaining] All this flickering is making my eyes hurt.",
       "czSec": 2.65,
-      "note": "Czech: wide (z +1.4), very loud (z +2.1), quick (z +1.2): complaining"
+      "note": "Czech: wide (z +1.4), very loud (z +2.1), quick (z +1.2): complaining",
+      "gainDb": 3
     },
     "ch-m-blik1": {
       "speaker": "small",
@@ -185,7 +193,8 @@
       "text": "Be careful. It bites!",
       "tagged": "[warningly] Be careful. It bites!",
       "czSec": 2.48,
-      "note": "Czech: high (z +1), wide (z +1.4), loud: a warning"
+      "note": "Czech: high (z +1), wide (z +1.4), loud: a warning",
+      "gainDb": 3
     },
     "ch-v-robopes": {
       "speaker": "big",
@@ -209,7 +218,8 @@
       "text": "Well now it all makes sense.",
       "tagged": "[knowingly] Well now it all makes sense.",
       "czSec": 3.88,
-      "note": "Czech: quiet, quick: knowing"
+      "note": "Czech: quiet, quick: knowing",
+      "gainDb": 1
     },
     "ch-m-odpoved0": {
       "speaker": "small",
@@ -257,7 +267,8 @@
       "text": "And also the meaning of life, the universe and everything.",
       "tagged": "[quietly] And also the meaning of life, the universe and everything.",
       "czSec": 3.32,
-      "note": "Czech: very quiet (z -2.3), quick: an aside"
+      "note": "Czech: very quiet (z -2.3), quick: an aside",
+      "gainDb": 8
     },
     "ch-r-nevsimej0": {
       "speaker": "robodog",

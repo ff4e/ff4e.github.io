@@ -16,7 +16,8 @@
       "text": "How did the steel get into this castle?",
       "tagged": "[puzzled] How did the steel get into this castle?",
       "czSec": 2.97,
-      "note": "Czech: low (z -1.7), narrow (z -1.4), quiet: puzzled"
+      "note": "Czech: low (z -1.7), narrow (z -1.4), quiet: puzzled",
+      "gainDb": 2
     },
     "war-v-vesnicane": {
       "speaker": "big",

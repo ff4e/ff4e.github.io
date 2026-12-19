@@ -14,7 +14,8 @@
       "cz": "Pššt, mohou to hrát i děti!",
       "text": "Shhh, children might be playing this game!",
       "tagged": "[whispering, scolding] Shhh, children might be playing this game!",
-      "czSec": 2.84
+      "czSec": 2.84,
+      "gainDb": 2
     },
     "smrt-v-1": {
       "speaker": "big",
@@ -73,7 +74,8 @@
       "cz": "No, a je to.",
       "text": "So much for him.",
       "tagged": "[dryly] So much for him.",
-      "czSec": 1.99
+      "czSec": 1.99,
+      "gainDb": 2
     },
     "smrt-m-1": {
       "speaker": "small",
@@ -94,14 +96,16 @@
       "cz": "To muselo ale bolet.",
       "text": "That must have hurt.",
       "tagged": "[wincing] That must have hurt.",
-      "czSec": 2.16
+      "czSec": 2.16,
+      "gainDb": 4
     },
     "smrt-m-4": {
       "speaker": "small",
       "cz": "Chudák, takový konec si nezasloužil...",
       "text": "He didn't deserve such a terrible end...",
       "tagged": "[sadly] He didn't deserve such a terrible end...",
-      "czSec": 3.81
+      "czSec": 3.81,
+      "gainDb": 3
     },
     "smrt-m-5": {
       "speaker": "small",
@@ -131,7 +135,8 @@
       "cz": "Mlč, jsi mrtvý.",
       "text": "Shut up, you are dead.",
       "tagged": "[dryly] Shut up, you are dead.",
-      "czSec": 3.13
+      "czSec": 3.13,
+      "gainDb": 2
     },
     "smrt-m-6": {
       "speaker": "small",

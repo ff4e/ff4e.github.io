@@ -120,7 +120,8 @@
       "text": "We have to put these keys somewhere.",
       "tagged": "[thoughtfully] We have to put these keys somewhere.",
       "czSec": 2.56,
-      "note": "Czech: narrow (z -1.1), very quiet (z -2.2): thinking aloud"
+      "note": "Czech: narrow (z -1.1), very quiet (z -2.2): thinking aloud",
+      "gainDb": 1
     },
     "pz-m-nepasuje": {
       "speaker": "small",

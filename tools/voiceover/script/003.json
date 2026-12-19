@@ -56,7 +56,8 @@
       "text": "Couldn't we push it aside with that axe?",
       "tagged": "[suggesting] Couldn't we push it aside with that axe?",
       "czSec": 2.43,
-      "note": "Czech: low (z -1.3), quiet (z -1.4), fast: a quick tentative suggestion"
+      "note": "Czech: low (z -1.3), quiet (z -1.4), fast: a quick tentative suggestion",
+      "gainDb": 1
     },
     "pra-v-dobrynapad": {
       "speaker": "big",
@@ -120,7 +121,8 @@
       "text": "I shouldn't be thinking about this.",
       "tagged": "[quickly, to herself] I shouldn't be thinking about this.",
       "czSec": 2.39,
-      "note": "Czech: fastest (rate z +2.5), narrow: muttered to herself"
+      "note": "Czech: fastest (rate z +2.5), narrow: muttered to herself",
+      "gainDb": 6
     },
     "pra-v-spatne": {
       "speaker": "big",
@@ -152,7 +154,8 @@
       "text": "Here? I'm a little bit afraid. Will I get out?",
       "tagged": "[nervously] Here? I'm... a little bit afraid. Will I get out?",
       "czSec": 4.6,
-      "note": "Czech: narrow (z -1.3), slow (rate z -1.3), two pauses: hesitant, timid | 2026-11-21: the model said \"I'm a little bit\" in 3/3 takes; a hesitation before \"little\" instead."
+      "note": "Czech: narrow (z -1.3), slow (rate z -1.3), two pauses: hesitant, timid | 2026-11-21: the model said \"I'm a little bit\" in 3/3 takes; a hesitation before \"little\" instead.",
+      "gainDb": 3
     },
     "pra-v-prekvapit": {
       "speaker": "big",
@@ -160,7 +163,8 @@
       "text": "Just wait and see.",
       "tagged": "[mysteriously] Just wait and see.",
       "czSec": 2.11,
-      "note": "Czech: very low (z -2.2), very quiet (z -3), very slow: a sly, deadpan tease"
+      "note": "Czech: very low (z -2.2), very quiet (z -3), very slow: a sly, deadpan tease",
+      "gainDb": 2
     },
     "pra-m-kniha": {
       "speaker": "small",
@@ -168,7 +172,8 @@
       "text": "Here's a hint, player. You have to get that book over there on the left.",
       "tagged": "[confidingly] Here's a hint, player. You have to get that book over there on the left.",
       "czSec": 5.52,
-      "note": "Czech: average, narrow, one pause: an aside to the player"
+      "note": "Czech: average, narrow, one pause: an aside to the player",
+      "gainDb": 3
     },
     "pra-v-valec": {
       "speaker": "big",
@@ -200,7 +205,8 @@
       "text": "What if I go over the top?",
       "tagged": "[musing] What if I go over the top?",
       "czSec": 2.28,
-      "note": "Czech: wide range (z +0.9), slowish, a little quiet: thinking aloud"
+      "note": "Czech: wide range (z +0.9), slowish, a little quiet: thinking aloud",
+      "gainDb": 2
     },
     "pra-m-neradit": {
       "speaker": "small",
@@ -208,7 +214,8 @@
       "text": "Shhhh. We said no hints.",
       "tagged": "Shhhh. We said no hints.",
       "czSec": 3.04,
-      "note": "Czech: flattest (3.2 st, z -1.5), slow, long 0.82 s pause after \"Pssst\": hushing him | 2026-11-21: \"[hushing him] Shhhh.\" said \"Shh! Shh!\" in 3/3 takes; tag dropped (the Czech is flat anyway)."
+      "note": "Czech: flattest (3.2 st, z -1.5), slow, long 0.82 s pause after \"Pssst\": hushing him | 2026-11-21: \"[hushing him] Shhhh.\" said \"Shh! Shh!\" in 3/3 takes; tag dropped (the Czech is flat anyway).",
+      "gainDb": 2
     },
     "pra-m-stava": {
       "speaker": "small",
@@ -216,7 +223,8 @@
       "text": "Things like that happen sometimes.",
       "tagged": "[sympathetically] Things like that happen sometimes.",
       "czSec": 2.35,
-      "note": "Czech: widest range (25.4 st, z +2), slowish: consoling"
+      "note": "Czech: widest range (25.4 st, z +2), slowish: consoling",
+      "gainDb": 4
     },
     "pra-v-dopredu": {
       "speaker": "big",

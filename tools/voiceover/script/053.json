@@ -32,7 +32,8 @@
       "text": "This is a very strange object.",
       "tagged": "[curiously] This is a very strange object.",
       "czSec": 2.33,
-      "note": "Czech: even: curious"
+      "note": "Czech: even: curious",
+      "gainDb": 2
     },
     "pap-v-prekvapeni": {
       "speaker": "big",
@@ -72,7 +73,8 @@
       "text": "Never mind.",
       "tagged": "[resigned] Never mind.",
       "czSec": 1.31,
-      "note": "Czech: quiet (z -1.4), slow: resigned"
+      "note": "Czech: quiet (z -1.4), slow: resigned",
+      "gainDb": 4
     },
     "pap-v-divny": {
       "speaker": "big",
@@ -88,7 +90,8 @@
       "text": "What have we here?",
       "tagged": "[wondering] What have we here?",
       "czSec": 1.65,
-      "note": "Near the gun. Czech: wide (z +1.3), very quiet (z -1.7), slow (z -1.5): wondering"
+      "note": "Near the gun. Czech: wide (z +1.3), very quiet (z -1.7), slow (z -1.5): wondering",
+      "gainDb": 1
     },
     "pap-m-pistole": {
       "speaker": "small",
@@ -136,7 +139,8 @@
       "text": "There are too many steel structures here.",
       "tagged": "[uneasily] There are too many steel structures here.",
       "czSec": 3.02,
-      "note": "Czech: very wide (z +2.1), quiet: uneasy"
+      "note": "Czech: very wide (z +2.1), quiet: uneasy",
+      "gainDb": 3
     },
     "pap-v-vufu": {
       "speaker": "big",
@@ -160,7 +164,8 @@
       "text": "No, I can't move it.",
       "tagged": "[disappointed] No, I can't move it.",
       "czSec": 2.02,
-      "note": "After trying. Czech: low, wide, quiet (z -1.4), slow, a pause after 'No': disappointed"
+      "note": "After trying. Czech: low, wide, quiet (z -1.4), slow, a pause after 'No': disappointed",
+      "gainDb": 4
     },
     "pap-v-tesno": {
       "speaker": "big",
@@ -168,7 +173,8 @@
       "text": "It's a bit cramped in here.",
       "tagged": "[muttering] It's a bit cramped in here.",
       "czSec": 1.96,
-      "note": "Czech: low (z -1.4), very quiet (z -2.1), slow: muttered"
+      "note": "Czech: low (z -1.4), very quiet (z -2.1), slow: muttered",
+      "gainDb": 2
     },
     "pap-m-mraz": {
       "speaker": "small",

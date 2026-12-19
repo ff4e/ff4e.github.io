@@ -37,7 +37,8 @@
   "zel-m-jednoduse": {
     "take": "e8eecd94bc",
     "recipe": "2f979a9f9ebc",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
   },
   "zel-m-nevim0": {
     "take": "1b7de87489",
@@ -127,12 +128,14 @@
   "zel-v-tvary": {
     "take": "e8eecd94bc",
     "recipe": "69d789f9c59c",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
   },
   "zel-v-ukol": {
     "take": "b331f43530",
     "recipe": "586ee6e646b3",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-19T00:38:59.046Z"
   },
   "zel-v-zelva0": {
     "take": "eaa93895ff",

@@ -7,14 +7,16 @@
       "cz": "Nevěřím, že to půjde...",
       "text": "I don't believe we can make it...",
       "tagged": "[gloomily] I don't believe we can make it...",
-      "czSec": 2.05
+      "czSec": 2.05,
+      "gainDb": 2
     },
     "ob-m-nedosataneme": {
       "speaker": "small",
       "cz": "Už se odsud nikdy nedostaneme.",
       "text": "We aren't going to get out of here.",
       "tagged": "[despairing] We aren't going to get out of here.",
-      "czSec": 2.65
+      "czSec": 2.65,
+      "gainDb": 2
     },
     "ob-m-naveky": {
       "speaker": "small",
@@ -56,7 +58,8 @@
       "cz": "V tom bude něco neobvyklého...",
       "text": "There is something strange about it...",
       "tagged": "[thoughtfully] There is something strange about it...",
-      "czSec": 2.37
+      "czSec": 2.37,
+      "gainDb": 3
     },
     "ob-m-teorie": {
       "speaker": "small",
@@ -113,7 +116,8 @@
       "cz": "Už zase...",
       "text": "Not again.",
       "tagged": "[sighs] Not again.",
-      "czSec": 1.52
+      "czSec": 1.52,
+      "gainDb": 3
     },
     "ob-v-nebavi": {
       "speaker": "big",
@@ -141,14 +145,16 @@
       "cz": "Pssst, neruš hráče, přemýšlí...",
       "text": "Shhh, don't disturb the player. They're thinking again...",
       "tagged": "[whispering] Shhh, don't disturb the player. They're thinking again...",
-      "czSec": 3.25
+      "czSec": 3.25,
+      "gainDb": 5
     },
     "ob-m-hlavu": {
       "speaker": "small",
       "cz": "Zachovej chladnou hlavu.",
       "text": "Keep calm.",
       "tagged": "[soothingly] Keep calm.",
-      "czSec": 1.79
+      "czSec": 1.79,
+      "gainDb": 3
     },
     "ob-m-klid": {
       "speaker": "small",
@@ -190,14 +196,16 @@
       "cz": "Neruš, hráč přemýšlí...",
       "text": "Don't interrupt. The player is thinking again...",
       "tagged": "[whispering] Don't interrupt. The player is thinking again...",
-      "czSec": 2.83
+      "czSec": 2.83,
+      "gainDb": 2
     },
     "ob-m-jetam": {
       "speaker": "small",
       "cz": "Je tam ten hráč vůbec?",
       "text": "Is the player there at all?",
       "tagged": "[suspiciously] Is the player there at all?",
-      "czSec": 1.82
+      "czSec": 1.82,
+      "gainDb": 3
     },
     "ob-v-leskne": {
       "speaker": "big",
@@ -338,28 +346,32 @@
       "cz": "To je dost pravděpodobné.",
       "text": "It's very likely.",
       "tagged": "[gloomily] It's very likely.",
-      "czSec": 2.04
+      "czSec": 2.04,
+      "gainDb": 3
     },
     "ob-m-ach": {
       "speaker": "small",
       "cz": "Ach jo.",
       "text": "Oh, dear.",
       "tagged": "[sighs] Oh, dear.",
-      "czSec": 1.61
+      "czSec": 1.61,
+      "gainDb": 6
     },
     "ob-v-copak": {
       "speaker": "big",
       "cz": "Copak?",
       "text": "What happened?",
       "tagged": "[gently] What happened?",
-      "czSec": 1.16
+      "czSec": 1.16,
+      "gainDb": 3
     },
     "ob-m-lito": {
       "speaker": "small",
       "cz": "Přišlo mi to tak nějak líto.",
       "text": "I just feel so sorry...",
       "tagged": "[sadly] I just feel so sorry...",
-      "czSec": 2.38
+      "czSec": 2.38,
+      "gainDb": 7
     },
     "ob-v-colito": {
       "speaker": "big",

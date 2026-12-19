@@ -24,7 +24,8 @@
       "text": "Those crabs are too talkative.",
       "tagged": "[wryly] Those crabs are too talkative.",
       "czSec": 2.24,
-      "note": "Czech: high (z +1.4), narrow: wry"
+      "note": "Czech: high (z +1.4), narrow: wry",
+      "gainDb": 4
     },
     "mik-m-poust": {
       "speaker": "small",
@@ -80,7 +81,8 @@
       "text": "Good.",
       "tagged": "[quietly] Good.",
       "czSec": 0.92,
-      "note": "Czech: quiet (z -1.7), unvoiced: a satisfied mutter"
+      "note": "Czech: quiet (z -1.7), unvoiced: a satisfied mutter",
+      "gainDb": 7
     },
     "mik-m-nezlob": {
       "speaker": "small",
@@ -120,7 +122,8 @@
       "text": "I've seen this seahorse somewhere before.",
       "tagged": "[puzzled] I've seen this seahorse somewhere before.",
       "czSec": 2.43,
-      "note": "Czech: quick (z +1.7), wide: puzzled"
+      "note": "Czech: quick (z +1.7), wide: puzzled",
+      "gainDb": 3
     }
   },
   "scenes": [

@@ -40,7 +40,8 @@
       "text": "Well?",
       "tagged": "[warily] Well?",
       "czSec": 1.26,
-      "note": "Czech: low (z -1.2), narrow, quiet (z -1.8), slow: wary"
+      "note": "Czech: low (z -1.2), narrow, quiet (z -1.8), slow: wary",
+      "gainDb": 2
     },
     "tet-v-lepsi": {
       "speaker": "big",
@@ -96,7 +97,8 @@
       "text": "Be careful not to hurt us.",
       "tagged": "[nervously] Be careful not to hurt us.",
       "czSec": 3.2,
-      "note": "Czech: loud (z +1.2): nervous"
+      "note": "Czech: loud (z +1.2): nervous",
+      "gainDb": 4
     },
     "tet-v-hotovo": {
       "speaker": "big",
@@ -120,7 +122,8 @@
       "text": "Hmm... I should have arranged it better.",
       "tagged": "[ruefully] Hmm... I should have arranged it better.",
       "czSec": 3.45,
-      "note": "Czech: loud (z +1.2): rueful"
+      "note": "Czech: loud (z +1.2): rueful",
+      "gainDb": 2
     }
   },
   "scenes": [

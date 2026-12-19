@@ -8,7 +8,8 @@
       "text": "Now this is a strange room.",
       "tagged": "[intrigued] Now this is a strange room.",
       "czSec": 2.52,
-      "note": "Czech: low for her (z -1.1), slow: intrigued"
+      "note": "Czech: low for her (z -1.1), slow: intrigued",
+      "gainDb": 2
     },
     "bl-v-zvlastni1": {
       "speaker": "big",
@@ -40,7 +41,8 @@
       "text": "This is a very strange coral.",
       "tagged": "[puzzled] This is a very strange coral.",
       "czSec": 2.17,
-      "note": "Czech: low (z -1.3), wide: puzzled"
+      "note": "Czech: low (z -1.3), wide: puzzled",
+      "gainDb": 1
     },
     "bl-v-koral1": {
       "speaker": "big",

@@ -24,7 +24,8 @@
       "text": "What's that crawling over there?",
       "tagged": "[uneasily] What's that crawling over there?",
       "czSec": 1.95,
-      "note": "Czech: low (z -1.6), a huge range (24 st), slow, quiet: uneasy"
+      "note": "Czech: low (z -1.6), a huge range (24 st), slow, quiet: uneasy",
+      "gainDb": 3
     },
     "pyr-v-druha": {
       "speaker": "big",
@@ -64,7 +65,8 @@
       "text": "You don't have to carry anything.",
       "tagged": "[grumbling] You don't have to carry anything.",
       "czSec": 2.21,
-      "note": "Czech: brisk, narrow: a grumble"
+      "note": "Czech: brisk, narrow: a grumble",
+      "gainDb": 8
     },
     "pyr-v-sfing": {
       "speaker": "big",
@@ -72,7 +74,8 @@
       "text": "Don't be afraid.",
       "tagged": "[soothingly] Don't be afraid.",
       "czSec": 1.42,
-      "note": "Czech: narrow (z -1.4), quiet, slow: soothing"
+      "note": "Czech: narrow (z -1.4), quiet, slow: soothing",
+      "gainDb": 2
     },
     "pyr-m-dest": {
       "speaker": "small",

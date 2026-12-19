@@ -16,7 +16,8 @@
       "text": "Getting out of this level would be a tough nut to crack.",
       "tagged": "[thoughtfully] Getting out of this level would be a tough nut to crack.",
       "czSec": 4.62,
-      "note": "Czech: wide: thoughtful"
+      "note": "Czech: wide: thoughtful",
+      "gainDb": 2
     },
     "sc-v-pismena": {
       "speaker": "big",
@@ -32,7 +33,8 @@
       "text": "It's hard to say what they are supposed to mean.",
       "tagged": "[puzzled] It's hard to say what they are supposed to mean.",
       "czSec": 3.78,
-      "note": "Czech: wide: puzzled"
+      "note": "Czech: wide: puzzled",
+      "gainDb": 3
     },
     "sc-v-poskladat": {
       "speaker": "big",
@@ -64,7 +66,8 @@
       "text": "This will be very difficult for the player.",
       "tagged": "[slyly] This will be very difficult for the player.",
       "czSec": 2.4,
-      "note": "Czech: very low (z -1.9), wide (z +1.1), quiet (z -1.7): sly"
+      "note": "Czech: very low (z -1.9), wide (z +1.1), quiet (z -1.7): sly",
+      "gainDb": 4
     },
     "sc-v-casopis": {
       "speaker": "big",
@@ -80,7 +83,8 @@
       "text": "Shhh... You almost gave it away.",
       "tagged": "[hushed] Shhh... You almost gave it away.",
       "czSec": 2.94,
-      "note": "Czech: high (z +1.3), narrow (z -1.8), slow (z -1.7), a pause: hushed"
+      "note": "Czech: high (z +1.3), narrow (z -1.8), slow (z -1.7), a pause: hushed",
+      "gainDb": 6
     },
     "sc-m-mezery": {
       "speaker": "small",

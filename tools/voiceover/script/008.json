@@ -16,7 +16,8 @@
       "text": "What?",
       "tagged": "[puzzled] What?",
       "czSec": 1.16,
-      "note": "Czech: low (z -1.8), very quiet (z -2.2), very slow: a baffled, half-swallowed \"what?\""
+      "note": "Czech: low (z -1.8), very quiet (z -2.2), very slow: a baffled, half-swallowed \"what?\"",
+      "gainDb": 2
     },
     "wc-v-neznas": {
       "speaker": "big",
@@ -72,7 +73,8 @@
       "text": "I feel uneasy here. It's like being in a cemetery.",
       "tagged": "[uneasy] I feel uneasy here. It's like being in a cemetery.",
       "czSec": 4.32,
-      "note": "Czech: brisk, 0.5 s pause between the sentences: uneasy"
+      "note": "Czech: brisk, 0.5 s pause between the sentences: uneasy",
+      "gainDb": 1
     },
     "wc-v-coze": {
       "speaker": "big",

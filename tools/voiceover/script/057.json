@@ -8,7 +8,8 @@
       "text": "This must be some kind of laboratory.",
       "tagged": "[curiously] This must be some kind of laboratory.",
       "czSec": 2.64,
-      "note": "Czech: very wide (z +1.6), quick: curious"
+      "note": "Czech: very wide (z +1.6), quick: curious",
+      "gainDb": 2
     },
     "bank-m-labolator2": {
       "speaker": "small",
@@ -72,7 +73,8 @@
       "text": "I'm a little bit afraid of that thing behind the door...",
       "tagged": "[nervously] I'm a little bit afraid of that thing behind the door...",
       "czSec": 2.54,
-      "note": "Czech: wide (z +1): nervous"
+      "note": "Czech: wide (z +1): nervous",
+      "gainDb": 1
     },
     "bank-m-ocicka": {
       "speaker": "small",
@@ -80,7 +82,8 @@
       "text": "Why does it have three eyes?",
       "tagged": "[wondering] Why does it have three eyes?",
       "czSec": 1.75,
-      "note": "Czech: very high (z +2), very wide (z +1.6), quiet (z -1.6): wondering"
+      "note": "Czech: very high (z +2), very wide (z +1.6), quiet (z -1.6): wondering",
+      "gainDb": 3
     },
     "bank-v-pomoc": {
       "speaker": "big",
@@ -136,7 +139,8 @@
       "text": "Yuck.",
       "tagged": "[disgusted] Yuck.",
       "czSec": 1.17,
-      "note": "Czech: very high (z +2.6), very slow (z -2.3): disgusted"
+      "note": "Czech: very high (z +2.6), very slow (z -2.3): disgusted",
+      "gainDb": 5
     },
     "bank-m-nervozni": {
       "speaker": "small",
@@ -152,7 +156,8 @@
       "text": "This test tube smells strange...",
       "tagged": "[suspiciously] This test tube smells strange...",
       "czSec": 2.46,
-      "note": "Czech: wide, very quiet (z -1.8), quick (z +1.6): suspicious"
+      "note": "Czech: wide, very quiet (z -1.8), quick (z +1.6): suspicious",
+      "gainDb": 4
     },
     "bank-m-hlavakolem": {
       "speaker": "small",
@@ -160,7 +165,8 @@
       "text": "All of this is making my head spin...",
       "tagged": "[wearily] All of this is making my head spin...",
       "czSec": 3.23,
-      "note": "Czech: low, narrow (z -1.3), quiet (z -1.2): weary"
+      "note": "Czech: low, narrow (z -1.3), quiet (z -1.2): weary",
+      "gainDb": 3
     },
     "bank-v-neproplavu1": {
       "speaker": "big",
@@ -192,7 +198,8 @@
       "text": "More.",
       "tagged": "[whispering] More.",
       "czSec": 1.25,
-      "note": "Czech: unvoiced, very quiet (z -2), very slow (z -3): whispered"
+      "note": "Czech: unvoiced, very quiet (z -2), very slow (z -3): whispered",
+      "gainDb": 9
     },
     "bank-m-prohlednout": {
       "speaker": "small",
@@ -224,7 +231,8 @@
       "text": "The odor from this bottle is making me sick.",
       "tagged": "[queasily] The odor from this bottle is making me sick.",
       "czSec": 2.37,
-      "note": "Czech: very low (z -2.1), flat (z -1.5): queasy"
+      "note": "Czech: very low (z -2.1), flat (z -1.5): queasy",
+      "gainDb": 2
     },
     "bank-m-rozbila": {
       "speaker": "small",
@@ -232,7 +240,8 @@
       "text": "Ooops, it broke...",
       "tagged": "[sheepishly] Ooops, it broke...",
       "czSec": 2.8,
-      "note": "The bottle breaks. Czech: wide, very slow (z -1.9): sheepish"
+      "note": "The bottle breaks. Czech: wide, very slow (z -1.9): sheepish",
+      "gainDb": 3
     },
     "bank-m-tvorove": {
       "speaker": "small",
@@ -264,7 +273,8 @@
       "text": "This corpse looks familiar to me.",
       "tagged": "[puzzled] This corpse looks familiar to me.",
       "czSec": 2.52,
-      "note": "Czech: high (z +1), loud (z +1.4), quick: puzzled"
+      "note": "Czech: high (z +1), loud (z +1.4), quick: puzzled",
+      "gainDb": 3
     }
   },
   "scenes": [

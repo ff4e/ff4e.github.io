@@ -16,7 +16,8 @@
       "text": "I have no idea.",
       "tagged": "[calm, unbothered, dry] I have no idea.",
       "czSec": 1.7,
-      "note": "Czech: normal level, falling end: flat, unbothered"
+      "note": "Czech: normal level, falling end: flat, unbothered",
+      "gainDb": 1
     },
     "1st-v-ven": {
       "speaker": "big",
@@ -40,7 +41,8 @@
       "text": "Why isn't anything happening?",
       "tagged": "[puzzled] Why isn't ANYTHING happening?",
       "czSec": 1.99,
-      "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored | 2026-11-21 studio: tags \"[impatient, puzzled] Why isn't ANYTHING happening?\" -> \"[puzzled] Why isn't ANYTHING happening?\""
+      "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored | 2026-11-21 studio: tags \"[impatient, puzzled] Why isn't ANYTHING happening?\" -> \"[puzzled] Why isn't ANYTHING happening?\"",
+      "gainDb": 1
     },
     "1st-m-hej": {
       "speaker": "small",
@@ -120,7 +122,8 @@
       "text": "And be careful not to hurt us. If you drop something on us or...",
       "tagged": "[serious, warning] And be careful not to hurt us. [ominous] If you drop something on us or...",
       "czSec": 5.6,
-      "note": "Czech: louder (z +1.2), 0.44 s pause, trails off: a warning that gets interrupted"
+      "note": "Czech: louder (z +1.2), 0.44 s pause, trails off: a warning that gets interrupted",
+      "gainDb": 2
     },
     "1st-m-nechtoho": {
       "speaker": "small",
@@ -128,7 +131,8 @@
       "text": "Oh, stop it. We'll tell them in the next level.",
       "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell them in the next level.",
       "czSec": 3.59,
-      "note": "Czech: quiet (z -1.4), fast: cuts him off, conspiratorial"
+      "note": "Czech: quiet (z -1.4), fast: cuts him off, conspiratorial",
+      "gainDb": 4
     },
     "1st-v-takdobre": {
       "speaker": "big",
@@ -136,7 +140,8 @@
       "text": "Okay.",
       "tagged": "[sighs] Okay.",
       "czSec": 1.18,
-      "note": "Czech: very quiet (z -2.7), low, steep fall: grudging, resigned | 2026-11-21: \"[sighs, resigned, quietly] Okay.\" made the model say \"Okay. Okay.\" in 5 of 6 takes; simplified."
+      "note": "Czech: very quiet (z -2.7), low, steep fall: grudging, resigned | 2026-11-21: \"[sighs, resigned, quietly] Okay.\" made the model say \"Okay. Okay.\" in 5 of 6 takes; simplified.",
+      "gainDb": 2
     },
     "1st-m-neprojedu": {
       "speaker": "small",
@@ -160,7 +165,8 @@
       "text": "No problem...",
       "tagged": "[casual, unhurried, quietly confident] No problem...",
       "czSec": 1.76,
-      "note": "Czech: quiet, narrowest range (3 st, z -2.1), slow: easy-going, \"let me see\""
+      "note": "Czech: quiet, narrowest range (3 st, z -2.1), slow: easy-going, \"let me see\"",
+      "gainDb": 1
     },
     "1st-m-hmmm": {
       "speaker": "small",
@@ -192,7 +198,8 @@
       "text": "I must have gained some weight.",
       "tagged": "[sheepish, muttering to himself] I must have gained some weight.",
       "czSec": 2.18,
-      "note": "Czech: quiet (z -1.4), low, narrow range: embarrassed mutter"
+      "note": "Czech: quiet (z -1.4), low, narrow range: embarrassed mutter",
+      "gainDb": 3
     },
     "1st-v-posunout": {
       "speaker": "big",
@@ -232,7 +239,8 @@
       "text": "Humans call it a backspace key.",
       "tagged": "[dryly, correcting him, aside to the player] Humans call it a backspace key.",
       "czSec": 1.85,
-      "note": "Czech: flat, then a sharp drop at the very end: dry correction"
+      "note": "Czech: flat, then a sharp drop at the very end: dry correction",
+      "gainDb": 2
     },
     "1st-v-jedno": {
       "speaker": "big",
@@ -240,7 +248,8 @@
       "text": "Whatever. It was funnier in Czech.",
       "tagged": "[dismissive, grumbling] Whatever. [deadpan] It was funnier in Czech.",
       "czSec": 1.58,
-      "note": "Czech: low (z -1.6), then a +10 st jump at the end: grumpy brush-off"
+      "note": "Czech: low (z -1.6), then a +10 st jump at the end: grumpy brush-off",
+      "gainDb": 2
     },
     "1st-v-najit": {
       "speaker": "big",

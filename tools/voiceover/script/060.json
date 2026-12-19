@@ -16,7 +16,8 @@
       "text": "And all of them gleam beautifully.",
       "tagged": "[softly] And all of them gleam beautifully.",
       "czSec": 2.55,
-      "note": "Czech: high, narrow, quiet (z -1.4), slow (z -1.7): admiring, soft"
+      "note": "Czech: high, narrow, quiet (z -1.4), slow (z -1.7): admiring, soft",
+      "gainDb": 3
     },
     "zav-m-pohnout": {
       "speaker": "small",
@@ -32,7 +33,8 @@
       "text": "It's beautiful! Everything here sparkles...",
       "tagged": "[in awe] It's beautiful! Everything here sparkles...",
       "czSec": 4.74,
-      "note": "Czech: slow (z -1.5), a pause: in awe"
+      "note": "Czech: slow (z -1.5), a pause: in awe",
+      "gainDb": 2
     },
     "zav-v-venku": {
       "speaker": "big",
@@ -64,7 +66,8 @@
       "text": "Don't you think these stones are arranged differently?",
       "tagged": "[suspiciously] Don't you think these stones are arranged differently?",
       "czSec": 3.84,
-      "note": "Czech: high, quick (z +1.3): suspicious"
+      "note": "Czech: high, quick (z +1.3): suspicious",
+      "gainDb": 2
     },
     "zav-v-zeleny": {
       "speaker": "big",

@@ -32,7 +32,8 @@
       "text": "Maybe you were right. This is a strange picnic.",
       "tagged": "[a little nervous] Maybe you were right. This is a strange picnic.",
       "czSec": 4.53,
-      "note": "Czech: high (z +1.6), wide range (z +1.4): a skeleton has just appeared"
+      "note": "Czech: high (z +1.6), wide range (z +1.4): a skeleton has just appeared",
+      "gainDb": 2
     },
     "pt1-m-vylezt0": {
       "speaker": "small",
@@ -40,7 +41,8 @@
       "text": "Do you think they could get out of this boat?",
       "tagged": "[a little worried] Do you think they could get out of this boat?",
       "czSec": 3.41,
-      "note": "Czech: narrow range (z -1.3), low-ish: a worried question"
+      "note": "Czech: narrow range (z -1.3), low-ish: a worried question",
+      "gainDb": 2
     },
     "pt1-m-vylezt1": {
       "speaker": "small",
@@ -48,7 +50,8 @@
       "text": "I hope they can't get out of that boat.",
       "tagged": "[uneasy] I hope they can't get out of that boat.",
       "czSec": 2.48,
-      "note": "Czech: fast (z +0.8), mid pitch: uneasy"
+      "note": "Czech: fast (z +0.8), mid pitch: uneasy",
+      "gainDb": 2
     },
     "pt1-m-vylezt2": {
       "speaker": "small",

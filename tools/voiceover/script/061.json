@@ -48,7 +48,8 @@
       "text": "I just hope there's no catch.",
       "tagged": "[warily] I just hope there's no catch.",
       "czSec": 2.86,
-      "note": "Czech: narrow (z -1.6), loud: wary"
+      "note": "Czech: narrow (z -1.6), loud: wary",
+      "gainDb": 5
     },
     "tru-m-oznamit": {
       "speaker": "small",
@@ -144,7 +145,8 @@
       "text": "Aren't you sorry to leave all these treasures behind?",
       "tagged": "[wistfully] Aren't you sorry to leave all these treasures behind?",
       "czSec": 3.76,
-      "note": "Czech: wide: wistful"
+      "note": "Czech: wide: wistful",
+      "gainDb": 2
     },
     "tru-v-vzit0": {
       "speaker": "big",

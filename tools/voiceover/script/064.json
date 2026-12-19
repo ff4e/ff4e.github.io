@@ -16,7 +16,8 @@
       "text": "How can you be so sure?",
       "tagged": "[skeptically] How can you be so sure?",
       "czSec": 2.33,
-      "note": "Czech: low (z -1.2), narrow (z -1.5), very quiet (z -2.4): skeptical"
+      "note": "Czech: low (z -1.2), narrow (z -1.5), very quiet (z -2.4): skeptical",
+      "gainDb": 4
     },
     "gr-m-zare0": {
       "speaker": "small",

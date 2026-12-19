@@ -40,7 +40,8 @@
       "text": "I probably should have lifted that shell first.",
       "tagged": "[annoyed with herself] I probably should have lifted that shell first.",
       "czSec": 3.05,
-      "note": "Czech: wide range (27 st, z +1.6), loud (z +1.9): annoyed at her own mistake"
+      "note": "Czech: wide range (27 st, z +1.6), loud (z +1.9): annoyed at her own mistake",
+      "gainDb": 2
     },
     "uts-v-poradi": {
       "speaker": "big",
@@ -72,7 +73,8 @@
       "text": "It will be difficult to pick up that snail from there.",
       "tagged": "[ruefully] It will be difficult to pick up that snail from there.",
       "czSec": 2.82,
-      "note": "Czech: narrow (z -1.1), quiet, fast: a rueful aside"
+      "note": "Czech: narrow (z -1.1), quiet, fast: a rueful aside",
+      "gainDb": 2
     },
     "uts-v-konecne": {
       "speaker": "big",
@@ -88,7 +90,8 @@
       "text": "The poor snail...",
       "tagged": "[sympathetically] The poor snail...",
       "czSec": 2.1,
-      "note": "Czech: very high (z +2.1), loud, slow (rate z -1.9): pitying"
+      "note": "Czech: very high (z +2.1), loud, slow (rate z -1.9): pitying",
+      "gainDb": 1
     },
     "uts-v-koraly": {
       "speaker": "big",

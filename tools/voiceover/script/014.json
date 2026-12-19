@@ -8,7 +8,8 @@
       "text": "What's that strange-looking ship?",
       "tagged": "What's that strange-looking ship?",
       "czSec": 1.97,
-      "note": "Czech: narrow range (z -1.4), plain question: no tag"
+      "note": "Czech: narrow range (z -1.4), plain question: no tag",
+      "gainDb": 2
     },
     "let-v-vrak0": {
       "speaker": "big",
@@ -56,7 +57,8 @@
       "text": "Seats. Why are there so many seats here?",
       "tagged": "[puzzled] Seats. Why are there so many seats here?",
       "czSec": 3.72,
-      "note": "Czech: high (z +1.4), quiet, a pause after Sedadla: puzzled"
+      "note": "Czech: high (z +1.4), quiet, a pause after Sedadla: puzzled",
+      "gainDb": 2
     },
     "let-v-budrada": {
       "speaker": "big",

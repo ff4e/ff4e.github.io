@@ -8,7 +8,8 @@
       "text": "That ghostly boat, again.",
       "tagged": "[uneasy] That ghostly boat, again.",
       "czSec": 2.89,
-      "note": "Czech: high (z +1.3), very slow (z -2), narrow range: uneasy to see it again"
+      "note": "Czech: high (z +1.3), very slow (z -2), narrow range: uneasy to see it again",
+      "gainDb": 4
     },
     "pt2-v-zmena": {
       "speaker": "big",
@@ -32,7 +33,8 @@
       "text": "It looks like their picnic is coming to an end.",
       "tagged": "It looks like their picnic is coming to an end.",
       "czSec": 3.88,
-      "note": "Czech: low-ish, narrow range: plain, no tag"
+      "note": "Czech: low-ish, narrow range: plain, no tag",
+      "gainDb": 1
     },
     "pt2-m-piknik1": {
       "speaker": "small",
@@ -40,7 +42,8 @@
       "text": "The picnic is over.",
       "tagged": "[dryly] The picnic is over.",
       "czSec": 1.93,
-      "note": "Czech: low (z -1.2), quiet, wide range (z +1.4): dry"
+      "note": "Czech: low (z -1.2), quiet, wide range (z +1.4): dry",
+      "gainDb": 1
     },
     "pt2-m-piknik2": {
       "speaker": "small",

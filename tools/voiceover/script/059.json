@@ -32,7 +32,8 @@
       "text": "I wonder if there is anything left in them.",
       "tagged": "[thoughtfully] I wonder if there is anything left in them.",
       "czSec": 3.09,
-      "note": "Czech: low (z -1.1), narrow (z -1.3), quiet (z -1.3): musing"
+      "note": "Czech: low (z -1.1), narrow (z -1.3), quiet (z -1.3): musing",
+      "gainDb": 2
     },
     "bot-v-podivat": {
       "speaker": "big",
@@ -64,7 +65,8 @@
       "text": "Looks like it.",
       "tagged": "[unimpressed] Looks like it.",
       "czSec": 1.46,
-      "note": "Czech: narrow (z -1.1), quiet (z -1.4): unimpressed"
+      "note": "Czech: narrow (z -1.1), quiet (z -1.4): unimpressed",
+      "gainDb": 4
     },
     "bot-m-padaji": {
       "speaker": "small",
@@ -112,7 +114,8 @@
       "text": "That skull seems to radiate something mysterious.",
       "tagged": "[hushed] That skull seems to radiate something mysterious.",
       "czSec": 3.23,
-      "note": "Spoken by the big fish (the Delphi code asks for a small-fish line that was never recorded). Czech: quiet (z -1.1): hushed"
+      "note": "Spoken by the big fish (the Delphi code asks for a small-fish line that was never recorded). Czech: quiet (z -1.1): hushed",
+      "gainDb": 3
     },
     "bot-m-zivy": {
       "speaker": "small",

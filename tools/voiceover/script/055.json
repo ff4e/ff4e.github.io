@@ -8,7 +8,8 @@
       "text": "It's so quiet here...",
       "tagged": "[uneasily] It's so quiet here...",
       "czSec": 1.86,
-      "note": "Alone among the steel, before the siren. Czech: 311 Hz, narrow (4.9 st): uneasy, hushed"
+      "note": "Alone among the steel, before the siren. Czech: 311 Hz, narrow (4.9 st): uneasy, hushed",
+      "gainDb": 5
     },
     "steel-m-1": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "Boy is it quiet...",
       "tagged": "[nervously] Boy is it quiet...",
       "czSec": 2.03,
-      "note": "Czech: 368 Hz, very wide (26.4 st): a nervous, wavering remark"
+      "note": "Czech: 368 Hz, very wide (26.4 st): a nervous, wavering remark",
+      "gainDb": 5
     }
   },
   "scenes": [

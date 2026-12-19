@@ -64,7 +64,8 @@
       "text": "I feel like I'm in a pottery warehouse.",
       "tagged": "[wryly] I feel like I'm in a pottery warehouse.",
       "czSec": 2.69,
-      "note": "Czech: narrow (z -1.1), quickish: wry"
+      "note": "Czech: narrow (z -1.1), quickish: wry",
+      "gainDb": 2
     },
     "kni-v-amforstvi": {
       "speaker": "big",
@@ -88,7 +89,8 @@
       "text": "You know what? I think that this mission really helped me.",
       "tagged": "[earnestly] You know what? I think that this mission really helped me.",
       "czSec": 4.6,
-      "note": "Czech: narrow, loud: earnest"
+      "note": "Czech: narrow, loud: earnest",
+      "gainDb": 2
     },
     "kni-v-proc": {
       "speaker": "big",

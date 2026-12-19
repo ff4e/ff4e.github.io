@@ -8,7 +8,8 @@
       "text": "Look at all these crabs...",
       "tagged": "[awed] Look at all these crabs...",
       "czSec": 2.41,
-      "note": "Czech: a little loud, trailing off: awed"
+      "note": "Czech: a little loud, trailing off: awed",
+      "gainDb": 4
     },
     "kor-v-spitu": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "...and the government's covering it up.",
       "tagged": "[conspiratorially] ...and the government's covering it up.",
       "czSec": 1.93,
-      "note": "Czech: quiet, slow (z -1.4): a conspiracy-theory aside"
+      "note": "Czech: quiet, slow (z -1.4): a conspiracy-theory aside",
+      "gainDb": 4
     },
     "kor-v-nicje": {
       "speaker": "big",
@@ -48,7 +50,8 @@
       "text": "Look, everything here is so still and quiet.",
       "tagged": "[somberly] Look, everything here is so still and quiet.",
       "czSec": 4.13,
-      "note": "Czech: low, a pause: somber"
+      "note": "Czech: low, a pause: somber",
+      "gainDb": 2
     },
     "kor-m-vzdyt": {
       "speaker": "small",
@@ -56,7 +59,8 @@
       "text": "But the anemones are moving.",
       "tagged": "[quietly] But the anemones are moving.",
       "czSec": 2.57,
-      "note": "Czech: very low (z -1.7), very quiet (z -3.2), narrow: a quiet objection"
+      "note": "Czech: very low (z -1.7), very quiet (z -3.2), narrow: a quiet objection",
+      "gainDb": 6
     },
     "kor-v-treba": {
       "speaker": "big",
@@ -104,7 +108,8 @@
       "text": "What do you think? Do corals have souls?",
       "tagged": "[pensively] What do you think? Do corals have souls?",
       "czSec": 3.08,
-      "note": "Czech: slow (z -1.2): pensive"
+      "note": "Czech: slow (z -1.2): pensive",
+      "gainDb": 4
     },
     "kor-m-pocit": {
       "speaker": "small",
@@ -112,7 +117,8 @@
       "text": "Do you get the feeling those corals are watching us?",
       "tagged": "[uneasily] Do you get the feeling those corals are watching us?",
       "czSec": 3.76,
-      "note": "Czech: low, a very wide range (z +2.1): uneasy"
+      "note": "Czech: low, a very wide range (z +2.1): uneasy",
+      "gainDb": 1
     },
     "kor-m-bizarni": {
       "speaker": "small",
@@ -120,7 +126,8 @@
       "text": "I wonder why the coral have such bizarre shapes.",
       "tagged": "[curiously] I wonder why the coral have such bizarre shapes.",
       "czSec": 4.97,
-      "note": "Czech: wide (z +1.6), loud: curious"
+      "note": "Czech: wide (z +1.6), loud: curious",
+      "gainDb": 1
     },
     "kor-v-juchacka": {
       "speaker": "big",
@@ -248,7 +255,8 @@
       "text": "That's not what I had in mind...",
       "tagged": "[disappointed] That's not what I had in mind...",
       "czSec": 1.43,
-      "note": "Czech: quick, trailing off: disappointed"
+      "note": "Czech: quick, trailing off: disappointed",
+      "gainDb": 5
     },
     "kor-m-tudiru": {
       "speaker": "small",

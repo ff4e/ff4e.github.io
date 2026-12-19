@@ -56,7 +56,8 @@
       "text": "What could be on that map?",
       "tagged": "[musing] What could be on that map?",
       "czSec": 2.11,
-      "note": "Czech: very narrow (z -2), very quiet (z -1.9): musing"
+      "note": "Czech: very narrow (z -2), very quiet (z -1.9): musing",
+      "gainDb": 5
     },
     "map-v-poklady": {
       "speaker": "big",
@@ -80,7 +81,8 @@
       "text": "We'd need more of these snails.",
       "tagged": "[musing] We'd need more of these snails.",
       "czSec": 1.96,
-      "note": "Czech: low (z -1.2), quiet: musing"
+      "note": "Czech: low (z -1.2), quiet: musing",
+      "gainDb": 3
     },
     "map-x-hlemyzdi": {
       "speaker": "escargot",

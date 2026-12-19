@@ -48,7 +48,8 @@
       "text": "God forbid.",
       "tagged": "[wearily] God forbid.",
       "czSec": 1.43,
-      "note": "Czech: narrow (z -1.2), slow (z -1.9): weary"
+      "note": "Czech: narrow (z -1.2), slow (z -1.9): weary",
+      "gainDb": 3
     },
     "re-v-ocel": {
       "speaker": "big",
@@ -56,7 +57,8 @@
       "text": "We will have to lift this steel...",
       "tagged": "[thoughtfully] We will have to lift this steel...",
       "czSec": 2.52,
-      "note": "Czech: a little high, trailing off: thinking aloud"
+      "note": "Czech: a little high, trailing off: thinking aloud",
+      "gainDb": 3
     },
     "re-m-ahoj": {
       "speaker": "small",
@@ -72,7 +74,8 @@
       "text": "Shall we try to cheer that crab up a little?",
       "tagged": "[mischievously] Shall we try to cheer that crab up a little?",
       "czSec": 2.65,
-      "note": "Czech: a little high: mischievous"
+      "note": "Czech: a little high: mischievous",
+      "gainDb": 1
     },
     "re-v-nevsimej": {
       "speaker": "big",
@@ -80,7 +83,8 @@
       "text": "Ignore it.",
       "tagged": "[quietly] Ignore it.",
       "czSec": 1.34,
-      "note": "Czech: very low (z -1.6), narrow, quiet (z -2.1): a muttered aside"
+      "note": "Czech: very low (z -1.6), narrow, quiet (z -2.1): a muttered aside",
+      "gainDb": 3
     },
     "re-v-nech": {
       "speaker": "big",
@@ -112,7 +116,8 @@
       "text": "That crab could be useful.",
       "tagged": "[thoughtfully] That crab could be useful.",
       "czSec": 2.61,
-      "note": "Czech: narrow, loud, slow: thoughtful"
+      "note": "Czech: narrow, loud, slow: thoughtful",
+      "gainDb": 6
     },
     "re-m-uzitecny1": {
       "speaker": "small",
@@ -160,7 +165,8 @@
       "text": "Ouch.",
       "tagged": "[pained] Ouch.",
       "czSec": 1.31,
-      "note": "Czech: loud, slow, unvoiced: a pained yelp after a fall"
+      "note": "Czech: loud, slow, unvoiced: a pained yelp after a fall",
+      "gainDb": 4
     }
   },
   "scenes": [

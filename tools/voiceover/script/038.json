@@ -8,7 +8,8 @@
       "text": "That's another fine mess.",
       "tagged": "[wearily] That's another fine mess.",
       "czSec": 2.17,
-      "note": "Czech: quiet (z -1.2), wide: weary"
+      "note": "Czech: quiet (z -1.2), wide: weary",
+      "gainDb": 3
     },
     "poc-m-lezt1": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "What kind of place is this?",
       "tagged": "[puzzled] What kind of place is this?",
       "czSec": 1.93,
-      "note": "Czech: high (z +1.3), quiet: puzzled"
+      "note": "Czech: high (z +1.3), quiet: puzzled",
+      "gainDb": 3
     },
     "poc-m-lezt2": {
       "speaker": "small",
@@ -24,7 +26,8 @@
       "text": "Wow, what a place.",
       "tagged": "[dryly] Wow, what a place.",
       "czSec": 1.67,
-      "note": "Czech: very low (z -2.1), quiet (z -1.6): dry"
+      "note": "Czech: very low (z -2.1), quiet (z -1.6): dry",
+      "gainDb": 5
     },
     "poc-v-kam0": {
       "speaker": "big",
@@ -104,7 +107,8 @@
       "text": "Shhhh!",
       "tagged": "[whispers] Shhhh!",
       "czSec": 0.96,
-      "note": "Czech: very quiet (z -3.1), unvoiced: hushing her (no plugging other games). [hushing] made a double \"Shh. Shh.\""
+      "note": "Czech: very quiet (z -3.1), unvoiced: hushing her (no plugging other games). [hushing] made a double \"Shh. Shh.\"",
+      "gainDb": 2
     },
     "poc-v-napad": {
       "speaker": "big",
@@ -120,7 +124,8 @@
       "text": "This could be it.",
       "tagged": "[thoughtfully] This could be it.",
       "czSec": 1.85,
-      "note": "Czech: loud, slow (z -1.2): thoughtful"
+      "note": "Czech: loud, slow (z -1.2): thoughtful",
+      "gainDb": 3
     },
     "poc-v-stahni": {
       "speaker": "big",
@@ -176,7 +181,8 @@
       "text": "Oh my, what a piece of junk. So big, so heavy, and probably painfully slow.",
       "tagged": "[disgusted] Oh my, what a piece of junk. So big, so heavy, and probably painfully slow.",
       "czSec": 5.97,
-      "note": "Czech: wide (z +1.3), slow: disgusted"
+      "note": "Czech: wide (z +1.3), slow: disgusted",
+      "gainDb": 1
     },
     "poc-v-mono": {
       "speaker": "big",

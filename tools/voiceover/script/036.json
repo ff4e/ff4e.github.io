@@ -16,7 +16,8 @@
       "text": "So many pearls.",
       "tagged": "[awed] So many pearls.",
       "czSec": 2.26,
-      "note": "Czech: high (z +1.4), slow: awed"
+      "note": "Czech: high (z +1.4), slow: awed",
+      "gainDb": 6
     },
     "jed-m-perly1": {
       "speaker": "small",
@@ -80,7 +81,8 @@
       "text": "I need one more pearl.",
       "tagged": "[sweetly] I need one more pearl.",
       "czSec": 2.67,
-      "note": "Czech: a very wide range (z +1.9): asking sweetly"
+      "note": "Czech: a very wide range (z +1.9): asking sweetly",
+      "gainDb": 1
     },
     "jed-x-nedam": {
       "speaker": "pearl-clam",
@@ -112,7 +114,8 @@
       "text": "I wonder if it wouldn't be easier to shorten that steel pipe.",
       "tagged": "[thoughtfully] I wonder if it wouldn't be easier to shorten that steel pipe.",
       "czSec": 3.78,
-      "note": "Czech: low (z -1.2), quick (z +1.9): thinking aloud"
+      "note": "Czech: low (z -1.2), quick (z +1.9): thinking aloud",
+      "gainDb": 1
     },
     "jed-v-ocet": {
       "speaker": "big",

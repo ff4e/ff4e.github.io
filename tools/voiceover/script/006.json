@@ -8,7 +8,8 @@
       "text": "It's been a long time since we've been here...",
       "tagged": "[wistfully] It's been a long time since we've been here...",
       "czSec": 2.14,
-      "note": "Czech: high (z +1.5), average otherwise: a slightly wistful look around"
+      "note": "Czech: high (z +1.5), average otherwise: a slightly wistful look around",
+      "gainDb": 4
     },
     "kos-m-uklid1": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "Nobody has cleaned up in here for a long time.",
       "tagged": "[disapprovingly] Nobody has cleaned up in here for a long time.",
       "czSec": 2.51,
-      "note": "Czech: wide range (19.5 st, z +1.9), a little quiet: disapproving"
+      "note": "Czech: wide range (19.5 st, z +1.9), a little quiet: disapproving",
+      "gainDb": 1
     },
     "kos-m-uklid2": {
       "speaker": "small",

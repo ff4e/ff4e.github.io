@@ -96,7 +96,8 @@
       "text": "Oh no, not again...",
       "tagged": "[groans] Oh no, not again...",
       "czSec": 2.6,
-      "note": "Czech: very slow (rate z -3.1), narrow range, loud: a drawn-out groan"
+      "note": "Czech: very slow (rate z -3.1), narrow range, loud: a drawn-out groan",
+      "gainDb": 3
     },
     "kuf-v-noco": {
       "speaker": "big",
@@ -176,7 +177,8 @@
       "text": "That's true...",
       "tagged": "[grudgingly] That's true...",
       "czSec": 1.38,
-      "note": "Czech: low for her (z -1.7), quiet: conceding"
+      "note": "Czech: low for her (z -1.7), quiet: conceding",
+      "gainDb": 3
     },
     "kuf-m-dodilny": {
       "speaker": "small",
@@ -248,7 +250,8 @@
       "text": "First of all, we shouldn't drop things on each other.",
       "tagged": "[calmly] First of all, we shouldn't drop things on each other.",
       "czSec": 3.49,
-      "note": "Czech: quiet, even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+      "note": "Czech: quiet, even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock.",
+      "gainDb": 3
     },
     "help6": {
       "speaker": "small",

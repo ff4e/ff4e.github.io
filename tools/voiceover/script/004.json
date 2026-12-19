@@ -8,7 +8,8 @@
       "text": "These shipwrecks grow more and more arrogant.",
       "tagged": "[grumbling] These shipwrecks grow more and more arrogant.",
       "czSec": 4.74,
-      "note": "Czech: high for him (z +1.2), wide range, slow (rate z -1.2): a drawn-out grumble"
+      "note": "Czech: high for him (z +1.2), wide range, slow (rate z -1.2): a drawn-out grumble",
+      "gainDb": 2
     },
     "vrak-v-vraky1": {
       "speaker": "big",
@@ -88,7 +89,8 @@
       "text": "Life after life.",
       "tagged": "Life after life.",
       "czSec": 1.78,
-      "note": "Czech: narrow (z -1.1), quiet: reading off a title, untagged"
+      "note": "Czech: narrow (z -1.1), quiet: reading off a title, untagged",
+      "gainDb": 3
     },
     "vrak-m-knihy2": {
       "speaker": "small",
@@ -200,7 +202,8 @@
       "text": "I can't fit in here.",
       "tagged": "[mildly frustrated] I can't fit in here.",
       "czSec": 1.72,
-      "note": "Czech: high for him (z +1.7), slow: a mild complaint"
+      "note": "Czech: high for him (z +1.7), slow: a mild complaint",
+      "gainDb": 3
     },
     "vrak-m-cteni0": {
       "speaker": "small",
@@ -232,7 +235,8 @@
       "text": "Let's think. We can't get these books off the shelf.",
       "tagged": "[thinking aloud] Let's think. We can't get these books off the shelf.",
       "czSec": 3.88,
-      "note": "Czech: brisk (rate z +1.2), 0.55 s pause after \"Zamysleme se\": thinking aloud"
+      "note": "Czech: brisk (rate z +1.2), 0.55 s pause after \"Zamysleme se\": thinking aloud",
+      "gainDb": 3
     },
     "vrak-m-predmety": {
       "speaker": "small",
@@ -248,7 +252,8 @@
       "text": "How did that prickler get here?",
       "tagged": "[puzzled] How did that prickler get here?",
       "czSec": 2.32,
-      "note": "Czech: a little high (z +0.7), quietish: a puzzled question"
+      "note": "Czech: a little high (z +0.7), quietish: a puzzled question",
+      "gainDb": 1
     },
     "vrak-m-zivocich": {
       "speaker": "small",

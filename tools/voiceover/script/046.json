@@ -8,7 +8,8 @@
       "text": "I'm kind of cold.",
       "tagged": "[plaintively] I'm kind of cold.",
       "czSec": 1.93,
-      "note": "Czech: narrow, even: plaintive"
+      "note": "Czech: narrow, even: plaintive",
+      "gainDb": 5
     },
     "tr-v-jid1": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "I'm cold.",
       "tagged": "[miserably] I'm cold.",
       "czSec": 1.6,
-      "note": "Czech: quiet (z -1.1), very narrow: miserable"
+      "note": "Czech: quiet (z -1.1), very narrow: miserable",
+      "gainDb": 2
     },
     "tr-v-jid2": {
       "speaker": "big",

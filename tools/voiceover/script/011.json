@@ -8,7 +8,8 @@
       "text": "The war goes on even here, on the ocean floor.",
       "tagged": "[wistfully] The war goes on even here, on the ocean floor.",
       "czSec": 2.39,
-      "note": "Czech: wide range (z +1.4), quiet: a wistful look at the wreck"
+      "note": "Czech: wide range (z +1.4), quiet: a wistful look at the wreck",
+      "gainDb": 2
     },
     "deu-v-nepratelstvi": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "They will fight to the last... parrot.",
       "tagged": "[mock-solemn] They will fight to the last... parrot.",
       "czSec": 3.81,
-      "note": "Czech: loud (z +1.3), fast, a pause before papouška: a mock-solemn joke with the beat before the punchline"
+      "note": "Czech: loud (z +1.3), fast, a pause before papouška: a mock-solemn joke with the beat before the punchline",
+      "gainDb": 3
     },
     "deu-v-losa": {
       "speaker": "big",

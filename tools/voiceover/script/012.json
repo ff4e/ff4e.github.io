@@ -144,7 +144,8 @@
       "text": "It smells musty in here.",
       "tagged": "[a little disgusted] It smells musty in here.",
       "czSec": 2.38,
-      "note": "Czech: low (z -1.1), fastish: wrinkling her nose"
+      "note": "Czech: low (z -1.1), fastish: wrinkling her nose",
+      "gainDb": 1
     },
     "pot-v-nikdo": {
       "speaker": "big",
@@ -176,7 +177,8 @@
       "text": "Can you sense that atmosphere of doom and decay?",
       "tagged": "[hushed] Can you sense that atmosphere of doom and decay?",
       "czSec": 4.03,
-      "note": "Czech: low, quiet (z -1.8), fast: a hushed, mock-gothic question"
+      "note": "Czech: low, quiet (z -1.8), fast: a hushed, mock-gothic question",
+      "gainDb": 2
     },
     "pot-m-hnil": {
       "speaker": "small",

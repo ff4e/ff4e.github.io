@@ -65,7 +65,8 @@
       "tagged": "[suspiciously] Isn't that crab a little bit strange?",
       "czSec": 3.45,
       "note": "Czech: low for her, average: suspicious. Fix round 1: the model added \"a\" before \"little\" in 3 of 3 takes (the FFT leaves it out); a pause and LITTLE in capitals, as for room 25's \"of... WALL\"",
-      "unchecked": "Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\""
+      "unchecked": "Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\"",
+      "gainDb": 3
     },
     "sec-v-ktery": {
       "speaker": "big",

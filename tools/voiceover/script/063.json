@@ -24,7 +24,8 @@
       "text": "That red creature has a slightly strange shape.",
       "tagged": "[puzzled] That red creature has a slightly strange shape.",
       "czSec": 4.46,
-      "note": "Czech: wide, loud, slow (z -1.7): puzzled"
+      "note": "Czech: wide, loud, slow (z -1.7): puzzled",
+      "gainDb": 4
     },
     "jes-v-nestezuj": {
       "speaker": "big",
@@ -56,7 +57,8 @@
       "text": "A fish? I thought it was just a stone.",
       "tagged": "[dryly] A fish? I thought it was just a stone.",
       "czSec": 3.47,
-      "note": "Czech: narrow (z -1.5), a short pause: dry"
+      "note": "Czech: narrow (z -1.5), a short pause: dry",
+      "gainDb": 1
     },
     "jes-v-gral": {
       "speaker": "big",
@@ -80,7 +82,8 @@
       "text": "I'm not so sure...",
       "tagged": "[doubtfully] I'm not so sure...",
       "czSec": 1.91,
-      "note": "Czech: slow (z -1.6): doubtful"
+      "note": "Czech: slow (z -1.6): doubtful",
+      "gainDb": 4
     },
     "jes-m-takvidis": {
       "speaker": "small",
@@ -136,7 +139,8 @@
       "text": "This bat is kind of strange.",
       "tagged": "[curiously] This bat is kind of strange.",
       "czSec": 2.67,
-      "note": "Czech: low (z -1.4): curious"
+      "note": "Czech: low (z -1.4): curious",
+      "gainDb": 4
     },
     "jes-v-netopyr0": {
       "speaker": "big",
@@ -152,7 +156,8 @@
       "text": "This is a stuffed bat.",
       "tagged": "[knowingly] This is a stuffed bat.",
       "czSec": 2.05,
-      "note": "Czech: very high (z +2.1), narrow (z -1.4): knowing"
+      "note": "Czech: very high (z +2.1), narrow (z -1.4): knowing",
+      "gainDb": 2
     },
     "jes-v-netopyr1": {
       "speaker": "big",
@@ -176,7 +181,8 @@
       "text": "It's a plain stalagmite.",
       "tagged": "[dryly] It's a plain stalagmite.",
       "czSec": 2.03,
-      "note": "Czech: low (z -1.7), wide (z +1.3): dry"
+      "note": "Czech: low (z -1.7), wide (z +1.3): dry",
+      "gainDb": 3
     },
     "jes-m-netopyr3": {
       "speaker": "small",

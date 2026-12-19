@@ -18,7 +18,8 @@
       "tagged": "[muttering] Crrruel Captain Silverrrr...",
       "czSec": 2.25,
       "note": "Parrot. Czech: low, quiet (z -1.3): muttered",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 6
     },
     "k1-pap-kruci": {
       "speaker": "silver-parrot",
@@ -27,7 +28,8 @@
       "tagged": "[grumpily] Good grrrief!",
       "czSec": 1.16,
       "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 3
     },
     "k1-pap-problem": {
       "speaker": "silver-parrot",
@@ -71,7 +73,8 @@
       "text": "Haven't we seen this somewhere before?",
       "tagged": "[puzzled] Haven't we seen this somewhere before?",
       "czSec": 2.33,
-      "note": "Czech: loud (z +1.2), a little wide: puzzled déjà vu"
+      "note": "Czech: loud (z +1.2), a little wide: puzzled déjà vu",
+      "gainDb": 2
     },
     "ka2-m-kdepak": {
       "speaker": "small",
@@ -167,7 +170,8 @@
       "text": "Hmm... thanks a lot.",
       "tagged": "[sarcastically] Hmm... thanks a lot.",
       "czSec": 1.81,
-      "note": "30-50 ticks later, the octopus has not moved. Czech: flat (z -1.5), slow (z -1.4): sarcastic"
+      "note": "30-50 ticks later, the octopus has not moved. Czech: flat (z -1.5), slow (z -1.4): sarcastic",
+      "gainDb": 3
     },
     "ka2-v-kostry": {
       "speaker": "big",
@@ -199,7 +203,8 @@
       "text": "Hmm... I don't think so.",
       "tagged": "[doubtfully] Hmm... I don't think so.",
       "czSec": 1.94,
-      "note": "Czech: low, quiet (z -1.4), very slow (z -2): doubtful"
+      "note": "Czech: low, quiet (z -1.4), very slow (z -2): doubtful",
+      "gainDb": 4
     },
     "ka2-m-svitit": {
       "speaker": "small",
@@ -207,7 +212,8 @@
       "text": "So, let's shed some light on it.",
       "tagged": "[quietly] So, let's shed some light on it.",
       "czSec": 1.74,
-      "note": "When the lamp moves. Czech: low (z -2.1), quiet (z -1.3), quick: under her breath"
+      "note": "When the lamp moves. Czech: low (z -2.1), quiet (z -1.3), quick: under her breath",
+      "gainDb": 8
     },
     "ka2-v-hrbet": {
       "speaker": "big",

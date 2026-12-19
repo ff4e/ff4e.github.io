@@ -24,7 +24,8 @@
       "text": "Get lost.",
       "tagged": "[muttering] Get lost.",
       "czSec": 1.52,
-      "note": "Czech: low (z -1.2), quiet (z -1.8): muttered"
+      "note": "Czech: low (z -1.2), quiet (z -1.8): muttered",
+      "gainDb": 7
     },
     "dir-m-rada3": {
       "speaker": "small",

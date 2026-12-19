@@ -40,7 +40,8 @@
       "text": "Did you notice that...",
       "tagged": "[hesitantly] Did you notice that...",
       "czSec": 1.35,
-      "note": "Czech: very quiet (z -2), slow, trails off: hesitant"
+      "note": "Czech: very quiet (z -2), slow, trails off: hesitant",
+      "gainDb": 4
     },
     "br-m-vsim1": {
       "speaker": "small",
@@ -48,7 +49,8 @@
       "text": "Don't you think that...",
       "tagged": "[slyly] Don't you think that...",
       "czSec": 2.29,
-      "note": "Czech: wide, slow, trails off: sly, leading up to a joke"
+      "note": "Czech: wide, slow, trails off: sly, leading up to a joke",
+      "gainDb": 3
     },
     "br-m-vsim2": {
       "speaker": "small",
@@ -56,7 +58,8 @@
       "text": "Isn't it strange that...",
       "tagged": "[curiously] Isn't it strange that...",
       "czSec": 2.24,
-      "note": "Czech: slow (z -1.3), trails off: curious"
+      "note": "Czech: slow (z -1.3), trails off: curious",
+      "gainDb": 3
     },
     "br-v-nerozvadet0": {
       "speaker": "big",
@@ -144,7 +147,8 @@
       "text": "We should have left it where it was.",
       "tagged": "[regretfully] We should have left it where it was.",
       "czSec": 2.58,
-      "note": "Czech: very narrow (z -1.3): regretful"
+      "note": "Czech: very narrow (z -1.3): regretful",
+      "gainDb": 2
     },
     "br-m-nefunguje": {
       "speaker": "small",
@@ -152,7 +156,8 @@
       "text": "And it doesn't work anyway.",
       "tagged": "[glumly] And it doesn't work anyway.",
       "czSec": 1.9,
-      "note": "Czech: low (z -1.9), quiet, quick: glum aside"
+      "note": "Czech: low (z -1.9), quiet, quick: glum aside",
+      "gainDb": 3
     },
     "br-m-ahoj": {
       "speaker": "small",

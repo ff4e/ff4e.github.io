@@ -24,7 +24,8 @@
       "text": "Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
       "tagged": "[wistfully] Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
       "czSec": 5.22,
-      "note": "Czech: quick (z +1.3), a pause: wistful"
+      "note": "Czech: quick (z +1.3), a pause: wistful",
+      "gainDb": 4
     },
     "zx-v-hry": {
       "speaker": "big",
@@ -88,7 +89,8 @@
       "text": "I never thought I'd be putting the jetpack together again.",
       "tagged": "[nostalgically] I never thought I'd be putting the jetpack together again.",
       "czSec": 4.48,
-      "note": "Czech: even: nostalgic"
+      "note": "Czech: even: nostalgic",
+      "gainDb": 2
     },
     "zx-v-roboti": {
       "speaker": "big",
@@ -112,7 +114,8 @@
       "text": "I wonder what's loading right now.",
       "tagged": "[curiously] I wonder what's loading right now.",
       "czSec": 3.54,
-      "note": "Czech: high (z +1.5), quick (z +1.5): curious"
+      "note": "Czech: high (z +1.5), quick (z +1.5): curious",
+      "gainDb": 1
     },
     "zx-m-ocel": {
       "speaker": "small",

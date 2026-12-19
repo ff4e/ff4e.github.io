@@ -72,7 +72,8 @@
       "text": "Then again, maybe this isn't a nuclear reactor.",
       "tagged": "[thoughtfully] Then again, maybe this isn't a nuclear reactor.",
       "czSec": 2.5,
-      "note": "Much later. Czech: quiet (z -1.2): thoughtful"
+      "note": "Much later. Czech: quiet (z -1.2): thoughtful",
+      "gainDb": 3
     },
     "rea-v-acoby": {
       "speaker": "big",
@@ -120,7 +121,8 @@
       "text": "You see?",
       "tagged": "[quietly smug] You see?",
       "czSec": 1.52,
-      "note": "After a pause. Czech: very quiet (z -1.8), very slow (z -2.1): quietly smug"
+      "note": "After a pause. Czech: very quiet (z -1.8), very slow (z -2.1): quietly smug",
+      "gainDb": 4
     },
     "rea-m-doufam": {
       "speaker": "small",
@@ -128,7 +130,8 @@
       "text": "I hope we don't start some unpleasant reaction.",
       "tagged": "[nervously] I hope we don't start some unpleasant reaction.",
       "czSec": 3.66,
-      "note": "Pushing the rods. Czech: low, flat (z -1.4), loud, very quick (z +1.7): nervous"
+      "note": "Pushing the rods. Czech: low, flat (z -1.4), loud, very quick (z +1.7): nervous",
+      "gainDb": 2
     },
     "rea-v-nemudruj": {
       "speaker": "big",

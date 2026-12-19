@@ -8,7 +8,8 @@
       "text": "This ship must have sunk a long time ago.",
       "tagged": "This ship must have sunk a LONG time ago.",
       "czSec": 2.39,
-      "note": "Czech: low for her (z -1.1), quiet, narrow range, fast: a quiet first look. No tag, SANK in capitals and a comma after it: the FFT's grammar slip was heard as \"sink\" six times with [quietly] (Whisper follows a prompt either way, so the vowel is ambiguous)"
+      "note": "Czech: low for her (z -1.1), quiet, narrow range, fast: a quiet first look. No tag, SANK in capitals and a comma after it: the FFT's grammar slip was heard as \"sink\" six times with [quietly] (Whisper follows a prompt either way, so the vowel is ambiguous)",
+      "gainDb": 1
     },
     "dr1-v-urcite": {
       "speaker": "big",
@@ -48,7 +49,8 @@
       "text": "Or possibly to the aunt of Snorr the Courageous.",
       "tagged": "[musing] Or possibly to the aunt of Snorr the Courageous.",
       "czSec": 3.41,
-      "note": "Czech: wide range (z +1.4): musing"
+      "note": "Czech: wide range (z +1.4): musing",
+      "gainDb": 1
     },
     "dr1-v-thorson": {
       "speaker": "big",
@@ -72,7 +74,8 @@
       "text": "Look at that poor dog.",
       "tagged": "[sympathetic] Look at that poor dog.",
       "czSec": 2.43,
-      "note": "Czech: high (z +1.3), slowish: pitying"
+      "note": "Czech: high (z +1.3), slowish: pitying",
+      "gainDb": 6
     },
     "dr-m-nedycha": {
       "speaker": "small",
@@ -80,7 +83,8 @@
       "text": "Isn't he breathing kind of strangely?",
       "tagged": "[worried] Isn't he breathing kind of strangely?",
       "czSec": 2.14,
-      "note": "Czech: wide range (z +1.4), loud: worried"
+      "note": "Czech: wide range (z +1.4), loud: worried",
+      "gainDb": 5
     },
     "dr-v-napsa": {
       "speaker": "big",
@@ -96,7 +100,8 @@
       "text": "He doesn't look all that bad for a dog who's been here a few centuries.",
       "tagged": "[deadpan] He doesn't look all that bad for a dog who's been here a few centuries.",
       "czSec": 3.92,
-      "note": "Czech: flattest of his (range z -2), loud, fast: deadpan"
+      "note": "Czech: flattest of his (range z -2), loud, fast: deadpan",
+      "gainDb": 1
     },
     "dr-8-ztichni1": {
       "speaker": "viking-grump",
@@ -120,7 +125,8 @@
       "text": "So, you're not going to shut up, are you?",
       "tagged": "[menacingly] So, you're not going to shut up, are you?",
       "czSec": 2.8,
-      "note": "Czech: hissed, quiet (z -1.6), fast: the last warning"
+      "note": "Czech: hissed, quiet (z -1.6), fast: the last warning",
+      "gainDb": 3
     },
     "dr-8-aaa": {
       "speaker": "viking-grump",
@@ -146,7 +152,8 @@
       "text": "Is it over?",
       "tagged": "[timidly] Is it over?",
       "czSec": 1.46,
-      "note": "Czech: low for him, wide range: timid"
+      "note": "Czech: low for him, wide range: timid",
+      "gainDb": 8
     },
     "dr-5-srab2": {
       "speaker": "viking-coward",
@@ -154,7 +161,8 @@
       "text": "Are we safe now?",
       "tagged": "[nervously] Are we safe now?",
       "czSec": 2.19,
-      "note": "Czech: low for him, widest range (37 st, z +1.9), quiet: nervous"
+      "note": "Czech: low for him, widest range (37 st, z +1.9), quiet: nervous",
+      "gainDb": 5
     },
     "dr-5-srab3": {
       "speaker": "viking-coward",
@@ -162,7 +170,8 @@
       "text": "Is the fight over?",
       "tagged": "[timidly] Is the fight over?",
       "czSec": 2.02,
-      "note": "Czech: high (z +1.3), slow (z -1.9): timid"
+      "note": "Czech: high (z +1.3), slow (z -1.9): timid",
+      "gainDb": 7
     },
     "dr-5-srab4": {
       "speaker": "viking-coward",
@@ -170,7 +179,8 @@
       "text": "Is the enemy finally gone?",
       "tagged": "[nervously] Is the enemy finally gone?",
       "czSec": 2.4,
-      "note": "Czech: mid, wide range: nervous"
+      "note": "Czech: mid, wide range: nervous",
+      "gainDb": 4
     },
     "dr-5-srab5": {
       "speaker": "viking-coward",
@@ -178,7 +188,8 @@
       "text": "Are we still fighting?",
       "tagged": "[anxiously] Are we still fighting?",
       "czSec": 2.07,
-      "note": "Czech: high, loud (z +1.8): anxious"
+      "note": "Czech: high, loud (z +1.8): anxious",
+      "gainDb": 2
     },
     "dr-2-uzbudeme1": {
       "speaker": "viking-impatient",
@@ -186,7 +197,8 @@
       "text": "Are we in Valhalla yet, chief?",
       "tagged": "[whiny] Are we in Valhalla yet, chief?",
       "czSec": 3.25,
-      "note": "Czech: hoarse and rough (barely voiced), loud: the whiny back-seat question"
+      "note": "Czech: hoarse and rough (barely voiced), loud: the whiny back-seat question",
+      "gainDb": 1
     },
     "dr-2-uzbudeme2": {
       "speaker": "viking-impatient",
@@ -210,7 +222,8 @@
       "text": "Can I go relieve myself, sir?",
       "tagged": "[sheepishly] Can I go relieve myself, sir?",
       "czSec": 3.78,
-      "note": "Czech: ~157 Hz, quiet (z -1.5), slow: sheepish"
+      "note": "Czech: ~157 Hz, quiet (z -1.5), slow: sheepish",
+      "gainDb": 4
     },
     "dr-1-pockej": {
       "speaker": "viking-chief",
@@ -218,7 +231,8 @@
       "text": "Wait till we get to Valhalla.",
       "tagged": "[firmly] Wait till we get to Valhalla.",
       "czSec": 3.41,
-      "note": "Czech: loud (z +1.2), narrow range: firm"
+      "note": "Czech: loud (z +1.2), narrow range: firm",
+      "gainDb": 2
     },
     "dr-2-netrva": {
       "speaker": "viking-impatient",
@@ -226,7 +240,8 @@
       "text": "Isn't this journey to Valhalla taking a bit too long?",
       "tagged": "[doubtfully] Isn't this journey to Valhalla taking a bit too long?",
       "czSec": 4.11,
-      "note": "Czech: ~155 Hz, wide range: doubtful"
+      "note": "Czech: ~155 Hz, wide range: doubtful",
+      "gainDb": 3
     },
     "dr-1-trpelivost": {
       "speaker": "viking-chief",
@@ -234,7 +249,8 @@
       "text": "Patience is the sign of a true warrior.",
       "tagged": "[sagely] Patience is the sign of a true warrior.",
       "czSec": 3.72,
-      "note": "Czech: mid, loudish: a proverb"
+      "note": "Czech: mid, loudish: a proverb",
+      "gainDb": 3
     },
     "dr-2-urcite": {
       "speaker": "viking-impatient",
@@ -242,7 +258,8 @@
       "text": "Are you sure this is how to get to Valhalla?",
       "tagged": "[suspiciously] Are you sure this is how to get to Valhalla?",
       "czSec": 3.17,
-      "note": "Czech: hoarse, fast (z +1.7), loud: suspicious"
+      "note": "Czech: hoarse, fast (z +1.7), loud: suspicious",
+      "gainDb": 4
     },
     "dr-1-bojovnik": {
       "speaker": "viking-chief",
@@ -250,7 +267,8 @@
       "text": "A warrior has to trust his commander!",
       "tagged": "[sternly] A warrior has to trust his commander!",
       "czSec": 3.83,
-      "note": "Czech: fastest of his (z +2.1), loud: stern"
+      "note": "Czech: fastest of his (z +2.1), loud: stern",
+      "gainDb": 1
     },
     "dr-1-achjo": {
       "speaker": "viking-chief",
@@ -258,7 +276,8 @@
       "text": "Ahhh, I'm in charge of a ship full of cowards.",
       "tagged": "[wearily] Ahhh, I'm in charge of a ship full of cowards.",
       "czSec": 3.97,
-      "note": "Czech: his lowest (z -1.3), widest range (z +2): a weary groan at the coward"
+      "note": "Czech: his lowest (z -1.3), widest range (z +2): a weary groan at the coward",
+      "gainDb": 2
     },
     "dr-1-procja": {
       "speaker": "viking-chief",
@@ -266,7 +285,8 @@
       "text": "Why did I have to get a ship full of laughing buffoons?",
       "tagged": "[muttering] Why did I have to get a ship full of laughing buffoons?",
       "czSec": 5.25,
-      "note": "Czech: low (z -1.2), quietest (z -1.7), wide range: muttering after the laughing fit"
+      "note": "Czech: low (z -1.2), quietest (z -1.7), wide range: muttering after the laughing fit",
+      "gainDb": 5
     },
     "dr-1-chechtajici": {
       "speaker": "viking-chief",
@@ -274,7 +294,8 @@
       "text": "Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
       "tagged": "[gloomily] Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
       "czSec": 5.88,
-      "note": "Czech: low-ish, quiet: gloomy, the second time"
+      "note": "Czech: low-ish, quiet: gloomy, the second time",
+      "gainDb": 3
     },
     "dr-3-spravny": {
       "speaker": "viking-elder",
@@ -299,7 +320,8 @@
       "text": "What kind of fad is that? Braids? For crying out loud.",
       "tagged": "[disapproving] What kind of fad is that? Braids? For crying out loud.",
       "czSec": 5.36,
-      "note": "Czech: quiet, plain: disapproving"
+      "note": "Czech: quiet, plain: disapproving",
+      "gainDb": 1
     },
     "dr-4-magazin": {
       "speaker": "viking-youngster",
@@ -316,7 +338,8 @@
       "text": "I simply don't agree with such a fad.",
       "tagged": "[firmly] I simply don't agree with such a fad.",
       "czSec": 4.41,
-      "note": "Czech: loud (z +1.5), wide range (z +2): firm"
+      "note": "Czech: loud (z +1.5), wide range (z +2): firm",
+      "gainDb": 5
     },
     "dr-3-radeji": {
       "speaker": "viking-elder",
@@ -324,7 +347,8 @@
       "text": "You should stick to the Viking traditions instead.",
       "tagged": "[sternly] You should stick to the Viking traditions instead.",
       "czSec": 4.5,
-      "note": "Czech: loud (z +1.3), narrow range: stern"
+      "note": "Czech: loud (z +1.3), narrow range: stern",
+      "gainDb": 4
     },
     "dr-4-moderni": {
       "speaker": "viking-youngster",
@@ -350,7 +374,8 @@
       "text": "Nonsense. He had a beard.",
       "tagged": "[curtly] Nonsense. He had a beard.",
       "czSec": 3.95,
-      "note": "Czech: slow (z -1.8): curt"
+      "note": "Czech: slow (z -1.8): curt",
+      "gainDb": 2
     },
     "dr-4-taky": {
       "speaker": "viking-youngster",
@@ -359,7 +384,8 @@
       "tagged": "[insisting] But h-he also h-had a b-b-braid.",
       "czSec": 3.48,
       "unchecked": "a stutter (Whisper drops it)",
-      "note": "Czech: his highest (242 Hz, z +2.5): insisting, voice cracking up"
+      "note": "Czech: his highest (242 Hz, z +2.5): insisting, voice cracking up",
+      "gainDb": 1
     },
     "dr-3-nemel": {
       "speaker": "viking-elder",
@@ -367,7 +393,8 @@
       "text": "He did not. And that's final.",
       "tagged": "[firmly] He did not. And that's final.",
       "czSec": 3.74,
-      "note": "Czech: high for him (z +2.4), slow: final"
+      "note": "Czech: high for him (z +2.4), slow: final",
+      "gainDb": 3
     },
     "dr-4-myslis": {
       "speaker": "viking-youngster",
@@ -376,7 +403,8 @@
       "tagged": "[hesitantly] D-d-do you think that a b-b-beard would suit me b-b-better?",
       "czSec": 5.09,
       "unchecked": "a stutter (Whisper drops it)",
-      "note": "Czech: lowish, wide range: a hesitant question"
+      "note": "Czech: lowish, wide range: a hesitant question",
+      "gainDb": 2
     },
     "dr-3-samozrejme": {
       "speaker": "viking-elder",
@@ -384,7 +412,8 @@
       "text": "Definitely.",
       "tagged": "Definitely.",
       "czSec": 2.44,
-      "note": "Czech: flat (1.5 st, z -1.9): no tag"
+      "note": "Czech: flat (1.5 st, z -1.9): no tag",
+      "gainDb": 2
     },
     "dr-4-budu": {
       "speaker": "viking-youngster",
@@ -402,7 +431,8 @@
       "tagged": "[pondering] Hmmm... Ehmmm... Hahmmm...",
       "czSec": 6.5,
       "unchecked": "humming, no words",
-      "note": "Czech: very slow (6.5 s), quietest (z -2): pondering the beard"
+      "note": "Czech: very slow (6.5 s), quietest (z -2): pondering the beard",
+      "gainDb": 8
     },
     "dr-4-ne": {
       "speaker": "viking-youngster",
@@ -411,7 +441,8 @@
       "tagged": "[decisively] N-no, b-b-braids are d-definitely b-b-better.",
       "czSec": 4.41,
       "unchecked": "a stutter (Whisper drops it)",
-      "note": "Czech: loud (z +1.6), narrow range (z -1.6): decided"
+      "note": "Czech: loud (z +1.6), narrow range (z -1.6): decided",
+      "gainDb": 1
     },
     "dr-3-mladez": {
       "speaker": "viking-elder",
@@ -419,7 +450,8 @@
       "text": "Today's youth - absolutely unbelievable.",
       "tagged": "[grumbling] Today's youth - absolutely unbelievable.",
       "czSec": 3.6,
-      "note": "Czech: wide range (z +1.1), fast: grumbling"
+      "note": "Czech: wide range (z +1.1), fast: grumbling",
+      "gainDb": 4
     },
     "dr-3-chlap": {
       "speaker": "viking-elder",
@@ -427,7 +459,8 @@
       "text": "A warrior with braids. It's unheard of.",
       "tagged": "[scoffing] A warrior with braids. It's unheard of.",
       "czSec": 4.46,
-      "note": "Czech: plain, narrow range: scoffing"
+      "note": "Czech: plain, narrow range: scoffing",
+      "gainDb": 2
     },
     "dr-3-mladi": {
       "speaker": "viking-elder",
@@ -435,7 +468,8 @@
       "text": "You youngsters just think you can get away with anything today.",
       "tagged": "[grumbling] You youngsters just think you can get away with anything today.",
       "czSec": 4.22,
-      "note": "Czech: fast (z +1.7), narrow range: grumbling"
+      "note": "Czech: fast (z +1.7), narrow range: grumbling",
+      "gainDb": 3
     },
     "dr-4-stejne": {
       "speaker": "viking-youngster",
@@ -443,7 +477,8 @@
       "text": "Well, I still look cool.",
       "tagged": "[smugly] Well, I still look cool.",
       "czSec": 2.79,
-      "note": "Czech: narrow range (z -2.1), fastish: to himself, unconvinced by the old man"
+      "note": "Czech: narrow range (z -2.1), fastish: to himself, unconvinced by the old man",
+      "gainDb": 1
     }
   },
   "scenes": [
@@ -696,16 +731,27 @@
   ],
   "post": {
     "viking-elder": {
-      "gainDb": 2
+      "matchCzech": false
     },
     "viking-coward": {
-      "gainDb": 2
+      "matchCzech": false
     },
     "viking-chief": {
-      "gainDb": 2.5
+      "gainDb": 0,
+      "matchCzech": false
     },
     "viking-youngster": {
-      "gainDb": 1
+      "matchCzech": false
+    },
+    "viking-grump": {
+      "gainDb": 0,
+      "matchCzech": false
+    },
+    "viking-laugher": {
+      "matchCzech": false
+    },
+    "viking-impatient": {
+      "matchCzech": false
     }
   }
 }

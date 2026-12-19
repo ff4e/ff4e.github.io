@@ -64,7 +64,8 @@
       "text": "What have you done?",
       "tagged": "[confused] What have you done?",
       "czSec": 1.9,
-      "note": "Czech: high: confused"
+      "note": "Czech: high: confused",
+      "gainDb": 1
     },
     "zel-m-coto2": {
       "speaker": "small",
@@ -104,7 +105,8 @@
       "text": "I don't know...",
       "tagged": "[bewildered] I don't know...",
       "czSec": 1.54,
-      "note": "Czech: a huge range (z +2.7), slow: bewildered"
+      "note": "Czech: a huge range (z +2.7), slow: bewildered",
+      "gainDb": 2
     },
     "zel-m-nevim1": {
       "speaker": "small",
@@ -144,7 +146,8 @@
       "text": "What could cause it?",
       "tagged": "[puzzled] What could cause it?",
       "czSec": 2.5,
-      "note": "Czech: loud: puzzled"
+      "note": "Czech: loud: puzzled",
+      "gainDb": 6
     },
     "zel-m-tazelva": {
       "speaker": "small",
@@ -232,7 +235,8 @@
       "text": "Where do so many bizarre shapes come from?",
       "tagged": "[musing] Where do so many bizarre shapes come from?",
       "czSec": 3.46,
-      "note": "Czech: wide, quiet (z -1.4), slow: musing"
+      "note": "Czech: wide, quiet (z -1.4), slow: musing",
+      "gainDb": 1
     },
     "zel-m-jednoduse": {
       "speaker": "small",

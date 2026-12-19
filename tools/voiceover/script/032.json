@@ -16,7 +16,8 @@
       "text": "It's quite tight in here.",
       "tagged": "[uncomfortably] It's quite tight in here.",
       "czSec": 1.86,
-      "note": "Czech: low, quiet: uncomfortable"
+      "note": "Czech: low, quiet: uncomfortable",
+      "gainDb": 1
     },
     "ncp-v-dostala": {
       "speaker": "big",
@@ -40,7 +41,8 @@
       "text": "Don't stare.",
       "tagged": "[uneasily] Don't stare.",
       "czSec": 1.6,
-      "note": "Czech: quiet, slow (z -1.1): uneasy, to the staring seahorse"
+      "note": "Czech: quiet, slow (z -1.1): uneasy, to the staring seahorse",
+      "gainDb": 5
     },
     "ncp-m-komari": {
       "speaker": "small",
@@ -56,7 +58,8 @@
       "text": "What?",
       "tagged": "[confused] What?",
       "czSec": 1.42,
-      "note": "Czech: high for him (z +1.4), slow: confused"
+      "note": "Czech: high for him (z +1.4), slow: confused",
+      "gainDb": 1
     },
     "ncp-m-koraly": {
       "speaker": "small",
@@ -104,7 +107,8 @@
       "text": "Hmm, I can't get through here...",
       "tagged": "[thoughtfully] Hmm, I can't get through here...",
       "czSec": 2.79,
-      "note": "Czech: a little high, slow: thinking it over"
+      "note": "Czech: a little high, slow: thinking it over",
+      "gainDb": 3
     },
     "ncp-m-barvy": {
       "speaker": "small",
@@ -112,7 +116,8 @@
       "text": "I love colors...",
       "tagged": "[dreamily] I love colors...",
       "czSec": 1.64,
-      "note": "Czech: low (z -1.3), trailing off: dreamy"
+      "note": "Czech: low (z -1.3), trailing off: dreamy",
+      "gainDb": 1
     }
   },
   "scenes": [

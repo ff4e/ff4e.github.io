@@ -24,7 +24,8 @@
       "text": "God is mad and the whole world is his plaything.",
       "tagged": "[darkly] God is mad and the whole world is his plaything.",
       "czSec": 3.1,
-      "note": "Czech: higher for him (z +0.7), brisk: a dark pronouncement"
+      "note": "Czech: higher for him (z +0.7), brisk: a dark pronouncement",
+      "gainDb": 1
     },
     "lod-m-pravda0": {
       "speaker": "small",
@@ -32,7 +33,8 @@
       "text": "I think you're right for once.",
       "tagged": "[wryly] I think you're right for once.",
       "czSec": 2.86,
-      "note": "Czech: high, narrow, slow — \"for once you are right\": a wry concession"
+      "note": "Czech: high, narrow, slow — \"for once you are right\": a wry concession",
+      "gainDb": 3
     },
     "lod-m-pravda1": {
       "speaker": "small",
@@ -40,7 +42,8 @@
       "text": "I'm afraid you're right this time.",
       "tagged": "[reluctantly] I'm afraid you're right this time.",
       "czSec": 2.6,
-      "note": "Czech: low for her (z -1), narrow: a reluctant concession"
+      "note": "Czech: low for her (z -1), narrow: a reluctant concession",
+      "gainDb": 3
     },
     "lod-m-pravda2": {
       "speaker": "small",
@@ -48,7 +51,8 @@
       "text": "Yes, it is shocking.",
       "tagged": "[quietly] Yes, it is shocking.",
       "czSec": 2,
-      "note": "Czech: low (z -1.3), quiet (z -1.9): subdued"
+      "note": "Czech: low (z -1.3), quiet (z -1.9): subdued",
+      "gainDb": 8
     },
     "lod-m-costim": {
       "speaker": "small",
@@ -72,7 +76,8 @@
       "text": "We must do what?",
       "tagged": "[puzzled] We must do what?",
       "czSec": 1.75,
-      "note": "Czech: high (z +1.1), wide range, quiet: puzzled by the big word"
+      "note": "Czech: high (z +1.1), wide range, quiet: puzzled by the big word",
+      "gainDb": 2
     },
     "lod-v-cvok": {
       "speaker": "big",
@@ -88,7 +93,8 @@
       "text": "You are right. Shall we take both of them?",
       "tagged": "You are right... Shall we take both of them?",
       "czSec": 2.98,
-      "note": "Czech: widest range (z +1.6), slow, 0.49 s pause: untagged, the pause written as \"...\""
+      "note": "Czech: widest range (z +1.6), slow, 0.49 s pause: untagged, the pause written as \"...\"",
+      "gainDb": 2
     },
     "lod-v-golf": {
       "speaker": "big",
@@ -112,7 +118,8 @@
       "text": "Okay. Which one?",
       "tagged": "[quietly] Okay. Which one?",
       "czSec": 2.12,
-      "note": "Czech: very quiet (z -3.1), slow: a muttered question"
+      "note": "Czech: very quiet (z -3.1), slow: a muttered question",
+      "gainDb": 7
     },
     "lod-m-zluty": {
       "speaker": "small",
@@ -136,7 +143,8 @@
       "text": "That yellow one.",
       "tagged": "[firmly] That yellow one.",
       "czSec": 1.57,
-      "note": "Czech: average, said over her line: contradicting her"
+      "note": "Czech: average, said over her line: contradicting her",
+      "gainDb": 1
     },
     "lod-v-modry": {
       "speaker": "big",
@@ -168,7 +176,8 @@
       "text": "Look at that club: something terrible happened to it.",
       "tagged": "[gravely] Look at that club: something terrible happened to it.",
       "czSec": 4.74,
-      "note": "Czech: wide range, 0.64 s pause after \"hůl\": mock-grave"
+      "note": "Czech: wide range, 0.64 s pause after \"hůl\": mock-grave",
+      "gainDb": 2
     },
     "lod-m-ozizlana": {
       "speaker": "small",
@@ -176,7 +185,8 @@
       "text": "A pld probably chewed on it.",
       "tagged": "[wryly] A pld probably chewed on it.",
       "czSec": 2.21,
-      "note": "Czech: high (z +1.1), narrow: a dry guess"
+      "note": "Czech: high (z +1.1), narrow: a dry guess",
+      "gainDb": 5
     },
     "lod-v-hravost": {
       "speaker": "big",
@@ -192,7 +202,8 @@
       "text": "That's true. It would be much easier if that table tennis bat was somewhere else.",
       "tagged": "That's true. It would be much easier if that table tennis bat was somewhere else.",
       "czSec": 5.71,
-      "note": "Czech: average: untagged"
+      "note": "Czech: average: untagged",
+      "gainDb": 1
     },
     "lod-v-micky": {
       "speaker": "big",
@@ -208,7 +219,8 @@
       "text": "Is there some hidden symbolism?",
       "tagged": "[intrigued] Is there some hidden symbolism?",
       "czSec": 2.72,
-      "note": "Czech: low (z -1.3), narrow, quiet: a hushed question"
+      "note": "Czech: low (z -1.3), narrow, quiet: a hushed question",
+      "gainDb": 1
     },
     "lod-v-kdovi": {
       "speaker": "big",
@@ -216,7 +228,8 @@
       "text": "Who knows.",
       "tagged": "[mysteriously] Who knows.",
       "czSec": 1.35,
-      "note": "Czech: very slow (z -2.8), huge range (24 st): a drawn-out, mysterious \"Kdo ví?\""
+      "note": "Czech: very slow (z -2.8), huge range (24 st): a drawn-out, mysterious \"Kdo ví?\"",
+      "gainDb": 3
     },
     "lod-m-micek": {
       "speaker": "small",
@@ -384,7 +397,8 @@
       "text": "I probably made a mistake...",
       "tagged": "[sheepishly] I probably made a mistake...",
       "czSec": 1.89,
-      "note": "Czech: fast, mostly unvoiced: a sheepish mumble"
+      "note": "Czech: fast, mostly unvoiced: a sheepish mumble",
+      "gainDb": 1
     },
     "b2-voda1": {
       "speaker": "god-cheater",
@@ -408,7 +422,8 @@
       "text": "Miss!",
       "tagged": "[muttering] Miss.",
       "czSec": 2.23,
-      "note": "Czech: quiet (z -2.1), slow: muttered"
+      "note": "Czech: quiet (z -2.1), slow: muttered",
+      "gainDb": 6
     },
     "b2-voda4": {
       "speaker": "god-cheater",
@@ -416,7 +431,8 @@
       "text": "Miss!",
       "tagged": "[muttering] Miss.",
       "czSec": 2.03,
-      "note": "Czech: quiet (z -1.7): muttered"
+      "note": "Czech: quiet (z -1.7): muttered",
+      "gainDb": 3
     },
     "b2-voda5": {
       "speaker": "god-cheater",
@@ -424,7 +440,8 @@
       "text": "Miss!",
       "tagged": "[smugly] Miss!",
       "czSec": 1.97,
-      "note": "Czech: average loudness: smug"
+      "note": "Czech: average loudness: smug",
+      "gainDb": 1
     },
     "b2-zasah1": {
       "speaker": "god-cheater",
@@ -448,7 +465,8 @@
       "text": "Hit!",
       "tagged": "[sulkily] Hit.",
       "czSec": 1.65,
-      "note": "Czech: quiet, flat: sulky"
+      "note": "Czech: quiet, flat: sulky",
+      "gainDb": 1
     },
     "b2-zasah4": {
       "speaker": "god-cheater",
@@ -456,7 +474,8 @@
       "text": "Hit!",
       "tagged": "[reluctantly] Hit.",
       "czSec": 2.49,
-      "note": "Czech: slow (2.5 s), quiet: reluctant"
+      "note": "Czech: slow (2.5 s), quiet: reluctant",
+      "gainDb": 2
     },
     "b2-potop1": {
       "speaker": "god-cheater",
@@ -480,7 +499,8 @@
       "text": "Sunk!",
       "tagged": "[glumly] Sunk!",
       "czSec": 1.66,
-      "note": "Czech: quiet, flat: glum"
+      "note": "Czech: quiet, flat: glum",
+      "gainDb": 1
     },
     "b2-vyhral": {
       "speaker": "god-cheater",
@@ -783,7 +803,8 @@
       "czSec": 2.14,
       "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
       "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
-      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
     },
     "b2-3": {
       "speaker": "god-cheater",
@@ -802,7 +823,8 @@
       "czSec": 2.15,
       "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
       "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
-      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
     },
     "b2-4": {
       "speaker": "god-cheater",
@@ -859,7 +881,8 @@
       "czSec": 1.86,
       "note": "Coordinate call, row letter: the game plays it, then the column number right after (talkNow); the subtitle \"@.\" shows the whole coordinate (globtit).",
       "unchecked": "a single spoken letter: Whisper writes it as a word (\"See\", \"Dee\", \"Eee\")",
-      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle"
+      "ownText": "a coordinate token: the game splices letter and number into the \"@.\" subtitle",
+      "gainDb": 1
     },
     "b2-7": {
       "speaker": "god-cheater",

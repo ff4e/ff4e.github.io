@@ -16,7 +16,8 @@
       "text": "Somebody from Three Mile Island should see this.",
       "tagged": "[wryly] Somebody from Three Mile Island should see this.",
       "czSec": 2.46,
-      "note": "Czech: very high (z +2.1), very quick (z +2), narrow: a wry topper"
+      "note": "Czech: very high (z +2.1), very quick (z +2), narrow: a wry topper",
+      "gainDb": 2
     },
     "bar-v-co": {
       "speaker": "big",
@@ -48,7 +49,8 @@
       "text": "Well, you may be right.",
       "tagged": "[reluctantly] Well, you may be right.",
       "czSec": 2.82,
-      "note": "Czech: very quiet (z -2.7), slow (z -1.9), wide, a pause after Well: reluctant"
+      "note": "Czech: very quiet (z -2.7), slow (z -1.9), wide, a pause after Well: reluctant",
+      "gainDb": 3
     },
     "bar-v-sud": {
       "speaker": "big",
@@ -72,7 +74,8 @@
       "text": "I think I'm growing to like them.",
       "tagged": "[fondly] I think I'm growing to like them.",
       "czSec": 3.11,
-      "note": "Czech: high (z +1.2), a little loud: fond"
+      "note": "Czech: high (z +1.2), a little loud: fond",
+      "gainDb": 3
     },
     "bar-v-kdyby0": {
       "speaker": "big",
@@ -104,7 +107,8 @@
       "text": "This won't happen any time soon.",
       "tagged": "[dryly] This won't happen any time soon.",
       "czSec": 2.17,
-      "note": "Czech: quiet, narrow: dry"
+      "note": "Czech: quiet, narrow: dry",
+      "gainDb": 2
     },
     "bar-m-dost1": {
       "speaker": "small",
@@ -208,7 +212,8 @@
       "text": "This fish looks familiar to me.",
       "tagged": "[puzzled] This fish looks familiar to me.",
       "czSec": 2.79,
-      "note": "Czech: even: puzzled"
+      "note": "Czech: even: puzzled",
+      "gainDb": 2
     },
     "bar-v-fotka": {
       "speaker": "big",

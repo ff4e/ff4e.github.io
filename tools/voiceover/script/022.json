@@ -80,7 +80,8 @@
       "text": "I can see that, too. But I'm not so sure it's higher.",
       "tagged": "[dryly] I can see that, too. But I'm not so sure it's higher.",
       "czSec": 4.41,
-      "note": "Czech: low (z -1.4), narrow (z -1.7), 0.34 s pause: a dry put-down"
+      "note": "Czech: low (z -1.4), narrow (z -1.7), 0.34 s pause: a dry put-down",
+      "gainDb": 2
     },
     "ufo-v-dovnitr": {
       "speaker": "big",
@@ -96,7 +97,8 @@
       "text": "Secrets of another civilization, new technologies, new sources of energy...",
       "tagged": "[dreamily] Secrets of another civilization, new technologies, new sources of energy...",
       "czSec": 4.92,
-      "note": "Czech: high (z +0.9): dreaming of it"
+      "note": "Czech: high (z +0.9): dreaming of it",
+      "gainDb": 3
     },
     "ufo-v-zjistit0": {
       "speaker": "big",

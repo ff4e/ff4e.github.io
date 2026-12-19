@@ -8,7 +8,8 @@
       "text": "What fell down here this time?",
       "tagged": "[slightly weary] What fell down here this time?",
       "czSec": 2.16,
-      "note": "Czech: average pitch, narrowish, brisk: a weary \"not again\" (a question in Czech)"
+      "note": "Czech: average pitch, narrowish, brisk: a weary \"not again\" (a question in Czech)",
+      "gainDb": 1
     },
     "sch-v-lastura": {
       "speaker": "big",
@@ -48,7 +49,8 @@
       "text": "Where am I going with this shell?",
       "tagged": "[puzzled, to herself] Where am I going with this shell?",
       "czSec": 2.33,
-      "note": "Czech: high (z +1.4), quiet (z -1.4), slowest (rate z -1.7): wondering aloud"
+      "note": "Czech: high (z +1.4), quiet (z -1.4), slowest (rate z -1.7): wondering aloud",
+      "gainDb": 1
     }
   },
   "scenes": [
