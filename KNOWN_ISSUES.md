@@ -36,6 +36,9 @@ Severity: 🔴 breaks play · 🟠 visible/audible glitch · 🟡 minor/cosmetic
   on-screen width is `167 x stageScale`. On a height-bound window a taller viewport raises
   `stageScale`, which widens the panel, which takes width from a room that was already bound by
   width. `contentScale` then follows it down.
+- **Narrowed since 2026-12-16:** the panel stops growing at `PANEL_MAX_SCALE` (1.25), so past
+  that a taller window no longer widens it. The effect is left only on windows small enough for
+  the panel to be under its cap (`test/layout.test.ts` still pins it as present).
 - **It is an impossibility, not an oversight.** The panel cannot be all three of: a constant
   size in every room and scaled with the stage (which is what makes object size room-independent,
   the faithful core of `layout.ts`); guaranteed to fit the viewport; and harmless to a

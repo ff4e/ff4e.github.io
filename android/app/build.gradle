@@ -1,0 +1,93 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace = "io.github.ff4e.fishfillets4ever"
+    compileSdk = rootProject.ext.compileSdkVersion
+    // The TV's NDK: the app strips the native host's library with it (without, AGP looks for its
+    // own default NDK and, finding none, ships the library with its debug symbols: 25 MB, not 5).
+    ndkVersion = rootProject.ext.ndkVersion
+    defaultConfig {
+        applicationId "io.github.ff4e.fishfillets4ever"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        // The Play release lane (tools/release-play.mjs) sets both: -Pff4e.versionCode=N
+        // -Pff4e.versionName=X. A build without them is 1 / "1.0".
+        versionCode((project.findProperty('ff4e.versionCode') ?: '1') as int)
+        versionName((project.findProperty('ff4e.versionName') ?: '1.0') as String)
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    // Two apps under one Google Play listing, on Play's two tracks: `mobile` — phones and
+    // tablets, the web build in a WebView (MainActivity) — and `tv`, the Android TV track's
+    // native host (android/tv, native/README.md "Android TV"), which requires a TV with Vulkan
+    // 1.1 so that Play offers it to no other. Both pack the same game data (dist/, synced
+    // into assets/public by `cap sync`).
+    flavorDimensions = ['device']
+    productFlavors {
+        mobile {
+            dimension 'device'
+        }
+        tv {
+            dimension 'device'
+            minSdkVersion 28
+            // Play wants every bundle's version code unique across tracks: the TV's sort above
+            // every phone build's.
+            versionCode 1000000 + defaultConfig.versionCode
+        }
+    }
+    androidResources {
+        // The movies stay stored, not deflated: the TV reads them through a file descriptor
+        // into the APK (media_android.c), and they are H.264 already.
+        noCompress += ['mp4']
+    }
+    // The game's data goes to Play as an install-time asset pack: the base module may be 200 MB
+    // at most (gameassets/build.gradle says why, and how the paths stay the same).
+    assetPacks = [':gameassets']
+}
+
+// ...and so a release build leaves that data out of the app's own assets. Debug builds keep it:
+// a plain APK has no pack to find it in. aapt's patterns: `<dir>NAME` drops a directory of that
+// name anywhere, so no other directory in public/ may share one (test/play-api.test.ts).
+androidComponents {
+    onVariants(selector().withBuildType('release')) { variant ->
+        rootProject.ext.packedAssetDirs.each { variant.androidResources.ignoreAssetsPatterns.add("<dir>${it}".toString()) }
+    }
+}
+
+repositories {
+    flatDir{
+        dirs '../capacitor-cordova-android-plugins/src/main/libs', 'libs'
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    // Google Play's in-app review card (StoreReviewPlugin.java).
+    implementation "com.google.android.play:review:$playReviewVersion"
+    implementation project(':capacitor-android')
+    implementation project(':capacitor-cordova-android-plugins')
+    tvImplementation project(':tv')
+}
+
+apply from: 'capacitor.build.gradle'
+
+try {
+    def servicesJSON = file('google-services.json')
+    if (servicesJSON.text) {
+        apply plugin: 'com.google.gms.google-services'
+    }
+} catch(Exception e) {
+    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
+}

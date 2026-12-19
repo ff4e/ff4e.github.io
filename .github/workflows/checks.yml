@@ -35,6 +35,7 @@ on:
   push:
     branches: ['**']
   pull_request:
+  workflow_dispatch:
 
 # A newer push to the same branch makes an in-flight run pointless.
 concurrency:
@@ -87,3 +88,126 @@ jobs:
       - run: npm run test
       # Not covered by typecheck: bundling, asset resolution, esbuild-only failures.
       - run: npm run build
+
+  # The experimental native host (native/README.md). Not shipped; built here so a change in
+  # src/ that breaks the native bundle shows up. macOS because the host's only shaders are
+  # MSL and SDL GPU drives Metal there.
+  #
+  # Hosted macOS runners do expose Metal, both to SDL GPU and to Chromium's ANGLE, and the
+  # two agree byte for byte there as they do locally — so the parity sweep is a real gate
+  # here, not a smoke test. It fails on any differing frame and on any room outside the
+  # spike's known gaps (KNOWN_GAPS in native/compare.mjs). The world map's parity
+  # (native/compare-map.mjs, native GPU Surface2D vs the browser's 2D canvas) runs after it,
+  # then the subtitles' (native/compare-subs.mjs: FreeType text vs the browser's DOM text,
+  # a tolerance gate, with its self-test of wrong frames it must reject).
+  #
+  # Before it, the smoke gate (native/js/smoke.ts): every room with a recorded solution
+  # played headless through the game's real flow modules as the native host wires them,
+  # plus two rooms typed key by key through save, undo and load. ~40 s here. Then the map
+  # smoke (native/js/mapSmoke.ts): the world map, its record panel and story pages, driven
+  # key by key. A few seconds. Then the menu smoke (native/js/menuSmoke.ts): the pause menu,
+  # confirm prompt, Options, Help and the Siri Remote's room mapping, driven by input events,
+  # and the UI layout snapshot (native/ui-layout.snap.json). Then the sound gate (native/js/audioSmoke.ts): the mixer, every
+  # speech and music decode (length and alignment against the originals), and PRVNI's
+  # dialogue timing against the browser's. ~8 s. All three are headless: no audio device, the game itself drives the mixer.
+  native-macos:
+    # Manual only (Actions -> checks -> Run workflow). The same gate runs locally as
+    # `npm run native:check` (native/check.mjs), which is what a PR touching native/ quotes.
+    # Hosted macOS runners routinely queued 10-40 min before this ~10 min job even started,
+    # so every PR waited on it for nothing a Mac on the desk cannot tell in a few minutes.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: macos-15
+    # ~10 min when green. compare.mjs times out each native run, but not the WebGL side.
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Build tools only: SDL3, libwebp and FreeType are fetched by native/CMakeLists.txt at pinned,
+      # hashed versions, so a Homebrew upgrade cannot move the parity result.
+      - run: brew install cmake ninja
+      - run: npm run typecheck:native
+      - run: node native/build-js.mjs
+      - run: cmake -S native -B native/build/cmake -G Ninja -DCMAKE_BUILD_TYPE=Release
+      - run: ninja -C native/build/cmake
+      - run: mkdir -p native/build/check/reads
+      - name: Native startup probe, the store, the assets and the sound without the GPU
+        timeout-minutes: 1
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --startup-probe --store native/build/startup-store.json
+      - name: Native smoke, every recorded solution through the real game flow
+        timeout-minutes: 5
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke all --smoke-player 13,70 --store native/build/smoke-store.json
+          --read-log native/build/check/reads/smoke.log
+      - name: Native map smoke, the world map driven by keys through the real flow
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-map --store native/build/smoke-map-store.json
+          --read-log native/build/check/reads/map-smoke.log
+      - name: Native menus, the pause menu, Options, Help and the remote, and the UI layout snapshot
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-menus --store native/build/smoke-menus-store.json
+          --read-log native/build/check/reads/menu-smoke.log
+      - name: Native sound, the mixer, every decode and PRVNI's dialogue timing
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-audio --store native/build/smoke-audio-store.json
+          --read-log native/build/check/reads/audio-smoke.log
+      - name: Native sound across leaving and coming back, a dead output and the audio session's notices
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless --audio-output
+          --smoke-audio-lifecycle --store native/build/smoke-audio-life-store.json
+          --read-log native/build/check/reads/audio-lifecycle.log
+      - name: Native movies, the intro, its splash and the credits through the real flow
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-movie --store native/build/smoke-movie-store.json
+          --read-log native/build/check/reads/movie-smoke.log
+      - name: Native KUFRIK, the briefcase story, its skips, the tutorial demonstration and a Replay
+        timeout-minutes: 3
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-kufrik --store native/build/smoke-kufrik-store.json
+          --read-log native/build/check/reads/kufrik-smoke.log
+      - name: Native tvOS store, saves within NSUserDefaults' budget, a purged cache and iCloud
+        timeout-minutes: 2
+        run: >-
+          native/build/cmake/ff4e-native native/build/game.js --root public --headless
+          --smoke-store --tv-store native/build/smoke-tv --store native/build/smoke-tv/store.json
+          --read-log native/build/check/reads/store-smoke.log
+      - name: The Apple TV app ships every asset the smokes read
+        run: node native/tvos/stage.mjs --check native/build/check/reads
+      - run: npx playwright install chromium
+      - name: Native vs WebGL parity, all 72 rooms
+        run: node --import tsx native/compare.mjs --all
+      - name: Native vs canvas parity, the world map
+        if: success() || failure()
+        run: node --import tsx native/compare-map.mjs
+      - name: Native vs DOM subtitles, within tolerance, and the tolerance catching wrong text
+        if: success() || failure()
+        run: node --import tsx native/compare-subs.mjs --self-test
+      - name: Native vs browser movies (frames, sound) and credits, within tolerance, and the tolerance catching wrong ones
+        if: success() || failure()
+        run: node --import tsx native/compare-media.mjs --self-test
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: native-compare
+          path: |
+            native/build/compare/
+            native/build/compare-map/
+            native/build/compare-subs/
+            native/build/compare-media/
+          if-no-files-found: ignore

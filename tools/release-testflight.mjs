@@ -30,86 +30,52 @@
  * account's Distribution certificate/team, not the free personal-team one
  * `device-build.mjs` uses; the two must never be confused.
  *
+ * ── The account and the build number ───────────────────────────────────────
+ * The archive (automatic signing) and the upload reach the developer account with the App
+ * Store Connect API key when ASC_KEY_ID/ASC_ISSUER_ID are set, else through Xcode's signed-in
+ * account (`asc-api.mjs` says why the key). With the key the lane first asks App Store Connect
+ * for the latest iOS build and refuses a `--build` that is not higher (`--build next` takes
+ * the one after it); the export keeps the number as archived (`testflight-lib.mjs`).
+ *
  * ── Usage ───────────────────────────────────────────────────────────────────
  *   npm run release:testflight -- --build 11              # archive only (safe)
+ *   npm run release:testflight -- --build next            # one past App Store Connect's latest (key only)
  *   npm run release:testflight -- --build 11 --upload      # archive AND upload
  *   FF4E_TEAM=ABCDE12345 npm run release:testflight -- --build 11 --upload
  */
-import { execFileSync, execSync } from 'node:child_process';
-import { existsSync, mkdtempSync, writeFileSync } from 'node:fs';
+import { execSync } from 'node:child_process';
+import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
+import { xcodeAuthArgs } from './asc-api.mjs';
+import {
+  accountHint,
+  BUNDLE_ID,
+  checkArchivedBuildNumber,
+  dieAs,
+  findDistributionTeam,
+  parseArgs,
+  settleAuthAndBuild,
+  uploadArchive,
+} from './testflight-lib.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const BUNDLE_ID = 'io.github.ff4e.fishfillets4ever';
 
-const die = (msg) => {
-  console.error(`\nrelease-testflight: ${msg}\n`);
-  process.exit(1);
-};
+const die = dieAs('release-testflight');
 
-const sh = (cmd, opts = {}) => execSync(cmd, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], ...opts }).trim();
+const { upload, build } = parseArgs(
+  die,
+  'usage: npm run release:testflight -- --build <N|next> [--upload]\n\nN is the new CFBundleVersion (integer), higher than the last iOS build uploaded. With the API key\n' +
+    '(ASC_KEY_ID, ASC_ISSUER_ID) the lane checks that, and `next` picks it; without, check App Store Connect first.',
+);
 
-const args = process.argv.slice(2);
-const upload = args.includes('--upload');
-const buildFlagIdx = args.indexOf('--build');
-const buildNumber = buildFlagIdx !== -1 ? args[buildFlagIdx + 1] : null;
-if (!buildNumber || !/^\d+$/.test(buildNumber)) {
-  die('usage: npm run release:testflight -- --build <N> [--upload]\n\nN is the new CFBundleVersion (integer); check App Store Connect for the last uploaded build number first.');
-}
-
-/**
- * Find a Distribution (not Development) codesigning identity's team.
- * Mirrors `device-build.mjs`'s `findTeam()`, but filters for "Apple Distribution"
- * — the free personal-team certificate `findTeam()` looks for cannot sign an
- * App Store archive at all.
- */
-function findDistributionTeam() {
-  if (process.env.FF4E_TEAM) return process.env.FF4E_TEAM;
-  let out = '';
-  try {
-    out = sh('security find-identity -v -p codesigning');
-  } catch {
-    /* handled below */
-  }
-  const names = [...out.matchAll(/"(Apple Distribution[^"]*)"/g)].map((m) => m[1]);
-  const teams = [];
-  for (const name of names) {
-    try {
-      const pem = execFileSync('security', ['find-certificate', '-c', name, '-p'], {
-        encoding: 'utf8',
-        stdio: ['ignore', 'pipe', 'pipe'],
-      });
-      const subject = execFileSync('openssl', ['x509', '-noout', '-subject'], {
-        input: pem,
-        encoding: 'utf8',
-        stdio: ['pipe', 'pipe', 'pipe'],
-      });
-      const ou = subject.match(/OU\s*=\s*([A-Z0-9]{10})/);
-      if (ou) teams.push(ou[1]);
-    } catch {
-      /* unreadable cert */
-    }
-  }
-  const unique = [...new Set(teams)];
-  if (unique.length === 0) {
-    die(
-      'No "Apple Distribution" certificate on this Mac.\n\n' +
-        'This requires the PAID Apple Developer account, unlike npm run build:device.\n' +
-        'Open Xcode with the enrolled Apple ID, select the App target → Signing &\n' +
-        'Capabilities, and let Xcode create a Distribution certificate for the real\n' +
-        `team, or set FF4E_TEAM=<id> if you already know it.`,
-    );
-  }
-  if (unique.length > 1) die(`Several distribution teams found: ${unique.join(', ')}. Pick one: FF4E_TEAM=<id> ...`);
-  return unique[0];
-}
+const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, upload, platform: 'IOS', die });
 
 console.log('building web assets…');
 execSync('npm run build:ios', { cwd: REPO, stdio: 'inherit' });
 
-const team = findDistributionTeam();
+const team = findDistributionTeam(die);
 console.log(`signing as distribution team ${team}, build number ${buildNumber}`);
 
 const archiveDir = mkdtempSync(join(tmpdir(), 'ff4e-archive-'));
@@ -126,6 +92,7 @@ try {
       // Xcode's default SPM package resolution before.
       '-scmProvider xcode',
       '-allowProvisioningUpdates',
+      ...xcodeAuthArgs(auth).map((a) => `"${a}"`),
       `DEVELOPMENT_TEAM=${team}`,
       `PRODUCT_BUNDLE_IDENTIFIER=${BUNDLE_ID}`,
       `CURRENT_PROJECT_VERSION=${buildNumber}`,
@@ -140,11 +107,12 @@ try {
     },
   );
 } catch {
-  die('archive failed — xcodebuild output above says why.');
+  die(`archive failed — xcodebuild output above says why. If it is signing:\n${accountHint(auth)}`);
 }
 
 if (!existsSync(archivePath)) die(`archive step reported success but ${archivePath} is missing.`);
 console.log(`\narchive created: ${archivePath}`);
+checkArchivedBuildNumber(archivePath, buildNumber, die);
 
 if (!upload) {
   console.log(
@@ -153,40 +121,14 @@ if (!upload) {
   process.exit(0);
 }
 
-console.log('\nexporting + uploading to App Store Connect…');
-const exportOptionsPath = join(archiveDir, 'ExportOptions.plist');
-writeFileSync(
-  exportOptionsPath,
-  `<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-  <key>method</key><string>app-store-connect</string>
-  <key>teamID</key><string>${team}</string>
-  <key>signingStyle</key><string>automatic</string>
-  <key>destination</key><string>upload</string>
-</dict>
-</plist>
-`,
-);
-
-try {
-  execSync(
-    [
-      'xcodebuild',
-      '-exportArchive',
-      `-archivePath "${archivePath}"`,
-      `-exportOptionsPlist "${exportOptionsPath}"`,
-      '-allowProvisioningUpdates',
-    ].join(' '),
-    {
-      cwd: join(REPO, 'ios/App'),
-      stdio: 'inherit',
-      env: { ...process.env, GIT_CONFIG_VALUE_0: 'all' },
-    },
-  );
-} catch {
-  die('export/upload failed — xcodebuild output above says why. The archive is preserved; re-run --upload once the issue is fixed.');
-}
+uploadArchive({
+  archivePath,
+  archiveDir,
+  team,
+  auth,
+  cwd: join(REPO, 'ios/App'),
+  env: { ...process.env, GIT_CONFIG_VALUE_0: 'all' },
+  die,
+});
 
 console.log(`\n✅ build ${buildNumber} uploaded. Archive kept at: ${archivePath}\n`);

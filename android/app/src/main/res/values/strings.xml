@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- The home-screen name, as on iOS (CFBundleDisplayName): the store listing is
+         "Fish Fillets Forever", which a launcher would cut off. -->
+    <string name="app_name">Fish Fillets</string>
+    <string name="title_activity_main">Fish Fillets</string>
+    <string name="package_name">io.github.ff4e.fishfillets4ever</string>
+    <string name="custom_url_scheme">io.github.ff4e.fishfillets4ever</string>
+</resources>

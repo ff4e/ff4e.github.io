@@ -59,6 +59,7 @@ import { forEachWreckPixel, wreckFrame } from '../core/room.js';
 import type { Room, Item, WreckSwap } from '../core/room.js';
 import { FFR_EXTRA, type FfrBitmap } from '../data/ffr.js';
 import { advanceZxBands, bandRows } from './zxBands.js';
+import { createScratchCanvas, scratchCanvasAvailable } from './scratchCanvas.js';
 
 /** Upscale factor of the committed AI room art (must match tools/build-room-ai.mjs AI_SCALE). */
 export const AI_ROOM_SCALE = 4;
@@ -480,6 +481,15 @@ async function bmpShared(url: string): Promise<ImageBitmap> {
  */
 export const aiFishKey = (shipped: string): string => shipped.replace(/\.webp$/i, '.png');
 
+/**
+ * The key a WHOLE-FISH frame is stored under: a body with its head overlay already
+ * composed in, upscaled as one picture (tools/studio/lib/wholeFish.mjs, which names the
+ * shipped file the same way). A frame with no head is just the body. Exported so the
+ * test resolves the shipped set through the renderer's own rule.
+ */
+export const aiWholeFishKey = (bodyFile: string, headFile?: string): string =>
+  headFile ? `${bodyFile.replace(/\.png$/i, '')}__${headFile}` : bodyFile;
+
 /** Where a shipped fish frame lives, given the per-scale set directory. */
 export const aiFishUrl = (dir: string, size: 'small' | 'big', facing: 'left' | 'right', file: string): string =>
   `${dir}${size}/${facing}/${file}`;
@@ -618,14 +628,14 @@ export class AiRoom {
   wreckDigest(): { replayed: number; revision: number; hash: number; damage: WreckDamage | null } | null {
     const cv = this.wreckBg;
     const base = this.bg[0];
-    if (!cv || !base || typeof document === 'undefined') return null;
+    if (!cv || !base || !scratchCanvasAvailable()) return null;
     const g = cv.getContext('2d', { willReadFrequently: true });
     if (!g) return null;
     const now = g.getImageData(0, 0, cv.width, cv.height).data;
     let hash = 2166136261;
     for (let i = 0; i < now.length; i++) hash = Math.imul(hash ^ now[i]!, 16777619);
 
-    const ref = document.createElement('canvas');
+    const ref = createScratchCanvas();
     ref.width = cv.width;
     ref.height = cv.height;
     const rg = ref.getContext('2d', { willReadFrequently: true });
@@ -844,8 +854,8 @@ export class AiRoom {
    * patch the GPU updates its texture from. Reading the whole 25 MB canvas back per swap,
    * or re-uploading it whole, would each cost more than a frame.
    *
-   * Requires a DOM; the unit tests drive `planWreckBatch` and `applyWreckSwapScaled`
-   * directly instead.
+   * Requires a scratch canvas (src/render/scratchCanvas.ts: the DOM, or a native host's);
+   * the unit tests drive `planWreckBatch` and `applyWreckSwapScaled` directly instead.
    */
   private syncWreck(room: Room): void {
     const swaps = room.wreckSwaps;
@@ -857,7 +867,7 @@ export class AiRoom {
       if (this.wreckBg) this.resetWreckBg();
     }
     if (this.wreckCursor >= swaps.length) return;
-    if (typeof document === 'undefined') return;
+    if (!scratchCanvasAvailable()) return;
     const base = this.bg[0];
     if (!base) return;
     const canvas = this.wreckBg ?? this.makeWreckBg(base);
@@ -898,7 +908,7 @@ export class AiRoom {
 
   /** The mutable ×S background copy, created on the first swap. */
   private makeWreckBg(base: ImageBitmap): HTMLCanvasElement | null {
-    const cv = document.createElement('canvas');
+    const cv = createScratchCanvas();
     cv.width = base.width;
     cv.height = base.height;
     const g = cv.getContext('2d', { willReadFrequently: true });
@@ -932,10 +942,10 @@ export class AiRoom {
   private wreckSprite(room: Room, phase: number): AiWreckSurface | null {
     const hit = this.wreckSprites.get(phase);
     if (hit) return hit;
-    if (typeof document === 'undefined') return null;
+    if (!scratchCanvasAvailable()) return null;
     const src = wreckFrame(this.objects, room.itemCount, phase);
     if (!src) return null;
-    const cv = document.createElement('canvas');
+    const cv = createScratchCanvas();
     cv.width = src.width;
     cv.height = src.height;
     const g = cv.getContext('2d', { willReadFrequently: true });
@@ -1026,7 +1036,7 @@ export class AiRoom {
   private glassMask(spr: ImageBitmap): Float32Array | null {
     const cached = this.glassCache.get(spr);
     if (cached) return cached;
-    const cv = document.createElement('canvas');
+    const cv = createScratchCanvas();
     cv.width = spr.width; cv.height = spr.height;
     const g2 = cv.getContext('2d', { willReadFrequently: true });
     if (!g2) return null;
@@ -1092,7 +1102,7 @@ export class AiRoom {
     const hit = this.classicCache.get(key);
     if (hit) return hit;
     const S = this.scale;
-    const nat = document.createElement('canvas');
+    const nat = createScratchCanvas();
     nat.width = bmp.w; nat.height = bmp.h;
     const ng = nat.getContext('2d');
     if (!ng) return null;
@@ -1105,7 +1115,7 @@ export class AiRoom {
       img.data[i * 4] = c.r; img.data[i * 4 + 1] = c.g; img.data[i * 4 + 2] = c.b; img.data[i * 4 + 3] = 255;
     }
     ng.putImageData(img, 0, 0);
-    const cv = document.createElement('canvas');
+    const cv = createScratchCanvas();
     cv.width = bmp.w * S; cv.height = bmp.h * S;
     const cg = cv.getContext('2d');
     if (!cg) return null;
@@ -1115,7 +1125,7 @@ export class AiRoom {
     return cv;
   }
 
-  /** A fish's AI body (+ optional head overlay) at its slid hi-res position. */
+  /** A fish's AI whole-fish sprite (body with its head composed in) at its slid hi-res position. */
   private drawFish(t: AiTarget, room: Room, which: 'little' | 'big', x0: number, y0: number, frame: FishFrame, item: Item): void {
     const venku = which === 'little' ? room.venku.little : room.venku.big;
     if (venku) return;                    // exited: gone
@@ -1124,13 +1134,13 @@ export class AiRoom {
     if (!alive && !dead) return;          // fully gone
     const size = which === 'little' ? 'small' : 'big';
     const facingRight = which === 'little' ? room.facingRight.little : room.facingRight.big;
-    const set = this.fish[size][facingRight ? 'right' : 'left'];
     if (dead) {
       // Crushed: the eroding skeleton (KresliK). The enhanced source has no
       // FISH_BODY_FILE entry for TL_KOSTRA and simply falls back to the classic
       // renderer for this, but the staged fish set DOES ship body_skeleton_00, so
       // the AI tier can dissolve it at full resolution instead of drawing nothing.
-      const skel = set.get(SKELETON_FILE);
+      // The one frame that ships in both facings: disintegrate() cannot mirror.
+      const skel = this.fish[size][facingRight ? 'right' : 'left'].get(SKELETON_FILE);
       if (!skel) return;
       const rozpad = Math.min(which === 'big' ? room.rozpad.big : room.rozpad.little, 255);
       t.disintegrate(skel, x0, y0, this.scale, rozpad);
@@ -1149,13 +1159,15 @@ export class AiRoom {
       if (cv) t.blit(cv, x0, y0, facingRight);
       return;
     }
-    const body = set.get(bodyFile);
-    if (!body) return;
-    t.blit(body, x0, y0, false);
-    if (frame.headFrame > 0) {
-      const headFile = FISH_HEAD_FILE[frame.headFrame];
-      const head = headFile ? set.get(headFile) : undefined;
-      if (head) t.blit(head, x0, y0, false);
-    }
+    // One whole-fish sprite: the head is composed into the body before upscaling, so
+    // there is no layer seam. Only the right-facing set ships (the FFNG left frames are
+    // its exact mirror), so a left-facing fish is the right sprite mirrored in its box.
+    // A head with no FFNG art (xicht 9/10) is unmapped and shows the body's own face, as
+    // the enhanced tier does.
+    const headFile = frame.headFrame > 0 ? FISH_HEAD_FILE[frame.headFrame] : undefined;
+    const right = this.fish[size].right;
+    const sprite = right.get(aiWholeFishKey(bodyFile, headFile)) ?? right.get(bodyFile);
+    if (!sprite) return;
+    t.blit(sprite, x0, y0, !facingRight);
   }
 }

@@ -191,6 +191,9 @@ export async function withApp(fn, opts = {}) {
       /* storage unavailable */
     }
   });
+  // A probe that stands in for a host the page expects before boot (the desktop shell's
+  // `window.ff4eDesktop`, say) hands its own init script.
+  if (opts.init) await p.addInitScript(opts.init);
   let ok = true;
   const expect = (cond, msg) => {
     if (!cond) ok = false;

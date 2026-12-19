@@ -1,6 +1,6 @@
 import { describe, expect, it, afterEach } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { hostFetchInit, isNativeHost, NATIVE_SCHEME } from '../src/platform/nativeHost.js';
+import { hostFetchInit, isNativeHost, NATIVE_SCHEME, nativePlatform } from '../src/platform/nativeHost.js';
 
 /**
  * The native host's media quirk, pinned.
@@ -21,18 +21,39 @@ const setProtocol = (protocol: string): void => {
   Object.defineProperty(globalThis, 'location', { value: { protocol }, configurable: true, writable: true });
 };
 
+/** What Capacitor's Android bridge puts on the page before any script runs. */
+const setAndroidBridge = (): void => {
+  Object.defineProperty(globalThis, 'androidBridge', { value: {}, configurable: true, writable: true });
+};
+
 afterEach(() => {
   Reflect.deleteProperty(globalThis as Record<string, unknown>, 'location');
+  Reflect.deleteProperty(globalThis as Record<string, unknown>, 'androidBridge');
 });
 
 describe('isNativeHost', () => {
-  it('is true only for the capacitor scheme', () => {
+  it('is true only for the capacitor scheme or the Android bridge', () => {
     setProtocol('capacitor:');
     expect(isNativeHost()).toBe(true);
     setProtocol('https:');
     expect(isNativeHost()).toBe(false);
     setProtocol('http:');
     expect(isNativeHost()).toBe(false);
+    setAndroidBridge();
+    expect(isNativeHost()).toBe(true);
+  });
+});
+
+describe('nativePlatform', () => {
+  it('tells the two shells apart, and a browser from both', () => {
+    setProtocol('capacitor:');
+    expect(nativePlatform()).toBe('ios');
+    // Capacitor serves Android from https://localhost, which a browser could load too:
+    // only the bridge global makes it the app.
+    setProtocol('https:');
+    expect(nativePlatform()).toBeNull();
+    setAndroidBridge();
+    expect(nativePlatform()).toBe('android');
   });
 });
 
@@ -45,7 +66,14 @@ describe('hostFetchInit', () => {
     expect(hostFetchInit('/data/Music/menu.m4a', init)).toBe(init);
   });
 
-  it('adds a whole-file Range to media requests on the native host', () => {
+  it('leaves Android\'s media requests alone: its asset handler answers them with a status', () => {
+    setProtocol('https:');
+    setAndroidBridge();
+    expect(hostFetchInit('/data/Music/menu.m4a')).toBeUndefined();
+    expect(hostFetchInit('/data/Movie/intro_ai.mp4', { method: 'HEAD' })).toEqual({ method: 'HEAD' });
+  });
+
+  it('adds a whole-file Range to media requests on the iOS host', () => {
     setProtocol('capacitor:');
     // Every extension Capacitor's isMediaExtension() claims, since any of them would hit
     // the same statusless response.

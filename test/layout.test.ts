@@ -26,6 +26,7 @@ import {
   FIT_MODES,
   isFitMode,
   MIN_STAGE_SCALE,
+  PANEL_MAX_SCALE,
 } from '../src/app/layout.js';
 
 /**
@@ -64,9 +65,18 @@ const ROOMS: ReadonlyArray<[number, number]> = [
 describe('computeStageScale', () => {
   it('fits stage box + gap + panel into the available width', () => {
     const footprintW = STAGE_W + STAGE_GAP + PANEL_NATIVE_W;
-    // Width-limited viewport: scale is availW / footprintW.
-    const s = computeStageScale(footprintW * 2, 100000);
-    expect(s).toBeCloseTo(2, 5);
+    // Width-limited viewport below the panel's cap: scale is availW / footprintW.
+    const s = computeStageScale(footprintW * 1.2, 100000);
+    expect(s).toBeCloseTo(1.2, 5);
+  });
+
+  it('past the panel cap, gives the stage the width the panel stops taking', () => {
+    // The panel is drawn at most PANEL_MAX_SCALE, so it reserves (gap + panel) x the cap
+    // and the stage box alone is fitted into the rest.
+    const w = 2400;
+    const s = computeStageScale(w, 100000);
+    expect(s).toBeCloseTo((w - (STAGE_GAP + PANEL_NATIVE_W) * PANEL_MAX_SCALE) / STAGE_W, 9);
+    expect(s).toBeGreaterThan(w / (STAGE_W + STAGE_GAP + PANEL_NATIVE_W));
   });
 
   it('is height-limited on a tall narrow viewport', () => {
@@ -90,12 +100,24 @@ describe('computeStageScale', () => {
 
 describe('computeStageLayout', () => {
   it('derives panel + area display sizes from one scale', () => {
-    const l = computeStageLayout(4000, 3000, 'medium');
-    expect(l.stageW).toBeCloseTo(l.availW, 9);
-    expect(l.stageH).toBeCloseTo(l.availH, 9);
-    expect(l.panelW).toBeCloseTo(PANEL_NATIVE_W * l.scale, 5);
-    expect(l.panelH).toBeCloseTo(PANEL_NATIVE_H * l.scale, 5);
-    expect(l.gap).toBeCloseTo(STAGE_GAP * l.scale, 5);
+    for (const [w, h] of [[1000, 700], [4000, 3000]] as const) {
+      const l = computeStageLayout(w, h, 'medium');
+      const k = Math.min(l.scale, PANEL_MAX_SCALE);
+      expect(l.stageW).toBeCloseTo(l.availW, 9);
+      expect(l.stageH).toBeCloseTo(l.availH, 9);
+      expect(l.panelW).toBeCloseTo(PANEL_NATIVE_W * k, 5);
+      expect(l.panelH).toBeCloseTo(PANEL_NATIVE_H * k, 5);
+      expect(l.gap).toBeCloseTo(STAGE_GAP * k, 5);
+    }
+  });
+
+  it('never draws the side panel larger than PANEL_MAX_SCALE, however big the window', () => {
+    for (const [w, h] of [[1920, 1080], [2048, 1152], [3840, 2160]] as const) {
+      const l = computeStageLayout(w, h, 'medium');
+      expect(l.scale).toBeGreaterThan(PANEL_MAX_SCALE);
+      expect(l.panelW).toBeCloseTo(PANEL_NATIVE_W * PANEL_MAX_SCALE, 9);
+      expect(l.panelH).toBeCloseTo(PANEL_NATIVE_H * PANEL_MAX_SCALE, 9);
+    }
   });
 });
 
@@ -312,24 +334,25 @@ describe('the panel footprint — retired in touch mode', () => {
     // `PANEL_NATIVE_W` — deliberately NOT from `PANEL_FOOTPRINT_W`, which is the term
     // under test. If you ever simplify this to use that constant, the guarantee the whole
     // touch series rests on stops being checked anywhere.
+    // Since PANEL_MAX_SCALE the panel stops growing, and that is rebuilt here too.
     for (const [w, h] of VIEWPORTS) {
       const footprint = STAGE_W + STAGE_GAP + PANEL_NATIVE_W;
-      const expected = Math.max(
-        Math.min(MIN_STAGE_SCALE, w / footprint),
-        Math.min(w / footprint, h / STAGE_H),
-      );
+      let fit = Math.min(w / footprint, h / STAGE_H);
+      if (fit > PANEL_MAX_SCALE) fit = Math.min((w - (STAGE_GAP + PANEL_NATIVE_W) * PANEL_MAX_SCALE) / STAGE_W, h / STAGE_H);
+      const expected = Math.max(Math.min(MIN_STAGE_SCALE, w / footprint), fit);
+      const k = Math.min(expected, PANEL_MAX_SCALE);
       expect(computeStageScale(w, h)).toBeCloseTo(expected, 9);
       const l = computeStageLayout(w, h, 'medium');
-      expect(l.panelW).toBeCloseTo(PANEL_NATIVE_W * expected, 9);
-      expect(l.panelH).toBeCloseTo(PANEL_NATIVE_H * expected, 9);
-      expect(l.gap).toBeCloseTo(STAGE_GAP * expected, 9);
+      expect(l.panelW).toBeCloseTo(PANEL_NATIVE_W * k, 9);
+      expect(l.panelH).toBeCloseTo(PANEL_NATIVE_H * k, 9);
+      expect(l.gap).toBeCloseTo(STAGE_GAP * k, 9);
     }
   });
 
   it('drops out of the width the scale has to fit', () => {
-    // Width-bound BOTH ways (w/STAGE_W < h/STAGE_H), so the scale is exactly
-    // availW / footprint and the footprint is the only thing that changed.
-    const w = 1512;
+    // Width-bound BOTH ways (w/STAGE_W < h/STAGE_H), and under the panel's cap, so the scale
+    // is exactly availW / footprint and the footprint is the only thing that changed.
+    const w = 1100;
     const h = 1200;
     expect(computeStageScale(w, h, true)).toBeCloseTo(w / (STAGE_W + PANEL_FOOTPRINT_W), 9);
     expect(computeStageScale(w, h, false)).toBeCloseTo(w / STAGE_W, 9);
@@ -344,7 +367,7 @@ describe('the panel footprint — retired in touch mode', () => {
     const withPanel = computeStageLayout(w, h, 'medium', true);
     const without = computeStageLayout(w, h, 'medium', false);
     expect(without.scale).toBe(withPanel.scale);
-    expect(without.availW - withPanel.availW).toBeCloseTo(PANEL_FOOTPRINT_W * without.scale, 9);
+    expect(without.availW - withPanel.availW).toBeCloseTo(PANEL_FOOTPRINT_W * Math.min(without.scale, PANEL_MAX_SCALE), 9);
   });
 
   it('never leaves the room with LESS space than the panel did', () => {

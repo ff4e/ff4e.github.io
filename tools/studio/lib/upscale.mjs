@@ -206,6 +206,9 @@ function cuganPadded(inPng, outPng, spec, bins, scale, bin) {
 }
 
 function upscaleFile(inPng, outPng, spec, bins, scale) {
+  // Comparison tools (build-fish-gallery.mjs) push an arbitrary scaler through the
+  // same matte pipeline as the shipped models, so the comparison stays like-for-like.
+  if (typeof spec.run === 'function') { spec.run(inPng, outPng, scale); return; }
   const engine = spec.engine || 'esrgan';
   if (engine === 'cugan') {
     const b = binFor('cugan', bins);

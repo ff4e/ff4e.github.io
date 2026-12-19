@@ -39,6 +39,9 @@ import { ROOMS } from '../data/roomTable.js';
 import type { MissingAssetError, TransientAssetError } from '../render/assetFetch.js';
 import { isAssetError, isTransient } from '../render/assetFetch.js';
 import { showLoadNote } from './loadNote.js';
+import { panelDetached } from './panelWindow.js';
+import { windowFitsContent } from './windowFit.js';
+import { mixLayouts, panelCollapsed, panelShown } from './panelToggle.js';
 import { webgl2Available } from '../render/glScreen.js';
 
 export function setLoadingMsg(msg: string): void {
@@ -257,8 +260,17 @@ export function relayout(): void {
   // Asked of `touchUi()` rather than worked out here — one predicate, one place
   // (touchMode.ts) — and the shared mode handler calls this straight after flipping it, so
   // switching modes resizes the game immediately.
-  setStage(computeStageLayout(availW, availH, settings.fitMode, !touchUi(), undefined, panelInRow()));
-  reservedPanel = panelInRow();
+  // A desktop window kept at the content's shape (windowFit.ts) IS the player's size choice,
+  // so the content fills it: `fill`, and no cell ceiling, or a big window would get bands.
+  const fits = windowFitsContent();
+  const mode = fits ? 'fill' : settings.fitMode;
+  const shown = panelShown();
+  const at = (inRow: boolean, beside: boolean) => computeStageLayout(availW, availH, mode, !touchUi(), undefined, inRow, beside);
+  const full = at(panelInRow(), !panelDetached() && shown > 0);
+  // Part-way through hiding or showing it (panelToggle.ts): laid out between the two.
+  const l = panelInRow() && shown < 1 ? mixLayouts(at(false, false), full, shown) : full;
+  setStage(fits ? { ...l, maxCellPx: Infinity } : l);
+  reservedPanel = panelReserveKey();
   // The box HUGS its content horizontally rather than being pinned to the full stage
   // width: `wrap` is the box's only in-flow child and is sized to the room/map/cutscene
   // canvas, so `width: auto` tracks the content for free — including room changes, which
@@ -288,11 +300,15 @@ export function relayout(): void {
  * Does the side panel's column take a place in the stage row? Only in a room on the mouse
  * game: `drawPanel` hides it on every other screen, and over the map it floats out of the
  * flow. Help hides it too but keeps the reserve, so the room behind the pages stays put.
+ * Never while the panel is a window of its own (the desktop app, `panelWindow.ts`), or hidden
+ * by the player (`panelToggle.ts`).
  */
 function panelInRow(): boolean {
-  return !touchUi() && ui.screen === 'room';
+  return !touchUi() && ui.screen === 'room' && !panelDetached() && !panelCollapsed();
 }
-let reservedPanel = true;
+/** What the last relayout was sized for: the row's reserve, whether the panel shared the window, and whether the window fits the content. */
+const panelReserveKey = (): string => `${panelInRow()}|${panelDetached()}|${panelShown().toFixed(4)}|${windowFitsContent()}`;
+let reservedPanel = '';
 
 /**
  * Re-run `relayout` when the screen changes whether the panel takes width — entering or
@@ -301,7 +317,7 @@ let reservedPanel = true;
  * panel stood beside it, ~145px narrower than the window at 842x596.
  */
 export function syncPanelReserve(): void {
-  if (panelInRow() !== reservedPanel) relayout();
+  if (panelReserveKey() !== reservedPanel) relayout();
 }
 
 // Intro-movie overlay (UMain.pas daLogo/daIntro): full-screen <video> played

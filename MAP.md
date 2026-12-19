@@ -31,9 +31,12 @@ others are small enough to read.
 - **`src/rooms/`** — 74 independent room scripts, one file per room. Large in total; a change
   touches one file.
 - **`src/audio/`**, **`src/intro/`** — sound packages and playback; the intro and briefcase
-  cutscene players.
+  cutscene players. In `src/audio/`, `audio.ts` is the sound POLICY (packages, priorities,
+  `playing()`/`talking()`, music) and talks only to an `AudioBackend` (`audioBackend.ts`);
+  `webAudioBackend.ts` is the browser's, including the iOS interruption repair.
 - **`src/platform/`** — the two things that talk to the outside world: `feedback.ts` (what a
   player's report may contain, and the three links out — pure) and `analytics.ts`.
+  `desktopHost.ts` is the desktop shell's bridge (`window.ff4eDesktop`), as the game sees it.
 - **`tools/`** — the CLIs and harnesses. `dump-ffr.ts` / `render-room.ts` are the M0/M1
   verification CLIs; `gen-room-table.py` regenerates `roomTable.ts` from the original Pascal;
   `dev-server.mjs` and `preview-server.mjs` are the free-port dev and build servers;
@@ -53,6 +56,49 @@ others are small enough to read.
   it before trusting its touch numbers. `measure-touchbar-edge.mjs` has the same problem.
 - **`test/`** — the unit and integration suites; **`test/ui/`** the browser probes. See
   [`TESTING.md`](TESTING.md).
+- **`desktop/`** — the Windows and macOS app: an Electron shell around the built site, in two
+  windows like the original (the room and its control panel). Its own package, so the web build
+  and CI never download Electron. See [`desktop/README.md`](desktop/README.md).
+- **`native/`** — **experimental, not shipped**: a browser-free host spike (QuickJS-ng + SDL3 GPU)
+  that runs the AI tier from `src/` natively — rooms, their subtitles, the world map, the intro
+  movies, the credits and KUFRIK's story — on macOS and Apple TV, aimed at consoles too. Nothing in `src/` imports it. See
+  [`native/README.md`](native/README.md): the subtitles are `native/js/subtitleLayout.ts` (where
+  the glyphs go, restating `subtitleDom.ts`'s desktop layout), `subtitleDraw.ts` (FreeType
+  glyphs, `native/host/text.c`, through `Surface2D.fillMask`) and `roomSubtitles.ts` (the game's
+  per-frame layer); how big a room is shown, at most 45 px a cell per 1080 lines, is
+  `native/js/roomFit.ts` (checked by `roomFitSmoke.ts`); the movies are `native/js/introScreen.ts` (`intro.ts`'s player and
+  `mapNav.ts`'s intro flow, restated, with the start splash) over `movie.ts` and
+  `native/host/movie.c` (the player; the platform decoder behind `movie.h`, AVFoundation in
+  `movie_apple.m`); the credits are `native/js/creditsScreen.ts` (`creditsAi.ts`'s roll as one
+  flipped quad); KUFRIK's briefcase story is `src/app/cutscenePlay.ts`, imported as it is, drawn
+  by `native/js/cutsceneScreen.ts` (`drawCutscene`'s `ai` path), with the tutorial's Save/Load
+  cue as a legend pulse (`tutorialHint.ts`) and its gate `kufrikSmoke.ts`. The TV menus:
+  `uiInput.ts` routes the keyboard, pad and remote for every screen (the remote's swipes made
+  by `remoteSwipe.ts` from the thumb's travel, and held in a room as the fish's move), `menus.ts`
+  is the top bar / confirm / Options / Help state, `focusSound.ts` the tick a moving focus plays
+  (synthesised; the mixer's cue slot), `optionsModel.ts` persists and applies the options,
+  `grade.ts` is the web's AI-tier colour grade, applied as the picture is presented (gated by
+  `gradeSmoke.ts`); `uiLayer.ts` draws the window-sized UI layer, and rehearses the menus before they open
+  (`uiCost.ts` times and budgets that) and slides the top bar in and out (`barSlide.ts`) — `menuPaint.ts`, `optionsPaint.ts` (the original
+  Options face), `helpPaint.ts` (the help typeset from `helpText.ts`), `legend.ts` — through
+  `uiDraw.ts` (which also has the intro splash's shape and text helpers), in the web touch UI's
+  room-toned paint (`uiPalette.ts`, `uiGlass.ts`, `rusticIcons.ts`) and the UI's language
+  (`uiStrings.ts`), and `menuSmoke.ts` gates them with `native/ui-layout.snap.json` (and
+  `uiAssetSmoke.ts` checks the icons and the strings' glyphs, `barSlideSmoke.ts` the slide). The store: `shims.ts` is
+  `localStorage` over the host's file; on tvOS it is `tvStore.ts` instead — NSUserDefaults
+  within `storeBudget.ts`'s budget (save slots' undo histories yield), the whole store in a
+  purgeable cache file, progress merged across devices in iCloud by `progressSync.ts` — over
+  `native/host/store.c` (`store_apple.m`; files with `--tv-store` on a Mac), gated by
+  `storeSmoke.ts`. The menus keep inside a TV's
+  title-safe area (`safeArea.ts`); the legend hugs the screen's edge. `inputOverlay.ts` is the
+  hidden on-screen input log. The Apple TV app is the same host built for tvOS
+  (native/README.md, "Apple TV"): `native/tvos/` holds its Info.plist, entitlements, asset
+  catalog (the gold emblem on black, `make-art.mjs`), the asset subset it ships
+  (`stage.mjs`, checked against what the smokes read) and its build (`build.mjs`, CMake's Xcode
+  generator); `native/host/platform_tvos.m` is the remote's absolute d-pad, its Menu/Back handler and the
+  device log; the release lane is
+  `tools/release-testflight-tvos.mjs` (sharing `tools/testflight-lib.mjs` with the iOS one).
+  `startupProbe.ts` checks the store, the assets and the sound without a GPU (the Simulator).
 
 ### Map of `src/app/`
 
@@ -90,6 +136,8 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `phoneUndoFocus.ts` | | Choose the available fish whose move was undone, without mistaking replay consequences for moves. |
 | `activeFishIndicator.ts` | | Shared phone/tablet fish-switch button showing the engine selection; hidden outside live play. |
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
+| `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
+| `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
 | `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, stable expiry slots and arrival-only compositor scrolling. |
 | `phoneSubtitleExpiry.ts` | | Retain source text and retire whole displayed phone lines without moving surviving glyphs. |
 | `phoneSubtitleWave.ts` | | Phone message wave: stable reading-order phases across source-row expiry and bounded reveal time. |
@@ -109,6 +157,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `framePacing.ts` | 5.7 k | Whether the next frame must be painted at all, and the perf HUD's counters. |
 | `renderLoop.ts` | 3.7 k | The rAF callback: which screen paints, how many logic steps run, when to sleep. |
 | `framePainter.ts` | 3.5 k | One room frame, all three art tiers, both backends. |
+| `fishFrame.ts` | 0.9 k | Which sprite frame each fish shows this tick (`KresliRybu`): body and head, from the live room and engine. DOM-free at any import depth, so a host without a browser can import it. |
 | `logicTick.ts` | 3.0 k | One 80 ms game step: script, engine, dialogue, death, screensaver. |
 | **Playing a room** | | |
 | `movement.ts` | 2.6 k | The held-key state machine, and replaying a saved record back into a room. |
@@ -121,9 +170,12 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `keyTables.ts` | 0.6 k | Which key moves which fish, which key swaps them (Space, or a bare Tab outside a focused control), the minigame's key map, which panel region each touch button sends, and two constants the room scripts read. |
 | **Screens** | | |
 | `mapNav.ts` | 4.6 k | On and off the world map; the leg story pages, the first-run intro and the credits roll. |
-| `mapDraw.ts` | 4.0 k | Drawing the world map: the branch map, the room-name plaques, the record panel. |
-| `mapInfoZoom.ts` | 1.4 k | The record panel enlarged 1.5x on a phone, lifted off the map it was baked onto, and the zoom-aware button hit test the pointer routers use. |
+| `mapDraw.ts` | 3.5 k | Drawing the world map: deciding what is on it (panel, plaque, launch, the repaint signature), the faithful 640×480 composite, and the plaque loaders. The `ai` frame itself is painted by `render/mapPaintAi.ts`. |
+| `mapInfoZoom.ts` | 0.2 k | Whether the record panel is enlarged (only on a phone), and the zoom-aware button hit test the pointer routers use. The enlarged drawing is `render/zoomedInfoPanel.ts`. |
 | `panel.ts` | 2.9 k | The side panel the game is actually played through, plus the options sub-panel and help. Hidden during touch gameplay; phones and tablets reuse its Options face in the touch overlay. |
+| `panelToggle.ts` | | The corner toggle that hides the control panel beside the room (the browser, and the desktop app in full screen or docked) and brings it back, with a 260 ms slide laid out per frame (`mixLayouts`); the room then takes the panel's width. Styled by `src/styles/panelToggle.css`. |
+| `panelWindow.ts` | | The desktop app's two windows: moves the panel column into a `window.open` window of its own while a room is up (and back for every other screen), hands that window's keys to the keyboard router, and tells the shell when to show it. Closing it hides it until "Show Control Panel" or the next room; docking or full screen puts it back beside the room. |
+| `windowFit.ts` | | The desktop room window at the content's shape, as the original sized its room window to each room: tells the shell the room's (or the map's) native size, and has the layout fill the window. Only while the panel is a window of its own. |
 | `panelLight.ts` | | Which panel button a keyboard command lights: set by the held move on each rest tick and by Space/F2/F3/Backspace, out at the first rest tick with nothing dispatched (the original's AktualizujPanel). |
 | `touchButtons.ts` | | Shared touch/phone mode transitions, stage relayout and Options cleanup; tablet buttons dispatch through the panel's own `panelAction` table. |
 | `nativeMenu.ts` | | Shared touch/native rustic symbols and fixed room accents, enabled by device mode. |
@@ -141,15 +193,16 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `portraitHint.ts` | | One-time, five-second animated portrait suggestion in VRAK on landscape phones; waits for native unlock and remembers only after 2.4 seconds of landscape display. Icon-only with reduced-motion support, no orientation lock. Styled by `src/styles/portraitHint.css`. |
 | `touchOptions.ts` | 2.0 k | The touch Options overlay: lends it the original panel canvas on phones and tablets alike, so presses go through the panel's own `panelAction` regions. |
 | `optionsLayout.ts` | | The phone's touch Options face: whole in portrait, cut at row 197 and laid side by side in landscape, with taps mapped back to the original panel and the face scaled to fill the dialog. |
-| `cutscene.ts` | 6.7 k | The KUFRIK demo and the intro/ending movies. |
+| `cutscene.ts` | 2.9 k | The KUFRIK briefcase story on the page: its frame on `#screen` or the GL canvas, its DOM captions, and the `ai` tier's frame cache. |
+| `cutscenePlay.ts` | | What plays the KUFRIK demo: the briefcase story's driver and the help.cap showmode's — start, one step per tick, skip, end. DOM-free (the native host runs it as it is; the frame cache is handed in). |
 | `cutsceneClose.ts` | | The briefcase demo's Skip button: the pointer way to skip it (a click on the room no longer does), shown only while the demo plays. |
 | `solveMode.ts` | 2.2 k | Dev-only `solvemode`: the room plays itself from its own recorded solution through the real loop, speaking and recording normally, and aborts loudly on death / a blocked move / moves exhausted / a stall. |
 | `replayMode.ts` | 2.4 k | The map's "Replay" of a stored best solution: one move per settled tick (run undrawn, with the held-key speed-up carried, so it moves as smoothly as the KUFRIK demo), a `busy`-dropped move retried, and KUFRIK's story and tutorial demonstration never started (their moves are already in the record). |
-| `intro.ts` | 1.2 k | Intro-movie playback. |
+| `intro.ts` | 1.2 k | Intro-movie playback. Its player is restated, pinned, by the native host (`native/js/introScreen.ts`). |
 | `introOverlay.ts` | 1.2 k | The logo and intro movies, plus `aiSubScale` (how much smaller the `ai` tier draws its subtitles). |
 | `loadingUi.ts` | 2.3 k | The loading overlay, the resize handler, and where an asset failure is turned into a surface — the fatal screen, the note or nothing, chosen by the asset's TIER. The screen is generic (its one action is Reload whichever file broke); the asset's name goes to the log. Only absence BY DESIGN still falls back quietly. |
 | `loadNote.ts` | 1.2 k | The `shouldHave` tier's surface: a non-blocking note in the `#notes` rail with Try again and Dismiss, for a load the game can continue without but the player would otherwise be misled about. |
-| `subtitleDom.ts` | 5.0 k | Subtitles as DOM text, animated by the compositor — the renderer for every tier that does not bake them, one layer each for the room and a cutscene. |
+| `subtitleDom.ts` | 5.0 k | Subtitles as DOM text, animated by the compositor — the renderer for every tier that does not bake them, one layer each for the room and a cutscene. Its desktop layout is restated, pinned, by the native host (`native/js/subtitleLayout.ts`). |
 | **Art, audio and settings** | | |
 | `art.ts` | 5.8 k | Which room's art is loaded, what has been remembered about it, and whether the frame is still holding for it. |
 | `enhancedLoad.ts` | 1.1 k | Fetching and decoding one room's enhanced art. A pure function of a room name — it remembers nothing. |
@@ -172,7 +225,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 
 ### Map of `src/render/`
 
-The renderer is 34 files and ~102 k tokens. (`src/rooms` and `src/app` are larger by total size, but those are 72 independent room scripts and the app shell respectively; this is the one dense area.) The split runs along
+The renderer is 40 files and ~109 k tokens. (`src/rooms` and `src/app` are larger by total size, but those are 72 independent room scripts and the app shell respectively; this is the one dense area.) The split runs along
 two axes at once (which **art tier**: classic / enhanced / `ai`; and which **backend**: CPU or WebGL), which
 is what makes it hard to guess where something lives. This table is the shortcut.
 
@@ -197,16 +250,22 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | **The `ai` tier** | | |
 | `roomAi.ts` | 12.8 k | The hi-res AI room compositor — the largest file here, and the one whose rules the mutation harness pins. |
 | `aiTarget.ts` | 7.4 k | The surface `roomAi` paints onto: the canvas-2D target, plus the water wobble and ripple maths. |
+| `scratchCanvas.ts` | 0.4 k | Where the off-screen scratch canvases come from: the DOM, unless a host without one (`native/`) injects its own. |
 | `worldMapAi.ts` | 1.6 k | The `ai` world map. |
 | `panelAi.ts` | 1.7 k | The `ai` control panel. |
-| `creditsAi.ts` | 1.8 k | The `ai` end credits (GPU-composited). |
+| `creditsAi.ts` | 1.8 k | The `ai` end credits (GPU-composited). The native host paints the same roll from its `creditsTranslate` (`native/js/creditsScreen.ts`). |
 | **WebGL** | | |
 | `glScreen.ts` | 10.9 k | The GPU compositor for classic/enhanced, from palette-INDEX art through an MRT colour+index framebuffer. |
 | `glRoomAi.ts` | 8.2 k | The GPU compositor for the `ai` tier, from straight RGBA at ×S. Holds `BG_FS`, the water shader `tools/mutate-gl-room-ai.mjs` mutates. |
 | `glCommon.ts` | 1.1 k | The WebGL2 plumbing both of the above share. |
 | **Screens and chrome** | | |
+| `surface2d.ts` | 1.5 k | `Surface2D`, the 2D drawing interface the screens around the room draw through (today the `ai` world map, its record panel, plaques and parchment, and the native subtitles' glyphs via `fillMask`), cut so each operation is one GPU quad. Plus the injectable factory for its off-screen surfaces. |
+| `canvasSurface2d.ts` | 0.8 k | The web's `Surface2D`: each call is the canvas-2D call the screens made before, so the picture is unchanged by construction. `fillMask` (native text) goes through a scratch canvas; nothing on the web calls it. |
 | `worldMap.ts` | 2.3 k | The branch map (`UMain.pas PaintBox1Paint`). |
 | `mapInfo.ts` | 3.7 k | The map's record info panel (krokoměr), and the geometry + cutout for drawing it enlarged on a phone. |
+| `mapPaintAi.ts` | 2.2 k | One frame of the `ai` world map, painted through `Surface2D` from state the caller hands in — map, balls, panel art, plaque, the scaled-up native overlay, a controller's selection ring, the parchment. DOM-free at every depth, so the native host paints the same frame (`test/dom-free.test.ts`). |
+| `mapSelection.ts` | 0.9 k | Where a controller's selection can go on the world map (exactly what a click can reach) and where a push moves it — pure geometry, from the Xbox branch (#165). |
+| `zoomedInfoPanel.ts` | 1.1 k | The record panel drawn enlarged, lifted off the map it was baked onto, through `Surface2D`. DOM-free, like `mapPaintAi.ts`. |
 | `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing. |
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |

@@ -134,6 +134,29 @@ await withApp(async ({ p, expect }) => {
     // above the observed clean values, not comfortably above, so they stay sensitive.
     expect(d < 18, `room ${r.n}: ai frame matches the faithful frame (mean |Δlum| ${d.toFixed(2)}) — ${r.why}`);
     expect(gross < 0.03, `room ${r.n}: few grossly-different pixels (${(gross * 100).toFixed(2)}%) — ${r.why}`);
+
+    if (r.n === 1) {
+      // The ai tier ships whole-fish sprites right-facing only and mirrors them on draw
+      // (roomAi drawFish). The fish are too small a share of the room for the whole-frame
+      // metrics above to notice a wrong mirror, so compare each fish's own box against
+      // the faithful frame as drawn AND mirrored in place: the right facing must be
+      // clearly closer. Room 1 starts with the little fish facing right and the big one
+      // left, so both branches are covered.
+      const st = await p.evaluate(() => window.__ff.state());
+      for (const [which, fw, fh] of [['little', 45, 15], ['big', 60, 30]]) {
+        const f = st[which];
+        let direct = 0, flipped = 0;
+        for (let y = 0; y < fh; y++) {
+          for (let x = 0; x < fw; x++) {
+            const row = (f.y * 15 + y) * size.w + f.x * 15;
+            direct += Math.abs(aiGrab[row + x] - ref[row + x]);
+            flipped += Math.abs(aiGrab[row + x] - ref[row + fw - 1 - x]);
+          }
+        }
+        expect(direct < flipped * 0.6,
+          `room 1: the ${which} fish faces ${f.facingRight ? 'right' : 'left'} in ai as in the faithful frame (box |Δlum| ${(direct / (fw * fh)).toFixed(1)} vs mirrored ${(flipped / (fw * fh)).toFixed(1)})`);
+      }
+    }
   }
 
   // --- fish are actually drawn ------------------------------------------------

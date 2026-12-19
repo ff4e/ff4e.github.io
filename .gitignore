@@ -49,6 +49,7 @@ tools/room-compare/
 tools/map-matrix/
 tools/map-contest/
 tools/fish-outline/
+tools/fish-gallery/
 .DS_Store
 
 # The briefcase cutscene's materialised animation frames (285 PNGs, ~19 MB).
@@ -60,3 +61,6 @@ public/enhanced/_kufr/frames/
 # Throwaway probe/debug scripts a session writes while working. Never part of the
 # shipped app or the test suite — tools/ is where a script that earns its keep goes.
 .scratch/
+
+# The desktop app's packaged builds (desktop/build.mjs).
+desktop/release/

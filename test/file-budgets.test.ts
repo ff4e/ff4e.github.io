@@ -125,7 +125,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 2 289 -> 2 290: Tab swaps the fish too, and a blocked swap (replay, demo, load
   // fast-forward) must still keep focus on the game; only the keyboard router knows the
   // gates. The key test itself is `isSwapKey` in keyTables.ts.
-  ['src/app/main.ts', 2290],
+  // 2 290 -> 2 217: `fishFrameFor` and `headFor` moved to `fishFrame.ts`, DOM-free so a
+  // host without a browser can import the frame selection instead of restating it.
+  ['src/app/main.ts', 2217],
   // 544. The KUFRIK demo, the cutscene movies and the recorded-solution replay — one
   // machine (a CapAction queue driven per logic tick) plus the AI-tier frame cache it
   // needs. It is over the 520 tripwire on arrival rather than by growth: it left
@@ -165,7 +167,11 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // KUFRIK demo and showmode next door ARE `DalsiPrikaz` and share the keyboard's tick
   // cadence, and a replay is the original's `loadmode` and does not. Sitting in this file
   // is how it inherited the wrong one and broke WIN #68 and GRAL #64.
-  ['src/app/cutscene.ts', 570],
+  //
+  // 570 -> 260: the two drivers (the story's and showmode's) left for `cutscenePlay.ts`,
+  // which touches no page, so the native host can run them as they are. What stays is the
+  // page's: the frame, the DOM captions and the AI frame cache.
+  ['src/app/cutscene.ts', 260],
   // 1 549. The `window.__ff` surface. Grows naturally as probes need new hooks, which is
   // fine — but it is worth noticing when it does. 1 620 -> 1 644 for three of them that
   // review asked for: `blockedMoves` (so the probe can see a key that REACHED the engine
@@ -265,7 +271,13 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // and a reader who cannot see them will reasonably assume they were guessed.
   // 560 -> 580: MAX_CELL_PX gained a touch counterpart and its rationale now carries the
   // measurements for both values rather than for the one I first proposed.
-  ['src/app/layout.ts', 580],
+  // 580 -> 585: `computeStageLayout` gains `panelBeside`, for the desktop app's panel in a
+  // window of its own (`panelWindow.ts`). One parameter and its one use; the rest is the
+  // note on why it is not `reservePanel` (the object-size reference changes too).
+  // 585 -> 600: `PANEL_MAX_SCALE`, the side panel's size cap (Martin, 2026-12-16: it was
+  // 297px wide in a 2048-wide full screen). The constant carries why 1.25, and
+  // `computeStageScale` gains the one branch that gives the stage the width past it.
+  ['src/app/layout.ts', 600],
   ['src/render/glScreen.ts', 1150],
   // 1 120 -> 1 200 for the absent/failed split in loadAiRoom (assetFetch.ts): three
   // outcomes where there were two, plus closeDecoded so a rejected load does not leak
@@ -373,7 +385,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // one and the answer to it — early is survivable, absent is not — is the whole point.
   // 1115 -> 1119: `killVoices(except)`, so an undo can leave a room's carried sounds
   // playing (RoomScript.carriedSounds) while it silences everything else.
-  ['src/audio/audio.ts', 1119],
+  // 1119 -> 830: the Web Audio half — the context, its buses, and the whole iOS
+  // interruption repair — moved to `src/audio/webAudioBackend.ts` behind `AudioBackend`,
+  // so the native host can supply its own. What is left is the policy.
+  ['src/audio/audio.ts', 830],
 ];
 
 /** Slack below which a budget is stale enough to be worth lowering. */
