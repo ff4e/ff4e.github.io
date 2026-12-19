@@ -1,0 +1,26 @@
+{
+  "take": "b54eb4809b",
+  "line": "1st-m-nechtoho",
+  "scene": "tutorial",
+  "recipe": "e96c79dc4b74",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50920,
+  "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell the player in the next level.",
+  "createdAt": "2026-12-19T10:46:54.604Z",
+  "cut": [
+    33.36,
+    36.66
+  ],
+  "dur": 3.46,
+  "check": {
+    "asr": "Oh, stop it! We'll tell the player in the next level.",
+    "ok": true
+  }
+}

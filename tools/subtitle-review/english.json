@@ -110,7 +110,7 @@
   "pkg": "001",
   "sound": "1st-m-nechtoho",
   "speaker": "small fish",
-  "en": "Oh, stop it. We’ll tell them in the next level.",
+  "en": "Oh, stop it. We’ll tell the player in the next level.",
   "en1998": "Oh, stop it. We’ll tell him in the next level.",
   "note": "2026-12-18: the player made gender-neutral at the owner’s request"
  },
@@ -11314,7 +11314,7 @@
   "pkg": "070",
   "sound": "disk-v-pozor",
   "speaker": "big fish",
-  "en": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we dumped them onto their desktop.",
+  "en": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we dumped them onto the desktop.",
   "en1998": "Above all, we must be careful not to take them with the disk. The player wouldn’t be happy if we pour them on his desktop.",
   "source": "gpt-6.2-astra",
   "note": "2026-12-18: the player made gender-neutral at the owner’s request"

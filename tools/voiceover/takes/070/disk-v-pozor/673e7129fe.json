@@ -1,0 +1,26 @@
+{
+  "take": "673e7129fe",
+  "line": "disk-v-pozor",
+  "scene": "viruses",
+  "recipe": "1909c0131164",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 186052,
+  "tagged": "[seriously] Above all, we must be careful not to take them with the disk. The player wouldn't be happy if we dumped them onto the desktop.",
+  "createdAt": "2026-12-19T10:47:07.520Z",
+  "cut": [
+    7.71,
+    14.64
+  ],
+  "dur": 6.87,
+  "check": {
+    "asr": "Above all, we must be careful not to take them with the disc. The player wouldn't be happy if we dumped them onto the desktop.",
+    "ok": true
+  }
+}
