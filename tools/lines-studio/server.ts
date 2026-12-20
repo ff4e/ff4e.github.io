@@ -148,10 +148,14 @@ createServer((req, res) => {
           if (decision === null || (decision as { mode?: string })?.mode === 'replay') delete all[opener];
           else {
             const v = validate(decision, room);
-            if (typeof v === 'string') return json(res, 400, { error: v });
+            if (typeof v === 'string') {
+              console.log(`${new Date().toLocaleTimeString()} ${opener}: rejected, ${v}`);
+              return json(res, 400, { error: v });
+            }
             all[opener] = v;
           }
           saveDecisions(all);
+          console.log(`${new Date().toLocaleTimeString()} ${opener}: ${all[opener] ? JSON.stringify(all[opener]) : 'replay (entry removed)'}`);
           json(res, 200, all);
         } catch (err) {
           json(res, 400, { error: String(err) });

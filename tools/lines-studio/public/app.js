@@ -28,14 +28,26 @@ function play(room, name) {
   audio.play().catch((e) => status(`cannot play ${name}: ${e}`, true));
 }
 
+/** The result of the last save, shown on its card after the re-render. */
+let lastSave = null;
 async function save(room, opener, decision) {
-  const r = await fetch('/api/decision', { method: 'POST', body: JSON.stringify({ opener, room, decision }) });
-  const body = await r.json();
-  if (!r.ok) return status(body.error, true);
-  data.decisions = body;
-  status(`saved ${opener}`);
+  status(`saving ${opener}…`);
+  try {
+    const r = await fetch('/api/decision', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ opener, room, decision }) });
+    const body = await r.json();
+    if (!r.ok) throw new Error(body.error);
+    data.decisions = body;
+    lastSave = { opener, ok: true, text: `✓ saved: ${decision ? decision.mode : 'replay'}` };
+    status(`saved ${opener} at ${new Date().toLocaleTimeString()}`);
+  } catch (e) {
+    lastSave = { opener, ok: false, text: `✗ not saved: ${e.message}` };
+    status(`${opener} not saved: ${e.message} — is the studio server still running?`, true);
+  }
+  const main = $('#room');
+  const top = main.scrollTop;
   renderNav();
   renderRoom();
+  main.scrollTop = top;
 }
 
 function renderNav() {
@@ -54,7 +66,8 @@ function renderNav() {
 function card(r, c) {
   const d = data.decisions[c.opener];
   const box = el('div', { className: 'conv' + (d ? ' decided' : '') });
-  box.append(el('h3', {}, el('span', {}, c.opener), el('span', { className: 'rep' }, `heard again ${c.repeats}× in the scan`)));
+  box.append(el('h3', {}, el('span', {}, c.opener), el('span', { className: 'rep' }, `heard again ${c.repeats}× in the scan`),
+    el('span', { className: 'badge' + (d ? ' set' : '') }, d ? `decided: ${d.mode}${d.alt ? ` (${d.alt.join(', ')})` : ''}` : 'undecided — replays')));
   const t = el('table');
   for (const l of c.lines) {
     t.append(el('tr', {},
@@ -80,7 +93,8 @@ function card(r, c) {
     textContent: 'Save',
     onclick: () => save(r.num, c.opener, sel.value === 'replay' ? null : sel.value === 'alt' ? { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) } : { mode: sel.value }),
   });
-  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), sel, saveBtn), altBox);
+  const result = lastSave?.opener === c.opener ? el('span', { className: lastSave.ok ? 'ok' : 'bad', textContent: lastSave.text }) : '';
+  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), sel, saveBtn, result), altBox);
   return box;
 }
 

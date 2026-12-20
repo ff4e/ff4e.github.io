@@ -26,3 +26,7 @@ td.cz { color: #555; }
 .alt.off { display: none; }
 button.play { cursor: pointer; }
 .note { color: #a60; }
+.badge { margin-left: auto; font-weight: normal; font-size: 12px; padding: 1px 8px; border-radius: 10px; background: #eee; color: #555; }
+.badge.set { background: #cfc; color: #050; }
+.decide .ok { color: #070; font-weight: 600; }
+.decide .bad { color: #b00; font-weight: 600; }
