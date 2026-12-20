@@ -3,9 +3,11 @@
  * the panel.ffp overlay. The panel is drawn as seven horizontal bands (big-fish
  * D-pad, swap, little-fish D-pad, save, load, exit, restart), each taken from the
  * colour-variant image matching that element's state (VykresliPanel o_normal,
- * Uovl.pas:478-497), plus a "lit" arrow overlay when a direction is pressed.
+ * Uovl.pas:478-497), plus a "lit" arrow overlay when a direction is pressed, plus the
+ * port's UNDO button above SAVE (panelUndo.ts).
  */
 import { PANEL_W, PANEL_H, PANEL_IMAGES } from '../data/ffp.js';
+import { OBLUNDO, UNDO_REGION, undoButtonBlits } from './panelUndo.js';
 
 /** Options-image indices in panel.ffp (Uovl.pas:25-28). */
 export const OPTIONS_IMG = 4; // 'options1' — the options sub-panel background
@@ -28,6 +30,8 @@ export interface PanelState {
   load: number;
   abort: number;
   restart: number;
+  /** The port's UNDO button (panelUndo.ts): no Uovl.pas counterpart. */
+  undo: number;
   pressedDir: number;
 }
 
@@ -148,7 +152,9 @@ export function relaidOptions(images: readonly Uint8Array[]): Uint8Array {
  *
  * The port's voice-language row (25, 26) is not in the original, and it moves the
  * subtitle buttons and Help down the face to make room: see OPTIONS_LAYOUT. 24 is the
- * touch bar's Undo, which has no place on the panel (keyTables.ts), so it is empty here.
+ * port's Undo (keyTables.ts): the touch bar's button, and on this panel the UNDO button
+ * above SAVE (panelUndo.ts). It belongs to the normal panel, so `hitTest` takes it out of
+ * the options range it is numbered inside.
  */
 export const OBLMYSI: readonly (readonly number[])[] = [
   [], // 0 unused
@@ -175,7 +181,7 @@ export const OBLMYSI: readonly (readonly number[])[] = [
   [2, 52, 251 + SUBTITLES_DY, 99, 281 + SUBTITLES_DY], // 21 subtitles: English (obltiteng)
   [2, 101, 251 + SUBTITLES_DY, 147, 281 + SUBTITLES_DY], // 22 subtitles: off (obltitno)
   [2, 18, 323 + HELP_DY, 94, 354 + HELP_DY], // 23 help (oblhelp)
-  [], // 24 the touch bar's Undo: not a panel region
+  UNDO_REGION, // 24 undo: the port's, the touch bar's Undo too (panelUndo.ts)
   [2, 6, 251 + VOICES_DY, 50, 281 + VOICES_DY], // 25 voices: Czech (the port's)
   [2, 52, 251 + VOICES_DY, 99, 281 + VOICES_DY], // 26 voices: English (the port's)
 ];
@@ -187,22 +193,25 @@ export const NOBLMYSI = 26;
 /**
  * ZjistiOblast (Uovl.pas:608): the region index at panel (x,y), or 0. The active
  * region range depends on the panel state — the normal panel exposes 1..16, the
- * options sub-panel exposes 16..23 (the corner button is shared by both).
+ * options sub-panel exposes 16..23 (the corner button is shared by both). The port
+ * adds undo (24) to the normal panel and the voices row (25, 26) to the options.
  */
 export function hitTest(x: number, y: number, options = false): number {
   const lo = options ? OBLROH : 1;
   const hi = options ? NOBLMYSI : OBLROH;
   for (let i = lo; i <= hi; i++) {
-    const o = OBLMYSI[i]!;
-    if (o[0] === 1) {
-      const dx = x - o[1]!;
-      const dy = y - o[2]!;
-      if (dx * dx + dy * dy <= o[3]! * o[3]!) return i;
-    } else if (o[0] === 2) {
-      if (x >= o[1]! && y >= o[2]! && x <= o[3]! && y <= o[4]!) return i;
-    }
+    if (i !== OBLUNDO && inRegion(OBLMYSI[i]!, x, y)) return i;
   }
-  return 0;
+  return !options && inRegion(OBLMYSI[OBLUNDO]!, x, y) ? OBLUNDO : 0;
+}
+
+function inRegion(o: readonly number[], x: number, y: number): boolean {
+  if (o[0] === 1) {
+    const dx = x - o[1]!;
+    const dy = y - o[2]!;
+    return dx * dx + dy * dy <= o[3]! * o[3]!;
+  }
+  return o[0] === 2 && x >= o[1]! && y >= o[2]! && x <= o[3]! && y <= o[4]!;
 }
 
 /**
@@ -241,16 +250,25 @@ function region(out: Uint8Array, src: Uint8Array, [left, top, width, height]: nu
   }
 }
 
-/** VykresliPanel (Uovl.pas:375), normal panel: composite the indexed 155x395 image. */
+/**
+ * VykresliPanel (Uovl.pas:375), normal panel: composite the indexed 155x395 image. The
+ * UNDO button goes on last, over a lit K arrow's rectangle, which reaches under it. Its
+ * U and N are not rectangle copies: `undoInk` lays them on, as it needs the palette.
+ */
 export function composePanel(images: readonly Uint8Array[], st: PanelState): Uint8Array {
   const out = new Uint8Array(PANEL_W * PANEL_H);
   for (const [key, top, bottom] of BANDS) {
-    const idx = Math.min(Math.max(st[key], 0), PANEL_IMAGES - 1);
-    usek(out, images[idx]!, top, bottom);
+    usek(out, images[colourIndex(st[key])]!, top, bottom);
   }
   const reg = PRESSED_REGION[st.pressedDir];
   if (reg) region(out, images[SVITICI]!, reg);
+  for (const b of undoButtonBlits(colourIndex(st.undo))) blit(out, images, b);
   return out;
+}
+
+/** A state's colour-variant image, clamped as VykresliPanel's bands are. */
+export function colourIndex(state: number): number {
+  return Math.min(Math.max(state, 0), PANEL_IMAGES - 1);
 }
 
 /** Subtitle-highlight left edge for each mode (Uovl.pas:465-467); the voices row uses the same columns. */

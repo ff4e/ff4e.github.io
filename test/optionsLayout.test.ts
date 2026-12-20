@@ -17,6 +17,7 @@ vi.mock('../src/app/stageGeometry.js', () => ({ stage: { scale: 2 } }));
 
 import { parseFfp } from '../src/data/ffp.js';
 import { composeOptions, hitTest, NOBLMYSI, OBLMYSI, OBLROH, PANEL_H, PANEL_W, type OptionsState } from '../src/render/hud.js';
+import { OBLUNDO } from '../src/render/panelUndo.js';
 import {
   composeLandscape, faceSize, fitScale, fitWithStrip, optionsLayout, SEAM, SPLIT_ROW, toPanelPoint, touchFaceCss,
 } from '../src/app/optionsLayout.js';
@@ -98,7 +99,7 @@ describe('toPanelPoint', () => {
 
   it('reaches every option region on the landscape face', () => {
     for (let r = OBLROH; r <= NOBLMYSI; r++) {
-      if (OBLMYSI[r]!.length === 0) continue; // 24, the touch bar's Undo
+      if (r === OBLUNDO) continue; // the normal panel's, numbered inside this range
       const [, x1, y1, x2, y2] = OBLMYSI[r]!;
       const lx = y1! >= SPLIT_ROW ? (x1! + x2!) / 2 + RIGHT_X : (x1! + x2!) / 2;
       const ly = y1! >= SPLIT_ROW ? (y1! + y2!) / 2 - SPLIT_ROW : (y1! + y2!) / 2;
@@ -135,7 +136,7 @@ describe('the cut against panel.ffp', () => {
 
   it('keeps every option region in one half and clear of the fade', () => {
     for (let r = OBLROH; r <= NOBLMYSI; r++) {
-      if (OBLMYSI[r]!.length === 0) continue;
+      if (r === OBLUNDO) continue;
       const [, x1, y1, x2, y2] = OBLMYSI[r]!;
       const upper = y2! < SPLIT_ROW;
       const lower = y1! > SPLIT_ROW;

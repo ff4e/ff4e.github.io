@@ -18,9 +18,10 @@
  * the faithful indexed composite. classic/enhanced never touch this.
  */
 import {
-  PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights,
+  PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights, colourIndex,
   type Blit, type PanelState, type OptionsState,
 } from './hud.js';
+import { UNDO_BOTTOM, UNDO_N, UNDO_TOP, UNDO_U, cornerCover, letterCover, undoButtonBlits } from './panelUndo.js';
 import { createScratchCanvas, scratchCanvasAvailable } from './scratchCanvas.js';
 import { PANEL_IMAGES, CUDL_SIZE } from '../data/ffp.js';
 import { decodeAsset, requiredAsset, requiredBlob, requiredJson } from './assetFetch.js';
@@ -50,6 +51,17 @@ const PRESSED_REGION: Record<number, [number, number, number, number]> = {
   3: [3, 218, 46, 51],
   4: [105, 219, 45, 48],
 };
+
+/** Where the AI art's label letters stand, and where its button letters do (see `letters`). */
+const AI_LABEL_TOP = 157.5;
+const AI_LABEL_H = 11.5;
+const AI_LETTER_TOP = 304.5;
+const AI_LETTER_H = 9.25;
+/** MUSIC's U shrinks less across than down, to keep the buttons' stroke weight. */
+const AI_U_W = UNDO_U.w * 0.9;
+const AI_U_X = 4.1;
+/** The corner's N stands this much lower than U, onto D's and O's feet. */
+const AI_N_DROP = 0.75;
 
 /** Slider-handle Y per category — must match hud.ts HANDLE_Y. */
 const HANDLE_Y = { effect: 85, voice: 134, music: 183 } as const;
@@ -123,6 +135,37 @@ export class AiPanel {
     if (src) ctx.drawImage(src, sx * S, sy * S, w * S, h * S, dx * S, dy * S, w * S, h * S);
   }
 
+  /**
+   * Copy a rectangle with its `soft` edges faded in: two alpha ramps on a scratch piece,
+   * across then down, multiplied in by destination-in. `oy` shifts the destination up.
+   */
+  private softBlit(ctx: CanvasRenderingContext2D, b: Blit, oy = 0): void {
+    const S = this.scale;
+    const [img, sx, sy, w, h, dx, dy, soft] = b;
+    if (!soft) {
+      this.blit(ctx, [img, sx, sy, w, h, dx, dy - oy]);
+      return;
+    }
+    const piece = (this.piece ??= createScratchCanvas());
+    const pc = piece.getContext('2d')!;
+    piece.width = w * S;
+    piece.height = h * S;
+    pc.globalCompositeOperation = 'source-over';
+    pc.drawImage(this.images[img]!, sx * S, sy * S, w * S, h * S, 0, 0, w * S, h * S);
+    pc.globalCompositeOperation = 'destination-in';
+    for (const [from, to, len] of [['l', 'r', w], ['t', 'b', h]] as const) {
+      const g = from === 'l' ? pc.createLinearGradient(0, 0, w * S, 0) : pc.createLinearGradient(0, 0, 0, h * S);
+      g.addColorStop(0, `rgba(0,0,0,${soft[from] ? 0 : 1})`);
+      g.addColorStop((soft[from] ?? 0) / len, 'rgba(0,0,0,1)');
+      g.addColorStop(1 - (soft[to] ?? 0) / len, 'rgba(0,0,0,1)');
+      g.addColorStop(1, `rgba(0,0,0,${soft[to] ? 0 : 1})`);
+      pc.fillStyle = g;
+      pc.fillRect(0, 0, w * S, h * S);
+    }
+    ctx.drawImage(piece, dx * S, (dy - oy) * S);
+  }
+  private piece: HTMLCanvasElement | null = null;
+
   /** The options image relaid out for the voices row (hud.ts OPTIONS_LAYOUT), built once. */
   private face: HTMLCanvasElement | null = null;
 
@@ -132,7 +175,6 @@ export class AiPanel {
    */
   private relaidFace(): HTMLCanvasElement | null {
     if (this.face || !scratchCanvasAvailable()) return this.face;
-    const S = this.scale;
     const base = this.images[OPTIONS_IMG];
     if (!base) return null;
     const face = createScratchCanvas();
@@ -140,33 +182,82 @@ export class AiPanel {
     face.height = this.height;
     const ctx = face.getContext('2d')!;
     ctx.drawImage(base, 0, 0, this.width, this.height);
-    const piece = createScratchCanvas();
-    const pc = piece.getContext('2d')!;
-    for (const b of OPTIONS_LAYOUT) {
-      const [img, sx, sy, w, h, dx, dy, soft] = b;
-      if (!soft) {
-        this.blit(ctx, b);
-        continue;
-      }
-      piece.width = w * S;
-      piece.height = h * S;
-      pc.globalCompositeOperation = 'source-over';
-      pc.drawImage(this.images[img]!, sx * S, sy * S, w * S, h * S, 0, 0, w * S, h * S);
-      // Two alpha ramps, multiplied in by destination-in: across, then down.
-      pc.globalCompositeOperation = 'destination-in';
-      for (const [from, to, len] of [['l', 'r', w], ['t', 'b', h]] as const) {
-        const g = from === 'l' ? pc.createLinearGradient(0, 0, w * S, 0) : pc.createLinearGradient(0, 0, 0, h * S);
-        g.addColorStop(0, `rgba(0,0,0,${soft[from] ? 0 : 1})`);
-        g.addColorStop((soft[from] ?? 0) / len, 'rgba(0,0,0,1)');
-        g.addColorStop(1 - (soft[to] ?? 0) / len, 'rgba(0,0,0,1)');
-        g.addColorStop(1, `rgba(0,0,0,${soft[to] ? 0 : 1})`);
-        pc.fillStyle = g;
-        pc.fillRect(0, 0, w * S, h * S);
-      }
-      ctx.drawImage(piece, dx * S, dy * S);
-    }
+    for (const b of OPTIONS_LAYOUT) this.softBlit(ctx, b);
     this.face = face;
     return face;
+  }
+
+  /** The UNDO button per colour state, built once each (panelUndo.ts). */
+  private undoFaces = new Map<number, HTMLCanvasElement>();
+  /** Its U and N in the buttons' ink, shared by every state. */
+  private undoLetters: HTMLCanvasElement | null = null;
+
+  /**
+   * The UNDO button for one colour state: hud.ts's copies with their soft edges, and U and N
+   * on top. Null without a scratch canvas (the unit tests), where drawPanel makes the copies
+   * hard-edged and leaves the letters out.
+   */
+  private undoFace(img: number): HTMLCanvasElement | null {
+    if (!scratchCanvasAvailable()) return null;
+    let face = this.undoFaces.get(img);
+    if (face) return face;
+    face = createScratchCanvas();
+    face.width = this.width;
+    face.height = (UNDO_BOTTOM - UNDO_TOP + 1) * this.scale;
+    const ctx = face.getContext('2d')!;
+    for (const b of undoButtonBlits(img)) this.softBlit(ctx, b, UNDO_TOP);
+    ctx.drawImage((this.undoLetters ??= this.letters()), 0, 0);
+    this.undoFaces.set(img, face);
+    return face;
+  }
+
+  /**
+   * Lift MUSIC's blue U and the stone corner's dark N at full resolution. The upscaler
+   * drew the labels 11.5 rows tall (157.5..169) and thicker than the buttons' lettering,
+   * so scale rather than dropping U's middle row as `undoInk` does. Both letters lean
+   * about the baseline and stand on D's and O's rows.
+   */
+  private letters(): HTMLCanvasElement {
+    const S = this.scale;
+    const out = createScratchCanvas();
+    out.width = this.width;
+    out.height = (UNDO_BOTTOM - UNDO_TOP + 1) * S;
+    const u = UNDO_U, n = UNDO_N;
+    const ctx = out.getContext('2d')!;
+    const top = (AI_LETTER_TOP - UNDO_TOP) * S, h = AI_LETTER_H * S;
+    ctx.setTransform(1, 0, -n.lean, 1, n.lean * (top + h), 0);
+    const glyph = createScratchCanvas();
+    const gc = glyph.getContext('2d')!;
+    const place = (cover: typeof letterCover, x: number, w: number, gh = h, drop = 0, bold = 0) => {
+      const px = gc.getImageData(0, 0, glyph.width, glyph.height);
+      const d = px.data;
+      for (let i = 0; i < d.length; i += 4) {
+        const a = cover(d[i]!, d[i + 1]!, d[i + 2]!);
+        d[i] = 10;
+        d[i + 1] = 6;
+        d[i + 2] = 4;
+        d[i + 3] = Math.round(a * d[i + 3]!);
+      }
+      gc.putImageData(px, 0, 0);
+      ctx.drawImage(glyph, x, top + h - gh + drop, w, gh);
+      if (bold) ctx.drawImage(glyph, x + bold, top + h - gh + drop, w, gh);
+    };
+    glyph.width = u.w * S;
+    glyph.height = AI_LABEL_H * S;
+    gc.drawImage(this.images[u.img]!, -u.x * S, -AI_LABEL_TOP * S);
+    place(letterCover, AI_U_X * S, AI_U_W * S);
+
+    // Rotate straight into the N-sized crop. Its rightmost point is at the top,
+    // so allow for the lean when placing its foot.
+    glyph.width = n.w * S;
+    glyph.height = n.h * S;
+    gc.setTransform(1, 0, 0, 1, -n.left * S, -n.top * S);
+    gc.rotate(n.angle);
+    gc.drawImage(this.images[n.img]!, -Math.round(n.cx * S), -Math.round(n.cy * S));
+    const nh = h * n.grow;
+    const w = Math.round(n.w * nh / n.h);
+    place(cornerCover, Math.round(n.right * S) - w - Math.ceil(n.lean * nh), w, nh, AI_N_DROP * S, n.bold * S);
+    return out;
   }
 
   /** The 17x17 slider handle, centred at (x,y) in native coordinates (Cudlik). */
@@ -179,13 +270,16 @@ export class AiPanel {
   drawPanel(ctx: CanvasRenderingContext2D, st: PanelState): void {
     ctx.clearRect(0, 0, this.width, this.height);
     for (const [key, top, bottom] of BANDS) {
-      const idx = Math.min(Math.max(st[key], 0), PANEL_IMAGES - 1);
-      const img = this.images[idx];
+      const img = this.images[colourIndex(st[key])];
       if (img) this.band(ctx, img, top, bottom);
     }
     const reg = PRESSED_REGION[st.pressedDir];
     const lit = this.images[SVITICI];
     if (reg && lit) this.region(ctx, lit, reg);
+    const undo = colourIndex(st.undo);
+    const face = this.undoFace(undo);
+    if (face) ctx.drawImage(face, 0, UNDO_TOP * this.scale);
+    else for (const b of undoButtonBlits(undo)) this.blit(ctx, b);
   }
 
   /** KresliOptions: the options sub-panel. */
