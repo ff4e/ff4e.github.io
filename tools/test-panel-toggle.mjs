@@ -18,6 +18,25 @@ await withApp(async ({ p, expect }) => {
   const before = await col();
   expect(Math.abs(before.panelW - 155 * 1.25) <= 1, `in a big window the panel stops at 1.25x (${before.panelW.toFixed(1)}px wide)`);
 
+  // The port's UNDO button above SAVE (src/render/panelUndo.ts): grey with nothing to take
+  // back, orange after a move, and a real click on it takes the move back.
+  await p.waitForFunction(() => window.__ff.undoDepth() === 1);
+  expect((await p.evaluate(() => window.__ff.panelState().undo)) === 0, 'UNDO is grey before the first move');
+  for (const dir of [4, 3, 1, 2]) {
+    await p.evaluate((d) => window.__ff.press('little', d), dir);
+    await p.waitForFunction(() => window.__ff.phase() === 'idle');
+    if (await p.evaluate(() => window.__ff.moves() > 0)) break;
+  }
+  expect((await p.evaluate(() => window.__ff.panelState().undo)) === 1, 'UNDO is orange once there is a move to take back');
+  const panelBox = await p.evaluate(() => {
+    const r = document.getElementById('panel').getBoundingClientRect();
+    return { left: r.left, top: r.top, width: r.width, height: r.height };
+  });
+  await p.mouse.click(panelBox.left + (panelBox.width * 25) / 155, panelBox.top + (panelBox.height * 308) / 395);
+  await p.waitForFunction(() => window.__ff.moves() === 0);
+  await p.waitForFunction(() => window.__ff.panelState().undo === 0);
+  expect(true, 'a click on UNDO takes the move back, and the button greys again');
+
   const toggle = p.locator('#panel-toggle');
   expect(await toggle.isVisible(), 'the corner toggle is there in a room');
   // Every frame of the slide, sampled in the page: the column only narrows, and any frame

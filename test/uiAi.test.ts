@@ -85,10 +85,10 @@ describe('AiPanel matches the faithful composer', () => {
   const states: PanelState[] = [
     ...Array.from({ length: 9 }, (_, d) => ({
       velka: d % 4, space: (d + 1) % 4, mala: (d + 2) % 4, save: (d + 3) % 4,
-      load: d % 4, abort: (d + 1) % 4, restart: (d + 2) % 4, pressedDir: d,
+      load: d % 4, abort: (d + 1) % 4, restart: (d + 2) % 4, undo: (d + 3) % 4, pressedDir: d,
     })),
     ...Array.from({ length: 9 }, (_, d) => ({
-      velka: 0, space: 0, mala: 0, save: 0, load: 0, abort: 0, restart: 0, pressedDir: d,
+      velka: 0, space: 0, mala: 0, save: 0, load: 0, abort: 0, restart: 0, undo: 0, pressedDir: d,
     })),
   ];
 
@@ -102,7 +102,7 @@ describe('AiPanel matches the faithful composer', () => {
   }
 
   it('clamps an out-of-range colour index like the faithful composer', () => {
-    const st = { velka: 99, space: -5, mala: 2, save: 0, load: 0, abort: 0, restart: 0, pressedDir: 0 } as PanelState;
+    const st = { velka: 99, space: -5, mala: 2, save: 0, load: 0, abort: 0, restart: 0, undo: 42, pressedDir: 0 } as PanelState;
     const { ctx, draws } = recorder(ids);
     panel.drawPanel(ctx, st);
     const mine = replay(draws, images, PANEL_W, PANEL_H, () => null);
@@ -145,10 +145,10 @@ describe('AiPanel matches the faithful composer AT THE SHIPPED SCALE (×4)', () 
   const states: PanelState[] = [
     ...Array.from({ length: 9 }, (_, d) => ({
       velka: d % 4, space: (d + 1) % 4, mala: (d + 2) % 4, save: (d + 3) % 4,
-      load: d % 4, abort: (d + 1) % 4, restart: (d + 2) % 4, pressedDir: d,
+      load: d % 4, abort: (d + 1) % 4, restart: (d + 2) % 4, undo: (d + 3) % 4, pressedDir: d,
     })),
     ...Array.from({ length: 9 }, (_, d) => ({
-      velka: 0, space: 0, mala: 0, save: 0, load: 0, abort: 0, restart: 0, pressedDir: d,
+      velka: 0, space: 0, mala: 0, save: 0, load: 0, abort: 0, restart: 0, undo: 0, pressedDir: d,
     })),
   ];
 
@@ -168,7 +168,7 @@ describe('AiPanel matches the faithful composer AT THE SHIPPED SCALE (×4)', () 
     // Downsampling by one corner would hide a half-cell offset; this checks the whole
     // cell is the single native colour, which only holds if every rect is an exact
     // multiple of S.
-    const st: PanelState = { velka: 1, space: 2, mala: 3, save: 0, load: 1, abort: 2, restart: 3, pressedDir: 5 };
+    const st: PanelState = { velka: 1, space: 2, mala: 3, save: 0, load: 1, abort: 2, restart: 3, undo: 1, pressedDir: 5 };
     const { ctx, draws } = recorder(ids);
     panel.drawPanel(ctx, st);
     const big = replay(draws, bigImages, PANEL_W * S, PANEL_H * S, () => null, PANEL_W * S);

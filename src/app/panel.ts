@@ -24,6 +24,7 @@ import {
   type OptionsState,
   type PanelState,
 } from '../render/hud.js';
+import { OBLUNDO, undoInk } from '../render/panelUndo.js';
 import { aiPanel, ensureAiPanel } from './art.js';
 import { audio } from './audioEngine.js';
 import { feedbar, helpClose, panelCanvas, panelCol, panelCtx } from './dom.js';
@@ -37,6 +38,7 @@ import { toggleTouchOptions, touchOptionsOpen } from './touchOptions.js';
 import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } from './optionsLayout.js';
 import { touchUi } from './touchButtons.js';
 import { panelLight } from './panelLight.js';
+import { undoAvailable } from './undo.js';
 import { panelInWindow, panelWindowCss } from './panelWindow.js';
 import { panelCollapsed, panelShown, slidePanelColumn } from './panelToggle.js';
 import type { VolumeBus } from '../core/settings.js';
@@ -93,6 +95,9 @@ export function panelState(): PanelState {
     load: p === 13 ? SVITICI : host.saveExists() ? ORANZOVY : SEDY,
     abort: p === 14 ? SVITICI : ORANZOVY,
     restart: p === 15 ? SVITICI : ORANZOVY,
+    // The port's button: grey with nothing to take back, as the touch bar's Undo is
+    // (buttonAvailability.ts), and for the same reason not with canUndo's at-rest gate.
+    undo: p === OBLUNDO ? SVITICI : undoAvailable() ? ORANZOVY : SEDY,
     pressedDir,
   };
 }
@@ -288,10 +293,15 @@ export function drawPanel(): void {
   let paint: () => void;
   if (ui.ostav === O_NORMAL) {
     const st = panelState();
-    sig = `n|${st.velka}|${st.mala}|${st.space}|${st.save}|${st.load}|${st.abort}|${st.restart}|${st.pressedDir}`;
+    sig = `n|${st.velka}|${st.mala}|${st.space}|${st.save}|${st.load}|${st.abort}|${st.restart}|${st.undo}|${st.pressedDir}`;
     paint = ai
       ? () => ai.drawPanel(ctx, st)
-      : () => ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(composePanel(ui.panel!.images, st), ui.panel!.palette)), PANEL_W, PANEL_H), 0, 0);
+      : () => {
+          const { images, palette } = ui.panel!;
+          const indexed = composePanel(images, st);
+          undoInk(indexed, palette);
+          ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(indexed, palette)), PANEL_W, PANEL_H), 0, 0);
+        };
   } else {
     const st = optionsState();
     sig = `o|${st.volume.effect}|${st.volume.voice}|${st.volume.music}|${st.subtitles}|${st.voices}|${st.helpActive ? 1 : 0}|${st.scrollFrame}`;

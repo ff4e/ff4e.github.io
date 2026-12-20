@@ -37,11 +37,17 @@ describe('control-panel hit-testing (oblmysi, Uovl.pas)', () => {
     expect(hitTest(130, 360, true)).toBe(16); // corner still works in options
   });
 
-  it('exposes the corner as the shared boundary of both ranges, and never the touch bar\'s Undo', () => {
+  it('exposes the corner as the shared boundary of both ranges', () => {
     expect(OBLROH).toBe(16);
     expect(NOBLMYSI).toBe(26);
     expect(OBLMYSI.length).toBe(27); // 0 (unused) + 1..26
-    expect(OBLMYSI[24]).toEqual([]); // 24 is Undo (keyTables.ts), not a panel region
+  });
+
+  it('hits the UNDO button above SAVE on the normal panel only', () => {
+    expect(hitTest(25, 308)).toBe(24); // undo (panelUndo.ts)
+    expect(hitTest(25, 326)).toBe(12); // save, just below it
+    expect(hitTest(76, 300)).toBe(2); // the K arrow beside it
+    expect(hitTest(25, 308, true)).toBe(25); // under it on the options face: voices, Czech
   });
 
   it('lights each language and Help button over its own hit region', () => {

@@ -18,9 +18,10 @@
  * the faithful indexed composite. classic/enhanced never touch this.
  */
 import {
-  PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights,
+  PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights, colourIndex,
   type Blit, type PanelState, type OptionsState,
 } from './hud.js';
+import { UNDO_BOTTOM, UNDO_STROKE_R, UNDO_STROKES, UNDO_TOP, undoButtonBlits } from './panelUndo.js';
 import { createScratchCanvas, scratchCanvasAvailable } from './scratchCanvas.js';
 import { PANEL_IMAGES, CUDL_SIZE } from '../data/ffp.js';
 import { decodeAsset, requiredAsset, requiredBlob, requiredJson } from './assetFetch.js';
@@ -50,6 +51,12 @@ const PRESSED_REGION: Record<number, [number, number, number, number]> = {
   3: [3, 218, 46, 51],
   4: [105, 219, 45, 48],
 };
+
+/**
+ * How much thinner U and N are stroked here than in the 256-colour face: the upscaler drew
+ * the lettering they sit beside with thinner strokes than its 1998 pixels' width.
+ */
+const AI_STROKE = 0.85;
 
 /** Slider-handle Y per category — must match hud.ts HANDLE_Y. */
 const HANDLE_Y = { effect: 85, voice: 134, music: 183 } as const;
@@ -123,6 +130,37 @@ export class AiPanel {
     if (src) ctx.drawImage(src, sx * S, sy * S, w * S, h * S, dx * S, dy * S, w * S, h * S);
   }
 
+  /**
+   * Copy a rectangle with its `soft` edges faded in: two alpha ramps on a scratch piece,
+   * across then down, multiplied in by destination-in. `oy` shifts the destination up.
+   */
+  private softBlit(ctx: CanvasRenderingContext2D, b: Blit, oy = 0): void {
+    const S = this.scale;
+    const [img, sx, sy, w, h, dx, dy, soft] = b;
+    if (!soft) {
+      this.blit(ctx, [img, sx, sy, w, h, dx, dy - oy]);
+      return;
+    }
+    const piece = (this.piece ??= createScratchCanvas());
+    const pc = piece.getContext('2d')!;
+    piece.width = w * S;
+    piece.height = h * S;
+    pc.globalCompositeOperation = 'source-over';
+    pc.drawImage(this.images[img]!, sx * S, sy * S, w * S, h * S, 0, 0, w * S, h * S);
+    pc.globalCompositeOperation = 'destination-in';
+    for (const [from, to, len] of [['l', 'r', w], ['t', 'b', h]] as const) {
+      const g = from === 'l' ? pc.createLinearGradient(0, 0, w * S, 0) : pc.createLinearGradient(0, 0, 0, h * S);
+      g.addColorStop(0, `rgba(0,0,0,${soft[from] ? 0 : 1})`);
+      g.addColorStop((soft[from] ?? 0) / len, 'rgba(0,0,0,1)');
+      g.addColorStop(1 - (soft[to] ?? 0) / len, 'rgba(0,0,0,1)');
+      g.addColorStop(1, `rgba(0,0,0,${soft[to] ? 0 : 1})`);
+      pc.fillStyle = g;
+      pc.fillRect(0, 0, w * S, h * S);
+    }
+    ctx.drawImage(piece, dx * S, (dy - oy) * S);
+  }
+  private piece: HTMLCanvasElement | null = null;
+
   /** The options image relaid out for the voices row (hud.ts OPTIONS_LAYOUT), built once. */
   private face: HTMLCanvasElement | null = null;
 
@@ -132,7 +170,6 @@ export class AiPanel {
    */
   private relaidFace(): HTMLCanvasElement | null {
     if (this.face || !scratchCanvasAvailable()) return this.face;
-    const S = this.scale;
     const base = this.images[OPTIONS_IMG];
     if (!base) return null;
     const face = createScratchCanvas();
@@ -140,32 +177,42 @@ export class AiPanel {
     face.height = this.height;
     const ctx = face.getContext('2d')!;
     ctx.drawImage(base, 0, 0, this.width, this.height);
-    const piece = createScratchCanvas();
-    const pc = piece.getContext('2d')!;
-    for (const b of OPTIONS_LAYOUT) {
-      const [img, sx, sy, w, h, dx, dy, soft] = b;
-      if (!soft) {
-        this.blit(ctx, b);
-        continue;
-      }
-      piece.width = w * S;
-      piece.height = h * S;
-      pc.globalCompositeOperation = 'source-over';
-      pc.drawImage(this.images[img]!, sx * S, sy * S, w * S, h * S, 0, 0, w * S, h * S);
-      // Two alpha ramps, multiplied in by destination-in: across, then down.
-      pc.globalCompositeOperation = 'destination-in';
-      for (const [from, to, len] of [['l', 'r', w], ['t', 'b', h]] as const) {
-        const g = from === 'l' ? pc.createLinearGradient(0, 0, w * S, 0) : pc.createLinearGradient(0, 0, 0, h * S);
-        g.addColorStop(0, `rgba(0,0,0,${soft[from] ? 0 : 1})`);
-        g.addColorStop((soft[from] ?? 0) / len, 'rgba(0,0,0,1)');
-        g.addColorStop(1 - (soft[to] ?? 0) / len, 'rgba(0,0,0,1)');
-        g.addColorStop(1, `rgba(0,0,0,${soft[to] ? 0 : 1})`);
-        pc.fillStyle = g;
-        pc.fillRect(0, 0, w * S, h * S);
-      }
-      ctx.drawImage(piece, dx * S, dy * S);
-    }
+    for (const b of OPTIONS_LAYOUT) this.softBlit(ctx, b);
     this.face = face;
+    return face;
+  }
+
+  /** The UNDO button per colour state, built once each (panelUndo.ts). */
+  private undoFaces = new Map<number, HTMLCanvasElement>();
+
+  /**
+   * The UNDO button for one colour state: hud.ts's copies with their soft edges, and U and N
+   * stroked along panelUndo.ts's paths at this scale. Null without a scratch canvas (the unit
+   * tests), where drawPanel makes the copies hard-edged and the letters are left out.
+   */
+  private undoFace(img: number): HTMLCanvasElement | null {
+    if (!scratchCanvasAvailable()) return null;
+    let face = this.undoFaces.get(img);
+    if (face) return face;
+    const S = this.scale;
+    face = createScratchCanvas();
+    face.width = this.width;
+    face.height = (UNDO_BOTTOM - UNDO_TOP + 1) * S;
+    const ctx = face.getContext('2d')!;
+    for (const b of undoButtonBlits(img)) this.softBlit(ctx, b, UNDO_TOP);
+    ctx.strokeStyle = 'rgb(10,6,4)';
+    ctx.lineWidth = 2 * UNDO_STROKE_R * S * AI_STROKE;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    for (const line of UNDO_STROKES) {
+      ctx.beginPath();
+      for (const [i, [x, y]] of line.entries()) {
+        if (i === 0) ctx.moveTo(x * S, (y - UNDO_TOP) * S);
+        else ctx.lineTo(x * S, (y - UNDO_TOP) * S);
+      }
+      ctx.stroke();
+    }
+    this.undoFaces.set(img, face);
     return face;
   }
 
@@ -179,13 +226,16 @@ export class AiPanel {
   drawPanel(ctx: CanvasRenderingContext2D, st: PanelState): void {
     ctx.clearRect(0, 0, this.width, this.height);
     for (const [key, top, bottom] of BANDS) {
-      const idx = Math.min(Math.max(st[key], 0), PANEL_IMAGES - 1);
-      const img = this.images[idx];
+      const img = this.images[colourIndex(st[key])];
       if (img) this.band(ctx, img, top, bottom);
     }
     const reg = PRESSED_REGION[st.pressedDir];
     const lit = this.images[SVITICI];
     if (reg && lit) this.region(ctx, lit, reg);
+    const undo = colourIndex(st.undo);
+    const face = this.undoFace(undo);
+    if (face) ctx.drawImage(face, 0, UNDO_TOP * this.scale);
+    else for (const b of undoButtonBlits(undo)) this.blit(ctx, b);
   }
 
   /** KresliOptions: the options sub-panel. */

@@ -1170,7 +1170,7 @@ function panelAction(region: number, panelX = 0): void {
     case 23: // help screens (oblhelp / akce_help)
       openHelp();
       break;
-    case 24: // take back one move — the touch bar's Undo (no Uovl region: see keyTables.ts)
+    case 24: // take back one move — the panel's UNDO and the touch bar's Undo (no Uovl region: see keyTables.ts)
       undoMove();
       break;
     case 25: // voices: Czech (the port's row, hud.ts OPTIONS_LAYOUT)
@@ -1501,7 +1501,7 @@ window.addEventListener('keydown', (e) => {
   // in this handler matched on `e.key` rather than on a physical `e.code`.
   if (e.key === '-') {
     e.preventDefault();
-    undoMove();
+    if (undoMove()) lightPanel(24); // the panel's UNDO button (render/panelUndo.ts)
     return;
   }
 
