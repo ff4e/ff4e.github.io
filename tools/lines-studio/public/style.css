@@ -35,3 +35,4 @@ button.play { cursor: pointer; }
 .modes .mode:hover { background: #eef; }
 .modes .mode.on { background: #2a7; border-color: #2a7; color: #fff; }
 .save-alt { margin-top: 4px; }
+.decide .clear { margin-left: auto; font-size: 11px; cursor: pointer; }

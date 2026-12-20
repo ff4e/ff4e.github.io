@@ -37,7 +37,7 @@ async function save(room, opener, decision) {
     const body = await r.json();
     if (!r.ok) throw new Error(body.error);
     data.decisions = body;
-    lastSave = { opener, ok: true, text: `✓ saved: ${decision ? decision.mode : 'replay'}` };
+    lastSave = { opener, ok: true, text: decision ? `✓ saved: ${decision.mode}` : '✓ cleared' };
     status(`saved ${opener} at ${new Date().toLocaleTimeString()}`);
   } catch (e) {
     lastSave = { opener, ok: false, text: `✗ not saved: ${e.message}` };
@@ -82,7 +82,7 @@ function card(r, c) {
 
   // Buttons, not a <select>: the embedded browser panel does not apply a pick from a native
   // select popup. A mode saves on click; alt saves once its lines are ticked.
-  const mode = d?.mode ?? 'replay';
+  const mode = d?.mode ?? null;
   const altBox = el('div', { className: 'alt' + (mode === 'alt' ? '' : ' off') });
   const chosen = new Set(d?.alt ?? []);
   const saveAlt = el('button', { className: 'save-alt', textContent: 'Save alt lines', onclick: () => save(r.num, c.opener, { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) }) });
@@ -97,14 +97,15 @@ function card(r, c) {
       className: 'mode' + (m === mode ? ' on' : ''),
       textContent: MODE_TEXT[m],
       onclick: () => {
-        if (m !== 'alt') return save(r.num, c.opener, m === 'replay' ? null : { mode: m });
+        if (m !== 'alt') return save(r.num, c.opener, { mode: m });
         for (const b of modes.children) b.classList.toggle('on', b.textContent === MODE_TEXT.alt);
         altBox.classList.remove('off');
       },
     }));
   }
   const result = lastSave?.opener === c.opener ? el('span', { className: lastSave.ok ? 'ok' : 'bad', textContent: lastSave.text }) : '';
-  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), result), modes, altBox);
+  const clear = d ? el('button', { className: 'clear', textContent: 'clear (undecided)', title: 'remove the decision; the conversation replays, as with replay', onclick: () => save(r.num, c.opener, null) }) : '';
+  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), result, clear), modes, altBox);
   return box;
 }
 

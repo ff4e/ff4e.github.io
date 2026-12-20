@@ -145,7 +145,7 @@ createServer((req, res) => {
           const { opener, room, decision } = JSON.parse(body) as { opener: string; room: number; decision: unknown };
           if (typeof opener !== 'string' || !opener) return json(res, 400, { error: 'opener missing' });
           const all = loadDecisions();
-          if (decision === null || (decision as { mode?: string })?.mode === 'replay') delete all[opener];
+          if (decision === null) delete all[opener];
           else {
             const v = validate(decision, room);
             if (typeof v === 'string') {
@@ -155,7 +155,7 @@ createServer((req, res) => {
             all[opener] = v;
           }
           saveDecisions(all);
-          console.log(`${new Date().toLocaleTimeString()} ${opener}: ${all[opener] ? JSON.stringify(all[opener]) : 'replay (entry removed)'}`);
+          console.log(`${new Date().toLocaleTimeString()} ${opener}: ${all[opener] ? JSON.stringify(all[opener]) : 'undecided (entry removed)'}`);
           json(res, 200, all);
         } catch (err) {
           json(res, 400, { error: String(err) });
