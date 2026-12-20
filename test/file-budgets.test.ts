@@ -292,7 +292,10 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // and `adoptDialogue`, which needs the private queue; rooms decide what to carry.
   // 753 -> 767: `fishDied`, a death's KSnd + Zrus_dialogy. It ends the private active line
   // and keeps what it dropped, so an undo of the death hands that back to `adoptDialogue`.
-  ['src/core/script.ts', 767],
+  // 767 -> 798: the hooks for undo-taken-back lines (`attemptFor`). The bookkeeping is
+  // `src/core/heardLines.ts`; what stays here records the line `dialogy` starts and reads
+  // the private queue and active line, which a carried line and DEUTSCHE's aside need.
+  ['src/core/script.ts', 798],
   // 720 -> 780 for `backgroundZx`, the canvas-2D half of the same change: the stripes
   // masked by the wall's alpha, plus the `paint`/`paintBg` split that lets it reuse the
   // wobbled-background half rather than copy it.

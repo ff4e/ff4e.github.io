@@ -92,7 +92,8 @@ function prog(s: Script): void {
       } else {
         s.addm(10, 'gr-m-svaty1'); // "we carry the holy one, or all of them"
         s.addv(6, 'gr-v-vsechny1');
-        if (s.pokus < 2 || s.random(100) < 70) s.addm(8, 'gr-m-jensvaty');
+        // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+        if (s.attemptFor('gr-m-svaty1', 'gr-v-vsechny1', 'gr-m-jensvaty') < 2 || s.random(100) < 70) s.addm(8, 'gr-m-jensvaty');
       }
       s.stdKonecKrajniHlasky();
     } else if (v[R.room_tusili] === 0 && v[R.room_uztovedi]! < 2 && s.random(1000) === 1) {

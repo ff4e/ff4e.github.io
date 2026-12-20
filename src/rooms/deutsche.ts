@@ -31,6 +31,9 @@ const R = {
 
 const digit = (n: number): string => String.fromCharCode(48 + n);
 
+/** The elk aside's own lines (the parrot's "Schnell" is also chatter, so it is left out). */
+const ASIDE = ['deu-v-radsi', 'deu-l-pozalsta', 'deu-m-zvlastni', 'deu-v-slysel', 'deu-l-los'];
+
 function init(s: Script): void {
   const v = s.vars(R.room, 5);
   v[R.room_uvod] = 0;
@@ -71,9 +74,12 @@ function prog(s: Script): void {
       s.random(100) < 3
     ) {
       v[R.room_olosech] = 1;
+      // `pokus` in the original; `attemptFor` makes an undo that took the aside back count as
+      // the next attempt, so its second hearing is the elk's "Ja ruskij los".
+      const pokus = s.attemptFor(...ASIDE);
       let pom1: number;
-      if (s.pokus === 1) pom1 = 1;
-      else if (s.pokus === 2) pom1 = 2;
+      if (pokus === 1) pom1 = 1;
+      else if (pokus === 2) pom1 = 2;
       else pom1 = s.random(3);
       if (pom1 === 1) {
         s.addv(10, 'deu-v-radsi');
@@ -230,6 +236,11 @@ function prog(s: Script): void {
  * The snail peeks when nudged, which is the fish's doing, so it is left as the target had
  * it. With a fish dead, the fish's own lines (the death lines) are not carried. A load has
  * no queue, so it leaves the elk and the parrot quiet.
+ *
+ * The elk aside is the exception to "the conversation stays where it is": it is set off by
+ * the little fish swimming up to the elk, so an undo back before it — once it has been said,
+ * not while it is still queued or being said — lets it come again, as the next attempt's
+ * version (`attemptFor`).
  */
 const TALK_SOUNDS = [1, 2, 101, 111];
 
@@ -239,6 +250,7 @@ function restorePresentation(s: Script, previous?: Script): void {
     s.vars(R.papouch)[R.papouch_cinnost] = 0;
     return;
   }
+  const asideBefore = s.vars(R.room)[R.room_olosech] === 0;
   s.item(R.room).vars = [...previous.item(R.room).vars];
   carryItem(s, previous, R.loos);
   s.vars(R.papouch)[R.papouch_cinnost] = previous.vars(R.papouch)[R.papouch_cinnost]!;
@@ -246,6 +258,7 @@ function restorePresentation(s: Script, previous?: Script): void {
   const dead = previous.room.anyFishDead ? [1, 2] : [];
   for (const p of dead) s.ksnd(p);
   s.adoptDialogue(previous, dead);
+  if (asideBefore && !s.lineQueuedOrSaid(...ASIDE)) s.vars(R.room)[R.room_olosech] = 0;
 }
 
 export const DEUTSCHE: RoomScript = { name: 'DEUTSCHE', init, prog, restorePresentation, carriedSounds: TALK_SOUNDS };

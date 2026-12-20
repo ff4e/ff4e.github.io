@@ -12,6 +12,7 @@
 import type { Item, Room } from './room.js';
 import { Dir } from './dir.js';
 import { captureBank, type ScriptBank } from './scriptBank.js';
+import { HeardLines } from './heardLines.js';
 
 /** natoceni facing codes (URoom.pas:420-421). */
 export const SMER_VLEVO = 1;
@@ -153,6 +154,9 @@ export class Script {
   private lastprom: SetFn | undefined;
   /** What a fish's death dropped from the queue (see fishDied), for an undo of that death. */
   private droppedByDeath: DialogEntry[] = [];
+  /** The line `aktdialzvuk` is saying, so an undo can tell a carried line from a taken-back one. */
+  private aktName = '';
+  private readonly heard = new HeardLines();
 
   /** showmode: the room is running its scripted demonstration (help.cap autoplay). */
   showmode = false;
@@ -717,8 +721,33 @@ export class Script {
     this.queue = pending.filter((d) => !spoken(d) || !drop.includes(d.prior)).map((d) => ({ ...d }));
     if (drop.includes(previous.aktdialzvuk)) return;
     this.aktdialzvuk = previous.aktdialzvuk;
+    this.aktName = previous.aktName;
     this.voiceEndCount = this.count + previous.voiceEndCount - previous.count;
     this.lastprom = previous.lastprom;
+  }
+
+  /** How many queued lines this attempt has started saying; an undo point records it. */
+  heardCount(): number {
+    return this.heard.count();
+  }
+
+  /** After an undo to a point banked when `heardAt` lines had been said (`HeardLines.takeBack`);
+   *  a line `adoptDialogue` carried is still being heard. Call after `restorePresentation`. */
+  takeBackHeard(previous: Script, heardAt: number): void {
+    const speaking = this.aktdialzvuk !== 0 && this.aktdialzvuk < 10000;
+    this.heard.takeBack(previous.heard, heardAt, speaking ? this.aktName : null);
+  }
+
+  /** The attempt number a mid-room trigger uses in place of `pokus`: an undo that took the
+   *  trigger's lines back counts as the next attempt (see `heardLines.ts`). */
+  attemptFor(...lines: string[]): number {
+    return this.heard.attemptFor(this.pokus, lines);
+  }
+
+  /** Is one of these lines queued, or being said? */
+  lineQueuedOrSaid(...lines: string[]): boolean {
+    if (this.aktdialzvuk !== 0 && this.aktdialzvuk < 10000 && lines.includes(this.aktName)) return true;
+    return this.queue.some((d) => lines.includes(d.zvuk));
   }
 
   /** dialogy (URoom.pas:779): advance the speech queue, one line at a time. */
@@ -755,6 +784,8 @@ export class Script {
       // conversation is spoken rather than silently consumed (see SoundFns.voicesReady).
       if (this.sound.voicesReady && !this.sound.voicesReady()) return;
       this.aktdialzvuk = d.prior;
+      this.aktName = d.zvuk;
+      this.heard.add(d.zvuk);
       this.voiceEndCount = count + this.talk(d.zvuk, d.prior);
       d.promSet?.(d.prior, this);
       this.lastprom = d.promSet;

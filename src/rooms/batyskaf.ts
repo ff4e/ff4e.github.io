@@ -120,7 +120,8 @@ function prog(s: Script): void {
   if (v[R.main_halo] === 1) {
     v[R.main_halo] = 2;
     let pom1: number;
-    if (s.pokus > 5) pom1 = s.random(11);
+    // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+    if (s.attemptFor('bat-p-0', 'bat-p-1', 'bat-p-2', 'bat-p-3', 'bat-p-4', 'bat-p-5') > 5) pom1 = s.random(11);
     else pom1 = s.random(8);
     let pom2: number;
     switch (pom1) {

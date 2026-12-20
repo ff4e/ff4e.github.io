@@ -62,7 +62,8 @@ function prog(s: Script): void {
     for (let pom1 = 1; pom1 <= 10; pom1++) if (s.item(pom1).y < pom2) pom2 = s.item(pom1).y;
     if (pom2 < 17) {
       s.addv(9, 'tet-v-kostky');
-      if (s.random(100) > 10 * (s.pokus - 3) || s.random(100) < 50)
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.random(100) > 10 * (s.attemptFor('tet-v-kostky', 'tet-m-lepe') - 3) || s.random(100) < 50)
         s.addm(15 + s.random(7), 'tet-m-lepe');
     }
   }

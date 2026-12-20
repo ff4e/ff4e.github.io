@@ -121,13 +121,15 @@ function roomBlock(s: Script): void {
       zapniBonus(s);
       s.setBusy('big', 1);
       s.setBusy('little', 1);
-      if (s.pokus === 1) {
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      const pokus = s.attemptFor('win-v-pockej', 'win-m-zavrene', 'win-v-osvobodit', 'win-m-ven', 'win-v-citim', 'win-m-vzit', 'win-v-nehrajem');
+      if (pokus === 1) {
         s.addv(0, 'win-v-pockej');
         s.addm(2, 'win-m-zavrene');
       }
       s.addset((val, cur) => cur.setBusy('little', val), 0);
       s.addset((val, cur) => cur.setBusy('big', val), 0);
-      if (s.pokus < 3 || s.random(100) < 40) {
+      if (pokus < 3 || s.random(100) < 40) {
         s.addv(5, 'win-v-osvobodit');
         s.addm(10, 'win-m-ven');
         s.addv(0, 'win-v-citim');

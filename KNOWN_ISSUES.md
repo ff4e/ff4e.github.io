@@ -203,6 +203,10 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   solutions reach. With `FF_UNDO_SCAN_SAMPLES` > 1 it also tests later repeats and the middle
   of a sequence, not only the first time each callback is pending. A transient strand that
   the next occurrence repairs before the solution ends (POHON's quarrel) passes unseen.
+- **A one-time line with one version, said again after an undo** (open, 2026-12-20). In a room
+  whose dialogue flags come from the undo target, an undo back before such a line lets it fire
+  again when the fish recreate its trigger, word for word each time. `attemptFor` (Resolved,
+  below) helps only where the original has another version.
 
 ## Excluded by design (not issues)
 
@@ -211,6 +215,27 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
 
 ## Resolved
 
+### 🟡 Undo never reached the original's later-attempt lines — fixed 2026-12-20
+
+In 1998 a player heard a room's triggers again only by restarting, and the rooms answer a
+repeat through `pokus`: a shorter version, another variant, a line skipped. Undo replays a
+trigger without touching `pokus`, so an undo player heard the first attempt's version every
+time and never the rest. DEUTSCHE's elk said "Ja ruskij los" only on a second attempt, and
+its aside, carried through undo, never came again at all.
+
+An undo now counts the lines it takes back, per line, for the attempt
+(`src/core/heardLines.ts`). A mid-room trigger reads `s.attemptFor(<its lines>)` where the
+original reads `pokus`: the attempt number plus the times an undo took the trigger's lines
+back, capped at 3. A line the player has not heard yet keeps its first-attempt version, and
+with no undo the value is `pokus`. A line still being said through the undo is not taken back.
+
+- DEUTSCHE (the elk aside, whose flag now rewinds unless the aside is still queued or said),
+  ZAVAL, ZX, UTES, PAPRSKY, WIN, TRUP, KUCHYNE, GRAL, POTOPENA, BATYSKAF, RECYCLED, TETRIS.
+- Not changed: reads of `pokus` in `init` and intros (undo replays neither), KNIHOVNA's timed
+  cycle, BATYSKAF's `count = 20` remark, TRUP's death remarks (their own `roompole`
+  bookkeeping) and KORALY (its rule only splits 1–1000 from 1001+).
+
+Covered by `test/undo-repeats.test.ts`.
 ### 🟠 Undo cut lines, left talkers mouthing and replayed openings in 14 more rooms — fixed 2026-10-17
 
 Follow-up to the two undo entries below, by the same cause: the rebuild drops the queue,
