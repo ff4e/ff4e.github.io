@@ -80,21 +80,31 @@ function card(r, c) {
   box.append(t);
   if (c.opener.startsWith('ob-')) box.append(el('div', { className: 'note', textContent: 'Shared idle chatter: this decision applies in every room.' }));
 
-  const sel = el('select');
-  for (const m of data.modes) sel.append(el('option', { value: m, textContent: MODE_TEXT[m], selected: (d?.mode ?? 'replay') === m }));
-  const altBox = el('div', { className: 'alt' + ((d?.mode ?? 'replay') === 'alt' ? '' : ' off') });
+  // Buttons, not a <select>: the embedded browser panel does not apply a pick from a native
+  // select popup. A mode saves on click; alt saves once its lines are ticked.
+  const mode = d?.mode ?? 'replay';
+  const altBox = el('div', { className: 'alt' + (mode === 'alt' ? '' : ' off') });
   const chosen = new Set(d?.alt ?? []);
+  const saveAlt = el('button', { className: 'save-alt', textContent: 'Save alt lines', onclick: () => save(r.num, c.opener, { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) }) });
   for (const f of r.fishLines) {
     const cb = el('input', { type: 'checkbox', checked: chosen.has(f.name), onchange: () => (cb.checked ? chosen.add(f.name) : chosen.delete(f.name)) });
     altBox.append(el('label', {}, cb, el('button', { className: 'play', textContent: '▶', onclick: (e) => (e.preventDefault(), play(r.num, f.name)) }), ` ${f.name} — ${f.en}`));
   }
-  sel.onchange = () => altBox.classList.toggle('off', sel.value !== 'alt');
-  const saveBtn = el('button', {
-    textContent: 'Save',
-    onclick: () => save(r.num, c.opener, sel.value === 'replay' ? null : sel.value === 'alt' ? { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) } : { mode: sel.value }),
-  });
+  altBox.append(saveAlt);
+  const modes = el('div', { className: 'modes' });
+  for (const m of data.modes) {
+    modes.append(el('button', {
+      className: 'mode' + (m === mode ? ' on' : ''),
+      textContent: MODE_TEXT[m],
+      onclick: () => {
+        if (m !== 'alt') return save(r.num, c.opener, m === 'replay' ? null : { mode: m });
+        for (const b of modes.children) b.classList.toggle('on', b.textContent === MODE_TEXT.alt);
+        altBox.classList.remove('off');
+      },
+    }));
+  }
   const result = lastSave?.opener === c.opener ? el('span', { className: lastSave.ok ? 'ok' : 'bad', textContent: lastSave.text }) : '';
-  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), sel, saveBtn, result), altBox);
+  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), result), modes, altBox);
   return box;
 }
 
