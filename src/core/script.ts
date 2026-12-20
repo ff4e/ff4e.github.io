@@ -13,7 +13,7 @@ import type { Item, Room } from './room.js';
 import { Dir } from './dir.js';
 import { captureBank, type ScriptBank } from './scriptBank.js';
 import { HeardLines } from './heardLines.js';
-import { applyUndoRepeat, Conversations, spoken, type QueueEntry } from './undoRepeats.js';
+import { applyUndoRepeat, Conversations, endsConversation, spoken, type QueueEntry } from './undoRepeats.js';
 
 /** natoceni facing codes (URoom.pas:420-421). */
 export const SMER_VLEVO = 1;
@@ -22,7 +22,6 @@ export const SMER_VPRAVO = 2;
 export const MLUVI_MALA = 1;
 export const MLUVI_VELKA = 2;
 
-type DialogEntry = QueueEntry<Script>;
 
 /** An `addset`/`addd` callback. It is handed the script running it, which is not the one
  *  that queued it once `adoptDialogue` has moved the entry across an instant restore. */
@@ -144,12 +143,12 @@ export class Script {
    */
   readonly globpole: number[] = new Array<number>(1024).fill(0);
 
-  private queue: DialogEntry[] = [];
+  private queue: QueueEntry<Script>[] = [];
   private voiceEndCount = 0;
   private aktdialzvuk = 0;
   private lastprom: SetFn | undefined;
   /** What a fish's death dropped from the queue (see fishDied), for an undo of that death. */
-  private droppedByDeath: DialogEntry[] = [];
+  private droppedByDeath: QueueEntry<Script>[] = [];
   /** The line `aktdialzvuk` is saying, so an undo can tell a carried line from a taken-back one. */
   private aktName = '';
   private readonly heard = new HeardLines();
@@ -705,6 +704,7 @@ export class Script {
   fishDied(priors: readonly number[]): void {
     for (const p of priors) this.ksnd(p);
     if (priors.includes(this.aktdialzvuk)) this.voiceEndCount = this.count;
+    this.heard.cut(); // a death cuts the conversation short: the player has not heard it
     this.droppedByDeath.push(...this.queue);
     this.cancelPendingDialogue();
   }
@@ -759,6 +759,7 @@ export class Script {
         return; // still talking
       } else {
         this.aktdialzvuk = 0;
+        this.heard.finish();
         this.lastprom?.(0, this);
       }
     }
@@ -784,7 +785,7 @@ export class Script {
       if (d.opens && applyUndoRepeat(this, this.queue, this.heard)) return; // see undoRepeats.ts
       this.aktdialzvuk = d.prior;
       this.aktName = d.zvuk;
-      this.heard.add(d.zvuk);
+      this.heard.start(d.zvuk, endsConversation(this.queue));
       this.voiceEndCount = count + this.talk(d.zvuk, d.prior);
       d.promSet?.(d.prior, this);
       this.lastprom = d.promSet;

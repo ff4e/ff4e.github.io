@@ -210,7 +210,8 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   below) helps only where the original has another version. What a room does with such a
   repeat is now decided per conversation in `src/data/undoRepeats.json` (`src/core/undoRepeats.ts`):
   replay, skip, once, an alternative fish line, backoff, or a 50 % / 25 % chance. A decision
-  applies only to a play that follows an undo which took the conversation back; repeats from
+  applies only to a conversation heard to the end of its last line, played again after an undo
+  that took it back (one cut short replays in full); repeats from
   timers, restarts and deaths stay as in 1998, and with no entry nothing changes. The candidates
   come from `test/undo-repeat-scan.test.ts` (`FF_UNDO_REPEAT_SCAN=1`), and the decisions are made
   in the lines studio, `npm run studio:lines`. The scan sees only what the committed solutions

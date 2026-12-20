@@ -24,6 +24,11 @@ export class HeardLines {
   private owed = new Set<string>();
   /** How many times an undo has made each conversation opener come again. Never undone. */
   private repeats = new Map<string, number>();
+  /** Openers of the conversations the player has heard to the end of their last line.
+   *  Never undone: only these can be undo repeats. */
+  private completed = new Set<string>();
+  /** The opener whose conversation the line being said ends, if it does. */
+  private ending: string | null = null;
 
   /** A queued line started. */
   add(name: string): void {
@@ -31,8 +36,27 @@ export class HeardLines {
     this.owed.delete(name);
   }
 
+  /** A queued line started; when it finishes, it ends the conversation `ends` opened. */
+  start(name: string, ends: string | null): void {
+    this.add(name);
+    this.ending = ends;
+  }
+
+  /** The line being said finished. */
+  finish(): void {
+    if (this.ending !== null) this.completed.add(this.ending);
+    this.ending = null;
+  }
+
+  /** A death cut the conversation short: the line being said does not end it. */
+  cut(): void {
+    this.ending = null;
+  }
+
+  /** Is the conversation `name` opens an undo repeat: heard to the end, and its opener taken
+   *  back by an undo (or queued again by the rebuild) since? */
   isOwed(name: string): boolean {
-    return this.owed.has(name);
+    return this.owed.has(name) && this.completed.has(name);
   }
 
   /** An undo made the opener `name` come again: count it and return the count. */
@@ -66,13 +90,18 @@ export class HeardLines {
     this.takenBack = new Map(previous.takenBack);
     this.owed = new Set(previous.owed);
     this.repeats = new Map(previous.repeats);
+    this.completed = new Set(previous.completed);
+    this.ending = null;
     after.forEach((name, i) => {
       if (i === kept) return;
       this.takenBack.set(name, (this.takenBack.get(name) ?? 0) + 1);
       this.owed.add(name);
     });
     this.said = previous.said.slice(0, from);
-    if (kept >= 0) this.said.push(after[kept]!);
+    if (kept >= 0) {
+      this.said.push(after[kept]!);
+      this.ending = previous.ending;
+    }
     for (const name of requeued) if (this.said.includes(name)) this.owed.add(name);
   }
 

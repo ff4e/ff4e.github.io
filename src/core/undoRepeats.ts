@@ -9,10 +9,12 @@
  * (`npm run studio:lines`) and kept in `src/data/undoRepeats.json`.
  *
  * A conversation is what a room queues in one go when a trigger fires: the entries enqueued
- * on one tick (or into an empty queue), named by its first spoken line, the opener. A
- * decision applies only to a play of the opener that follows an undo which took it back
- * (`HeardLines.owed`); a repeat from a timer, a restart or a death stays as in 1998. With no
- * entry for a conversation nothing changes.
+ * on one tick (or into an empty queue), named by its first spoken line, the opener. It
+ * counts as heard once its last spoken line has finished; one an undo or a death cut short
+ * is not, and plays in full next time. A decision applies only to a play of a heard
+ * conversation that follows an undo which took its opener back (`HeardLines.isOwed`); a
+ * repeat from a timer, a restart or a death stays as in 1998. With no entry for a
+ * conversation nothing changes.
  */
 import table from '../data/undoRepeats.json';
 import type { HeardLines } from './heardLines.js';
@@ -34,6 +36,8 @@ export interface QueueEntry<S> {
   block?: number;
   /** The conversation's first spoken line. */
   opens?: boolean;
+  /** For a spoken line, the opener of its conversation. */
+  opener?: string;
 }
 
 /** A spoken line, not a `set`, `del` or `ANIM`/`ANIMWAIT` entry. */
@@ -68,19 +72,21 @@ export class Conversations {
   private readonly first = nextBlock + 1;
   private tick = NaN;
   private id = 0;
-  private hasOpener = false;
+  private opener: string | null = null;
 
   stamp<S>(e: QueueEntry<S>, tick: number, queueEmpty: boolean): QueueEntry<S> {
     if (queueEmpty || tick !== this.tick) {
       this.id = ++nextBlock;
       this.tick = tick;
-      this.hasOpener = false;
+      this.opener = null;
     }
     e.block = this.id;
-    if (!this.hasOpener && spoken(e.zvuk)) {
+    if (!spoken(e.zvuk)) return e;
+    if (this.opener === null) {
       e.opens = true;
-      this.hasOpener = true;
+      this.opener = e.zvuk;
     }
+    e.opener = this.opener;
     return e;
   }
 
@@ -88,6 +94,13 @@ export class Conversations {
   owns(block: number): boolean {
     return block >= this.first;
   }
+}
+
+/** `queue[0]`, a spoken line about to be said, is its conversation's last: the opener it
+ *  ends, so that the conversation counts as heard once this line has finished. */
+export function endsConversation<S>(queue: readonly QueueEntry<S>[]): string | null {
+  const d = queue[0]!;
+  return queue.some((e, i) => i > 0 && e.block === d.block && spoken(e.zvuk)) ? null : (d.opener ?? null);
 }
 
 /** Little and big fish priorities: `MLUVI_MALA`, `MLUVI_VELKA` in script.ts. */
@@ -134,7 +147,7 @@ export function applyUndoRepeat<S extends { random(n: number): number }>(s: S, q
   const kept: QueueEntry<S>[] = [];
   for (const e of block) {
     if (e === opener) {
-      for (const l of alt) kept.push({ delay: e.delay, zvuk: l, prior: fishPrior(l)!, block: e.block! });
+      for (const l of alt) kept.push({ delay: e.delay, zvuk: l, prior: fishPrior(l)!, block: e.block!, opener: e.zvuk });
     }
     if (!spoken(e.zvuk)) {
       if (e.zvuk !== 'del') kept.push(e);

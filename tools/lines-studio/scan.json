@@ -487,20 +487,6 @@
      "repeats": 3
     },
     {
-     "opener": "dr-2-netrva",
-     "lines": [
-      {
-       "name": "dr-2-netrva",
-       "prior": 220
-      },
-      {
-       "name": "dr-1-trpelivost",
-       "prior": 210
-      }
-     ],
-     "repeats": 1
-    },
-    {
      "opener": "dr-5-srab2",
      "lines": [
       {
@@ -1463,26 +1449,7 @@
   "SMETAK": {
    "num": 43,
    "moves": 588,
-   "conversations": [
-    {
-     "opener": "sm-v-charon",
-     "lines": [
-      {
-       "name": "sm-v-charon",
-       "prior": 2
-      },
-      {
-       "name": "sm-m-codela",
-       "prior": 1
-      },
-      {
-       "name": "sm-v-duchodce1",
-       "prior": 2
-      }
-     ],
-     "repeats": 1
-    }
-   ]
+   "conversations": []
   },
   "BARELY": {
    "num": 44,

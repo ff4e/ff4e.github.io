@@ -200,6 +200,25 @@ describe('undo-repeat decisions (src/data/undoRepeats.json)', () => {
     expect(Math.max(...undos(true))).toBe(1);
   });
 
+  it('replays a conversation an undo cut short in full, and decides only once it was heard to the end', () => {
+    const intro = ['tru-v-nasly', 'tru-v-vkupe'];
+    setUndoRepeatDecisions({ 'tru-v-nasly': { mode: 'skip' }, 'tru-v-vkupe': { mode: 'skip' } });
+    const h = roomHarness('TRUHLA');
+    const introSaid = (): number => intro.reduce((n, l) => n + said(h, l), 0);
+    h.until(() => introSaid() === 1, 200);
+    h.play();
+    expect(h.s().isDialog()).toBe(true); // the intro is not over
+    expect(undoMove()).toBe(true);
+    h.back();
+    h.until(() => h.s().noDialog(), 2000);
+    expect(introSaid()).toBe(2);
+    h.play();
+    expect(undoMove()).toBe(true);
+    h.back();
+    h.until(() => h.s().noDialog(), 2000);
+    expect(introSaid()).toBe(2);
+  });
+
   it('leaves a repeat without an undo alone', () => {
     setUndoRepeatDecisions({ 'tst-m-a': { mode: 'skip' } });
     const h = quietRoom();
