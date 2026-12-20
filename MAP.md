@@ -268,7 +268,7 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | `mapSelection.ts` | 0.9 k | Where a controller's selection can go on the world map (exactly what a click can reach) and where a push moves it — pure geometry, from the Xbox branch (#165). |
 | `zoomedInfoPanel.ts` | 1.1 k | The record panel drawn enlarged, lifted off the map it was baked onto, through `Surface2D`. DOM-free, like `mapPaintAi.ts`. |
 | `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing, and the Options face relaid out from its own pixels for the port's VOICES row. |
-| `panelUndo.ts` | 1.9 k | The port's UNDO button above SAVE: copied out of the panel's own buttons and letters, with U and N drawn as brush strokes (rasterised into the palette here, stroked at ×S by `panelAi.ts`). |
+| `panelUndo.ts` | 1.9 k | The port's UNDO button above SAVE: button copies, MUSIC's U and the rotated N from the OPTIONS corner (×S canvas in `panelAi.ts`; palette ink here, with U sampled down from the AI art). |
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |
 | `subtitleGeom.ts` | 3.8 k | The geometry a vector subtitle line is built from — fit-to-room size (one per message, not per row), wave phase and curve, baseline and amplitude, stroke and bevel, the split that lets the text be scaled from the stage while the room is scaled to fit, and the readable band the font size is held inside. Pure and import-free, so the renderer and the tick logic both measure from it and it is unit-tested. |

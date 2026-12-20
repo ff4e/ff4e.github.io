@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseFfp } from '../src/data/ffp.js';
 import { composeOptions, hitTest, sliderIndex, sliderX, OBLMYSI, OBLROH, NOBLMYSI, PANEL_W, type OptionsState } from '../src/render/hud.js';
+import { undoInk } from '../src/render/panelUndo.js';
 
 describe('control-panel hit-testing (oblmysi, Uovl.pas)', () => {
   it('resolves the normal-panel regions 1..16', () => {
@@ -48,6 +49,25 @@ describe('control-panel hit-testing (oblmysi, Uovl.pas)', () => {
     expect(hitTest(25, 326)).toBe(12); // save, just below it
     expect(hitTest(76, 300)).toBe(2); // the K arrow beside it
     expect(hitTest(25, 308, true)).toBe(25); // under it on the options face: voices, Czech
+  });
+
+  it('takes only UNDO’s N from the stone corner and stands it on D’s baseline, a row taller', () => {
+    const { images, palette } = parseFfp(new Uint8Array(readFileSync(join(__dirname, '..', 'public', 'data', 'Menu', 'panel.ffp'))));
+    const normal = images[1]!.slice();
+    const plain = normal.slice();
+    undoInk(normal, images, palette);
+    // Substitute plain stone for the OPTIONS inscription without changing MUSIC.
+    const blank = images.map(img => img.slice());
+    for (let y = 334; y <= 356; y++) blank[1]!.fill(images[1]![351 * PANEL_W + 146]!, y * PANEL_W + 133, (y + 1) * PANEL_W);
+    undoInk(plain, blank, palette);
+    const rows = new Set<number>();
+    normal.forEach((px, i) => {
+      if (px === plain[i]) return;
+      expect(i % PANEL_W).toBeGreaterThanOrEqual(17);
+      expect(i % PANEL_W).toBeLessThan(29);
+      rows.add(Math.floor(i / PANEL_W));
+    });
+    expect([...rows]).toEqual([304, 305, 306, 307, 308, 309, 310, 311, 312, 313]);
   });
 
   it('lights each language and Help button over its own hit region', () => {

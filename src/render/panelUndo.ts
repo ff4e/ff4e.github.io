@@ -18,10 +18,11 @@
  *    edge and stops short of the K arrow, which slants the same way;
  *  - D is LOAD's, O is ABORT's, and the key's dash is the shaft of RESTART's arrow.
  *
- * U and N exist nowhere in the panel's lettering, so they are the one hand-drawn part:
- * brush strokes (UNDO_STROKES) laid on the copied button. The faithful 256-colour face
- * rasterises them into the panel's palette (`undoInk`); the AI tier strokes the same paths
- * at its own scale (panelAi.ts), so the two tiers draw the same letters.
+ * U and N exist nowhere in the buttons' lettering. U comes from MUSIC on the Options
+ * face, N from the normal panel's stone corner, where OPTIONS runs uphill. Both are
+ * lifted off the stone and laid down in the buttons' ink: on a canvas in the AI tier
+ * (panelAi.ts), and by palette in the 256-colour face (`undoInk`) — N from its own art,
+ * U from the AI tier's, sampled down once (`U_INK`), as MUSIC's 1998 U is too ragged.
  */
 import { PANEL_W } from '../data/ffp.js';
 import type { Blit } from './hud.js';
@@ -69,9 +70,9 @@ function cutAt(y: number): number {
 }
 
 /** Where D, O and the dash go. */
-const D_X = 26;
-const O_X = 37;
-const DASH_X = 51;
+const D_X = 28;
+const O_X = 39;
+const DASH_X = 52;
 
 const S = 1; // soft edge for the AI tier, in panel pixels (hud.ts SOFT_EDGE is the Options face's)
 
@@ -97,75 +98,112 @@ export function undoButtonBlits(img: number): Blit[] {
   return out;
 }
 
+/** MUSIC on the Options face (hud.ts OPTIONS_IMG, not imported: hud.ts imports this module). */
+export const UNDO_U = { img: 4, x: 32, w: 10 } as const;
 /**
- * U and N as brush strokes, in panel coordinates: polylines of [x, y] centre points, drawn
- * UNDO_STROKE_R thick either side. Slanted like the lettering they sit beside.
+ * The corner is the same in every button state, so use orange (image 1) for all of them.
+ * Turn OPTIONS clockwise about N's centre, then crop relative to that centre, just clear
+ * of O and S. All distances are in panel pixels, including the AI art's quarter pixels.
  */
-const BASE = 311.7;
-const CAP = 305.4;
-const SLANT = 0.5;
-const at = (x: number, y: number): [number, number] => [x + SLANT * (BASE - y), y];
-export const UNDO_STROKE_R = 1.15;
-export const UNDO_STROKES: readonly (readonly [number, number][])[] = [
-  // U
-  [at(8, CAP), at(8, 309.4), at(8.7, 310.8), at(10.2, BASE), at(12, BASE), at(13.4, 310.8), at(14, 309.4), at(14, CAP)],
-  // N
-  [at(17.6, BASE), at(17.6, CAP), at(23.4, BASE), at(23.4, CAP)],
+export const UNDO_N = {
+  img: 1, cx: 143.6, cy: 344.6, angle: 69.1 * Math.PI / 180,
+  left: -4.25, top: -5.25, w: 8.25, h: 11, right: 29.3, lean: 0.25, grow: 1.1,
+} as const;
+const LETTER_TOP = UNDO_TOP + 5; // D's and O's top row, 305
+const LETTER_H = 9;
+/** N stands a row taller than the others, on the same baseline. */
+const N_H = 10;
+
+/**
+ * How much of a label pixel is letter, 0..1, from how blue it is: the labels are blue on
+ * grey stone with a white glow, so blueness picks the letter out and leaves stone and glow.
+ */
+export function letterCover(r: number, g: number, b: number): number {
+  return Math.max(0, Math.min(1, (b - (r + g) / 2 - 45) / 55));
+}
+
+/** The corner's lettering is dark on pale stone; exclude the blue water beside it. */
+export function cornerCover(r: number, g: number, b: number): number {
+  return b > r + 60 ? 0 : Math.max(0, Math.min(1, (90 - (r + g + b) / 3) / 50));
+}
+
+/**
+ * The 256-colour face's U, as ink coverage 0..f per pixel from column U_INK_X on D's nine
+ * rows. MUSIC's own U is ten rows of blue label with a glow, and no cut of it into nine rows
+ * reads as anything but ragged at this size, so this is that same U as the AI tier draws it
+ * (`panelAi.ts` `letters`: image 4 columns 32..41, scaled onto D's rows and leaned), sampled
+ * back down 4×4 per pixel from public/enhanced-ai/_panel/img04.webp. Regenerate it the same
+ * way if UNDO_U or the AI tier's U placement moves.
+ */
+const U_INK_X = 8;
+const U_INK: readonly string[] = [
+  '00069502bea',
+  '008ff605ff9',
+  '00dfe206ff4',
+  '03ffa008ff0',
+  '09ff600cfb0',
+  '0eff305ff60',
+  '1ffe03df800',
+  '0fffcef8000',
+  '06dfea30000',
 ];
 
-/** Fraction of panel pixel (px, py) the strokes cover, from a 4x4 grid of samples. */
-function coverage(px: number, py: number): number {
-  const r2 = UNDO_STROKE_R * UNDO_STROKE_R;
-  let hit = 0;
-  for (let sy = 0; sy < 4; sy++) {
-    for (let sx = 0; sx < 4; sx++) {
-      const x = px + (sx + 0.5) / 4;
-      const y = py + (sy + 0.5) / 4;
-      if (UNDO_STROKES.some((line) => nearLine(line, x, y, r2))) hit++;
+type Cell = [offset: number, cover: number];
+let ink: { images: readonly Uint8Array[]; palette: Uint8Array; cells: Cell[] } | undefined;
+
+function letterCells(images: readonly Uint8Array[], palette: Uint8Array): Cell[] {
+  const cells: Cell[] = [];
+  for (const [y, row] of U_INK.entries()) {
+    for (let x = 0; x < row.length; x++) {
+      const c = parseInt(row[x]!, 16) / 15;
+      if (c) cells.push([(LETTER_TOP + y) * PANEL_W + U_INK_X + x, c]);
     }
   }
-  return hit / 16;
-}
-
-function nearLine(line: readonly [number, number][], x: number, y: number, r2: number): boolean {
-  for (let i = 1; i < line.length; i++) {
-    const [ax, ay] = line[i - 1]!;
-    const [bx, by] = line[i]!;
-    const dx = bx - ax;
-    const dy = by - ay;
-    const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy)));
-    const ex = ax + t * dx - x;
-    const ey = ay + t * dy - y;
-    if (ex * ex + ey * ey <= r2) return true;
+  const n = UNDO_N;
+  const src = images[n.img]!;
+  // The original N stops just short of the upscaled one's tips. Trim a little stone
+  // at both ends or its feet fade out a row above D's.
+  const trim = 0.75;
+  const scale = N_H / (n.h - 2 * trim);
+  const cos = Math.cos(n.angle), sin = Math.sin(n.angle);
+  const left = n.right - n.w * scale - n.lean * N_H;
+  // At nine rows high a single sample can miss a stroke. Trace a 4×4 grid per pixel
+  // back through the lean, scale and rotation, so we only resample the stone once.
+  function sample(x: number, y: number): number {
+    const dx = x - left - n.lean * (N_H - y);
+    if (dx < 0 || dx >= n.w * scale) return 0;
+    const rx = n.left + dx / scale, ry = n.top + trim + y / scale;
+    const sx = Math.floor(n.cx + cos * rx + sin * ry);
+    const sy = Math.floor(n.cy - sin * rx + cos * ry);
+    const i = src[sy * PANEL_W + sx]! * 3;
+    return cornerCover(palette[i]!, palette[i + 1]!, palette[i + 2]!);
   }
-  return false;
-}
-
-/** [panel offset, coverage] of every pixel the strokes touch. Fixed, so computed once. */
-let inkCells: readonly (readonly [number, number])[] | null = null;
-function cells(): readonly (readonly [number, number])[] {
-  if (inkCells) return inkCells;
-  const out: [number, number][] = [];
-  for (let y = UNDO_TOP; y <= UNDO_BOTTOM; y++) {
-    for (let x = 0; x < BODY_W; x++) {
-      const c = coverage(x, y);
-      if (c > 0) out.push([y * PANEL_W + x, c]);
+  for (let y = 0; y < N_H; y++) {
+    for (let x = Math.floor(left); x < n.right; x++) {
+      let cover = 0;
+      for (let j = 0; j < 4; j++) {
+        for (let k = 0; k < 4; k++) {
+          cover += sample(x + (k + 0.5) / 4, y + (j + 0.5) / 4);
+        }
+      }
+      if (cover) cells.push([(LETTER_TOP + LETTER_H - N_H + y) * PANEL_W + x, cover / 16]);
     }
   }
-  inkCells = out;
-  return out;
+  return cells;
 }
 
 /**
- * Lay U and N on a composed indexed panel: each pixel the strokes touch becomes the palette
- * colour nearest to the button under it darkened by their coverage, which is how ALTAR's own
- * letters are edged — black at the core, the button's darker shades around it.
+ * Lay U and N on a composed indexed panel, recoloured from their stone faces into the
+ * buttons' ink: each letter pixel becomes the palette colour nearest the button under it
+ * darkened by how much of it is letter, which is how ALTAR's own button lettering is
+ * edged — black at the core, the button's darker shades around it.
  */
-export function undoInk(out: Uint8Array, palette: Uint8Array): void {
-  for (const [i, c] of cells()) {
-    const k = out[i]! * 3;
-    const f = 1 - Math.min(1, c * 1.25);
-    out[i] = nearest(palette, palette[k]! * f, palette[k + 1]! * f, palette[k + 2]! * f);
+export function undoInk(out: Uint8Array, images: readonly Uint8Array[], palette: Uint8Array): void {
+  if (ink?.images !== images || ink.palette !== palette) ink = { images, palette, cells: letterCells(images, palette) };
+  for (const [di, c] of ink.cells) {
+    const k = out[di]! * 3;
+    const f = 1 - c;
+    out[di] = nearest(palette, palette[k]! * f, palette[k + 1]! * f, palette[k + 2]! * f);
   }
 }
 

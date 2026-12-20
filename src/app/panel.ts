@@ -299,7 +299,7 @@ export function drawPanel(): void {
       : () => {
           const { images, palette } = ui.panel!;
           const indexed = composePanel(images, st);
-          undoInk(indexed, palette);
+          undoInk(indexed, images, palette);
           ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(indexed, palette)), PANEL_W, PANEL_H), 0, 0);
         };
   } else {

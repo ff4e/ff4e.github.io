@@ -21,7 +21,7 @@ import {
   PANEL_W, PANEL_H, OPTIONS_IMG, SCROLL_MIN, SCROLL_MAX, SVITICI, OPTIONS_LAYOUT, optionsHighlights, colourIndex,
   type Blit, type PanelState, type OptionsState,
 } from './hud.js';
-import { UNDO_BOTTOM, UNDO_STROKE_R, UNDO_STROKES, UNDO_TOP, undoButtonBlits } from './panelUndo.js';
+import { UNDO_BOTTOM, UNDO_N, UNDO_TOP, UNDO_U, cornerCover, letterCover, undoButtonBlits } from './panelUndo.js';
 import { createScratchCanvas, scratchCanvasAvailable } from './scratchCanvas.js';
 import { PANEL_IMAGES, CUDL_SIZE } from '../data/ffp.js';
 import { decodeAsset, requiredAsset, requiredBlob, requiredJson } from './assetFetch.js';
@@ -52,11 +52,16 @@ const PRESSED_REGION: Record<number, [number, number, number, number]> = {
   4: [105, 219, 45, 48],
 };
 
-/**
- * How much thinner U and N are stroked here than in the 256-colour face: the upscaler drew
- * the lettering they sit beside with thinner strokes than its 1998 pixels' width.
- */
-const AI_STROKE = 0.85;
+/** Where the AI art's label letters stand, and where its button letters do (see `letters`). */
+const AI_LABEL_TOP = 157.5;
+const AI_LABEL_H = 11.5;
+const AI_LETTER_TOP = 304.5;
+const AI_LETTER_H = 9.25;
+/** MUSIC's U shrinks less across than down, to keep the buttons' stroke weight. */
+const AI_U_W = UNDO_U.w * 0.9;
+const AI_U_X = 8.1;
+/** The corner's N stands this much lower than U, onto D's and O's feet. */
+const AI_N_DROP = 0.75;
 
 /** Slider-handle Y per category — must match hud.ts HANDLE_Y. */
 const HANDLE_Y = { effect: 85, voice: 134, music: 183 } as const;
@@ -184,36 +189,74 @@ export class AiPanel {
 
   /** The UNDO button per colour state, built once each (panelUndo.ts). */
   private undoFaces = new Map<number, HTMLCanvasElement>();
+  /** Its U and N in the buttons' ink, shared by every state. */
+  private undoLetters: HTMLCanvasElement | null = null;
 
   /**
    * The UNDO button for one colour state: hud.ts's copies with their soft edges, and U and N
-   * stroked along panelUndo.ts's paths at this scale. Null without a scratch canvas (the unit
-   * tests), where drawPanel makes the copies hard-edged and the letters are left out.
+   * on top. Null without a scratch canvas (the unit tests), where drawPanel makes the copies
+   * hard-edged and leaves the letters out.
    */
   private undoFace(img: number): HTMLCanvasElement | null {
     if (!scratchCanvasAvailable()) return null;
     let face = this.undoFaces.get(img);
     if (face) return face;
-    const S = this.scale;
     face = createScratchCanvas();
     face.width = this.width;
-    face.height = (UNDO_BOTTOM - UNDO_TOP + 1) * S;
+    face.height = (UNDO_BOTTOM - UNDO_TOP + 1) * this.scale;
     const ctx = face.getContext('2d')!;
     for (const b of undoButtonBlits(img)) this.softBlit(ctx, b, UNDO_TOP);
-    ctx.strokeStyle = 'rgb(10,6,4)';
-    ctx.lineWidth = 2 * UNDO_STROKE_R * S * AI_STROKE;
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-    for (const line of UNDO_STROKES) {
-      ctx.beginPath();
-      for (const [i, [x, y]] of line.entries()) {
-        if (i === 0) ctx.moveTo(x * S, (y - UNDO_TOP) * S);
-        else ctx.lineTo(x * S, (y - UNDO_TOP) * S);
-      }
-      ctx.stroke();
-    }
+    ctx.drawImage((this.undoLetters ??= this.letters()), 0, 0);
     this.undoFaces.set(img, face);
     return face;
+  }
+
+  /**
+   * Lift MUSIC's blue U and the stone corner's dark N at full resolution. The upscaler
+   * drew the labels 11.5 rows tall (157.5..169) and thicker than the buttons' lettering,
+   * so scale rather than dropping U's middle row as `undoInk` does. Both letters lean
+   * about the baseline and stand on D's and O's rows.
+   */
+  private letters(): HTMLCanvasElement {
+    const S = this.scale;
+    const out = createScratchCanvas();
+    out.width = this.width;
+    out.height = (UNDO_BOTTOM - UNDO_TOP + 1) * S;
+    const u = UNDO_U, n = UNDO_N;
+    const ctx = out.getContext('2d')!;
+    const top = (AI_LETTER_TOP - UNDO_TOP) * S, h = AI_LETTER_H * S;
+    ctx.setTransform(1, 0, -n.lean, 1, n.lean * (top + h), 0);
+    const glyph = createScratchCanvas();
+    const gc = glyph.getContext('2d')!;
+    const place = (cover: typeof letterCover, x: number, w: number, gh = h, drop = 0) => {
+      const px = gc.getImageData(0, 0, glyph.width, glyph.height);
+      const d = px.data;
+      for (let i = 0; i < d.length; i += 4) {
+        const a = cover(d[i]!, d[i + 1]!, d[i + 2]!);
+        d[i] = 10;
+        d[i + 1] = 6;
+        d[i + 2] = 4;
+        d[i + 3] = Math.round(a * d[i + 3]!);
+      }
+      gc.putImageData(px, 0, 0);
+      ctx.drawImage(glyph, x, top + h - gh + drop, w, gh);
+    };
+    glyph.width = u.w * S;
+    glyph.height = AI_LABEL_H * S;
+    gc.drawImage(this.images[u.img]!, -u.x * S, -AI_LABEL_TOP * S);
+    place(letterCover, AI_U_X * S, AI_U_W * S);
+
+    // Rotate straight into the N-sized crop. Its rightmost point is at the top,
+    // so allow for the lean when placing its foot.
+    glyph.width = n.w * S;
+    glyph.height = n.h * S;
+    gc.setTransform(1, 0, 0, 1, -n.left * S, -n.top * S);
+    gc.rotate(n.angle);
+    gc.drawImage(this.images[n.img]!, -Math.round(n.cx * S), -Math.round(n.cy * S));
+    const nh = h * n.grow;
+    const w = Math.round(n.w * nh / n.h);
+    place(cornerCover, Math.round(n.right * S) - w - Math.ceil(n.lean * nh), w, nh, AI_N_DROP * S);
+    return out;
   }
 
   /** The 17x17 slider handle, centred at (x,y) in native coordinates (Cudlik). */
