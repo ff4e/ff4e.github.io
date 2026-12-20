@@ -203,10 +203,19 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   solutions reach. With `FF_UNDO_SCAN_SAMPLES` > 1 it also tests later repeats and the middle
   of a sequence, not only the first time each callback is pending. A transient strand that
   the next occurrence repairs before the solution ends (POHON's quarrel) passes unseen.
-- **A one-time line with one version, said again after an undo** (open, 2026-12-20). In a room
-  whose dialogue flags come from the undo target, an undo back before such a line lets it fire
-  again when the fish recreate its trigger, word for word each time. `attemptFor` (Resolved,
-  below) helps only where the original has another version.
+- **A one-time line with one version, said again after an undo** (open, 2026-12-20; decided per
+  conversation). In a room whose dialogue flags come from the undo target, an undo back before
+  such a line lets it fire again when the fish recreate its trigger, word for word each time.
+  So does an intro that the rebuild's `init` queues again (TRUHLA). `attemptFor` (Resolved,
+  below) helps only where the original has another version. What a room does with such a
+  repeat is now decided per conversation in `src/data/undoRepeats.json` (`src/core/undoRepeats.ts`):
+  replay, skip, once, an alternative fish line, backoff, or a 50 % / 25 % chance. A decision
+  applies only to a play that follows an undo which took the conversation back; repeats from
+  timers, restarts and deaths stay as in 1998, and with no entry nothing changes. The candidates
+  come from `test/undo-repeat-scan.test.ts` (`FF_UNDO_REPEAT_SCAN=1`), and the decisions are made
+  in the lines studio, `npm run studio:lines`. The scan sees only what the committed solutions
+  reach with one move undone and replayed; it loses step with the recording in ZDVIZ1, ZDVIZ2,
+  RECYCLED, WIN, GRAL, PARTY2, MAPA and DISKETA, and the studio says where.
 
 ## Excluded by design (not issues)
 

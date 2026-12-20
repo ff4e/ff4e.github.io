@@ -1,0 +1,28 @@
+body { font: 14px/1.4 system-ui, sans-serif; margin: 0; display: grid; grid-template-columns: 220px 1fr; grid-template-rows: auto 1fr; height: 100vh; }
+header { grid-column: 1 / 3; padding: 8px 16px; border-bottom: 1px solid #ccc; }
+header h1 { margin: 0 0 4px; font-size: 18px; }
+header p { margin: 0 0 6px; color: #555; }
+#status { margin-left: 12px; color: #070; }
+#status.err { color: #b00; }
+nav { overflow-y: auto; border-right: 1px solid #ccc; }
+nav button { display: flex; justify-content: space-between; width: 100%; border: 0; background: none; padding: 4px 10px; text-align: left; cursor: pointer; }
+nav button:hover { background: #eef; }
+nav button.on { background: #dde; font-weight: 600; }
+nav .n { color: #777; }
+nav .done { color: #070; }
+main { overflow-y: auto; padding: 12px 16px; }
+.conv { border: 1px solid #ccc; border-radius: 6px; padding: 8px 10px; margin-bottom: 12px; }
+.conv.decided { border-color: #7a7; background: #f6fbf6; }
+.conv h3 { margin: 0 0 6px; font-size: 14px; display: flex; gap: 12px; align-items: baseline; }
+.conv h3 .rep { color: #777; font-weight: normal; }
+table { border-collapse: collapse; width: 100%; }
+td { padding: 2px 6px; vertical-align: top; border-top: 1px solid #eee; }
+td.name { white-space: nowrap; font-family: ui-monospace, monospace; font-size: 12px; }
+td.who { white-space: nowrap; color: #555; }
+td.cz { color: #555; }
+.decide { margin-top: 6px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.alt { margin-top: 6px; max-height: 180px; overflow-y: auto; border: 1px solid #ddd; padding: 4px; }
+.alt label { display: block; }
+.alt.off { display: none; }
+button.play { cursor: pointer; }
+.note { color: #a60; }

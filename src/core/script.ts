@@ -13,6 +13,7 @@ import type { Item, Room } from './room.js';
 import { Dir } from './dir.js';
 import { captureBank, type ScriptBank } from './scriptBank.js';
 import { HeardLines } from './heardLines.js';
+import { applyUndoRepeat, Conversations, spoken, type QueueEntry } from './undoRepeats.js';
 
 /** natoceni facing codes (URoom.pas:420-421). */
 export const SMER_VLEVO = 1;
@@ -21,12 +22,7 @@ export const SMER_VPRAVO = 2;
 export const MLUVI_MALA = 1;
 export const MLUVI_VELKA = 2;
 
-interface DialogEntry {
-  delay: number;
-  zvuk: string;
-  prior: number;
-  promSet?: SetFn;
-}
+type DialogEntry = QueueEntry<Script>;
 
 /** An `addset`/`addd` callback. It is handed the script running it, which is not the one
  *  that queued it once `adoptDialogue` has moved the entry across an instant restore. */
@@ -157,6 +153,7 @@ export class Script {
   /** The line `aktdialzvuk` is saying, so an undo can tell a carried line from a taken-back one. */
   private aktName = '';
   private readonly heard = new HeardLines();
+  private readonly conversations = new Conversations();
 
   /** showmode: the room is running its scripted demonstration (help.cap autoplay). */
   showmode = false;
@@ -547,7 +544,8 @@ export class Script {
 
   /** addd (URoom.pas:684): enqueue a delayed action; `set` writes via `promSet`. */
   addd(delay: number, zvuk: string, prior: number, promSet?: SetFn): void {
-    this.queue.push(promSet ? { delay, zvuk, prior, promSet } : { delay, zvuk, prior });
+    const e = promSet ? { delay, zvuk, prior, promSet } : { delay, zvuk, prior };
+    this.queue.push(this.conversations.stamp(e, this.count, this.queue.length === 0));
   }
   /** addm: the small fish speaks after `delay` frames. */
   addm(delay: number, name: string): void {
@@ -716,9 +714,8 @@ export class Script {
    *  speakers in `drop`. What a death dropped comes back first: the undo takes it back.
    *  Only for a room whose callbacks act on the script they are handed, not one they captured. */
   adoptDialogue(previous: Script, drop: readonly number[] = []): void {
-    const spoken = (d: DialogEntry) => d.zvuk !== 'set' && d.zvuk !== 'del' && !d.zvuk.startsWith('ANIM');
     const pending = [...previous.droppedByDeath, ...previous.queue];
-    this.queue = pending.filter((d) => !spoken(d) || !drop.includes(d.prior)).map((d) => ({ ...d }));
+    this.queue = pending.filter((d) => !spoken(d.zvuk) || !drop.includes(d.prior)).map((d) => ({ ...d }));
     if (drop.includes(previous.aktdialzvuk)) return;
     this.aktdialzvuk = previous.aktdialzvuk;
     this.aktName = previous.aktName;
@@ -735,7 +732,8 @@ export class Script {
    *  a line `adoptDialogue` carried is still being heard. Call after `restorePresentation`. */
   takeBackHeard(previous: Script, heardAt: number): void {
     const speaking = this.aktdialzvuk !== 0 && this.aktdialzvuk < 10000;
-    this.heard.takeBack(previous.heard, heardAt, speaking ? this.aktName : null);
+    const requeued = this.queue.filter((e) => e.opens && this.conversations.owns(e.block!)).map((e) => e.zvuk);
+    this.heard.takeBack(previous.heard, heardAt, speaking ? this.aktName : null, requeued);
   }
 
   /** The attempt number a mid-room trigger uses in place of `pokus`: an undo that took the
@@ -783,6 +781,7 @@ export class Script {
       // Hold the whole queue — do not shift — until the room's voices exist, so the
       // conversation is spoken rather than silently consumed (see SoundFns.voicesReady).
       if (this.sound.voicesReady && !this.sound.voicesReady()) return;
+      if (d.opens && applyUndoRepeat(this, this.queue, this.heard)) return; // see undoRepeats.ts
       this.aktdialzvuk = d.prior;
       this.aktName = d.zvuk;
       this.heard.add(d.zvuk);
