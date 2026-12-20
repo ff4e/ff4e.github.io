@@ -70,9 +70,9 @@ function cutAt(y: number): number {
 }
 
 /** Where D, O and the dash go. */
-const D_X = 28;
-const O_X = 39;
-const DASH_X = 52;
+const D_X = 24;
+const O_X = 35;
+const DASH_X = 48;
 
 const S = 1; // soft edge for the AI tier, in panel pixels (hud.ts SOFT_EDGE is the Options face's)
 
@@ -107,7 +107,7 @@ export const UNDO_U = { img: 4, x: 32, w: 10 } as const;
  */
 export const UNDO_N = {
   img: 1, cx: 143.6, cy: 344.6, angle: 69.1 * Math.PI / 180,
-  left: -4.25, top: -5.25, w: 8.25, h: 11, right: 29.3, lean: 0.25, grow: 1.1,
+  left: -4.25, top: -5.25, w: 8.25, h: 11, right: 25.3, lean: 0.25, grow: 1.1, bold: 0.5,
 } as const;
 const LETTER_TOP = UNDO_TOP + 5; // D's and O's top row, 305
 const LETTER_H = 9;
@@ -135,7 +135,7 @@ export function cornerCover(r: number, g: number, b: number): number {
  * back down 4×4 per pixel from public/enhanced-ai/_panel/img04.webp. Regenerate it the same
  * way if UNDO_U or the AI tier's U placement moves.
  */
-const U_INK_X = 8;
+const U_INK_X = 4;
 const U_INK: readonly string[] = [
   '00069502bea',
   '008ff605ff9',
@@ -170,6 +170,9 @@ function letterCells(images: readonly Uint8Array[], palette: Uint8Array): Cell[]
   // At nine rows high a single sample can miss a stroke. Trace a 4×4 grid per pixel
   // back through the lean, scale and rotation, so we only resample the stone once.
   function sample(x: number, y: number): number {
+    return Math.max(stone(x, y), stone(x - n.bold, y));
+  }
+  function stone(x: number, y: number): number {
     const dx = x - left - n.lean * (N_H - y);
     if (dx < 0 || dx >= n.w * scale) return 0;
     const rx = n.left + dx / scale, ry = n.top + trim + y / scale;
@@ -179,7 +182,7 @@ function letterCells(images: readonly Uint8Array[], palette: Uint8Array): Cell[]
     return cornerCover(palette[i]!, palette[i + 1]!, palette[i + 2]!);
   }
   for (let y = 0; y < N_H; y++) {
-    for (let x = Math.floor(left); x < n.right; x++) {
+    for (let x = Math.floor(left); x < n.right + n.bold; x++) {
       let cover = 0;
       for (let j = 0; j < 4; j++) {
         for (let k = 0; k < 4; k++) {

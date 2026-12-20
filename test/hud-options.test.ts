@@ -63,8 +63,8 @@ describe('control-panel hit-testing (oblmysi, Uovl.pas)', () => {
     const rows = new Set<number>();
     normal.forEach((px, i) => {
       if (px === plain[i]) return;
-      expect(i % PANEL_W).toBeGreaterThanOrEqual(17);
-      expect(i % PANEL_W).toBeLessThan(29);
+      expect(i % PANEL_W).toBeGreaterThanOrEqual(13);
+      expect(i % PANEL_W).toBeLessThan(26);
       rows.add(Math.floor(i / PANEL_W));
     });
     expect([...rows]).toEqual([304, 305, 306, 307, 308, 309, 310, 311, 312, 313]);

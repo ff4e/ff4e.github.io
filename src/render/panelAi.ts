@@ -59,7 +59,7 @@ const AI_LETTER_TOP = 304.5;
 const AI_LETTER_H = 9.25;
 /** MUSIC's U shrinks less across than down, to keep the buttons' stroke weight. */
 const AI_U_W = UNDO_U.w * 0.9;
-const AI_U_X = 8.1;
+const AI_U_X = 4.1;
 /** The corner's N stands this much lower than U, onto D's and O's feet. */
 const AI_N_DROP = 0.75;
 
@@ -228,7 +228,7 @@ export class AiPanel {
     ctx.setTransform(1, 0, -n.lean, 1, n.lean * (top + h), 0);
     const glyph = createScratchCanvas();
     const gc = glyph.getContext('2d')!;
-    const place = (cover: typeof letterCover, x: number, w: number, gh = h, drop = 0) => {
+    const place = (cover: typeof letterCover, x: number, w: number, gh = h, drop = 0, bold = 0) => {
       const px = gc.getImageData(0, 0, glyph.width, glyph.height);
       const d = px.data;
       for (let i = 0; i < d.length; i += 4) {
@@ -240,6 +240,7 @@ export class AiPanel {
       }
       gc.putImageData(px, 0, 0);
       ctx.drawImage(glyph, x, top + h - gh + drop, w, gh);
+      if (bold) ctx.drawImage(glyph, x + bold, top + h - gh + drop, w, gh);
     };
     glyph.width = u.w * S;
     glyph.height = AI_LABEL_H * S;
@@ -255,7 +256,7 @@ export class AiPanel {
     gc.drawImage(this.images[n.img]!, -Math.round(n.cx * S), -Math.round(n.cy * S));
     const nh = h * n.grow;
     const w = Math.round(n.w * nh / n.h);
-    place(cornerCover, Math.round(n.right * S) - w - Math.ceil(n.lean * nh), w, nh, AI_N_DROP * S);
+    place(cornerCover, Math.round(n.right * S) - w - Math.ceil(n.lean * nh), w, nh, AI_N_DROP * S, n.bold * S);
     return out;
   }
 
