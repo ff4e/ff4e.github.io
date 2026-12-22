@@ -57,6 +57,7 @@
     "build-room-algo": "node tools/build-room-algo.mjs",
     "build-room-contest": "node tools/build-room-contest.mjs",
     "studio": "node tools/studio/server.mjs",
+    "studio:lines": "tsx tools/lines-studio/server.ts",
     "vo": "tsx tools/voiceover/vo.ts",
     "build:voices-en": "ls tools/voiceover/script | sed -n 's/\\.json$//p' | xargs -P 4 -n 10 tsx tools/voiceover/vo.ts pack",
     "crop-help": "tsx tools/crop-help-diagrams.ts"

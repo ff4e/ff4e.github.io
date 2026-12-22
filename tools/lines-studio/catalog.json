@@ -1,0 +1,5563 @@
+{
+ "rooms": {
+  "PRVNI": [
+   {
+    "id": "1st-m-proc",
+    "when": "idle fish: the tutorial begins",
+    "openers": [
+     "1st-m-proc"
+    ],
+    "lines": [
+     "1st-m-proc",
+     "1st-m-hej",
+     "1st-v-navod1",
+     "1st-m-navod2",
+     "1st-v-navod3",
+     "1st-m-navod4",
+     "1st-v-navod5",
+     "1st-m-navod6",
+     "1st-v-navod7",
+     "1st-m-navod8",
+     "1st-v-davej",
+     "1st-m-nechtoho",
+     "1st-v-takdobre"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 40,
+    "back": 37,
+    "repeats": 15
+   },
+   {
+    "id": "1st-m-hej",
+    "when": "timer: the tutorial begins",
+    "openers": [
+     "1st-m-hej"
+    ],
+    "lines": [
+     "1st-m-hej",
+     "1st-v-navod1",
+     "1st-m-navod2",
+     "1st-v-navod3",
+     "1st-m-navod4",
+     "1st-v-navod5",
+     "1st-m-navod6",
+     "1st-v-navod7",
+     "1st-m-navod8",
+     "1st-v-davej",
+     "1st-m-nechtoho",
+     "1st-v-takdobre"
+    ],
+    "variants": "none",
+    "undone": 40,
+    "back": 7,
+    "repeats": 1
+   },
+   {
+    "id": "1st-m-neprojedu",
+    "when": "little fish at the cylinder",
+    "openers": [
+     "1st-m-neprojedu"
+    ],
+    "lines": [
+     "1st-m-neprojedu"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-m-nepohnu",
+    "when": "little fish tries to push the cylinder",
+    "openers": [
+     "1st-m-nepohnu"
+    ],
+    "lines": [
+     "1st-m-nepohnu"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-v-takukaz",
+    "when": "big fish pushes it for her",
+    "openers": [
+     "1st-v-takukaz"
+    ],
+    "lines": [
+     "1st-v-takukaz"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-m-hmmm",
+    "when": "the cylinder has moved left",
+    "openers": [
+     "1st-m-hmmm"
+    ],
+    "lines": [
+     "1st-m-hmmm"
+    ],
+    "variants": "none",
+    "undone": 18,
+    "back": 10,
+    "repeats": 10
+   },
+   {
+    "id": "1st-v-nemuzu",
+    "when": "big fish stuck at the chair",
+    "openers": [
+     "1st-v-nemuzu",
+     "1st-v-posunout"
+    ],
+    "lines": [
+     "1st-v-nemuzu",
+     "1st-v-posunout",
+     "1st-v-pribral"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-m-pokud",
+    "when": "the cylinder closes the little fish in",
+    "openers": [
+     "1st-m-pokud"
+    ],
+    "lines": [
+     "1st-m-pokud",
+     "1st-v-znovu",
+     "1st-m-backspace",
+     "1st-v-jedno",
+     "1st-v-najit"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-v-chyba",
+    "when": "little fish has left and the big one is stuck",
+    "openers": [
+     "1st-v-chyba"
+    ],
+    "lines": [
+     "1st-v-chyba",
+     "1st-v-nedostanu",
+     "1st-v-stiskni",
+     "1st-m-backspace",
+     "1st-v-jedno",
+     "1st-v-najit"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "1st-x-ocel",
+    "when": "the steel cylinder itself speaks when moved",
+    "openers": [
+     "1st-x-ocel"
+    ],
+    "lines": [
+     "1st-x-ocel"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 63,
+    "back": 54,
+    "repeats": 54
+   }
+  ],
+  "KUFRIK": [
+   {
+    "id": "kuf-v-doprace",
+    "when": "the briefcase film has ended",
+    "openers": [
+     "kuf-v-doprace",
+     "kuf-v-dotoho"
+    ],
+    "lines": [
+     "kuf-v-doprace",
+     "kuf-v-dotoho",
+     "kuf-m-ven",
+     "kuf-v-ukol"
+    ],
+    "variants": "other words",
+    "undone": 15,
+    "back": 13,
+    "repeats": 8
+   },
+   {
+    "id": "kuf-v-jeste",
+    "when": "a while after that",
+    "openers": [
+     "kuf-v-jeste"
+    ],
+    "lines": [
+     "kuf-v-jeste",
+     "kuf-m-disk",
+     "kuf-v-restart",
+     "kuf-m-pravda"
+    ],
+    "variants": "length",
+    "undone": 8,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "kuf-m-dodilny",
+    "when": "a fish swims to the bottom",
+    "openers": [
+     "kuf-m-dodilny"
+    ],
+    "lines": [
+     "kuf-m-dodilny",
+     "kuf-v-napad"
+    ],
+    "variants": "none",
+    "undone": 12,
+    "back": 8,
+    "repeats": 7
+   },
+   {
+    "id": "kuf-m-nezvednu",
+    "when": "little fish stands under the steel",
+    "openers": [
+     "kuf-m-nezvednu"
+    ],
+    "lines": [
+     "kuf-m-nezvednu"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kuf-m-kousek",
+    "when": "the steel is lifted",
+    "openers": [
+     "kuf-m-kousek"
+    ],
+    "lines": [
+     "kuf-m-kousek"
+    ],
+    "variants": "none",
+    "undone": 13,
+    "back": 8,
+    "repeats": 8
+   }
+  ],
+  "PRAVIDLA": [
+   {
+    "id": "pra-v-klesnout",
+    "when": "big fish right under the plate",
+    "openers": [
+     "pra-v-klesnout"
+    ],
+    "lines": [
+     "pra-v-klesnout"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-v-nahore",
+    "when": "the plate, the snail and the big fish are at the bottom",
+    "openers": [
+     "pra-v-nahore"
+    ],
+    "lines": [
+     "pra-v-nahore"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "pra-m-nepohnu",
+    "when": "little fish stands at the steel cylinder",
+    "openers": [
+     "pra-m-nepohnu"
+    ],
+    "lines": [
+     "pra-m-nepohnu"
+    ],
+    "variants": "none",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-m-zpatky",
+    "when": "big fish under the axe",
+    "openers": [
+     "pra-m-zpatky"
+    ],
+    "lines": [
+     "pra-m-zpatky"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "pra-v-problem",
+    "when": "the axe has fallen",
+    "openers": [
+     "pra-v-problem"
+    ],
+    "lines": [
+     "pra-v-problem",
+     "pra-m-reseni"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "pra-v-zapeklita",
+    "when": "a fish next to the jam",
+    "openers": [
+     "pra-v-zapeklita"
+    ],
+    "lines": [
+     "pra-v-zapeklita",
+     "pra-m-vyrazit",
+     "pra-v-dobrynapad"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-v-vzit",
+    "when": "little fish under the axe, jam still away",
+    "openers": [
+     "pra-v-vzit"
+    ],
+    "lines": [
+     "pra-v-vzit",
+     "pra-m-prisun"
+    ],
+    "variants": "none",
+    "undone": 11,
+    "back": 5,
+    "repeats": 3
+   },
+   {
+    "id": "pra-m-chytit",
+    "when": "the axe has fallen the wrong way",
+    "openers": [
+     "pra-m-chytit"
+    ],
+    "lines": [
+     "pra-m-chytit",
+     "pra-v-spatne"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-v-spatne",
+    "when": "an object has fallen to the bottom right; the pot is about to lock the little fish in; the second cylinder is stuck",
+    "openers": [
+     "pra-v-spatne"
+    ],
+    "lines": [
+     "pra-v-spatne"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-v-ukladani",
+    "when": "both fish are on the right, above",
+    "openers": [
+     "pra-v-ukladani"
+    ],
+    "lines": [
+     "pra-v-ukladani"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "pra-m-uvazovat",
+    "when": "little fish in the middle passage, facing left",
+    "openers": [
+     "pra-m-uvazovat"
+    ],
+    "lines": [
+     "pra-m-uvazovat"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-m-pustis",
+    "when": "little fish below the held-up pot",
+    "openers": [
+     "pra-m-pustis"
+    ],
+    "lines": [
+     "pra-m-pustis"
+    ],
+    "variants": "none",
+    "undone": 11,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "pra-v-zavazis",
+    "when": "little fish in the way of the pot",
+    "openers": [
+     "pra-v-zavazis"
+    ],
+    "lines": [
+     "pra-v-zavazis"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-m-strach",
+    "when": "little fish on the right below the pot",
+    "openers": [
+     "pra-m-strach"
+    ],
+    "lines": [
+     "pra-m-strach",
+     "pra-v-prekvapit"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pra-m-kniha",
+    "when": "little fish gets to the top",
+    "openers": [
+     "pra-m-kniha"
+    ],
+    "lines": [
+     "pra-m-kniha",
+     "pra-v-valec",
+     "pra-m-jakudelat",
+     "pra-v-nezapomen"
+    ],
+    "variants": "none",
+    "undone": 13,
+    "back": 5,
+    "repeats": 4
+   },
+   {
+    "id": "pra-v-nezapomen",
+    "when": "timer, while the book is in place",
+    "openers": [
+     "pra-v-nezapomen",
+     "pra-v-objet"
+    ],
+    "lines": [
+     "pra-v-nezapomen",
+     "pra-v-objet",
+     "pra-m-neradit"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 37,
+    "back": 28,
+    "repeats": 24
+   },
+   {
+    "id": "pra-m-stava",
+    "when": "the candle has fallen into the trap",
+    "openers": [
+     "pra-m-stava"
+    ],
+    "lines": [
+     "pra-m-stava",
+     "pra-v-dopredu",
+     "pra-m-restart"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "VRAK": [
+   {
+    "id": "vrak-v-nevejdu0",
+    "when": "timer, or big fish at the bookcase",
+    "openers": [
+     "vrak-v-nevejdu0",
+     "vrak-v-nevejdu1",
+     "vrak-m-kupovat0",
+     "vrak-m-kupovat1"
+    ],
+    "lines": [
+     "vrak-v-nevejdu0",
+     "vrak-v-nevejdu1",
+     "vrak-m-kupovat0",
+     "vrak-m-kupovat1",
+     "vrak-m-naco",
+     "vrak-m-knihy0",
+     "vrak-m-knihy1",
+     "vrak-m-knihy2",
+     "vrak-m-knihy3",
+     "vrak-m-knihy4",
+     "vrak-m-knihy5",
+     "vrak-m-knihy6",
+     "vrak-v-vyhodit",
+     "vrak-v-knihy0",
+     "vrak-v-knihy1",
+     "vrak-v-knihy2",
+     "vrak-v-knihy3",
+     "vrak-v-knihy4",
+     "vrak-m-pohadky"
+    ],
+    "variants": "other words",
+    "undone": 10,
+    "back": 9,
+    "repeats": 0
+   },
+   {
+    "id": "vrak-v-policky",
+    "when": "timer",
+    "openers": [
+     "vrak-v-policky",
+     "vrak-m-predmety"
+    ],
+    "lines": [
+     "vrak-v-policky",
+     "vrak-m-predmety"
+    ],
+    "variants": "other words",
+    "undone": 14,
+    "back": 10,
+    "repeats": 4
+   },
+   {
+    "id": "vrak-m-cteni0",
+    "when": "big fish at the bookcase after the book talk",
+    "openers": [
+     "vrak-m-cteni0",
+     "vrak-m-cteni1",
+     "vrak-m-cteni2"
+    ],
+    "lines": [
+     "vrak-m-cteni0",
+     "vrak-m-cteni1",
+     "vrak-m-cteni2"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "vrak-m-ostnatec",
+    "when": "little fish near the spiny snail",
+    "openers": [
+     "vrak-m-ostnatec"
+    ],
+    "lines": [
+     "vrak-m-ostnatec"
+    ],
+    "variants": "none",
+    "undone": 20,
+    "back": 19,
+    "repeats": 19
+   },
+   {
+    "id": "vrak-m-zivocich",
+    "when": "the snail blocks the little fish",
+    "openers": [
+     "vrak-m-zivocich"
+    ],
+    "lines": [
+     "vrak-m-zivocich"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "vrak-v-potvurka",
+    "when": "the snail blocks the big fish",
+    "openers": [
+     "vrak-v-potvurka"
+    ],
+    "lines": [
+     "vrak-v-potvurka"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "vrak-v-snek",
+    "when": "the snail is at the bottom left",
+    "openers": [
+     "vrak-v-snek"
+    ],
+    "lines": [
+     "vrak-v-snek",
+     "vrak-m-ocel",
+     "vrak-m-restart"
+    ],
+    "variants": "none",
+    "undone": 19,
+    "back": 18,
+    "repeats": 18
+   },
+   {
+    "id": "vrak-m-restart",
+    "when": "the snail is out of reach",
+    "openers": [
+     "vrak-m-restart"
+    ],
+    "lines": [
+     "vrak-m-restart"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "SCHODY": [
+   {
+    "id": "sch-m-moc0",
+    "when": "the snail shell is pushed far right",
+    "openers": [
+     "sch-m-moc0",
+     "sch-m-moc1",
+     "sch-m-moc2"
+    ],
+    "lines": [
+     "sch-m-moc0",
+     "sch-m-moc1",
+     "sch-m-moc2"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "sch-v-setkani",
+    "when": "the shell reaches the landing",
+    "openers": [
+     "sch-v-setkani"
+    ],
+    "lines": [
+     "sch-v-setkani"
+    ],
+    "variants": "none",
+    "undone": 12,
+    "back": 9,
+    "repeats": 9
+   }
+  ],
+  "KOSTE": [
+   {
+    "id": "kos-m-zamet0",
+    "when": "the broom is at the bottom",
+    "openers": [
+     "kos-m-zamet0",
+     "kos-m-zamet1",
+     "kos-m-zamet2",
+     "kos-m-zamet3"
+    ],
+    "lines": [
+     "kos-m-zamet0",
+     "kos-m-zamet1",
+     "kos-m-zamet2",
+     "kos-m-zamet3"
+    ],
+    "variants": "other words",
+    "undone": 13,
+    "back": 6,
+    "repeats": 0
+   }
+  ],
+  "UTES": [
+   {
+    "id": "uts-m-otresy",
+    "when": "little fish at the cave-in",
+    "openers": [
+     "uts-m-otresy"
+    ],
+    "lines": [
+     "uts-m-otresy"
+    ],
+    "variants": "length",
+    "undone": 17,
+    "back": 16,
+    "repeats": 16
+   },
+   {
+    "id": "uts-v-projet0",
+    "when": "big fish at the cave-in",
+    "openers": [
+     "uts-v-projet0",
+     "uts-v-projet1"
+    ],
+    "lines": [
+     "uts-v-projet0",
+     "uts-v-projet1"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "uts-m-lastura",
+    "when": "the shell is in the left corner",
+    "openers": [
+     "uts-m-lastura"
+    ],
+    "lines": [
+     "uts-m-lastura"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "uts-m-snek",
+    "when": "a snail lies on the mattress",
+    "openers": [
+     "uts-m-snek"
+    ],
+    "lines": [
+     "uts-m-snek"
+    ],
+    "variants": "none",
+    "undone": 25,
+    "back": 18,
+    "repeats": 18
+   },
+   {
+    "id": "uts-m-nezvedneme",
+    "when": "a snail has fallen to the bottom",
+    "openers": [
+     "uts-m-nezvedneme"
+    ],
+    "lines": [
+     "uts-m-nezvedneme"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "uts-v-konecne",
+    "when": "a snail is behind the door",
+    "openers": [
+     "uts-v-konecne"
+    ],
+    "lines": [
+     "uts-v-konecne",
+     "uts-m-chudak"
+    ],
+    "variants": "length",
+    "undone": 14,
+    "back": 9,
+    "repeats": 9
+   },
+   {
+    "id": "uts-m-chudak",
+    "when": "a snail is pushed",
+    "openers": [
+     "uts-m-chudak"
+    ],
+    "lines": [
+     "uts-m-chudak"
+    ],
+    "variants": "none",
+    "undone": 15,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "uts-v-poradi",
+    "when": "the snails have changed places",
+    "openers": [
+     "uts-v-poradi"
+    ],
+    "lines": [
+     "uts-v-poradi"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "uts-m-matrace",
+    "when": "little fish at the mattress",
+    "openers": [
+     "uts-m-matrace"
+    ],
+    "lines": [
+     "uts-m-matrace"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 7,
+    "repeats": 7
+   },
+   {
+    "id": "uts-v-sam",
+    "when": "little fish is out, the shell in the way",
+    "openers": [
+     "uts-v-sam"
+    ],
+    "lines": [
+     "uts-v-sam"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "WC": [
+   {
+    "id": "wc-m-vlezt",
+    "when": "little fish swims to the bottom",
+    "openers": [
+     "wc-m-vlezt"
+    ],
+    "lines": [
+     "wc-m-vlezt"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "wc-m-prasecinky",
+    "when": "timer: the second conversation (the first is the opening)",
+    "openers": [
+     "wc-m-prasecinky",
+     "wc-m-hrbitov",
+     "wc-v-oblibene"
+    ],
+    "lines": [
+     "wc-m-prasecinky",
+     "wc-m-hrbitov",
+     "wc-v-oblibene",
+     "wc-v-hygiena",
+     "wc-v-coze",
+     "wc-m-nevis",
+     "wc-m-coze",
+     "wc-v-neznas",
+     "wc-m-sochar",
+     "wc-v-zmatek"
+    ],
+    "variants": "other words",
+    "undone": 25,
+    "back": 21,
+    "repeats": 2
+   }
+  ],
+  "ZRC": [
+   {
+    "id": "zr-m-takfajn",
+    "when": "big fish has left",
+    "openers": [
+     "zr-m-takfajn",
+     "zr-m-tojeon",
+     "zr-m-pockej"
+    ],
+    "lines": [
+     "zr-m-takfajn",
+     "zr-m-tojeon",
+     "zr-m-pockej"
+    ],
+    "variants": "other words",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zr-v-vzdyt",
+    "when": "the little fish was crushed after the warning",
+    "openers": [
+     "zr-v-vzdyt"
+    ],
+    "lines": [
+     "zr-v-vzdyt"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zr-v-opatrne",
+    "when": "little fish turns towards the bottle",
+    "openers": [
+     "zr-v-opatrne"
+    ],
+    "lines": [
+     "zr-v-opatrne"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zr-v-hej",
+    "when": "timer after the start",
+    "openers": [
+     "zr-v-hej",
+     "zr-v-halo",
+     "zr-v-jetunekdo"
+    ],
+    "lines": [
+     "zr-v-hej",
+     "zr-v-halo",
+     "zr-v-jetunekdo",
+     "zr-m-nervi",
+     "zr-m-nepovykuj",
+     "zr-m-tadyjsem"
+    ],
+    "variants": "other words",
+    "undone": 17,
+    "back": 13,
+    "repeats": 1
+   },
+   {
+    "id": "zr-m-obliceje",
+    "when": "the big fish has pulled faces for a while",
+    "openers": [
+     "zr-m-obliceje",
+     "zr-m-prestan"
+    ],
+    "lines": [
+     "zr-m-obliceje",
+     "zr-m-prestan"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 4,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "zr-m-komu",
+    "when": "the periscope looks at them",
+    "openers": [
+     "zr-m-komu"
+    ],
+    "lines": [
+     "zr-m-komu",
+     "zr-v-nevim"
+    ],
+    "variants": "none",
+    "undone": 27,
+    "back": 24,
+    "repeats": 22
+   }
+  ],
+  "PARTY1": [
+   {
+    "id": "pt1-m-kostlivec",
+    "when": "the skeleton guests can be seen on the steamer",
+    "openers": [
+     "pt1-m-kostlivec"
+    ],
+    "lines": [
+     "pt1-m-kostlivec"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 8,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pt1-m-vylezt0",
+    "when": "a passenger is in the window",
+    "openers": [
+     "pt1-m-vylezt0",
+     "pt1-m-vylezt1",
+     "pt1-m-vylezt2"
+    ],
+    "lines": [
+     "pt1-m-vylezt0",
+     "pt1-m-vylezt1",
+     "pt1-m-vylezt2",
+     "pt1-v-pryc0",
+     "pt1-v-pryc1"
+    ],
+    "variants": "other words",
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pt1-v-valec",
+    "when": "the roller blocks the way",
+    "openers": [
+     "pt1-v-valec"
+    ],
+    "lines": [
+     "pt1-v-valec",
+     "pt1-m-nemuzu"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 8,
+    "repeats": 5
+   },
+   {
+    "id": "pt1-v-pozor",
+    "when": "a glass is about to spill",
+    "openers": [
+     "pt1-v-pozor"
+    ],
+    "lines": [
+     "pt1-v-pozor"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 3,
+    "repeats": 3
+   }
+  ],
+  "DEUTSCHE": [
+   {
+    "id": "deu-v-radsi",
+    "when": "little fish near the elk: the elk speaks",
+    "openers": [
+     "deu-v-radsi",
+     "deu-m-zvlastni"
+    ],
+    "lines": [
+     "deu-v-radsi",
+     "deu-m-zvlastni",
+     "deu-l-pozalsta",
+     "deu-p-schnell",
+     "deu-v-slysel",
+     "deu-l-los"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "POTOPENA": [
+   {
+    "id": "pot-v-lod",
+    "when": "right after the opening",
+    "openers": [
+     "pot-v-lod"
+    ],
+    "lines": [
+     "pot-v-lod",
+     "pot-m-soud",
+     "pot-v-jmeno"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 5,
+    "repeats": 3
+   },
+   {
+    "id": "pot-v-nehnu",
+    "when": "big fish stopped by the steel",
+    "openers": [
+     "pot-v-nehnu",
+     "pot-v-trub"
+    ],
+    "lines": [
+     "pot-v-nehnu",
+     "pot-v-trub",
+     "pot-m-nezb",
+     "pot-m-dovn"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pot-m-zatuch",
+    "when": "little fish swims below",
+    "openers": [
+     "pot-m-zatuch",
+     "pot-m-moc"
+    ],
+    "lines": [
+     "pot-m-zatuch",
+     "pot-m-moc",
+     "pot-v-plav"
+    ],
+    "variants": "other words",
+    "undone": 22,
+    "back": 19,
+    "repeats": 11
+   },
+   {
+    "id": "pot-v-nikdo",
+    "when": "big fish swims below",
+    "openers": [
+     "pot-v-nikdo"
+    ],
+    "lines": [
+     "pot-v-nikdo"
+    ],
+    "variants": "none",
+    "undone": 14,
+    "back": 10,
+    "repeats": 10
+   },
+   {
+    "id": "pot-m-vidis",
+    "when": "big fish near the bottom, facing right",
+    "openers": [
+     "pot-m-vidis",
+     "pot-v-ponur"
+    ],
+    "lines": [
+     "pot-m-vidis",
+     "pot-v-ponur",
+     "pot-v-vidim",
+     "pot-m-hnil"
+    ],
+    "variants": "other words",
+    "undone": 15,
+    "back": 9,
+    "repeats": 8
+   }
+  ],
+  "LETADLO": [
+   {
+    "id": "let-v-oko",
+    "when": "the eye is moved to the right",
+    "openers": [
+     "let-v-oko"
+    ],
+    "lines": [
+     "let-v-oko",
+     "let-m-oko"
+    ],
+    "variants": "none",
+    "undone": 13,
+    "back": 12,
+    "repeats": 9
+   },
+   {
+    "id": "let-m-sedadlo",
+    "when": "little fish pushes a seat",
+    "openers": [
+     "let-m-sedadlo"
+    ],
+    "lines": [
+     "let-m-sedadlo",
+     "let-v-budrada"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 14,
+    "back": 8,
+    "repeats": 6
+   }
+  ],
+  "BATYSKAF": [
+   {
+    "id": "bat-p-0",
+    "when": "a ringing phone is lifted",
+    "openers": [
+     "bat-p-0",
+     "bat-p-1",
+     "bat-p-2",
+     "bat-p-3",
+     "bat-p-5",
+     "bat-p-4",
+     "bat-p-zhov0",
+     "bat-p-zhov1"
+    ],
+    "lines": [
+     "bat-p-0",
+     "bat-p-1",
+     "bat-p-2",
+     "bat-p-3",
+     "bat-p-5",
+     "bat-p-4",
+     "bat-p-zhov0",
+     "bat-p-zhov1"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 32,
+    "back": 21,
+    "repeats": 3
+   },
+   {
+    "id": "bat-m-mikro",
+    "when": "little fish moves the microscope",
+    "openers": [
+     "bat-m-mikro"
+    ],
+    "lines": [
+     "bat-m-mikro"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 10,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bat-m-sluch",
+    "when": "the phone handset ends up out of reach",
+    "openers": [
+     "bat-m-sluch"
+    ],
+    "lines": [
+     "bat-m-sluch"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bat-v-klid",
+    "when": "timer, once the phone is quiet",
+    "openers": [
+     "bat-v-klid"
+    ],
+    "lines": [
+     "bat-v-klid"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "SVATBA": [
+   {
+    "id": "sv-m-tank",
+    "when": "timer: the tank",
+    "openers": [
+     "sv-m-tank"
+    ],
+    "lines": [
+     "sv-m-tank",
+     "sv-v-obojzivelny",
+     "sv-m-kecy",
+     "sv-v-proc",
+     "sv-v-potopena",
+     "sv-m-pravdepodob"
+    ],
+    "variants": "none",
+    "undone": 12,
+    "back": 12,
+    "repeats": 7
+   },
+   {
+    "id": "sv-m-munice",
+    "when": "little fish near the ammunition",
+    "openers": [
+     "sv-m-munice"
+    ],
+    "lines": [
+     "sv-m-munice",
+     "sv-v-nevim"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "sv-v-zebrik",
+    "when": "big fish near the ladder",
+    "openers": [
+     "sv-v-zebrik"
+    ],
+    "lines": [
+     "sv-v-zebrik",
+     "sv-m-ven",
+     "sv-v-ucpat"
+    ],
+    "variants": "none",
+    "undone": 2,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "DRAKAR": [
+   {
+    "id": "dr1-m-dlouho",
+    "when": "roll-call at the start; repeats only after undoing a death",
+    "openers": [
+     "dr1-m-dlouho"
+    ],
+    "lines": [
+     "dr1-m-dlouho",
+     "dr1-v-urcite",
+     "dr1-v-olaf",
+     "dr1-v-leif",
+     "dr1-v-harold",
+     "dr1-v-snorr",
+     "dr1-v-thorson",
+     "dr1-x-erik"
+    ],
+    "variants": "length",
+    "undone": 5,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "dr-m-podivej",
+    "when": "the crew's dog barks for the first time",
+    "openers": [
+     "dr-m-podivej"
+    ],
+    "lines": [
+     "dr-m-podivej",
+     "dr-m-nedycha",
+     "dr-v-napsa",
+     "dr-v-nato"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 8,
+    "back": 3,
+    "repeats": 0
+   }
+  ],
+  "PARTY2": [
+   {
+    "id": "pt2-m-piknik0",
+    "when": "countdown of passenger appearances",
+    "openers": [
+     "pt2-m-piknik0",
+     "pt2-m-piknik1",
+     "pt2-m-piknik2",
+     "pt2-m-piknik3"
+    ],
+    "lines": [
+     "pt2-m-piknik0",
+     "pt2-m-piknik1",
+     "pt2-m-piknik2",
+     "pt2-m-piknik3"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 33,
+    "back": 28,
+    "repeats": 14
+   },
+   {
+    "id": "pt2-v-unaveni0",
+    "when": "countdown of passenger appearances",
+    "openers": [
+     "pt2-v-unaveni0",
+     "pt2-v-unaveni1"
+    ],
+    "lines": [
+     "pt2-v-unaveni0",
+     "pt2-v-unaveni1"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 28,
+    "back": 28,
+    "repeats": 19
+   },
+   {
+    "id": "pt2-v-nemohou0",
+    "when": "countdown of passenger appearances",
+    "openers": [
+     "pt2-v-nemohou0",
+     "pt2-v-nemohou1"
+    ],
+    "lines": [
+     "pt2-v-nemohou0",
+     "pt2-v-nemohou1"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 29,
+    "back": 25,
+    "repeats": 19
+   },
+   {
+    "id": "pt2-v-minule0",
+    "when": "the steel is on the right",
+    "openers": [
+     "pt2-v-minule0",
+     "pt2-v-minule1"
+    ],
+    "lines": [
+     "pt2-v-minule0",
+     "pt2-v-minule1"
+    ],
+    "variants": "other words",
+    "undone": 10,
+    "back": 7,
+    "repeats": 1
+   }
+  ],
+  "LODE": [
+   {
+    "id": "lod-m-costim",
+    "when": "timer: the fish wonder about the game",
+    "openers": [
+     "lod-m-costim"
+    ],
+    "lines": [
+     "lod-m-costim",
+     "lod-v-internovat",
+     "lod-m-co",
+     "lod-v-cvok",
+     "lod-m-oba",
+     "lod-v-golf",
+     "lod-m-jednoho",
+     "lod-v-koho",
+     "lod-m-zluty",
+     "lod-m-modry",
+     "lod-m-hrac",
+     "lod-v-hrac"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 4,
+    "back": 2,
+    "repeats": 0
+   }
+  ],
+  "ZDVIZ1": [
+   {
+    "id": "zd1-m-last",
+    "when": "little fish looks at the shell",
+    "openers": [
+     "zd1-m-last",
+     "zd1-m-poved"
+    ],
+    "lines": [
+     "zd1-m-last",
+     "zd1-m-poved",
+     "zd1-v-talis",
+     "zd1-v-styd"
+    ],
+    "variants": "other words",
+    "rare": true,
+    "undone": 15,
+    "back": 5,
+    "repeats": 0
+   },
+   {
+    "id": "zd1-v-lebka",
+    "when": "big fish looks at the skull",
+    "openers": [
+     "zd1-v-lebka"
+    ],
+    "lines": [
+     "zd1-v-lebka",
+     "zd1-m-stejne"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 9,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zd1-m-cesta",
+    "when": "little fish has ridden the lift 3-17 times",
+    "openers": [
+     "zd1-m-cesta"
+    ],
+    "lines": [
+     "zd1-m-cesta"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zd1-v-krecek",
+    "when": "big fish has ridden the lift 10-59 times",
+    "openers": [
+     "zd1-v-krecek"
+    ],
+    "lines": [
+     "zd1-v-krecek",
+     "zd1-m-slap"
+    ],
+    "variants": "none",
+    "undone": 12,
+    "back": 7,
+    "repeats": 4
+   }
+  ],
+  "UFO": [
+   {
+    "id": "ufo-m-zvlastni",
+    "when": "the long cylinder has dropped, or a timer",
+    "openers": [
+     "ufo-m-zvlastni"
+    ],
+    "lines": [
+     "ufo-m-zvlastni",
+     "ufo-v-rikam",
+     "ufo-m-vidim"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 6,
+    "repeats": 5
+   },
+   {
+    "id": "ufo-v-dovnitr",
+    "when": "the long cylinder has dropped, or a timer",
+    "openers": [
+     "ufo-v-dovnitr"
+    ],
+    "lines": [
+     "ufo-v-dovnitr",
+     "ufo-m-tajemstvi",
+     "ufo-v-zjistit0",
+     "ufo-v-zjistit1",
+     "ufo-m-tady",
+     "ufo-m-nevim"
+    ],
+    "variants": "other words",
+    "undone": 7,
+    "back": 6,
+    "repeats": 0
+   }
+  ],
+  "SLOUPY": [
+   {
+    "id": "sl-m-sedi",
+    "when": "timer: the seated statue",
+    "openers": [
+     "sl-m-sedi"
+    ],
+    "lines": [
+     "sl-m-sedi",
+     "sl-v-feidios",
+     "sl-m-tehdy"
+    ],
+    "variants": "none",
+    "undone": 16,
+    "back": 14,
+    "repeats": 8
+   },
+   {
+    "id": "sl-v-nechme",
+    "when": "big fish on the move",
+    "openers": [
+     "sl-v-nechme"
+    ],
+    "lines": [
+     "sl-v-nechme"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "sl-v-opatrne",
+    "when": "little fish under the steel",
+    "openers": [
+     "sl-v-opatrne"
+    ],
+    "lines": [
+     "sl-v-opatrne"
+    ],
+    "variants": "none",
+    "undone": 9,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "sl-v-skoda",
+    "when": "the group of statues breaks",
+    "openers": [
+     "sl-v-skoda"
+    ],
+    "lines": [
+     "sl-v-skoda"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "sl-v-pust",
+    "when": "the lone column has been moved",
+    "openers": [
+     "sl-v-pust"
+    ],
+    "lines": [
+     "sl-v-pust"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "sl-m-jekot",
+    "when": "the seated statue falls",
+    "openers": [
+     "sl-m-jekot"
+    ],
+    "lines": [
+     "sl-m-jekot",
+     "sl-v-barbarka",
+     "sl-m-nelibila"
+    ],
+    "variants": "none",
+    "undone": 11,
+    "back": 6,
+    "repeats": 5
+   }
+  ],
+  "DIRY": [
+   {
+    "id": "dir-hs-uvod0",
+    "when": "timer: the statue's announcement and the fish's reaction",
+    "openers": [
+     "dir-hs-uvod0",
+     "dir-hs-uvod1",
+     "dir-hs-uvod2",
+     "dir-hs-uvod3",
+     "dir-hs-uvod4"
+    ],
+    "lines": [
+     "dir-hs-uvod0",
+     "dir-hs-uvod1",
+     "dir-hs-uvod2",
+     "dir-hs-uvod3",
+     "dir-hs-uvod4",
+     "dir-hs-konec0",
+     "dir-hs-konec1",
+     "dir-hs-konec2",
+     "dir-hs-konec3",
+     "dir-hs-konec4",
+     "dir-hs-konec5",
+     "dir-hs-konec6",
+     "dir-hs-konec7",
+     "dir-hs-konec8",
+     "dir-m-rada0",
+     "dir-m-rada1",
+     "dir-m-rada2",
+     "dir-m-rada3",
+     "dir-m-rada4",
+     "dir-v-rada0",
+     "dir-v-rada1",
+     "dir-v-rada2",
+     "dir-v-rada3",
+     "dir-v-rada4"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 94,
+    "back": 94,
+    "repeats": 24
+   }
+  ],
+  "PYRAMIDA": [
+   {
+    "id": "pyr-m-nudi",
+    "when": "little fish looks at the stela",
+    "openers": [
+     "pyr-m-nudi"
+    ],
+    "lines": [
+     "pyr-m-nudi",
+     "pyr-v-sark",
+     "pyr-m-comy",
+     "pyr-m-zkus",
+     "pyr-m-nic"
+    ],
+    "variants": "length",
+    "undone": 12,
+    "back": 9,
+    "repeats": 3
+   },
+   {
+    "id": "pyr-m-plaz",
+    "when": "little fish looks at the worm",
+    "openers": [
+     "pyr-m-plaz"
+    ],
+    "lines": [
+     "pyr-m-plaz",
+     "pyr-v-druha"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 33,
+    "back": 31,
+    "repeats": 27
+   },
+   {
+    "id": "pyr-v-sfing",
+    "when": "big fish pushes the pharaoh",
+    "openers": [
+     "pyr-v-sfing"
+    ],
+    "lines": [
+     "pyr-v-sfing"
+    ],
+    "variants": "none",
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pyr-m-dest",
+    "when": "a tablet falls",
+    "openers": [
+     "pyr-m-dest"
+    ],
+    "lines": [
+     "pyr-m-dest",
+     "pyr-v-sbohem"
+    ],
+    "variants": "none",
+    "undone": 15,
+    "back": 13,
+    "repeats": 9
+   }
+  ],
+  "VES": [
+   {
+    "id": "ves-m-krab",
+    "when": "random, while the amplifiers play",
+    "openers": [
+     "ves-m-krab"
+    ],
+    "lines": [
+     "ves-m-krab"
+    ],
+    "variants": "none",
+    "undone": 14,
+    "back": 14,
+    "repeats": 14
+   },
+   {
+    "id": "ves-v-veci",
+    "when": "random, while the amplifiers play",
+    "openers": [
+     "ves-v-veci",
+     "ves-v-vyp"
+    ],
+    "lines": [
+     "ves-v-veci",
+     "ves-v-vyp"
+    ],
+    "variants": "other words",
+    "undone": 9,
+    "back": 7,
+    "repeats": 2
+   },
+   {
+    "id": "ves-v-pokoj",
+    "when": "all three amplifiers are smashed",
+    "openers": [
+     "ves-v-pokoj"
+    ],
+    "lines": [
+     "ves-v-pokoj"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "ves-m-uz",
+    "when": "after the head's farewell",
+    "openers": [
+     "ves-m-uz"
+    ],
+    "lines": [
+     "ves-m-uz"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "ves-hs-papa",
+    "when": "the head's farewell",
+    "openers": [
+     "ves-hs-papa"
+    ],
+    "lines": [
+     "ves-hs-papa"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 4,
+    "repeats": 4
+   }
+  ],
+  "SECRET": [
+   {
+    "id": "sec-m-ven0",
+    "when": "the brick is pushed",
+    "openers": [
+     "sec-m-ven0",
+     "sec-m-ven1"
+    ],
+    "lines": [
+     "sec-m-ven0",
+     "sec-m-ven1"
+    ],
+    "variants": "other words",
+    "undone": 6,
+    "back": 3,
+    "repeats": 0
+   },
+   {
+    "id": "sec-m-balonky",
+    "when": "balloons have been pushed 40-60 times",
+    "openers": [
+     "sec-m-balonky"
+    ],
+    "lines": [
+     "sec-m-balonky"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "sec-v-mesto",
+    "when": "timer",
+    "openers": [
+     "sec-v-mesto"
+    ],
+    "lines": [
+     "sec-v-mesto"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "sec-m-krab",
+    "when": "timer",
+    "openers": [
+     "sec-m-krab"
+    ],
+    "lines": [
+     "sec-m-krab",
+     "sec-v-ktery",
+     "sec-m-dole0",
+     "sec-m-dole1",
+     "sec-v-normalni0",
+     "sec-v-normalni1"
+    ],
+    "variants": "other words",
+    "rare": true,
+    "undone": 6,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "sec-v-socha",
+    "when": "timer",
+    "openers": [
+     "sec-v-socha"
+    ],
+    "lines": [
+     "sec-v-socha",
+     "sec-m-situace"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 7,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "ZDVIZ2": [
+   {
+    "id": "zd2-v-vlevo",
+    "when": "the old man comes into view",
+    "openers": [
+     "zd2-v-vlevo"
+    ],
+    "lines": [
+     "zd2-v-vlevo",
+     "zd2-m-nevid0",
+     "zd2-m-nevid1"
+    ],
+    "variants": "other words",
+    "undone": 18,
+    "back": 17,
+    "repeats": 3
+   },
+   {
+    "id": "zd2-v-symbol",
+    "when": "after the talk about the old man",
+    "openers": [
+     "zd2-v-symbol"
+    ],
+    "lines": [
+     "zd2-v-symbol",
+     "zd2-m-douf"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 5,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "zd2-m-lebka",
+    "when": "little fish looks at the skull",
+    "openers": [
+     "zd2-m-lebka"
+    ],
+    "lines": [
+     "zd2-m-lebka"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 7,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "zd2-v-haml",
+    "when": "big fish looks at the skull",
+    "openers": [
+     "zd2-v-haml"
+    ],
+    "lines": [
+     "zd2-v-haml"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zd2-x-krik0",
+    "when": "the old man is pushed",
+    "openers": [
+     "zd2-x-krik0",
+     "zd2-x-krik1",
+     "zd2-x-ritual"
+    ],
+    "lines": [
+     "zd2-x-krik0",
+     "zd2-x-krik1",
+     "zd2-x-ritual"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 5,
+    "back": 4,
+    "repeats": 2
+   },
+   {
+    "id": "zd2-x-neklast",
+    "when": "little fish looks at the old man up close",
+    "openers": [
+     "zd2-x-neklast"
+    ],
+    "lines": [
+     "zd2-x-neklast"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 5,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zd2-x-necurat",
+    "when": "big fish looks at the old man up close",
+    "openers": [
+     "zd2-x-necurat"
+    ],
+    "lines": [
+     "zd2-x-necurat"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 6,
+    "back": 1,
+    "repeats": 1
+   }
+  ],
+  "SPUNT": [
+   {
+    "id": "cil-m-hlaska0",
+    "when": "a fish reaches the edge of the room",
+    "openers": [
+     "cil-m-hlaska0",
+     "cil-m-hlaska1",
+     "cil-m-hlaska2",
+     "cil-m-hlaska3",
+     "cil-v-hlaska0",
+     "cil-v-hlaska1",
+     "cil-v-hlaska2",
+     "cil-v-hlaska3"
+    ],
+    "lines": [
+     "cil-m-hlaska0",
+     "cil-m-hlaska1",
+     "cil-m-hlaska2",
+     "cil-m-hlaska3",
+     "cil-v-hlaska0",
+     "cil-v-hlaska1",
+     "cil-v-hlaska2",
+     "cil-v-hlaska3",
+     "sp-v-ven"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "sp-m-costim",
+    "when": "random, soon after the opening",
+    "openers": [
+     "sp-m-costim"
+    ],
+    "lines": [
+     "sp-m-costim",
+     "sp-v-vratit0",
+     "sp-m-vratit0",
+     "sp-v-vratit1",
+     "sp-m-vratit1",
+     "sp-m-kalet",
+     "sp-v-pocit",
+     "sp-m-potize",
+     "sp-v-vzit",
+     "sp-m-taky",
+     "sp-v-dotoho"
+    ],
+    "variants": "other words",
+    "undone": 6,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "sp-m-nechat",
+    "when": "timer",
+    "openers": [
+     "sp-m-nechat",
+     "sp-v-jedno"
+    ],
+    "lines": [
+     "sp-m-nechat",
+     "sp-v-jedno",
+     "sp-v-centrala",
+     "sp-m-vydrz"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 140,
+    "back": 134,
+    "repeats": 125
+   },
+   {
+    "id": "sp-m-spunt",
+    "when": "timer",
+    "openers": [
+     "sp-m-spunt"
+    ],
+    "lines": [
+     "sp-m-spunt",
+     "sp-v-co",
+     "sp-m-vymluva0",
+     "sp-m-vymluva1",
+     "sp-m-vymluva2",
+     "sp-m-vymluva3",
+     "sp-m-vymluva4",
+     "sp-v-nesmysl"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 64,
+    "back": 63,
+    "repeats": 38
+   }
+  ],
+  "RECYCLED": [
+   {
+    "id": "re-v-ocel",
+    "when": "big fish at the steel roller",
+    "openers": [
+     "re-v-ocel"
+    ],
+    "lines": [
+     "re-v-ocel"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "re-v-koraly0",
+    "when": "timer",
+    "openers": [
+     "re-v-koraly0",
+     "re-v-koraly1",
+     "re-m-libi0",
+     "re-m-libi1",
+     "re-m-libi2",
+     "re-v-pokoj"
+    ],
+    "lines": [
+     "re-v-koraly0",
+     "re-v-koraly1",
+     "re-m-libi0",
+     "re-m-libi1",
+     "re-m-libi2",
+     "re-v-pokoj"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 118,
+    "back": 108,
+    "repeats": 87
+   },
+   {
+    "id": "re-m-ahoj",
+    "when": "little fish near the crab",
+    "openers": [
+     "re-m-ahoj"
+    ],
+    "lines": [
+     "re-m-ahoj"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 41,
+    "back": 38,
+    "repeats": 38
+   },
+   {
+    "id": "re-k-budi",
+    "when": "a fish stays near the crab",
+    "openers": [
+     "re-k-budi"
+    ],
+    "lines": [
+     "re-k-budi",
+     "re-m-ahoj"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 41,
+    "back": 36,
+    "repeats": 36
+   },
+   {
+    "id": "re-k-au",
+    "when": "the crab has fallen",
+    "openers": [
+     "re-k-au"
+    ],
+    "lines": [
+     "re-k-au"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "re-k-nesahej",
+    "when": "the crab is pushed",
+    "openers": [
+     "re-k-nesahej"
+    ],
+    "lines": [
+     "re-k-nesahej"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 25,
+    "back": 18,
+    "repeats": 18
+   },
+   {
+    "id": "re-k-spim",
+    "when": "a fish stays near the crab for long",
+    "openers": [
+     "re-k-spim",
+     "re-k-otravujete"
+    ],
+    "lines": [
+     "re-k-spim",
+     "re-k-otravujete"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 13,
+    "back": 11,
+    "repeats": 7
+   },
+   {
+    "id": "re-m-uzitecny0",
+    "when": "a fish near the crab",
+    "openers": [
+     "re-m-uzitecny0",
+     "re-m-uzitecny1"
+    ],
+    "lines": [
+     "re-m-uzitecny0",
+     "re-m-uzitecny1",
+     "re-v-obejit",
+     "re-v-nech",
+     "re-v-nervozni"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 11,
+    "back": 8,
+    "repeats": 2
+   },
+   {
+    "id": "re-m-rozveselit",
+    "when": "the crab sleeps and has been talked about",
+    "openers": [
+     "re-m-rozveselit"
+    ],
+    "lines": [
+     "re-m-rozveselit",
+     "re-v-nevsimej"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 4,
+    "repeats": 4
+   }
+  ],
+  "BLUDISTE": [
+   {
+    "id": "bl-m-koral0",
+    "when": "the fly-trap plant is dragged",
+    "openers": [
+     "bl-m-koral0",
+     "bl-v-koral1",
+     "bl-m-visi",
+     "bl-v-nevim0",
+     "bl-v-nevim1"
+    ],
+    "lines": [
+     "bl-m-koral0",
+     "bl-v-koral1",
+     "bl-m-visi",
+     "bl-v-nevim0",
+     "bl-v-nevim1"
+    ],
+    "variants": "other words",
+    "undone": 19,
+    "back": 4,
+    "repeats": 1
+   },
+   {
+    "id": "bl-m-tvar",
+    "when": "the coral is up on the left",
+    "openers": [
+     "bl-m-tvar"
+    ],
+    "lines": [
+     "bl-m-tvar",
+     "bl-v-pestovany"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bl-m-snecku0",
+    "when": "little fish looks at the snail",
+    "openers": [
+     "bl-m-snecku0"
+    ],
+    "lines": [
+     "bl-m-snecku0",
+     "bl-v-dost0",
+     "bl-m-snecku1",
+     "bl-v-dost1",
+     "bl-m-snecku2",
+     "bl-v-dost2"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 7,
+    "back": 1,
+    "repeats": 1
+   }
+  ],
+  "NCP": [
+   {
+    "id": "ncp-v-sasanka",
+    "when": "little fish looks at the anemone",
+    "openers": [
+     "ncp-v-sasanka"
+    ],
+    "lines": [
+     "ncp-v-sasanka"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "ncp-m-nekoukej",
+    "when": "little fish looks at the seahorse",
+    "openers": [
+     "ncp-m-nekoukej"
+    ],
+    "lines": [
+     "ncp-m-nekoukej"
+    ],
+    "variants": "none",
+    "undone": 2,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "ncp-v-mekky",
+    "when": "a coral is pushed",
+    "openers": [
+     "ncp-v-mekky",
+     "ncp-m-tvrdy",
+     "ncp-m-komari"
+    ],
+    "lines": [
+     "ncp-v-mekky",
+     "ncp-m-tvrdy",
+     "ncp-m-komari",
+     "ncp-v-ceho",
+     "ncp-m-koraly"
+    ],
+    "variants": "other words",
+    "undone": 8,
+    "back": 5,
+    "repeats": 5
+   },
+   {
+    "id": "ncp-v-neprojedu",
+    "when": "big fish cannot get through at the bottom",
+    "openers": [
+     "ncp-v-neprojedu"
+    ],
+    "lines": [
+     "ncp-v-neprojedu"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "ncp-m-barvy",
+    "when": "random, rare",
+    "openers": [
+     "ncp-m-barvy"
+    ],
+    "lines": [
+     "ncp-m-barvy"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 6,
+    "repeats": 6
+   },
+   {
+    "id": "ncp-v-tak",
+    "when": "the roller reaches its place",
+    "openers": [
+     "ncp-v-tak"
+    ],
+    "lines": [
+     "ncp-v-tak",
+     "ncp-m-muzes"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "MIKRO": [
+   {
+    "id": "mik-v-sakra",
+    "when": "the roller falls into the way",
+    "openers": [
+     "mik-v-sakra",
+     "mik-v-projet"
+    ],
+    "lines": [
+     "mik-v-sakra",
+     "mik-v-projet"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "mik-m-proc",
+    "when": "little fish looks at the white fish as it peeps out",
+    "openers": [
+     "mik-m-proc"
+    ],
+    "lines": [
+     "mik-m-proc",
+     "mik-v-videt"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "mik-m-konik",
+    "when": "little fish next to the seahorse",
+    "openers": [
+     "mik-m-konik"
+    ],
+    "lines": [
+     "mik-m-konik"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "KORALY": [
+   {
+    "id": "kor-v-juchacka",
+    "when": "the octopus has finished its tune",
+    "openers": [
+     "kor-v-juchacka",
+     "kor-v-vali",
+     "kor-v-odvaz",
+     "kor-m-vsimlsis",
+     "kor-m-jinou",
+     "kor-m-neprehani",
+     "kor-m-lezekrkem",
+     "kor-v-lezekrkem",
+     "kor-v-kostice"
+    ],
+    "lines": [
+     "kor-v-juchacka",
+     "kor-v-vali",
+     "kor-v-odvaz",
+     "kor-m-vsimlsis",
+     "kor-m-jinou",
+     "kor-m-neprehani",
+     "kor-m-lezekrkem",
+     "kor-v-lezekrkem",
+     "kor-v-kostice",
+     "kor-m-hraje",
+     "kor-m-nachob",
+     "kor-v-avidelas",
+     "kor-m-tovis"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 81,
+    "back": 76,
+    "repeats": 40
+   },
+   {
+    "id": "kor-v-odsud",
+    "when": "big fish at the exit corridor",
+    "openers": [
+     "kor-v-odsud"
+    ],
+    "lines": [
+     "kor-v-odsud",
+     "kor-m-budesmuset"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kor-m-neniono",
+    "when": "the corridor gets blocked by an anemone",
+    "openers": [
+     "kor-m-neniono"
+    ],
+    "lines": [
+     "kor-m-neniono",
+     "kor-m-tudiru"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kor-m-dusi",
+    "when": "timer, six one-liners",
+    "openers": [
+     "kor-m-dusi",
+     "kor-m-pocit",
+     "kor-m-bizarni",
+     "kor-v-bermudy",
+     "kor-v-inteligentni",
+     "kor-v-jedovate"
+    ],
+    "lines": [
+     "kor-m-dusi",
+     "kor-m-pocit",
+     "kor-m-bizarni",
+     "kor-v-bermudy",
+     "kor-v-inteligentni",
+     "kor-v-jedovate"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 52,
+    "back": 41,
+    "repeats": 13
+   },
+   {
+    "id": "kor-v-podivej",
+    "when": "timer, 20-40 ticks after the start",
+    "openers": [
+     "kor-v-podivej",
+     "kor-m-podivej"
+    ],
+    "lines": [
+     "kor-v-podivej",
+     "kor-m-podivej",
+     "kor-m-vzdyt",
+     "kor-v-treba",
+     "kor-v-spitu",
+     "kor-m-avlada",
+     "kor-v-nicje",
+     "kor-m-pokud"
+    ],
+    "variants": "length",
+    "undone": 2,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "KANKAN": [
+   {
+    "id": "kan-v-proc",
+    "when": "the music has stopped",
+    "openers": [
+     "kan-v-proc"
+    ],
+    "lines": [
+     "kan-v-proc"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 5,
+    "back": 1,
+    "repeats": 1
+   }
+  ],
+  "JEDNICKY": [
+   {
+    "id": "jed-m-flakas",
+    "when": "little fish has made 300-1500 moves",
+    "openers": [
+     "jed-m-flakas"
+    ],
+    "lines": [
+     "jed-m-flakas",
+     "jed-v-uzivat0",
+     "jed-v-uzivat1"
+    ],
+    "variants": "other words",
+    "undone": 1,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "jed-m-perlorodka0",
+    "when": "little fish at the oyster, first plea",
+    "openers": [
+     "jed-m-perlorodka0"
+    ],
+    "lines": [
+     "jed-m-perlorodka0",
+     "jed-x-nedam"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 6,
+    "repeats": 5
+   },
+   {
+    "id": "jed-m-perlorodka1",
+    "when": "second plea, still there",
+    "openers": [
+     "jed-m-perlorodka1"
+    ],
+    "lines": [
+     "jed-m-perlorodka1",
+     "jed-x-nedam"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 6,
+    "repeats": 6
+   },
+   {
+    "id": "jed-m-perlorodka2",
+    "when": "third plea, still there",
+    "openers": [
+     "jed-m-perlorodka2"
+    ],
+    "lines": [
+     "jed-m-perlorodka2",
+     "jed-x-nedam"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 6,
+    "repeats": 6
+   },
+   {
+    "id": "jed-m-trubka",
+    "when": "timer after the \"slacker\" remark",
+    "openers": [
+     "jed-m-trubka"
+    ],
+    "lines": [
+     "jed-m-trubka"
+    ],
+    "variants": "none",
+    "undone": 2,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "jed-v-ocet",
+    "when": "timer",
+    "openers": [
+     "jed-v-ocet"
+    ],
+    "lines": [
+     "jed-v-ocet",
+     "jed-m-moc",
+     "jed-v-vzdelat"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "jed-v-poter",
+    "when": "timer",
+    "openers": [
+     "jed-v-poter"
+    ],
+    "lines": [
+     "jed-v-poter",
+     "jed-m-kulicka"
+    ],
+    "variants": "length",
+    "rare": true,
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "POCITAC": [
+   {
+    "id": "poc-v-nenajde",
+    "when": "big fish looks at the monitor",
+    "openers": [
+     "poc-v-nenajde"
+    ],
+    "lines": [
+     "poc-v-nenajde"
+    ],
+    "variants": "length",
+    "undone": 3,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "poc-m-myslis",
+    "when": "timer, two conversations in turn",
+    "openers": [
+     "poc-m-myslis",
+     "poc-v-napad"
+    ],
+    "lines": [
+     "poc-m-myslis",
+     "poc-v-napad",
+     "poc-v-multimed",
+     "poc-v-vyresil",
+     "poc-m-kcemu",
+     "poc-v-pssst",
+     "poc-m-mohlby",
+     "poc-v-stahni",
+     "poc-m-ukryta",
+     "poc-v-dira",
+     "poc-m-mechanika",
+     "poc-m-zezadu"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 51,
+    "back": 47,
+    "repeats": 24
+   },
+   {
+    "id": "poc-m-vyvrtka",
+    "when": "big fish under the drill",
+    "openers": [
+     "poc-m-vyvrtka"
+    ],
+    "lines": [
+     "poc-m-vyvrtka"
+    ],
+    "variants": "none",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "poc-m-kram",
+    "when": "the monitor or the computer is lifted",
+    "openers": [
+     "poc-m-kram"
+    ],
+    "lines": [
+     "poc-m-kram",
+     "poc-v-mono"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 2,
+    "repeats": 0
+   }
+  ],
+  "NOGROUND": [
+   {
+    "id": "nog-v-smetiste0",
+    "when": "timer",
+    "openers": [
+     "nog-v-smetiste0",
+     "nog-v-smetiste1"
+    ],
+    "lines": [
+     "nog-v-smetiste0",
+     "nog-v-smetiste1"
+    ],
+    "variants": "other words",
+    "undone": 11,
+    "back": 10,
+    "repeats": 3
+   }
+  ],
+  "BATHROOM": [
+   {
+    "id": "br-v-komfort",
+    "when": "timer, alternates with the next one",
+    "openers": [
+     "br-v-komfort",
+     "br-m-bydli"
+    ],
+    "lines": [
+     "br-v-komfort",
+     "br-m-bydli",
+     "br-v-santusak",
+     "br-m-podvodnik"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 108,
+    "back": 97,
+    "repeats": 88
+   },
+   {
+    "id": "br-m-vsim0",
+    "when": "timer, alternates with the previous one",
+    "openers": [
+     "br-m-vsim0",
+     "br-m-vsim1",
+     "br-m-vsim2"
+    ],
+    "lines": [
+     "br-m-vsim0",
+     "br-m-vsim1",
+     "br-m-vsim2",
+     "br-v-nerozvadet0",
+     "br-v-nerozvadet1",
+     "br-v-nerozvadet2",
+     "br-m-dva",
+     "br-v-dost"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 61,
+    "back": 58,
+    "repeats": 40
+   },
+   {
+    "id": "br-m-sprcha",
+    "when": "little fish near the shower, or it is pushed",
+    "openers": [
+     "br-m-sprcha"
+    ],
+    "lines": [
+     "br-m-sprcha",
+     "br-v-lazen",
+     "br-m-zapnout",
+     "br-v-shodit"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "br-m-poklady",
+    "when": "little fish gets above the shower",
+    "openers": [
+     "br-m-poklady"
+    ],
+    "lines": [
+     "br-m-poklady"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "br-v-nechat",
+    "when": "the shower falls",
+    "openers": [
+     "br-v-nechat"
+    ],
+    "lines": [
+     "br-v-nechat",
+     "br-m-nefunguje"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "br-m-ahoj",
+    "when": "creature in the whirlpool, or the whirlpool is pushed",
+    "openers": [
+     "br-m-ahoj",
+     "br-v-draha"
+    ],
+    "lines": [
+     "br-m-ahoj",
+     "br-v-draha",
+     "br-m-zkusit"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 2,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "br-m-bavi",
+    "when": "creature in the whirlpool, or the whirlpool is pushed",
+    "openers": [
+     "br-m-bavi"
+    ],
+    "lines": [
+     "br-m-bavi"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "ODPADKY": [
+   {
+    "id": "odp-m-predmet",
+    "when": "after another remark",
+    "openers": [
+     "odp-m-predmet"
+    ],
+    "lines": [
+     "odp-m-predmet",
+     "odp-v-pozadi",
+     "odp-v-pohni",
+     "odp-v-coja",
+     "odp-v-nestacim"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 9,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "odp-v-kachna",
+    "when": "timer",
+    "openers": [
+     "odp-v-kachna"
+    ],
+    "lines": [
+     "odp-v-kachna",
+     "odp-m-zda0",
+     "odp-m-zda1"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 8,
+    "back": 3,
+    "repeats": 0
+   }
+  ],
+  "PUCLIK": [
+   {
+    "id": "puc-m-pld0",
+    "when": "little fish looks at the strange thing",
+    "openers": [
+     "puc-m-pld0",
+     "puc-m-pld1",
+     "puc-m-hele"
+    ],
+    "lines": [
+     "puc-m-pld0",
+     "puc-m-pld1",
+     "puc-m-hele",
+     "puc-m-slizka",
+     "puc-x-pldik"
+    ],
+    "variants": "other words",
+    "rare": true,
+    "undone": 8,
+    "back": 2,
+    "repeats": 0
+   },
+   {
+    "id": "puc-v-fuska2",
+    "when": "the picture is assembled",
+    "openers": [
+     "puc-v-fuska2"
+    ],
+    "lines": [
+     "puc-v-fuska2",
+     "puc-m-stalo",
+     "puc-m-obraz",
+     "puc-v-nesmysl"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "SMETAK": [
+   {
+    "id": "sm-v-budik",
+    "when": "little fish looks at the alarm clock",
+    "openers": [
+     "sm-v-budik"
+    ],
+    "lines": [
+     "sm-v-budik",
+     "sm-m-normalni"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 5,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "sm-v-lod",
+    "when": "the boat is pushed",
+    "openers": [
+     "sm-v-lod",
+     "sm-v-charon"
+    ],
+    "lines": [
+     "sm-v-lod",
+     "sm-v-charon",
+     "sm-m-dedek",
+     "sm-m-codela",
+     "sm-v-duchodce0",
+     "sm-v-duchodce1"
+    ],
+    "variants": "other words",
+    "undone": 9,
+    "back": 2,
+    "repeats": 0
+   },
+   {
+    "id": "sm-v-sbirka",
+    "when": "timer",
+    "openers": [
+     "sm-v-sbirka"
+    ],
+    "lines": [
+     "sm-v-sbirka",
+     "sm-m-namaloval",
+     "sm-v-marnost",
+     "sm-m-proc",
+     "sm-v-podivej",
+     "sm-x-meduza"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 8,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "BARELY": [
+   {
+    "id": "bar-m-noha",
+    "when": "little fish near the twitching leg",
+    "openers": [
+     "bar-m-noha"
+    ],
+    "lines": [
+     "bar-m-noha"
+    ],
+    "variants": "none",
+    "undone": 4,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "bar-v-pld",
+    "when": "big fish near the slime",
+    "openers": [
+     "bar-v-pld"
+    ],
+    "lines": [
+     "bar-v-pld",
+     "bar-m-pudy",
+     "bar-v-traverza",
+     "bar-x-suckne"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 5,
+    "repeats": 4
+   },
+   {
+    "id": "bar-m-rybka",
+    "when": "little fish pushes the odd fish",
+    "openers": [
+     "bar-m-rybka"
+    ],
+    "lines": [
+     "bar-m-rybka",
+     "bar-v-fotka"
+    ],
+    "variants": "length",
+    "undone": 5,
+    "back": 2,
+    "repeats": 1
+   },
+   {
+    "id": "bar-v-krab",
+    "when": "big fish looks at the crab",
+    "openers": [
+     "bar-v-krab"
+    ],
+    "lines": [
+     "bar-v-krab"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bar-m-kachna",
+    "when": "little fish pushes the duck",
+    "openers": [
+     "bar-m-kachna"
+    ],
+    "lines": [
+     "bar-m-kachna"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "KAJUTA1": [
+   {
+    "id": "k1-pap-karamba",
+    "when": "a fish dies: the parrot",
+    "openers": [
+     "k1-pap-karamba"
+    ],
+    "lines": [
+     "k1-pap-karamba"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "k1-m-copak",
+    "when": "little fish near the chest",
+    "openers": [
+     "k1-m-copak",
+     "k1-m-myslis"
+    ],
+    "lines": [
+     "k1-m-copak",
+     "k1-m-myslis",
+     "k1-v-kdovi",
+     "k1-pap-drahokamy",
+     "k1-v-bedna"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 10,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "k1-pap-nestrkej",
+    "when": "the parrot is pushed",
+    "openers": [
+     "k1-pap-nestrkej"
+    ],
+    "lines": [
+     "k1-pap-nestrkej"
+    ],
+    "variants": "none",
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "k1-pap-prekazet",
+    "when": "the parrot is on the bottom",
+    "openers": [
+     "k1-pap-prekazet"
+    ],
+    "lines": [
+     "k1-pap-prekazet"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "k1-pap-prcice",
+    "when": "the hatch is up and the big fish is above",
+    "openers": [
+     "k1-pap-prcice"
+    ],
+    "lines": [
+     "k1-pap-prcice"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "k1-pap-vodprejskni",
+    "when": "little fish next to the parrot; big fish next to the parrot",
+    "openers": [
+     "k1-pap-vodprejskni"
+    ],
+    "lines": [
+     "k1-pap-vodprejskni"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "k1-pap-noproto",
+    "when": "little fish moves away from it again; big fish moves away from it again",
+    "openers": [
+     "k1-pap-noproto"
+    ],
+    "lines": [
+     "k1-pap-noproto"
+    ],
+    "variants": "none",
+    "undone": 2,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "k1-pap-sestlustej",
+    "when": "the pipe is moved to the right on the bottom",
+    "openers": [
+     "k1-pap-sestlustej"
+    ],
+    "lines": [
+     "k1-pap-sestlustej"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "k1-m-fuj",
+    "when": "little fish pushes the skull",
+    "openers": [
+     "k1-m-fuj"
+    ],
+    "lines": [
+     "k1-m-fuj"
+    ],
+    "variants": "none",
+    "undone": 16,
+    "back": 14,
+    "repeats": 14
+   }
+  ],
+  "TRUP": [
+   {
+    "id": "tr-m-cvicit",
+    "when": "big fish is dead, snowman above",
+    "openers": [
+     "tr-m-cvicit"
+    ],
+    "lines": [
+     "tr-m-cvicit"
+    ],
+    "variants": "length",
+    "undone": 41,
+    "back": 30,
+    "repeats": 30
+   },
+   {
+    "id": "tr-v-prezil",
+    "when": "little fish is dead, snowman below",
+    "openers": [
+     "tr-v-prezil"
+    ],
+    "lines": [
+     "tr-v-prezil"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "tr-v-agres",
+    "when": "the snowman has hit the little fish five times",
+    "openers": [
+     "tr-v-agres"
+    ],
+    "lines": [
+     "tr-v-agres"
+    ],
+    "variants": "length",
+    "undone": 7,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "tr-m-au1",
+    "when": "the snowman hits the little fish",
+    "openers": [
+     "tr-m-au1",
+     "tr-m-au2"
+    ],
+    "lines": [
+     "tr-m-au1",
+     "tr-m-au2"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 103,
+    "back": 95,
+    "repeats": 83
+   }
+  ],
+  "DELA": [
+   {
+    "id": "del-v-mec",
+    "when": "timer",
+    "openers": [
+     "del-v-mec"
+    ],
+    "lines": [
+     "del-v-mec",
+     "del-m-tus"
+    ],
+    "variants": "none",
+    "undone": 10,
+    "back": 7,
+    "repeats": 6
+   },
+   {
+    "id": "del-m-jedn0",
+    "when": "big fish is out, little fish near the cannons",
+    "openers": [
+     "del-m-jedn0",
+     "del-m-jedn1"
+    ],
+    "lines": [
+     "del-m-jedn0",
+     "del-m-jedn1",
+     "del-m-jedn2"
+    ],
+    "variants": "other words",
+    "undone": 3,
+    "back": 3,
+    "repeats": 0
+   }
+  ],
+  "KUCHYNE": [
+   {
+    "id": "kuch-v-stolky0",
+    "when": "random, soon after the start",
+    "openers": [
+     "kuch-v-stolky0"
+    ],
+    "lines": [
+     "kuch-v-stolky0"
+    ],
+    "variants": "length",
+    "undone": 9,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "kuch-m-objev2",
+    "when": "timer",
+    "openers": [
+     "kuch-m-objev2"
+    ],
+    "lines": [
+     "kuch-m-objev2"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "kuch-v-stolky1",
+    "when": "the second block reaches its place",
+    "openers": [
+     "kuch-v-stolky1"
+    ],
+    "lines": [
+     "kuch-v-stolky1",
+     "kuch-m-objev2"
+    ],
+    "variants": "length",
+    "undone": 24,
+    "back": 20,
+    "repeats": 19
+   },
+   {
+    "id": "kuch-v-stolky2",
+    "when": "timer",
+    "openers": [
+     "kuch-v-stolky2"
+    ],
+    "lines": [
+     "kuch-v-stolky2"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 17,
+    "back": 15,
+    "repeats": 15
+   },
+   {
+    "id": "kuch-v-odsud0",
+    "when": "timer",
+    "openers": [
+     "kuch-v-odsud0",
+     "kuch-v-odsud1"
+    ],
+    "lines": [
+     "kuch-v-odsud0",
+     "kuch-v-odsud1",
+     "kuch-m-premyslim0",
+     "kuch-m-premyslim2",
+     "kuch-m-premyslim1"
+    ],
+    "variants": "other words",
+    "undone": 9,
+    "back": 9,
+    "repeats": 1
+   },
+   {
+    "id": "kuch-m-hrnec0",
+    "when": "little fish near the dirty pot",
+    "openers": [
+     "kuch-m-hrnec0",
+     "kuch-m-hrnec1",
+     "kuch-m-hrnec2"
+    ],
+    "lines": [
+     "kuch-m-hrnec0",
+     "kuch-m-hrnec1",
+     "kuch-m-hrnec2"
+    ],
+    "variants": "other words",
+    "undone": 8,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-v-kreslo0",
+    "when": "big fish near the armchair",
+    "openers": [
+     "kuch-v-kreslo0"
+    ],
+    "lines": [
+     "kuch-v-kreslo0",
+     "kuch-v-ja",
+     "kuch-m-kreslo0",
+     "kuch-v-kreslo1",
+     "kuch-m-kreslo2"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-m-stolky",
+    "when": "little fish near the small table",
+    "openers": [
+     "kuch-m-stolky"
+    ],
+    "lines": [
+     "kuch-m-stolky",
+     "kuch-v-serie",
+     "kuch-m-pekne"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-v-obavam",
+    "when": "big fish at the bottom",
+    "openers": [
+     "kuch-v-obavam"
+    ],
+    "lines": [
+     "kuch-v-obavam"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-v-mec",
+    "when": "big fish near the sword",
+    "openers": [
+     "kuch-v-mec"
+    ],
+    "lines": [
+     "kuch-v-mec",
+     "kuch-m-porcovani",
+     "kuch-v-nedela"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-v-svitek0",
+    "when": "the scroll is pushed",
+    "openers": [
+     "kuch-v-svitek0",
+     "kuch-v-svitek1"
+    ],
+    "lines": [
+     "kuch-v-svitek0",
+     "kuch-v-svitek1",
+     "kuch-m-recept",
+     "kuch-m-kuchari"
+    ],
+    "variants": "other words",
+    "undone": 6,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "kuch-m-zapeklite",
+    "when": "nothing pushed for a long time",
+    "openers": [
+     "kuch-m-zapeklite"
+    ],
+    "lines": [
+     "kuch-m-zapeklite"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "KAJUTA2": [
+   {
+    "id": "ka2-m-posledni",
+    "when": "little fish looks at the chest",
+    "openers": [
+     "ka2-m-posledni"
+    ],
+    "lines": [
+     "ka2-m-posledni",
+     "ka2-v-mapa0",
+     "ka2-v-mapa1",
+     "ka2-v-mapa2"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 3,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "ka2-m-chapadlo",
+    "when": "little fish right above the octopus",
+    "openers": [
+     "ka2-m-chapadlo"
+    ],
+    "lines": [
+     "ka2-m-chapadlo",
+     "ka2-v-fik",
+     "k1-chob-p",
+     "ka2-v-napad"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "MAPA": [
+   {
+    "id": "map-m-pohnout",
+    "when": "the map is moved for the first time",
+    "openers": [
+     "map-m-pohnout"
+    ],
+    "lines": [
+     "map-m-pohnout",
+     "map-v-dal"
+    ],
+    "variants": "none",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "map-m-uz",
+    "when": "the map reaches the edge",
+    "openers": [
+     "map-m-uz"
+    ],
+    "lines": [
+     "map-m-uz"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "REAKTOR": [
+   {
+    "id": "rea-m-doufam",
+    "when": "enough rods have dropped into place",
+    "openers": [
+     "rea-m-doufam"
+    ],
+    "lines": [
+     "rea-m-doufam",
+     "rea-v-nemudruj"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 3,
+    "repeats": 3
+   }
+  ],
+  "PAPRSKY": [
+   {
+    "id": "pap-m-zvlastni",
+    "when": "little fish pushes the magnet",
+    "openers": [
+     "pap-m-zvlastni"
+    ],
+    "lines": [
+     "pap-m-zvlastni",
+     "pap-v-prekvapeni",
+     "pap-m-teorie"
+    ],
+    "variants": "length",
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pap-m-radio",
+    "when": "little fish near the device",
+    "openers": [
+     "pap-m-radio"
+    ],
+    "lines": [
+     "pap-m-radio",
+     "pap-v-radio",
+     "pap-m-nechme",
+     "pap-v-divny",
+     "pap-m-teorie"
+    ],
+    "variants": "other words",
+    "undone": 5,
+    "back": 3,
+    "repeats": 1
+   },
+   {
+    "id": "pap-m-ocel",
+    "when": "little fish at the steel frame",
+    "openers": [
+     "pap-m-ocel"
+    ],
+    "lines": [
+     "pap-m-ocel",
+     "pap-v-vufu",
+     "pap-m-naucit",
+     "pap-m-nepohnu"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pap-m-naucit",
+    "when": "timer",
+    "openers": [
+     "pap-m-naucit"
+    ],
+    "lines": [
+     "pap-m-naucit",
+     "pap-m-nepohnu"
+    ],
+    "variants": "none",
+    "undone": 11,
+    "back": 9,
+    "repeats": 7
+   },
+   {
+    "id": "pap-v-pole",
+    "when": "timer, once the magnet is at work",
+    "openers": [
+     "pap-v-pole"
+    ],
+    "lines": [
+     "pap-v-pole",
+     "pap-m-nedobre",
+     "pap-m-mraz"
+    ],
+    "variants": "other words",
+    "undone": 7,
+    "back": 2,
+    "repeats": 0
+   },
+   {
+    "id": "pap-v-tesno",
+    "when": "big fish in the narrow passage",
+    "openers": [
+     "pap-v-tesno"
+    ],
+    "lines": [
+     "pap-v-tesno"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pap-m-coje",
+    "when": "little fish near the pistol",
+    "openers": [
+     "pap-m-coje"
+    ],
+    "lines": [
+     "pap-m-coje",
+     "pap-m-pistole",
+     "pap-v-laserova",
+     "pap-m-jejedno",
+     "pap-v-nemir",
+     "pap-m-nejde"
+    ],
+    "variants": "other words",
+    "undone": 11,
+    "back": 6,
+    "repeats": 2
+   }
+  ],
+  "MOTOR": [
+   {
+    "id": "mot-m-akce0",
+    "when": "timer: the engine",
+    "openers": [
+     "mot-m-akce0",
+     "mot-m-akce1",
+     "mot-m-akce2",
+     "mot-v-znovu0"
+    ],
+    "lines": [
+     "mot-m-akce0",
+     "mot-m-akce1",
+     "mot-m-akce2",
+     "mot-v-znovu0",
+     "mot-v-funkce0",
+     "mot-v-funkce1",
+     "mot-v-funkce2"
+    ],
+    "variants": "other words",
+    "undone": 10,
+    "back": 6,
+    "repeats": 0
+   },
+   {
+    "id": "mot-v-klic",
+    "when": "little fish pushes the key",
+    "openers": [
+     "mot-v-klic"
+    ],
+    "lines": [
+     "mot-v-klic",
+     "mot-m-ublizit"
+    ],
+    "variants": "length",
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "mot-v-zvuky0",
+    "when": "the engine starts",
+    "openers": [
+     "mot-v-zvuky0",
+     "mot-v-zvuky1",
+     "mot-m-zvuky0",
+     "mot-m-zvuky1",
+     "mot-m-mayday"
+    ],
+    "lines": [
+     "mot-v-zvuky0",
+     "mot-v-zvuky1",
+     "mot-m-zvuky0",
+     "mot-m-zvuky1",
+     "mot-m-mayday",
+     "mot-m-nemuzu0",
+     "mot-m-nemuzu1",
+     "mot-v-nemuzu0",
+     "mot-v-nemuzu1"
+    ],
+    "variants": "other words",
+    "undone": 12,
+    "back": 6,
+    "repeats": 1
+   },
+   {
+    "id": "mot-v-konecne0",
+    "when": "the engine stops",
+    "openers": [
+     "mot-v-konecne0",
+     "mot-v-konecne1",
+     "mot-m-konecne0",
+     "mot-m-konecne1"
+    ],
+    "lines": [
+     "mot-v-konecne0",
+     "mot-v-konecne1",
+     "mot-m-konecne0",
+     "mot-m-konecne1"
+    ],
+    "variants": "other words",
+    "undone": 9,
+    "back": 5,
+    "repeats": 0
+   }
+  ],
+  "STEEL": [
+   {
+    "id": "steel-m-0",
+    "when": "timer, until the first roller is pushed",
+    "openers": [
+     "steel-m-0",
+     "steel-m-1"
+    ],
+    "lines": [
+     "steel-m-0",
+     "steel-m-1"
+    ],
+    "variants": "other words",
+    "undone": 11,
+    "back": 8,
+    "repeats": 4
+   }
+  ],
+  "CHODBA": [
+   {
+    "id": "ch-m-rozsvit0",
+    "when": "the light is switched off the first time",
+    "openers": [
+     "ch-m-rozsvit0",
+     "ch-m-rozsvit1",
+     "ch-m-rozsvit2"
+    ],
+    "lines": [
+     "ch-m-rozsvit0",
+     "ch-m-rozsvit1",
+     "ch-m-rozsvit2",
+     "ch-v-pockej0",
+     "ch-v-pockej1",
+     "ch-v-pockej2"
+    ],
+    "variants": "other words",
+    "undone": 11,
+    "back": 5,
+    "repeats": 0
+   },
+   {
+    "id": "ch-m-blik1",
+    "when": "the light is switched off again",
+    "openers": [
+     "ch-m-blik1",
+     "ch-m-blik2"
+    ],
+    "lines": [
+     "ch-m-blik1",
+     "ch-m-blik2"
+    ],
+    "variants": "other words",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "ch-m-blik0",
+    "when": "the light goes back on",
+    "openers": [
+     "ch-m-blik0"
+    ],
+    "lines": [
+     "ch-m-blik0"
+    ],
+    "variants": "none",
+    "undone": 2,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "ch-v-robopes",
+    "when": "big fish notices the robot dog, lower down",
+    "openers": [
+     "ch-v-robopes"
+    ],
+    "lines": [
+     "ch-v-robopes",
+     "ch-m-ten",
+     "ch-v-zapada",
+     "ch-m-odpoved0",
+     "ch-m-odpoved1",
+     "ch-m-odpoved2",
+     "ch-m-odpoved3",
+     "ch-v-smysl",
+     "ch-m-vubec",
+     "ch-r-nevsimej0",
+     "ch-r-nevsimej1",
+     "ch-r-nevsimej2",
+     "ch-r-hracka",
+     "ch-r-ikdyz0",
+     "ch-r-ikdyz1",
+     "ch-r-ikdyz2",
+     "ch-r-ikdyz3",
+     "ch-r-anavic0",
+     "ch-r-anavic1",
+     "ch-r-anavic2",
+     "ch-r-anavic3"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 7,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "BANKA": [
+   {
+    "id": "bank-m-bojim",
+    "when": "little fish swims into the lower left",
+    "openers": [
+     "bank-m-bojim"
+    ],
+    "lines": [
+     "bank-m-bojim",
+     "bank-m-ocicka",
+     "bank-v-pomoc"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bank-m-nesetkala",
+    "when": "little fish reaches the slime, upper right",
+    "openers": [
+     "bank-m-nesetkala"
+    ],
+    "lines": [
+     "bank-m-nesetkala"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "bank-v-mnozeni",
+    "when": "big fish reaches the slime, upper right",
+    "openers": [
+     "bank-v-mnozeni"
+    ],
+    "lines": [
+     "bank-v-mnozeni"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "bank-m-kouka",
+    "when": "little fish swims past the eye",
+    "openers": [
+     "bank-m-kouka"
+    ],
+    "lines": [
+     "bank-m-kouka"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bank-m-nervozni",
+    "when": "the severed hand moves",
+    "openers": [
+     "bank-m-nervozni"
+    ],
+    "lines": [
+     "bank-m-nervozni"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "bank-m-zkumavka",
+    "when": "little fish comes near a test tube",
+    "openers": [
+     "bank-m-zkumavka"
+    ],
+    "lines": [
+     "bank-m-zkumavka"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "bank-m-hlavakolem",
+    "when": "after most of the other remarks have been said",
+    "openers": [
+     "bank-m-hlavakolem"
+    ],
+    "lines": [
+     "bank-m-hlavakolem"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "bank-v-neproplavu1",
+    "when": "big fish gets to the tight spot on the right",
+    "openers": [
+     "bank-v-neproplavu1",
+     "bank-v-neproplavu2"
+    ],
+    "lines": [
+     "bank-v-neproplavu1",
+     "bank-v-neproplavu2"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bank-v-nahazet",
+    "when": "five, then seven objects pile up in the middle",
+    "openers": [
+     "bank-v-nahazet",
+     "bank-v-jeste"
+    ],
+    "lines": [
+     "bank-v-nahazet",
+     "bank-v-jeste"
+    ],
+    "variants": "none",
+    "undone": 9,
+    "back": 7,
+    "repeats": 5
+   },
+   {
+    "id": "bank-m-mrtvolka",
+    "when": "little fish comes near the skeleton",
+    "openers": [
+     "bank-m-mrtvolka",
+     "bank-m-prehnal1",
+     "bank-m-prehnal2"
+    ],
+    "lines": [
+     "bank-m-mrtvolka",
+     "bank-m-prehnal1",
+     "bank-m-prehnal2"
+    ],
+    "variants": "other words",
+    "undone": 6,
+    "back": 2,
+    "repeats": 0
+   },
+   {
+    "id": "bank-v-flaska",
+    "when": "the flask with the creature is pushed",
+    "openers": [
+     "bank-v-flaska"
+    ],
+    "lines": [
+     "bank-v-flaska"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "bank-m-rozbila",
+    "when": "the flask breaks",
+    "openers": [
+     "bank-m-rozbila"
+    ],
+    "lines": [
+     "bank-m-rozbila"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bank-m-jejda",
+    "when": "one of the lower dogs dies near the little fish",
+    "openers": [
+     "bank-m-jejda"
+    ],
+    "lines": [
+     "bank-m-jejda"
+    ],
+    "variants": "none",
+    "undone": 1,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bank-v-pokusy1",
+    "when": "big fish leaves the start area",
+    "openers": [
+     "bank-v-pokusy1",
+     "bank-v-pokusy2"
+    ],
+    "lines": [
+     "bank-v-pokusy1",
+     "bank-v-pokusy2",
+     "bank-m-nerus"
+    ],
+    "variants": "other words",
+    "undone": 2,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "bank-v-zije",
+    "when": "timer: \"it is alive\"",
+    "openers": [
+     "bank-v-zije"
+    ],
+    "lines": [
+     "bank-v-zije",
+     "bank-m-nerus"
+    ],
+    "variants": "none",
+    "undone": 15,
+    "back": 15,
+    "repeats": 15
+   }
+  ],
+  "POHON": [
+   {
+    "id": "poh-v-neuveri",
+    "when": "timer",
+    "openers": [
+     "poh-v-neuveri",
+     "poh-m-projekt",
+     "poh-v-zarizeni",
+     "poh-m-sest",
+     "poh-v-klec",
+     "poh-m-dobre"
+    ],
+    "lines": [
+     "poh-v-neuveri",
+     "poh-m-projekt",
+     "poh-v-zarizeni",
+     "poh-m-sest",
+     "poh-v-klec",
+     "poh-m-dobre"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 16,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "poh-v-forma",
+    "when": "timer",
+    "openers": [
+     "poh-v-forma"
+    ],
+    "lines": [
+     "poh-v-forma",
+     "poh-m-princip",
+     "poh-v-pomoct"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "poh-m-dobryden0",
+    "when": "little fish shifts a prisoner",
+    "openers": [
+     "poh-m-dobryden0",
+     "poh-m-dobryden1"
+    ],
+    "lines": [
+     "poh-m-dobryden0",
+     "poh-m-dobryden1"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 12,
+    "back": 4,
+    "repeats": 0
+   }
+  ],
+  "BOTTLES": [
+   {
+    "id": "bot-v-lebka",
+    "when": "little fish near the skull",
+    "openers": [
+     "bot-v-lebka",
+     "bot-m-vidim"
+    ],
+    "lines": [
+     "bot-v-lebka",
+     "bot-m-vidim"
+    ],
+    "variants": "other words",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "bot-m-zivy",
+    "when": "little fish looks at the golden idol",
+    "openers": [
+     "bot-m-zivy"
+    ],
+    "lines": [
+     "bot-m-zivy"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 2,
+    "repeats": 2
+   },
+   {
+    "id": "bot-v-vsim",
+    "when": "timer: the totem",
+    "openers": [
+     "bot-v-vsim"
+    ],
+    "lines": [
+     "bot-v-vsim",
+     "bot-m-vypada"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 1,
+    "repeats": 0
+   },
+   {
+    "id": "bot-m-ble",
+    "when": "the totem has laughed and the little fish is near",
+    "openers": [
+     "bot-m-ble"
+    ],
+    "lines": [
+     "bot-m-ble",
+     "bot-v-totem"
+    ],
+    "variants": "length",
+    "undone": 14,
+    "back": 11,
+    "repeats": 9
+   },
+   {
+    "id": "bot-m-padaji",
+    "when": "relics fall",
+    "openers": [
+     "bot-m-padaji"
+    ],
+    "lines": [
+     "bot-m-padaji",
+     "bot-v-vsak0",
+     "bot-v-vsak1"
+    ],
+    "variants": "other words",
+    "undone": 5,
+    "back": 4,
+    "repeats": 0
+   }
+  ],
+  "TRUHLA": [
+   {
+    "id": "tru-v-nasly",
+    "when": "the opening (queued again by every undo)",
+    "openers": [
+     "tru-v-nasly",
+     "tru-v-vkupe"
+    ],
+    "lines": [
+     "tru-v-nasly",
+     "tru-v-vkupe",
+     "tru-m-co",
+     "tru-v-poklad",
+     "tru-v-gral",
+     "tru-m-zrada",
+     "tru-m-oznamit",
+     "tru-v-stacit",
+     "tru-m-zpochybnit",
+     "tru-v-nejspis",
+     "tru-m-nejistota"
+    ],
+    "variants": "other words",
+    "undone": 126,
+    "back": 1328,
+    "repeats": 1167
+   },
+   {
+    "id": "tru-m-truhla0",
+    "when": "timer",
+    "openers": [
+     "tru-m-truhla0",
+     "tru-m-truhla1"
+    ],
+    "lines": [
+     "tru-m-truhla0",
+     "tru-m-truhla1",
+     "tru-v-truhla0",
+     "tru-v-truhla1"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 9,
+    "back": 9,
+    "repeats": 7
+   },
+   {
+    "id": "tru-m-vzit0",
+    "when": "timer",
+    "openers": [
+     "tru-m-vzit0",
+     "tru-m-vzit1",
+     "tru-m-vzit2"
+    ],
+    "lines": [
+     "tru-m-vzit0",
+     "tru-m-vzit1",
+     "tru-m-vzit2",
+     "tru-v-vzit0",
+     "tru-v-vzit1",
+     "tru-v-vzit2"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 11,
+    "back": 11,
+    "repeats": 3
+   },
+   {
+    "id": "tru-v-zrak",
+    "when": "timer",
+    "openers": [
+     "tru-v-zrak"
+    ],
+    "lines": [
+     "tru-v-zrak"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 9,
+    "back": 9,
+    "repeats": 9
+   },
+   {
+    "id": "tru-m-trpyt",
+    "when": "timer",
+    "openers": [
+     "tru-m-trpyt"
+    ],
+    "lines": [
+     "tru-m-trpyt"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 14,
+    "back": 14,
+    "repeats": 14
+   }
+  ],
+  "KNIHOVNA": [
+   {
+    "id": "kni-m-svicny",
+    "when": "timer, cycle of four",
+    "openers": [
+     "kni-m-svicny"
+    ],
+    "lines": [
+     "kni-m-svicny",
+     "kni-v-ber"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 37,
+    "back": 37,
+    "repeats": 36
+   },
+   {
+    "id": "kni-v-prolezt",
+    "when": "timer, cycle of four",
+    "openers": [
+     "kni-v-prolezt"
+    ],
+    "lines": [
+     "kni-v-prolezt",
+     "kni-m-tloustka",
+     "kni-v-padavko",
+     "kni-m-hromado",
+     "kni-v-vypni"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 55,
+    "back": 52,
+    "repeats": 49
+   },
+   {
+    "id": "kni-m-hrncirstvi",
+    "when": "timer, cycle of four",
+    "openers": [
+     "kni-m-hrncirstvi"
+    ],
+    "lines": [
+     "kni-m-hrncirstvi",
+     "kni-v-amforstvi",
+     "kni-m-amfornictvi"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 31,
+    "back": 29,
+    "repeats": 28
+   },
+   {
+    "id": "kni-m-mise",
+    "when": "timer, cycle of four",
+    "openers": [
+     "kni-m-mise"
+    ],
+    "lines": [
+     "kni-m-mise",
+     "kni-v-proc",
+     "kni-m-cetky",
+     "kni-m-kramy"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 42,
+    "back": 39,
+    "repeats": 38
+   }
+  ],
+  "JESKYNE": [
+   {
+    "id": "jes-m-netopyr",
+    "when": "little fish looks at the straining bat",
+    "openers": [
+     "jes-m-netopyr"
+    ],
+    "lines": [
+     "jes-m-netopyr",
+     "jes-v-tojo"
+    ],
+    "variants": "none",
+    "undone": 13,
+    "back": 9,
+    "repeats": 8
+   },
+   {
+    "id": "jes-m-tvor",
+    "when": "little fish near the blockhead creature",
+    "openers": [
+     "jes-m-tvor"
+    ],
+    "lines": [
+     "jes-m-tvor"
+    ],
+    "variants": "none",
+    "undone": 18,
+    "back": 15,
+    "repeats": 15
+   },
+   {
+    "id": "jes-v-uzke",
+    "when": "big fish stuck beside the pole",
+    "openers": [
+     "jes-v-uzke"
+    ],
+    "lines": [
+     "jes-v-uzke"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "jes-m-ryba",
+    "when": "little fish looks at the small fish by the pole",
+    "openers": [
+     "jes-m-ryba"
+    ],
+    "lines": [
+     "jes-m-ryba",
+     "jes-v-kamen"
+    ],
+    "variants": "length",
+    "undone": 6,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "jes-v-gral",
+    "when": "random, about once in 330 ticks",
+    "openers": [
+     "jes-v-gral"
+    ],
+    "lines": [
+     "jes-v-gral",
+     "jes-m-deprese",
+     "jes-v-nevim"
+    ],
+    "variants": "length",
+    "undone": 11,
+    "back": 10,
+    "repeats": 8
+   },
+   {
+    "id": "jes-m-takvidis",
+    "when": "big fish swims to the bottom after the grail talk",
+    "openers": [
+     "jes-m-takvidis"
+    ],
+    "lines": [
+     "jes-m-takvidis"
+    ],
+    "variants": "none",
+    "undone": 12,
+    "back": 8,
+    "repeats": 8
+   },
+   {
+    "id": "jes-m-potvora0",
+    "when": "little fish looks at the anemone creature",
+    "openers": [
+     "jes-m-potvora0",
+     "jes-m-potvora1",
+     "jes-m-potvora2"
+    ],
+    "lines": [
+     "jes-m-potvora0",
+     "jes-m-potvora1",
+     "jes-m-potvora2",
+     "jes-v-potvora0",
+     "jes-v-potvora1",
+     "jes-v-potvora2"
+    ],
+    "variants": "other words",
+    "undone": 9,
+    "back": 4,
+    "repeats": 0
+   },
+   {
+    "id": "jes-m-netopyr0",
+    "when": "little fish near the bat",
+    "openers": [
+     "jes-m-netopyr0"
+    ],
+    "lines": [
+     "jes-m-netopyr0",
+     "jes-v-netopyr0",
+     "jes-v-netopyr1",
+     "jes-v-netopyr2",
+     "jes-m-netopyr1",
+     "jes-m-netopyr2",
+     "jes-m-netopyr3"
+    ],
+    "variants": "other words",
+    "undone": 13,
+    "back": 9,
+    "repeats": 0
+   },
+   {
+    "id": "jes-v-nechut0",
+    "when": "the creature has been moved to its place",
+    "openers": [
+     "jes-v-nechut0",
+     "jes-v-nechut1"
+    ],
+    "lines": [
+     "jes-v-nechut0",
+     "jes-v-nechut1"
+    ],
+    "variants": "other words",
+    "undone": 12,
+    "back": 10,
+    "repeats": 2
+   }
+  ],
+  "GRAL": [
+   {
+    "id": "cil-m-hlaska0",
+    "when": "a fish reaches the edge of the room",
+    "openers": [
+     "cil-m-hlaska0",
+     "cil-m-hlaska1",
+     "cil-m-hlaska2",
+     "cil-m-hlaska3",
+     "cil-v-hlaska0",
+     "cil-v-hlaska1",
+     "cil-v-hlaska2",
+     "cil-v-hlaska3"
+    ],
+    "lines": [
+     "cil-m-hlaska0",
+     "cil-m-hlaska1",
+     "cil-m-hlaska2",
+     "cil-m-hlaska3",
+     "cil-v-hlaska0",
+     "cil-v-hlaska1",
+     "cil-v-hlaska2",
+     "cil-v-hlaska3",
+     "gr-m-vsechny1",
+     "gr-m-svaty1",
+     "gr-v-vsechny1",
+     "gr-m-jensvaty"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 5,
+    "back": 2,
+    "repeats": 0
+   },
+   {
+    "id": "gr-m-gral",
+    "when": "timer after the start",
+    "openers": [
+     "gr-m-gral"
+    ],
+    "lines": [
+     "gr-m-gral",
+     "gr-v-jiste",
+     "gr-m-zare0",
+     "gr-m-zare1",
+     "gr-m-zare2",
+     "gr-v-nic0",
+     "gr-v-nic1",
+     "gr-v-nic2"
+    ],
+    "variants": "other words",
+    "undone": 8,
+    "back": 5,
+    "repeats": 1
+   },
+   {
+    "id": "gr-v-tuseni",
+    "when": "timer, no grail lit yet",
+    "openers": [
+     "gr-v-tuseni"
+    ],
+    "lines": [
+     "gr-v-tuseni",
+     "gr-m-tuseni"
+    ],
+    "variants": "none",
+    "undone": 9,
+    "back": 8,
+    "repeats": 7
+   },
+   {
+    "id": "gr-m-svaty0",
+    "when": "a grail changes glow",
+    "openers": [
+     "gr-m-svaty0"
+    ],
+    "lines": [
+     "gr-m-svaty0",
+     "gr-v-vsechny0"
+    ],
+    "variants": "none",
+    "undone": 5,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "gr-m-vsechny0",
+    "when": "all the grails are lit",
+    "openers": [
+     "gr-m-vsechny0"
+    ],
+    "lines": [
+     "gr-m-vsechny0"
+    ],
+    "variants": "none",
+    "undone": 1,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "gr-v-skoro0",
+    "when": "one grail left to push out",
+    "openers": [
+     "gr-v-skoro0"
+    ],
+    "lines": [
+     "gr-v-skoro0"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "gr-v-skoro1",
+    "when": "one to three grails left",
+    "openers": [
+     "gr-v-skoro1"
+    ],
+    "lines": [
+     "gr-v-skoro1"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "TETRIS": [
+   {
+    "id": "tet-v-kostky",
+    "when": "the pipe is in the slot",
+    "openers": [
+     "tet-v-kostky"
+    ],
+    "lines": [
+     "tet-v-kostky",
+     "tet-m-lepe"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "ZX": [
+   {
+    "id": "zx-m-pixel",
+    "when": "timer",
+    "openers": [
+     "zx-m-pixel"
+    ],
+    "lines": [
+     "zx-m-pixel",
+     "zx-v-hry"
+    ],
+    "variants": "length",
+    "undone": 7,
+    "back": 7,
+    "repeats": 6
+   },
+   {
+    "id": "zx-v-hry",
+    "when": "big fish pushes the jet",
+    "openers": [
+     "zx-v-hry"
+    ],
+    "lines": [
+     "zx-v-hry"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zx-m-premyslis",
+    "when": "nothing has moved for a long time",
+    "openers": [
+     "zx-m-premyslis"
+    ],
+    "lines": [
+     "zx-m-premyslis",
+     "zx-v-hry",
+     "zx-v-pamet",
+     "zx-v-otazka",
+     "zx-m-necodosebe"
+    ],
+    "variants": "length",
+    "undone": 4,
+    "back": 3,
+    "repeats": 0
+   },
+   {
+    "id": "zx-m-knight",
+    "when": "little fish near the knight",
+    "openers": [
+     "zx-m-knight"
+    ],
+    "lines": [
+     "zx-m-knight"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "zx-v-nahravani",
+    "when": "timer, up to four times",
+    "openers": [
+     "zx-v-nahravani"
+    ],
+    "lines": [
+     "zx-v-nahravani"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 20,
+    "back": 18,
+    "repeats": 18
+   },
+   {
+    "id": "zx-m-ocel",
+    "when": "little fish pushes steel",
+    "openers": [
+     "zx-m-ocel"
+    ],
+    "lines": [
+     "zx-m-ocel"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "zx-m-jetpack",
+    "when": "little fish assembles the jetpack",
+    "openers": [
+     "zx-m-jetpack"
+    ],
+    "lines": [
+     "zx-m-jetpack"
+    ],
+    "variants": "length",
+    "undone": 7,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "zx-v-manicminer",
+    "when": "big fish near Manic Miner",
+    "openers": [
+     "zx-v-manicminer"
+    ],
+    "lines": [
+     "zx-v-manicminer"
+    ],
+    "variants": "length",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "WARCR2": [
+   {
+    "id": "war-v-blizzard",
+    "when": "big fish on the magic tile",
+    "openers": [
+     "war-v-blizzard"
+    ],
+    "lines": [
+     "war-v-blizzard",
+     "war-m-hodiny"
+    ],
+    "variants": "none",
+    "undone": 0,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "war-v-doly",
+    "when": "a mine is pushed",
+    "openers": [
+     "war-v-doly"
+    ],
+    "lines": [
+     "war-v-doly",
+     "war-m-povazuji"
+    ],
+    "variants": "none",
+    "recurs": true,
+    "undone": 10,
+    "back": 7,
+    "repeats": 4
+   },
+   {
+    "id": "war-v-pohadka",
+    "when": "timer",
+    "openers": [
+     "war-v-pohadka"
+    ],
+    "lines": [
+     "war-v-pohadka",
+     "war-m-pichat",
+     "war-v-prozradit",
+     "war-m-aznato"
+    ],
+    "variants": "none",
+    "undone": 9,
+    "back": 9,
+    "repeats": 8
+   }
+  ],
+  "WIN": [
+   {
+    "id": "win-v-pockej",
+    "when": "big fish enters the bonus level",
+    "openers": [
+     "win-v-pockej",
+     "win-v-osvobodit",
+     "win-v-nehrajem"
+    ],
+    "lines": [
+     "win-v-pockej",
+     "win-v-osvobodit",
+     "win-v-nehrajem",
+     "win-m-zavrene",
+     "win-m-ven",
+     "win-v-citim",
+     "win-m-vzit"
+    ],
+    "variants": "length",
+    "undone": 240,
+    "back": 204,
+    "repeats": 191
+   },
+   {
+    "id": "win-m-jejda",
+    "when": "the old big fish has died in the bonus level",
+    "openers": [
+     "win-m-jejda"
+    ],
+    "lines": [
+     "win-m-jejda"
+    ],
+    "variants": "none",
+    "undone": 125,
+    "back": 118,
+    "repeats": 118
+   },
+   {
+    "id": "win-v-real",
+    "when": "the old little fish has died in the bonus level",
+    "openers": [
+     "win-v-real"
+    ],
+    "lines": [
+     "win-v-real"
+    ],
+    "variants": "none",
+    "undone": 1135,
+    "back": 1129,
+    "repeats": 1129
+   },
+   {
+    "id": "win-m-vga",
+    "when": "little fish near the bonus window",
+    "openers": [
+     "win-m-vga"
+    ],
+    "lines": [
+     "win-m-vga"
+    ],
+    "variants": "none",
+    "undone": 7,
+    "back": 4,
+    "repeats": 4
+   },
+   {
+    "id": "win-m-okno",
+    "when": "timer",
+    "openers": [
+     "win-m-okno"
+    ],
+    "lines": [
+     "win-m-okno",
+     "win-v-hra",
+     "win-m-chodila",
+     "win-v-nic0",
+     "win-m-nic1",
+     "win-v-nic2",
+     "win-m-nic3",
+     "win-v-hav",
+     "win-m-zahrat"
+    ],
+    "variants": "length",
+    "rare": true,
+    "undone": 7,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "win-m-blok",
+    "when": "timer",
+    "openers": [
+     "win-m-blok"
+    ],
+    "lines": [
+     "win-m-blok",
+     "win-v-premyslej"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 3,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "win-m-dira",
+    "when": "timer: desktop chatter",
+    "openers": [
+     "win-m-dira"
+    ],
+    "lines": [
+     "win-m-dira",
+     "win-v-tamhle"
+    ],
+    "variants": "none",
+    "undone": 8,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "win-v-pocitala",
+    "when": "timer",
+    "openers": [
+     "win-v-pocitala"
+    ],
+    "lines": [
+     "win-v-pocitala",
+     "win-m-nemusim"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 8,
+    "back": 1,
+    "repeats": 1
+   },
+   {
+    "id": "win-v-plocha",
+    "when": "timer",
+    "openers": [
+     "win-v-plocha"
+    ],
+    "lines": [
+     "win-v-plocha"
+    ],
+    "variants": "none",
+    "rare": true,
+    "undone": 6,
+    "back": 0,
+    "repeats": 0
+   }
+  ],
+  "PUZZLE": [
+   {
+    "id": "pz-m-vylez",
+    "when": "a while after the opening",
+    "openers": [
+     "pz-m-vylez"
+    ],
+    "lines": [
+     "pz-m-vylez",
+     "pz-v-dat"
+    ],
+    "variants": "none",
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pz-m-pocitace",
+    "when": "timer: the computer speaks",
+    "openers": [
+     "pz-m-pocitace"
+    ],
+    "lines": [
+     "pz-m-pocitace",
+     "pz-x-pocitac"
+    ],
+    "variants": "none",
+    "undone": 4,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "pz-v-hej",
+    "when": "little fish has made 300-1000 moves",
+    "openers": [
+     "pz-v-hej"
+    ],
+    "lines": [
+     "pz-v-hej",
+     "pz-m-nech"
+    ],
+    "variants": "none",
+    "undone": 6,
+    "back": 3,
+    "repeats": 3
+   },
+   {
+    "id": "pz-m-nepasuje",
+    "when": "a chip lies in the wrong place",
+    "openers": [
+     "pz-m-nepasuje"
+    ],
+    "lines": [
+     "pz-m-nepasuje"
+    ],
+    "variants": "none",
+    "undone": 77,
+    "back": 77,
+    "repeats": 77
+   }
+  ],
+  "DISKETA": [
+   {
+    "id": "disk-x-jejda0",
+    "when": "the virus is moved for the first time",
+    "openers": [
+     "disk-x-jejda0",
+     "disk-x-jejda1",
+     "disk-x-mazany"
+    ],
+    "lines": [
+     "disk-x-jejda0",
+     "disk-x-jejda1",
+     "disk-x-mazany"
+    ],
+    "variants": "other words",
+    "newOnly": true,
+    "undone": 5,
+    "back": 0,
+    "repeats": 0
+   },
+   {
+    "id": "disk-x-uzne",
+    "when": "every 121st push of the cockroach",
+    "openers": [
+     "disk-x-uzne"
+    ],
+    "lines": [
+     "disk-x-uzne",
+     "disk-v-ulamu"
+    ],
+    "variants": "length",
+    "recurs": true,
+    "undone": 7,
+    "back": 5,
+    "repeats": 3
+   },
+   {
+    "id": "disk-x-au0",
+    "when": "the cockroach lands",
+    "openers": [
+     "disk-x-au0",
+     "disk-x-au1",
+     "disk-x-au2"
+    ],
+    "lines": [
+     "disk-x-au0",
+     "disk-x-au1",
+     "disk-x-au2"
+    ],
+    "variants": "other words",
+    "recurs": true,
+    "undone": 69,
+    "back": 66,
+    "repeats": 58
+   }
+  ]
+ },
+ "ownClock": {
+  "BANKA": [
+   "bank-m-prohlednout",
+   "bank-m-tvorove",
+   "bank-m-fuj",
+   "bank-v-potvory",
+   "bank-m-organismy"
+  ],
+  "BARELY": [
+   "bar-m-barel",
+   "bar-m-rada",
+   "bar-m-mutanti",
+   "bar-v-lih",
+   "bar-v-sbirka"
+  ],
+  "BATYSKAF": [
+   "bat-v-vyp",
+   "bat-v-zved1",
+   "bat-v-zved0",
+   "bat-s-prome0",
+   "bat-s-prome1",
+   "bat-s-prome2",
+   "bat-s-snek0",
+   "bat-s-snek1",
+   "bat-s-snek2",
+   "bat-s-snek3"
+  ],
+  "CHODBA": [
+   "ch-v-halo0",
+   "ch-v-halo1",
+   "ch-v-halo2",
+   "ch-m-bojim0",
+   "ch-m-bojim1",
+   "ch-m-bojim2"
+  ],
+  "DEUTSCHE": [
+   "deu-p-trinken0",
+   "deu-p-trinken1",
+   "deu-p-los",
+   "deu-p-schnell",
+   "deu-p-jawohl",
+   "deu-p-stimmt",
+   "deu-p-streng",
+   "deu-p-ordnung",
+   "deu-p-skoll",
+   "deu-l-ja",
+   "deu-l-neznaju",
+   "deu-l-nesmotrel",
+   "deu-l-zivjot",
+   "deu-l-necital",
+   "deu-l-tovarisci"
+  ],
+  "DISKETA": [
+   "disk-m-ukol",
+   "disk-m-nahrat",
+   "disk-m-zmatlo",
+   "disk-m-tvorecci",
+   "disk-x-vir0",
+   "disk-x-vir1",
+   "disk-x-vir2"
+  ],
+  "DRAKAR": [
+   "dr-1-achjo",
+   "dr-1-procja",
+   "dr-1-chechtajici",
+   "dr-3-spravny",
+   "dr-3-cojeto",
+   "dr-3-radeji",
+   "dr-4-myslis",
+   "dr-4-erik",
+   "dr-3-mladez",
+   "dr-3-chlap",
+   "dr-3-mladi",
+   "dr-4-stejne",
+   "dr-2-uzbudeme1",
+   "dr-2-uzbudeme2",
+   "dr-2-odskocit",
+   "dr-2-netrva",
+   "dr-2-urcite",
+   "dr-5-srab1",
+   "dr-5-srab2",
+   "dr-5-srab3",
+   "dr-5-srab4",
+   "dr-5-srab5",
+   "dr-6-checheche",
+   "dr-8-ztichni1",
+   "dr-8-ztichni2",
+   "dr-8-nenechas",
+   "dr-8-aaa"
+  ],
+  "DRAKAR1": [
+   "d1-4-brb0",
+   "d1-4-brb1",
+   "d1-4-brb2",
+   "d1-3-brb0",
+   "d1-3-brb1",
+   "d1-3-brb2"
+  ],
+  "KAJUTA1": [
+   "k1-pap-sucharek",
+   "k1-pap-kruty",
+   "k1-pap-3xkruty",
+   "k1-pap-kruci",
+   "k1-pap-sakris",
+   "k1-pap-trhnisi",
+   "k1-pap-problem"
+  ],
+  "KAJUTA2": [
+   "ka2-v-papousek",
+   "ka2-m-kostra",
+   "k1-pap-sucharek",
+   "k1-pap-kruty",
+   "k1-pap-3xkruty",
+   "k1-pap-kruci",
+   "k1-pap-sakris",
+   "k1-pap-trhnisi",
+   "k1-pap-problem"
+  ],
+  "LODE": [
+   "b1-1",
+   "b1-2",
+   "b1-3",
+   "b1-4",
+   "b1-5",
+   "b1-6",
+   "b1-7",
+   "b1-8",
+   "b1-9",
+   "b1-a",
+   "b1-b",
+   "b1-c",
+   "b1-d",
+   "b1-e",
+   "b1-f",
+   "b1-g",
+   "b1-h",
+   "b1-i",
+   "b1-j",
+   "b1-vyhral",
+   "b1-zacinam",
+   "b1-znovu",
+   "b2-1",
+   "b2-2",
+   "b2-3",
+   "b2-4",
+   "b2-5",
+   "b2-6",
+   "b2-7",
+   "b2-8",
+   "b2-9",
+   "b2-a",
+   "b2-b",
+   "b2-c",
+   "b2-d",
+   "b2-e",
+   "b2-f",
+   "b2-g",
+   "b2-h",
+   "b2-i",
+   "b2-j",
+   "b2-vyhral",
+   "b2-znovu",
+   "lod-m-bohove",
+   "lod-v-modry",
+   "lod-v-zluty"
+  ],
+  "MAPA": [
+   "map-v-cojetam",
+   "map-m-sneci",
+   "map-v-oci",
+   "map-v-restart"
+  ],
+  "MIKRO": [
+   "mik-v-ticho0",
+   "mik-v-ticho1",
+   "mik-v-ticho2",
+   "mik-m-krab",
+   "mik-m-tusit",
+   "mik-v-proto",
+   "mik-v-tak"
+  ],
+  "POHON": [
+   "poh-v-ukol",
+   "poh-m-pohadali"
+  ],
+  "PUCLIK": [
+   "puc-v-fuska0",
+   "puc-v-fuska1"
+  ],
+  "SCORE": [],
+  "SECRET": [
+   "sec-v-ven0",
+   "sec-v-ven1",
+   "sec-v-ven2",
+   "sec-v-zavreny"
+  ],
+  "SMETAK": [
+   "sm-m-kramy0",
+   "sm-m-kramy1",
+   "sm-v-kramy2",
+   "sm-v-kramy3"
+  ],
+  "TRUP": [
+   "tr-m-ztuhl",
+   "tr-m-chlad1",
+   "tr-m-chlad2"
+  ],
+  "UTES": [
+   "uts-v-koraly"
+  ],
+  "VES": [
+   "ves-m-dik"
+  ],
+  "VITEJTE1": [
+   "vit-v-nevsimla",
+   "vit-v-automat",
+   "vit-m-nezkusime",
+   "vit-m-hlava",
+   "vit-v-hlava",
+   "vit-hs-vitejteA",
+   "vit-hs-vitejteB",
+   "vit-hs-vitejteC",
+   "vit-hs-vitejteD",
+   "vit-hs-demoni0",
+   "vit-hs-dite0",
+   "vit-hs-lod0",
+   "vit-hs-soud0",
+   "vit-hs-jidelna1",
+   "vit-m-jakze",
+   "vit-hs-jidelna2",
+   "vit-hs-kacir",
+   "vit-hs-vodovod0",
+   "vit-x-beg",
+   "vit-hs-reklama1",
+   "vit-hs-reklama2",
+   "vit-hs-reklama3",
+   "vit-hs-reklama4",
+   "vit-hs-reklama5",
+   "vit-x-end",
+   "vit-hs-klid1",
+   "vit-hs-klid2",
+   "vit-hs-klid3",
+   "vit-hs-klid4",
+   "vit-hs-pojis0"
+  ],
+  "VLADOVA": [
+   "vl-leb-kecy0",
+   "vl-leb-kecy1",
+   "vl-leb-kecy2",
+   "vl-leb-kecy3",
+   "vl-leb-kecy4"
+  ],
+  "WIN": [
+   "win-m-costim0",
+   "win-m-costim1",
+   "win-m-costim2",
+   "win-m-costim3",
+   "win-m-costim4"
+  ],
+  "ZAVAL": [
+   "zav-m-hrac",
+   "zav-v-sto",
+   "zav-m-krasa",
+   "zav-v-zaval",
+   "zav-m-kameny",
+   "zav-v-restart"
+  ],
+  "ZDVIZ1": [
+   "zd1-x-huhu1",
+   "zd1-x-huhu2",
+   "zd1-x-huhu3",
+   "zd1-x-huhu4",
+   "zd1-x-huhu5",
+   "zd1-x-huhu6"
+  ],
+  "ZDVIZ2": [
+   "zd2-x-hus0",
+   "zd2-x-hus1",
+   "zd2-x-kricet",
+   "zd2-x-nechteme",
+   "zd2-x-nechme",
+   "zd2-x-pokoj",
+   "zd2-x-fuj"
+  ],
+  "ZELVA": [
+   "zel-v-ukol",
+   "zel-v-coto0",
+   "zel-v-coto1",
+   "zel-v-coto2",
+   "zel-m-coto0",
+   "zel-m-coto1",
+   "zel-m-coto2",
+   "zel-m-potvora0",
+   "zel-m-potvora1",
+   "zel-v-stacit0",
+   "zel-v-stacit1",
+   "zel-m-nevim0",
+   "zel-m-nevim1",
+   "zel-v-nevim0",
+   "zel-v-nevim1",
+   "zel-v-cosedeje",
+   "zel-m-cimtoje",
+   "zel-v-tazelva",
+   "zel-v-bizarni",
+   "zel-m-priroda",
+   "zel-v-tvary"
+  ]
+ }
+}

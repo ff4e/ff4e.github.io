@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repeats after Undo</title>
+<style>
+  :root { color-scheme: light dark; --bg: light-dark(#fff, #16181d); --panel: light-dark(#f5f6f8, #1d2026); --line: light-dark(#dfe2e7, #2e323a);
+    --text: light-dark(#1c1f24, #e3e6eb); --dim: light-dark(#5d6570, #98a1ac); --little: light-dark(#b45309, #ff9a3c); --big: light-dark(#1d5fc4, #7fb2ff);
+    --on: light-dark(#dcebff, #233a5c); --set: light-dark(#0f7b3b, #5fd08a); --bad: light-dark(#b3261e, #ff7b72); }
+  * { box-sizing: border-box; }
+  body { margin: 0; display: grid; grid-template-columns: 290px 1fr; height: 100vh; background: var(--bg); color: var(--text); font: 14px/1.45 system-ui, sans-serif; }
+  #rooms { overflow-y: auto; background: var(--panel); border-right: 1px solid var(--line); }
+  #rooms h1 { font-size: 15px; margin: 14px 14px 8px; }
+  #rooms label { display: block; margin: 0 14px 10px; color: var(--dim); }
+  #rooms button { display: flex; gap: 8px; width: 100%; padding: 6px 14px; border: 0; border-top: 1px solid var(--line); background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  #rooms button[aria-current=true] { background: var(--on); }
+  #rooms .num { color: var(--dim); width: 1.6em; text-align: right; }
+  #rooms .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .done { color: var(--set); }
+  main { overflow-y: auto; padding: 18px 26px 60px; }
+  h2 { margin: 0; font-size: 20px; }
+  .dim { color: var(--dim); }
+  article { border: 1px solid var(--line); border-radius: 8px; margin: 16px 0; max-width: 1050px; }
+  article.set { border-color: var(--set); }
+  article header { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; padding: 9px 14px; background: var(--panel); border-radius: 8px 8px 0 0; }
+  article h3 { font-size: 14px; margin: 0; flex: 1 1 260px; }
+  .tag { font-size: 12px; border: 1px solid var(--line); border-radius: 9px; padding: 0 7px; color: var(--dim); }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 5px 8px; border-top: 1px solid var(--line); vertical-align: top; }
+  td:first-child { width: 42px; padding-left: 14px; }
+  td.who { width: 120px; } td.cz, td.en { width: 40%; }
+  .little { color: var(--little); } .big { color: var(--big); }
+  .play, footer button, #more button { border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: inherit; cursor: pointer; font: inherit; padding: 1px 8px; }
+  .play.on { background: var(--on); }
+  footer { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--line); }
+  select { font: inherit; padding: 3px 6px; max-width: 460px; background: var(--bg); color: inherit; border: 1px solid var(--line); border-radius: 6px; }
+  .state { min-width: 5em; } .state.bad { color: var(--bad); }
+  details { max-width: 1050px; margin-top: 8px; } summary { cursor: pointer; }
+</style>
+<nav id="rooms" aria-label="Rooms"><h1>Repeats after Undo</h1><label><input type="checkbox" id="open"> only rooms with something undecided</label><div id="list"></div></nav>
+<main id="main"><p class="dim">Loading…</p></main>
+<script type="module">
+const MODES = [
+  ['', 'Play again (as now)'],
+  ['skip', 'Skip'],
+  ['once', 'Play once more, then skip'],
+  ['alt', 'Say another line instead…'],
+  ['backoff', 'Play repeats 1, 2, 4, 8, … and skip the rest'],
+  ['p50', 'Play half the time (50 %)'],
+  ['p25', 'Play a quarter of the time (25 %)'],
+];
+const VARIANTS = { 'other words': 'has other versions', length: 'versions differ only in length', none: 'one version' };
+const $ = (s) => document.querySelector(s);
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids.filter((k) => k != null)); return e; };
+const get = async (url) => { const r = await fetch(url); const b = await r.json(); if (!r.ok) throw new Error(b.error); return b; };
+
+let rooms = [], current = '';
+const player = new Audio();
+let stop = () => {};
+/** Play lines one after another; a second press on the same button stops them. */
+async function play(button, lines) {
+  const again = button.classList.contains('on');
+  stop();
+  if (again) return;
+  let live = true;
+  button.classList.add('on');
+  stop = () => { live = false; player.pause(); button.classList.remove('on'); player.onended?.(); };
+  for (const l of lines) {
+    if (!live) return;
+    player.src = `/voice?room=${current}&line=${encodeURIComponent(l)}`;
+    await new Promise((done) => { player.onended = player.onerror = done; player.play().catch(done); });
+  }
+  if (live) stop();
+}
+
+function drawRooms() {
+  const only = $('#open').checked;
+  $('#list').replaceChildren(...rooms.filter((r) => !only || r.decided < r.total || r.room === current).map((r) => {
+    const b = el('button', { onclick: () => open(r.room) }, el('span', { className: 'num', textContent: r.num }), el('span', { className: 'name', textContent: r.cz, title: `${r.room}: ${r.en}` }),
+      el('span', { className: r.decided ? 'done' : 'dim', textContent: r.total ? `${r.decided}/${r.total}` : '–', title: r.total ? 'decided / can repeat' : 'nothing to decide' }));
+    b.setAttribute('aria-current', r.room === current);
+    return b;
+  }));
+}
+
+const fish = (name) => (/-m-/.test(name) ? 'little' : /-v-/.test(name) ? 'big' : '');
+function lineRow(l) {
+  const b = el('button', { className: 'play', textContent: '▶', title: `${l.name}, ${l.sec} s`, disabled: l.sec === 0 });
+  b.setAttribute('aria-label', `Play ${l.name}`);
+  b.onclick = () => play(b, [l.name]);
+  return el('tr', {}, el('td', {}, b), el('td', { className: `who ${fish(l.name)}`, textContent: l.speaker }), el('td', { className: 'cz', lang: 'cs', textContent: l.cz || '(a sound, no words)' }), el('td', { className: 'en dim', textContent: l.en }));
+}
+function often(c) {
+  if (!c.undone) return 'Not met in the scan; known from the room’s code';
+  return `Scan of 12 play-throughs: taken back ${c.undone}×, came again ${c.back}×, with nothing new ${c.repeats}×`;
+}
+function card(c, fishLines) {
+  const state = el('span', { className: 'state dim' });
+  state.setAttribute('role', 'status');
+  const mode = el('select', {}, ...MODES.map(([value, text]) => el('option', { value, textContent: text })));
+  mode.setAttribute('aria-label', 'When it repeats');
+  const alt = el('select', {}, el('option', { value: '', textContent: 'Pick a line…' }), ...fishLines.map((l) => el('option', { value: l.name, textContent: `${l.speaker}: ${l.cz}`, title: l.en })));
+  alt.setAttribute('aria-label', 'The line to say instead');
+  const hear = el('button', { textContent: '▶', type: 'button', onclick: () => alt.value && play(hear, [alt.value]) });
+  hear.setAttribute('aria-label', 'Play the picked line');
+  const all = el('button', { textContent: '▶ All lines', type: 'button', onclick: () => play(all, c.lines.map((l) => l.name)) });
+  const box = el('article', {}, el('header', {}, el('h3', { textContent: c.when[0].toUpperCase() + c.when.slice(1) }),
+    el('span', { className: 'tag', textContent: VARIANTS[c.variants] }),
+    c.recurs && el('span', { className: 'tag', textContent: 'recurs without Undo too', title: 'The original says it repeatedly as well. Undo brings it back sooner. Only those repeats are decided here.' }),
+    c.rare && el('span', { className: 'tag', textContent: 'rare', title: 'Only when the undo goes back past the event this room rewinds as a whole.' }),
+    el('span', { className: 'dim', textContent: often(c) })), el('table', {}, el('tbody', {}, ...c.lines.map(lineRow))));
+  if (c.newOnly) {
+    box.append(el('footer', {}, all, el('span', { className: 'dim', textContent: 'Undo brings it back only while it has a version you have not heard, so there is nothing to decide.' })));
+    return box;
+  }
+  const show = (d) => { mode.value = d?.mode ?? ''; alt.value = d?.alt ?? ''; alt.hidden = hear.hidden = mode.value !== 'alt'; box.classList.toggle('set', !!d); };
+  show(c.decision);
+  const save = async () => {
+    alt.hidden = hear.hidden = mode.value !== 'alt';
+    state.className = 'state dim';
+    if (mode.value === 'alt' && !alt.value) { state.textContent = 'Not saved yet: pick a line'; return; }
+    try {
+      const r = await fetch('/api/decide', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ room: current, id: c.id, mode: mode.value || null, ...(mode.value === 'alt' ? { alt: alt.value } : {}) }) });
+      const b = await r.json();
+      if (!r.ok) throw new Error(b.error);
+      c.decision = mode.value ? { mode: mode.value, alt: alt.value } : null;
+      show(c.decision);
+      state.textContent = 'Saved';
+      rooms = await get('/api/rooms');
+      drawRooms();
+    } catch (e) { state.className = 'state bad'; state.textContent = `Not saved: ${e.message}`; }
+  };
+  mode.onchange = alt.onchange = save;
+  box.append(el('footer', {}, all, el('span', { textContent: 'When it repeats:' }), mode, alt, hear, state));
+  return box;
+}
+async function open(name) {
+  stop();
+  current = name;
+  history.replaceState(null, '', `#${name}`);
+  drawRooms();
+  const r = rooms.find((x) => x.room === name);
+  const { conversations, fishLines } = await get(`/api/room?room=${name}`);
+  if (current !== name) return;
+  $('#main').replaceChildren(el('h2', { textContent: `${r.num}. ${r.cz}` }), el('div', { className: 'dim', textContent: `${r.en} · ${name}` }),
+    el('details', { id: 'more' }, el('summary', { textContent: 'What a decision does' }),
+      el('p', { textContent: 'A decision applies when Undo took the conversation back, it comes again, and you have already heard every line of it. A version or an ending you have not heard yet always plays. Play without Undo never changes.' }),
+      el('p', { textContent: 'The table lists every line the conversation can contain. Each time only some of them are said, in one of its versions. Skipped lines still move the room’s animations and flags on. A restart starts the counting again.' }),
+      el('p', { textContent: 'Choices are saved at once to src/data/undoRepeats.json. A game running from npm run dev reloads with them.' })),
+    ...conversations.map((c) => card(c, fishLines)));
+  $('#main').scrollTop = 0;
+}
+$('#open').onchange = drawRooms;
+try {
+  rooms = await get('/api/rooms');
+  await open(rooms.some((r) => r.room === location.hash.slice(1)) ? location.hash.slice(1) : rooms[0].room);
+} catch (e) { $('#main').textContent = `Could not load: ${e.message}`; }
+</script>
+</html>

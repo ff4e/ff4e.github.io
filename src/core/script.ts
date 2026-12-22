@@ -13,6 +13,7 @@ import type { Item, Room } from './room.js';
 import { Dir } from './dir.js';
 import { captureBank, type ScriptBank } from './scriptBank.js';
 import { heardLines } from './heardLines.js';
+import { fishOf, reviewNow, reviewRepeats, type Decision } from './undoDecisions.js';
 
 /** natoceni facing codes (URoom.pas:420-421). */
 export const SMER_VLEVO = 1;
@@ -21,11 +22,13 @@ export const SMER_VPRAVO = 2;
 export const MLUVI_MALA = 1;
 export const MLUVI_VELKA = 2;
 
-interface DialogEntry {
+export interface DialogEntry {
   delay: number;
   zvuk: string;
   prior: number;
   promSet?: SetFn;
+  /** The room's undo decisions have been applied to it (undoDecisions.ts). */
+  reviewed?: boolean;
 }
 
 /** An `addset`/`addd` callback. It is handed the script running it, which is not the one
@@ -150,6 +153,8 @@ export class Script {
 
   /** What the player has heard this visit, for what an undo brings back (heardLines.ts). */
   readonly heard = heardLines;
+  /** The room's decided repeats, set by the step engine; none leaves every line alone. */
+  decisions: readonly Decision[] = [];
   private queue: DialogEntry[] = [];
   private voiceEndCount = 0;
   private aktdialzvuk = 0;
@@ -403,8 +408,11 @@ export class Script {
     this.sound.musiccyc?.(name, prior);
   }
   /** Talk (RSound.pas): play a voice immediately (with subtitle) — not queued via addd. */
-  talkNow(name: string, prior: number): number {
-    return this.sound.talkNow?.(name, prior) ?? this.talk(name, prior);
+  talkNow(line: string, prior: number): number {
+    const name = this.decisions.length > 0 ? reviewNow(this, line) : line;
+    if (name === '') return 0;
+    const as = name === line ? prior : fishOf(name); // a decision's other line is a fish's
+    return this.sound.talkNow?.(name, as) ?? this.talk(name, as);
   }
   /** nah(a,b) (URoom.pas:3207): a random integer in the inclusive range [a,b]. */
   nah(a: number, b: number): number {
@@ -676,6 +684,11 @@ export class Script {
       }
     } while (!(prikaz >= 'a' && prikaz <= 'z') && cur.i <= it.anim.length);
     it.posAnim = cur.i;
+  }
+
+  /** Apply the room's decisions to what was queued since the last call. */
+  reviewRepeats(): void {
+    if (this.decisions.length > 0) this.queue = reviewRepeats(this, this.queue);
   }
 
   isDialog(): boolean {
