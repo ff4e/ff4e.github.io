@@ -207,10 +207,10 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   of a sequence, not only the first time each callback is pending. A transient strand that
   the next occurrence repairs before the solution ends (POHON's quarrel) passes unseen.
 
-- **A conversation with a single version still repeats word for word** when an undo brings it back.
-  Measured on the solution rooms: 275 conversations in 61 rooms can come back because of an undo,
-  and about 160 of them have nothing else to say. The ones with other versions vary (see the
-  2026-12-22 entry under Resolved).
+- **A conversation with nothing new to say still repeats word for word** when an undo brings it back,
+  until somebody decides otherwise: `npm run studio:lines` lists all 297 that can (in 61 rooms, with
+  text, voices and how often), and saves what each should do to `src/data/undoRepeats.json`. The file
+  is empty for now. Ten more come back only with an unheard version. See `tools/lines-studio/README.md`.
 - **Openings are the restart's.** What a room decides as the attempt starts (32 lines from attempt 2
   on, such as SECRET's crab eyes and UFO's cylinders) does not follow an undo, even one back to the
   start (owner's decision, 2026-12-22). TRUHLA's is the exception: the rebuild queues it again.

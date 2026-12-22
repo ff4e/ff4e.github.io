@@ -11,6 +11,7 @@
  * `EngineHooks`; the engine itself only mutates `Room`/`Script` and its own phase
  * state, so it runs unchanged under Node with no browser.
  */
+import { decisionsFor } from './undoDecisions.js';
 import { Dir } from './dir.js';
 import { Room } from './room.js';
 import type { RoomScript, Script } from './script.js';
@@ -93,7 +94,9 @@ export class StepEngine {
     public script: Script | null,
     public def: RoomScript | null,
     private readonly hooks: EngineHooks,
-  ) {}
+  ) {
+    if (script && def) script.decisions = decisionsFor(def.name);
+  }
 
   /** ToRecord (URoom.pas:1969): append an accepted move to the record log. */
   private recordMove(which: Which, dir: number): void {
@@ -292,7 +295,9 @@ export class StepEngine {
     } else {
       s.gstav = this.phase === 'fall' ? 1 : this.phase === 'turn' ? 6 : this.phase === 'exit' ? 7 : this.phase === 'kuk' ? 8 : 0;
     }
+    s.reviewRepeats(); // what `init` and the host queued, so that `prog`'s is told apart
     this.def.prog(s);
+    s.reviewRepeats();
     s.tickShodLod(); // advance and destructively render any falling ship (ShodLod/VyresLode)
   }
 

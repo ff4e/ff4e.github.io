@@ -32,6 +32,12 @@ export class HeardLines {
   private readonly owed = new Set<string>();
   /** What the undo in progress took back, for the room's `restorePresentation`. */
   private readonly justTaken = new Set<string>();
+  /** Line -> how many times an undo made way for it again in this attempt (undoDecisions.ts). */
+  private readonly returned = new Map<string, number>();
+  /** Conversation, by its first opener -> how much of `returned` its last coming answered. */
+  private readonly answered = new Map<string, number>();
+  /** Conversation -> its repeats in this attempt with nothing new to say. */
+  private readonly repeats = new Map<string, number>();
   /** The line being said, '' for none. */
   speaking = '';
 
@@ -60,6 +66,7 @@ export class HeardLines {
   takeBack(mark: number): void {
     for (const name of this.log.splice(mark)) {
       this.undone.set(name, (this.undone.get(name) ?? 0) + 1);
+      this.returned.set(name, (this.returned.get(name) ?? 0) + 1);
       this.owed.add(name);
       this.justTaken.add(name);
     }
@@ -69,15 +76,13 @@ export class HeardLines {
   /** A death's restart: `pokus` counts the new attempt, so nothing is taken back in it yet. */
   newAttempt(): void {
     this.attemptStart = this.log.length;
-    this.undone.clear();
-    this.owed.clear();
+    for (const m of [this.undone, this.owed, this.returned, this.answered, this.repeats]) m.clear();
   }
   reset(): void {
     this.log = [];
-    this.attemptStart = this.clock = 0;
+    this.newAttempt();
+    this.clock = 0;
     this.heardAt.clear();
-    this.undone.clear();
-    this.owed.clear();
     this.justTaken.clear();
     this.speaking = '';
   }
@@ -96,7 +101,9 @@ export class HeardLines {
   }
   /** Treat a line as taken back, for a conversation the rebuild itself repeats. */
   owe(name: string): void {
-    if (this.heard(name)) this.owed.add(name);
+    if (!this.heard(name)) return;
+    this.owed.add(name);
+    this.returned.set(name, (this.returned.get(name) ?? 0) + 1);
   }
   isOwed(name: string): boolean {
     return this.owed.has(name);
@@ -106,6 +113,27 @@ export class HeardLines {
   }
   lastHeard(name: string): number {
     return this.heardAt.get(name) ?? 0;
+  }
+
+  /** Is this coming of the conversation an undo's doing? Asked once per coming. */
+  broughtBack(openers: readonly string[]): boolean {
+    const n = openers.reduce((sum, name) => sum + (this.returned.get(name) ?? 0), 0);
+    const before = this.answered.get(openers[0]!) ?? 0;
+    this.answered.set(openers[0]!, n);
+    return n > before;
+  }
+  countRepeat(conversation: string): number {
+    const n = (this.repeats.get(conversation) ?? 0) + 1;
+    this.repeats.set(conversation, n);
+    return n;
+  }
+  /** Lines a decision left out count as heard now, like the ones said. */
+  skipped(names: readonly string[]): void {
+    for (const name of names) {
+      this.log.push(name);
+      this.heardAt.set(name, ++this.clock);
+      this.owed.delete(name);
+    }
   }
 }
 

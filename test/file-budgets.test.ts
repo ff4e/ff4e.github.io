@@ -309,7 +309,8 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // and keeps what it dropped, so an undo of the death hands that back to `adoptDialogue`.
   // 767 -> 779: what the player has heard is logged where a line starts, ends and is cut, and
   // `isSaying` reads the private queue. The bookkeeping itself is `src/core/heardLines.ts`.
-  ['src/core/script.ts', 779],
+  // 779 -> 792: the two places a line enters (the queue, `talkNow`) ask `undoDecisions.ts`.
+  ['src/core/script.ts', 792],
   // 720 -> 780 for `backgroundZx`, the canvas-2D half of the same change: the stripes
   // masked by the wall's alpha, plus the `paint`/`paintBg` split that lets it reuse the
   // wobbled-background half rather than copy it.
