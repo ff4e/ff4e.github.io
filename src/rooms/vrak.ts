@@ -8,6 +8,7 @@
  * r_VRAK_* values (URoom.pas:4866-4879). Fish are items 1 (big) and 2 (little).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -60,8 +61,8 @@ function prog(s: Script): void {
       (v[R.room_oknihach]! > 0 && it(R.velkar).x >= 12)
     ) {
       v[R.room_oknihach] = -100;
-      if (it(R.velkar).x >= 12) s.addv(3, 'vrak-v-nevejdu' + digit(s.random(2)));
-      s.addm(10, 'vrak-m-kupovat' + digit(s.random(2)));
+      if (it(R.velkar).x >= 12) s.addv(3, version(s, 'vrak-v-nevejdu', 2));
+      s.addm(10, version(s, 'vrak-m-kupovat', 2));
       s.addm(10, 'vrak-m-naco');
       // Pick 3..4 distinct "books to keep" lines.
       v[R.room_vyber] = 0;
@@ -89,12 +90,12 @@ function prog(s: Script): void {
       s.addm(0, 'vrak-m-pohadky');
     } else if (v[R.room_rada] === 0) {
       v[R.room_rada] = -1;
-      const pom1 = s.random(3) + 1;
+      const pom1 = pick(s, ['vrak-v-policky', 'vrak-m-predmety', 'vrak-v-policky']) + 1;
       if (pom1 % 2 === 1) s.addv(s.random(20) + 20, 'vrak-v-policky');
       if (pom1 >= 2) s.addm(s.random(20) + 20, 'vrak-m-predmety');
     } else if (v[R.room_oknihach] === -2 && it(R.velkar).x >= 12) {
       v[R.room_oknihach] = -500;
-      s.addm(5, 'vrak-m-cteni' + digit(s.random(3)));
+      s.addm(5, version(s, 'vrak-m-cteni', 3));
     } else if (v[R.room_oost] === 0 && s.dist(R.malar, R.sklibak) < 5 && s.random(100) < 3) {
       v[R.room_oost] = 1;
       s.addm(s.random(10) + 5, 'vrak-m-ostnatec');

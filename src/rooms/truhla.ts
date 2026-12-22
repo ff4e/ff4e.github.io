@@ -8,6 +8,7 @@
  * play the room rotates ambient chatter via `posl` (never the same line twice).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick, version } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -20,13 +21,21 @@ const R = {
   koruna2_blesk: 1,
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
+
+const OPENING = ['tru-v-nasly', 'tru-v-vkupe', 'tru-v-gral', 'tru-v-poklad'];
+/** What the opening's draw starts with, '' for the draws that stay silent (see `init`). */
+const openingLine = (hod: number): string =>
+  [0, 2, 4, 10, 20, 30, 50].includes(hod) ? 'tru-v-nasly' : [1, 3, 5, 11, 43].includes(hod) ? 'tru-v-vkupe' : '';
 
 function init(s: Script): void {
   const v = s.vars(R.room, 1);
   v[R.room_posl] = 2;
   let pom1 = 0;
-  switch (s.random(s.pokus + 1)) {
+  // The rebuild behind an undo queues the opening again, wherever the undo lands, so one the
+  // player has heard counts as the next attempt's (heardLines.ts).
+  const attempt = s.pokus + s.heard.timesSaid('tru-v-nasly') + s.heard.timesSaid('tru-v-vkupe');
+  if (attempt > s.pokus) for (const name of OPENING) s.heard.owe(name);
+  switch (pick(s, Array.from({ length: attempt + 1 }, (_, i) => openingLine(i)))) {
     case 0:
     case 2:
     case 4:
@@ -36,7 +45,7 @@ function init(s: Script): void {
     case 50:
       s.addv(s.random(30), 'tru-v-nasly');
       s.addm(7, 'tru-m-co');
-      if (s.random(2) === 1) s.addv(10 + s.random(6), 'tru-v-poklad');
+      if (pick(s, ['tru-v-gral', 'tru-v-poklad']) === 1) s.addv(10 + s.random(6), 'tru-v-poklad');
       else s.addv(10 + s.random(6), 'tru-v-gral');
       if (s.random(5) === 1) s.addm(7, 'tru-m-zrada');
       pom1 = 1;
@@ -53,7 +62,7 @@ function init(s: Script): void {
   }
   if (pom1 === 1) {
     s.addm(10 + s.random(10), 'tru-m-oznamit');
-    if (s.pokus < 3 || s.random(6) > 0) {
+    if (attempt < 3 || s.random(6) > 0) {
       s.addv(5 + s.random(5), 'tru-v-stacit');
       s.addm(7 + s.random(6), 'tru-m-zpochybnit');
     }
@@ -115,12 +124,12 @@ function prog(s: Script): void {
     v[R.room_posl] = pom1;
     switch (pom1) {
       case 0:
-        s.addm(500 + s.random(1000), 'tru-m-truhla' + digit(s.random(2)));
-        s.addv(10 + s.random(14), 'tru-v-truhla' + digit(s.random(2)));
+        s.addm(500 + s.random(1000), version(s, 'tru-m-truhla', 2));
+        s.addv(10 + s.random(14), version(s, 'tru-v-truhla', 2));
         break;
       case 1:
-        s.addm(500 + s.random(1000), 'tru-m-vzit' + digit(s.random(3)));
-        s.addv(10, 'tru-v-vzit' + digit(s.random(3)));
+        s.addm(500 + s.random(1000), version(s, 'tru-m-vzit', 3));
+        s.addv(10, version(s, 'tru-v-vzit', 3));
         break;
       case 2:
         s.addv(500 + s.random(1000), 'tru-v-zrak');

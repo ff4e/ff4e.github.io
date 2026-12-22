@@ -12,6 +12,7 @@
  * sequence. Uses only existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -146,7 +147,7 @@ function prog(s: Script): void {
       }
     } else if (v[R.room_venku] === 0) {
       v[R.room_venku] = 1;
-      s.addm(s.random(10) + 10, 'sec-m-ven' + digit(s.random(2)));
+      s.addm(s.random(10) + 10, version(s, 'sec-m-ven', 2));
     } else if (v[R.room_obaloncich] === 0) {
       v[R.room_obaloncich] = -1;
       s.addm(5, 'sec-m-balonky');
@@ -168,8 +169,8 @@ function prog(s: Script): void {
       // subtitled line no player of the 1998 build ever heard.
       s.addm(20, 'sec-m-krab');
       s.addv(10, 'sec-v-ktery');
-      s.addm(5, 'sec-m-dole' + digit(s.random(2)));
-      s.addv(5 + s.random(20), 'sec-v-normalni' + digit(s.random(2)));
+      s.addm(5, version(s, 'sec-m-dole', 2));
+      s.addv(5 + s.random(20), version(s, 'sec-v-normalni', 2));
     } else if (v[R.room_osose] === 0) {
       v[R.room_osose] = -1;
       s.addv(40, 'sec-v-socha');
@@ -427,7 +428,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     return settle(s);
   }
   const obaloncich = v[R.room_obaloncich]!;
+  const okrabechCil = v[R.room_okrabech]!;
   s.item(R.room).vars = [...live];
+  if (mayReturn(s, previous, ['sec-m-dole0', 'sec-m-dole1', 'sec-v-normalni0', 'sec-v-normalni1'])) s.vars(R.room)[R.room_okrabech] = okrabechCil;
   if (obaloncich > 0) s.vars(R.room)[R.room_obaloncich] = obaloncich;
   carryItem(s, previous, R.drzka);
   const dead = previous.room.anyFishDead ? [1, 2] : [];

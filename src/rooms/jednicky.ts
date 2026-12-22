@@ -11,6 +11,7 @@
  * escalates the refusals. Twelve pearls (perla1..12) shimmer via globpole[0..11].
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -100,7 +101,7 @@ function prog(s: Script): void {
     ) {
       v[R.room_flakat] = 1;
       s.addm(1, 'jed-m-flakas');
-      switch (s.random(2)) {
+      switch (pick(s, ['jed-v-uzivat0', 'jed-v-uzivat1'])) {
         case 0:
           s.addv(s.random(5), 'jed-v-uzivat0');
           break;

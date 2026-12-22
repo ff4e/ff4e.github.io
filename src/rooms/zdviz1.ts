@@ -19,6 +19,7 @@
  * script-driven `afaze`, so the room plays correctly. spec is set faithfully.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -102,9 +103,9 @@ function prog(s: Script): void {
       Math.abs(s.ydist(R.malar, R.shelka)) < 3 &&
       s.random(100) < 1
     ) {
-      if (s.random(2) === 0) s.addm(0, 'zd1-m-last');
+      if (pick(s, ['zd1-m-last', 'zd1-m-poved']) === 0) s.addm(0, 'zd1-m-last');
       else s.addm(0, 'zd1-m-poved');
-      if (s.random(2) === 0) s.addv(s.random(10), 'zd1-v-talis');
+      if (pick(s, ['zd1-v-talis', 'zd1-v-styd']) === 0) s.addv(s.random(10), 'zd1-v-talis');
       else s.addv(s.random(3), 'zd1-v-styd');
       v[R.room_lastura] = 1;
     } else if (
@@ -230,7 +231,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     for (const p of TALK_SOUNDS) s.ksnd(p);
     return;
   }
+  const lasturaCil = s.vars(R.room)[R.room_lastura]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['zd1-m-last', 'zd1-m-poved', 'zd1-v-talis', 'zd1-v-styd'])) s.vars(R.room)[R.room_lastura] = lasturaCil;
   carryItem(s, previous, R.dedek);
   const dead = previous.room.anyFishDead ? [1, 2] : [];
   for (const p of dead) s.ksnd(p);

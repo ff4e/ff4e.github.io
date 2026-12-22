@@ -12,6 +12,7 @@
 import type { Item, Room } from './room.js';
 import { Dir } from './dir.js';
 import { captureBank, type ScriptBank } from './scriptBank.js';
+import { heardLines } from './heardLines.js';
 
 /** natoceni facing codes (URoom.pas:420-421). */
 export const SMER_VLEVO = 1;
@@ -147,6 +148,8 @@ export class Script {
    */
   readonly globpole: number[] = new Array<number>(1024).fill(0);
 
+  /** What the player has heard this visit, for what an undo brings back (heardLines.ts). */
+  readonly heard = heardLines;
   private queue: DialogEntry[] = [];
   private voiceEndCount = 0;
   private aktdialzvuk = 0;
@@ -681,6 +684,10 @@ export class Script {
   noDialog(): boolean {
     return !this.isDialog();
   }
+  /** Is one of these lines still to be said, or being said? */
+  isSaying(names: readonly string[]): boolean {
+    return this.queue.some((d) => names.includes(d.zvuk)) || (this.aktdialzvuk !== 0 && names.includes(this.heard.speaking));
+  }
 
   clearDialog(): void {
     this.queue.length = 0;
@@ -702,7 +709,10 @@ export class Script {
    *  dropped entries are kept so that undoing the death does not strand the room. */
   fishDied(priors: readonly number[]): void {
     for (const p of priors) this.ksnd(p);
-    if (priors.includes(this.aktdialzvuk)) this.voiceEndCount = this.count;
+    if (priors.includes(this.aktdialzvuk)) {
+      this.voiceEndCount = this.count;
+      this.heard.cut();
+    }
     this.droppedByDeath.push(...this.queue);
     this.cancelPendingDialogue();
   }
@@ -732,6 +742,7 @@ export class Script {
         return; // still talking
       } else {
         this.aktdialzvuk = 0;
+        this.heard.finished();
         this.lastprom?.(0, this);
       }
     }
@@ -755,6 +766,7 @@ export class Script {
       // conversation is spoken rather than silently consumed (see SoundFns.voicesReady).
       if (this.sound.voicesReady && !this.sound.voicesReady()) return;
       this.aktdialzvuk = d.prior;
+      this.heard.started(d.zvuk);
       this.voiceEndCount = count + this.talk(d.zvuk, d.prior);
       d.promSet?.(d.prior, this);
       this.lastprom = d.promSet;

@@ -10,6 +10,7 @@
  * timed schedule (`uvod`) sprinkles ambient banter. Uses only existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -30,7 +31,6 @@ const R = {
   velkar: 7, // big fish
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.room, 8);
@@ -47,6 +47,9 @@ function init(s: Script): void {
   kr[R.krab_spi] = 0;
   kr[R.krab_dopad] = 10000;
 }
+
+/** The line each outcome of the coral talk's `random(10)` opens with. */
+const KORALY = ['re-m-libi2', 're-v-koraly0', 're-v-koraly0', 're-v-koraly1', 're-v-koraly1', 're-m-libi2', 're-v-koraly0', 're-v-koraly1', 're-v-koraly0', 're-v-koraly1'];
 
 function prog(s: Script): void {
   const v = s.vars(R.room);
@@ -66,7 +69,7 @@ function prog(s: Script): void {
     } else if (v[R.room_uvod]! <= 0) {
       let pom1 = 0;
       if (kr[R.krab_spi] === 0) {
-        switch (s.random(10)) {
+        switch (pick(s, KORALY)) {
           case 1:
           case 2:
             pom1 = 1 + 4;
@@ -125,12 +128,12 @@ function prog(s: Script): void {
       if (s.count % 2 === 1) v[R.room_bud] = 1;
       s.addd(0, 're-k-nesahej', 110);
     } else if (v[R.room_pobliz] === s.random(500) + 30) {
-      if (v[R.room_pobliz]! % 2 === 1) s.addd(5, 're-k-spim', 110);
+      if (pick(s, ['re-k-otravujete', 're-k-spim'], () => v[R.room_pobliz]! % 2) === 1) s.addd(5, 're-k-spim', 110);
       else s.addd(5, 're-k-otravujete', 110);
     } else if (v[R.room_rozhovor] === 0 && v[R.room_pobliz]! > 1 && s.random(333) === 1) {
       v[R.room_rozhovor] = 1;
-      s.addm(7, 're-m-uzitecny' + digit(s.random(2)));
-      if (s.count % 2 === 1) {
+      s.addm(7, version(s, 're-m-uzitecny', 2));
+      if (pick(s, ['re-v-nech', 're-v-obejit'], () => s.count % 2) === 1) {
         s.addv(7, 're-v-obejit');
       } else {
         s.addv(6, 're-v-nech');
@@ -139,7 +142,7 @@ function prog(s: Script): void {
     } else if (
       v[R.room_veselit] === 0 &&
       kr[R.krab_spi]! > 0 &&
-      s.random(2000 + 100 * s.pokus) <=
+      s.random(2000 + 100 * attemptFor(s, 're-v-nevsimej')) <=
         v[R.room_bud]! * 2 + v[R.room_nesahat]! * 2 + v[R.room_ahojkrabe]! + v[R.room_rozhovor]!
     ) {
       v[R.room_veselit] = 1;

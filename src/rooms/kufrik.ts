@@ -11,6 +11,7 @@
  * fish then auto-move from the recording and tutorial subtitles play.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -81,7 +82,7 @@ function prog(s: Script): void {
         }
         v[R.room_uvod] = 1;
       } else if (v[R.room_do_prace] === 0 && s.vars(R.kufr)[R.kufr_hotovo] === 1) {
-        switch (s.pokus) {
+        switch (attemptFor(s, 'kuf-v-doprace', 'kuf-v-dotoho')) {
           case 1:
             s.addv(10, 'kuf-v-doprace');
             break;
@@ -89,7 +90,7 @@ function prog(s: Script): void {
             s.addv(10, 'kuf-v-dotoho');
             break;
           default:
-            if (s.random(2) === 0) s.addv(10, 'kuf-v-doprace');
+            if (pick(s, ['kuf-v-doprace', 'kuf-v-dotoho']) === 0) s.addv(10, 'kuf-v-doprace');
             else s.addv(10, 'kuf-v-dotoho');
         }
         s.addm(5, 'kuf-m-ven');
@@ -101,7 +102,7 @@ function prog(s: Script): void {
         v[R.room_dilna] === 0 &&
         s.random(100) < 5
       ) {
-        if (s.pokus === 1) {
+        if (attemptFor(s, 'kuf-m-pravda') === 1) {
           s.addv(20, 'kuf-v-jeste');
           s.addm(2, 'kuf-m-disk');
           s.addv(6, 'kuf-v-restart');

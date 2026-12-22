@@ -11,6 +11,7 @@
  * per move via gfaze). Uses existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -90,7 +91,7 @@ function prog(s: Script): void {
       s.random(100) < 1
     ) {
       v[R.room_opldovi] = 1;
-      switch (s.random(3)) {
+      switch (pick(s, ['puc-m-pld0', 'puc-m-pld1', 'puc-m-hele'])) {
         case 0:
           s.addm(10, 'puc-m-pld0');
           break;
@@ -267,7 +268,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     for (const p of TALK_SOUNDS) s.ksnd(p);
     return;
   }
+  const opldoviCil = s.vars(R.room)[R.room_opldovi]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['puc-m-pld0', 'puc-m-pld1', 'puc-m-hele'], ['puc-m-slizka', 'puc-x-pldik'])) s.vars(R.room)[R.room_opldovi] = opldoviCil;
   if (assembled) s.item(R.prvni).vars = [...previous.item(R.prvni).vars];
   const dead = previous.room.anyFishDead ? [1, 2] : [];
   for (const p of dead) s.ksnd(p);

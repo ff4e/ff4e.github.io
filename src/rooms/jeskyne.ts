@@ -8,6 +8,7 @@
  * long chain of one-shot fish observations about the creatures and the grail.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -133,12 +134,12 @@ function roomBlock(s: Script): void {
     s.lookAt(R.malar, R.das) &&
     s.dist(R.malar, R.das) < 4
   ) {
-    switch (s.random(3)) {
+    switch (pick(s, ['jes-m-potvora0', 'jes-m-potvora1', 'jes-m-potvora2'])) {
       case 0: s.addm(1, 'jes-m-potvora0'); break;
       case 1: s.addm(1, 'jes-m-potvora1'); break;
       case 2: s.addm(1, 'jes-m-potvora2'); break;
     }
-    switch (s.random(3)) {
+    switch (pick(s, ['jes-v-potvora0', 'jes-v-potvora1', 'jes-v-potvora2'])) {
       case 0: s.addv(s.random(5), 'jes-v-potvora0'); break;
       case 1: s.addv(s.random(5), 'jes-v-potvora1'); break;
       // `jes-v-potvora2` is NOT in the shipped 063 package, and here the packaging cut
@@ -157,12 +158,12 @@ function roomBlock(s: Script): void {
   ) {
     v[R.room_onetopyrovi] = 1;
     s.addm(1, 'jes-m-netopyr0');
-    switch (s.random(3)) {
+    switch (pick(s, ['jes-v-netopyr0', 'jes-v-netopyr1', 'jes-v-netopyr2'])) {
       case 0: s.addv(s.random(5), 'jes-v-netopyr0'); break;
       case 1: s.addv(s.random(5), 'jes-v-netopyr1'); break;
       case 2: s.addv(s.random(5), 'jes-v-netopyr2'); break;
     }
-    switch (s.random(3)) {
+    switch (pick(s, ['jes-m-netopyr1', 'jes-m-netopyr2', 'jes-m-netopyr3'])) {
       case 0: s.addm(s.random(5), 'jes-m-netopyr1'); break;
       case 1: s.addm(s.random(5), 'jes-m-netopyr2'); break;
       case 2: s.addm(s.random(5), 'jes-m-netopyr3'); break;
@@ -173,7 +174,7 @@ function roomBlock(s: Script): void {
     s.item(R.das).y === 7 &&
     s.random(1000) < 4
   ) {
-    switch (s.random(2)) {
+    switch (pick(s, ['jes-v-nechut0', 'jes-v-nechut1'])) {
       case 0: s.addv(s.random(5), 'jes-v-nechut0'); break;
       case 1: s.addv(s.random(5), 'jes-v-nechut1'); break;
     }

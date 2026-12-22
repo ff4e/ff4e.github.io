@@ -8,6 +8,7 @@
  * stacked high — remark on how neatly it came together.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -62,7 +63,7 @@ function prog(s: Script): void {
     for (let pom1 = 1; pom1 <= 10; pom1++) if (s.item(pom1).y < pom2) pom2 = s.item(pom1).y;
     if (pom2 < 17) {
       s.addv(9, 'tet-v-kostky');
-      if (s.random(100) > 10 * (s.pokus - 3) || s.random(100) < 50)
+      if (s.random(100) > 10 * (attemptFor(s, 'tet-m-lepe') - 3) || s.random(100) < 50)
         s.addm(15 + s.random(7), 'tet-m-lepe');
     }
   }

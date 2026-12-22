@@ -8,6 +8,7 @@
  * cannons (delo1..4) flicker their burning fuses on staggered `count mod 4` phases.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -77,7 +78,7 @@ function prog(s: Script): void {
     (s.item(R.malar).x < 2 || s.item(R.malar).x > 25)
   ) {
     s.setBusy('little', 1);
-    switch (s.random(2)) {
+    switch (pick(s, ['del-m-jedn0', 'del-m-jedn1'])) {
       case 0:
         s.addm(0, 'del-m-jedn0');
         break;

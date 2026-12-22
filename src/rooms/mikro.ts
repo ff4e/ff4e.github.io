@@ -12,6 +12,7 @@
  * fish and the horse. Uses existing primitives only.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -97,7 +98,7 @@ function prog(s: Script): void {
   if (s.alive('little') && s.alive('big') && s.noDialog()) {
     const valec = s.item(R.valec);
     if (valec.x === 7 && valec.y === 9 && valec.dir === Dir.no && v[R.room_prekazka] === 0) {
-      switch (s.random(2)) {
+      switch (pick(s, ['mik-v-sakra', 'mik-v-projet'])) {
         case 0:
           s.addv(0, 'mik-v-sakra');
           break;

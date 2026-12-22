@@ -12,6 +12,7 @@
  * r_BATYSKAF_* values (URoom.pas:3739-3762).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -120,7 +121,7 @@ function prog(s: Script): void {
   if (v[R.main_halo] === 1) {
     v[R.main_halo] = 2;
     let pom1: number;
-    if (s.pokus > 5) pom1 = s.random(11);
+    if (attemptFor(s, 'bat-p-0', 'bat-p-5', 'bat-p-zhov0', 'bat-p-zhov1') > 5) pom1 = s.random(11);
     else pom1 = s.random(8);
     let pom2: number;
     switch (pom1) {
@@ -157,7 +158,7 @@ function prog(s: Script): void {
     if ((pom2 & 8) > 0) s.addd(5, 'bat-p-3', 49);
     if ((pom2 & 32) > 0) s.addd(5, 'bat-p-5', 49);
     if ((pom2 & 16) > 0) s.addd(5, 'bat-p-4', 49);
-    if (pom2 === 0) s.addd(5, 'bat-p-zhov' + digit(s.random(2)), 49);
+    if (pom2 === 0) s.addd(5, version(s, 'bat-p-zhov', 2), 49);
     s.addset(setHalo, 0);
   }
 

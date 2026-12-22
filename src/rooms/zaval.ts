@@ -8,6 +8,7 @@
  * no-progress attempts and, past 4, offers the "want me to save the player?" hint.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -34,21 +35,30 @@ function init(s: Script): void {
   }
 }
 
+/** The room's remarks by the attempt that adds them: the first line of each pair. */
+const HLASKY = ['zav-v-sto', 'zav-m-krasa', 'zav-v-zaval', 'zav-m-kameny', 'zav-v-restart'];
+
 function prog(s: Script): void {
   const v = s.vars(R.room);
 
   if (s.item(R.room).dir !== Dir.no) s.roompole[1] = 0;
 
   if (s.count === v[R.room_uz] && s.alive('little') && s.alive('big')) {
-    if (s.roompole[1]! > 4) {
+    const attempt = attemptFor(s, 'zav-v-sto', 'zav-v-venku', 'zav-m-hopskok', 'zav-v-zeleny', 'zav-m-pravda');
+    if (s.roompole[1]! > 4 || (attempt - s.pokus > 4 && !s.heard.heard('zav-m-hrac'))) {
       s.roompole[1] = -1;
       s.addm(1, 'zav-m-hrac');
       s.addv(9, 'zav-v-zachranit');
       v[R.room_uz]! += 222 + s.random(1111);
     } else {
       if (s.roompole[1]! > 0) s.roompole[1] = s.roompole[1]! - 1;
-      let pom1 = s.random(s.pokus + 1);
-      if (pom1 > 4 || s.roompole[1] === -1) pom1 = s.random(3);
+      // 'zav-v-restart' talks about restarting, so an undo's repeats never reach it: only a
+      // fourth real attempt does (owner's decision).
+      const pool = s.pokus < 4 ? Math.min(attempt, 3) : attempt;
+      const pom1 = pick(s, HLASKY.slice(0, Math.min(pool, 4) + 1), () => {
+        const hod = s.random(pool + 1);
+        return hod > 4 || s.roompole[1] === -1 ? s.random(3) : hod;
+      });
       switch (pom1) {
         case 0:
           s.addv(1, 'zav-v-sto');

@@ -10,6 +10,7 @@
  * generated r_PARTY1_* values (URoom.pas:4260-4298).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -133,8 +134,8 @@ function prog(s: Script): void {
       s.random(1000) < 3
     ) {
       v[R.room_bojise] = 1;
-      s.addm(20, 'pt1-m-vylezt' + digit(s.random(3)));
-      s.addv(s.random(10) + 5, 'pt1-v-pryc' + digit(s.random(2)));
+      s.addm(20, version(s, 'pt1-m-vylezt', 3));
+      s.addv(s.random(10) + 5, version(s, 'pt1-v-pryc', 2));
     } else if (v[R.room_ovalci] === 0 && pomb2) {
       v[R.room_ovalci] = 1;
       s.addv(3, 'pt1-v-valec');

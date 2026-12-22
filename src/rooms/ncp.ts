@@ -11,6 +11,7 @@
  * existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const LITTLE_USMEV = 4;
@@ -116,7 +117,7 @@ function prog(s: Script): void {
       if (s.aktivni() === 'big') {
         s.addv(0, 'ncp-v-mekky');
       } else {
-        switch (s.random(5)) {
+        switch (pick(s, ['ncp-m-tvrdy', 'ncp-m-tvrdy', 'ncp-m-tvrdy', 'ncp-m-tvrdy', 'ncp-m-komari'])) {
           case 0:
           case 1:
           case 2:

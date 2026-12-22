@@ -8,6 +8,7 @@
  * items) start toppling.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -70,7 +71,7 @@ function prog(s: Script): void {
       s.addv(s.random(10), 'bot-v-uveznen' + digit(s.random(2)));
     } else if (v[R.room_olebce] === 0 && s.dist(R.malar, R.lebzna) < 4) {
       v[R.room_olebce] = 1;
-      switch (s.random(2)) {
+      switch (pick(s, ['bot-v-lebka', 'bot-m-vidim'])) {
         // DELIBERATE DEVIATION (URoom.pas:14493). The Delphi source has
         // `addm(5,'bot-m-lebka')`, and no `bot-m-lebka` was ever recorded — it is in
         // neither this room's 059 package, the authors' master index, nor FFNG's data.
@@ -107,7 +108,7 @@ function prog(s: Script): void {
     } else if (v[R.room_opadu] === 0 && pom1 === 1 && s.random(100) < 5) {
       v[R.room_opadu] = 1;
       s.addm(10, 'bot-m-padaji');
-      s.addv(s.random(20), 'bot-v-vsak' + digit(s.random(2)));
+      s.addv(s.random(20), version(s, 'bot-v-vsak', 2));
     }
   }
 

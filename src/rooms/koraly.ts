@@ -13,6 +13,7 @@
  * room-music channel).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const ITEM_WATER = 255;
@@ -137,7 +138,15 @@ function sasSway(s: Script, idx: number, nohaSlot: number, kvetSlot: number, sas
   }
 }
 
+/** The six one-liners, in the order the room draws them. */
+const HLASKY = ['kor-m-dusi', 'kor-m-pocit', 'kor-m-bizarni', 'kor-v-bermudy', 'kor-v-inteligentni', 'kor-v-jedovate'];
+
 function prog(s: Script): void {
+  // The original adds its 1000s to `pokus` itself (URoom.pas:15399, 15475), and TRoom.Restart
+  // only increments it, so the attempt after the octopus played opens with "Pokud ovsem
+  // neaktivujeme tu chobotnici". The host hands every script a fresh `pokus`, so the 1000s live
+  // in `roompole[0]`, which a restart keeps and a room change clears, as `pokus` was.
+  const pokus = (): number => s.pokus + s.roompole[0]!;
   const v = s.vars(R.room);
   const bal = s.vars(R.balalajka);
 
@@ -153,15 +162,15 @@ function prog(s: Script): void {
     if (v[R.room_qhlaska]! > 0) v[R.room_qhlaska]!--;
 
     if (v[R.room_komentovaly]! < bal[R.balalajka_hrala]!) {
-      if (s.pokus < 1000) s.pokus += 1000;
+      if (pokus() < 1000) s.roompole[0]! += 1000;
       v[R.room_komentovaly] = bal[R.balalajka_hrala]!;
       if (v[R.room_komentovaly]! <= v[R.room_vydrz]!) {
-        switch (s.random(4)) {
+        switch (pick(s, ['kor-v-vali', 'kor-v-juchacka', 'kor-v-odvaz', 'kor-m-vsimlsis'])) {
           case 0:
           case 1:
-            if (s.random(2) === 1) s.addv(6, 'kor-v-juchacka');
+            if (pick(s, ['kor-v-vali', 'kor-v-juchacka']) === 1) s.addv(6, 'kor-v-juchacka');
             else s.addv(6, 'kor-v-vali');
-            switch (s.random(3)) {
+            switch (pick(s, ['kor-m-hraje', 'kor-m-nachob', ''])) {
               case 0:
                 s.addm(3, 'kor-m-hraje');
                 break;
@@ -185,7 +194,7 @@ function prog(s: Script): void {
           if (
             ((pom2 === 1 && [0, 1, 4].includes(pom1) && s.random(3) === 0) || (pom2 === 2 && pom1 === 5))
           ) {
-            switch (s.random(2)) {
+            switch (pick(s, ['kor-m-jinou', 'kor-m-neprehani'])) {
               case 0:
                 s.addm(5, 'kor-m-jinou');
                 break;
@@ -197,7 +206,7 @@ function prog(s: Script): void {
             s.addm(5, 'kor-m-lezekrkem');
           }
           if ((pom2 === 1 && [2, 3, 5].includes(pom1)) || (pom2 === 2 && pom1 === 4)) {
-            switch (s.random(2)) {
+            switch (pick(s, ['kor-v-lezekrkem', 'kor-v-kostice'])) {
               case 0:
                 s.addv(5, 'kor-v-lezekrkem');
                 break;
@@ -233,7 +242,7 @@ function prog(s: Script): void {
       s.addm(20, 'kor-m-tudiru');
     } else if (v[R.room_qhlaska] === 0) {
       v[R.room_qhlaska] = s.random(600) + 200;
-      const pom1 = s.random(6);
+      const pom1 = pick(s, HLASKY);
       if ((v[R.room_pouzito]! & (1 << pom1)) === 0) {
         switch (pom1) {
           case 0:
@@ -259,12 +268,12 @@ function prog(s: Script): void {
       v[R.room_pouzito] = v[R.room_pouzito]! | (1 << pom1);
     } else if (v[R.room_quvod] === 0) {
       switch (true) {
-        case s.pokus >= 1 && s.pokus <= 1000:
+        case pokus() >= 1 && pokus() <= 1000:
           v[R.room_quvod] = s.random(2) + 1;
           break;
-        case s.pokus >= 1001 && s.pokus <= 2000:
+        case pokus() >= 1001 && pokus() <= 2000:
           v[R.room_quvod] = 3;
-          s.pokus += 1000;
+          s.roompole[0]! += 1000;
           break;
         default:
           v[R.room_quvod] = s.random(4);

@@ -26,6 +26,7 @@
  * fish do not turn to face the way they swim. Nothing about the gameplay depends on it.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { Kind } from '../data/ffr.js';
 
@@ -121,13 +122,13 @@ function roomBlock(s: Script): void {
       zapniBonus(s);
       s.setBusy('big', 1);
       s.setBusy('little', 1);
-      if (s.pokus === 1) {
+      if (attemptFor(s, 'win-m-zavrene') === 1) {
         s.addv(0, 'win-v-pockej');
         s.addm(2, 'win-m-zavrene');
       }
       s.addset((val, cur) => cur.setBusy('little', val), 0);
       s.addset((val, cur) => cur.setBusy('big', val), 0);
-      if (s.pokus < 3 || s.random(100) < 40) {
+      if (attemptFor(s, 'win-m-vzit') < 3 || s.random(100) < 40) {
         s.addv(5, 'win-v-osvobodit');
         s.addm(10, 'win-m-ven');
         s.addv(0, 'win-v-citim');

@@ -8,6 +8,7 @@
  * grudging compliment. The room narrates the fish's data-recovery mission.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -140,7 +141,7 @@ function roomBlock(s: Script): void {
       s.addd(10, 'disk-x-nepohnes', 120, svabStav);
       break;
     case 8:
-      if (s.random(4) > 0) s.addd(3, 'disk-x-jejda' + chr(48 + s.random(2)), 120, svabStav);
+      if (s.random(4) > 0) s.addd(3, version(s, 'disk-x-jejda', 2), 120, svabStav);
       if (s.random(4) > 0) s.addd(6, 'disk-x-mazany', 120, svabStav);
       break;
     case 9:
@@ -226,7 +227,7 @@ function prog(s: Script): void {
       else if (v[R.svab_pam] === 1) {
         v[R.svab_pam] = 0;
         if (s.noDialog())
-          s.addd(0, 'disk-x-au' + chr(48 + s.random(3)), 120, (val, cur) => (cur.vars(R.svab)[R.svab_stav] = val));
+          s.addd(0, version(s, 'disk-x-au', 3), 120, (val, cur) => (cur.vars(R.svab)[R.svab_stav] = val));
       }
     }
   }
@@ -254,7 +255,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     if (s.vars(R.svab)[R.svab_stav]! >= 2) s.vars(R.svab)[R.svab_stav] = 0;
     return;
   }
+  const nepoCil = s.vars(R.room)[R.room_nepo]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['disk-x-jejda0', 'disk-x-jejda1'], ['disk-x-mazany'])) s.vars(R.room)[R.room_nepo] = nepoCil;
   for (const vir of [R.vir1, R.vir2]) if (s.vars(vir)[R.vir_stav] !== 1) carryItem(s, previous, vir);
   s.vars(R.svab)[R.svab_stav] = previous.vars(R.svab)[R.svab_stav]!;
   s.item(R.svab).afaze = previous.item(R.svab).afaze;

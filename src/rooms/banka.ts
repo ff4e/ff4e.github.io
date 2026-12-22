@@ -13,6 +13,7 @@
  * by a shared "nerus" (don't-disturb) counter and periodically re-armed (count mod 800).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { PldiciState } from '../core/pldici.js';
 
@@ -284,7 +285,7 @@ function roomBlock(s: Script): void {
 
     if (room[R.room_nep] === 0 && velkar.x === 40 && velkar.y > 13) {
       room[R.room_nep] = 1;
-      s.addv(4, 'bank-v-neproplavu' + d1(s.random(2)));
+      s.addv(4, version(s, 'bank-v-neproplavu', 2, 1));
     }
 
     if (room[R.room_vic]! < 2 && s.count % 8 === 1) {
@@ -339,7 +340,7 @@ function roomBlock(s: Script): void {
     if (room[R.room_pokusy] === 0 && (velkar.x > 32 || velkar.y > 17)) {
       room[R.room_pokusy] = 1;
       if (s.random(3) !== 1) {
-        s.addv(10, 'bank-v-pokusy' + d1(s.random(2)));
+        s.addv(10, version(s, 'bank-v-pokusy', 2, 1));
         room[R.room_hnerus] = 1;
       }
     }

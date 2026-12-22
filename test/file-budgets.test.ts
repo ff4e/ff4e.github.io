@@ -307,7 +307,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // and `adoptDialogue`, which needs the private queue; rooms decide what to carry.
   // 753 -> 767: `fishDied`, a death's KSnd + Zrus_dialogy. It ends the private active line
   // and keeps what it dropped, so an undo of the death hands that back to `adoptDialogue`.
-  ['src/core/script.ts', 767],
+  // 767 -> 779: what the player has heard is logged where a line starts, ends and is cut, and
+  // `isSaying` reads the private queue. The bookkeeping itself is `src/core/heardLines.ts`.
+  ['src/core/script.ts', 779],
   // 720 -> 780 for `backgroundZx`, the canvas-2D half of the same change: the stripes
   // masked by the wall's alpha, plus the `paint`/`paintBg` split that lets it reuse the
   // wobbled-background half rather than copy it.
