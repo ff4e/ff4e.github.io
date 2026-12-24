@@ -6,7 +6,7 @@
   "routes": [{ "pattern": "stats.fishfillets.net", "custom_domain": true }],
   "d1_databases": [
     // An identifier, not a secret: reaching the database takes the Cloudflare account.
-    { "binding": "DB", "database_name": "ff4e-stats", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "ff4e-stats", "database_id": "b73be5fc-4a11-4a3c-8a65-fa6469fc4a7b", "migrations_dir": "migrations" }
   ],
   "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }],
   // Daily, for the retention limit the privacy policy states.

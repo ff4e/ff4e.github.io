@@ -18,7 +18,7 @@ Wrangler needs Node 22.19 or later, newer than the rest of the repo does.
 
 ## Set up (once)
 
-    npx wrangler@4.175.0 login
+    npx wrangler@4.175.0 login                     # a new account also needs a workers.dev name, or the daily job fails
     npx wrangler@4.175.0 d1 create ff4e-stats      # put its id in wrangler.jsonc
     npm run stats:deploy
     npx wrangler@4.175.0 secret put STATS_PASSWORD --config stats/wrangler.jsonc
