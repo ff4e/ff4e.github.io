@@ -84,17 +84,17 @@ No third-party review plugin is needed. The web build does not request reviews.
 ## Deploy
 
 - Pushing a `v*` tag triggers the GitHub Actions Pages build (see `.github/workflows/`).
-  The live site is https://ff4e.github.io/.
+  The live site is https://fishfillets.net/.
 
 The web build is published to **GitHub Pages** via `.github/workflows/deploy.yml` (build on
 a pushed version tag `v*`, then Pages deploy — or run it manually via *workflow_dispatch*). It
 installs ffmpeg and builds the English voice packages (`npm run build:voices-en`, about two minutes).
 Because `copyPublicDir` is disabled (see `vite.config.ts`),
 `tools/stage-pages-assets.mjs` copies `public/*` into `dist/` (dereferencing the `public/data`
-symlink) and writes `.nojekyll` before the Pages artifact is uploaded. Optional
-**Cloudflare Web Analytics** is injected at build time only when the `CF_BEACON_TOKEN`
-secret (→ `VITE_CF_BEACON_TOKEN`) is set; otherwise analytics is a no-op (see
-`src/platform/analytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
+symlink) and writes `.nojekyll` before the Pages artifact is uploaded. The workflow also sets
+`VITE_STATS_URL`, which makes the website report room visits to the **play-statistics Worker**
+in [`stats/`](stats/README.md); without it, as in dev and in the app builds, nothing is sent
+(see `src/platform/analytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
 `__BUILD_DATE__` (logged to the console at boot).
 
 Vite builds two HTML entry points: the game at `/` and the project page at

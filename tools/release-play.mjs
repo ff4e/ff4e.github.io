@@ -123,9 +123,9 @@ if (requested !== 'next' && Number(requested) >= TV_VERSION_OFFSET) die(`--build
 if (requested === 'next' && !upload) die('--build next asks Play for the last version code, which needs --upload (and the service account)');
 const versionName = flag('--version') ?? JSON.parse(readFileSync(join(REPO, 'package.json'), 'utf8')).version;
 
-// Analytics live in the website build only (src/platform/analytics.ts, by build-time token):
-// the privacy policy says the apps send none, and this keeps that true.
-if (process.env.VITE_CF_BEACON_TOKEN) die('VITE_CF_BEACON_TOKEN is set: the app must be built without the website\'s analytics');
+// Play statistics live in the website build only (src/platform/analytics.ts, by build-time
+// endpoint): the privacy policy says the apps send none, and this keeps that true.
+if (process.env.VITE_STATS_URL) die('VITE_STATS_URL is set: the app must be built without the website\'s play statistics');
 
 let token = null;
 let edit = null;
