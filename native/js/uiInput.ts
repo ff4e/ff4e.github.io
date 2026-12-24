@@ -62,6 +62,7 @@ import { roomLoading } from './seams/framePacing.js';
 import { introKeyDown } from './introScreen.js';
 import { SwipeHold, SwipeTracker, type SwipeDir } from './remoteSwipe.js';
 import { heldMoveToken } from '../../src/app/movement.js';
+import { UNDO_REPEAT_MS } from '../../src/core/undoStack.js';
 import { OVERLAY_HOLD_MS, toggleInputOverlay } from './inputOverlay.js';
 
 export type InputSource = 'key' | 'pad' | 'remote';
@@ -160,14 +161,12 @@ function menuKey(down: boolean, code: string, now: number): void {
 // ── The remote's held Play/Pause: undo, and repeat while held ───────────────────────
 
 // The touch Undo's hold (undoButton.ts): a press that is released early is one undo; held,
-// it undoes after HOLD_DELAY_MS and then every REPEAT_MS, and the release adds nothing. The
+// it undoes after HOLD_DELAY_MS and then every UNDO_REPEAT_MS, and the release adds nothing. The
 // pointer-down / tick / pointer-up / click-suppression of `bindUndoHold` becomes
 // `undoHoldDown` / `undoHoldTick` / `undoHoldUp` below.
-// restates src/app/undoButton.ts `export function bindUndoHold(` @ b86a83c33198
+// restates src/app/undoButton.ts `export function bindUndoHold(` @ a09245e396e8
 // restates src/app/undoButton.ts `const HOLD_DELAY_MS = 350;` @ eae3855a24a3
 const HOLD_DELAY_MS = 350;
-// restates src/app/undoButton.ts `const REPEAT_MS = 80;` @ cdaaf951096a
-const REPEAT_MS = 80;
 
 let undoHold: { owner: unknown; nextAt: number; repeated: boolean; stopped: boolean } | null = null;
 
@@ -212,7 +211,7 @@ function undoHoldTick(now: number): void {
   h.repeated = true;
   undoOnce();
   h.owner = room; // undo rebuilds the room itself; that replacement is accepted
-  h.nextAt = now + REPEAT_MS;
+  h.nextAt = now + UNDO_REPEAT_MS;
 }
 
 // ── The room ────────────────────────────────────────────────────────────────────────

@@ -59,7 +59,7 @@ import { aiKufr, aiKufrFrames, disposeAiKufr } from './cutscene.js';
 import { endShowmode, inShowmode, initCutscene, skipCutscene, startCutscene, startShowmode } from './cutscenePlay.js';
 import { inReplay, replayAtShowmodeSpot } from './replayMode.js';
 import { cancelSolve, inAutoPlay, inSolvemode } from './solveMode.js';
-import { loadUndoHistory, undoAvailable, undoHistoryForSave, undoMove } from './undo.js';
+import { loadUndoHistory, undoAvailable, undoByKey, undoHistoryForSave, undoMove } from './undo.js';
 import {
   closeMapOverlay,
   dismissLegImage,
@@ -1501,7 +1501,7 @@ window.addEventListener('keydown', (e) => {
   // in this handler matched on `e.key` rather than on a physical `e.code`.
   if (e.key === '-') {
     e.preventDefault();
-    if (undoMove()) lightPanel(24); // the panel's UNDO button (render/panelUndo.ts)
+    if (undoByKey(e)) lightPanel(24); // the panel's UNDO button (render/panelUndo.ts)
     return;
   }
 

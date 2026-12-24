@@ -644,7 +644,7 @@ export function roomReady(): boolean {
  * A key down while a room is up (the map's are `mapScreen.ts`'s). Escape — the gamepad's Ⓑ —
  * goes back to the map, as the browser's does; while KUFRIK's briefcase story plays it skips
  * the story instead, and every other key is swallowed.
- * restates src/app/main.ts `window.addEventListener('keydown',` @ 413facacb833
+ * restates src/app/main.ts `window.addEventListener('keydown',` @ 04e6ac56b35e
  */
 export function keyDown(code: string): void {
   // While the briefcase story plays, input is swallowed; Escape skips it (zrus_kufr).
@@ -733,7 +733,7 @@ export function isPaused(): boolean {
  * Advance the game by the wall-clock time since the last frame: at most one 80 ms step,
  * dropping a backlog rather than fast-forwarding (`MAX_STEPS_PER_FRAME`, renderLoop.ts);
  * paused while the room is loading or its art has not landed. Returns the sub-tick alpha.
- * restates src/app/renderLoop.ts `export function loop(` @ c042970ce9ca
+ * restates src/app/renderLoop.ts `export function loop(` @ 9785d49a440e
  */
 export function advance(dt: number): number {
   soundTime(dt);

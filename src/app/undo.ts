@@ -68,7 +68,7 @@ import { phoneUi } from './touchButtons.js';
 import { ui } from './screenState.js';
 import { inSolvemode } from './solveMode.js';
 import { noteVisit } from './visitLog.js';
-import { decodeUndoHistory, encodeUndoHistory, shareSnapshot, undoTargetIndex } from '../core/undoStack.js';
+import { decodeUndoHistory, encodeUndoHistory, shareSnapshot, undoKeyDue, undoTargetIndex } from '../core/undoStack.js';
 import type { UndoSaveData } from '../core/undoStack.js';
 
 /** Points that the replay failed to reproduce, for the probes. See `undoMove`. */
@@ -238,6 +238,15 @@ export function undoMove(): boolean {
     idx--;
   }
   return false;
+}
+
+let lastKeyUndo = 0;
+
+/** The undo key went down, or the system repeated it (`undoKeyDue`). */
+export function undoByKey(e: { repeat: boolean; timeStamp: number }): boolean {
+  if (!undoKeyDue(e.repeat, e.timeStamp, lastKeyUndo)) return false;
+  lastKeyUndo = e.timeStamp;
+  return undoMove();
 }
 
 /** How many points the replay has failed to reproduce this session. Read by the probes;
