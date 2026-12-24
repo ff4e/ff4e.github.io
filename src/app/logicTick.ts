@@ -21,6 +21,7 @@ import { advanceSolve, inSolvemode, noteSolveDeath, noteSolveWin, solvemode, tic
 import { subsOn } from './playerSettings.js';
 import { ui } from './screenState.js';
 import { sampleUndoPoint } from './undo.js';
+import { noteVisit, tickVisit } from './visitLog.js';
 import { EFFECT_VOL, LOGIC_MS } from './stageGeometry.js';
 import { maybeBubble } from '../core/ambient.js';
 import { newChatter, tickChatter } from '../core/chatter.js';
@@ -81,6 +82,7 @@ export function step(): boolean {
     return false; // the map/intro screens have no game clock
   }
   setCount(count + 1);
+  tickVisit(LOGIC_MS, showmode !== null, inReplay() || inSolvemode());
   // Age a solution replay ONCE per tick, above every early return below. It used to be
   // aged next to where it advances, at the bottom — which meant any path that returned
   // early froze the run instead of failing it: KUFRIK's briefcase cutscene (the very next
@@ -208,7 +210,10 @@ export function step(): boolean {
   // solution replay kills fish on purpose — those deaths are not the player's.
   if (room.anyFishDead !== buzzedDead) {
     buzzedDead = room.anyFishDead;
-    if (buzzedDead && !showmode && !inReplay()) hapticDeath();
+    if (buzzedDead && !showmode && !inReplay()) {
+      hapticDeath();
+      noteVisit('deaths');
+    }
   }
   if (room.anyFishDead) {
     const eroded = room.tickRozpad();

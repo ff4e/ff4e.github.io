@@ -71,6 +71,9 @@ const { upload, build } = parseArgs(
     '(ASC_KEY_ID, ASC_ISSUER_ID) the lane checks that, and `next` picks it; without, check App Store Connect first.',
 );
 
+// The privacy policy says the apps send no play statistics (src/platform/analytics.ts).
+if (process.env.VITE_STATS_URL) die('VITE_STATS_URL is set: the app must be built without the website\'s play statistics');
+
 const { auth, buildNumber } = await settleAuthAndBuild({ requested: build, upload, platform: 'IOS', die });
 
 buildEnglishVoices(REPO, die); // before build:ios, whose staging copies public/ into the app

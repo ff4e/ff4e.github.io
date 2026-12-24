@@ -64,3 +64,6 @@ public/enhanced/_kufr/frames/
 
 # The desktop app's packaged builds (desktop/build.mjs).
 desktop/release/
+
+# The statistics Worker's local database and build (npm run stats:dev).
+stats/.wrangler/

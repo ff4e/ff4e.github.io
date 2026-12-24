@@ -73,6 +73,9 @@ export class StepEngine {
   srecord = '';
   /** Count of decoded moves the engine rejected — a harness regression signal. */
   blocked = 0;
+  /** Moves accepted live, by `press`. Unlike `srecord` it never counts a move a load or an
+   *  undo re-applied, and an undo does not take one back (`roomVisit.ts` reads it). */
+  presses = 0;
   /** jizda (Priprav, URoom.pas:26169): ticks of continuous, unobstructed movement. It
    *  drives the move speed-up (holding a direction accelerates) and resets whenever the
    *  fish stops or is pushing an object. */
@@ -118,6 +121,7 @@ export class StepEngine {
       this.animFrame = 0;
       this.activeAnimFish = which;
       this.recordMove(which, dir);
+      this.presses++;
       return 'turning';
     }
     if (room.beginMoveFish(which, dir)) {
@@ -126,6 +130,7 @@ export class StepEngine {
       this.cellFrames = this.moveFrames(); // lock the speed tier for this cell
       this.activeAnimFish = which;
       this.recordMove(which, dir);
+      this.presses++;
       return 'moving';
     }
     this.blocked++;

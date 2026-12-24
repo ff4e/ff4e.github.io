@@ -35,7 +35,8 @@ others are small enough to read.
   `playing()`/`talking()`, music) and talks only to an `AudioBackend` (`audioBackend.ts`);
   `webAudioBackend.ts` is the browser's, including the iOS interruption repair.
 - **`src/platform/`** — the two things that talk to the outside world: `feedback.ts` (what a
-  player's report may contain, and the three links out — pure) and `analytics.ts`.
+  player's report may contain, and the three links out — pure) and `analytics.ts` (room visits,
+  sent to the Worker in `stats/`; the website build only).
   `desktopHost.ts` is the desktop shell's bridge (`window.ff4eDesktop`), as the game sees it.
 - **`tools/`** — the CLIs and harnesses. `dump-ffr.ts` / `render-room.ts` are the M0/M1
   verification CLIs; `gen-room-table.py` regenerates `roomTable.ts` from the original Pascal;
@@ -214,6 +215,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `renderSettings.ts` | 2.0 k | What the game is drawn WITH — the four persisted choices: art tier, backend, idle-FPS saver, developer pane. |
 | `aiFilter.ts` | 2.5 k | The AI tier's colour look: three tunable channels written as CSS custom properties, clamped and persisted. |
 | `playerSettings.ts` | 1.2 k | The player's options: subtitle and voice language and the three volume buses. |
+| `visitLog.ts` | | The room visit in progress — begun and ended by the play clock, ticked by `logicTick` — for the play statistics. |
 | `voiceSwitch.ts` | | Changing the voice language mid-game: which language each installed package is in, and reloading the room's and the global packages in the new one. |
 | `layout.ts` | 2.9 k | Display layout and scaling. |
 | `stageGeometry.ts` | 2.2 k | How big the game is drawn, and the constants the simulation is timed by. |

@@ -22,6 +22,7 @@
  * main.ts destructures the returned object, so every call site there is unchanged.
  */
 import { migrateSnapshotSaves } from './saveMigration.js';
+import { beginVisit, endVisit } from './visitLog.js';
 
 export function openSaveStore() {
   /** Current localStorage save-data layout version (ff.schema). Bump when the shape
@@ -122,6 +123,7 @@ export function openSaveStore() {
   function startRoomClock(num: number): void {
     roomEnterAt = Date.now();
     roomClockNum = num;
+    beginVisit(num, solved);
   }
 
   /**
@@ -130,6 +132,7 @@ export function openSaveStore() {
    * visit that is never closed is lost, exactly as it is in the original.
    */
   function stopRoomClock(): void {
+    endVisit();
     if (!roomEnterAt) return;
     const elapsed = Date.now() - roomEnterAt;
     roomEnterAt = 0;

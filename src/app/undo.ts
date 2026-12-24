@@ -67,6 +67,7 @@ import { phoneUndoFocus } from './phoneUndoFocus.js';
 import { phoneUi } from './touchButtons.js';
 import { ui } from './screenState.js';
 import { inSolvemode } from './solveMode.js';
+import { noteVisit } from './visitLog.js';
 import { decodeUndoHistory, encodeUndoHistory, shareSnapshot, undoTargetIndex } from '../core/undoStack.js';
 import type { UndoSaveData } from '../core/undoStack.js';
 
@@ -226,6 +227,7 @@ export function undoMove(): boolean {
     restore(target.rec, target.snapshot, false, false);
     if (previousRoom && room) continuePhoneRoom(previousRoom, room);
     if (engine?.srecord === target.rec && room?.anyFishDead === false) {
+      noteVisit('undos');
       if (focusBeforeUndo) {
         const which = phoneUndoFocus(focusBeforeUndo.rec, target.rec, focusBeforeUndo.active, room.alive);
         if (which) focusRestoredFish(which);
