@@ -58,6 +58,9 @@ export interface RenderLoopHost {
 
 let host!: RenderLoopHost;
 
+/** The room last painted. Every rebuild restarts `count`, so two of them in one tick (a held undo) sign alike. */
+let paintedRoom: typeof room = null;
+
 /** Hand this module its view of the game. Called once, from `main.ts`, during boot. */
 export function initRenderLoop(h: RenderLoopHost): void {
   host = h;
@@ -306,8 +309,9 @@ export function loop(now: number): void {
     // anyone who has not asked for that.
     const aiFrame = room !== null && aiRoomRenderActive(room);
     const dirtyOnly = renderOnDirty || (aiFrame && lastRoomBackend === 'cpu');
-    if (!dirtyOnly || forceRoomRedraw || roomAnimating() || zxAnim || waterAnim || sig !== lastRoomSig) {
+    if (!dirtyOnly || forceRoomRedraw || roomAnimating() || zxAnim || waterAnim || sig !== lastRoomSig || room !== paintedRoom) {
       draw();
+      paintedRoom = room;
       setLastWaterPaint(now); // any room paint satisfies the water for this interval
       setRoomPaints(roomPaints + 1);
       setPerfPaint(perfPaint + 1);

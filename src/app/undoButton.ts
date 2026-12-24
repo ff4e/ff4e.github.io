@@ -4,9 +4,9 @@ import { roomLoading } from './framePacing.js';
 import { phoneMenuOpen } from './phoneControls.js';
 import { ui } from './screenState.js';
 import { touchOptionsOpen } from './touchOptions.js';
+import { UNDO_REPEAT_MS } from '../core/undoStack.js';
 
 const HOLD_DELAY_MS = 350;
-const REPEAT_MS = 80;
 
 /** Install BEFORE the normal click listener, so releasing a hold cannot undo once more. */
 export function bindUndoHold(button: HTMLButtonElement, repeat: () => void): void {
@@ -50,7 +50,7 @@ export function bindUndoHold(button: HTMLButtonElement, repeat: () => void): voi
     // Undo rebuilds the room itself. Accept that replacement, but not a later
     // restart/load/room change while this finger is still down.
     owner = room;
-    if (pointer !== null) timer = setTimeout(tick, REPEAT_MS);
+    if (pointer !== null) timer = setTimeout(tick, UNDO_REPEAT_MS);
   };
 
   button.addEventListener('pointerdown', (e) => {

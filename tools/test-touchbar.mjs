@@ -27,7 +27,7 @@
 import { chromium } from 'playwright';
 import { exitProbe, WAIT_BACKSTOP } from './ui-lib.mjs';
 import { checkDialogueHints } from './ui-dialogue-hints.mjs';
-import { checkUndoHold } from './ui-undo-hold.mjs';
+import { checkUndoHold, checkUndoKeyHold } from './ui-undo-hold.mjs';
 import { checkTabletOptions, tapPanel } from './ui-tablet-options.mjs';
 import { touchBarEdgeFor, touchBarLeftW } from '../src/app/touchBarEdge.ts';
 
@@ -689,6 +689,7 @@ try {
   await tap(p, 24, { force: true });
   const after = await p.evaluate(() => [window.__ff.moves(), window.__ff.screen()]);
   expect(after[0] === 0 && after[1] === 'room', 'and pressing it anyway is a clean no-op');
+  await checkUndoKeyHold(p, expect);
   await checkUndoHold(p, expect, '#touchbar-undo');
 
   // ── The rescue case, which is why undo does NOT copy save's rule. `CanSave` refuses

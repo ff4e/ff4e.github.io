@@ -26,6 +26,7 @@ import {
   shareSnapshot,
   undoTargetIndex,
   type UndoPoint,
+  undoKeyDue,
 } from '../src/core/undoStack.js';
 
 const point = (rec: string): UndoPoint => ({ rec, snapshot: null });
@@ -313,5 +314,17 @@ describe('a history from a room that writes globpole every tick', () => {
     expect(data.pool.some((e) => !Array.isArray(e))).toBe(true);
     expect(decodeUndoHistory(JSON.parse(JSON.stringify(data)))).toEqual(history);
     expect(decodeUndoHistory(JSON.parse(JSON.stringify(data)), { strict: true })).toEqual(history);
+  });
+});
+
+describe('undoKeyDue', () => {
+  it('steps a held key at the button rate however fast the system repeats it, and never drops a press', () => {
+    const undone = (events: [number, boolean][]): number[] => {
+      let last = 0;
+      return events.filter(([t, held]) => undoKeyDue(held, t, last) && ((last = t), true)).map(([t]) => t);
+    };
+    const held = Array.from({ length: 21 }, (_, i): [number, boolean] => [1500 + i * 15, true]);
+    expect(undone([[1000, false], ...held])).toEqual([1000, 1500, 1590, 1680, 1770]);
+    expect(undone([[2000, false], [2020, false], [2040, false]])).toEqual([2000, 2020, 2040]);
   });
 });
