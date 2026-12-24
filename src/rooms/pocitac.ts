@@ -9,6 +9,7 @@
  * or PC is lifted. No creatures.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -65,6 +66,8 @@ function prog(s: Script): void {
 
     if (s.roompole[0] === 0) s.roompole[0] = s.random(2) + 1;
     else s.roompole[0] = 3 - s.roompole[0]!;
+    // An undo takes the turn back with the conversation, so ask which one was heard.
+    s.roompole[0] = pick(s, ['poc-m-myslis', 'poc-v-napad'], () => s.roompole[0]! - 1) + 1;
 
     switch (s.roompole[0]) {
       case 1:

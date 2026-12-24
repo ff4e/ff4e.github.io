@@ -12,6 +12,7 @@
  * (URoom.pas:3614-3655).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { carryItem } from './carry.js';
 
 const R = {
@@ -237,7 +238,7 @@ function prog(s: Script): void {
         } else if (v[R.room_qpejsek] === 0 && s.playing(351)) {
           v[R.room_qpejsek] = -1;
           s.addm(10 + s.random(30), 'dr-m-podivej');
-          const pom1 = s.random(2);
+          const pom1 = pick(s, ['dr-v-napsa', 'dr-v-nato']);
           if (pom1 === 0 || s.random(2) === 0) s.addm(3, 'dr-m-nedycha');
           if (pom1 === 0) s.addv(6, 'dr-v-napsa');
           else s.addv(7, 'dr-v-nato');
@@ -668,6 +669,7 @@ function restorePresentation(s: Script, previous?: Script): void {
   const target = s.vars(R.room);
   const [quvod, qpejsek] = [target[R.room_quvod]!, target[R.room_qpejsek]!];
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['dr-v-napsa', 'dr-v-nato'])) s.vars(R.room)[R.room_qpejsek] = qpejsek;
   for (const i of CREW) carryItem(s, previous, i);
   const dead = previous.room.anyFishDead ? [1, 2] : [];
   for (const p of dead) s.ksnd(p);

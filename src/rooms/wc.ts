@@ -8,6 +8,7 @@
  * fish is item 5.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -44,7 +45,7 @@ function prog(s: Script): void {
       if (s.pokus !== 1) s.adddel(s.random(500) + 20);
       else s.adddel(s.random(20) + 20);
     } else if (v[R.room_timerdruhe] === 0) {
-      pom1 = v[R.room_druha]!;
+      pom1 = pick(s, ['wc-m-prasecinky', 'wc-m-hrbitov', 'wc-v-oblibene'], () => v[R.room_druha]! - 1) + 1;
       v[R.room_timerdruhe] = -1;
       s.adddel(30);
     } else if (v[R.room_omise] === 0 && s.item(R.malar).y >= 19) {

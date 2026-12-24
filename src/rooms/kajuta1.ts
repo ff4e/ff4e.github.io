@@ -14,6 +14,7 @@
  * and here the fish notice ("what are you doing?" / "sorry") and reset it.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -174,7 +175,7 @@ function prog(s: Script): void {
         if (v[R.room_truh] === 0) {
           if (s.noDialog()) {
             v[R.room_truh]!--;
-            switch (s.random(2)) {
+            switch (pick(s, ['k1-m-copak', 'k1-m-myslis'])) {
               case 0:
                 s.addm(0, 'k1-m-copak');
                 s.addv(3, 'k1-v-kdovi');
@@ -420,7 +421,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     return;
   }
   const nekro = s.vars(R.room)[R.room_nekro]!;
+  const truhCil = s.vars(R.room)[R.room_truh]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['k1-m-copak', 'k1-m-myslis'], ['k1-v-kdovi', 'k1-pap-drahokamy', 'k1-v-bedna'])) s.vars(R.room)[R.room_truh] = truhCil;
   s.vars(R.room)[R.room_nekro] = nekro;
   s.room.gspec = previous.room.gspec;
   const dead = previous.room.anyFishDead;

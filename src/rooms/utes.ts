@@ -6,6 +6,7 @@
  * object names map to item indices, var names to Vars^ slots.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -58,7 +59,7 @@ function prog(s: Script): void {
         v[R.room_mzaval] = 1;
       }
       if (v[R.room_vzaval] === 0 && item(R.velkar).x > 43 && s.facingRight('big')) {
-        if (s.random(3 + s.pokus) < 4) s.addv(2, 'uts-v-projet0');
+        if (s.random(3 + attemptFor(s, 'uts-v-projet0', 'uts-v-projet1')) < 4) s.addv(2, 'uts-v-projet0');
         else s.addv(2, 'uts-v-projet1');
         v[R.room_vzaval] = 1;
         v[R.room_mzaval] = 1;
@@ -70,8 +71,8 @@ function prog(s: Script): void {
       if (v[R.room_rozhovor]! <= s.count) {
         v[R.room_rozhovor] = v[R.room_rozhovor]! + 6666 + s.random(s.pokus * 42);
         s.addv(10, 'uts-v-koraly');
-        if (s.pokus < 4 || s.random(6) > 0) s.addm(10, 'uts-m-tvorove');
-        if (s.pokus === 1 || s.random(4) > 0) {
+        if (attemptFor(s, 'uts-m-tvorove') < 4 || s.random(6) > 0) s.addm(10, 'uts-m-tvorove');
+        if (attemptFor(s, 'uts-m-zivocich') === 1 || s.random(4) > 0) {
           s.addv(10, 'uts-v-mikroskop');
           s.addm(10, 'uts-m-zivocich');
           if (s.random(3) > 0) s.addm(10, 'uts-m-zelvy');
@@ -97,7 +98,7 @@ function prog(s: Script): void {
       ) {
         v[R.room_uz] = 1;
         s.addv(6, 'uts-v-konecne');
-        if (s.random(s.pokus + v[R.room_chud]! * 6) < 4) s.addm(7, 'uts-m-chudak');
+        if (s.random(attemptFor(s, 'uts-m-chudak') + v[R.room_chud]! * 6) < 4) s.addm(7, 'uts-m-chudak');
         v[R.room_chud] = 1;
       }
       if (

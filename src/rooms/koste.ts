@@ -10,6 +10,7 @@
  * ported faithfully.)
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -62,7 +63,7 @@ function prog(s: Script): void {
       if (pom1 < 3) s.addv(0, 'kos-v-koste' + digit(pom1));
     } else if (v[R.room_namet] === 0 && s.random(100) < 3 && metla.y >= 15) {
       v[R.room_namet] = 1;
-      let pom1 = s.random(3);
+      let pom1 = pick(s, ['kos-m-zamet0', 'kos-m-zamet2', 'kos-m-zamet3']);
       if (pom1 > 0) pom1++;
       s.addm(40, 'kos-m-zamet' + digit(pom1));
       if (s.random(100) < 70) s.addm(s.random(20) + 10, 'kos-m-zamet1');

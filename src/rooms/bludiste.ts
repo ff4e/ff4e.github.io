@@ -11,6 +11,7 @@
  * primitives only.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -26,7 +27,6 @@ const R = {
   malar: 4, // little fish
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.room, 4);
@@ -83,10 +83,10 @@ function prog(s: Script): void {
       s.random(100) < 8
     ) {
       v[R.room_osundavani] = 1;
-      const pom1 = s.pokus === 1 ? 3 : s.random(4);
+      const pom1 = attemptFor(s, 'bl-m-visi') === 1 ? 3 : s.random(4);
       s.adddel(20);
       if (pom1 >= 1) {
-        switch (s.random(2)) {
+        switch (pick(s, ['bl-m-koral0', 'bl-v-koral1'])) {
           case 0:
             s.addm(0, 'bl-m-koral0');
             break;
@@ -96,7 +96,7 @@ function prog(s: Script): void {
         }
       }
       if (pom1 >= 2) s.addm(s.random(10) + 3, 'bl-m-visi');
-      if (pom1 >= 3) s.addv(s.random(10) + 3, 'bl-v-nevim' + digit(s.random(2)));
+      if (pom1 >= 3) s.addv(s.random(10) + 3, version(s, 'bl-v-nevim', 2));
     } else if (
       v[R.room_osundavani]! < 2 &&
       s.item(R.muchoblud).x <= 14 &&

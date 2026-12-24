@@ -11,6 +11,7 @@
  * to talk. No fish item-index references — everything keys off role.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick, version } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -21,7 +22,6 @@ const R = {
   dlouha: 15,
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.room, 4);
@@ -85,8 +85,8 @@ function prog(s: Script): void {
       case 2:
         s.addv(0, 'ufo-v-dovnitr');
         s.addm(5 + s.random(10), 'ufo-m-tajemstvi');
-        s.addv(10 + s.random(90), 'ufo-v-zjistit' + digit(s.random(2)));
-        if (s.random(2) === 0) s.addm(5, 'ufo-m-tady');
+        s.addv(10 + s.random(90), version(s, 'ufo-v-zjistit', 2));
+        if (pick(s, ['ufo-m-tady', 'ufo-m-nevim']) === 0) s.addm(5, 'ufo-m-tady');
         else s.addm(5, 'ufo-m-nevim');
         break;
     }

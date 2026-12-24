@@ -9,6 +9,7 @@
  * about whether to save only the holy one or all of them (uvod/pokr/tusili chatter).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -92,7 +93,7 @@ function prog(s: Script): void {
       } else {
         s.addm(10, 'gr-m-svaty1'); // "we carry the holy one, or all of them"
         s.addv(6, 'gr-v-vsechny1');
-        if (s.pokus < 2 || s.random(100) < 70) s.addm(8, 'gr-m-jensvaty');
+        if (attemptFor(s, 'gr-m-jensvaty') < 2 || s.random(100) < 70) s.addm(8, 'gr-m-jensvaty');
       }
       s.stdKonecKrajniHlasky();
     } else if (v[R.room_tusili] === 0 && v[R.room_uztovedi]! < 2 && s.random(1000) === 1) {
@@ -118,7 +119,7 @@ function prog(s: Script): void {
     case 1: {
       s.addm(10, 'gr-m-gral');
       s.addv(8, 'gr-v-jiste');
-      const pom1 = 48 + s.random(2);
+      const pom1 = 48 + pick(s, ['gr-m-zare0', 'gr-m-zare1']);
       s.addm(8, 'gr-m-zare' + digit(pom1));
       s.addv(8, 'gr-v-nic' + digit(pom1));
       break;

@@ -10,6 +10,7 @@
  * generated r_DEUTSCHE_* values (URoom.pas:4735-4747).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -71,10 +72,11 @@ function prog(s: Script): void {
       s.random(100) < 3
     ) {
       v[R.room_olosech] = 1;
+      const attempt = attemptFor(s, 'deu-l-pozalsta', 'deu-l-los');
       let pom1: number;
-      if (s.pokus === 1) pom1 = 1;
-      else if (s.pokus === 2) pom1 = 2;
-      else pom1 = s.random(3);
+      if (attempt === 1) pom1 = 1;
+      else if (attempt === 2) pom1 = 2;
+      else pom1 = pick(s, ['', 'deu-l-pozalsta', 'deu-l-los']);
       if (pom1 === 1) {
         s.addv(10, 'deu-v-radsi');
         s.addd(s.random(10) + 5, 'deu-l-pozalsta', 101, setLoos);
@@ -227,6 +229,9 @@ function prog(s: Script): void {
  * `papouch_cinnost` = 111 without the callback that ends it: the elk or the parrot mouthed
  * until its next line, and an elk banked before `addset(setLoos, 30)` never shook his head.
  *
+ * The elk's aside is the exception: one the undo took back comes again while its other version
+ * ("Ja ruskij los.") is unheard. In 1998 a restart brought it (`mayReturn`, heardLines.ts).
+ *
  * The snail peeks when nudged, which is the fish's doing, so it is left as the target had
  * it. With a fish dead, the fish's own lines (the death lines) are not carried. A load has
  * no queue, so it leaves the elk and the parrot quiet.
@@ -239,7 +244,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     s.vars(R.papouch)[R.papouch_cinnost] = 0;
     return;
   }
+  const olosechCil = s.vars(R.room)[R.room_olosech]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['deu-l-pozalsta', 'deu-l-los'], ['deu-p-schnell'])) s.vars(R.room)[R.room_olosech] = olosechCil;
   carryItem(s, previous, R.loos);
   s.vars(R.papouch)[R.papouch_cinnost] = previous.vars(R.papouch)[R.papouch_cinnost]!;
   s.item(R.papouch).afaze = previous.item(R.papouch).afaze;

@@ -9,6 +9,7 @@
  * pristroj) oscillates its dish 0..6 back and forth. Uses existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -95,8 +96,8 @@ function prog(s: Script): void {
     ) {
       v[R.p_pristrojek] = 1;
       s.addm(9, 'pap-m-radio');
-      v[R.p_nahoda] = s.random(3);
-      if (s.pokus > 5 && s.random(100) < 40) v[R.p_nahoda] = 4;
+      v[R.p_nahoda] = pick(s, ['pap-v-radio', 'pap-v-divny', 'pap-v-radio']);
+      if (attemptFor(s, 'pap-m-radio') > 5 && s.random(100) < 40) v[R.p_nahoda] = 4;
       switch (v[R.p_nahoda]) {
         case 0:
           s.addv(5 + s.random(4), 'pap-v-radio');
@@ -122,8 +123,8 @@ function prog(s: Script): void {
     ) {
       v[R.p_zelezo] = 1;
       s.addm(9, 'pap-m-ocel');
-      v[R.p_nahoda] = s.random(2);
-      if (s.pokus > 5 && s.random(100) < 40) v[R.p_nahoda] = 2;
+      v[R.p_nahoda] = pick(s, ['pap-v-vufu', 'pap-m-naucit']);
+      if (attemptFor(s, 'pap-m-ocel') > 5 && s.random(100) < 40) v[R.p_nahoda] = 2;
       switch (v[R.p_nahoda]) {
         case 0:
           s.addv(5 + s.random(4), 'pap-v-vufu');
@@ -148,10 +149,10 @@ function prog(s: Script): void {
       s.vars(R.magnetek)[R.magnetek_kolik] !== 0 &&
       v[R.p_cas1] === 0
     ) {
-      if (s.pokus < 6 || s.random(100) < 60) {
+      if (attemptFor(s, 'pap-v-pole') < 6 || s.random(100) < 60) {
         v[R.p_blesky] = 1;
         s.addv(9, 'pap-v-pole');
-        if (s.random(100) < 70) {
+        if (pick(s, ['pap-m-nedobre', 'pap-m-mraz'], () => (s.random(100) < 70 ? 0 : 1)) === 0) {
           v[R.p_spatne] = 1;
           s.addm(5 + s.random(4), 'pap-m-nedobre');
         } else {
@@ -172,9 +173,9 @@ function prog(s: Script): void {
       s.addv(9, 'pap-v-tesno');
     } else if (v[R.p_bouchacka] === 0 && s.dist(R.bambitka, R.malar) < 3) {
       v[R.p_bouchacka] = 1;
-      if (s.pokus < 4 || s.random(100) < 30) {
+      if (attemptFor(s, 'pap-m-coje') < 4 || s.random(100) < 30) {
         s.addm(9, 'pap-m-coje');
-        v[R.p_nahoda] = s.random(5);
+        v[R.p_nahoda] = pick(s, ['pap-m-nejde', 'pap-m-pistole', 'pap-v-laserova', '', '']);
         switch (v[R.p_nahoda]) {
           case 0:
             s.addm(16, 'pap-m-pistole');

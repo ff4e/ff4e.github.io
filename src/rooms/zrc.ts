@@ -9,6 +9,7 @@
  * 8 (big).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -52,7 +53,7 @@ function prog(s: Script): void {
 
   if (v[R.room_odjel] === 0 && s.venku('big') && s.alive('little')) {
     v[R.room_odjel] = 1;
-    switch (s.random(3)) {
+    switch (pick(s, ['zr-m-takfajn', 'zr-m-tojeon', 'zr-m-pockej'])) {
       case 0:
         s.addm(10, 'zr-m-takfajn');
         break;
@@ -104,7 +105,7 @@ function prog(s: Script): void {
     if (v[R.room_hulakat]! > 0) v[R.room_hulakat]!--;
     else if (v[R.room_hulakat] === 0) {
       v[R.room_hulakat] = -1;
-      switch (s.random(3)) {
+      switch (pick(s, ['zr-v-hej', 'zr-v-halo', 'zr-v-jetunekdo'])) {
         case 0:
           s.addv(3, 'zr-v-hej');
           break;
@@ -115,7 +116,7 @@ function prog(s: Script): void {
           s.addv(3, 'zr-v-jetunekdo');
           break;
       }
-      switch (s.random(3)) {
+      switch (pick(s, ['zr-m-nervi', 'zr-m-nepovykuj', 'zr-m-tadyjsem'])) {
         case 0:
           s.addm(9, 'zr-m-nervi');
           break;
@@ -128,7 +129,7 @@ function prog(s: Script): void {
       }
     }
     if (s.noDialog() && s.vars(R.malar)[R.malar_trpelivost] === 0) {
-      if (s.random(2) === 0) s.addm(0, 'zr-m-obliceje');
+      if (pick(s, ['zr-m-obliceje', 'zr-m-prestan']) === 0) s.addm(0, 'zr-m-obliceje');
       else s.addm(0, 'zr-m-prestan');
       s.vars(R.malar)[R.malar_trpelivost] = s.random(600) + 100;
     }

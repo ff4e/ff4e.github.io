@@ -7,6 +7,7 @@
  * intro and the heap remark can be pre-suppressed on later attempts. No creatures.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -46,7 +47,7 @@ function prog(s: Script): void {
       }
       v[R.room_uvod] = 1;
     } else if (v[R.room_smet] === 0) {
-      switch (s.random(2)) {
+      switch (pick(s, ['nog-v-smetiste0', 'nog-v-smetiste1'])) {
         case 0:
           s.addv(0, 'nog-v-smetiste0');
           break;

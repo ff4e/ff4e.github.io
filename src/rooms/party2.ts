@@ -13,6 +13,7 @@
  * semantics are preserved here (shared JS variables, limits captured once).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 
 const R = {
   room: 0,
@@ -211,16 +212,16 @@ function prog(s: Script): void {
       }
     } else if (v[R.room_opikniku] === 0) {
       v[R.room_opikniku] = s.random(50) + 50;
-      s.addm(20, 'pt2-m-piknik' + digit(s.random(4)));
+      s.addm(20, version(s, 'pt2-m-piknik', 4));
     } else if (v[R.room_ounave] === 0) {
       v[R.room_ounave] = s.random(50) + 50;
-      s.addv(20, 'pt2-v-unaveni' + digit(s.random(2)));
+      s.addv(20, version(s, 'pt2-v-unaveni', 2));
     } else if (v[R.room_oublizeni] === 0) {
       v[R.room_oublizeni] = s.random(50) + 50;
-      s.addv(20, 'pt2-v-nemohou' + digit(s.random(2)));
+      s.addv(20, version(s, 'pt2-v-nemohou', 2));
     } else if (v[R.room_otezkosti] === 0) {
       v[R.room_otezkosti] = -1;
-      s.addv(20, 'pt2-v-minule' + digit(s.random(2)));
+      s.addv(20, version(s, 'pt2-v-minule', 2));
     }
   }
 

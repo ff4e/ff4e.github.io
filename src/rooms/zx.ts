@@ -10,6 +10,7 @@
  * a deferred render-pass task. Everything gameplay-relevant here is faithful.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -147,7 +148,7 @@ function roomBlock(s: Script): void {
     s.item(R.malar).dir !== Dir.no &&
     s.random(8) === 0
   ) {
-    if (s.pokus > 2 && s.random(100) < 60) {
+    if (attemptFor(s, 'zx-m-jetpack') > 2 && s.random(100) < 60) {
       v[R.s_skladat] = 1;
     } else {
       v[R.s_skladat] = 1;
@@ -160,7 +161,7 @@ function roomBlock(s: Script): void {
     s.dist(R.manic, R.velkar) < 6 &&
     s.random(100) < 8
   ) {
-    if (s.pokus > 3 && s.random(100) < 10 + 50 * s.roompole[1]!) {
+    if (attemptFor(s, 'zx-v-manicminer') > 3 && s.random(100) < 10 + 50 * s.roompole[1]!) {
       v[R.s_miner] = 1;
     } else {
       s.roompole[1] = 1;

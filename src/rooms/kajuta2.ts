@@ -10,6 +10,7 @@
  * primitives (incl. the by-ref `prom` in addd).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -71,6 +72,9 @@ function init(s: Script): void {
   s.item(R.papzivy).afaze = 9;
 }
 
+/** The big fish's answer about the map, by the room's `random(7)`. */
+const MAPY = ['ka2-v-mapa0', 'ka2-v-mapa0', 'ka2-v-mapa1', 'ka2-v-mapa1', 'ka2-v-mapa2', 'ka2-v-mapa2', ''];
+
 function prog(s: Script): void {
   const v = s.vars(R.room);
 
@@ -115,7 +119,7 @@ function prog(s: Script): void {
     ) {
       v[R.room_poklad] = 1;
       s.addm(s.random(5), 'ka2-m-posledni');
-      switch (s.random(7)) {
+      switch (pick(s, MAPY)) {
         case 0:
         case 1:
           s.addv(s.random(5), 'ka2-v-mapa0');
@@ -138,7 +142,7 @@ function prog(s: Script): void {
     ) {
       v[R.room_chobotnicka] = 1;
       s.addm(1, 'ka2-m-chapadlo');
-      switch (s.random(3)) {
+      switch (pick(s, ['ka2-v-fik', 'ka2-v-napad', ''])) {
         case 0:
           s.addv(s.random(5) + 10, 'ka2-v-fik');
           break;
@@ -374,7 +378,11 @@ function restorePresentation(s: Script, previous?: Script): void {
     s.vars(R.papouch)[R.papouch_stav] = 0;
     return;
   }
+  const v = s.vars(R.room);
+  const [pokladCil, chobotnickaCil] = [v[R.room_poklad]!, v[R.room_chobotnicka]!];
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, MAPY.filter(Boolean))) s.vars(R.room)[R.room_poklad] = pokladCil;
+  if (mayReturn(s, previous, ['ka2-v-fik', 'ka2-v-napad'])) s.vars(R.room)[R.room_chobotnicka] = chobotnickaCil;
   s.vars(R.papouch)[R.papouch_stav] = previous.vars(R.papouch)[R.papouch_stav]!;
   s.item(R.papouch).afaze = previous.item(R.papouch).afaze;
   const dead = previous.room.anyFishDead ? [1, 2] : [];

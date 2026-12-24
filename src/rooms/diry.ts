@@ -13,6 +13,7 @@
  * directly above it. malar (22) / velkar (23) are the little / big fish.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { vladceKsichtyFrame } from './vladce.js';
 
@@ -105,7 +106,7 @@ function prog(s: Script): void {
       else pom1 = s.random(v[R.room_pocetrad]! + 1);
       s.adddel(s.random(10));
       if (pom1 > 0) {
-        switch (s.random(2)) {
+        switch (pick(s, ['dir-m-rada' + digit(pom1 - 1), 'dir-v-rada' + digit(pom1 - 1)])) {
           case 0:
             s.addm(0, 'dir-m-rada' + digit(pom1 - 1));
             break;

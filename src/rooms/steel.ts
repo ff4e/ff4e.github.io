@@ -9,6 +9,7 @@
  * primitive; `bgfaze` is kept in a room var.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const MAX_VOLUME = 64;
@@ -21,7 +22,6 @@ const R = {
   valec: 1,
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.main, 3);
@@ -41,7 +41,7 @@ function prog(s: Script): void {
       s.sndcyc('steel-x-ticho', -2);
       v[R.main_houk]!++;
     } else if (v[R.main_citac] === 0 && s.alive('little')) {
-      s.addm(0, 'steel-m-' + digit(s.random(2)));
+      s.addm(0, version(s, 'steel-m-', 2));
       v[R.main_citac] = -1;
     }
   } else {

@@ -207,12 +207,50 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   of a sequence, not only the first time each callback is pending. A transient strand that
   the next occurrence repairs before the solution ends (POHON's quarrel) passes unseen.
 
+- **A conversation with a single version still repeats word for word** when an undo brings it back.
+  Measured on the solution rooms: 275 conversations in 61 rooms can come back because of an undo,
+  and about 160 of them have nothing else to say. The ones with other versions vary (see the
+  2026-12-22 entry under Resolved).
+- **Openings are the restart's.** What a room decides as the attempt starts (32 lines from attempt 2
+  on, such as SECRET's crab eyes and UFO's cylinders) does not follow an undo, even one back to the
+  start (owner's decision, 2026-12-22). TRUHLA's is the exception: the rebuild queues it again.
+- **An opening cut by an undo is lost** in the 43 rooms that do not carry their conversation.
+- **WIN, inside the bonus level.** `restore` replays the moves without `prog`, which is what hands
+  control to the elderly pair, so the first undo in there skips several points and leaves the player
+  steering the young fish under `gspec` 5. Undoing on to the moment of entering repairs it.
+
 ## Excluded by design (not issues)
 
 - **ZAVER #71** — non-playable ending screen.
 - **SCORE #72** — non-playable results screen.
 
 ## Resolved
+
+### 🟠 Undo only ever heard a conversation's first version — fixed 2026-12-22
+
+In 1998 a trigger came again only after a restart, and the rooms answer a repeat with `pokus` or
+with dice. Undo fired the trigger again with the same `pokus`: DEUTSCHE's elk never said "Ja ruskij
+los.", ZAVAL kept to its first two remarks, and random lines could repeat back to back.
+
+`src/core/heardLines.ts` logs the lines the player has heard to the end and what an undo took back:
+
+- `attemptFor` gives a conversation `pokus` plus the times an undo took it back. It is counted per
+  conversation, so an unheard one keeps its first version. 27 mid-room triggers in 16 rooms use it.
+- `pick`/`version` prefer a version not heard yet. With nothing taken back they are the plain draw.
+- `mayReturn` lets a conversation that a carrying room says once per visit come again while a
+  version of it is unheard: 13 conversations in 11 rooms, the elk's aside among them. Not DRAKAR1's
+  handoff (saying it again would restart the band), POHON's project (its first version already has
+  every line) or MAPA's opening.
+- ZAVAL's "po každém restartu" pair stays with real restarts (owner's decision).
+
+Play without undo is unchanged: 1 944 attempts over all 72 rooms, compared with the previous
+revision line by line and draw by draw, differ only in KORALY.
+
+**KORALY lost a line even with Restart.** The original adds 1000 to `pokus` once the octopus has
+played, and the next attempt opens with "Pokud ovšem neaktivujeme tu chobotnici."
+(`URoom.pas:15399`). The port added it to a script the restart throws away. It is in `roompole` now.
+
+Covered by `test/undo-repeats.test.ts`.
 
 ### 🟡 BATYSKAF: "Should I turn it off?" before the alarm rang (a 1998 bug) — fixed 2026-12-19
 

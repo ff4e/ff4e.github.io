@@ -11,6 +11,7 @@
  * prior 105). Uses existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { carryItem } from './carry.js';
 
@@ -29,7 +30,6 @@ const R = {
   sprc: 15,
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.room, 6);
@@ -100,8 +100,8 @@ function prog(s: Script): void {
       }
       break;
     case 2:
-      s.addm(7, 'br-m-vsim' + digit(s.random(3)));
-      s.addv(0, 'br-v-nerozvadet' + digit(s.random(3)));
+      s.addm(7, version(s, 'br-m-vsim', 3));
+      s.addv(0, version(s, 'br-v-nerozvadet', 3));
       if (s.random(7) > 0) {
         s.addm(10, 'br-m-dva');
         s.addv(5, 'br-v-dost');

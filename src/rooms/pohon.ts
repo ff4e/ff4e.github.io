@@ -10,6 +10,7 @@
  * room. Uses existing primitives.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -150,6 +151,8 @@ function prog(s: Script): void {
     ) {
       if (v[R.room_kteraprosba] === 0) v[R.room_kteraprosba] = s.random(2) + 1;
       else v[R.room_kteraprosba] = 3 - v[R.room_kteraprosba]!;
+      // An undo takes the turn back with the greeting, so ask which one was heard.
+      v[R.room_kteraprosba] = pick(s, ['poh-m-dobryden0', 'poh-m-dobryden1'], () => v[R.room_kteraprosba]! - 1) + 1;
       s.addm(0, 'poh-m-dobryden' + digit(v[R.room_kteraprosba]! - 1));
       if (s.vars(R.smutny)[R.smutny_hybese] === 1) s.vars(R.smutny)[R.smutny_hybese] = 2;
       if (s.vars(R.nasrany)[R.nasrany_hybese] === 1) s.vars(R.nasrany)[R.nasrany_hybese] = 2;

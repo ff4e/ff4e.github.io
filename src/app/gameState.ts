@@ -44,6 +44,7 @@ import type { RoomScript, Script, ScriptSnapshot } from '../core/script.js';
 import type { StepEngine } from '../core/stepEngine.js';
 import type { SubtitleSystem } from '../render/subtitles.js';
 import type { UndoPoint } from '../core/undoStack.js';
+import { heardLines } from '../core/heardLines.js';
 
 // ── The room ────────────────────────────────────────────────────────────────
 export let ffr: FfrRoom | null = null;
@@ -138,6 +139,7 @@ export let deadAttempt: UndoPoint[] | null = null;
 
 /** Start a fresh undo history: a room change, or the player's own Restart. */
 export function clearUndoHistory(): void {
+  heardLines.reset();
   undoHistory.length = 0;
   deadAttempt = null;
 }
@@ -149,6 +151,7 @@ export function setUndoHistory(points: readonly UndoPoint[]): void {
 }
 /** A death auto-restart: start a fresh history, but keep the ended attempt's behind it. */
 export function retireUndoHistory(): void {
+  heardLines.newAttempt();
   deadAttempt = undoHistory.splice(0);
 }
 /** The player has moved on from the restart's start position: the ended attempt is gone. */

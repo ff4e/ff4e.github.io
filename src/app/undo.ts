@@ -70,6 +70,7 @@ import { inSolvemode } from './solveMode.js';
 import { noteVisit } from './visitLog.js';
 import { decodeUndoHistory, encodeUndoHistory, shareSnapshot, undoKeyDue, undoTargetIndex } from '../core/undoStack.js';
 import type { UndoSaveData } from '../core/undoStack.js';
+import { heardLines } from '../core/heardLines.js';
 
 /** Points that the replay failed to reproduce, for the probes. See `undoMove`. */
 let undoDiverged = 0;
@@ -143,7 +144,7 @@ export function sampleUndoPoint(): void {
   const top = undoHistory[undoHistory.length - 1];
   if (top && top.rec === rec) return; // nothing has happened since the last point
   const snapshot = activeScript?.s.snapshot() ?? null;
-  undoHistory.push({ rec, snapshot: snapshot ? shareSnapshot(top?.snapshot ?? null, snapshot) : null });
+  undoHistory.push({ rec, snapshot: snapshot ? shareSnapshot(top?.snapshot ?? null, snapshot) : null, said: heardLines.mark() });
   const drop = undoHistory.length - 1 - SNAPSHOT_DEPTH;
   if (drop >= 0 && undoHistory[drop]!.snapshot !== null) undoHistory[drop]!.snapshot = null;
 }
@@ -213,6 +214,7 @@ export function undoMove(): boolean {
   // faithfully can only be found out by replaying it, and doing that speculatively on
   // every press would cost a full rebuild per candidate anyway. The bottom point is the
   // room's start with an empty record, which cannot diverge, so this always terminates.
+  heardLines.beginUndo();
   while (idx >= 0) {
     const target = undoHistory[idx]!;
     // Truncate FIRST: this both drops the position being left and leaves `target` on top,
@@ -224,6 +226,7 @@ export function undoMove(): boolean {
     // is unusable at the rate a player taps undo. This is the first non-test caller of
     // that branch; the load and the demo both take the animated one.
     const previousRoom = room;
+    heardLines.takeBack(target.said ?? 0); // before the rebuild: the room's `init` asks
     restore(target.rec, target.snapshot, false, false);
     if (previousRoom && room) continuePhoneRoom(previousRoom, room);
     if (engine?.srecord === target.rec && room?.anyFishDead === false) {
@@ -281,5 +284,6 @@ export function undoHistoryForSave(): UndoSaveData | null {
  * only point. That degrades to "nothing to undo until you move", never to a lost save.
  */
 export function loadUndoHistory(data: unknown): void {
+  heardLines.reset();
   setUndoHistory(decodeUndoHistory(data));
 }

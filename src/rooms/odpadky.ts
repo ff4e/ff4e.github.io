@@ -9,6 +9,7 @@
  * random head frames 0..hl_max). No creature state machines.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick, version } from '../core/heardLines.js';
 
 const HL_MAX = 10;
 
@@ -23,7 +24,6 @@ const R = {
   kohoutek: 7,
 } as const;
 
-const digit = (n: number): string => String.fromCharCode(48 + n);
 
 function init(s: Script): void {
   const v = s.vars(R.room, 4);
@@ -41,7 +41,7 @@ function prog(s: Script): void {
     if (v[R.room_oanim] === 1) {
       v[R.room_oanim] = 3;
       s.addm(s.random(50) + 20, 'odp-m-predmet');
-      switch (s.random(4)) {
+      switch (pick(s, ['odp-v-pozadi', 'odp-v-pohni', 'odp-v-coja', 'odp-v-coja'])) {
         case 0:
           s.addv(5, 'odp-v-pozadi');
           break;
@@ -77,7 +77,7 @@ function prog(s: Script): void {
       v[R.room_okoh] = 1;
     } else if (v[R.room_okach] === 0 && s.random(1000) < 1) {
       s.addv(100, 'odp-v-kachna');
-      s.addm(5, 'odp-m-zda' + digit(s.random(2)));
+      s.addm(5, version(s, 'odp-m-zda', 2));
       v[R.room_okach] = 1;
       if (v[R.room_oanim] === 0 && s.random(100) < 90) v[R.room_oanim] = 1;
     }
@@ -103,7 +103,11 @@ function restorePresentation(s: Script, previous?: Script): void {
     s.vars(R.velkar)[R.velkar_xichtit] = 0;
     return;
   }
+  const v = s.vars(R.room);
+  const [oanimCil, okachCil] = [v[R.room_oanim]!, v[R.room_okach]!];
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['odp-v-pozadi', 'odp-v-pohni', 'odp-v-coja'], ['odp-v-nestacim'])) s.vars(R.room)[R.room_oanim] = oanimCil;
+  if (mayReturn(s, previous, ['odp-m-zda0', 'odp-m-zda1'])) s.vars(R.room)[R.room_okach] = okachCil;
   s.vars(R.velkar)[R.velkar_xichtit] = previous.vars(R.velkar)[R.velkar_xichtit]!;
   const dead = previous.room.anyFishDead ? [1, 2] : [];
   for (const p of dead) s.ksnd(p);

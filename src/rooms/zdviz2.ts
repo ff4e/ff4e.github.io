@@ -12,6 +12,7 @@
  * wave/shout animation together with `mavani` (a wave countdown).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -84,7 +85,7 @@ function prog(s: Script): void {
     ) {
       v[R.room_odedkovi] = 1;
       s.addv(s.nah(5, 10), 'zd2-v-vlevo');
-      switch (s.random(2)) {
+      switch (pick(s, ['zd2-m-nevid0', 'zd2-m-nevid1'])) {
         case 0:
           s.addm(s.nah(1, 5), 'zd2-m-nevid0');
           break;
@@ -137,7 +138,7 @@ function prog(s: Script): void {
           break;
       }
     } else if (dedek.dir !== Dir.no && s.random(100) < 2) {
-      switch (s.random(3)) {
+      switch (pick(s, ['zd2-x-krik0', 'zd2-x-krik1', v[R.room_ritual] === 1 ? 'zd2-x-ritual' : ''])) {
         case 0:
           s.addd(s.nah(2, 6), 'zd2-x-krik0', 101, setDedekMluvi);
           break;

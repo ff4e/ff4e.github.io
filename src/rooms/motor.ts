@@ -15,6 +15,7 @@
  * Undo preserves the live circle phase: the view is presentation, not a puzzle move.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const POLOMER = 20; // wobble radius in display px (the original derives it from window size)
@@ -157,8 +158,8 @@ function prog(s: Script): void {
       v[R.wall_omotoru] = -1;
       switch (s.roompole[1]) {
         case 0:
-          s.addm(30, 'mot-m-akce' + digit(s.random(3)));
-          s.addv(s.random(10), 'mot-v-funkce' + digit(s.random(3)));
+          s.addm(30, version(s, 'mot-m-akce', 3));
+          s.addv(s.random(10), version(s, 'mot-v-funkce', 3));
           break;
         case 1:
           s.addv(30, 'mot-v-znovu' + digit(s.random(2)));
@@ -188,12 +189,12 @@ function prog(s: Script): void {
         case 2:
           switch (v[R.wall_zapnula]) {
             case MALA:
-              s.addv(s.random(20) + 10, 'mot-v-zvuky' + digit(s.random(2)));
-              if (pom1 === 1) s.addm(s.random(10) + 10, 'mot-m-nemuzu' + digit(s.random(2)));
+              s.addv(s.random(20) + 10, version(s, 'mot-v-zvuky', 2));
+              if (pom1 === 1) s.addm(s.random(10) + 10, version(s, 'mot-m-nemuzu', 2));
               break;
             case VELKA:
-              s.addm(s.random(20) + 10, 'mot-m-zvuky' + digit(s.random(2)));
-              s.addv(s.random(10) + 10, 'mot-v-nemuzu' + digit(s.random(2)));
+              s.addm(s.random(20) + 10, version(s, 'mot-m-zvuky', 2));
+              s.addv(s.random(10) + 10, version(s, 'mot-v-nemuzu', 2));
               break;
           }
           break;
@@ -206,10 +207,10 @@ function prog(s: Script): void {
       if (v[R.wall_jeli] === 1 || s.random(100) < 60) {
         switch (v[R.wall_vypnula]) {
           case MALA:
-            s.addv(s.random(10) + 5, 'mot-v-konecne' + digit(s.random(2)));
+            s.addv(s.random(10) + 5, version(s, 'mot-v-konecne', 2));
             break;
           case VELKA:
-            s.addm(s.random(10) + 5, 'mot-m-konecne' + digit(s.random(2)));
+            s.addm(s.random(10) + 5, version(s, 'mot-m-konecne', 2));
             break;
         }
       }

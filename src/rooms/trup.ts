@@ -10,6 +10,7 @@
  * the standard death commentary (`StdHlaskySmrti := false`).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -68,7 +69,7 @@ function prog(s: Script): void {
   }
 
   if (sn[R.snehulak_uder]! > 4 && s.noDialog() && s.alive('big') && s.alive('little')) {
-    if (s.pokus % 2 === 1) {
+    if (attemptFor(s, 'tr-v-agres') % 2 === 1) {
       s.addv(4, 'tr-v-agres');
       sn[R.snehulak_uder] = -10;
     }
@@ -104,7 +105,7 @@ function prog(s: Script): void {
       }
       if (pom1 === 0 && it.afaze === 1) {
         s.snd('tr-x-koste', 301);
-        if (s.noDialog()) s.addm(2, 'tr-m-au' + istr(s.random(2) + 1));
+        if (s.noDialog()) s.addm(2, version(s, 'tr-m-au', 2, 1));
         sn[R.snehulak_uder]!++;
       }
     }

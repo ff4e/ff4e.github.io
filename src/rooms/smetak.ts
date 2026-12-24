@@ -13,6 +13,7 @@
  * fails). Reproduced verbatim for fidelity (cf. the DIRY octopus typo).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -107,7 +108,7 @@ function prog(s: Script): void {
       }
     } else if (v[R.room_olodi] === 0 && s.item(R.lod).dir !== Dir.no) {
       v[R.room_olodi] = 1;
-      switch (s.random(2)) {
+      switch (pick(s, ['sm-v-lod', 'sm-v-charon'])) {
         case 0:
           // DELIBERATE DEVIATION (URoom.pas:12869): the original pasted the Pascal
           // expression `Items[r_SMETAK_lod]^` inside the string literal instead of the
@@ -123,7 +124,7 @@ function prog(s: Script): void {
           s.addm(s.random(7), 'sm-m-codela');
           break;
       }
-      switch (s.random(2)) {
+      switch (pick(s, ['sm-v-duchodce0', 'sm-v-duchodce1'])) {
         case 0:
           s.addv(s.random(7), 'sm-v-duchodce0');
           break;

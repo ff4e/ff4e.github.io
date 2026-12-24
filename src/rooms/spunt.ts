@@ -13,6 +13,7 @@
  * out!" edge hint. Uses only existing primitives + the gspec=9 host support.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -162,7 +163,7 @@ function prog(s: Script): void {
     } else if (v[R.room_vratit] === 0 && s.random(100) < 1) {
       v[R.room_vratit] = 1;
       s.addm(s.random(5), 'sp-m-costim');
-      switch (s.random(2)) {
+      switch (pick(s, ['sp-v-vratit0', 'sp-v-vratit1'])) {
         case 0:
           s.addv(s.random(5), 'sp-v-vratit0');
           s.addm(s.random(5), 'sp-m-vratit0');
@@ -172,7 +173,7 @@ function prog(s: Script): void {
           s.addm(s.random(5), 'sp-m-vratit1');
           break;
       }
-      switch (s.random(4)) {
+      switch (pick(s, ['sp-m-kalet', 'sp-m-potize', 'sp-m-kalet', 'sp-m-potize'])) {
         case 0:
           s.addm(s.random(5), 'sp-m-kalet');
           s.addv(s.random(5), 'sp-v-pocit');
@@ -198,7 +199,7 @@ function prog(s: Script): void {
       }
     } else if (v[R.room_nechat] === 0) {
       v[R.room_nechat] = s.nah(500, 2000);
-      switch (s.random(2)) {
+      switch (pick(s, ['sp-m-nechat', 'sp-v-jedno'])) {
         case 0:
           s.addm(s.random(5), 'sp-m-nechat');
           s.addv(s.random(5), 'sp-v-centrala');
@@ -212,7 +213,7 @@ function prog(s: Script): void {
       v[R.room_zatraceny] = s.nah(1000, 4000);
       s.addm(s.random(5), 'sp-m-spunt');
       s.addv(s.random(7), 'sp-v-co');
-      switch (s.random(5)) {
+      switch (pick(s, ['sp-m-vymluva0', 'sp-m-vymluva1', 'sp-m-vymluva2', 'sp-m-vymluva3', 'sp-m-vymluva4'])) {
         case 0:
           s.addm(s.random(7), 'sp-m-vymluva0');
           break;

@@ -14,6 +14,7 @@
  * ToRecord('x2')/('x0') replay machinery is skipped.
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick, version } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -112,6 +113,9 @@ function flapItem(s: Script, idx: number, fazeI: number, pocitI: number, reset: 
   }
 }
 
+const ODPOVEDI = ['ch-m-odpoved0', 'ch-m-odpoved1', 'ch-m-odpoved2', 'ch-m-odpoved3'];
+const ROBOPSI = [...ODPOVEDI, 'ch-r-nevsimej0', 'ch-r-nevsimej1', 'ch-r-nevsimej2', 'ch-r-ikdyz0', 'ch-r-ikdyz1', 'ch-r-ikdyz2', 'ch-r-ikdyz3'];
+
 function prog(s: Script): void {
   const room = s.vars(R.room);
 
@@ -122,11 +126,11 @@ function prog(s: Script): void {
 
     if (room[R.room_bliknul] === 1) {
       room[R.room_bliknul]!++;
-      s.addm(s.random(10) + 10, 'ch-m-rozsvit' + digit(s.random(3)));
-      s.addv(s.random(15) + 2, 'ch-v-pockej' + digit(s.random(3)));
+      s.addm(s.random(10) + 10, version(s, 'ch-m-rozsvit', 3));
+      s.addv(s.random(15) + 2, version(s, 'ch-v-pockej', 3));
     } else if (room[R.room_bliknul] === 3) {
       room[R.room_bliknul]!++;
-      s.addm(s.random(10), 'ch-m-blik' + String.fromCharCode(s.random(2) + 49));
+      s.addm(s.random(10), version(s, 'ch-m-blik', 2, 1));
       room[R.room_oci] = room[R.room_bliknul]! + 2;
     } else if (room[R.room_oci]! < room[R.room_bliknul]! && room[R.room_oci]! > 0) {
       if (s.random(100) < 40) {
@@ -156,7 +160,7 @@ function prog(s: Script): void {
     ) {
       room[R.room_rpesvelka] = 1;
       room[R.room_nerusit] = 1;
-      const pom1 = s.random(4) + 48;
+      const pom1 = pick(s, ODPOVEDI) + 48;
       s.addv(10, 'ch-v-robopes');
       s.addm(s.random(5), 'ch-m-ten');
       s.addv(s.random(10), 'ch-v-zapada');
@@ -169,9 +173,9 @@ function prog(s: Script): void {
       const setP = (val: number, cur: Script): void => {
         cur.vars(R.room)[R.room_pesmluvi] = val;
       };
-      s.addd(s.random(20), 'ch-r-nevsimej' + digit(s.random(3)), 10, setP);
+      s.addd(s.random(20), version(s, 'ch-r-nevsimej', 3), 10, setP);
       s.addd(s.random(20), 'ch-r-hracka', 10, setP);
-      s.addd(10 + s.random(20), 'ch-r-ikdyz' + digit(s.random(4)), 10, setP);
+      s.addd(10 + s.random(20), version(s, 'ch-r-ikdyz', 4), 10, setP);
       s.addd(10 + s.random(20), 'ch-r-anavic' + String.fromCharCode(pom1), 10, setP);
       s.addset((val, cur) => {
         cur.vars(R.room)[R.room_nerusit] = val;
@@ -289,7 +293,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     return;
   }
   const live = previous.vars(R.room);
+  const rpesvelka = room[R.room_rpesvelka]!;
   for (const slot of DOGS) room[slot] = live[slot]!;
+  if (mayReturn(s, previous, ROBOPSI, ['ch-r-anavic0', 'ch-r-anavic1', 'ch-r-anavic2', 'ch-r-anavic3'])) room[R.room_rpesvelka] = rpesvelka;
   if (live[R.room_nerusit] !== 1 && live[R.room_bliknul] !== room[R.room_bliknul]) {
     for (const p of TALK_SOUNDS) s.ksnd(p);
     return;

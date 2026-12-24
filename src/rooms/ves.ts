@@ -19,6 +19,7 @@
  * 0..64 scale (the slider itself is a 0..12 index into `VOLUMES`).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -149,7 +150,7 @@ function prog(s: Script): void {
         s.addm(10, 'ves-m-krab');
       } else if (v[R.room_hlaskav] === 0 && s.random(1000) < 2) {
         v[R.room_hlaskav] = 1;
-        switch (s.random(2)) {
+        switch (pick(s, ['ves-v-veci', 'ves-v-vyp'])) {
           case 0:
             s.addv(10, 'ves-v-veci');
             break;

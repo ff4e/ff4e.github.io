@@ -11,6 +11,7 @@
  * are the generated r_LODE_* values (URoom.pas:4537-4576).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { mayReturn, pick } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 import { LodeGame, LODE } from './lode-game.js';
 import { carryItem } from './carry.js';
@@ -153,7 +154,7 @@ function prog(s: Script): void {
         }
       } else if (v[R.room_costim] === 0) {
         v[R.room_costim] = -1;
-        if (s.random(2) === 0) {
+        if (pick(s, ['lod-v-cvok', '']) === 0) {
           s.addm(s.random(5), 'lod-m-cos' + 'tim');
           s.addv(s.random(5), 'lod-v-internovat');
           s.addm(s.random(5), 'lod-m-co');
@@ -169,14 +170,14 @@ function prog(s: Script): void {
           s.addm(s.random(5), 'lod-m-jednoho');
         }
         s.addv(s.random(7), 'lod-v-koho');
-        if (s.random(2) === 0) {
+        if (pick(s, ['lod-m-zluty', 'lod-m-modry']) === 0) {
           s.addset(setVelkarHlaska, 1);
           s.addm(s.random(3), 'lod-m-zluty');
         } else {
           s.addset(setVelkarHlaska, 2);
           s.addm(s.random(3), 'lod-m-modry');
         }
-        if (s.random(2) === 0) s.addm(s.random(5), 'lod-m-hrac');
+        if (pick(s, ['lod-m-hrac', 'lod-v-hrac']) === 0) s.addm(s.random(5), 'lod-m-hrac');
         else s.addv(s.random(5), 'lod-v-hrac');
       } else if (
         v[R.room_oholi] === 0 &&
@@ -588,7 +589,9 @@ function restorePresentation(s: Script, previous?: Script): void {
     return;
   }
   games.set(s, games.get(previous)!);
+  const costimCil = s.vars(R.room)[R.room_costim]!;
   s.item(R.room).vars = [...previous.item(R.room).vars];
+  if (mayReturn(s, previous, ['lod-v-cvok', 'lod-m-zluty', 'lod-m-modry', 'lod-m-hrac', 'lod-v-hrac'])) s.vars(R.room)[R.room_costim] = costimCil;
   s.item(R.velkar).vars = [...previous.item(R.velkar).vars];
   carryItem(s, previous, R.buh1);
   carryItem(s, previous, R.buh2);

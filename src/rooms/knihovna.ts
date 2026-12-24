@@ -13,6 +13,7 @@
  * Constants are the generated r_KNIHOVNA_* values (URoom.pas:4477-4495).
  */
 import type { RoomScript, Script } from '../core/script.js';
+import { attemptFor } from '../core/heardLines.js';
 import { Dir } from '../core/dir.js';
 
 const R = {
@@ -100,7 +101,7 @@ function prog(s: Script): void {
     switch (pom2) {
       case 0:
         s.addm(7, 'kni-m-svicny');
-        if (s.pokus < 3 || s.random(3) > 0) s.addv(7, 'kni-v-ber');
+        if (attemptFor(s, 'kni-v-ber') < 3 || s.random(3) > 0) s.addv(7, 'kni-v-ber');
         break;
       case 1:
         s.addv(7, 'kni-v-prolezt');

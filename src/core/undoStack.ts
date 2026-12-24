@@ -23,6 +23,9 @@ import { bankEntries, bankFromEntries, captureBank, sameBank, type ScriptBank } 
 export interface UndoPoint {
   rec: string;
   snapshot: ScriptSnapshot | null;
+  /** How many lines had been said by then (`HeardLines.mark`). Not saved: a load starts the
+   *  log again, and everything said since then came after every loaded point. */
+  said?: number;
 }
 
 /**
