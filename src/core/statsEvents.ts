@@ -8,13 +8,21 @@ import type { VisitReport } from './roomVisit.js';
 export const PLATFORMS = ['web', 'ios', 'android', 'desktop'] as const;
 export type StatsPlatform = (typeof PLATFORMS)[number];
 
+/**
+ * What was opened. `redirect` is an iPhone or iPad that asked for the game and was sent to
+ * the About page instead (`src/entry.ts`), which then does not report itself as well.
+ */
+export const PAGES = ['game', 'about', 'redirect'] as const;
+export type StatsPage = (typeof PAGES)[number];
+
 export interface SessionEvent {
   type: 'session';
   session: string;
+  page: StatsPage;
   platform: StatsPlatform;
   version: string;
   touch: boolean;
-  /** Host name of the linking site, or ''. */
+  /** Host name of the linking site (our own, from one page to another), or ''. */
   referrer: string;
 }
 
@@ -47,10 +55,11 @@ export function parseStatsEvent(body: string): StatsEvent | null {
 
   if (e.type === 'session') {
     const platform = PLATFORMS.find((p) => p === e.platform);
-    if (!platform || typeof e.touch !== 'boolean') return null;
+    const page = PAGES.find((p) => p === (e.page ?? 'game')); // absent before 1.0.59
+    if (!platform || !page || typeof e.touch !== 'boolean') return null;
     if (typeof e.version !== 'string' || !/^[\w.-]{1,20}$/.test(e.version)) return null;
     if (typeof e.referrer !== 'string' || !/^[\w.:[\]-]{0,253}$/.test(e.referrer)) return null;
-    return { type: 'session', session, platform, version: e.version, touch: e.touch, referrer: e.referrer };
+    return { type: 'session', session, page, platform, version: e.version, touch: e.touch, referrer: e.referrer };
   }
 
   if (e.type !== 'visit') return null;

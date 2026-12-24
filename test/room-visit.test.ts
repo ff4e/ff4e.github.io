@@ -97,10 +97,16 @@ describe('parseStatsEvent', () => {
   });
 
   it('refuses markup in the free-text fields of a session', () => {
-    const session = { type: 'session', session: good.session, platform: 'web', version: '1.0.58', touch: false, referrer: 'news.example' };
+    const session = { type: 'session', session: good.session, page: 'about', platform: 'web', version: '1.0.58', touch: false, referrer: 'news.example' };
     expect(parseStatsEvent(JSON.stringify(session))).toEqual(session);
     expect(parseStatsEvent(JSON.stringify({ ...session, referrer: '<b>' }))).toBeNull();
     expect(parseStatsEvent(JSON.stringify({ ...session, version: '<b>' }))).toBeNull();
     expect(parseStatsEvent('not json')).toBeNull();
+  });
+
+  it('reads a session from before pages were reported as the game', () => {
+    const old = { type: 'session', session: good.session, platform: 'web', version: '1.0.58', touch: false, referrer: '' };
+    expect(parseStatsEvent(JSON.stringify(old))).toEqual({ ...old, page: 'game' });
+    expect(parseStatsEvent(JSON.stringify({ ...old, page: 'other' }))).toBeNull();
   });
 });

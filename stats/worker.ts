@@ -74,8 +74,8 @@ async function event(request: Request, env: Env): Promise<Response> {
 function insert(db: Database, e: StatsEvent, country: string): Statement {
   if (e.type === 'session') {
     return db
-      .prepare('INSERT OR IGNORE INTO sessions (session, at, country, platform, version, touch, referrer) VALUES (?, ?, ?, ?, ?, ?, ?)')
-      .bind(e.session, now(), country, e.platform, e.version, Number(e.touch), e.referrer);
+      .prepare('INSERT OR IGNORE INTO sessions (session, at, page, country, platform, version, touch, referrer) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .bind(e.session, now(), e.page, country, e.platform, e.version, Number(e.touch), e.referrer);
   }
   // A visit is reported when the tab is hidden and again when it ends. The later report
   // replaces the earlier, and beacons can arrive out of order, so "later" is the longer one.
