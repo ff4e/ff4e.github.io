@@ -35,6 +35,7 @@ import { parseBmp, type Bmp } from '../data/bmp.js';
 import { parseFfp } from '../data/ffp.js';
 import { roomByNumber } from '../data/roomTable.js';
 import { initAnalytics } from '../platform/analytics.js';
+import { initWebAnalytics } from '../platform/webAnalytics.js';
 import { onVisit, snapshotVisit } from './visitLog.js';
 import { initHaptics } from '../platform/haptics.js';
 import { initButtonHaptics } from './buttonHaptics.js';
@@ -206,6 +207,7 @@ export async function runBoot(): Promise<void> {
   initGpuLossRecovery();
   console.info(`Fish Fillets 4ever v${__APP_VERSION__} (${__BUILD_HASH__} · ${__BUILD_DATE__})`);
   initAnalytics(onVisit, snapshotVisit); // room visits (platform layer): no-op in dev / without an endpoint
+  initWebAnalytics();
   // The feedback form. Reads the live game state only when the player opens it — there is
   // no collection before that, and nothing is ever sent without a click (see feedback.ts).
   ui.feedback = initFeedback({

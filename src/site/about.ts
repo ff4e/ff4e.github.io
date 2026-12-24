@@ -1,4 +1,6 @@
 import { isBrowserPlayPaused, setBrowserPlayOverride } from '../platform/browserAvailability.js';
+import { referrerHost, reportPage } from '../platform/stats.js';
+import { initWebAnalytics } from '../platform/webAnalytics.js';
 
 const paused = isBrowserPlayPaused(navigator, location.protocol);
 for (const link of document.querySelectorAll<HTMLElement>('[data-browser-play]')) {
@@ -30,3 +32,7 @@ for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-lang-swit
     }
   });
 }
+
+// A visitor sent here from the game was counted there (src/entry.ts).
+if (location.hash !== '#browser' || referrerHost() !== location.hostname) reportPage('about');
+initWebAnalytics();

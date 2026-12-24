@@ -92,9 +92,10 @@ installs ffmpeg and builds the English voice packages (`npm run build:voices-en`
 Because `copyPublicDir` is disabled (see `vite.config.ts`),
 `tools/stage-pages-assets.mjs` copies `public/*` into `dist/` (dereferencing the `public/data`
 symlink) and writes `.nojekyll` before the Pages artifact is uploaded. The workflow also sets
-`VITE_STATS_URL`, which makes the website report room visits to the **play-statistics Worker**
+`VITE_STATS_URL`, which makes the website report page and room visits to the **play-statistics Worker**
 in [`stats/`](stats/README.md); without it, as in dev and in the app builds, nothing is sent
-(see `src/platform/analytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
+(see `src/platform/stats.ts`). `VITE_CF_BEACON_TOKEN` likewise turns on **Cloudflare Web
+Analytics** (`src/platform/webAnalytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
 `__BUILD_DATE__` (logged to the console at boot).
 
 Vite builds two HTML entry points: the game at `/` and the project page at

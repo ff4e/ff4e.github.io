@@ -1,6 +1,6 @@
 # Play statistics
 
-A Cloudflare Worker with a D1 database. The website reports each room visit to it, and it
+A Cloudflare Worker with a D1 database. The website reports each page and room visit to it, and it
 shows them at <https://stats.fishfillets.net/> (any user name, and the password below).
 
 | File | What it is |
@@ -10,7 +10,8 @@ shows them at <https://stats.fishfillets.net/> (any user name, and the password 
 | `migrations/` | The database's tables |
 | `../src/core/statsEvents.ts` | What a message may contain, shared with the game |
 | `../src/core/roomVisit.ts` | What counts as time, a move and an outcome |
-| `../src/platform/analytics.ts` | The sender, and when it is switched on |
+| `../src/platform/stats.ts` | The sender, and when it is switched on |
+| `../src/platform/analytics.ts` | The room visits |
 
 What is collected is stated in `public/privacy.html`. Change that first.
 

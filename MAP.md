@@ -35,8 +35,9 @@ others are small enough to read.
   `playing()`/`talking()`, music) and talks only to an `AudioBackend` (`audioBackend.ts`);
   `webAudioBackend.ts` is the browser's, including the iOS interruption repair.
 - **`src/platform/`** — the two things that talk to the outside world: `feedback.ts` (what a
-  player's report may contain, and the three links out — pure) and `analytics.ts` (room visits,
-  sent to the Worker in `stats/`; the website build only).
+  player's report may contain, and the three links out — pure), `stats.ts` and
+  `analytics.ts` (page and room visits, sent to the Worker in `stats/`) and `webAnalytics.ts`
+  (Cloudflare Web Analytics); the last three in the website build only.
   `desktopHost.ts` is the desktop shell's bridge (`window.ff4eDesktop`), as the game sees it.
 - **`tools/`** — the CLIs and harnesses. `dump-ffr.ts` / `render-room.ts` are the M0/M1
   verification CLIs; `gen-room-table.py` regenerates `roomTable.ts` from the original Pascal;

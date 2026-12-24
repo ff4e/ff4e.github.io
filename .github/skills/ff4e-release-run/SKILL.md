@@ -166,7 +166,8 @@ bundles from one tree: `mobile` (phones and tablets, the web view) for Play's mo
 password in the keychain; Play App Signing holds the real key). The check stage verifies the
 signature and Play's per-module size caps: the game's data is an install-time asset pack
 (`android/gameassets`) because the base module may be 200 MB at most. Same two stages and the
-same `--upload` rule as §3. `VITE_STATS_URL` must be unset (the apps send no play statistics).
+same `--upload` rule as §3. `VITE_STATS_URL`
+and `VITE_CF_BEACON_TOKEN` must be unset (the apps send no statistics).
 
 - **The service account** (`--upload` only): Google Cloud → a service account → JSON key, at
   `~/.config/ff4e/play-service-account.json` (or `PLAY_SERVICE_ACCOUNT_JSON`), invited in
