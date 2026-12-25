@@ -103,6 +103,12 @@ export function endsConversation<S>(queue: readonly QueueEntry<S>[]): string | n
   return queue.some((e, i) => i > 0 && e.block === d.block && spoken(e.zvuk)) ? null : (d.opener ?? null);
 }
 
+/** A conversation's own decision, else its family's: the opener with its variant number
+ *  replaced by `*` (`dir-hs-uvod*` for DIRY's five announcements). */
+export function decisionFor(opener: string): RepeatDecision | undefined {
+  return decisions[opener] ?? (/\d+$/.test(opener) ? decisions[opener.replace(/\d+$/, '*')] : undefined);
+}
+
 /** Little and big fish priorities: `MLUVI_MALA`, `MLUVI_VELKA` in script.ts. */
 const fishPrior = (name: string): number | null => (name.includes('-m-') ? 1 : name.includes('-v-') ? 2 : null);
 
@@ -140,7 +146,7 @@ export function applyUndoRepeat<S extends { random(n: number): number }>(s: S, q
   const block = queue.slice(0, end);
   const n = heard.repeated(opener.zvuk);
   observer?.({ opener: opener.zvuk, n, lines: block.filter((e) => spoken(e.zvuk)).map((e) => ({ name: e.zvuk, prior: e.prior })) });
-  const d = decisions[opener.zvuk];
+  const d = decisionFor(opener.zvuk);
   if (!d || plays(d, n, (k) => s.random(k))) return false;
 
   const alt = d.mode === 'alt' ? (d.alt ?? []).filter((l) => fishPrior(l) !== null) : [];

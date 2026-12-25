@@ -61,6 +61,9 @@ interface Conversation {
   /** Times the room started it in a play-through of the same solution without any undo.
    *  More than one: it recurs by design, and an undo repeat of it is not really a repeat. */
   plainPlays?: number;
+  /** Every opener the same trigger (the code line queuing the opener) produced, in either
+   *  play-through: the variants of one conversation, such as DIRY's five announcements. */
+  variants?: string[];
 }
 interface RoomResult {
   num: number;
@@ -136,10 +139,24 @@ function scanRoom(jmeno: string, num: number): RoomResult {
     result.stoppedAt = run.stoppedAt;
     result.error = run.error!;
   }
+  // Per trigger, not per opener: DIRY's announcement picks one of five openers each time,
+  // so no single opener recurs although the announcement does.
+  const bySite = new Map<string, { plays: number; openers: Set<string> }>();
+  for (const [pass, seen] of [['plain', plain], ['undo', run.seen]] as const) {
+    for (const [opener, o] of seen) {
+      if (!o.openerSite) continue;
+      const t = bySite.get(o.openerSite) ?? { plays: 0, openers: new Set<string>() };
+      if (pass === 'plain') t.plays += o.plays;
+      t.openers.add(opener);
+      bySite.set(o.openerSite, t);
+    }
+  }
   for (const c of run.found.values()) {
     const o = run.seen.get(c.opener);
     if (o) c.origins = o;
-    c.plainPlays = plain.get(c.opener)?.plays ?? 0;
+    const t = o?.openerSite ? bySite.get(o.openerSite) : undefined;
+    c.plainPlays = Math.max(plain.get(c.opener)?.plays ?? 0, t?.plays ?? 0);
+    if (t && t.openers.size > 1) c.variants = [...t.openers].sort();
   }
   result.conversations = [...run.found.values()].sort((a, b) => b.repeats - a.repeats || a.opener.localeCompare(b.opener));
   return result;

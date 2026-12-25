@@ -39,3 +39,5 @@ button.play { cursor: pointer; }
 .origin { font: 11px ui-monospace, monospace; color: #888; margin-top: 4px; }
 .warn { color: #a60; font-size: 12px; margin-top: 2px; }
 .recur { color: #369; font-size: 12px; margin-top: 4px; }
+.variants { color: #639; font-size: 12px; margin-top: 4px; }
+.decide .scope { font-size: 12px; color: #639; }

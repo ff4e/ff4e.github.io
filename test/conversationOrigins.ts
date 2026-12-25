@@ -37,11 +37,15 @@ interface Site {
 }
 interface Block {
   opener: string | null;
+  /** The code line that queued the opener: the trigger, whichever variant it picked. */
+  openerSite: string | null;
   sites: Map<string, Site>;
   follows: string | null;
 }
 export interface Origins {
   sites: string[];
+  /** The code line that queued the opener (`src/rooms/diry.ts:89`). */
+  openerSite: string | null;
   /** Entries came from more than one function: two triggers merged. */
   merged: boolean;
   /** Entries came from separate statements of one function: one trigger or two. */
@@ -107,11 +111,14 @@ export function recordOrigins(now: () => number): { stop(): Map<string, Origins>
     if (!b) {
       // Only on the same script: an undo rebuilds the room, and its init is not a reply.
       const after = idle && ended?.script === this && now() - ended.tick <= FOLLOW_TICKS && e.delay <= FOLLOW_DELAY;
-      b = { opener: null, sites: new Map(), follows: after ? ended!.opener : null };
+      b = { opener: null, openerSite: null, sites: new Map(), follows: after ? ended!.opener : null };
       blocks.set(e.block, b);
     }
-    if (e.opens) b.opener = e.zvuk;
     const site = caller();
+    if (e.opens) {
+      b.opener = e.zvuk;
+      b.openerSite = site?.at ?? null;
+    }
     if (site) b.sites.set(site.at, site);
   };
   Script.prototype.dialogy = function (this: Script, count: number): void {
@@ -129,7 +136,7 @@ export function recordOrigins(now: () => number): { stop(): Map<string, Origins>
       const out = new Map<string, Origins>();
       for (const b of blocks.values()) {
         if (!b.opener) continue;
-        const o = out.get(b.opener) ?? { sites: [], merged: false, separate: false, follows: [], plays: 0 };
+        const o = out.get(b.opener) ?? { sites: [], openerSite: b.openerSite, merged: false, separate: false, follows: [], plays: 0 };
         o.plays++;
         const sites = [...b.sites.values()];
         for (const s of sites) if (!o.sites.includes(s.at)) o.sites.push(s.at);

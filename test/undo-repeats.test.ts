@@ -112,10 +112,10 @@ describe('undo-repeat decisions (src/data/undoRepeats.json)', () => {
 
   /** A conversation as a trigger queues it: a line, a flag, a line. */
   const flag = { v: 0 };
-  const converse = (h: Harness): void => {
+  const converse = (h: Harness, opener = 'tst-m-a'): void => {
     flag.v = 0;
     const s = h.s();
-    s.addm(0, 'tst-m-a');
+    s.addm(0, opener);
     s.addset(() => (flag.v = 7), 7);
     s.addv(0, 'tst-v-b');
     h.until(() => s === h.s() && s.noDialog(), 400);
@@ -217,6 +217,17 @@ describe('undo-repeat decisions (src/data/undoRepeats.json)', () => {
     h.back();
     h.until(() => h.s().noDialog(), 2000);
     expect(introSaid()).toBe(2);
+  });
+
+  it("applies a family's decision to each of its variants", () => {
+    setUndoRepeatDecisions({ 'tst-m-a*': { mode: 'skip' } });
+    const h = quietRoom();
+    converse(h, 'tst-m-a2');
+    h.play();
+    expect(undoMove()).toBe(true);
+    h.back();
+    converse(h, 'tst-m-a2');
+    expect([said(h, 'tst-m-a2'), said(h, 'tst-v-b')]).toEqual([1, 1]);
   });
 
   it('leaves a repeat without an undo alone', () => {

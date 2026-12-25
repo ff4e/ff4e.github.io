@@ -9,6 +9,16 @@ const MODE_TEXT = {
   p25: 'p25 — 25% chance',
 };
 let data;
+/** The family key of a variant opener (`dir-hs-uvod*`), as `decisionFor` in undoRepeats.ts. */
+const familyOf = (opener) => (/\d+$/.test(opener) ? opener.replace(/\d+$/, '*') : null);
+/** The decision in force for a conversation, and the key it is stored under. */
+function decisionOf(opener) {
+  if (data.decisions[opener]) return { d: data.decisions[opener], key: opener };
+  const f = familyOf(opener);
+  return f && data.decisions[f] ? { d: data.decisions[f], key: f } : { d: undefined, key: null };
+}
+/** Per card: decide for the whole family rather than this variant alone. */
+const forFamily = new Set();
 /** Shown under the current filter: a conversation that recurs without undo can be hidden. */
 const shown = (c) => !($('#norecur').checked && c.plainPlays > 1);
 let current = null;
@@ -58,7 +68,7 @@ function renderNav() {
   for (const r of data.rooms) {
     const convs = r.conversations.filter(shown);
     if (!convs.length) continue;
-    const decided = convs.filter((c) => data.decisions[c.opener]).length;
+    const decided = convs.filter((c) => decisionOf(c.opener).d).length;
     const b = el('button', { className: r.jmeno === current ? 'on' : '', onclick: () => ((current = r.jmeno), renderNav(), renderRoom()) },
       el('span', {}, `${r.num} ${r.jmeno}`),
       el('span', { className: decided === convs.length ? 'done' : 'n' }, `${decided}/${convs.length}`));
@@ -67,10 +77,12 @@ function renderNav() {
 }
 
 function card(r, c) {
-  const d = data.decisions[c.opener];
+  const { d, key } = decisionOf(c.opener);
+  const family = familyOf(c.opener);
+  const viaFamily = d && key !== c.opener;
   const box = el('div', { className: 'conv' + (d ? ' decided' : '') });
   box.append(el('h3', {}, el('span', {}, c.opener), el('span', { className: 'rep' }, `heard again ${c.repeats}× in the scan`),
-    el('span', { className: 'badge' + (d ? ' set' : '') }, d ? `decided: ${d.mode}${d.alt ? ` (${d.alt.join(', ')})` : ''}` : 'undecided — replays')));
+    el('span', { className: 'badge' + (d ? ' set' : '') }, d ? `decided: ${d.mode}${d.alt ? ` (${d.alt.join(', ')})` : ''}${viaFamily ? ` — for all ${key}` : ''}` : 'undecided — replays')));
   const t = el('table');
   for (const l of c.lines) {
     t.append(el('tr', {},
@@ -90,14 +102,18 @@ function card(r, c) {
     else if (o.separate) box.append(el('div', { className: 'warn', textContent: '⚠ Queued from separate blocks of one function: one trigger written in steps, or two triggers that fired together. Check the code lines above.' }));
     for (const f of o.follows) box.append(el('div', { className: 'warn', textContent: `⚠ Started right as ${f.opener} ended (${f.times} of ${o.plays} plays): maybe a reply to it, split into its own conversation.` }));
   }
+  if (c.variants) box.append(el('div', { className: 'variants', textContent: `◆ One of ${c.variants.length} variants the same trigger picks from: ${c.variants.join(', ')}. Each variant is its own conversation unless you decide for the whole family.` }));
   if (c.opener.startsWith('ob-')) box.append(el('div', { className: 'note', textContent: 'Shared idle chatter: this decision applies in every room.' }));
 
   // Buttons, not a <select>: the embedded browser panel does not apply a pick from a native
   // select popup. A mode saves on click; alt saves once its lines are ticked.
   const mode = d?.mode ?? null;
+  // Where a decision made on this card is stored: the variant, or its whole family.
+  const target = () => (family && forFamily.has(c.opener) ? family : c.opener);
+  if (viaFamily) forFamily.add(c.opener);
   const altBox = el('div', { className: 'alt' + (mode === 'alt' ? '' : ' off') });
   const chosen = new Set(d?.alt ?? []);
-  const saveAlt = el('button', { className: 'save-alt', textContent: 'Save alt lines', onclick: () => save(r.num, c.opener, { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) }) });
+  const saveAlt = el('button', { className: 'save-alt', textContent: 'Save alt lines', onclick: () => save(r.num, target(), { mode: 'alt', alt: r.fishLines.map((f) => f.name).filter((n) => chosen.has(n)) }) });
   for (const f of r.fishLines) {
     const cb = el('input', { type: 'checkbox', checked: chosen.has(f.name), onchange: () => (cb.checked ? chosen.add(f.name) : chosen.delete(f.name)) });
     altBox.append(el('label', {}, cb, el('button', { className: 'play', textContent: '▶', onclick: (e) => (e.preventDefault(), play(r.num, f.name)) }), ` ${f.name} — ${f.en}`));
@@ -109,15 +125,18 @@ function card(r, c) {
       className: 'mode' + (m === mode ? ' on' : ''),
       textContent: MODE_TEXT[m],
       onclick: () => {
-        if (m !== 'alt') return save(r.num, c.opener, { mode: m });
+        if (m !== 'alt') return save(r.num, target(), { mode: m });
         for (const b of modes.children) b.classList.toggle('on', b.textContent === MODE_TEXT.alt);
         altBox.classList.remove('off');
       },
     }));
   }
-  const result = lastSave?.opener === c.opener ? el('span', { className: lastSave.ok ? 'ok' : 'bad', textContent: lastSave.text }) : '';
-  const clear = d ? el('button', { className: 'clear', textContent: 'clear (undecided)', title: 'remove the decision; the conversation replays, as with replay', onclick: () => save(r.num, c.opener, null) }) : '';
-  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), result, clear), modes, altBox);
+  const result = lastSave && (lastSave.opener === c.opener || lastSave.opener === family) ? el('span', { className: lastSave.ok ? 'ok' : 'bad', textContent: lastSave.text }) : '';
+  const clear = d ? el('button', { className: 'clear', textContent: 'clear (undecided)', title: 'remove the decision; the conversation replays, as with replay', onclick: () => save(r.num, key, null) }) : '';
+  const scope = family && (c.variants || viaFamily)
+    ? el('label', { className: 'scope' }, el('input', { type: 'checkbox', checked: forFamily.has(c.opener), onchange: (e) => (e.target.checked ? forFamily.add(c.opener) : forFamily.delete(c.opener)) }), ` decide for all variants (${family})`)
+    : '';
+  box.append(el('div', { className: 'decide' }, el('span', {}, 'On an undo repeat:'), scope, result, clear), modes, altBox);
   return box;
 }
 
