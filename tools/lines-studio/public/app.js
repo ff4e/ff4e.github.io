@@ -20,7 +20,9 @@ function decisionOf(opener) {
 /** Per card: decide for the whole family rather than this variant alone. */
 const forFamily = new Set();
 /** Shown under the current filter: a conversation that recurs without undo can be hidden. */
-const shown = (c) => !($('#norecur').checked && c.plainPlays > 1);
+const outOfScope = (c) => c.plainPlays > 1 || c.origins?.varies;
+// A decision other than replay changes the game, so its conversation stays in view.
+const shown = (c) => !($('#norecur').checked && outOfScope(c) && (decisionOf(c.opener).d?.mode ?? 'replay') === 'replay');
 let current = null;
 const $ = (s) => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => {
@@ -102,6 +104,8 @@ function card(r, c) {
     else if (o.separate) box.append(el('div', { className: 'warn', textContent: '⚠ Queued from separate blocks of one function: one trigger written in steps, or two triggers that fired together. Check the code lines above.' }));
     for (const f of o.follows) box.append(el('div', { className: 'warn', textContent: `⚠ Started right as ${f.opener} ended (${f.times} of ${o.plays} plays): maybe a reply to it, split into its own conversation.` }));
   }
+  if (c.origins?.varies) box.append(el('div', { className: 'variants', textContent: '◆ Varies by itself: the room picks this conversation at random or by attempt, or builds a line\'s name at runtime. The scan cannot list every version, and a repeat is rarely word for word.' }));
+  if (c.origins?.thinned) box.append(el('div', { className: 'recur', textContent: '↘ The original already makes this rarer on later attempts, and an undo counts as one.' }));
   if (c.variants) box.append(el('div', { className: 'variants', textContent: `◆ One of ${c.variants.length} variants the same trigger picks from: ${c.variants.join(', ')}. Each variant is its own conversation unless you decide for the whole family.` }));
   if (c.opener.startsWith('ob-')) box.append(el('div', { className: 'note', textContent: 'Shared idle chatter: this decision applies in every room.' }));
 
@@ -150,7 +154,7 @@ function renderRoom() {
   const only = $('#undecided').checked;
   for (const c of r.conversations.filter(shown)) if (!only || !data.decisions[c.opener]) main.append(card(r, c));
   const hidden = r.conversations.length - r.conversations.filter(shown).length;
-  if (hidden) main.append(el('p', { className: 'note', textContent: `${hidden} conversation(s) that recur without undo hidden.` }));
+  if (hidden) main.append(el('p', { className: 'note', textContent: `${hidden} conversation(s) that recur or vary by themselves hidden.` }));
 }
 
 $('#undecided').onchange = renderRoom;

@@ -34,11 +34,21 @@ interface Site {
   fn: string;
   /** The function's top-level statement holding the call. */
   stmt: string;
+  /** The line is picked at random or by attempt: the call sits in a branch chosen by
+   *  `random`/`nah`/`attemptFor`/`pokus` (directly or through a variable set from one). */
+  chosen: boolean;
+  /** The line's name is built at runtime (`'dir-hs-konec' + digit(pom1)`). */
+  built: boolean;
+  /** Whether it is said at all depends on the attempt (`attemptFor`/`pokus`): the original
+   *  already makes it rarer on a repeat, and an undo counts as one (`HeardLines`). */
+  thinned: boolean;
 }
 interface Block {
   opener: string | null;
   /** The code line that queued the opener: the trigger, whichever variant it picked. */
   openerSite: string | null;
+  varies: boolean;
+  thinned: boolean;
   sites: Map<string, Site>;
   follows: string | null;
 }
@@ -46,6 +56,11 @@ export interface Origins {
   sites: string[];
   /** The code line that queued the opener (`src/rooms/diry.ts:89`). */
   openerSite: string | null;
+  /** The room varies this conversation itself: its opener is chosen at random or by
+   *  attempt, or a line's name is built at runtime. Not a one-version conversation. */
+  varies: boolean;
+  /** The opener is said more rarely on later attempts (`Site.thinned`). */
+  thinned: boolean;
   /** Entries came from more than one function: two triggers merged. */
   merged: boolean;
   /** Entries came from separate statements of one function: one trigger or two. */
@@ -55,8 +70,82 @@ export interface Origins {
   plays: number;
 }
 
+const VARYING = /\b(random|nah|attemptFor)\s*\(|\bpokus\b/;
+const QUEUE = new Set(['addd', 'addm', 'addv']);
+
+/** Identifiers a function assigns from something varying, followed through assignments. */
+function taintedNames(fn: ts.Node): Set<string> {
+  const assigns: [string, ts.Node][] = [];
+  const visit = (n: ts.Node): void => {
+    if (ts.isVariableDeclaration(n) && ts.isIdentifier(n.name) && n.initializer) assigns.push([n.name.text, n.initializer]);
+    if (ts.isBinaryExpression(n) && n.operatorToken.kind >= ts.SyntaxKind.FirstAssignment && n.operatorToken.kind <= ts.SyntaxKind.LastAssignment && ts.isIdentifier(n.left)) assigns.push([n.left.text, n.right]);
+    ts.forEachChild(n, visit);
+  };
+  visit(fn);
+  const out = new Set<string>();
+  for (let grew = true; grew; ) {
+    grew = false;
+    for (const [name, rhs] of assigns) {
+      if (out.has(name)) continue;
+      const t = rhs.getText();
+      if (VARYING.test(t) || [...out].some((x) => new RegExp(`\\b${x}\\b`).test(t))) {
+        out.add(name);
+        grew = true;
+      }
+    }
+  }
+  return out;
+}
+
+/** Is the queue call on `line` chosen by chance or attempt, and is its name built? */
+function variation(src: ts.SourceFile, fn: ts.Node | null, line: number): { chosen: boolean; built: boolean; thinned: boolean } {
+  let call: ts.CallExpression | null = null;
+  const find = (n: ts.Node): void => {
+    if (call) return;
+    if (ts.isCallExpression(n) && ts.isPropertyAccessExpression(n.expression) && QUEUE.has(n.expression.name.text) && src.getLineAndCharacterOfPosition(n.getStart()).line + 1 === line) call = n;
+    else ts.forEachChild(n, find);
+  };
+  find(fn ?? src);
+  if (!call) return { chosen: false, built: false, thinned: false };
+  const c = call as ts.CallExpression;
+  const name = c.arguments[1];
+  const built = !!name && !ts.isStringLiteral(name) && !ts.isNoSubstitutionTemplateLiteral(name);
+  const tainted = fn ? taintedNames(fn) : new Set<string>();
+  const varies = (e: ts.Node): boolean => {
+    const t = e.getText();
+    return VARYING.test(t) || [...tainted].some((x) => new RegExp(`\\b${x}\\b`).test(t));
+  };
+  // A choice between versions: every operand of the condition is chance or attempt, and
+  // there is an alternative. `if (state && random(100) < 2)` only times a fixed line, and
+  // `if (random(3) > 0) addv(...)` without an else only adds an optional one.
+  const pure = (e: ts.Node): boolean => {
+    while (ts.isParenthesizedExpression(e)) e = e.expression;
+    if (ts.isBinaryExpression(e) && (e.operatorToken.kind === ts.SyntaxKind.AmpersandAmpersandToken || e.operatorToken.kind === ts.SyntaxKind.BarBarToken)) return pure(e.left) && pure(e.right);
+    return varies(e);
+  };
+  let chosen = false;
+  let thinned = false;
+  const byAttempt = (e: ts.Node): boolean => /\battemptFor\s*\(|\bpokus\b/.test(e.getText());
+  for (let n: ts.Node = c; n.parent && n !== fn; n = n.parent) {
+    const p = n.parent;
+    if ((ts.isIfStatement(p) && n !== p.expression && byAttempt(p.expression)) || (ts.isConditionalExpression(p) && n !== p.condition && byAttempt(p.condition))) thinned = true;
+    if (ts.isIfStatement(p) && n !== p.expression && p.elseStatement && pure(p.expression)) chosen = true;
+    if (ts.isConditionalExpression(p) && n !== p.condition && pure(p.condition)) chosen = true;
+    if (ts.isCaseClause(n) && varies(n.parent.parent.expression)) chosen = true;
+  }
+  return { chosen, built, thinned };
+}
+
 const astCache = new Map<string, ts.SourceFile>();
-function locate(file: string, line: number): { fn: string; stmt: string } {
+const located = new Map<string, ReturnType<typeof locateUncached>>();
+/** How the queue call on `line` of `file` (repo-relative) varies. Exported for its test. */
+export function locate(file: string, line: number): ReturnType<typeof locateUncached> {
+  const key = `${file}:${line}`;
+  let r = located.get(key);
+  if (!r) located.set(key, (r = locateUncached(file, line)));
+  return r;
+}
+function locateUncached(file: string, line: number): { fn: string; stmt: string; chosen: boolean; built: boolean; thinned: boolean } {
   let src = astCache.get(file);
   if (!src) {
     src = ts.createSourceFile(file, readFileSync(file, 'utf8'), ts.ScriptTarget.Latest, true);
@@ -75,7 +164,7 @@ function locate(file: string, line: number): { fn: string; stmt: string } {
   };
   visit(src);
   const lineOf = (n: ts.Node | null): number => (n ? src!.getLineAndCharacterOfPosition(n.getStart()).line + 1 : 0);
-  return { fn: `${file}:${lineOf(fn)}`, stmt: `${file}:${lineOf(stmt)}` };
+  return { fn: `${file}:${lineOf(fn)}`, stmt: `${file}:${lineOf(stmt)}`, ...variation(src, fn, line) };
 }
 
 const FRAME = /\((?:.*[/\\])?((?:src|test)[/\\][^():]+):(\d+):\d+\)|at (?:.*[/\\])?((?:src|test)[/\\][^():]+):(\d+):\d+/;
@@ -111,14 +200,17 @@ export function recordOrigins(now: () => number): { stop(): Map<string, Origins>
     if (!b) {
       // Only on the same script: an undo rebuilds the room, and its init is not a reply.
       const after = idle && ended?.script === this && now() - ended.tick <= FOLLOW_TICKS && e.delay <= FOLLOW_DELAY;
-      b = { opener: null, openerSite: null, sites: new Map(), follows: after ? ended!.opener : null };
+      b = { opener: null, openerSite: null, varies: false, thinned: false, sites: new Map(), follows: after ? ended!.opener : null };
       blocks.set(e.block, b);
     }
     const site = caller();
     if (e.opens) {
       b.opener = e.zvuk;
       b.openerSite = site?.at ?? null;
+      if (site?.chosen) b.varies = true;
+      if (site?.thinned) b.thinned = true;
     }
+    if (site?.built && spoken(e.zvuk)) b.varies = true;
     if (site) b.sites.set(site.at, site);
   };
   Script.prototype.dialogy = function (this: Script, count: number): void {
@@ -136,8 +228,10 @@ export function recordOrigins(now: () => number): { stop(): Map<string, Origins>
       const out = new Map<string, Origins>();
       for (const b of blocks.values()) {
         if (!b.opener) continue;
-        const o = out.get(b.opener) ?? { sites: [], openerSite: b.openerSite, merged: false, separate: false, follows: [], plays: 0 };
+        const o = out.get(b.opener) ?? { sites: [], openerSite: b.openerSite, varies: false, thinned: false, merged: false, separate: false, follows: [], plays: 0 };
         o.plays++;
+        if (b.varies) o.varies = true;
+        if (b.thinned) o.thinned = true;
         const sites = [...b.sites.values()];
         for (const s of sites) if (!o.sites.includes(s.at)) o.sites.push(s.at);
         o.sites.sort();

@@ -157,6 +157,7 @@ function scanRoom(jmeno: string, num: number): RoomResult {
     const t = o?.openerSite ? bySite.get(o.openerSite) : undefined;
     c.plainPlays = Math.max(plain.get(c.opener)?.plays ?? 0, t?.plays ?? 0);
     if (t && t.openers.size > 1) c.variants = [...t.openers].sort();
+    if (t && t.openers.size > 1 && c.origins) c.origins.varies = true;
   }
   result.conversations = [...run.found.values()].sort((a, b) => b.repeats - a.repeats || a.opener.localeCompare(b.opener));
   return result;

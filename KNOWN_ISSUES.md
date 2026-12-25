@@ -214,7 +214,11 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   that took it back (one cut short replays in full); repeats from
   timers, restarts and deaths stay as in 1998, and with no entry nothing changes. The candidates
   come from `test/undo-repeat-scan.test.ts` (`FF_UNDO_REPEAT_SCAN=1`), and the decisions are made
-  in the lines studio, `npm run studio:lines`. The scan sees only what the committed solutions
+  in the lines studio, `npm run studio:lines`. The studio lists by default only conversations
+  with one fixed version: it leaves out those the room says again and again without any undo
+  (LODE's battleships, ouches, idle chatter, DIRY's announcements) and those it varies itself
+  (picked at random or by attempt, or with a line name built at runtime), whose versions the
+  scan cannot all see and whose repeats are rarely word for word. The scan sees only what the committed solutions
   reach with one move undone and replayed; it loses step with the recording in ZDVIZ1, ZDVIZ2,
   RECYCLED, WIN, GRAL, PARTY2, MAPA and DISKETA, and the studio says where.
 
