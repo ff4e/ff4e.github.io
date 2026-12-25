@@ -245,9 +245,11 @@ with no undo the value is `pokus`. A line still being said through the undo is n
 
 - DEUTSCHE (the elk aside, whose flag now rewinds unless the aside is still queued or said),
   ZAVAL, ZX, UTES, PAPRSKY, WIN, TRUP, KUCHYNE, GRAL, POTOPENA, BATYSKAF, RECYCLED, TETRIS.
-- Not changed: reads of `pokus` in `init` and intros (undo replays neither), KNIHOVNA's timed
-  cycle, BATYSKAF's `count = 20` remark, TRUP's death remarks (their own `roompole`
-  bookkeeping) and KORALY (its rule only splits 1–1000 from 1001+).
+- Not changed: reads of `pokus` in `init` and intros, KNIHOVNA's timed cycle, BATYSKAF's
+  `count = 20` remark, TRUP's death remarks (their own `roompole` bookkeeping) and KORALY (its
+  rule only splits 1–1000 from 1001+). Undo replays no intro, except TRUHLA's: TRUHLA is the
+  only room that queues its intro in `init`, which every rebuild runs, so each undo queues it
+  again. That is one of the repeats the open item above covers.
 
 Covered by `test/undo-repeats.test.ts`.
 ### 🟠 Undo cut lines, left talkers mouthing and replayed openings in 14 more rooms — fixed 2026-10-17
