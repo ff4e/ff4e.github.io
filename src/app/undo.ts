@@ -143,7 +143,11 @@ export function sampleUndoPoint(): void {
   const top = undoHistory[undoHistory.length - 1];
   if (top && top.rec === rec) return; // nothing has happened since the last point
   const snapshot = activeScript?.s.snapshot() ?? null;
-  undoHistory.push({ rec, snapshot: snapshot ? shareSnapshot(top?.snapshot ?? null, snapshot) : null });
+  undoHistory.push({
+    rec,
+    snapshot: snapshot ? shareSnapshot(top?.snapshot ?? null, snapshot) : null,
+    heard: activeScript?.s.heardCount() ?? 0,
+  });
   const drop = undoHistory.length - 1 - SNAPSHOT_DEPTH;
   if (drop >= 0 && undoHistory[drop]!.snapshot !== null) undoHistory[drop]!.snapshot = null;
 }
@@ -197,7 +201,10 @@ export function undoMove(): boolean {
   const focusBeforeUndo = phoneUi() && engine ? { rec: engine.srecord, active: engine.active } : null;
   // Back into the attempt the death restart ended: it becomes the history again, and the
   // loop below lands on its newest point exactly as it would on a death without a restart.
-  if (resumesDeadAttempt()) setUndoHistory(deadAttempt!);
+  // Its points count the dead attempt's lines, not the restart's, so nothing is taken back.
+  const intoDeadAttempt = resumesDeadAttempt();
+  if (intoDeadAttempt) setUndoHistory(deadAttempt!);
+  const leaving = activeScript?.s;
   let idx = undoTargetIndex(undoHistory, engine?.srecord ?? '');
   // Fall back down the history until the replay actually lands where the point says.
   //
@@ -227,6 +234,8 @@ export function undoMove(): boolean {
     restore(target.rec, target.snapshot, false, false);
     if (previousRoom && room) continuePhoneRoom(previousRoom, room);
     if (engine?.srecord === target.rec && room?.anyFishDead === false) {
+      // The lines said after the point are taken back (`Script.attemptFor`).
+      if (leaving && !intoDeadAttempt) activeScript?.s.takeBackHeard(leaving, target.heard ?? 0);
       noteVisit('undos');
       if (focusBeforeUndo) {
         const which = phoneUndoFocus(focusBeforeUndo.rec, target.rec, focusBeforeUndo.active, room.alive);

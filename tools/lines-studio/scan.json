@@ -1,0 +1,5304 @@
+{
+ "seed": "1",
+ "wait": 1500,
+ "rooms": {
+  "PRVNI": {
+   "num": 1,
+   "moves": 54,
+   "conversations": [
+    {
+     "opener": "1st-m-hmmm",
+     "lines": [
+      {
+       "name": "1st-m-hmmm",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/prvni.ts:137"
+      ],
+      "openerSite": "src/rooms/prvni.ts:137",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "KUFRIK": {
+   "num": 2,
+   "moves": 259,
+   "conversations": [
+    {
+     "opener": "kuf-v-doprace",
+     "lines": [
+      {
+       "name": "kuf-v-doprace",
+       "prior": 2
+      },
+      {
+       "name": "kuf-m-ven",
+       "prior": 1
+      },
+      {
+       "name": "kuf-v-ukol",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kufrik.ts:86",
+       "src/rooms/kufrik.ts:95",
+       "src/rooms/kufrik.ts:96"
+      ],
+      "openerSite": "src/rooms/kufrik.ts:86",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "PRAVIDLA": {
+   "num": 3,
+   "moves": 436,
+   "conversations": [
+    {
+     "opener": "pra-m-kniha",
+     "lines": [
+      {
+       "name": "pra-m-kniha",
+       "prior": 1
+      },
+      {
+       "name": "pra-v-valec",
+       "prior": 2
+      },
+      {
+       "name": "pra-m-jakudelat",
+       "prior": 1
+      },
+      {
+       "name": "pra-v-nezapomen",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:209",
+       "src/rooms/pravidla.ts:210",
+       "src/rooms/pravidla.ts:211",
+       "src/rooms/pravidla.ts:212"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:209",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-m-pustis",
+     "lines": [
+      {
+       "name": "pra-m-pustis",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:170"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:170",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-m-zpatky",
+     "lines": [
+      {
+       "name": "pra-m-zpatky",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:102"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:102",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-v-nahore",
+     "lines": [
+      {
+       "name": "pra-v-nahore",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:91"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:91",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-v-problem",
+     "lines": [
+      {
+       "name": "pra-v-problem",
+       "prior": 2
+      },
+      {
+       "name": "pra-m-reseni",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:109",
+       "src/rooms/pravidla.ts:110"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:109",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-v-ukladani",
+     "lines": [
+      {
+       "name": "pra-v-ukladani",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:152"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:152",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pra-v-vzit",
+     "lines": [
+      {
+       "name": "pra-v-vzit",
+       "prior": 2
+      },
+      {
+       "name": "pra-m-prisun",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:129",
+       "src/rooms/pravidla.ts:130"
+      ],
+      "openerSite": "src/rooms/pravidla.ts:129",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "VRAK": {
+   "num": 4,
+   "moves": 127,
+   "conversations": [
+    {
+     "opener": "vrak-m-ostnatec",
+     "lines": [
+      {
+       "name": "vrak-m-ostnatec",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/vrak.ts:100"
+      ],
+      "openerSite": "src/rooms/vrak.ts:100",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "SCHODY": {
+   "num": 5,
+   "moves": 163,
+   "conversations": [
+    {
+     "opener": "sch-v-setkani",
+     "lines": [
+      {
+       "name": "sch-v-setkani",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/schody.ts:75"
+      ],
+      "openerSite": "src/rooms/schody.ts:75",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "KOSTE": {
+   "num": 6,
+   "moves": 207,
+   "conversations": [
+    {
+     "opener": "kos-m-zamet0",
+     "lines": [
+      {
+       "name": "kos-m-zamet0",
+       "prior": 1
+      },
+      {
+       "name": "kos-m-zamet1",
+       "prior": 1
+      }
+     ],
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/koste.ts:67",
+       "src/rooms/koste.ts:68"
+      ],
+      "openerSite": "src/rooms/koste.ts:67",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     },
+     "plainPlays": 1,
+     "variants": [
+      "kos-m-zamet0",
+      "kos-m-zamet2",
+      "kos-m-zamet3"
+     ]
+    },
+    {
+     "opener": "kos-m-zamet3",
+     "lines": [
+      {
+       "name": "kos-m-zamet3",
+       "prior": 1
+      },
+      {
+       "name": "kos-m-zamet1",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/koste.ts:67",
+       "src/rooms/koste.ts:68"
+      ],
+      "openerSite": "src/rooms/koste.ts:67",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 1,
+     "variants": [
+      "kos-m-zamet0",
+      "kos-m-zamet2",
+      "kos-m-zamet3"
+     ]
+    }
+   ]
+  },
+  "UTES": {
+   "num": 7,
+   "moves": 234,
+   "conversations": [
+    {
+     "opener": "uts-m-chudak",
+     "lines": [
+      {
+       "name": "uts-m-chudak",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:113"
+      ],
+      "openerSite": "src/rooms/utes.ts:113",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "uts-m-matrace",
+     "lines": [
+      {
+       "name": "uts-m-matrace",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:143"
+      ],
+      "openerSite": "src/rooms/utes.ts:143",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "uts-m-snek",
+     "lines": [
+      {
+       "name": "uts-m-snek",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:90"
+      ],
+      "openerSite": "src/rooms/utes.ts:90",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "uts-v-konecne",
+     "lines": [
+      {
+       "name": "uts-v-konecne",
+       "prior": 2
+      },
+      {
+       "name": "uts-m-chudak",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:102",
+       "src/rooms/utes.ts:104"
+      ],
+      "openerSite": "src/rooms/utes.ts:102",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "WC": {
+   "num": 8,
+   "moves": 100,
+   "conversations": [
+    {
+     "opener": "wc-m-vlezt",
+     "lines": [
+      {
+       "name": "wc-m-vlezt",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/wc.ts:52"
+      ],
+      "openerSite": "src/rooms/wc.ts:52",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "ZRC": {
+   "num": 9,
+   "moves": 83,
+   "conversations": [
+    {
+     "opener": "zr-v-jetunekdo",
+     "lines": [
+      {
+       "name": "zr-v-jetunekdo",
+       "prior": 2
+      },
+      {
+       "name": "zr-m-nervi",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zrc.ts:115",
+       "src/rooms/zrc.ts:120",
+       "src/rooms/zrc.ts:126"
+      ],
+      "openerSite": "src/rooms/zrc.ts:115",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "PARTY1": {
+   "num": 10,
+   "moves": 364,
+   "conversations": [
+    {
+     "opener": "pt1-v-pozor",
+     "lines": [
+      {
+       "name": "pt1-v-pozor",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party1.ts:144"
+      ],
+      "openerSite": "src/rooms/party1.ts:144",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pt1-v-valec",
+     "lines": [
+      {
+       "name": "pt1-v-valec",
+       "prior": 2
+      },
+      {
+       "name": "pt1-m-nemuzu",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party1.ts:140",
+       "src/rooms/party1.ts:141"
+      ],
+      "openerSite": "src/rooms/party1.ts:140",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "DEUTSCHE": {
+   "num": 11,
+   "moves": 311,
+   "conversations": [
+    {
+     "opener": "deu-m-zvlastni",
+     "lines": [
+      {
+       "name": "deu-m-zvlastni",
+       "prior": 1
+      },
+      {
+       "name": "deu-v-slysel",
+       "prior": 2
+      },
+      {
+       "name": "deu-l-los",
+       "prior": 101
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/deutsche.ts:89",
+       "src/rooms/deutsche.ts:90",
+       "src/rooms/deutsche.ts:91",
+       "src/rooms/deutsche.ts:92"
+      ],
+      "openerSite": "src/rooms/deutsche.ts:89",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "deu-v-radsi",
+     "lines": [
+      {
+       "name": "deu-v-radsi",
+       "prior": 2
+      },
+      {
+       "name": "deu-l-pozalsta",
+       "prior": 101
+      },
+      {
+       "name": "deu-p-schnell",
+       "prior": 111
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/deutsche.ts:85",
+       "src/rooms/deutsche.ts:86",
+       "src/rooms/deutsche.ts:87"
+      ],
+      "openerSite": "src/rooms/deutsche.ts:85",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "POTOPENA": {
+   "num": 12,
+   "moves": 111,
+   "conversations": [
+    {
+     "opener": "pot-m-vidis",
+     "lines": [
+      {
+       "name": "pot-m-vidis",
+       "prior": 1
+      },
+      {
+       "name": "pot-v-vidim",
+       "prior": 2
+      }
+     ],
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/potopena.ts:102",
+       "src/rooms/potopena.ts:103"
+      ],
+      "openerSite": "src/rooms/potopena.ts:102",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "DRAKAR1": {
+   "num": 13,
+   "moves": 124,
+   "conversations": []
+  },
+  "LETADLO": {
+   "num": 14,
+   "moves": 359,
+   "conversations": [
+    {
+     "opener": "let-v-oko",
+     "lines": [
+      {
+       "name": "let-v-oko",
+       "prior": 2
+      },
+      {
+       "name": "let-m-oko",
+       "prior": 1
+      }
+     ],
+     "repeats": 12,
+     "origins": {
+      "sites": [
+       "src/rooms/letadlo.ts:60",
+       "src/rooms/letadlo.ts:61"
+      ],
+      "openerSite": "src/rooms/letadlo.ts:60",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 13
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "BATYSKAF": {
+   "num": 15,
+   "moves": 264,
+   "conversations": []
+  },
+  "SVATBA": {
+   "num": 16,
+   "moves": 817,
+   "conversations": [
+    {
+     "opener": "sv-m-munice",
+     "lines": [
+      {
+       "name": "sv-m-munice",
+       "prior": 1
+      },
+      {
+       "name": "sv-v-nevim",
+       "prior": 2
+      }
+     ],
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/svatba.ts:71",
+       "src/rooms/svatba.ts:72"
+      ],
+      "openerSite": "src/rooms/svatba.ts:71",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "sv-m-tank",
+     "lines": [
+      {
+       "name": "sv-m-tank",
+       "prior": 1
+      },
+      {
+       "name": "sv-v-obojzivelny",
+       "prior": 2
+      },
+      {
+       "name": "sv-m-kecy",
+       "prior": 1
+      },
+      {
+       "name": "sv-v-proc",
+       "prior": 2
+      },
+      {
+       "name": "sv-v-potopena",
+       "prior": 2
+      },
+      {
+       "name": "sv-m-pravdepodob",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/svatba.ts:57",
+       "src/rooms/svatba.ts:58",
+       "src/rooms/svatba.ts:59",
+       "src/rooms/svatba.ts:60",
+       "src/rooms/svatba.ts:61",
+       "src/rooms/svatba.ts:62"
+      ],
+      "openerSite": "src/rooms/svatba.ts:57",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "DRAKAR": {
+   "num": 17,
+   "moves": 609,
+   "conversations": [
+    {
+     "opener": "dr-5-srab1",
+     "lines": [
+      {
+       "name": "dr-5-srab1",
+       "prior": 252
+      }
+     ],
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "openerSite": "src/rooms/drakar.ts:318",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 11,
+     "variants": [
+      "dr-5-srab1",
+      "dr-5-srab2",
+      "dr-5-srab3",
+      "dr-5-srab4",
+      "dr-5-srab5"
+     ]
+    },
+    {
+     "opener": "dr-5-srab4",
+     "lines": [
+      {
+       "name": "dr-5-srab4",
+       "prior": 252
+      }
+     ],
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "openerSite": "src/rooms/drakar.ts:318",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 11,
+     "variants": [
+      "dr-5-srab1",
+      "dr-5-srab2",
+      "dr-5-srab3",
+      "dr-5-srab4",
+      "dr-5-srab5"
+     ]
+    },
+    {
+     "opener": "dr-5-srab2",
+     "lines": [
+      {
+       "name": "dr-5-srab2",
+       "prior": 252
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "openerSite": "src/rooms/drakar.ts:318",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 11,
+     "variants": [
+      "dr-5-srab1",
+      "dr-5-srab2",
+      "dr-5-srab3",
+      "dr-5-srab4",
+      "dr-5-srab5"
+     ]
+    },
+    {
+     "opener": "dr-5-srab3",
+     "lines": [
+      {
+       "name": "dr-5-srab3",
+       "prior": 252
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "openerSite": "src/rooms/drakar.ts:318",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 11,
+     "variants": [
+      "dr-5-srab1",
+      "dr-5-srab2",
+      "dr-5-srab3",
+      "dr-5-srab4",
+      "dr-5-srab5"
+     ]
+    }
+   ]
+  },
+  "PARTY2": {
+   "num": 18,
+   "moves": 576,
+   "conversations": [
+    {
+     "opener": "pt2-m-parnik",
+     "lines": [
+      {
+       "name": "pt2-m-parnik",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party2.ts:203",
+       "src/rooms/party2.ts:204"
+      ],
+      "openerSite": "src/rooms/party2.ts:204",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ],
+   "stoppedAt": 542,
+   "error": "expected 420 to be 421 // Object.is equality"
+  },
+  "LODE": {
+   "num": 19,
+   "moves": 533,
+   "conversations": [
+    {
+     "opener": "b1-b",
+     "lines": [
+      {
+       "name": "b1-b",
+       "prior": 101
+      },
+      {
+       "name": "b2-rikal1",
+       "prior": 205
+      },
+      {
+       "name": "b2-voda1",
+       "prior": 201
+      }
+     ],
+     "repeats": 10,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:460",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 11
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-d",
+     "lines": [
+      {
+       "name": "b1-d",
+       "prior": 101
+      },
+      {
+       "name": "b2-rikal1",
+       "prior": 205
+      },
+      {
+       "name": "b2-voda1",
+       "prior": 201
+      }
+     ],
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:460",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b2-b",
+     "lines": [
+      {
+       "name": "b2-b",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda5",
+       "prior": 102
+      }
+     ],
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b1-e",
+     "lines": [
+      {
+       "name": "b1-e",
+       "prior": 101
+      },
+      {
+       "name": "b2-zasah3",
+       "prior": 203
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-h",
+     "lines": [
+      {
+       "name": "b1-h",
+       "prior": 101
+      },
+      {
+       "name": "b2-rikal2",
+       "prior": 205
+      },
+      {
+       "name": "b2-voda1",
+       "prior": 201
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-i",
+     "lines": [
+      {
+       "name": "b1-i",
+       "prior": 101
+      },
+      {
+       "name": "b2-rikal2",
+       "prior": 205
+      },
+      {
+       "name": "b2-voda1",
+       "prior": 201
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b2-h",
+     "lines": [
+      {
+       "name": "b2-h",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda4",
+       "prior": 102
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-i",
+     "lines": [
+      {
+       "name": "b2-i",
+       "prior": 201
+      },
+      {
+       "name": "b1-zasah2",
+       "prior": 103
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b1-c",
+     "lines": [
+      {
+       "name": "b1-c",
+       "prior": 101
+      },
+      {
+       "name": "b2-voda2",
+       "prior": 202
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-f",
+     "lines": [
+      {
+       "name": "b1-f",
+       "prior": 101
+      },
+      {
+       "name": "b2-rikal1",
+       "prior": 205
+      },
+      {
+       "name": "b2-voda1",
+       "prior": 201
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b2-c",
+     "lines": [
+      {
+       "name": "b2-c",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda3",
+       "prior": 102
+      },
+      {
+       "name": "b2-podvadis",
+       "prior": 220
+      },
+      {
+       "name": "b2-c",
+       "prior": 220
+      },
+      {
+       "name": "b2-7",
+       "prior": 220
+      },
+      {
+       "name": "b2-nemuze",
+       "prior": 220
+      },
+      {
+       "name": "b1-spletl",
+       "prior": 105
+      },
+      {
+       "name": "b1-potop3",
+       "prior": 104
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-d",
+     "lines": [
+      {
+       "name": "b2-d",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda5",
+       "prior": 102
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:304",
+       "src/rooms/lode.ts:305",
+       "src/rooms/lode.ts:306",
+       "src/rooms/lode.ts:307",
+       "src/rooms/lode.ts:308",
+       "src/rooms/lode.ts:310"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-e",
+     "lines": [
+      {
+       "name": "b2-e",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda2",
+       "prior": 102
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-f",
+     "lines": [
+      {
+       "name": "b2-f",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda1",
+       "prior": 102
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:304",
+       "src/rooms/lode.ts:305",
+       "src/rooms/lode.ts:306",
+       "src/rooms/lode.ts:307",
+       "src/rooms/lode.ts:308",
+       "src/rooms/lode.ts:310"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-j",
+     "lines": [
+      {
+       "name": "b2-j",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda1",
+       "prior": 102
+      },
+      {
+       "name": "b2-podvadis",
+       "prior": 220
+      },
+      {
+       "name": "b2-j",
+       "prior": 220
+      },
+      {
+       "name": "b2-1",
+       "prior": 220
+      },
+      {
+       "name": "b2-nemuze",
+       "prior": 220
+      },
+      {
+       "name": "b1-spletl",
+       "prior": 105
+      },
+      {
+       "name": "b1-potop3",
+       "prior": 104
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323",
+       "src/rooms/lode.ts:333",
+       "src/rooms/lode.ts:334",
+       "src/rooms/lode.ts:335",
+       "src/rooms/lode.ts:336",
+       "src/rooms/lode.ts:339"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b1-a",
+     "lines": [
+      {
+       "name": "b1-a",
+       "prior": 101
+      },
+      {
+       "name": "b2-voda2",
+       "prior": 202
+      }
+     ],
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-g",
+     "lines": [
+      {
+       "name": "b1-g",
+       "prior": 101
+      },
+      {
+       "name": "b2-zasah1",
+       "prior": 203
+      }
+     ],
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b1-j",
+     "lines": [
+      {
+       "name": "b1-j",
+       "prior": 101
+      },
+      {
+       "name": "b2-zasah1",
+       "prior": 203
+      }
+     ],
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464"
+      ],
+      "openerSite": "src/rooms/lode.ts:438",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     },
+     "plainPlays": 67,
+     "variants": [
+      "b1-a",
+      "b1-b",
+      "b1-c",
+      "b1-d",
+      "b1-e",
+      "b1-f",
+      "b1-g",
+      "b1-h",
+      "b1-i",
+      "b1-j"
+     ]
+    },
+    {
+     "opener": "b2-g",
+     "lines": [
+      {
+       "name": "b2-g",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda5",
+       "prior": 102
+      },
+      {
+       "name": "b2-podvadis",
+       "prior": 220
+      },
+      {
+       "name": "b2-g",
+       "prior": 220
+      },
+      {
+       "name": "b2-2",
+       "prior": 220
+      },
+      {
+       "name": "b2-nemuze",
+       "prior": 220
+      },
+      {
+       "name": "b1-spletl",
+       "prior": 105
+      },
+      {
+       "name": "b1-potop2",
+       "prior": 104
+      }
+     ],
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    },
+    {
+     "opener": "b2-a",
+     "lines": [
+      {
+       "name": "b2-a",
+       "prior": 201
+      },
+      {
+       "name": "b1-voda4",
+       "prior": 102
+      },
+      {
+       "name": "b2-podvadis",
+       "prior": 220
+      },
+      {
+       "name": "b2-a",
+       "prior": 220
+      },
+      {
+       "name": "b2-9",
+       "prior": 220
+      },
+      {
+       "name": "b2-nemuze",
+       "prior": 220
+      },
+      {
+       "name": "b1-spletl",
+       "prior": 105
+      },
+      {
+       "name": "b1-potop2",
+       "prior": 104
+      }
+     ],
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "openerSite": "src/rooms/lode.ts:286",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     },
+     "plainPlays": 61,
+     "variants": [
+      "b2-a",
+      "b2-b",
+      "b2-c",
+      "b2-d",
+      "b2-e",
+      "b2-f",
+      "b2-g",
+      "b2-h",
+      "b2-i",
+      "b2-j"
+     ]
+    }
+   ]
+  },
+  "ZDVIZ1": {
+   "num": 20,
+   "moves": 230,
+   "conversations": [],
+   "stoppedAt": 10,
+   "error": "expected 10 to be 11 // Object.is equality"
+  },
+  "VITEJTE1": {
+   "num": 21,
+   "moves": 815,
+   "conversations": []
+  },
+  "UFO": {
+   "num": 22,
+   "moves": 297,
+   "conversations": [
+    {
+     "opener": "ufo-v-dovnitr",
+     "lines": [
+      {
+       "name": "ufo-v-dovnitr",
+       "prior": 2
+      },
+      {
+       "name": "ufo-m-tajemstvi",
+       "prior": 1
+      },
+      {
+       "name": "ufo-v-zjistit1",
+       "prior": 2
+      },
+      {
+       "name": "ufo-m-nevim",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/ufo.ts:67",
+       "src/rooms/ufo.ts:86",
+       "src/rooms/ufo.ts:87",
+       "src/rooms/ufo.ts:88",
+       "src/rooms/ufo.ts:89",
+       "src/rooms/ufo.ts:90"
+      ],
+      "openerSite": "src/rooms/ufo.ts:86",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "SLOUPY": {
+   "num": 23,
+   "moves": 461,
+   "conversations": [
+    {
+     "opener": "sl-v-skoda",
+     "lines": [
+      {
+       "name": "sl-v-skoda",
+       "prior": 2
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:189"
+      ],
+      "openerSite": "src/rooms/sloupy.ts:189",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "sl-v-opatrne",
+        "times": 1
+       }
+      ],
+      "plays": 3
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "sl-m-jekot",
+     "lines": [
+      {
+       "name": "sl-m-jekot",
+       "prior": 1
+      },
+      {
+       "name": "sl-v-barbarka",
+       "prior": 2
+      },
+      {
+       "name": "sl-m-nelibila",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:255",
+       "src/rooms/sloupy.ts:256",
+       "src/rooms/sloupy.ts:257"
+      ],
+      "openerSite": "src/rooms/sloupy.ts:255",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "sl-v-opatrne",
+     "lines": [
+      {
+       "name": "sl-v-opatrne",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:186"
+      ],
+      "openerSite": "src/rooms/sloupy.ts:186",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "sl-v-pust",
+     "lines": [
+      {
+       "name": "sl-v-pust",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:198"
+      ],
+      "openerSite": "src/rooms/sloupy.ts:198",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "DIRY": {
+   "num": 24,
+   "moves": 1574,
+   "conversations": [
+    {
+     "opener": "dir-hs-uvod0",
+     "lines": [
+      {
+       "name": "dir-hs-uvod0",
+       "prior": 302
+      },
+      {
+       "name": "dir-hs-konec6",
+       "prior": 302
+      },
+      {
+       "name": "dir-m-rada1",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:110",
+       "src/rooms/diry.ts:89"
+      ],
+      "openerSite": "src/rooms/diry.ts:89",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 4,
+     "variants": [
+      "dir-hs-uvod0",
+      "dir-hs-uvod2",
+      "dir-hs-uvod3",
+      "dir-hs-uvod4"
+     ]
+    },
+    {
+     "opener": "dir-hs-uvod3",
+     "lines": [
+      {
+       "name": "dir-hs-uvod3",
+       "prior": 302
+      },
+      {
+       "name": "dir-hs-konec7",
+       "prior": 302
+      },
+      {
+       "name": "dir-m-rada0",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:110",
+       "src/rooms/diry.ts:113",
+       "src/rooms/diry.ts:89"
+      ],
+      "openerSite": "src/rooms/diry.ts:89",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 4,
+     "variants": [
+      "dir-hs-uvod0",
+      "dir-hs-uvod2",
+      "dir-hs-uvod3",
+      "dir-hs-uvod4"
+     ]
+    },
+    {
+     "opener": "dir-hs-uvod4",
+     "lines": [
+      {
+       "name": "dir-hs-uvod4",
+       "prior": 302
+      },
+      {
+       "name": "dir-hs-konec4",
+       "prior": 302
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:113",
+       "src/rooms/diry.ts:89"
+      ],
+      "openerSite": "src/rooms/diry.ts:89",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 4,
+     "variants": [
+      "dir-hs-uvod0",
+      "dir-hs-uvod2",
+      "dir-hs-uvod3",
+      "dir-hs-uvod4"
+     ]
+    }
+   ]
+  },
+  "PYRAMIDA": {
+   "num": 25,
+   "moves": 338,
+   "conversations": [
+    {
+     "opener": "pyr-m-dest",
+     "lines": [
+      {
+       "name": "pyr-m-dest",
+       "prior": 1
+      },
+      {
+       "name": "pyr-v-sbohem",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pyramida.ts:123",
+       "src/rooms/pyramida.ts:124"
+      ],
+      "openerSite": "src/rooms/pyramida.ts:123",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pyr-m-plaz",
+     "lines": [
+      {
+       "name": "pyr-m-plaz",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pyramida.ts:104",
+       "src/rooms/pyramida.ts:106"
+      ],
+      "openerSite": "src/rooms/pyramida.ts:104",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "VES": {
+   "num": 26,
+   "moves": 608,
+   "conversations": [
+    {
+     "opener": "ves-m-krab",
+     "lines": [
+      {
+       "name": "ves-m-krab",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/ves.ts:149"
+      ],
+      "openerSite": "src/rooms/ves.ts:149",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "ves-v-pokoj",
+     "lines": [
+      {
+       "name": "ves-v-pokoj",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/ves.ts:167"
+      ],
+      "openerSite": "src/rooms/ves.ts:167",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "SECRET": {
+   "num": 27,
+   "moves": 476,
+   "conversations": [
+    {
+     "opener": "sec-m-balonky",
+     "lines": [
+      {
+       "name": "sec-m-balonky",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/secret.ts:152"
+      ],
+      "openerSite": "src/rooms/secret.ts:152",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "sec-m-ven0",
+     "lines": [
+      {
+       "name": "sec-m-ven0",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/secret.ts:149"
+      ],
+      "openerSite": "src/rooms/secret.ts:149",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1,
+     "variants": [
+      "sec-m-ven0",
+      "sec-m-ven1"
+     ]
+    }
+   ]
+  },
+  "ZDVIZ2": {
+   "num": 28,
+   "moves": 676,
+   "conversations": [],
+   "stoppedAt": 11,
+   "error": "expected 11 to be 12 // Object.is equality"
+  },
+  "SPUNT": {
+   "num": 29,
+   "moves": 572,
+   "conversations": [
+    {
+     "opener": "sp-m-costim",
+     "lines": [
+      {
+       "name": "sp-m-costim",
+       "prior": 1
+      },
+      {
+       "name": "sp-v-vratit1",
+       "prior": 2
+      },
+      {
+       "name": "sp-m-vratit1",
+       "prior": 1
+      },
+      {
+       "name": "sp-m-kalet",
+       "prior": 1
+      },
+      {
+       "name": "sp-v-pocit",
+       "prior": 2
+      },
+      {
+       "name": "sp-m-potize",
+       "prior": 1
+      },
+      {
+       "name": "sp-v-vzit",
+       "prior": 2
+      },
+      {
+       "name": "sp-m-taky",
+       "prior": 1
+      },
+      {
+       "name": "sp-v-dotoho",
+       "prior": 2
+      }
+     ],
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/spunt.ts:164",
+       "src/rooms/spunt.ts:167",
+       "src/rooms/spunt.ts:168",
+       "src/rooms/spunt.ts:171",
+       "src/rooms/spunt.ts:172",
+       "src/rooms/spunt.ts:177",
+       "src/rooms/spunt.ts:178",
+       "src/rooms/spunt.ts:179",
+       "src/rooms/spunt.ts:180",
+       "src/rooms/spunt.ts:187",
+       "src/rooms/spunt.ts:188",
+       "src/rooms/spunt.ts:191",
+       "src/rooms/spunt.ts:192",
+       "src/rooms/spunt.ts:196",
+       "src/rooms/spunt.ts:197"
+      ],
+      "openerSite": "src/rooms/spunt.ts:164",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "RECYCLED": {
+   "num": 30,
+   "moves": 396,
+   "conversations": [
+    {
+     "opener": "re-v-koraly1",
+     "lines": [
+      {
+       "name": "re-v-koraly1",
+       "prior": 2
+      },
+      {
+       "name": "re-m-libi1",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/recycled.ts:101",
+       "src/rooms/recycled.ts:99"
+      ],
+      "openerSite": "src/rooms/recycled.ts:99",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ],
+   "stoppedAt": 4,
+   "error": "expected 4 to be 5 // Object.is equality"
+  },
+  "BLUDISTE": {
+   "num": 31,
+   "moves": 500,
+   "conversations": [
+    {
+     "opener": "bl-m-koral0",
+     "lines": [
+      {
+       "name": "bl-m-koral0",
+       "prior": 1
+      },
+      {
+       "name": "bl-m-visi",
+       "prior": 1
+      },
+      {
+       "name": "bl-v-nevim0",
+       "prior": 2
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/bludiste.ts:87",
+       "src/rooms/bludiste.ts:91",
+       "src/rooms/bludiste.ts:98",
+       "src/rooms/bludiste.ts:99"
+      ],
+      "openerSite": "src/rooms/bludiste.ts:91",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bl-v-koral1",
+     "lines": [
+      {
+       "name": "bl-v-koral1",
+       "prior": 2
+      },
+      {
+       "name": "bl-m-visi",
+       "prior": 1
+      },
+      {
+       "name": "bl-v-nevim0",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bludiste.ts:87",
+       "src/rooms/bludiste.ts:94",
+       "src/rooms/bludiste.ts:98",
+       "src/rooms/bludiste.ts:99"
+      ],
+      "openerSite": "src/rooms/bludiste.ts:94",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "NCP": {
+   "num": 32,
+   "moves": 725,
+   "conversations": [
+    {
+     "opener": "ncp-m-tvrdy",
+     "lines": [
+      {
+       "name": "ncp-m-tvrdy",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/ncp.ts:124"
+      ],
+      "openerSite": "src/rooms/ncp.ts:124",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "MIKRO": {
+   "num": 33,
+   "moves": 550,
+   "conversations": [
+    {
+     "opener": "mik-v-ticho1",
+     "lines": [
+      {
+       "name": "mik-v-ticho1",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mikro.ts:115",
+       "src/rooms/mikro.ts:121"
+      ],
+      "openerSite": "src/rooms/mikro.ts:115",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "KORALY": {
+   "num": 34,
+   "moves": 617,
+   "conversations": [
+    {
+     "opener": "kor-v-vali",
+     "lines": [
+      {
+       "name": "kor-v-vali",
+       "prior": 2
+      },
+      {
+       "name": "kor-m-nachob",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/koraly.ts:163",
+       "src/rooms/koraly.ts:169"
+      ],
+      "openerSite": "src/rooms/koraly.ts:163",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "KANKAN": {
+   "num": 35,
+   "moves": 2519,
+   "conversations": []
+  },
+  "JEDNICKY": {
+   "num": 36,
+   "moves": 766,
+   "conversations": [
+    {
+     "opener": "jed-m-flakas",
+     "lines": [
+      {
+       "name": "jed-m-flakas",
+       "prior": 1
+      },
+      {
+       "name": "jed-v-uzivat0",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jednicky.ts:102",
+       "src/rooms/jednicky.ts:105"
+      ],
+      "openerSite": "src/rooms/jednicky.ts:102",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "ZELVA": {
+   "num": 37,
+   "moves": 620,
+   "conversations": []
+  },
+  "POCITAC": {
+   "num": 38,
+   "moves": 168,
+   "conversations": [
+    {
+     "opener": "poc-m-kram",
+     "lines": [
+      {
+       "name": "poc-m-kram",
+       "prior": 1
+      },
+      {
+       "name": "poc-v-mono",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pocitac.ts:115",
+       "src/rooms/pocitac.ts:116"
+      ],
+      "openerSite": "src/rooms/pocitac.ts:115",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "poc-m-myslis",
+     "lines": [
+      {
+       "name": "poc-m-myslis",
+       "prior": 1
+      },
+      {
+       "name": "poc-v-multimed",
+       "prior": 2
+      },
+      {
+       "name": "poc-v-vyresil",
+       "prior": 2
+      },
+      {
+       "name": "poc-m-kcemu",
+       "prior": 1
+      },
+      {
+       "name": "poc-v-pssst",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pocitac.ts:71",
+       "src/rooms/pocitac.ts:72",
+       "src/rooms/pocitac.ts:73",
+       "src/rooms/pocitac.ts:74",
+       "src/rooms/pocitac.ts:75"
+      ],
+      "openerSite": "src/rooms/pocitac.ts:71",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "NOGROUND": {
+   "num": 39,
+   "moves": 70,
+   "conversations": []
+  },
+  "BATHROOM": {
+   "num": 40,
+   "moves": 333,
+   "conversations": [
+    {
+     "opener": "br-m-bydli",
+     "lines": [
+      {
+       "name": "br-m-bydli",
+       "prior": 1
+      },
+      {
+       "name": "br-v-santusak",
+       "prior": 2
+      },
+      {
+       "name": "br-m-podvodnik",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bathroom.ts:96",
+       "src/rooms/bathroom.ts:98",
+       "src/rooms/bathroom.ts:99"
+      ],
+      "openerSite": "src/rooms/bathroom.ts:96",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "ODPADKY": {
+   "num": 41,
+   "moves": 142,
+   "conversations": []
+  },
+  "PUCLIK": {
+   "num": 42,
+   "moves": 868,
+   "conversations": []
+  },
+  "SMETAK": {
+   "num": 43,
+   "moves": 588,
+   "conversations": []
+  },
+  "BARELY": {
+   "num": 44,
+   "moves": 1237,
+   "conversations": []
+  },
+  "KAJUTA1": {
+   "num": 45,
+   "moves": 170,
+   "conversations": []
+  },
+  "TRUP": {
+   "num": 46,
+   "moves": 112,
+   "conversations": [
+    {
+     "opener": "tr-m-au1",
+     "lines": [
+      {
+       "name": "tr-m-au1",
+       "prior": 1
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/trup.ts:108"
+      ],
+      "openerSite": "src/rooms/trup.ts:108",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "tr-m-au2",
+        "times": 4
+       }
+      ],
+      "plays": 14
+     },
+     "plainPlays": 11,
+     "variants": [
+      "tr-m-au1",
+      "tr-m-au2"
+     ]
+    },
+    {
+     "opener": "tr-m-au2",
+     "lines": [
+      {
+       "name": "tr-m-au2",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/trup.ts:108"
+      ],
+      "openerSite": "src/rooms/trup.ts:108",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     },
+     "plainPlays": 11,
+     "variants": [
+      "tr-m-au1",
+      "tr-m-au2"
+     ]
+    }
+   ]
+  },
+  "DELA": {
+   "num": 47,
+   "moves": 39,
+   "conversations": []
+  },
+  "KUCHYNE": {
+   "num": 48,
+   "moves": 707,
+   "conversations": [
+    {
+     "opener": "kuch-m-stolky",
+     "lines": [
+      {
+       "name": "kuch-m-stolky",
+       "prior": 1
+      },
+      {
+       "name": "kuch-v-serie",
+       "prior": 2
+      },
+      {
+       "name": "kuch-m-pekne",
+       "prior": 1
+      }
+     ],
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:189",
+       "src/rooms/kuchyne.ts:190",
+       "src/rooms/kuchyne.ts:191"
+      ],
+      "openerSite": "src/rooms/kuchyne.ts:189",
+      "varies": false,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "kuch-v-stolky0",
+     "lines": [
+      {
+       "name": "kuch-v-stolky0",
+       "prior": 2
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:105"
+      ],
+      "openerSite": "src/rooms/kuchyne.ts:105",
+      "varies": false,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "kuch-v-stolky1",
+     "lines": [
+      {
+       "name": "kuch-v-stolky1",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:118",
+       "src/rooms/kuchyne.ts:121"
+      ],
+      "openerSite": "src/rooms/kuchyne.ts:118",
+      "varies": false,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "kuch-v-stolky2",
+     "lines": [
+      {
+       "name": "kuch-v-stolky2",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:127"
+      ],
+      "openerSite": "src/rooms/kuchyne.ts:127",
+      "varies": false,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "KAJUTA2": {
+   "num": 49,
+   "moves": 749,
+   "conversations": [
+    {
+     "opener": "k1-pap-problem",
+     "lines": [
+      {
+       "name": "k1-pap-problem",
+       "prior": 101
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kajuta2.ts:218"
+      ],
+      "openerSite": "src/rooms/kajuta2.ts:218",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 3
+    },
+    {
+     "opener": "k1-pap-trhnisi",
+     "lines": [
+      {
+       "name": "k1-pap-trhnisi",
+       "prior": 101
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kajuta2.ts:215"
+      ],
+      "openerSite": "src/rooms/kajuta2.ts:215",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "VLADOVA": {
+   "num": 50,
+   "moves": 821,
+   "conversations": []
+  },
+  "MAPA": {
+   "num": 51,
+   "moves": 6045,
+   "conversations": [
+    {
+     "opener": "map-v-cojetam",
+     "lines": [
+      {
+       "name": "map-v-cojetam",
+       "prior": 2
+      },
+      {
+       "name": "map-v-poklady",
+       "prior": 2
+      },
+      {
+       "name": "map-m-uvidime",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:79",
+       "src/rooms/mapa.ts:80",
+       "src/rooms/mapa.ts:81"
+      ],
+      "openerSite": "src/rooms/mapa.ts:79",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 2
+    },
+    {
+     "opener": "map-v-restart",
+     "lines": [
+      {
+       "name": "map-v-restart",
+       "prior": 2
+      },
+      {
+       "name": "map-m-pravidla",
+       "prior": 1
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:91",
+       "src/rooms/mapa.ts:92"
+      ],
+      "openerSite": "src/rooms/mapa.ts:91",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "map-m-pohnout",
+     "lines": [
+      {
+       "name": "map-m-pohnout",
+       "prior": 1
+      },
+      {
+       "name": "map-v-dal",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:95",
+       "src/rooms/mapa.ts:96"
+      ],
+      "openerSite": "src/rooms/mapa.ts:95",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "map-m-uz",
+     "lines": [
+      {
+       "name": "map-m-uz",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:99"
+      ],
+      "openerSite": "src/rooms/mapa.ts:99",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "map-v-oci",
+     "lines": [
+      {
+       "name": "map-v-oci",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:88"
+      ],
+      "openerSite": "src/rooms/mapa.ts:88",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 3
+    }
+   ],
+   "stoppedAt": 5978,
+   "error": "expected 5979 to be 5980 // Object.is equality"
+  },
+  "REAKTOR": {
+   "num": 52,
+   "moves": 195,
+   "conversations": [
+    {
+     "opener": "rea-m-doufam",
+     "lines": [
+      {
+       "name": "rea-m-doufam",
+       "prior": 1
+      },
+      {
+       "name": "rea-v-nemudruj",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/reaktor.ts:91",
+       "src/rooms/reaktor.ts:92"
+      ],
+      "openerSite": "src/rooms/reaktor.ts:91",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "PAPRSKY": {
+   "num": 53,
+   "moves": 822,
+   "conversations": [
+    {
+     "opener": "pap-m-radio",
+     "lines": [
+      {
+       "name": "pap-m-radio",
+       "prior": 1
+      },
+      {
+       "name": "pap-v-divny",
+       "prior": 2
+      },
+      {
+       "name": "pap-m-nechme",
+       "prior": 1
+      }
+     ],
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:108",
+       "src/rooms/paprsky.ts:109",
+       "src/rooms/paprsky.ts:112",
+       "src/rooms/paprsky.ts:115",
+       "src/rooms/paprsky.ts:97"
+      ],
+      "openerSite": "src/rooms/paprsky.ts:97",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pap-m-coje",
+     "lines": [
+      {
+       "name": "pap-m-coje",
+       "prior": 1
+      },
+      {
+       "name": "pap-v-laserova",
+       "prior": 2
+      },
+      {
+       "name": "pap-m-jejedno",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:180",
+       "src/rooms/paprsky.ts:194",
+       "src/rooms/paprsky.ts:195"
+      ],
+      "openerSite": "src/rooms/paprsky.ts:180",
+      "varies": false,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "pap-m-zvlastni",
+     "lines": [
+      {
+       "name": "pap-m-zvlastni",
+       "prior": 1
+      },
+      {
+       "name": "pap-v-prekvapeni",
+       "prior": 2
+      },
+      {
+       "name": "pap-m-teorie",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:80",
+       "src/rooms/paprsky.ts:81",
+       "src/rooms/paprsky.ts:84"
+      ],
+      "openerSite": "src/rooms/paprsky.ts:80",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "MOTOR": {
+   "num": 54,
+   "moves": 379,
+   "conversations": []
+  },
+  "STEEL": {
+   "num": 55,
+   "moves": 277,
+   "conversations": []
+  },
+  "CHODBA": {
+   "num": 56,
+   "moves": 523,
+   "conversations": [
+    {
+     "opener": "ch-m-blik0",
+     "lines": [
+      {
+       "name": "ch-m-blik0",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/chodba.ts:134"
+      ],
+      "openerSite": "src/rooms/chodba.ts:134",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "ch-v-halo1",
+     "lines": [
+      {
+       "name": "ch-v-halo1",
+       "prior": 2
+      },
+      {
+       "name": "ch-m-tady2",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/chodba.ts:143",
+       "src/rooms/chodba.ts:144"
+      ],
+      "openerSite": "src/rooms/chodba.ts:143",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 2,
+     "variants": [
+      "ch-v-halo1",
+      "ch-v-halo2"
+     ]
+    }
+   ]
+  },
+  "BANKA": {
+   "num": 57,
+   "moves": 1604,
+   "conversations": [
+    {
+     "opener": "bank-m-fuj",
+     "lines": [
+      {
+       "name": "bank-m-fuj",
+       "prior": 1
+      }
+     ],
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:243"
+      ],
+      "openerSite": "src/rooms/banka.ts:243",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     },
+     "plainPlays": 2
+    },
+    {
+     "opener": "bank-v-zije",
+     "lines": [
+      {
+       "name": "bank-v-zije",
+       "prior": 2
+      },
+      {
+       "name": "bank-m-nerus",
+       "prior": 1
+      }
+     ],
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:352",
+       "src/rooms/banka.ts:368"
+      ],
+      "openerSite": "src/rooms/banka.ts:352",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 6
+     },
+     "plainPlays": 2
+    },
+    {
+     "opener": "bank-m-hlavakolem",
+     "lines": [
+      {
+       "name": "bank-m-hlavakolem",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:282"
+      ],
+      "openerSite": "src/rooms/banka.ts:282",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 2
+    },
+    {
+     "opener": "bank-m-jejda",
+     "lines": [
+      {
+       "name": "bank-m-jejda",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:336"
+      ],
+      "openerSite": "src/rooms/banka.ts:336",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-m-nervozni",
+     "lines": [
+      {
+       "name": "bank-m-nervozni",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:250"
+      ],
+      "openerSite": "src/rooms/banka.ts:250",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-m-nesetkala",
+     "lines": [
+      {
+       "name": "bank-m-nesetkala",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:225"
+      ],
+      "openerSite": "src/rooms/banka.ts:225",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-m-zkumavka",
+     "lines": [
+      {
+       "name": "bank-m-zkumavka",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:259"
+      ],
+      "openerSite": "src/rooms/banka.ts:259",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-v-flaska",
+     "lines": [
+      {
+       "name": "bank-v-flaska",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:323"
+      ],
+      "openerSite": "src/rooms/banka.ts:323",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-v-jeste",
+     "lines": [
+      {
+       "name": "bank-v-jeste",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:301"
+      ],
+      "openerSite": "src/rooms/banka.ts:301",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-v-mnozeni",
+     "lines": [
+      {
+       "name": "bank-v-mnozeni",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:229"
+      ],
+      "openerSite": "src/rooms/banka.ts:229",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-v-nahazet",
+     "lines": [
+      {
+       "name": "bank-v-nahazet",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:297"
+      ],
+      "openerSite": "src/rooms/banka.ts:297",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "bank-v-pokusy1",
+     "lines": [
+      {
+       "name": "bank-v-pokusy1",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:342",
+       "src/rooms/banka.ts:368"
+      ],
+      "openerSite": "src/rooms/banka.ts:342",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "POHON": {
+   "num": 58,
+   "moves": 1964,
+   "conversations": [
+    {
+     "opener": "poh-m-dobryden0",
+     "lines": [
+      {
+       "name": "poh-m-dobryden0",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pohon.ts:153"
+      ],
+      "openerSite": "src/rooms/pohon.ts:153",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 2,
+     "variants": [
+      "poh-m-dobryden0",
+      "poh-m-dobryden1"
+     ]
+    },
+    {
+     "opener": "poh-m-dobryden1",
+     "lines": [
+      {
+       "name": "poh-m-dobryden1",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pohon.ts:153"
+      ],
+      "openerSite": "src/rooms/pohon.ts:153",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 2,
+     "variants": [
+      "poh-m-dobryden0",
+      "poh-m-dobryden1"
+     ]
+    }
+   ]
+  },
+  "BOTTLES": {
+   "num": 59,
+   "moves": 508,
+   "conversations": [
+    {
+     "opener": "bot-m-padaji",
+     "lines": [
+      {
+       "name": "bot-m-padaji",
+       "prior": 1
+      },
+      {
+       "name": "bot-v-vsak0",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bottles.ts:109",
+       "src/rooms/bottles.ts:110"
+      ],
+      "openerSite": "src/rooms/bottles.ts:109",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "ZAVAL": {
+   "num": 60,
+   "moves": 157,
+   "conversations": []
+  },
+  "TRUHLA": {
+   "num": 61,
+   "moves": 2047,
+   "conversations": [
+    {
+     "opener": "tru-v-nasly",
+     "lines": [
+      {
+       "name": "tru-v-nasly",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-co",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-gral",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-zrada",
+       "prior": 1
+      },
+      {
+       "name": "tru-m-oznamit",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-stacit",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-zpochybnit",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-nejspis",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-nejistota",
+       "prior": 1
+      }
+     ],
+     "repeats": 1015,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:37",
+       "src/rooms/truhla.ts:38",
+       "src/rooms/truhla.ts:39",
+       "src/rooms/truhla.ts:40",
+       "src/rooms/truhla.ts:41",
+       "src/rooms/truhla.ts:55",
+       "src/rooms/truhla.ts:57",
+       "src/rooms/truhla.ts:58",
+       "src/rooms/truhla.ts:60",
+       "src/rooms/truhla.ts:61"
+      ],
+      "openerSite": "src/rooms/truhla.ts:37",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 1016
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "tru-v-vkupe",
+     "lines": [
+      {
+       "name": "tru-v-vkupe",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-zrada",
+       "prior": 1
+      },
+      {
+       "name": "tru-m-oznamit",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-stacit",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-zpochybnit",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-nejspis",
+       "prior": 2
+      },
+      {
+       "name": "tru-m-nejistota",
+       "prior": 1
+      }
+     ],
+     "repeats": 1015,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:49",
+       "src/rooms/truhla.ts:50",
+       "src/rooms/truhla.ts:55",
+       "src/rooms/truhla.ts:57",
+       "src/rooms/truhla.ts:58",
+       "src/rooms/truhla.ts:60",
+       "src/rooms/truhla.ts:61"
+      ],
+      "openerSite": "src/rooms/truhla.ts:49",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 1017
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "tru-m-trpyt",
+     "lines": [
+      {
+       "name": "tru-m-trpyt",
+       "prior": 1
+      }
+     ],
+     "repeats": 646,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:129"
+      ],
+      "openerSite": "src/rooms/truhla.ts:129",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 648
+     },
+     "plainPlays": 455
+    },
+    {
+     "opener": "tru-m-truhla1",
+     "lines": [
+      {
+       "name": "tru-m-truhla1",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-truhla0",
+       "prior": 2
+      }
+     ],
+     "repeats": 382,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:118",
+       "src/rooms/truhla.ts:119"
+      ],
+      "openerSite": "src/rooms/truhla.ts:118",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 383
+     },
+     "plainPlays": 483,
+     "variants": [
+      "tru-m-truhla0",
+      "tru-m-truhla1"
+     ]
+    },
+    {
+     "opener": "tru-m-truhla0",
+     "lines": [
+      {
+       "name": "tru-m-truhla0",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-truhla1",
+       "prior": 2
+      }
+     ],
+     "repeats": 316,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:118",
+       "src/rooms/truhla.ts:119"
+      ],
+      "openerSite": "src/rooms/truhla.ts:118",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 317
+     },
+     "plainPlays": 483,
+     "variants": [
+      "tru-m-truhla0",
+      "tru-m-truhla1"
+     ]
+    },
+    {
+     "opener": "tru-m-vzit2",
+     "lines": [
+      {
+       "name": "tru-m-vzit2",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-vzit2",
+       "prior": 2
+      }
+     ],
+     "repeats": 239,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "openerSite": "src/rooms/truhla.ts:122",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 240
+     },
+     "plainPlays": 494,
+     "variants": [
+      "tru-m-vzit0",
+      "tru-m-vzit1",
+      "tru-m-vzit2"
+     ]
+    },
+    {
+     "opener": "tru-m-vzit0",
+     "lines": [
+      {
+       "name": "tru-m-vzit0",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-vzit0",
+       "prior": 2
+      }
+     ],
+     "repeats": 223,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "openerSite": "src/rooms/truhla.ts:122",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 224
+     },
+     "plainPlays": 494,
+     "variants": [
+      "tru-m-vzit0",
+      "tru-m-vzit1",
+      "tru-m-vzit2"
+     ]
+    },
+    {
+     "opener": "tru-m-vzit1",
+     "lines": [
+      {
+       "name": "tru-m-vzit1",
+       "prior": 1
+      },
+      {
+       "name": "tru-v-vzit0",
+       "prior": 2
+      }
+     ],
+     "repeats": 220,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "openerSite": "src/rooms/truhla.ts:122",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 221
+     },
+     "plainPlays": 494,
+     "variants": [
+      "tru-m-vzit0",
+      "tru-m-vzit1",
+      "tru-m-vzit2"
+     ]
+    }
+   ]
+  },
+  "KNIHOVNA": {
+   "num": 62,
+   "moves": 713,
+   "conversations": [
+    {
+     "opener": "kni-m-mise",
+     "lines": [
+      {
+       "name": "kni-m-mise",
+       "prior": 1
+      },
+      {
+       "name": "kni-v-proc",
+       "prior": 2
+      },
+      {
+       "name": "kni-m-cetky",
+       "prior": 1
+      },
+      {
+       "name": "kni-m-kramy",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:121",
+       "src/rooms/knihovna.ts:122",
+       "src/rooms/knihovna.ts:123",
+       "src/rooms/knihovna.ts:124",
+       "src/rooms/knihovna.ts:125",
+       "src/rooms/knihovna.ts:126",
+       "src/rooms/knihovna.ts:127"
+      ],
+      "openerSite": "src/rooms/knihovna.ts:121",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "kni-m-svicny",
+     "lines": [
+      {
+       "name": "kni-m-svicny",
+       "prior": 1
+      },
+      {
+       "name": "kni-v-ber",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:102",
+       "src/rooms/knihovna.ts:103"
+      ],
+      "openerSite": "src/rooms/knihovna.ts:102",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "kni-v-prolezt",
+     "lines": [
+      {
+       "name": "kni-v-prolezt",
+       "prior": 2
+      },
+      {
+       "name": "kni-m-tloustka",
+       "prior": 1
+      },
+      {
+       "name": "kni-v-padavko",
+       "prior": 2
+      },
+      {
+       "name": "kni-m-hromado",
+       "prior": 1
+      },
+      {
+       "name": "kni-v-vypni",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:106",
+       "src/rooms/knihovna.ts:107",
+       "src/rooms/knihovna.ts:108",
+       "src/rooms/knihovna.ts:109",
+       "src/rooms/knihovna.ts:110",
+       "src/rooms/knihovna.ts:111",
+       "src/rooms/knihovna.ts:112",
+       "src/rooms/knihovna.ts:113"
+      ],
+      "openerSite": "src/rooms/knihovna.ts:106",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "JESKYNE": {
+   "num": 63,
+   "moves": 500,
+   "conversations": [
+    {
+     "opener": "jes-m-potvora0",
+     "lines": [
+      {
+       "name": "jes-m-potvora0",
+       "prior": 1
+      },
+      {
+       "name": "jes-v-potvora1",
+       "prior": 2
+      }
+     ],
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:137",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143",
+       "src/rooms/jeskyne.ts:149"
+      ],
+      "openerSite": "src/rooms/jeskyne.ts:137",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "jes-m-potvora1",
+     "lines": [
+      {
+       "name": "jes-m-potvora1",
+       "prior": 1
+      },
+      {
+       "name": "jes-v-potvora1",
+       "prior": 2
+      }
+     ],
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:138",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143",
+       "src/rooms/jeskyne.ts:149"
+      ],
+      "openerSite": "src/rooms/jeskyne.ts:138",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "jes-m-potvora2",
+     "lines": [
+      {
+       "name": "jes-m-potvora2",
+       "prior": 1
+      },
+      {
+       "name": "jes-v-potvora1",
+       "prior": 2
+      }
+     ],
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:139",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143"
+      ],
+      "openerSite": "src/rooms/jeskyne.ts:139",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "jes-m-ryba",
+     "lines": [
+      {
+       "name": "jes-m-ryba",
+       "prior": 1
+      },
+      {
+       "name": "jes-v-kamen",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:109",
+       "src/rooms/jeskyne.ts:110"
+      ],
+      "openerSite": "src/rooms/jeskyne.ts:109",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "jes-v-gral",
+     "lines": [
+      {
+       "name": "jes-v-gral",
+       "prior": 2
+      },
+      {
+       "name": "jes-m-deprese",
+       "prior": 1
+      },
+      {
+       "name": "jes-v-nevim",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:117",
+       "src/rooms/jeskyne.ts:118",
+       "src/rooms/jeskyne.ts:121",
+       "src/rooms/jeskyne.ts:122",
+       "src/rooms/jeskyne.ts:123"
+      ],
+      "openerSite": "src/rooms/jeskyne.ts:117",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "GRAL": {
+   "num": 64,
+   "moves": 1691,
+   "conversations": [
+    {
+     "opener": "gr-m-gral",
+     "lines": [
+      {
+       "name": "gr-m-gral",
+       "prior": 1
+      },
+      {
+       "name": "gr-v-jiste",
+       "prior": 2
+      },
+      {
+       "name": "gr-m-zare1",
+       "prior": 1
+      },
+      {
+       "name": "gr-v-nic1",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:120",
+       "src/rooms/gral.ts:121",
+       "src/rooms/gral.ts:123",
+       "src/rooms/gral.ts:124"
+      ],
+      "openerSite": "src/rooms/gral.ts:120",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "gr-m-svaty0",
+     "lines": [
+      {
+       "name": "gr-m-svaty0",
+       "prior": 1
+      },
+      {
+       "name": "gr-v-vsechny0",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:132",
+       "src/rooms/gral.ts:133"
+      ],
+      "openerSite": "src/rooms/gral.ts:132",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "gr-v-tuseni",
+     "lines": [
+      {
+       "name": "gr-v-tuseni",
+       "prior": 2
+      },
+      {
+       "name": "gr-m-tuseni",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:128",
+       "src/rooms/gral.ts:129"
+      ],
+      "openerSite": "src/rooms/gral.ts:128",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ],
+   "stoppedAt": 356,
+   "error": "expected 357 to be 358 // Object.is equality"
+  },
+  "TETRIS": {
+   "num": 65,
+   "moves": 202,
+   "conversations": []
+  },
+  "ZX": {
+   "num": 66,
+   "moves": 1166,
+   "conversations": [
+    {
+     "opener": "zx-v-nahravani",
+     "lines": [
+      {
+       "name": "zx-v-nahravani",
+       "prior": 2
+      }
+     ],
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:133",
+       "src/rooms/zx.ts:134"
+      ],
+      "openerSite": "src/rooms/zx.ts:133",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     },
+     "plainPlays": 2
+    },
+    {
+     "opener": "zx-m-jetpack",
+     "lines": [
+      {
+       "name": "zx-m-jetpack",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:156"
+      ],
+      "openerSite": "src/rooms/zx.ts:156",
+      "varies": true,
+      "thinned": true,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "zx-m-ocel",
+     "lines": [
+      {
+       "name": "zx-m-ocel",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:142"
+      ],
+      "openerSite": "src/rooms/zx.ts:142",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    },
+    {
+     "opener": "zx-m-premyslis",
+     "lines": [
+      {
+       "name": "zx-m-premyslis",
+       "prior": 1
+      },
+      {
+       "name": "zx-v-pamet",
+       "prior": 2
+      },
+      {
+       "name": "zx-v-otazka",
+       "prior": 2
+      },
+      {
+       "name": "zx-m-necodosebe",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:108",
+       "src/rooms/zx.ts:114",
+       "src/rooms/zx.ts:115",
+       "src/rooms/zx.ts:116"
+      ],
+      "openerSite": "src/rooms/zx.ts:108",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "zx-v-hry",
+     "lines": [
+      {
+       "name": "zx-v-hry",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:101"
+      ],
+      "openerSite": "src/rooms/zx.ts:101",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 0
+    }
+   ]
+  },
+  "WARCR2": {
+   "num": 67,
+   "moves": 881,
+   "conversations": [
+    {
+     "opener": "war-v-pohadka",
+     "lines": [
+      {
+       "name": "war-v-pohadka",
+       "prior": 2
+      },
+      {
+       "name": "war-m-pichat",
+       "prior": 1
+      },
+      {
+       "name": "war-v-prozradit",
+       "prior": 2
+      },
+      {
+       "name": "war-m-aznato",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/warcr2.ts:141",
+       "src/rooms/warcr2.ts:142",
+       "src/rooms/warcr2.ts:143",
+       "src/rooms/warcr2.ts:144"
+      ],
+      "openerSite": "src/rooms/warcr2.ts:141",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "WIN": {
+   "num": 68,
+   "moves": 794,
+   "conversations": [],
+   "stoppedAt": 141,
+   "error": "expected 142 to be 143 // Object.is equality"
+  },
+  "PUZZLE": {
+   "num": 69,
+   "moves": 1201,
+   "conversations": [
+    {
+     "opener": "pz-v-hej",
+     "lines": [
+      {
+       "name": "pz-v-hej",
+       "prior": 2
+      },
+      {
+       "name": "pz-m-nech",
+       "prior": 1
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/puzzle.ts:91",
+       "src/rooms/puzzle.ts:92"
+      ],
+      "openerSite": "src/rooms/puzzle.ts:91",
+      "varies": false,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 1
+    }
+   ]
+  },
+  "DISKETA": {
+   "num": 70,
+   "moves": 5361,
+   "conversations": [
+    {
+     "opener": "disk-x-au1",
+     "lines": [
+      {
+       "name": "disk-x-au1",
+       "prior": 120
+      }
+     ],
+     "repeats": 154,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "openerSite": "src/rooms/disketa.ts:229",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 155
+     },
+     "plainPlays": 23,
+     "variants": [
+      "disk-x-au0",
+      "disk-x-au1",
+      "disk-x-au2"
+     ]
+    },
+    {
+     "opener": "disk-x-au2",
+     "lines": [
+      {
+       "name": "disk-x-au2",
+       "prior": 120
+      }
+     ],
+     "repeats": 145,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "openerSite": "src/rooms/disketa.ts:229",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 146
+     },
+     "plainPlays": 23,
+     "variants": [
+      "disk-x-au0",
+      "disk-x-au1",
+      "disk-x-au2"
+     ]
+    },
+    {
+     "opener": "disk-x-au0",
+     "lines": [
+      {
+       "name": "disk-x-au0",
+       "prior": 120
+      }
+     ],
+     "repeats": 133,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "openerSite": "src/rooms/disketa.ts:229",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 134
+     },
+     "plainPlays": 23,
+     "variants": [
+      "disk-x-au0",
+      "disk-x-au1",
+      "disk-x-au2"
+     ]
+    },
+    {
+     "opener": "disk-x-vir1",
+     "lines": [
+      {
+       "name": "disk-x-vir1",
+       "prior": 110
+      },
+      {
+       "name": "disk-x-vir2",
+       "prior": 110
+      }
+     ],
+     "repeats": 16,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "openerSite": "src/rooms/disketa.ts:166",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 23
+     },
+     "plainPlays": 31,
+     "variants": [
+      "disk-x-vir0",
+      "disk-x-vir1",
+      "disk-x-vir2"
+     ]
+    },
+    {
+     "opener": "disk-x-vir2",
+     "lines": [
+      {
+       "name": "disk-x-vir2",
+       "prior": 110
+      },
+      {
+       "name": "disk-x-vir0",
+       "prior": 110
+      }
+     ],
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "openerSite": "src/rooms/disketa.ts:166",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 11
+     },
+     "plainPlays": 31,
+     "variants": [
+      "disk-x-vir0",
+      "disk-x-vir1",
+      "disk-x-vir2"
+     ]
+    },
+    {
+     "opener": "disk-x-vir0",
+     "lines": [
+      {
+       "name": "disk-x-vir0",
+       "prior": 110
+      },
+      {
+       "name": "disk-x-vir1",
+       "prior": 110
+      }
+     ],
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "openerSite": "src/rooms/disketa.ts:166",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "disk-x-au0",
+        "times": 1
+       }
+      ],
+      "plays": 10
+     },
+     "plainPlays": 31,
+     "variants": [
+      "disk-x-vir0",
+      "disk-x-vir1",
+      "disk-x-vir2"
+     ]
+    },
+    {
+     "opener": "disk-m-tvorecci",
+     "lines": [
+      {
+       "name": "disk-m-tvorecci",
+       "prior": 1
+      },
+      {
+       "name": "disk-v-viry",
+       "prior": 2
+      },
+      {
+       "name": "disk-m-potvory",
+       "prior": 1
+      },
+      {
+       "name": "disk-v-pozor",
+       "prior": 2
+      }
+     ],
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:134",
+       "src/rooms/disketa.ts:135",
+       "src/rooms/disketa.ts:136",
+       "src/rooms/disketa.ts:137"
+      ],
+      "openerSite": "src/rooms/disketa.ts:134",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     },
+     "plainPlays": 0
+    },
+    {
+     "opener": "disk-m-nahrat",
+     "lines": [
+      {
+       "name": "disk-m-nahrat",
+       "prior": 1
+      },
+      {
+       "name": "disk-v-mas",
+       "prior": 2
+      },
+      {
+       "name": "disk-m-sakra",
+       "prior": 1
+      },
+      {
+       "name": "disk-v-vratime",
+       "prior": 2
+      },
+      {
+       "name": "disk-v-naano",
+       "prior": 2
+      }
+     ],
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:123",
+       "src/rooms/disketa.ts:124",
+       "src/rooms/disketa.ts:125",
+       "src/rooms/disketa.ts:126",
+       "src/rooms/disketa.ts:127"
+      ],
+      "openerSite": "src/rooms/disketa.ts:123",
+      "varies": true,
+      "thinned": false,
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     },
+     "plainPlays": 2
+    }
+   ],
+   "stoppedAt": 5296,
+   "error": "expected 5297 to be 5298 // Object.is equality"
+  }
+ }
+}

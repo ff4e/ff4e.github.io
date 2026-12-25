@@ -86,7 +86,8 @@ function prog(s: Script): void {
     } else if (v[R.potop_maladole] === 0 && malar.y >= 12 && s.random(100) < 5) {
       if (s.random(2) === 0) s.addm(5, 'pot-m-zatuch');
       else s.addm(5, 'pot-m-moc');
-      if (s.random(100) < 50 || s.pokus === 1) s.addv(s.random(10), 'pot-v-plav');
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.random(100) < 50 || s.attemptFor('pot-m-zatuch', 'pot-m-moc', 'pot-v-plav') === 1) s.addv(s.random(10), 'pot-v-plav');
       v[R.potop_maladole] = 1;
     } else if (v[R.potop_velkadole] === 0 && velkar.y > 11) {
       s.addv(s.random(10), 'pot-v-nikdo');

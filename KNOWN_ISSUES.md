@@ -206,6 +206,24 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
   solutions reach. With `FF_UNDO_SCAN_SAMPLES` > 1 it also tests later repeats and the middle
   of a sequence, not only the first time each callback is pending. A transient strand that
   the next occurrence repairs before the solution ends (POHON's quarrel) passes unseen.
+- **A one-time line with one version, said again after an undo** (open, 2026-12-20; decided per
+  conversation). In a room whose dialogue flags come from the undo target, an undo back before
+  such a line lets it fire again when the fish recreate its trigger, word for word each time.
+  So does an intro that the rebuild's `init` queues again (TRUHLA). `attemptFor` (Resolved,
+  below) helps only where the original has another version. What a room does with such a
+  repeat is now decided per conversation in `src/data/undoRepeats.json` (`src/core/undoRepeats.ts`):
+  replay, skip, once, an alternative fish line, backoff, or a 50 % / 25 % chance. A decision
+  applies only to a conversation heard to the end of its last line, played again after an undo
+  that took it back (one cut short replays in full); repeats from
+  timers, restarts and deaths stay as in 1998, and with no entry nothing changes. The candidates
+  come from `test/undo-repeat-scan.test.ts` (`FF_UNDO_REPEAT_SCAN=1`), and the decisions are made
+  in the lines studio, `npm run studio:lines`. The studio lists by default only conversations
+  with one fixed version: it leaves out those the room says again and again without any undo
+  (LODE's battleships, ouches, idle chatter, DIRY's announcements) and those it varies itself
+  (picked at random or by attempt, or with a line name built at runtime), whose versions the
+  scan cannot all see and whose repeats are rarely word for word. The scan sees only what the committed solutions
+  reach with one move undone and replayed; it loses step with the recording in ZDVIZ1, ZDVIZ2,
+  RECYCLED, WIN, GRAL, PARTY2, MAPA and DISKETA, and the studio says where.
 
 ## Excluded by design (not issues)
 
@@ -213,6 +231,30 @@ Accepted, or faithful to the original. Triaged 2026-10-17 after the per-room und
 - **SCORE #72** — non-playable results screen.
 
 ## Resolved
+
+### 🟡 Undo never reached the original's later-attempt lines — fixed 2026-12-20
+
+In 1998 a player heard a room's triggers again only by restarting, and the rooms answer a
+repeat through `pokus`: a shorter version, another variant, a line skipped. Undo replays a
+trigger without touching `pokus`, so an undo player heard the first attempt's version every
+time and never the rest. DEUTSCHE's elk said "Ja ruskij los" only on a second attempt, and
+its aside, carried through undo, never came again at all.
+
+An undo now counts the lines it takes back, per line, for the attempt
+(`src/core/heardLines.ts`). A mid-room trigger reads `s.attemptFor(<its lines>)` where the
+original reads `pokus`: the attempt number plus the times an undo took the trigger's lines
+back, capped at 3. A line the player has not heard yet keeps its first-attempt version, and
+with no undo the value is `pokus`. A line still being said through the undo is not taken back.
+
+- DEUTSCHE (the elk aside, whose flag now rewinds unless the aside is still queued or said),
+  ZAVAL, ZX, UTES, PAPRSKY, WIN, TRUP, KUCHYNE, GRAL, POTOPENA, BATYSKAF, RECYCLED, TETRIS.
+- Not changed: reads of `pokus` in `init` and intros, KNIHOVNA's timed cycle, BATYSKAF's
+  `count = 20` remark, TRUP's death remarks (their own `roompole` bookkeeping) and KORALY (its
+  rule only splits 1–1000 from 1001+). Undo replays no intro, except TRUHLA's: TRUHLA is the
+  only room that queues its intro in `init`, which every rebuild runs, so each undo queues it
+  again. That is one of the repeats the open item above covers.
+
+Covered by `test/undo-repeats.test.ts`.
 
 ### 🟡 BATYSKAF: "Should I turn it off?" before the alarm rang (a 1998 bug) — fixed 2026-12-19
 

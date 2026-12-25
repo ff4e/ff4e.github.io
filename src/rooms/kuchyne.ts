@@ -39,6 +39,8 @@ const R = {
   mecik: 11,
   kreslak: 12,
 } as const;
+/** The big fish's cry for help and the little one's replies. */
+const ODSUD = ['kuch-v-odsud0', 'kuch-v-odsud1', 'kuch-m-premyslim0', 'kuch-m-premyslim1', 'kuch-m-premyslim2'];
 
 const digit = (n: number): string => String.fromCharCode(48 + n);
 
@@ -99,7 +101,8 @@ function prog(s: Script): void {
       s.random(70) === 1
     ) {
       v[R.room_stolecky] = 1;
-      if (s.random(40 * s.pokus) < 50) s.addv(9 + s.random(100), 'kuch-v-stolky0');
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.random(40 * s.attemptFor('kuch-v-stolky0')) < 50) s.addv(9 + s.random(100), 'kuch-v-stolky0');
     } else if (v[R.room_zatrpocitadlo] === 0) {
       v[R.room_zatrpocitadlo] = -1;
       s.addm(9, 'kuch-m-objev2');
@@ -107,10 +110,11 @@ function prog(s: Script): void {
       v[R.room_zavazi] === 0 &&
       s.item(R.zavazedlo2).x === 39 &&
       s.item(R.zavazedlo2).y === 9 &&
-      s.random(10 * s.pokus) === 1
+      s.random(10 * s.attemptFor('kuch-v-stolky1')) === 1
     ) {
       v[R.room_zavazi] = 1;
-      if (s.pokus < 5 || s.random(100) < 40) {
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.attemptFor('kuch-v-stolky1') < 5 || s.random(100) < 40) {
         s.addv(9, 'kuch-v-stolky1');
         if (s.random(100) < 40 && v[R.room_zatrpocitadlo]! > -1) {
           v[R.room_zatrpocitadlo] = -1;
@@ -119,10 +123,13 @@ function prog(s: Script): void {
       }
     } else if (v[R.room_klauspocitadlo] === 0 && ve[R.velkar_pryc] === 0) {
       v[R.room_klauspocitadlo] = 2000 + s.random(10000);
-      if (s.pokus < 6 || s.random(100) < 50) s.addv(9, 'kuch-v-stolky2');
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.attemptFor('kuch-v-stolky2') < 6 || s.random(100) < 50) s.addv(9, 'kuch-v-stolky2');
     } else if (v[R.room_prycpocitadlo] === 0 && ve[R.velkar_pryc] === 0) {
       v[R.room_prycpocitadlo] = -1;
-      if (s.pokus < 10 || s.random(100) < 50) {
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      const pokus = s.attemptFor(...ODSUD);
+      if (pokus < 10 || s.random(100) < 50) {
         if (s.random(100) < 70) {
           s.addv(9, 'kuch-v-odsud0');
           if (s.random(100) < 30) s.addv(9, 'kuch-v-odsud1');
@@ -130,7 +137,7 @@ function prog(s: Script): void {
         } else {
           s.addv(9, 'kuch-v-odsud1');
         }
-        if (s.random(100) < 90 || s.pokus === 1) {
+        if (s.random(100) < 90 || pokus === 1) {
           if (s.item(R.malar).dir !== Dir.no && s.random(100) < 50) {
             s.addm(6, 'kuch-m-premyslim2');
           } else if (s.random(100) < 45) {
@@ -146,7 +153,8 @@ function prog(s: Script): void {
       s.random(100) < 10
     ) {
       v[R.room_hrncisko] = 1;
-      if (s.pokus < 6 || s.random(100) < 50) {
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      if (s.attemptFor('kuch-m-hrnec0', 'kuch-m-hrnec1', 'kuch-m-hrnec2') < 6 || s.random(100) < 50) {
         switch (s.random(3)) {
           case 0:
             s.addm(9, 'kuch-m-hrnec0');

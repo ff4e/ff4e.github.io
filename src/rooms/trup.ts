@@ -68,7 +68,8 @@ function prog(s: Script): void {
   }
 
   if (sn[R.snehulak_uder]! > 4 && s.noDialog() && s.alive('big') && s.alive('little')) {
-    if (s.pokus % 2 === 1) {
+    // `pokus` in the original; an undo that took the line back counts as the next attempt.
+    if (s.attemptFor('tr-v-agres') % 2 === 1) {
       s.addv(4, 'tr-v-agres');
       sn[R.snehulak_uder] = -10;
     }

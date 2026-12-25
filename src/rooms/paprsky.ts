@@ -96,7 +96,8 @@ function prog(s: Script): void {
       v[R.p_pristrojek] = 1;
       s.addm(9, 'pap-m-radio');
       v[R.p_nahoda] = s.random(3);
-      if (s.pokus > 5 && s.random(100) < 40) v[R.p_nahoda] = 4;
+      // `pokus` in the original; an undo that took the line back counts as the next attempt.
+      if (s.attemptFor('pap-m-radio') > 5 && s.random(100) < 40) v[R.p_nahoda] = 4;
       switch (v[R.p_nahoda]) {
         case 0:
           s.addv(5 + s.random(4), 'pap-v-radio');
@@ -123,7 +124,8 @@ function prog(s: Script): void {
       v[R.p_zelezo] = 1;
       s.addm(9, 'pap-m-ocel');
       v[R.p_nahoda] = s.random(2);
-      if (s.pokus > 5 && s.random(100) < 40) v[R.p_nahoda] = 2;
+      // `pokus` in the original; an undo that took the line back counts as the next attempt.
+      if (s.attemptFor('pap-m-ocel') > 5 && s.random(100) < 40) v[R.p_nahoda] = 2;
       switch (v[R.p_nahoda]) {
         case 0:
           s.addv(5 + s.random(4), 'pap-v-vufu');
@@ -148,7 +150,8 @@ function prog(s: Script): void {
       s.vars(R.magnetek)[R.magnetek_kolik] !== 0 &&
       v[R.p_cas1] === 0
     ) {
-      if (s.pokus < 6 || s.random(100) < 60) {
+      // `pokus` in the original; an undo that took the line back counts as the next attempt.
+      if (s.attemptFor('pap-v-pole') < 6 || s.random(100) < 60) {
         v[R.p_blesky] = 1;
         s.addv(9, 'pap-v-pole');
         if (s.random(100) < 70) {
@@ -172,7 +175,8 @@ function prog(s: Script): void {
       s.addv(9, 'pap-v-tesno');
     } else if (v[R.p_bouchacka] === 0 && s.dist(R.bambitka, R.malar) < 3) {
       v[R.p_bouchacka] = 1;
-      if (s.pokus < 4 || s.random(100) < 30) {
+      // `pokus` in the original; an undo that took the line back counts as the next attempt.
+      if (s.attemptFor('pap-m-coje') < 4 || s.random(100) < 30) {
         s.addm(9, 'pap-m-coje');
         v[R.p_nahoda] = s.random(5);
         switch (v[R.p_nahoda]) {

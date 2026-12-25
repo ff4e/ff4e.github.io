@@ -18,6 +18,11 @@ const R = {
 } as const;
 
 const GEM_LAST = 111; // last gemstone item (URoom.pas hardcodes 3..111)
+/** The recurring remark's lines, whichever pair it picks. */
+const REMARKS = [
+  'zav-v-sto', 'zav-v-trpyt', 'zav-m-pohnout', 'zav-m-krasa', 'zav-v-venku', 'zav-v-zaval',
+  'zav-m-hopskok', 'zav-m-kameny', 'zav-v-zeleny', 'zav-v-restart', 'zav-m-pravda',
+];
 
 function init(s: Script): void {
   const v = s.vars(R.room, 1);
@@ -47,7 +52,8 @@ function prog(s: Script): void {
       v[R.room_uz]! += 222 + s.random(1111);
     } else {
       if (s.roompole[1]! > 0) s.roompole[1] = s.roompole[1]! - 1;
-      let pom1 = s.random(s.pokus + 1);
+      // `pokus` in the original; an undo that took a remark back counts as the next attempt.
+      let pom1 = s.random(s.attemptFor(...REMARKS) + 1);
       if (pom1 > 4 || s.roompole[1] === -1) pom1 = s.random(3);
       switch (pom1) {
         case 0:

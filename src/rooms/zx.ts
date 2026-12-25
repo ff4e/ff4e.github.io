@@ -147,7 +147,8 @@ function roomBlock(s: Script): void {
     s.item(R.malar).dir !== Dir.no &&
     s.random(8) === 0
   ) {
-    if (s.pokus > 2 && s.random(100) < 60) {
+    // `pokus` in the original; an undo that took the line back counts as the next attempt.
+    if (s.attemptFor('zx-m-jetpack') > 2 && s.random(100) < 60) {
       v[R.s_skladat] = 1;
     } else {
       v[R.s_skladat] = 1;
@@ -160,7 +161,7 @@ function roomBlock(s: Script): void {
     s.dist(R.manic, R.velkar) < 6 &&
     s.random(100) < 8
   ) {
-    if (s.pokus > 3 && s.random(100) < 10 + 50 * s.roompole[1]!) {
+    if (s.attemptFor('zx-v-manicminer') > 3 && s.random(100) < 10 + 50 * s.roompole[1]!) {
       v[R.s_miner] = 1;
     } else {
       s.roompole[1] = 1;

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lines studio — undo repeats</title>
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+  <header>
+    <h1>Lines studio</h1>
+    <p>Conversations an undo makes a room say again, from <code>tools/lines-studio/scan.json</code>.
+      A decision applies only to a play that follows an undo; with none, the line replays as before.
+      Saved to <code>src/data/undoRepeats.json</code>.</p>
+    <label><input type="checkbox" id="undecided"> only undecided</label>
+    <label><input type="checkbox" id="norecur" checked> only conversations with one fixed version (hide ones that recur or vary by themselves)</label>
+    <span id="status"></span>
+  </header>
+  <nav id="rooms"></nav>
+  <main id="room"></main>
+  <script src="app.js?v=7"></script>
+</body>
+</html>

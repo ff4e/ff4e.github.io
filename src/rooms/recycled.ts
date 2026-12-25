@@ -139,7 +139,8 @@ function prog(s: Script): void {
     } else if (
       v[R.room_veselit] === 0 &&
       kr[R.krab_spi]! > 0 &&
-      s.random(2000 + 100 * s.pokus) <=
+      // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+      s.random(2000 + 100 * s.attemptFor('re-m-rozveselit', 're-v-nevsimej')) <=
         v[R.room_bud]! * 2 + v[R.room_nesahat]! * 2 + v[R.room_ahojkrabe]! + v[R.room_rozhovor]!
     ) {
       v[R.room_veselit] = 1;

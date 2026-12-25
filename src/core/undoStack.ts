@@ -23,6 +23,8 @@ import { bankEntries, bankFromEntries, captureBank, sameBank, type ScriptBank } 
 export interface UndoPoint {
   rec: string;
   snapshot: ScriptSnapshot | null;
+  /** How many lines the room had said (`Script.heardCount`); absent on a loaded point. */
+  heard?: number;
 }
 
 /**

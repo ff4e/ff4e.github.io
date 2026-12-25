@@ -58,7 +58,8 @@ function prog(s: Script): void {
         v[R.room_mzaval] = 1;
       }
       if (v[R.room_vzaval] === 0 && item(R.velkar).x > 43 && s.facingRight('big')) {
-        if (s.random(3 + s.pokus) < 4) s.addv(2, 'uts-v-projet0');
+        // `pokus` in the original; an undo that took the line back counts as the next attempt.
+        if (s.random(3 + s.attemptFor('uts-v-projet0', 'uts-v-projet1')) < 4) s.addv(2, 'uts-v-projet0');
         else s.addv(2, 'uts-v-projet1');
         v[R.room_vzaval] = 1;
         v[R.room_mzaval] = 1;
@@ -68,10 +69,12 @@ function prog(s: Script): void {
         s.addm(11, 'uts-m-lastura');
       }
       if (v[R.room_rozhovor]! <= s.count) {
-        v[R.room_rozhovor] = v[R.room_rozhovor]! + 6666 + s.random(s.pokus * 42);
+        // `pokus` in the original; an undo that took the talk back counts as the next attempt.
+        const pokus = s.attemptFor('uts-v-koraly', 'uts-m-tvorove', 'uts-v-mikroskop', 'uts-m-zivocich');
+        v[R.room_rozhovor] = v[R.room_rozhovor]! + 6666 + s.random(pokus * 42);
         s.addv(10, 'uts-v-koraly');
-        if (s.pokus < 4 || s.random(6) > 0) s.addm(10, 'uts-m-tvorove');
-        if (s.pokus === 1 || s.random(4) > 0) {
+        if (pokus < 4 || s.random(6) > 0) s.addm(10, 'uts-m-tvorove');
+        if (pokus === 1 || s.random(4) > 0) {
           s.addv(10, 'uts-v-mikroskop');
           s.addm(10, 'uts-m-zivocich');
           if (s.random(3) > 0) s.addm(10, 'uts-m-zelvy');
@@ -97,7 +100,8 @@ function prog(s: Script): void {
       ) {
         v[R.room_uz] = 1;
         s.addv(6, 'uts-v-konecne');
-        if (s.random(s.pokus + v[R.room_chud]! * 6) < 4) s.addm(7, 'uts-m-chudak');
+        // `pokus` in the original; an undo that took the lines back counts as the next attempt.
+        if (s.random(s.attemptFor('uts-v-konecne', 'uts-m-chudak') + v[R.room_chud]! * 6) < 4) s.addm(7, 'uts-m-chudak');
         v[R.room_chud] = 1;
       }
       if (
