@@ -138,6 +138,14 @@ createServer((req, res) => {
       return send(res, 200, 'audio/wav', wav(decodeSound(ffs, e.zvuk, e.delka)));
     }
     if (req.method === 'POST' && url.pathname === '/api/decision') {
+      // Only this page may write the table: another site open in the same browser could
+      // otherwise post here (a text/plain POST needs no preflight), and DNS rebinding
+      // reaches 127.0.0.1 under a foreign Host.
+      const hosts = [`localhost:${PORT}`, `127.0.0.1:${PORT}`];
+      const origin = req.headers.origin;
+      if (!hosts.includes(req.headers.host ?? '') || (origin !== undefined && !hosts.some((h) => origin === `http://${h}`)) || !/^application\/json\b/.test(req.headers['content-type'] ?? '')) {
+        return json(res, 403, { error: 'forbidden' });
+      }
       let body = '';
       req.on('data', (c) => (body += c));
       req.on('end', () => {
