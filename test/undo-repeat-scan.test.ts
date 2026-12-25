@@ -23,7 +23,10 @@
  * "heard again" after an undo only because its lines recur, not because the undo rewound it.
  *
  * Options: `FF_TEST_SEED`, `FF_UNDO_REPEAT_SCAN_WAIT` (most ticks to let the room talk
- * after a move, default 1500) and `FF_UNDO_REPEAT_SCAN_SKIP` (rooms to leave out).
+ * after a move, default 1500), `FF_UNDO_REPEAT_SCAN_SKIP` (rooms to leave out) and
+ * `FF_UNDO_REPEAT_SCAN_DECIDED=1`, which keeps the decisions in `src/data/undoRepeats.json`
+ * so that they are applied, and writes `out/undo-repeat-scan/decided.json` only: a room
+ * that a decision strands stops short of the end of its solution (`stoppedAt`).
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -50,6 +53,9 @@ const SKIP = new Set((process.env.FF_UNDO_REPEAT_SCAN_SKIP ?? '').split(',').fil
 const SEED = process.env.FF_TEST_SEED ?? '1';
 const OUT = join(process.cwd(), 'out', 'undo-repeat-scan');
 const STUDIO = join(process.cwd(), 'tools', 'lines-studio', 'scan.json');
+/** Keep the decisions in `src/data/undoRepeats.json` instead of clearing them: checks that the
+ *  rooms still get through their solutions with them, and writes only to `out/`. */
+const DECIDED = process.env.FF_UNDO_REPEAT_SCAN_DECIDED === '1';
 
 interface Conversation {
   opener: string;
@@ -86,7 +92,7 @@ const results: Record<string, RoomResult> = {};
  */
 function playRoom(jmeno: string, undo: boolean) {
   const found = new Map<string, Conversation>();
-  setUndoRepeatDecisions({});
+  if (!DECIDED) setUndoRepeatDecisions({});
   setUndoRepeatObserver((e: UndoRepeatEvent) => {
     const c = found.get(e.opener) ?? { opener: e.opener, lines: e.lines, repeats: 0 };
     c.repeats++;
@@ -173,6 +179,10 @@ describe.runIf(SCAN !== '')('undo-repeat scan', () => {
 
   it('writes the scan', () => {
     mkdirSync(OUT, { recursive: true });
+    if (DECIDED) {
+      writeFileSync(join(OUT, 'decided.json'), JSON.stringify({ seed: SEED, wait: WAIT, rooms: results }, null, 1) + '\n');
+      return;
+    }
     writeFileSync(join(OUT, 'scan.json'), JSON.stringify({ seed: SEED, wait: WAIT, rooms: results }, null, 1) + '\n');
     const prev = existsSync(STUDIO) ? JSON.parse(readFileSync(STUDIO, 'utf8')) : { rooms: {} };
     const merged = { seed: SEED, wait: WAIT, rooms: { ...prev.rooms, ...results } };
