@@ -1,0 +1,26 @@
+{
+  "take": "8739c36f1e",
+  "line": "bat-p-3",
+  "scene": "call-b",
+  "recipe": "1395759f5945",
+  "model": "eleven_v4",
+  "speaker": "snail-brother",
+  "voiceVersion": 1,
+  "voiceId": "KpYsyrztg30i3X4TCbQJ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 101088,
+  "tagged": "[formally] Escargot the snail speaking.",
+  "createdAt": "2026-12-06T20:00:32.379Z",
+  "cut": [
+    0.72,
+    3.12
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "Escargot the snail speaking.",
+    "ok": true
+  }
+}

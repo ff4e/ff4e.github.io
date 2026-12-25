@@ -1,0 +1,26 @@
+{
+  "take": "5753910685",
+  "line": "ob-o-halo",
+  "scene": "o-halo",
+  "recipe": "02363696f9e8",
+  "model": "eleven_v4",
+  "speaker": "both",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 755558,
+  "tagged": "[shouting, slowly] Hello!",
+  "createdAt": "2026-12-18T17:05:01.495Z",
+  "cut": [
+    0,
+    1.62
+  ],
+  "dur": 1.43,
+  "check": {
+    "asr": "Hello!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a4a52335ba",
+  "line": "gr-m-vsechny1",
+  "scene": "edge-all",
+  "recipe": "01cbfe8eb089",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 984733,
+  "tagged": "[explaining] Our goal is to push all the Grails out of this room.",
+  "createdAt": "2026-12-07T13:19:27.182Z",
+  "cut": [
+    0,
+    3.28
+  ],
+  "dur": 3.28,
+  "check": {
+    "asr": "Our goal is to push all the grails out of this room.",
+    "ok": true
+  }
+}

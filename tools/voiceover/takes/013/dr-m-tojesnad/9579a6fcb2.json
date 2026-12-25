@@ -1,0 +1,26 @@
+{
+  "take": "9579a6fcb2",
+  "line": "dr-m-tojesnad",
+  "scene": "intro",
+  "recipe": "47e51304f426",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752729,
+  "tagged": "[excited] This must be a Viking ship!",
+  "createdAt": "2026-12-04T14:24:33.421Z",
+  "cut": [
+    0,
+    2.02
+  ],
+  "dur": 1.98,
+  "check": {
+    "asr": "This must be a Viking ship!",
+    "ok": true
+  }
+}

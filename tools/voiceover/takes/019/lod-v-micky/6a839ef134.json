@@ -1,0 +1,26 @@
+{
+  "take": "6a839ef134",
+  "line": "lod-v-micky",
+  "scene": "balls",
+  "recipe": "de63dbd4e8f0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 158768,
+  "tagged": "[casually] By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
+  "createdAt": "2026-12-06T20:03:48.729Z",
+  "cut": [
+    0,
+    6.3
+  ],
+  "dur": 6.23,
+  "check": {
+    "asr": "By the way, did you notice the real golf ball in the upper left corner? That thing in the lower right is a cricket ball.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "945c8acc95",
+  "line": "ncp-v-sasanka",
+  "scene": "anemone",
+  "recipe": "f93ed08ac7d2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 130323,
+  "tagged": "[impatiently] Stop playing with the anemone and help me get us out of here.",
+  "createdAt": "2026-12-06T21:33:06.120Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 3.16,
+  "check": {
+    "asr": "Stop playing with the anemone and help me get us out of here!",
+    "ok": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "take": "073e29021e",
+  "line": "zd2-x-krik0",
+  "scene": "old-man-moved",
+  "recipe": "42ed512ec952",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207546,
+  "tagged": "[screaming] Aaaaa",
+  "createdAt": "2026-12-04T23:46:41.468Z",
+  "cut": [
+    0,
+    1.42
+  ],
+  "dur": 1.52,
+  "check": {
+    "asr": "(screams)",
+    "ok": true,
+    "reason": "not checked: a scream, no words"
+  }
+}

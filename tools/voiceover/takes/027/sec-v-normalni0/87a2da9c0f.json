@@ -1,0 +1,26 @@
+{
+  "take": "87a2da9c0f",
+  "line": "sec-v-normalni0",
+  "scene": "crab-a",
+  "recipe": "b728c981c2f6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 503138,
+  "tagged": "[unconcerned] I think it's normal.",
+  "createdAt": "2026-12-04T22:38:44.870Z",
+  "cut": [
+    6.65,
+    8
+  ],
+  "dur": 1.42,
+  "check": {
+    "asr": "I think it's normal.",
+    "ok": true
+  }
+}

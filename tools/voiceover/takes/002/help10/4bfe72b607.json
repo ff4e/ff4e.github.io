@@ -1,0 +1,26 @@
+{
+  "take": "4bfe72b607",
+  "line": "help10",
+  "scene": "demo-3",
+  "recipe": "62b0b45c3cf5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 442768,
+  "tagged": "[a little quicker] Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
+  "createdAt": "2026-12-06T19:54:00.412Z",
+  "cut": [
+    4.32,
+    10.41
+  ],
+  "dur": 5.97,
+  "check": {
+    "asr": "Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
+    "ok": true
+  }
+}

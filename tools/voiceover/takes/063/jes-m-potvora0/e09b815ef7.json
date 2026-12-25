@@ -1,0 +1,26 @@
+{
+  "take": "e09b815ef7",
+  "line": "jes-m-potvora0",
+  "scene": "monster",
+  "recipe": "a78f44f1da4c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 21202,
+  "tagged": "[repulsed] What kind of color-shifting monster is this?",
+  "createdAt": "2026-12-07T13:17:25.240Z",
+  "cut": [
+    0,
+    3.12
+  ],
+  "dur": 3.09,
+  "check": {
+    "asr": "What kind of color-shifting monster is this?",
+    "ok": true
+  }
+}

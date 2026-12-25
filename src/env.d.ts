@@ -7,7 +7,9 @@ declare const __BUILD_DATE__: string;
 
 // Build env consumed by the platform layer (never by engine/game logic).
 interface ImportMetaEnv {
-  /** Cloudflare Web Analytics beacon token; when set, the cookieless beacon loads
-   *  in a production build. Absent in dev and in token-less builds. */
+  /** Origin of the play-statistics Worker (stats/); when set, a production build reports
+   *  page and room visits to it. Absent in dev and in the app builds, which then send nothing. */
+  readonly VITE_STATS_URL?: string;
+  /** The website's Cloudflare Web Analytics token. Absent likewise. */
   readonly VITE_CF_BEACON_TOKEN?: string;
 }

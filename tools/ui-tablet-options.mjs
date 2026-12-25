@@ -68,10 +68,10 @@ export async function checkTabletOptions(p, expect, touch = false) {
     }
   }
   for (const [x, mode] of [[120, 'off'], [28, 'cz'], [75, 'en']]) {
-    await tapPanel(p, x, 266, touch);
+    await tapPanel(p, x, 246, touch);
     expect(await p.evaluate(() => window.__ff.subtitleMode()) === mode, `tablet: subtitles ${mode}`);
   }
-  await tapPanel(p, 50, 338, touch);
+  await tapPanel(p, 50, 359, touch);
   await p.waitForFunction(() => window.__ff.helpOpen() && document.getElementById('touchopts').hidden);
   expect(await p.locator('#panelcol').isHidden(), 'tablet: Help replaces Options completely');
   await p.locator('#help-close').click();
@@ -108,7 +108,7 @@ export async function checkTabletReplayOptions(p, expect) {
   await tapPanel(p, 15, 85, true);
   expect(await p.evaluate(() => window.__ff.volumes().effect) === 0,
     'tablet Replay: the canvas volume slider remains usable');
-  await tapPanel(p, 28, 266, true);
+  await tapPanel(p, 28, 246, true);
   expect(await p.evaluate(() => window.__ff.subtitleMode()) === 'cz',
     'tablet Replay: the canvas subtitle buttons remain usable');
   await tapPanel(p, 135, 370, true);
@@ -117,7 +117,7 @@ export async function checkTabletReplayOptions(p, expect) {
 
   await p.locator('#touchbar [data-region="16"]').tap();
   await p.locator('#touchopts #panel').waitFor({ state: 'visible' });
-  await tapPanel(p, 50, 338, true);
+  await tapPanel(p, 50, 359, true);
   expect(await p.evaluate(() => window.__ff.helpOpen() && window.__ff.replayActive()),
     'tablet Replay: Help opens without cancelling playback');
   await p.locator('#touchopts').waitFor({ state: 'hidden' });

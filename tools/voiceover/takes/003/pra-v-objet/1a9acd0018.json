@@ -1,0 +1,26 @@
+{
+  "take": "1a9acd0018",
+  "line": "pra-v-objet",
+  "scene": "book-reminder",
+  "recipe": "ec6c8a18ea43",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 309270,
+  "tagged": "[musing] What if I go over the top?",
+  "createdAt": "2026-12-06T19:55:22.388Z",
+  "cut": [
+    0,
+    2.02
+  ],
+  "dur": 2.06,
+  "check": {
+    "asr": "What if I go over the top?",
+    "ok": true
+  }
+}

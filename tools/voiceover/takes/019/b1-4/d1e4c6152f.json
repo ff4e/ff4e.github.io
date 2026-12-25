@@ -1,0 +1,26 @@
+{
+  "take": "d1e4c6152f",
+  "line": "b1-4",
+  "scene": "call-b1-d4",
+  "recipe": "7a5544b656fe",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 220080,
+  "tagged": "Four!",
+  "createdAt": "2026-12-07T13:48:01.442Z",
+  "cut": [
+    0.71,
+    1.84
+  ],
+  "dur": 1.05,
+  "check": {
+    "asr": "Four!",
+    "ok": true
+  }
+}

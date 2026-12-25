@@ -1,0 +1,26 @@
+{
+  "take": "05511f67bc",
+  "line": "b1-nepodvadim",
+  "scene": "cheat-sank",
+  "recipe": "8d0559e14074",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 3318,
+  "tagged": "[indignantly] I'm not cheating!!!",
+  "createdAt": "2026-12-06T20:04:57.871Z",
+  "cut": [
+    6.35,
+    8.16
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "I'm not cheating!",
+    "ok": true
+  }
+}

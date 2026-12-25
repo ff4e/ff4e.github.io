@@ -1,0 +1,26 @@
+{
+  "take": "f5fcbf223d",
+  "line": "bank-v-pomoc",
+  "scene": "door",
+  "recipe": "566da9b84b46",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 932526,
+  "tagged": "[impatiently] Stop what you're doing down there and come help me!",
+  "createdAt": "2026-12-07T11:59:12.849Z",
+  "cut": [
+    5.93,
+    8.56
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "Stop what you're doing down there and come help me!",
+    "ok": true
+  }
+}

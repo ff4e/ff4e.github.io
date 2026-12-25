@@ -1,0 +1,26 @@
+{
+  "take": "1b1bfae9c9",
+  "line": "tr-m-chlad1",
+  "scene": "cold-a",
+  "recipe": "4d48ba1a6920",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 350132,
+  "tagged": "[plaintively] I'm kind of cold.",
+  "createdAt": "2026-12-06T23:42:24.671Z",
+  "cut": [
+    0,
+    1.94
+  ],
+  "dur": 1.98,
+  "check": {
+    "asr": "I'm kind of cold.",
+    "ok": true
+  }
+}

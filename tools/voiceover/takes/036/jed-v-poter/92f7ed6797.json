@@ -1,0 +1,26 @@
+{
+  "take": "92f7ed6797",
+  "line": "jed-v-poter",
+  "scene": "marbles",
+  "recipe": "8ebf1e763dd4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 666693,
+  "tagged": "[nostalgically] Watching you reminds me of playing marbles with the small fry.",
+  "createdAt": "2026-12-06T21:41:01.301Z",
+  "cut": [
+    0,
+    3.74
+  ],
+  "dur": 3.55,
+  "check": {
+    "asr": "Watching you reminds me of playing marbles with the small fry.",
+    "ok": true
+  }
+}

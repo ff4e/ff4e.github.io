@@ -1,0 +1,26 @@
+{
+  "take": "b955bb47ac",
+  "line": "tet-m-usudek",
+  "scene": "intro",
+  "recipe": "821456e99ca1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 906008,
+  "tagged": "[pointedly] But everybody can judge for themselves.",
+  "createdAt": "2026-12-18T20:00:17.045Z",
+  "cut": [
+    8.91,
+    11.68
+  ],
+  "dur": 2.7,
+  "check": {
+    "asr": "But everybody can judge for themselves.",
+    "ok": true
+  }
+}

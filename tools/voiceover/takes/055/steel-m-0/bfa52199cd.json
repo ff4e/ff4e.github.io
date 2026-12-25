@@ -1,0 +1,26 @@
+{
+  "take": "bfa52199cd",
+  "line": "steel-m-0",
+  "scene": "quiet-a",
+  "recipe": "eb4db5ebf912",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 192695,
+  "tagged": "[uneasily] It's so quiet here...",
+  "createdAt": "2026-12-07T11:53:59.662Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.18,
+  "check": {
+    "asr": "It's so quiet here.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3e78463a34",
+  "line": "kuch-m-stolky",
+  "scene": "serving-tables",
+  "recipe": "353dfc13a5ed",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236407,
+  "tagged": "[musing] I've seen these tables somewhere before.",
+  "createdAt": "2026-12-06T23:45:36.140Z",
+  "cut": [
+    0,
+    2.74
+  ],
+  "dur": 2.78,
+  "check": {
+    "asr": "I've seen these tables somewhere before.",
+    "ok": true
+  }
+}

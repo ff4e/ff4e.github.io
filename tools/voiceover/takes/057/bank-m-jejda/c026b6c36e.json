@@ -1,0 +1,26 @@
+{
+  "take": "c026b6c36e",
+  "line": "bank-m-jejda",
+  "scene": "dead",
+  "recipe": "14e4cafe6a67",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 932102,
+  "tagged": "[startled] My gosh, what's this?!?",
+  "createdAt": "2026-12-07T12:00:17.286Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.5,
+  "check": {
+    "asr": "My gosh! What's this?",
+    "ok": true
+  }
+}

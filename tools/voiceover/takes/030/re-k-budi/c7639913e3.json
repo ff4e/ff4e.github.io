@@ -1,0 +1,26 @@
+{
+  "take": "c7639913e3",
+  "line": "re-k-budi",
+  "scene": "crab",
+  "recipe": "abc944988615",
+  "model": "eleven_v4",
+  "speaker": "sleepy-crab",
+  "voiceVersion": 1,
+  "voiceId": "9lLx4azyl8Jja2x4ksQv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611321,
+  "tagged": "[groggily] Who is waking me up?",
+  "createdAt": "2026-12-06T22:00:43.910Z",
+  "cut": [
+    0,
+    2.66
+  ],
+  "dur": 2.63,
+  "check": {
+    "asr": "Who is waking me up?",
+    "ok": true
+  }
+}

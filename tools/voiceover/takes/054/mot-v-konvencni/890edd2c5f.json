@@ -1,0 +1,26 @@
+{
+  "take": "890edd2c5f",
+  "line": "mot-v-konvencni",
+  "scene": "intro-a",
+  "recipe": "f2fed2550fc3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 882776,
+  "tagged": "[dryly] This looks more like conventional propulsion for landing craft.",
+  "createdAt": "2026-12-07T11:52:27.634Z",
+  "cut": [
+    3.42,
+    7.2
+  ],
+  "dur": 3.59,
+  "check": {
+    "asr": "This looks more like conventional propulsion for landing craft.",
+    "ok": true
+  }
+}

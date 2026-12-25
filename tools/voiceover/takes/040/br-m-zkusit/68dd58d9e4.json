@@ -1,0 +1,26 @@
+{
+  "take": "68dd58d9e4",
+  "line": "br-m-zkusit",
+  "scene": "whirlpool",
+  "recipe": "e42e3ddc9e9b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 285679,
+  "tagged": "[wistfully] I would love to try it myself.",
+  "createdAt": "2026-12-06T23:24:34.534Z",
+  "cut": [
+    4.26,
+    6.8
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "I would love to try it myself.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "9e75df3973",
+  "line": "mot-v-zvuky0",
+  "scene": "small-on-a",
+  "recipe": "16b5aaeb8e41",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 31341,
+  "tagged": "[alarmed] What are you doing? Where are we going?",
+  "createdAt": "2026-12-07T11:53:00.953Z",
+  "cut": [
+    0,
+    2.49
+  ],
+  "dur": 2.48,
+  "check": {
+    "asr": "What are you doing? Where are we going?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "daae63baf7",
+  "line": "d1-5-nevadi1",
+  "scene": "stop-b",
+  "recipe": "c2b326c9c4d8",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721490,
+  "tagged": "[reassuring] Never mind that, boys. We can sing ourselves!",
+  "createdAt": "2026-12-06T19:59:03.919Z",
+  "cut": [
+    6.26,
+    9.92
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "Never mind that, boys. We can sing ourselves.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "e3075ebd20",
+  "line": "jed-v-ocet",
+  "scene": "cleopatra",
+  "recipe": "1ea9a05e1303",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 348738,
+  "tagged": "[knowingly] Cleopatra is rumored to have dissolved pearls in vinegar.",
+  "createdAt": "2026-12-06T21:40:56.007Z",
+  "cut": [
+    0,
+    3.86
+  ],
+  "dur": 3.84,
+  "check": {
+    "asr": "Cleopatra is rumored to have dissolved pearls in vinegar.",
+    "ok": true
+  }
+}

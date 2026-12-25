@@ -1,0 +1,26 @@
+{
+  "take": "ed1ec993dc",
+  "line": "zd2-x-nechteme",
+  "scene": "old-man-crowded",
+  "recipe": "a837b7e3afba",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 414361,
+  "tagged": "[irritably] Leave me alone!",
+  "createdAt": "2026-12-04T23:48:19.083Z",
+  "cut": [
+    0,
+    1.43
+  ],
+  "dur": 1.59,
+  "check": {
+    "asr": "Leave me alone!",
+    "ok": true
+  }
+}

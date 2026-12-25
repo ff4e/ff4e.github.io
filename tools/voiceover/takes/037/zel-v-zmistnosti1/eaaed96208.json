@@ -1,0 +1,26 @@
+{
+  "take": "eaaed96208",
+  "line": "zel-v-zmistnosti1",
+  "scene": "intro-later",
+  "recipe": "6a7403caa87c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 300444,
+  "tagged": "[determined] Let's get that turtle out of the room.",
+  "createdAt": "2026-12-06T21:42:36.389Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "Let's get that turtle out of the room!",
+    "ok": true
+  }
+}

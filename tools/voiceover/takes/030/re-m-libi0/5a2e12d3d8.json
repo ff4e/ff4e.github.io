@@ -1,0 +1,26 @@
+{
+  "take": "5a2e12d3d8",
+  "line": "re-m-libi0",
+  "scene": "corals-a",
+  "recipe": "72f655a5eea6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 164318,
+  "tagged": "[fondly] I love violet corals...",
+  "createdAt": "2026-12-06T21:28:44.774Z",
+  "cut": [
+    3.52,
+    5.96
+  ],
+  "dur": 2.39,
+  "check": {
+    "asr": "I love violet corals.",
+    "ok": true
+  }
+}

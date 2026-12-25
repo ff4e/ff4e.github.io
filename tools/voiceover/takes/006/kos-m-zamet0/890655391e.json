@@ -1,0 +1,26 @@
+{
+  "take": "890655391e",
+  "line": "kos-m-zamet0",
+  "scene": "sweep-0",
+  "recipe": "6f4250be885e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 680252,
+  "tagged": "[casually] I think it'll be fine if you just sweep it all down there.",
+  "createdAt": "2026-11-22T00:37:52.686Z",
+  "cut": [
+    0,
+    2.77
+  ],
+  "dur": 2.79,
+  "check": {
+    "asr": "I think it'll be fine if you just sweep it all down there.",
+    "ok": true
+  }
+}

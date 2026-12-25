@@ -1,0 +1,26 @@
+{
+  "take": "c6d8d9eada",
+  "line": "pap-m-jejedno",
+  "scene": "pistol-b",
+  "recipe": "33dc4a6444f9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290275,
+  "tagged": "[dismissively] It doesn't matter. We don't need it.",
+  "createdAt": "2026-12-07T11:51:18.826Z",
+  "cut": [
+    1.77,
+    4.2
+  ],
+  "dur": 2.38,
+  "check": {
+    "asr": "It doesn't matter. We don't need it.",
+    "ok": true
+  }
+}

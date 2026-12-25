@@ -1,0 +1,26 @@
+{
+  "take": "b4262976b7",
+  "line": "pyr-m-zkus",
+  "scene": "too-long",
+  "recipe": "bfc0ddf5f134",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 779462,
+  "tagged": "[tartly] Try it yourself, if you're so clever.",
+  "createdAt": "2026-12-04T22:31:46.749Z",
+  "cut": [
+    3.86,
+    6.44
+  ],
+  "dur": 2.36,
+  "check": {
+    "asr": "Try it yourself if you're so clever.",
+    "ok": true
+  }
+}

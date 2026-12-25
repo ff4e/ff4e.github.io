@@ -1,0 +1,26 @@
+{
+  "take": "6304cb2a94",
+  "line": "kos-v-poradek2",
+  "scene": "intro-2",
+  "recipe": "5be535111f2b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 731923,
+  "tagged": "[resigned] I'll have to do the sweeping.",
+  "createdAt": "2026-11-22T00:37:43.046Z",
+  "cut": [
+    2.78,
+    4.96
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "I'll have to do the sweeping.",
+    "ok": true
+  }
+}

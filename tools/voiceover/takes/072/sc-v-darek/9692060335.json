@@ -1,0 +1,26 @@
+{
+  "take": "9692060335",
+  "line": "sc-v-darek",
+  "scene": "task",
+  "recipe": "dc58d7777e30",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 367809,
+  "tagged": "[knowingly] It will be a nice present for his recent fiftieth birthday.",
+  "createdAt": "2026-12-07T13:41:42.577Z",
+  "cut": [
+    10.05,
+    13.36
+  ],
+  "dur": 3.08,
+  "check": {
+    "asr": "It will be a nice present for his recent 50th birthday.",
+    "ok": true
+  }
+}

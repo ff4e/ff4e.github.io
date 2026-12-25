@@ -1,0 +1,26 @@
+{
+  "take": "6304cb2a94",
+  "line": "kos-m-uklid2",
+  "scene": "intro-2",
+  "recipe": "e47a8d8026b1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 731923,
+  "tagged": "[resigned] I knew we'd have to clean this room up.",
+  "createdAt": "2026-11-22T00:37:43.046Z",
+  "cut": [
+    0,
+    2.78
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "I knew we'd have to clean this room up.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a3a813896b",
+  "line": "dr1-v-olaf",
+  "scene": "intro-a",
+  "recipe": "3c816e2cc5c6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 104154,
+  "tagged": "[deadpan] Or to the father-in-law of Olaf the Brave.",
+  "createdAt": "2026-12-04T14:52:28.140Z",
+  "cut": [
+    13.59,
+    16.7
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "or to the father-in-law of Olaf the Brave.",
+    "ok": true
+  }
+}

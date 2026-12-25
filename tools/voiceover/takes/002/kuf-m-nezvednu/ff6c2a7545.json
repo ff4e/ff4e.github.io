@@ -1,0 +1,26 @@
+{
+  "take": "ff6c2a7545",
+  "line": "kuf-m-nezvednu",
+  "scene": "cant-lift",
+  "recipe": "08afeb70f905",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 324355,
+  "tagged": "[straining] I can't lift it. Can you give it a try?",
+  "createdAt": "2026-11-21T21:55:37.816Z",
+  "cut": [
+    0,
+    3.76
+  ],
+  "dur": 3.56,
+  "check": {
+    "asr": "I can't lift it. Can you give it a try?",
+    "ok": true
+  }
+}

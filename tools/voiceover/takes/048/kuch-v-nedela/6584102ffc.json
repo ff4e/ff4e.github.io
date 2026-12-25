@@ -1,0 +1,26 @@
+{
+  "take": "6584102ffc",
+  "line": "kuch-v-nedela",
+  "scene": "sword",
+  "recipe": "e6ea13f02a6b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 604383,
+  "tagged": "[dryly] Certainly. But swordplay isn't usually done in the kitchen.",
+  "createdAt": "2026-12-06T23:45:48.326Z",
+  "cut": [
+    4.26,
+    8.32
+  ],
+  "dur": 4.02,
+  "check": {
+    "asr": "Certainly, but swordplay isn't usually done in the kitchen.",
+    "ok": true
+  }
+}

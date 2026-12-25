@@ -1,0 +1,82 @@
+{
+  "sv-m-doscasu": {
+    "take": "b8091b8439",
+    "recipe": "b3ddeabdfed4",
+    "approved": "2026-12-06T20:45:08.895Z"
+  },
+  "sv-m-kecy": {
+    "take": "04c39571cc",
+    "recipe": "f9b4c2895d92",
+    "approved": "2026-12-06T20:45:32.874Z"
+  },
+  "sv-m-munice": {
+    "take": "cb66c912a2",
+    "recipe": "b3de7babff28",
+    "approved": "2026-12-06T20:45:50.797Z"
+  },
+  "sv-m-pomohli": {
+    "take": "660403dec8",
+    "recipe": "af8d68652350",
+    "approved": "2026-12-06T20:44:42.182Z"
+  },
+  "sv-m-pravdepodob": {
+    "take": "5134a6f19a",
+    "recipe": "579a92d36d25",
+    "approved": "2026-12-06T20:45:46.349Z"
+  },
+  "sv-m-tank": {
+    "take": "04c39571cc",
+    "recipe": "81ee7fb99b14",
+    "approved": "2026-12-06T20:45:12.751Z"
+  },
+  "sv-m-utecha": {
+    "take": "660403dec8",
+    "recipe": "83b3286d1033",
+    "approved": "2026-12-06T20:44:51.244Z"
+  },
+  "sv-m-ven": {
+    "take": "97267882da",
+    "recipe": "8ae59b070aed",
+    "approved": "2026-12-06T20:46:04.615Z"
+  },
+  "sv-v-bezsneku": {
+    "take": "5a17697338",
+    "recipe": "effa39a609c2",
+    "approved": "2026-12-04T21:34:40.042Z"
+  },
+  "sv-v-chtel": {
+    "take": "b8091b8439",
+    "recipe": "e4fcf75f3571",
+    "approved": "2026-12-06T20:44:59.643Z"
+  },
+  "sv-v-nevim": {
+    "take": "cb66c912a2",
+    "recipe": "edbe649c1607",
+    "approved": "2026-12-06T20:45:56.406Z"
+  },
+  "sv-v-obojzivelny": {
+    "take": "4a63aad7a4",
+    "recipe": "a30441962272",
+    "approved": "2026-12-04T21:35:23.930Z"
+  },
+  "sv-v-potopena": {
+    "take": "5134a6f19a",
+    "recipe": "71cc9281a53e",
+    "approved": "2026-12-06T20:45:42.956Z"
+  },
+  "sv-v-proc": {
+    "take": "4a63aad7a4",
+    "recipe": "387c4c3745e2",
+    "approved": "2026-12-06T20:45:38.265Z"
+  },
+  "sv-v-ucpat": {
+    "take": "426921c8c3",
+    "recipe": "b4928fc074a5",
+    "approved": "2026-12-04T21:37:38.494Z"
+  },
+  "sv-v-zebrik": {
+    "take": "426921c8c3",
+    "recipe": "de95bafdd731",
+    "approved": "2026-12-04T21:37:21.011Z"
+  }
+}

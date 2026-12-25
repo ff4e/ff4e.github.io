@@ -145,6 +145,9 @@ export async function withApp(fn, opts = {}) {
         const raw = localStorage.getItem('ff.options');
         const o = raw ? JSON.parse(raw) : {};
         o.introSeen = true; // merge, so a test's persisted volume/subtitle settings survive
+        // The 1998 Czech voices, unless a probe chose: the probes time lines by the 1998 FFTs, and
+        // a tree with the English packages built (npm run build:voices-en) must not change that.
+        o.voices ??= 'cz';
         localStorage.setItem('ff.options', JSON.stringify(o));
       } catch {
         /* storage unavailable */
@@ -191,6 +194,9 @@ export async function withApp(fn, opts = {}) {
       /* storage unavailable */
     }
   });
+  // A probe that stands in for a host the page expects before boot (the desktop shell's
+  // `window.ff4eDesktop`, say) hands its own init script.
+  if (opts.init) await p.addInitScript(opts.init);
   let ok = true;
   const expect = (cond, msg) => {
     if (!cond) ok = false;

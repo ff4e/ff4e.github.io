@@ -1,0 +1,26 @@
+{
+  "take": "b8091b8439",
+  "line": "sv-m-doscasu",
+  "scene": "intro-2",
+  "recipe": "b3ddeabdfed4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 41797,
+  "tagged": "[wryly] You'll have more than enough time for that now.",
+  "createdAt": "2026-12-06T20:01:29.161Z",
+  "cut": [
+    3.9,
+    6.56
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "You'll have more than enough time for that now.",
+    "ok": true
+  }
+}

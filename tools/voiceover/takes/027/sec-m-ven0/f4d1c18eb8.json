@@ -1,0 +1,26 @@
+{
+  "take": "f4d1c18eb8",
+  "line": "sec-m-ven0",
+  "scene": "out",
+  "recipe": "cd9095437015",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 518697,
+  "tagged": "[pleased] See, you're out now.",
+  "createdAt": "2026-12-06T20:08:45.131Z",
+  "cut": [
+    0,
+    1.86
+  ],
+  "dur": 1.85,
+  "check": {
+    "asr": "See? You're out now!",
+    "ok": true
+  }
+}

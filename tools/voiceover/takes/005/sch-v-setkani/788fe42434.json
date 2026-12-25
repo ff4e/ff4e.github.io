@@ -1,0 +1,26 @@
+{
+  "take": "788fe42434",
+  "line": "sch-v-setkani",
+  "scene": "setkani",
+  "recipe": "10b0467e39a0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 557757,
+  "tagged": "[deadpan] I can see it now: ‘Shell Meets Flowerpot'. That's almost like an iron and a sewing machine meeting on an operating table.",
+  "createdAt": "2026-12-06T19:56:42.355Z",
+  "cut": [
+    0,
+    7.52
+  ],
+  "dur": 7.54,
+  "check": {
+    "asr": "I can see it now. Shell meets flower pot. That's almost like an iron and a sewing machine meeting on an operating table.",
+    "ok": true
+  }
+}

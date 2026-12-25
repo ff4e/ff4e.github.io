@@ -1,0 +1,26 @@
+{
+  "take": "a0eed20745",
+  "line": "kor-v-vali",
+  "scene": "octopus-b",
+  "recipe": "0acde8ea9e06",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 371802,
+  "tagged": "[impressed] He's good, isn't he?",
+  "createdAt": "2026-12-06T21:36:49.427Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.9,
+  "check": {
+    "asr": "He's good, isn't he?",
+    "ok": true
+  }
+}

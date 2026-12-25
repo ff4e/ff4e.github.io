@@ -1,0 +1,26 @@
+{
+  "take": "05fa77efa3",
+  "line": "b1-vyhral",
+  "scene": "end-b1",
+  "recipe": "72ca796ccb94",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 519304,
+  "tagged": "[triumphantly] I won, you chump!!!",
+  "createdAt": "2026-12-06T20:05:07.532Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.06,
+  "check": {
+    "asr": "I won, you chump!",
+    "ok": true
+  }
+}

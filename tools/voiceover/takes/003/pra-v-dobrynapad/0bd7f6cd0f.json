@@ -1,0 +1,26 @@
+{
+  "take": "0bd7f6cd0f",
+  "line": "pra-v-dobrynapad",
+  "scene": "tricky",
+  "recipe": "b5918bef48cb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428499,
+  "tagged": "That's a good idea.",
+  "createdAt": "2026-11-21T22:04:46.838Z",
+  "cut": [
+    9.71,
+    10.92
+  ],
+  "dur": 1.17,
+  "check": {
+    "asr": "That's a good idea.",
+    "ok": true
+  }
+}

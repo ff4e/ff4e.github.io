@@ -1,0 +1,26 @@
+{
+  "take": "05fa77efa3",
+  "line": "b2-dobre",
+  "scene": "end-b1",
+  "recipe": "5698e72b2fa7",
+  "model": "eleven_v4",
+  "speaker": "god-cheater",
+  "voiceVersion": 1,
+  "voiceId": "09hbkgmacU5Fp8ogMwRK",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 519304,
+  "tagged": "Okay!",
+  "createdAt": "2026-12-06T20:05:07.532Z",
+  "cut": [
+    3.8,
+    4.8
+  ],
+  "dur": 0.99,
+  "check": {
+    "asr": "Okay!",
+    "ok": true
+  }
+}

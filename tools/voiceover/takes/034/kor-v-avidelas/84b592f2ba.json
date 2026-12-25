@@ -1,0 +1,26 @@
+{
+  "take": "84b592f2ba",
+  "line": "kor-v-avidelas",
+  "scene": "octopus-d",
+  "recipe": "d53d850a15f5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 134965,
+  "tagged": "[grinning] And how those anemones were dancing?",
+  "createdAt": "2026-12-06T21:36:57.570Z",
+  "cut": [
+    2.54,
+    5.38
+  ],
+  "dur": 2.71,
+  "check": {
+    "asr": "And how those anemones were dancing?",
+    "ok": true
+  }
+}

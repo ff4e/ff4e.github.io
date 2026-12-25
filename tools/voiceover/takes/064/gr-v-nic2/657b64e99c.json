@@ -1,0 +1,26 @@
+{
+  "take": "657b64e99c",
+  "line": "gr-v-nic2",
+  "scene": "grail-c",
+  "recipe": "630a1465b2ac",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27209,
+  "tagged": "[thoughtfully] Hmm... Putting a plain Grail up high doesn't make it a holy one.",
+  "createdAt": "2026-12-07T13:19:03.884Z",
+  "cut": [
+    7.05,
+    11.84
+  ],
+  "dur": 4.66,
+  "check": {
+    "asr": "Hmm. Putting a plain grail up high doesn't make it a holy one.",
+    "ok": true
+  }
+}

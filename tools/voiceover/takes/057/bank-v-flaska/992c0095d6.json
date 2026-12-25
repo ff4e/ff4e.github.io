@@ -1,0 +1,26 @@
+{
+  "take": "992c0095d6",
+  "line": "bank-v-flaska",
+  "scene": "bottle",
+  "recipe": "8267132c56ca",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 828085,
+  "tagged": "[queasily] The odor from this bottle is making me sick.",
+  "createdAt": "2026-12-07T12:00:13.546Z",
+  "cut": [
+    0,
+    3.42
+  ],
+  "dur": 3.37,
+  "check": {
+    "asr": "The odor from this bottle is making me sick.",
+    "ok": true
+  }
+}

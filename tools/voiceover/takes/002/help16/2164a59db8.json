@@ -1,0 +1,26 @@
+{
+  "take": "2164a59db8",
+  "line": "help16",
+  "scene": "demo-4",
+  "recipe": "0fb4c43def9e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 331138,
+  "tagged": "[explaining] If something catches the object just before it crushes us, we can push it along each other's backs...",
+  "createdAt": "2026-12-06T19:54:08.586Z",
+  "cut": [
+    13.45,
+    19.2
+  ],
+  "dur": 5.64,
+  "check": {
+    "asr": "If something catches the object just before it crushes us, we can push it along each other's backs.",
+    "ok": true
+  }
+}

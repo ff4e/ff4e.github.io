@@ -1,0 +1,26 @@
+{
+  "take": "4d4bbd5059",
+  "line": "pt2-v-minule1",
+  "scene": "harder",
+  "recipe": "736fa559aa80",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 975490,
+  "tagged": "[thoughtfully] Looks like it's going to be harder this time.",
+  "createdAt": "2026-12-06T20:02:52.603Z",
+  "cut": [
+    2.47,
+    5.12
+  ],
+  "dur": 2.36,
+  "check": {
+    "asr": "Looks like it's going to be harder this time.",
+    "ok": true
+  }
+}

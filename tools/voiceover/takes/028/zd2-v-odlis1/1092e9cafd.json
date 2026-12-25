@@ -1,0 +1,26 @@
+{
+  "take": "1092e9cafd",
+  "line": "zd2-v-odlis1",
+  "scene": "intro-b",
+  "recipe": "8398421fe7ee",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 305823,
+  "tagged": "[thoughtfully] The last one had slightly more favorable architecture, I think.",
+  "createdAt": "2026-12-06T20:09:32.339Z",
+  "cut": [
+    3.79,
+    8
+  ],
+  "dur": 4.26,
+  "check": {
+    "asr": "The last one had slightly more favorable architecture, I think.",
+    "ok": true
+  }
+}

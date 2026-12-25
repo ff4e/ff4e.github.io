@@ -1,0 +1,26 @@
+{
+  "take": "87a543f85e",
+  "line": "vrak-m-knihy6",
+  "scene": "toss-a",
+  "recipe": "b760c2364666",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970902,
+  "tagged": "What Daniken Didn't Know.",
+  "createdAt": "2026-12-06T19:56:13.593Z",
+  "cut": [
+    0,
+    1.86
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "What Danakin didn't know.",
+    "ok": true
+  }
+}

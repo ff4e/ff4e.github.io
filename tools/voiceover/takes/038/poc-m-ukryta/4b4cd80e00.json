@@ -1,0 +1,26 @@
+{
+  "take": "4b4cd80e00",
+  "line": "poc-m-ukryta",
+  "scene": "data",
+  "recipe": "4f0b4af3cd1a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 997949,
+  "tagged": "[knowingly] It won't be as easy as that. The data are sure to be well hidden. I'll have to get inside.",
+  "createdAt": "2026-12-06T21:45:35.623Z",
+  "cut": [
+    11.24,
+    16.96
+  ],
+  "dur": 5.67,
+  "check": {
+    "asr": "It won't be as easy as that. The data are sure to be well hidden. I'll have to get inside.",
+    "ok": true
+  }
+}

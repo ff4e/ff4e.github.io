@@ -1,0 +1,26 @@
+{
+  "take": "b2f1a3c8ab",
+  "line": "dir-hs-konec8",
+  "scene": "hints-e",
+  "recipe": "b19141321716",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 695436,
+  "tagged": "[proclaiming, slowly, savoring every word] swim out through that hole on the left.",
+  "createdAt": "2026-12-04T23:44:34.265Z",
+  "cut": [
+    3.57,
+    6.8
+  ],
+  "dur": 3.24,
+  "check": {
+    "asr": "Swim out through that hole on the left.",
+    "ok": true
+  }
+}

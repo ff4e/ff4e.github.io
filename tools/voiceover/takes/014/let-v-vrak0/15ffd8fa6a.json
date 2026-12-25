@@ -1,0 +1,26 @@
+{
+  "take": "15ffd8fa6a",
+  "line": "let-v-vrak0",
+  "scene": "intro-a",
+  "recipe": "5a57d141330f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 573294,
+  "tagged": "[matter-of-fact] This is the wreck of an LC-10 Lemura airliner.",
+  "createdAt": "2026-12-06T19:59:18.745Z",
+  "cut": [
+    2.33,
+    6
+  ],
+  "dur": 3.38,
+  "check": {
+    "asr": "This is the wreck of an LC-10 Lemura airliner.",
+    "ok": true
+  }
+}

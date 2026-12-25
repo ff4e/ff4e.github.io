@@ -1,0 +1,26 @@
+{
+  "take": "b801ce2c36",
+  "line": "1st-v-pribral",
+  "scene": "chair",
+  "recipe": "753d235fca4f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687887,
+  "tagged": "[sheepish, muttering to himself] I must have gained some weight.",
+  "createdAt": "2026-11-21T21:20:59.370Z",
+  "cut": [
+    3.08,
+    5.2
+  ],
+  "dur": 1.96,
+  "check": {
+    "asr": "I must have gained some weight.",
+    "ok": true
+  }
+}

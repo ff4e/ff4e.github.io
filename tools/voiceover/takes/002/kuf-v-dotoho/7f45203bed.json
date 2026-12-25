@@ -1,0 +1,26 @@
+{
+  "take": "7f45203bed",
+  "line": "kuf-v-dotoho",
+  "scene": "to-work-2",
+  "recipe": "7c85f2367771",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 47630,
+  "tagged": "[upbeat] So, now we can FINALLY get started.",
+  "createdAt": "2026-11-21T23:59:06.092Z",
+  "cut": [
+    0,
+    2.74
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "So, now we can finally get started.",
+    "ok": true
+  }
+}

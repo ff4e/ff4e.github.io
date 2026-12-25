@@ -1,0 +1,244 @@
+{
+  "room": 13,
+  "name": "DRAKAR1",
+  "lines": {
+    "dr-m-tojesnad": {
+      "speaker": "small",
+      "cz": "To je snad vikingská loď!",
+      "text": "This must be a Viking ship!",
+      "tagged": "[excited] This must be a Viking ship!",
+      "czSec": 2.18,
+      "note": "Czech: high (z +1.3), loud (z +1.4): excited at the find"
+    },
+    "dr-v-jiste": {
+      "speaker": "big",
+      "cz": "Jistě, je to drakkar.",
+      "text": "Sure, it's a drakkar.",
+      "tagged": "[matter-of-fact] Sure, it's a drakkar.",
+      "czSec": 2.75,
+      "note": "Czech: low, a pause after Jistě: matter-of-fact"
+    },
+    "dr-m-musela": {
+      "speaker": "small",
+      "cz": "Musela se potopit hrozně rychle. Veslaři ještě sedí na svých místech.",
+      "text": "She must have sunk fast. The oarsmen are still in their places.",
+      "tagged": "She must have sunk fast. The oarsmen are still in their places.",
+      "czSec": 4.9,
+      "note": "Czech: narrow range (z -1.4), quiet, fast, a pause: hushed | 2026-12-04 studio: tags \"[hushed] She must have sunk fast. The oarsmen are still in their places.\" -> \"She must have sunk fast. The oarsmen are still in their places.\""
+    },
+    "dr-v-mozna": {
+      "speaker": "big",
+      "cz": "Možná, že ji potopili schválně. Bojovníci doprovázejí svého velitele do Valhaly…",
+      "text": "Maybe they sank her on purpose. Warriors would always accompany their leader on his way to Valhalla.",
+      "tagged": "[thoughtfully] Maybe they sank her on purpose. Warriors would always accompany their leader on his way to Valhalla.",
+      "czSec": 6.29,
+      "note": "Czech: fast, narrow range, a pause: a thoughtful explanation"
+    },
+    "dr-m-hruza": {
+      "speaker": "small",
+      "cz": "Hrůza… sedí tu jako živí…",
+      "text": "That's awful. They look like they're still alive.",
+      "tagged": "[shuddering] That's awful. They look like they're still alive.",
+      "czSec": 3.41,
+      "note": "Czech: low for her (z -1), wide range, slow, a pause: horrified",
+      "gainDb": 6
+    },
+    "d1-1-hudba0": {
+      "speaker": "band-keys",
+      "cz": "Hudba je v tahu!",
+      "text": "The music's gone!",
+      "tagged": "[glumly] The music's gone!",
+      "czSec": 2.96,
+      "note": "Czech: low for him (z -1.3), narrow range, slow: glum"
+    },
+    "d1-1-hudba1": {
+      "speaker": "band-keys",
+      "cz": "Přestali hrát!",
+      "text": "They stopped playing!",
+      "tagged": "[a little indignant] They stopped playing!",
+      "czSec": 2.66,
+      "note": "Czech: loud (z +1.3), very narrow range: indignant"
+    },
+    "d1-1-hudba2": {
+      "speaker": "band-keys",
+      "cz": "Zase vypadla hudba!",
+      "text": "The music stopped again!",
+      "tagged": "[exasperated] The music stopped again!",
+      "czSec": 2.47,
+      "note": "Czech: high (z +1.1), wide range (z +1.4), fast: exasperated"
+    },
+    "d1-2-brb0": {
+      "speaker": "band-keys2",
+      "cz": "To snad ne!",
+      "text": "Oh, no!",
+      "tagged": "[groaning] Oh, no!",
+      "czSec": 1.9,
+      "note": "Czech: low, loud (z +1.4), slow: a groan",
+      "gainDb": 2
+    },
+    "d1-2-brb1": {
+      "speaker": "band-keys2",
+      "cz": "Už zase?",
+      "text": "Again?",
+      "tagged": "[wearily] Again?",
+      "czSec": 2.09,
+      "note": "Czech: quiet, flat (1.2 st), slow: weary",
+      "gainDb": 4
+    },
+    "d1-2-brb2": {
+      "speaker": "band-keys2",
+      "cz": "Už se to stalo zase?",
+      "text": "Oh, not again!",
+      "tagged": "[exasperated] Oh, not again!",
+      "czSec": 2.33,
+      "note": "Czech: wide range (z +1.4), fast: exasperated",
+      "gainDb": 4
+    },
+    "d1-3-brb0": {
+      "speaker": "band-whistler",
+      "cz": "Co se děje?",
+      "text": "What happened?",
+      "tagged": "What happened?",
+      "czSec": 2.41,
+      "note": "Czech: flat (3.2 st), mid: no tag"
+    },
+    "d1-3-brb1": {
+      "speaker": "band-whistler",
+      "cz": "Už zase?",
+      "text": "Again?",
+      "tagged": "[wearily] Again?",
+      "czSec": 2.47,
+      "note": "Czech: highest of his, quiet (z -1.2), slow: weary"
+    },
+    "d1-3-brb2": {
+      "speaker": "band-whistler",
+      "cz": "To snad ne!",
+      "text": "Oh, no!",
+      "tagged": "[groaning] Oh, no!",
+      "czSec": 2.55,
+      "note": "Czech: low (z -1.3), loud (z +1.3): a groan"
+    },
+    "d1-4-brb0": {
+      "speaker": "band-bassist",
+      "cz": "To snad není možný!",
+      "text": "The bloody music stopped!",
+      "tagged": "[grumbling] The bloody music stopped!",
+      "czSec": 3.16,
+      "note": "Czech: very low (86 Hz), monotone (1.5 st), slow: grumbling"
+    },
+    "d1-4-brb1": {
+      "speaker": "band-bassist",
+      "cz": "Co tam nahoře dělají?",
+      "text": "What are they doing up there?",
+      "tagged": "[a little irritated] What are they doing up there?",
+      "czSec": 2.97,
+      "note": "Czech: monotone, loud (z +1.4), fast: irritated"
+    },
+    "d1-4-brb2": {
+      "speaker": "band-bassist",
+      "cz": "Jak je tohle možný?",
+      "text": "How's that possible?",
+      "tagged": "How's that possible?",
+      "czSec": 2.82,
+      "note": "Czech: monotone, plain: no tag"
+    },
+    "d1-5-nevadi0": {
+      "speaker": "viking-chief",
+      "cz": "Nevadí, chapci. Olaf sólo!",
+      "text": "Take it easy, boys. Solo for Olaf!",
+      "tagged": "[cheerfully] Take it easy, boys. Solo for Olaf!",
+      "czSec": 4.06,
+      "note": "Czech: loud (z +1), slow: a cheerful announcement | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
+    },
+    "d1-5-nevadi1": {
+      "speaker": "viking-chief",
+      "cz": "Nevadí, chapci. Zazpíváme si sami!",
+      "text": "Never mind that, boys. We can sing ourselves!",
+      "tagged": "[reassuring] Never mind that, boys. We can sing ourselves!",
+      "czSec": 4.18,
+      "note": "Czech: quiet (z -1.4), a pause: reassuring the band | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
+    },
+    "d1-5-nevadi2": {
+      "speaker": "viking-chief",
+      "cz": "To nevadí. Zazpíváme si sami, jako za mlada!",
+      "text": "Never mind, boys. We'll do our own singing, just like in the old days!",
+      "tagged": "[warmly] Never mind, boys. We'll do our own singing, just like in the old days!",
+      "czSec": 5.11,
+      "note": "Czech: low for him (z -1.4), narrow range, fastish, a pause: warm, nostalgic | 2026-12-04: user: \"Měl by to být stejný hlas jako je viking-chief\" — spoken by the viking-chief voice."
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "dr-m-tojesnad",
+        "dr-v-jiste",
+        "dr-m-musela",
+        "dr-v-mozna",
+        "dr-m-hruza"
+      ],
+      "delays": [
+        20,
+        3,
+        15,
+        10,
+        0
+      ],
+      "source": "src/rooms/drakar1.ts — room_uvod (all five on the first attempt): addm(20, tojesnad), 50% addv(3, jiste), addm(random(20)+5, musela), addv(random(15)+3, mozna), addm(0, hruza)"
+    },
+    {
+      "id": "stop-a",
+      "lines": [
+        "d1-1-hudba0",
+        "d1-4-brb0",
+        "d1-3-brb0",
+        "d1-2-brb0",
+        "d1-5-nevadi0"
+      ],
+      "delays": [
+        21,
+        6,
+        0,
+        11,
+        35
+      ],
+      "source": "src/rooms/drakar1.ts — room_dohrat (300-700 ticks): adddel(10), addset, addd(random(10)+5, d1-1-hudba + random(3)); adddel(5) and two sets start the bassist's and the whistler's mutters (talkNow, two each, overlapping each other), adddel(10) and a set start the second keyboard's (talkNow, once); addd(30+random(10), d1-5-nevadi + random(3)), then the band plays. Here one of each, in sequence"
+    },
+    {
+      "id": "stop-b",
+      "lines": [
+        "d1-1-hudba1",
+        "d1-3-brb1",
+        "d1-4-brb1",
+        "d1-2-brb1",
+        "d1-5-nevadi1"
+      ],
+      "delays": [
+        21,
+        6,
+        0,
+        11,
+        35
+      ],
+      "source": "src/rooms/drakar1.ts — room_dohrat: the second set of variants (the whistler and the bassist mutter at the same time in the game)"
+    },
+    {
+      "id": "stop-c",
+      "lines": [
+        "d1-1-hudba2",
+        "d1-4-brb2",
+        "d1-3-brb2",
+        "d1-2-brb2",
+        "d1-5-nevadi2"
+      ],
+      "delays": [
+        21,
+        6,
+        0,
+        11,
+        35
+      ],
+      "source": "src/rooms/drakar1.ts — room_dohrat: the third set of variants"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3e0bea14d3",
+  "line": "ves-m-krab",
+  "scene": "during-music",
+  "recipe": "fb6a07f27b89",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 878012,
+  "tagged": "[pityingly] Poor crab!",
+  "createdAt": "2026-12-06T20:08:20.740Z",
+  "cut": [
+    0,
+    1.63
+  ],
+  "dur": 1.73,
+  "check": {
+    "asr": "Poor crab.",
+    "ok": true
+  }
+}

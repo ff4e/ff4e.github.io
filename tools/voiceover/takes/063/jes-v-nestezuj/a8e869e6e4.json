@@ -1,0 +1,26 @@
+{
+  "take": "a8e869e6e4",
+  "line": "jes-v-nestezuj",
+  "scene": "creature",
+  "recipe": "3609aca1ceb1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 97124,
+  "tagged": "[briskly] Don't complain. Something tells me it'll come in handy.",
+  "createdAt": "2026-12-07T13:17:01.183Z",
+  "cut": [
+    3.64,
+    6.64
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "Don't complain. Something tells me it'll come in handy.",
+    "ok": true
+  }
+}

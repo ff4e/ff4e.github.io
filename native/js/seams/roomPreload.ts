@@ -33,7 +33,7 @@ export const clearRoomPreloadPending: typeof Real.clearRoomPreloadPending = (num
 /**
  * KUFRIK's story and recording, held for by the entry — minus the leg-final story page,
  * which `mapScreen.ts` loads when it shows one.
- * restates src/app/roomPreload.ts `export async function preloadRoomPlayAssets(` @ d2e31cbffbf1
+ * restates src/app/roomPreload.ts `export async function preloadRoomPlayAssets(` @ 4459da649660
  */
 export const preloadRoomPlayAssets: typeof Real.preloadRoomPlayAssets = async (num) => {
   if (num === KUFRIK_ROOM) await preloadCutscene();

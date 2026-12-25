@@ -1,0 +1,26 @@
+{
+  "take": "eca25ea4cd",
+  "line": "vl-v-silha",
+  "scene": "eye",
+  "recipe": "c439e29ae8fc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 687259,
+  "tagged": "[suspiciously] This eye has a sly squint.",
+  "createdAt": "2026-12-07T11:44:07.767Z",
+  "cut": [
+    2.77,
+    5.36
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "This eye has a sly squint.",
+    "ok": true
+  }
+}

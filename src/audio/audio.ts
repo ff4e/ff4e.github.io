@@ -131,9 +131,24 @@ export class AudioEngine {
     this.backend = backend({ outputLost: () => this.outputLost(), log: (msg) => this.logAudio(msg) });
   }
 
-  /** A persistent global package (e.g. x00 effects). */
-  async loadGlobal(id: string, fftBytes: Uint8Array, body: Uint8Array): Promise<void> {
-    this.globals.push(await this.prepare(id, fftBytes, body));
+  /**
+   * A persistent global package (e.g. x00 effects). One of the same id is replaced in place,
+   * keeping its lookup order (a voice-language switch); `before` puts a new one ahead of another.
+   */
+  async loadGlobal(id: string, fftBytes: Uint8Array, body: Uint8Array, before?: string): Promise<void> {
+    const pkg = await this.prepare(id, fftBytes, body);
+    const at = this.globals.findIndex((p) => p.id === id);
+    const ahead = before === undefined ? -1 : this.globals.findIndex((p) => p.id === before);
+    if (at >= 0) this.globals[at] = pkg;
+    else this.globals.splice(ahead >= 0 ? ahead : this.globals.length, 0, pkg);
+    this.cache.clear(); // a raw-path decode may now resolve to another package
+  }
+
+  /** Drop a global package if it is loaded (the English x00 supplement, back in Czech). */
+  dropGlobal(id: string): void {
+    const at = this.globals.findIndex((p) => p.id === id);
+    if (at >= 0) this.globals.splice(at, 1);
+    this.cache.clear();
   }
 
   /**

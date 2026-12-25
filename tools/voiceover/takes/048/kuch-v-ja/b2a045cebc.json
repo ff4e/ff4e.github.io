@@ -1,0 +1,26 @@
+{
+  "take": "b2a045cebc",
+  "line": "kuch-v-ja",
+  "scene": "chair-a",
+  "recipe": "7f9edcb16970",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 901418,
+  "tagged": "[pointedly] Especially me.",
+  "createdAt": "2026-12-06T23:45:26.508Z",
+  "cut": [
+    3.37,
+    5.03
+  ],
+  "dur": 1.48,
+  "check": {
+    "asr": "Especially me.",
+    "ok": true
+  }
+}

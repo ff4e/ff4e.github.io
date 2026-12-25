@@ -1,0 +1,26 @@
+{
+  "take": "0586828580",
+  "line": "sp-v-vzit",
+  "scene": "trouble",
+  "recipe": "8d1d89547785",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 251998,
+  "tagged": "[thoughtfully] You might be right. Maybe it would be better to take it along.",
+  "createdAt": "2026-12-06T21:23:01.883Z",
+  "cut": [
+    20.12,
+    23.98
+  ],
+  "dur": 3.64,
+  "check": {
+    "asr": "You might be right. Maybe it would be better to take it along.",
+    "ok": true
+  }
+}

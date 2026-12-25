@@ -1,0 +1,26 @@
+{
+  "take": "d13394d1ef",
+  "line": "zd2-x-ritual",
+  "scene": "old-man-moved",
+  "recipe": "cb7ae2b0115c",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207548,
+  "tagged": "[threateningly] I'll initiate a dark ritual!",
+  "createdAt": "2026-12-06T20:10:15.149Z",
+  "cut": [
+    3.44,
+    6.4
+  ],
+  "dur": 2.91,
+  "check": {
+    "asr": "I'll initiate a dark ritual!",
+    "ok": true
+  }
+}

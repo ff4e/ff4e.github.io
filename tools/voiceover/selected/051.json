@@ -1,0 +1,103 @@
+{
+  "map-m-mapa": {
+    "take": "dcb834668a",
+    "recipe": "cda8c55132c0",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-neplacej": {
+    "take": "8b784dd79f",
+    "recipe": "5582bec125cc",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-pohnout": {
+    "take": "65c4b9127a",
+    "recipe": "24cded26d2d1",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-pravidla": {
+    "take": "29488fc98c",
+    "recipe": "7d803fedd5ed",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-sneci": {
+    "take": "db6fa80ae0",
+    "recipe": "3f4e8be3a01f",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-ukol": {
+    "take": "dcb834668a",
+    "recipe": "24af0a8be7ef",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-uvidime": {
+    "take": "d3d4b552bd",
+    "recipe": "1f085a8cd43f",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-m-uz": {
+    "take": "8c0c0aa8bd",
+    "recipe": "eeb644d16df8",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-cojetam": {
+    "take": "d3d4b552bd",
+    "recipe": "063f7464fce3",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-dal": {
+    "take": "65c4b9127a",
+    "recipe": "8353aeee1c3b",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-jasne": {
+    "take": "8b784dd79f",
+    "recipe": "b651bc45cd86",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-mapa": {
+    "take": "8b784dd79f",
+    "recipe": "e29b3c572184",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-oci": {
+    "take": "b222d71089",
+    "recipe": "fbf7e896b1a4",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-poklady": {
+    "take": "d3d4b552bd",
+    "recipe": "6583a027fbcd",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-restart": {
+    "take": "29488fc98c",
+    "recipe": "34ac40006b3e",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-v-ukol": {
+    "take": "599fe1da06",
+    "recipe": "5f3dfe6c31d0",
+    "auto": true,
+    "approved": "2026-12-07T17:22:38.088Z"
+  },
+  "map-x-hlemyzdi": {
+    "take": "579766c412",
+    "recipe": "263da9bf3a70",
+    "approved": "2026-12-07T17:22:27.049Z"
+  }
+}

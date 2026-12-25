@@ -1,0 +1,358 @@
+{
+  "room": 12,
+  "name": "POTOPENA",
+  "lines": {
+    "pot-v-lod": {
+      "speaker": "big",
+      "cz": "Že by to byla ta Silverova loď?",
+      "text": "Could this be Captain Silver's ship?",
+      "tagged": "[intrigued] Could this be Captain Silver's ship?",
+      "czSec": 2.9,
+      "note": "Czech: loud (z +1.5), fastish: intrigued"
+    },
+    "pot-m-soud": {
+      "speaker": "small",
+      "cz": "Z čeho tak soudíš?",
+      "text": "What makes you think so?",
+      "tagged": "What makes you think so?",
+      "czSec": 2.11,
+      "note": "Czech: narrow range (z -1), plain question: no tag"
+    },
+    "pot-v-jmeno": {
+      "speaker": "big",
+      "cz": "Ze jména této místnosti.",
+      "text": "The title of this level.",
+      "tagged": "[deadpan] The title of this level.",
+      "czSec": 2.18,
+      "note": "Czech: fastish, plain: a deadpan meta joke"
+    },
+    "pot-v-slus": {
+      "speaker": "big",
+      "cz": "Moc ti to sluší.",
+      "text": "It really suits you.",
+      "tagged": "[dryly] It really suits you.",
+      "czSec": 2.39,
+      "note": "Czech: low (z -1.5), slow (z -1.8): a dry compliment on her hat"
+    },
+    "pot-m-dik": {
+      "speaker": "small",
+      "cz": "Díky, tobě taky.",
+      "text": "Thanks, you too.",
+      "tagged": "[pleased] Thanks, you too.",
+      "czSec": 2.68,
+      "note": "Czech: wide range (z +1.1), slow: pleased"
+    },
+    "pot-v-cepic": {
+      "speaker": "big",
+      "cz": "Moc slušivá čepička.",
+      "text": "A very nice hat.",
+      "tagged": "[dryly] A very nice hat.",
+      "czSec": 2.62,
+      "note": "Czech: low, quiet, narrow range: dry"
+    },
+    "pot-m-klob": {
+      "speaker": "small",
+      "cz": "Tvůj klobouk taky ujde.",
+      "text": "Your stetson isn't bad, either.",
+      "tagged": "[cheekily] Your stetson isn't bad, either.",
+      "czSec": 2.44,
+      "note": "Czech: high (z +1.2), loud: a cheeky return compliment"
+    },
+    "pot-v-hlave": {
+      "speaker": "big",
+      "cz": "Co to máš na hlavě?",
+      "text": "What is that on your head?",
+      "tagged": "[puzzled] What is that on your head?",
+      "czSec": 2.15,
+      "note": "Czech: mid, plain: a puzzled question"
+    },
+    "pot-m-zima": {
+      "speaker": "small",
+      "cz": "Byla mi zima na uši...",
+      "text": "My ears were freezing.",
+      "tagged": "[a little embarrassed] My ears were freezing.",
+      "czSec": 2.01,
+      "note": "Czech: very fast (z +2.3), high, narrow range: a quick excuse"
+    },
+    "pot-m-pujc": {
+      "speaker": "small",
+      "cz": "Ty máš ale klobouk! Půjčíš mi ho?",
+      "text": "That's some hat! Can I borrow it?",
+      "tagged": "[delighted] That's some hat! Can I borrow it?",
+      "czSec": 4.6,
+      "note": "Czech: wide range (z +1.5), loud, a pause: delighted with his hat"
+    },
+    "pot-v-leda": {
+      "speaker": "big",
+      "cz": "Leda za čepičku.",
+      "text": "If you lend me yours.",
+      "tagged": "[teasing] If you lend me yours.",
+      "czSec": 1.85,
+      "note": "Czech: high for him (z +1.8), loud: a teasing bargain"
+    },
+    "pot-m-velik": {
+      "speaker": "small",
+      "cz": "To je ale veliký klobouk.",
+      "text": "This sure is a big stetson.",
+      "tagged": "[impressed] This sure is a big stetson.",
+      "czSec": 2.52,
+      "note": "Czech: wide range (z +1.5), loud: impressed"
+    },
+    "pot-v-kras": {
+      "speaker": "big",
+      "cz": "A taky krásný.",
+      "text": "And a beautiful one, too.",
+      "tagged": "[proudly] And a beautiful one, too.",
+      "czSec": 1.95,
+      "note": "Czech: highish, plain: a little proud of it. (The FFT spells it beatiful; the check accepts beautiful)"
+    },
+    "pot-v-nehnu": {
+      "speaker": "big",
+      "cz": "S tím ani nehnu.",
+      "text": "I can't move this.",
+      "tagged": "[with effort] I can't move this.",
+      "czSec": 1.94,
+      "note": "Czech: wide range (z +1.8), slow: straining at the steel pipe"
+    },
+    "pot-v-trub": {
+      "speaker": "big",
+      "cz": "S tou trubkou nepohnu.",
+      "text": "I can't move that cylinder.",
+      "tagged": "[with effort] I can't move that cylinder.",
+      "czSec": 2.41,
+      "note": "Czech: his highest (z +2.1), slow: straining"
+    },
+    "pot-m-nezb": {
+      "speaker": "small",
+      "cz": "Asi nám nezbude než vlézt do té lodi.",
+      "text": "I think we're going to have to go inside that ship.",
+      "tagged": "I think we're going to have to go inside that ship.",
+      "czSec": 3.92,
+      "note": "Czech: narrow range (z -0.9), plain: no tag"
+    },
+    "pot-m-dovn": {
+      "speaker": "small",
+      "cz": "Asi budeme muset dovnitř.",
+      "text": "It looks like we have to go inside.",
+      "tagged": "It looks like we have to go inside.",
+      "czSec": 2.4,
+      "note": "Czech: high (z +1.9), fast, otherwise plain: no tag"
+    },
+    "pot-m-zatuch": {
+      "speaker": "small",
+      "cz": "Páchne to tu zatuchlinou.",
+      "text": "It smells musty in here.",
+      "tagged": "[a little disgusted] It smells musty in here.",
+      "czSec": 2.38,
+      "note": "Czech: low (z -1.1), fastish: wrinkling her nose",
+      "gainDb": 1
+    },
+    "pot-v-nikdo": {
+      "speaker": "big",
+      "cz": "Zdá se, že tu nikdo není.",
+      "text": "It seems that nobody's here.",
+      "tagged": "It seems that nobody's here.",
+      "czSec": 2.33,
+      "note": "Czech: flattest of his (range z -1.9): no tag"
+    },
+    "pot-m-moc": {
+      "speaker": "small",
+      "cz": "Moc se mi tu nelíbí.",
+      "text": "I don't like it here.",
+      "tagged": "[uneasy] I don't like it here.",
+      "czSec": 2.15,
+      "note": "Czech: low (z -1.5), very narrow range, quiet (z -1.6): uneasy"
+    },
+    "pot-v-plav": {
+      "speaker": "big",
+      "cz": "Nemluv a plav, interiéry starých lodí jsou nadmíru zajímavá místa.",
+      "text": "Stop talking and swim. Old ship interiors are highly interesting places.",
+      "tagged": "[dryly] Stop talking and swim. Old ship interiors are highly interesting places.",
+      "czSec": 5.71,
+      "note": "Czech: loudish, narrow range: dry"
+    },
+    "pot-v-ponur": {
+      "speaker": "big",
+      "cz": "Cítíš tu ponurou atmosféru zániku a pomíjivosti?",
+      "text": "Can you sense that atmosphere of doom and decay?",
+      "tagged": "[hushed] Can you sense that atmosphere of doom and decay?",
+      "czSec": 4.03,
+      "note": "Czech: low, quiet (z -1.8), fast: a hushed, mock-gothic question",
+      "gainDb": 2
+    },
+    "pot-m-hnil": {
+      "speaker": "small",
+      "cz": "Cítím akorát hnilobu.",
+      "text": "No, just the mold.",
+      "tagged": "[dryly] No, just the mold.",
+      "czSec": 2.36,
+      "note": "Czech: low for her, wide range: a dry put-down"
+    },
+    "pot-m-vidis": {
+      "speaker": "small",
+      "cz": "Co tam vidíš?",
+      "text": "What do you see?",
+      "tagged": "[curious] What do you see?",
+      "czSec": 1.58,
+      "note": "Czech: high (z +1), quiet: curious"
+    },
+    "pot-v-vidim": {
+      "speaker": "big",
+      "cz": "Vidím spoustu zajímavých místností, které budeme muset řešit.",
+      "text": "I can see many interesting levels which we'll have to solve.",
+      "tagged": "[deadpan] I can see many interesting levels which we'll have to solve.",
+      "czSec": 4.3,
+      "note": "Czech: fast (z +1.6): a deadpan meta joke"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hat-a",
+      "lines": [
+        "pot-v-slus",
+        "pot-m-dik",
+        "pot-v-lod",
+        "pot-m-soud",
+        "pot-v-jmeno"
+      ],
+      "delays": [
+        17,
+        4,
+        35,
+        9,
+        2
+      ],
+      "source": "src/rooms/potopena.ts — intro: adddel(random(15)+10), one of five hat exchanges (addv/addm 0, then random(8)); on the first attempt (or 15%) then addv(20+random(30), lod), addm(9, soud), addv(2, jmeno)"
+    },
+    {
+      "id": "hat-b",
+      "lines": [
+        "pot-v-cepic",
+        "pot-m-klob"
+      ],
+      "delays": [
+        17,
+        4
+      ],
+      "source": "src/rooms/potopena.ts — intro: the second hat exchange"
+    },
+    {
+      "id": "hat-c",
+      "lines": [
+        "pot-v-hlave",
+        "pot-m-zima"
+      ],
+      "delays": [
+        17,
+        4
+      ],
+      "source": "src/rooms/potopena.ts — intro: the third hat exchange"
+    },
+    {
+      "id": "hat-d",
+      "lines": [
+        "pot-m-pujc",
+        "pot-v-leda"
+      ],
+      "delays": [
+        17,
+        4
+      ],
+      "source": "src/rooms/potopena.ts — intro: the fourth hat exchange"
+    },
+    {
+      "id": "hat-e",
+      "lines": [
+        "pot-m-velik",
+        "pot-v-kras"
+      ],
+      "delays": [
+        17,
+        4
+      ],
+      "source": "src/rooms/potopena.ts — intro: the fifth hat exchange"
+    },
+    {
+      "id": "steel-a",
+      "lines": [
+        "pot-v-nehnu",
+        "pot-m-nezb"
+      ],
+      "delays": [
+        0,
+        15
+      ],
+      "source": "src/rooms/potopena.ts — potop_ooceli: the big fish at the steel pipe: addv(0, nehnu or trub), addm(15, nezb or dovn), each 50/50"
+    },
+    {
+      "id": "steel-b",
+      "lines": [
+        "pot-v-trub",
+        "pot-m-dovn"
+      ],
+      "delays": [
+        0,
+        15
+      ],
+      "source": "src/rooms/potopena.ts — potop_ooceli: the other pair"
+    },
+    {
+      "id": "below-a",
+      "lines": [
+        "pot-m-zatuch",
+        "pot-v-plav"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/potopena.ts — potop_maladole: the small fish below y 12 (5%): addm(5, zatuch or moc), then on the first attempt or 50% addv(random(10), plav)"
+    },
+    {
+      "id": "below-b",
+      "lines": [
+        "pot-m-moc",
+        "pot-v-plav"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/potopena.ts — potop_maladole: the other remark"
+    },
+    {
+      "id": "nobody",
+      "lines": [
+        "pot-v-nikdo"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/potopena.ts — potop_velkadole: the big fish below y 11: addv(random(10), nikdo)"
+    },
+    {
+      "id": "look-a",
+      "lines": [
+        "pot-m-vidis",
+        "pot-v-vidim"
+      ],
+      "delays": [
+        5,
+        1
+      ],
+      "source": "src/rooms/potopena.ts — the big fish at y>=14 facing right (8%): addm(5, vidis), addv(random(3), vidim)"
+    },
+    {
+      "id": "look-b",
+      "lines": [
+        "pot-v-ponur",
+        "pot-m-hnil"
+      ],
+      "delays": [
+        5,
+        2
+      ],
+      "source": "src/rooms/potopena.ts — the same trigger when both are down (60%): addv(5, ponur), addm(random(5), hnil)"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "take": "43b53b4d5f",
+  "line": "kos-v-koste0",
+  "scene": "koste0",
+  "recipe": "f4fba3111993",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 357280,
+  "tagged": "[relieved] It's a good thing we have that broom.",
+  "createdAt": "2026-11-22T00:37:45.665Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.32,
+  "check": {
+    "asr": "It's a good thing we have that broom.",
+    "ok": true
+  }
+}

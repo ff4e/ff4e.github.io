@@ -1,0 +1,26 @@
+{
+  "take": "116c337523",
+  "line": "mik-m-krab",
+  "scene": "crabs-a",
+  "recipe": "533395a67b6e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 796537,
+  "tagged": "[wryly] Those crabs are too talkative.",
+  "createdAt": "2026-12-06T21:34:41.710Z",
+  "cut": [
+    0,
+    2.46
+  ],
+  "dur": 2.51,
+  "check": {
+    "asr": "Those crabs are too talkative.",
+    "ok": true
+  }
+}

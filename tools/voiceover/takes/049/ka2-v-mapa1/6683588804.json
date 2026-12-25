@@ -1,0 +1,26 @@
+{
+  "take": "6683588804",
+  "line": "ka2-v-mapa1",
+  "scene": "chest-b",
+  "recipe": "7e7152645206",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 462394,
+  "tagged": "[firmly] They told us clearly to find the map. Nobody mentioned a treasure.",
+  "createdAt": "2026-12-07T11:36:05.885Z",
+  "cut": [
+    5.39,
+    9.52
+  ],
+  "dur": 4.08,
+  "check": {
+    "asr": "They told us clearly to find the map. Nobody mentioned a treasure.",
+    "ok": true
+  }
+}

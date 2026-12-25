@@ -1,0 +1,26 @@
+{
+  "take": "49e3fa4174",
+  "line": "KD-mesto",
+  "scene": "briefing-1",
+  "recipe": "20bedd5608b9",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 823451,
+  "tagged": "[briskly] You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
+  "createdAt": "2026-12-06T19:53:02.173Z",
+  "cut": [
+    26.57,
+    35.22
+  ],
+  "dur": 8.48,
+  "check": {
+    "asr": "You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
+    "ok": true
+  }
+}

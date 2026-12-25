@@ -1,0 +1,26 @@
+{
+  "take": "29488fc98c",
+  "line": "map-m-pravidla",
+  "scene": "restart",
+  "recipe": "7d803fedd5ed",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 804170,
+  "tagged": "[scolding] After all those levels, don't pretend you still don't know the rules.",
+  "createdAt": "2026-12-07T11:47:03.175Z",
+  "cut": [
+    5.92,
+    10.08
+  ],
+  "dur": 4.19,
+  "check": {
+    "asr": "After all those levels, don't pretend you still don't know the rules.",
+    "ok": true
+  }
+}

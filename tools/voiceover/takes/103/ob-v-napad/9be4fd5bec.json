@@ -1,0 +1,26 @@
+{
+  "take": "9be4fd5bec",
+  "line": "ob-v-napad",
+  "scene": "v-mamto",
+  "recipe": "7360e79fba3c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 279684,
+  "tagged": "[deflated] Never mind. It was just an idea...",
+  "createdAt": "2026-12-18T16:43:16.363Z",
+  "cut": [
+    3.53,
+    6.79
+  ],
+  "dur": 3.14,
+  "check": {
+    "asr": "Never mind. It was just an idea.",
+    "ok": true
+  }
+}

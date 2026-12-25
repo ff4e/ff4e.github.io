@@ -1,0 +1,161 @@
+{
+  "room": 25,
+  "name": "PYRAMIDA",
+  "lines": {
+    "pyr-m-kam": {
+      "speaker": "small",
+      "cz": "Kam jsme se to dostali?",
+      "text": "Where are we now?",
+      "tagged": "Where are we now?",
+      "czSec": 2.14,
+      "note": "Czech: average, narrow: a plain question, untagged"
+    },
+    "pyr-v-vsim": {
+      "speaker": "big",
+      "cz": "Pyramidy... Povšimni si, jak se v tomto městě mísí antické motivy.",
+      "text": "The Pyramids... Notice how the classical motifs mix in this city.",
+      "tagged": "[knowledgeably] The Pyramids... Notice how the classical motifs mix in this city.",
+      "czSec": 6.18,
+      "note": "Czech: high for him (z +1), brisk, pauses after \"Pyramidy...\": a tour guide's remark"
+    },
+    "pyr-m-plaz": {
+      "speaker": "small",
+      "cz": "Co se to tam plazí?",
+      "text": "What's that crawling over there?",
+      "tagged": "[uneasily] What's that crawling over there?",
+      "czSec": 1.95,
+      "note": "Czech: low (z -1.6), a huge range (24 st), slow, quiet: uneasy",
+      "gainDb": 3
+    },
+    "pyr-v-druha": {
+      "speaker": "big",
+      "cz": "To přece nevidíš. Vždyť je to na druhé straně zdi.",
+      "text": "You can't see it from here. It's on the other side of the wall.",
+      "tagged": "[patiently] You can't see it from here. It's on the other side of the wall.",
+      "czSec": 4.6,
+      "note": "Czech: brisk, 0.87 s pause: patient explanation. Fix round 1: the model added \"the\" before \"wall\" in 3 of 3 takes (the FFT leaves it out); WALL in capitals, still \"the wall\" (2 of 2). Fix round 2: a pause before WALL"
+    },
+    "pyr-v-sark": {
+      "speaker": "big",
+      "cz": "Tak tobě se zdá, že to trvá dlouho?",
+      "text": "Do you think that this is taking us too long?",
+      "tagged": "[slightly annoyed] Do you think that this is taking us too long?",
+      "czSec": 3.07,
+      "note": "Czech: a wide range (z +1.7), loud (z +1.6): an annoyed answer to her complaint (pyr-m-nudi, Czech only)"
+    },
+    "pyr-m-zkus": {
+      "speaker": "small",
+      "cz": "Zkus si to sama, když jsi tak chytrá.",
+      "text": "Try it yourself, if you're so clever.",
+      "tagged": "[tartly] Try it yourself, if you're so clever.",
+      "czSec": 2.93,
+      "note": "Czech: average, narrow: tart"
+    },
+    "pyr-m-comy": {
+      "speaker": "small",
+      "cz": "A co máme říkat my?",
+      "text": "What should we say?",
+      "tagged": "[indignant] What should we say?",
+      "czSec": 2.22,
+      "note": "Czech: high (z +1.2), a wide range, loud: indignant"
+    },
+    "pyr-m-nic": {
+      "speaker": "small",
+      "cz": "Ty tu nic nosit nemusíš.",
+      "text": "You don't have to carry anything.",
+      "tagged": "[grumbling] You don't have to carry anything.",
+      "czSec": 2.21,
+      "note": "Czech: brisk, narrow: a grumble",
+      "gainDb": 8
+    },
+    "pyr-v-sfing": {
+      "speaker": "big",
+      "cz": "Neboj se.",
+      "text": "Don't be afraid.",
+      "tagged": "[soothingly] Don't be afraid.",
+      "czSec": 1.42,
+      "note": "Czech: narrow (z -1.4), quiet, slow: soothing",
+      "gainDb": 2
+    },
+    "pyr-m-dest": {
+      "speaker": "small",
+      "cz": "Co je asi napsáno na těch destičkách?",
+      "text": "What is written on these tablets?",
+      "tagged": "[curiously] What is written on these tablets?",
+      "czSec": 2.61,
+      "note": "Czech: low (z -1), fast (z +1.8), quiet: curious"
+    },
+    "pyr-v-sbohem": {
+      "speaker": "big",
+      "cz": "Sbohem a dík za všechny ty ryby.",
+      "text": "So long and thanks for all the fish.",
+      "tagged": "[solemnly] So long and thanks for all the fish.",
+      "czSec": 4.39,
+      "note": "Czech: very low (95 Hz, z -1.8), slow: reading the inscription solemnly"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "pyr-m-kam",
+        "pyr-v-vsim"
+      ],
+      "delays": [
+        20,
+        20
+      ],
+      "source": "src/rooms/pyramida.ts — uvod (first attempt, or 70%): addm(10+random(20), kam), addv(random(40), vsim) — or one of them alone"
+    },
+    {
+      "id": "too-long",
+      "lines": [
+        "pyr-v-sark",
+        "pyr-m-comy",
+        "pyr-m-zkus",
+        "pyr-m-nic"
+      ],
+      "delays": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "source": "src/rooms/pyramida.ts — room_hodinky (the small fish looks at the stela): addm(0, nudi — Czech only, not in this FFT), addv(2+random(3), sark), then comy, zkus, nic each at 50% with addm(random(5), …)"
+    },
+    {
+      "id": "worm",
+      "lines": [
+        "pyr-m-plaz",
+        "pyr-v-druha"
+      ],
+      "delays": [
+        0,
+        2
+      ],
+      "source": "src/rooms/pyramida.ts — the small fish looks at the worm (4%): addm(0, plaz), addv(random(5), druha) at 50%"
+    },
+    {
+      "id": "sphinx",
+      "lines": [
+        "pyr-v-sfing"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/pyramida.ts — the big fish pushes the pharaoh (20%): addv(0, sfing), adddel(10)"
+    },
+    {
+      "id": "tablets",
+      "lines": [
+        "pyr-m-dest",
+        "pyr-v-sbohem"
+      ],
+      "delays": [
+        0,
+        7
+      ],
+      "source": "src/rooms/pyramida.ts — the small fish at a tablet (3%): addm(0, dest), addv(random(15), sbohem)"
+    }
+  ]
+}

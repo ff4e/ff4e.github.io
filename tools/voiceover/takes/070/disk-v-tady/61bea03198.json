@@ -1,0 +1,26 @@
+{
+  "take": "61bea03198",
+  "line": "disk-v-tady",
+  "scene": "intro-a",
+  "recipe": "5f04ac678bd3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 481422,
+  "tagged": "[relieved] It looks as if we're finally here.",
+  "createdAt": "2026-12-07T13:37:47.251Z",
+  "cut": [
+    0,
+    2.37
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "It looks as if we're finally here!",
+    "ok": true
+  }
+}

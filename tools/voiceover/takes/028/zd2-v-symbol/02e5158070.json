@@ -1,0 +1,26 @@
+{
+  "take": "02e5158070",
+  "line": "zd2-v-symbol",
+  "scene": "ritual",
+  "recipe": "47d6df38e3a8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 406473,
+  "tagged": "[gravely] I am afraid that if we use that strange symbol we could unwittingly initiate some dark ritual.",
+  "createdAt": "2026-12-06T20:09:46.502Z",
+  "cut": [
+    0,
+    6.4
+  ],
+  "dur": 6.35,
+  "check": {
+    "asr": "I am afraid that if we use that strange symbol, we could unwittingly initiate some dark ritual.",
+    "ok": true
+  }
+}

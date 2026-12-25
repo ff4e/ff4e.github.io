@@ -1,0 +1,26 @@
+{
+  "take": "04a8f6d16c",
+  "line": "mik-m-myslit",
+  "scene": "after-a",
+  "recipe": "b60e56104edf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 904377,
+  "tagged": "[calmly] Now we can calmly ponder how to get out of here.",
+  "createdAt": "2026-12-06T21:34:33.930Z",
+  "cut": [
+    3.48,
+    6.96
+  ],
+  "dur": 3.29,
+  "check": {
+    "asr": "Now we can calmly ponder how to get out of here.",
+    "ok": true
+  }
+}

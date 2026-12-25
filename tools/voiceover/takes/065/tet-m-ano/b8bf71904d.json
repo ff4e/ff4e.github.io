@@ -1,0 +1,26 @@
+{
+  "take": "b8bf71904d",
+  "line": "tet-m-ano",
+  "scene": "idea-a",
+  "recipe": "ea144ebabd2f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 862537,
+  "tagged": "[warily] Well?",
+  "createdAt": "2026-12-07T13:20:30.606Z",
+  "cut": [
+    1.38,
+    2.6
+  ],
+  "dur": 1.17,
+  "check": {
+    "asr": "Well...",
+    "ok": true
+  }
+}

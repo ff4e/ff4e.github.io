@@ -1,0 +1,86 @@
+{
+  "ncp-m-barvy": {
+    "take": "024e03731e",
+    "recipe": "6ad62cf2c949",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-komari": {
+    "take": "5c666cb857",
+    "recipe": "be5e94d70e49",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-koraly": {
+    "take": "5c666cb857",
+    "recipe": "1296fdac54c3",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-muzes": {
+    "take": "39801facb9",
+    "recipe": "c222ebde860f",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-nekoukej": {
+    "take": "9ae9bdcaf6",
+    "recipe": "52e4f5e73b42",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-tesno0": {
+    "take": "4e61c22f58",
+    "recipe": "c0213ac745e3",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-tesno1": {
+    "take": "e3b54ff343",
+    "recipe": "71c00f2e0677",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-m-tvrdy": {
+    "take": "35710d5650",
+    "recipe": "c79d20bdce35",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-ceho": {
+    "take": "5c666cb857",
+    "recipe": "839d603c1c79",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-dostala": {
+    "take": "4e61c22f58",
+    "recipe": "731cf8d99403",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-mekky": {
+    "take": "35710d5650",
+    "recipe": "89dca979ee04",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-neprojedu": {
+    "take": "4f10f482f5",
+    "recipe": "c498e5d3249d",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-sasanka": {
+    "take": "945c8acc95",
+    "recipe": "f93ed08ac7d2",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  },
+  "ncp-v-tak": {
+    "take": "39801facb9",
+    "recipe": "0c21d58490df",
+    "auto": true,
+    "approved": "2026-12-07T20:45:30.597Z"
+  }
+}

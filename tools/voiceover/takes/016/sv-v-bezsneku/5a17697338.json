@@ -1,0 +1,26 @@
+{
+  "take": "5a17697338",
+  "line": "sv-v-bezsneku",
+  "scene": "intro-1",
+  "recipe": "effa39a609c2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 477117,
+  "tagged": "[dryly] At least, there are no oh-so-obliging snails here.",
+  "createdAt": "2026-12-04T14:37:28.788Z",
+  "cut": [
+    6.19,
+    9.93
+  ],
+  "dur": 3.62,
+  "check": {
+    "asr": "At least, there are no oh-so-obliging snails here.",
+    "ok": true
+  }
+}

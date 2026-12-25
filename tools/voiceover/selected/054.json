@@ -1,0 +1,158 @@
+{
+  "mot-m-akce0": {
+    "take": "6a96aef96e",
+    "recipe": "13de69d53ab4",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-akce1": {
+    "take": "666175da08",
+    "recipe": "43e749873b39",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-akce2": {
+    "take": "33f81a267e",
+    "recipe": "1474f3d755c7",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-info": {
+    "take": "890edd2c5f",
+    "recipe": "57e71eed4328",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-konecne0": {
+    "take": "9a0ad8246f",
+    "recipe": "89c33cce301d",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-konecne1": {
+    "take": "9a0ad8246f",
+    "recipe": "0296b0b8cf3b",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-mayday": {
+    "take": "0e3808b1af",
+    "recipe": "b8cc370efdef",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-nemuzu0": {
+    "take": "9e75df3973",
+    "recipe": "8228ee239df6",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-nemuzu1": {
+    "take": "aa47c2b427",
+    "recipe": "8b1717fe80e5",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-tak": {
+    "take": "32c3a9b3bc",
+    "recipe": "0350caa80ac4",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-ublizit": {
+    "take": "2a3af0d92e",
+    "recipe": "ace363178be6",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-zvuky0": {
+    "take": "417c6e7b29",
+    "recipe": "75237dc61626",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-m-zvuky1": {
+    "take": "834b5d696b",
+    "recipe": "04cb78f9ad60",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-funkce0": {
+    "take": "6a96aef96e",
+    "recipe": "a0dcee354bf0",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-funkce1": {
+    "take": "666175da08",
+    "recipe": "b24814c7f08d",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-funkce2": {
+    "take": "33f81a267e",
+    "recipe": "05bb57bb12fd",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-klic": {
+    "take": "2a3af0d92e",
+    "recipe": "ab7bb7b2a723",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-konecne0": {
+    "take": "cffc69df2c",
+    "recipe": "20a50583d051",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-konecne1": {
+    "take": "cffc69df2c",
+    "recipe": "c68ffc000346",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-konvencni": {
+    "take": "890edd2c5f",
+    "recipe": "f2fed2550fc3",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-nemuzu0": {
+    "take": "417c6e7b29",
+    "recipe": "130355d811cb",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-nemuzu1": {
+    "take": "834b5d696b",
+    "recipe": "44ad59d6be17",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-zavery": {
+    "take": "32c3a9b3bc",
+    "recipe": "abb4381c8f42",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-znovu0": {
+    "take": "893685919e",
+    "recipe": "f7aa77a44ad2",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-zvuky0": {
+    "take": "9e75df3973",
+    "recipe": "16b5aaeb8e41",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  },
+  "mot-v-zvuky1": {
+    "take": "aa47c2b427",
+    "recipe": "82b8bc8479c7",
+    "auto": true,
+    "approved": "2026-12-07T20:49:44.004Z"
+  }
+}

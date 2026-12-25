@@ -1,0 +1,26 @@
+{
+  "take": "0982d92913",
+  "line": "sp-m-no1",
+  "scene": "intro-b",
+  "recipe": "caf6e3eabd48",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 768500,
+  "tagged": "[amazed] Would you believe it!",
+  "createdAt": "2026-12-06T21:21:56.980Z",
+  "cut": [
+    0,
+    1.82
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "Would you believe it?",
+    "ok": true
+  }
+}

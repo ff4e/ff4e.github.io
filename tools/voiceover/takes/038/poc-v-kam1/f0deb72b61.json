@@ -1,0 +1,26 @@
+{
+  "take": "f0deb72b61",
+  "line": "poc-v-kam1",
+  "scene": "intro-b",
+  "recipe": "a35eb4711f27",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 46186,
+  "tagged": "[wryly] It looks like a cozy little dump.",
+  "createdAt": "2026-12-06T21:45:02.764Z",
+  "cut": [
+    2.17,
+    4.88
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "It looks like a cozy little dump.",
+    "ok": true
+  }
+}

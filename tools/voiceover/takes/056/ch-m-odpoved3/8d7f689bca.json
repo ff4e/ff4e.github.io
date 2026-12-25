@@ -1,0 +1,26 @@
+{
+  "take": "8d7f689bca",
+  "line": "ch-m-odpoved3",
+  "scene": "robodog-d",
+  "recipe": "482e3df4c113",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 236305,
+  "tagged": "[excitedly] Including the Chernobyl meltdown and the wreck of Noah's Ark.",
+  "createdAt": "2026-12-07T11:56:27.217Z",
+  "cut": [
+    2.43,
+    6.16
+  ],
+  "dur": 3.58,
+  "check": {
+    "asr": "including the Chernobyl meltdown and the wreck of Noah's Ark!",
+    "ok": true
+  }
+}

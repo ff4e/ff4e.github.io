@@ -1,0 +1,27 @@
+{
+  "take": "57db16ed2f",
+  "line": "sec-m-krab",
+  "scene": "crab-a",
+  "recipe": "f49b226e0ae8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 503141,
+  "tagged": "[suspiciously] Isn't that crab a little bit strange?",
+  "createdAt": "2026-12-06T20:08:58.418Z",
+  "cut": [
+    0,
+    2.85
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "Isn't that crab a little bit strange?",
+    "ok": true,
+    "reason": "not checked: Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\""
+  }
+}

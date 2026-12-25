@@ -1,0 +1,26 @@
+{
+  "take": "65c4b9127a",
+  "line": "map-m-pohnout",
+  "scene": "moved",
+  "recipe": "24cded26d2d1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154039,
+  "tagged": "[pleased] So we managed to move it.",
+  "createdAt": "2026-12-07T11:47:07.050Z",
+  "cut": [
+    0,
+    2.12
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "So we managed to move it!",
+    "ok": true
+  }
+}

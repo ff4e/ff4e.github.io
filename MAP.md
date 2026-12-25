@@ -35,7 +35,10 @@ others are small enough to read.
   `playing()`/`talking()`, music) and talks only to an `AudioBackend` (`audioBackend.ts`);
   `webAudioBackend.ts` is the browser's, including the iOS interruption repair.
 - **`src/platform/`** — the two things that talk to the outside world: `feedback.ts` (what a
-  player's report may contain, and the three links out — pure) and `analytics.ts`.
+  player's report may contain, and the three links out — pure), `stats.ts` and
+  `analytics.ts` (page and room visits, sent to the Worker in `stats/`) and `webAnalytics.ts`
+  (Cloudflare Web Analytics); the last three in the website build only.
+  `desktopHost.ts` is the desktop shell's bridge (`window.ff4eDesktop`), as the game sees it.
 - **`tools/`** — the CLIs and harnesses. `dump-ffr.ts` / `render-room.ts` are the M0/M1
   verification CLIs; `gen-room-table.py` regenerates `roomTable.ts` from the original Pascal;
   `dev-server.mjs` and `preview-server.mjs` are the free-port dev and build servers;
@@ -55,6 +58,9 @@ others are small enough to read.
   it before trusting its touch numbers. `measure-touchbar-edge.mjs` has the same problem.
 - **`test/`** — the unit and integration suites; **`test/ui/`** the browser probes. See
   [`TESTING.md`](TESTING.md).
+- **`desktop/`** — the Windows and macOS app: an Electron shell around the built site, in two
+  windows like the original (the room and its control panel). Its own package, so the web build
+  and CI never download Electron. See [`desktop/README.md`](desktop/README.md).
 - **`native/`** — **experimental, not shipped**: a browser-free host spike (QuickJS-ng + SDL3 GPU)
   that runs the AI tier from `src/` natively — rooms, their subtitles, the world map, the intro
   movies, the credits and KUFRIK's story — on macOS and Apple TV, aimed at consoles too. Nothing in `src/` imports it. See
@@ -132,6 +138,8 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `phoneUndoFocus.ts` | | Choose the available fish whose move was undone, without mistaking replay consequences for moves. |
 | `activeFishIndicator.ts` | | Shared phone/tablet fish-switch button showing the engine selection; hidden outside live play. |
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
+| `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
+| `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
 | `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, stable expiry slots and arrival-only compositor scrolling. |
 | `phoneSubtitleExpiry.ts` | | Retain source text and retire whole displayed phone lines without moving surviving glyphs. |
 | `phoneSubtitleWave.ts` | | Phone message wave: stable reading-order phases across source-row expiry and bounded reveal time. |
@@ -167,6 +175,9 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `mapDraw.ts` | 3.5 k | Drawing the world map: deciding what is on it (panel, plaque, launch, the repaint signature), the faithful 640×480 composite, and the plaque loaders. The `ai` frame itself is painted by `render/mapPaintAi.ts`. |
 | `mapInfoZoom.ts` | 0.2 k | Whether the record panel is enlarged (only on a phone), and the zoom-aware button hit test the pointer routers use. The enlarged drawing is `render/zoomedInfoPanel.ts`. |
 | `panel.ts` | 2.9 k | The side panel the game is actually played through, plus the options sub-panel and help. Hidden during touch gameplay; phones and tablets reuse its Options face in the touch overlay. |
+| `panelToggle.ts` | | The corner toggle that hides the control panel beside the room (the browser, and the desktop app in full screen or docked) and brings it back, with a 260 ms slide laid out per frame (`mixLayouts`); the room then takes the panel's width. Styled by `src/styles/panelToggle.css`. |
+| `panelWindow.ts` | | The desktop app's two windows: moves the panel column into a `window.open` window of its own while a room is up (and back for every other screen), hands that window's keys to the keyboard router, and tells the shell when to show it. Closing it hides it until "Show Control Panel" or the next room; docking or full screen puts it back beside the room. |
+| `windowFit.ts` | | The desktop room window at the content's shape, as the original sized its room window to each room: tells the shell the room's (or the map's) native size, and has the layout fill the window. Only while the panel is a window of its own. |
 | `panelLight.ts` | | Which panel button a keyboard command lights: set by the held move on each rest tick and by Space/F2/F3/Backspace, out at the first rest tick with nothing dispatched (the original's AktualizujPanel). |
 | `touchButtons.ts` | | Shared touch/phone mode transitions, stage relayout and Options cleanup; tablet buttons dispatch through the panel's own `panelAction` table. |
 | `nativeMenu.ts` | | Shared touch/native rustic symbols and fixed room accents, enabled by device mode. |
@@ -204,7 +215,9 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `initQuiet.ts` | 1.4 k | On an instant restore (undo), keeps a room's `init` from re-cueing the `carriedSounds` the rebuild left playing. |
 | `renderSettings.ts` | 2.0 k | What the game is drawn WITH — the four persisted choices: art tier, backend, idle-FPS saver, developer pane. |
 | `aiFilter.ts` | 2.5 k | The AI tier's colour look: three tunable channels written as CSS custom properties, clamped and persisted. |
-| `playerSettings.ts` | 1.2 k | The player's options: subtitle language and the three volume buses. |
+| `playerSettings.ts` | 1.2 k | The player's options: subtitle and voice language and the three volume buses. |
+| `visitLog.ts` | | The room visit in progress — begun and ended by the play clock, ticked by `logicTick` — for the play statistics. |
+| `voiceSwitch.ts` | | Changing the voice language mid-game: which language each installed package is in, and reloading the room's and the global packages in the new one. |
 | `layout.ts` | 2.9 k | Display layout and scaling. |
 | `stageGeometry.ts` | 2.2 k | How big the game is drawn, and the constants the simulation is timed by. |
 | `cheats.ts` | 6.2 k | The typed codes, the effects they switch on, and the Tetris minigame. |
@@ -257,7 +270,8 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | `mapPaintAi.ts` | 2.2 k | One frame of the `ai` world map, painted through `Surface2D` from state the caller hands in — map, balls, panel art, plaque, the scaled-up native overlay, a controller's selection ring, the parchment. DOM-free at every depth, so the native host paints the same frame (`test/dom-free.test.ts`). |
 | `mapSelection.ts` | 0.9 k | Where a controller's selection can go on the world map (exactly what a click can reach) and where a push moves it — pure geometry, from the Xbox branch (#165). |
 | `zoomedInfoPanel.ts` | 1.1 k | The record panel drawn enlarged, lifted off the map it was baked onto, through `Surface2D`. DOM-free, like `mapPaintAi.ts`. |
-| `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing. |
+| `hud.ts` | 2.3 k | The control panel (TOvl): compositing and hit-testing, and the Options face relaid out from its own pixels for the port's VOICES row. |
+| `panelUndo.ts` | 1.9 k | The port's UNDO button above SAVE: button copies, MUSIC's U and the rotated N from the OPTIONS corner (×S canvas in `panelAi.ts`; palette ink here, with U sampled down from the AI art). |
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |
 | `subtitleGeom.ts` | 3.8 k | The geometry a vector subtitle line is built from — fit-to-room size (one per message, not per row), wave phase and curve, baseline and amplitude, stroke and bevel, the split that lets the text be scaled from the stage while the room is scaled to fit, and the readable band the font size is held inside. Pure and import-free, so the renderer and the tick logic both measure from it and it is unit-tested. |

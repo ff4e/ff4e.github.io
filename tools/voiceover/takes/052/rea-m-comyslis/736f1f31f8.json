@@ -1,0 +1,26 @@
+{
+  "take": "736f1f31f8",
+  "line": "rea-m-comyslis",
+  "scene": "rods-a",
+  "recipe": "1922ee472006",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 825401,
+  "tagged": "[curious] What do you think about these rods?",
+  "createdAt": "2026-12-07T11:48:42.432Z",
+  "cut": [
+    0,
+    2.01
+  ],
+  "dur": 2.02,
+  "check": {
+    "asr": "What do you think about these rods?",
+    "ok": true
+  }
+}

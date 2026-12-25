@@ -1,0 +1,26 @@
+{
+  "take": "8358fbd1b9",
+  "line": "vl-leb-kecy3",
+  "scene": "skull-b",
+  "recipe": "56167044f69d",
+  "model": "eleven_v4",
+  "speaker": "captain-skull",
+  "voiceVersion": 1,
+  "voiceId": "5K1i56ntdHoa4bF6uICy",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 722912,
+  "tagged": "[thick pirate accent, loudly, grumbling] Why do I even have to be here? As if they couldn't put a chest here instead... or a saucepan.",
+  "createdAt": "2026-12-18T16:14:45.099Z",
+  "cut": [
+    0,
+    6.37
+  ],
+  "dur": 6.24,
+  "check": {
+    "asr": "Why do I even have to be here? As if they couldn't put a chest here instead, or a saucepan.",
+    "ok": true
+  }
+}

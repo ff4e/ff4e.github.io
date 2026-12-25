@@ -1,0 +1,26 @@
+{
+  "take": "65afaa6655",
+  "line": "bot-v-uveznen1",
+  "scene": "intro",
+  "recipe": "d28e63c05dba",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 732140,
+  "tagged": "[amused] It got drunk among the amphoras.",
+  "createdAt": "2026-12-07T13:08:14.168Z",
+  "cut": [
+    3.81,
+    6.17
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "It got drunk among the amphoras.",
+    "ok": true
+  }
+}

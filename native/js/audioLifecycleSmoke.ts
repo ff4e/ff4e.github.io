@@ -246,7 +246,7 @@ export async function runAudioLifecycleSmoke(): Promise<number> {
     return 2;
   }
   localStorage.clear();
-  initGame({ verbose: false, demo: false, onLeave: () => {} });
+  initGame({ verbose: false, demo: false, voices: 'cz', onLeave: () => {} });
   const t0 = __native.now();
   try {
     if (!(await until(() => audio.entryCount('x03') > 0, 30000))) throw new LifecycleFailure('the global sounds did not load');

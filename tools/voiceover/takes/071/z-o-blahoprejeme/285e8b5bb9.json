@@ -1,0 +1,26 @@
+{
+  "take": "285e8b5bb9",
+  "line": "z-o-blahoprejeme",
+  "scene": "ending-c",
+  "recipe": "11991c847a64",
+  "model": "eleven_v4",
+  "speaker": "both",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 314096,
+  "tagged": "[cheering] CONGRATULATIONS!!!",
+  "createdAt": "2026-12-18T18:48:27.836Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 1.96,
+  "check": {
+    "asr": "Congratulations!",
+    "ok": true
+  }
+}

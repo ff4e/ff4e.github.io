@@ -1,0 +1,179 @@
+{
+  "room": 10,
+  "name": "PARTY1",
+  "lines": {
+    "pt1-m-parnicek": {
+      "speaker": "small",
+      "cz": "Hleďme. Výletní parníček.",
+      "text": "Look. A party boat.",
+      "tagged": "[mildly amused] Look. A party boat.",
+      "czSec": 3.2,
+      "note": "Czech: slow (z -1.3), mid pitch: Hleďme — mildly amused at the boat"
+    },
+    "pt1-v-predtucha": {
+      "speaker": "big",
+      "cz": "Mám takovou předtuchu, že to nebudou žádní normální výletníci.",
+      "text": "I have a feeling that this is not going to be a normal picnic.",
+      "tagged": "[uneasy] I have a feeling that this is not going to be a normal picnic.",
+      "czSec": 5.83,
+      "note": "Czech: low (z -1.5), wide range (z +1.7), a pause: a dark hunch"
+    },
+    "pt1-m-predtucha": {
+      "speaker": "small",
+      "cz": "Ty tvoje předtuchy. Určitě to budou milí a přátelští lidé.",
+      "text": "You and your feelings. Surely it's full of kind and friendly people.",
+      "tagged": "[teasing] You and your feelings. Surely it's full of kind and friendly people.",
+      "czSec": 5.25,
+      "note": "Czech: low for her (z -1.4), very quiet (z -2.2), a pause: teasing him off"
+    },
+    "pt1-m-kostlivec": {
+      "speaker": "small",
+      "cz": "Možná, žes měl pravdu. Jsou to divní výletníci.",
+      "text": "Maybe you were right. This is a strange picnic.",
+      "tagged": "[a little nervous] Maybe you were right. This is a strange picnic.",
+      "czSec": 4.53,
+      "note": "Czech: high (z +1.6), wide range (z +1.4): a skeleton has just appeared",
+      "gainDb": 2
+    },
+    "pt1-m-vylezt0": {
+      "speaker": "small",
+      "cz": "Myslíš, že by mohli z té lodi vylézt?",
+      "text": "Do you think they could get out of this boat?",
+      "tagged": "[a little worried] Do you think they could get out of this boat?",
+      "czSec": 3.41,
+      "note": "Czech: narrow range (z -1.3), low-ish: a worried question",
+      "gainDb": 2
+    },
+    "pt1-m-vylezt1": {
+      "speaker": "small",
+      "cz": "Doufám, že z té lodi nevylezou.",
+      "text": "I hope they can't get out of that boat.",
+      "tagged": "[uneasy] I hope they can't get out of that boat.",
+      "czSec": 2.48,
+      "note": "Czech: fast (z +0.8), mid pitch: uneasy",
+      "gainDb": 2
+    },
+    "pt1-m-vylezt2": {
+      "speaker": "small",
+      "cz": "Co jestli nás začnou honit.",
+      "text": "What if they start chasing us?",
+      "tagged": "[anxious] What if they start chasing us?",
+      "czSec": 2.52,
+      "note": "Czech: high (z +1.1), loud, narrow range: anxious"
+    },
+    "pt1-v-pryc0": {
+      "speaker": "big",
+      "cz": "Myslím, že by nás nedohnali. Kostlivci asi nebudou přeborníci v plavání.",
+      "text": "I don't think they could get us. Skeletons can't swim very well.",
+      "tagged": "[dryly] I don't think they could get us. Skeletons can't swim very well.",
+      "czSec": 5.46,
+      "note": "Czech: fast (z +1), narrow range, a pause: dry reassurance"
+    },
+    "pt1-v-pryc1": {
+      "speaker": "big",
+      "cz": "Radši na to nemysli a pohni sebou, ať jsme odsud co nejrychleji pryč.",
+      "text": "Stop thinking about it. Move your fins and let's get out of here!",
+      "tagged": "[a little impatient] Stop thinking about it. Move your fins and let's get out of here!",
+      "czSec": 4.37,
+      "note": "Czech: fastest of his (z +1.4), quiet: brushing it off, keen to move on"
+    },
+    "pt1-v-valec": {
+      "speaker": "big",
+      "cz": "To chceš podepřít ten ocelový válec skleničkou?",
+      "text": "You want to support that steel tube with a glass?",
+      "tagged": "[doubtful] You want to support that steel tube with a glass?",
+      "czSec": 4.5,
+      "note": "Czech: high for him (z +1.5), slow: a doubtful question"
+    },
+    "pt1-m-nemuzu": {
+      "speaker": "small",
+      "cz": "Víc pro tebe udělat nemůžu.",
+      "text": "I can't do anything else for you.",
+      "tagged": "[a bit defensive] I can't do anything else for you.",
+      "czSec": 2.18,
+      "note": "Czech: very fast (z +2), low-ish: a quick defensive answer"
+    },
+    "pt1-v-pozor": {
+      "speaker": "big",
+      "cz": "Pozor, ať to nevyliješ!",
+      "text": "Be careful not to spill it!",
+      "tagged": "[dryly] Be careful not to spill it!",
+      "czSec": 2.64,
+      "note": "Czech: loud (z +1.6), narrow range: a dry warning about the glasses"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "pt1-m-parnicek",
+        "pt1-v-predtucha",
+        "pt1-m-predtucha",
+        "pt1-m-kostlivec"
+      ],
+      "delays": [
+        30,
+        30,
+        0,
+        25
+      ],
+      "source": "src/rooms/party1.ts — room_uvod1: addm(random(20)+20, parnicek); room_uvod2: addv(random(20)+20, predtucha), addm(0, predtucha); kostlivec addm(10+random(10)) once a skeleton shows at a window (time-triggered, gap 25 nominal)"
+    },
+    {
+      "id": "chase-a",
+      "lines": [
+        "pt1-m-vylezt0",
+        "pt1-v-pryc0"
+      ],
+      "delays": [
+        20,
+        10
+      ],
+      "source": "src/rooms/party1.ts — room_bojise (0.3% per tick once skeletons have shown): addm(20, vylezt + random(3)), addv(random(10)+5, pryc + random(2))"
+    },
+    {
+      "id": "chase-b",
+      "lines": [
+        "pt1-m-vylezt1",
+        "pt1-v-pryc1"
+      ],
+      "delays": [
+        20,
+        10
+      ],
+      "source": "src/rooms/party1.ts — room_bojise: the other variants"
+    },
+    {
+      "id": "chase-c",
+      "lines": [
+        "pt1-m-vylezt2"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/party1.ts — room_bojise: the third vylezt variant (answered by either pryc, generated above)"
+    },
+    {
+      "id": "glass",
+      "lines": [
+        "pt1-v-valec",
+        "pt1-m-nemuzu"
+      ],
+      "delays": [
+        3,
+        2
+      ],
+      "source": "src/rooms/party1.ts — room_ovalci: a glass at (36,27) under the steel tube: addv(3, valec), addm(random(5), nemuzu)"
+    },
+    {
+      "id": "spill",
+      "lines": [
+        "pt1-v-pozor"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/party1.ts — room_nevylit: a glass moved sideways, 1% per tick: addv(0, pozor)"
+    }
+  ]
+}

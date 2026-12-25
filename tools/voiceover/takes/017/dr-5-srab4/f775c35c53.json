@@ -1,0 +1,26 @@
+{
+  "take": "f775c35c53",
+  "line": "dr-5-srab4",
+  "scene": "coward-b",
+  "recipe": "073b21ca16fb",
+  "model": "eleven_v4",
+  "speaker": "viking-coward",
+  "voiceVersion": 2,
+  "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 636437,
+  "tagged": "[nervously] Is the enemy finally gone?",
+  "createdAt": "2026-12-04T21:06:16.200Z",
+  "cut": [
+    0,
+    2.12
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "Is the enemy finally gone?",
+    "ok": true
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "room": 44,
+  "name": "BARELY",
+  "lines": {
+    "bar-v-videt0": {
+      "speaker": "big",
+      "cz": "To by měli vidět lidi z Greenpeace.",
+      "text": "Somebody from Greenpeace should see this.",
+      "tagged": "[dryly] Somebody from Greenpeace should see this.",
+      "czSec": 2.46,
+      "note": "Czech: wide, a little loud: dry"
+    },
+    "bar-m-videt1": {
+      "speaker": "small",
+      "cz": "To by měli vidět lidi z Temelína.",
+      "text": "Somebody from Three Mile Island should see this.",
+      "tagged": "[wryly] Somebody from Three Mile Island should see this.",
+      "czSec": 2.46,
+      "note": "Czech: very high (z +2.1), very quick (z +2), narrow: a wry topper",
+      "gainDb": 2
+    },
+    "bar-v-co": {
+      "speaker": "big",
+      "cz": "Ale co s tím budeme dělat?",
+      "text": "What are we supposed to do with it?",
+      "tagged": "[helplessly] What are we supposed to do with it?",
+      "czSec": 1.51,
+      "note": "Czech: low, wide (z +1.7), very quiet (z -2.3), quick: helpless"
+    },
+    "bar-m-pobit": {
+      "speaker": "small",
+      "cz": "Musíme je všechny pobít. Takové stvůry nemají právo dýchat stejný vzduch.... é, vodu, jako my.",
+      "text": "We have to exterminate all of them. Such abominations have no right to breathe the same air... er, water, as we do.",
+      "tagged": "[coldly] We have to exterminate all of them. Such abominations have no right to breathe the same air... er, water, as we do.",
+      "czSec": 7.64,
+      "note": "Czech: low (z -1.7), pauses around 'er, water': cold, then correcting herself. Whisper heard 'breed the same air' in all 4 takes, with [grimly] (3) and [coldly] (1): unresolved, judge by ear"
+    },
+    "bar-v-priciny": {
+      "speaker": "big",
+      "cz": "Já si myslím, že musíme odstraňovat příčiny a ne následky.",
+      "text": "I think we have to eliminate the cause, not the effects.",
+      "tagged": "[calmly] I think we have to eliminate the cause, not the effects.",
+      "czSec": 4.13,
+      "note": "Czech: quiet (z -1.4): calm, reasonable"
+    },
+    "bar-m-no": {
+      "speaker": "small",
+      "cz": "No, možná máš pravdu.",
+      "text": "Well, you may be right.",
+      "tagged": "[reluctantly] Well, you may be right.",
+      "czSec": 2.82,
+      "note": "Czech: very quiet (z -2.7), slow (z -1.9), wide, a pause after Well: reluctant",
+      "gainDb": 3
+    },
+    "bar-v-sud": {
+      "speaker": "big",
+      "cz": "A příčina je nepochybně tento olbřímí sud. Musíme ho nějak dostat ven.",
+      "text": "And the cause is doubtless this giant barrel. We have to get it out somehow.",
+      "tagged": "[decisively] And the cause is doubtless this giant barrel. We have to get it out somehow.",
+      "czSec": 5.74,
+      "note": "Czech: a pause after the first sentence: decisive"
+    },
+    "bar-m-panb": {
+      "speaker": "small",
+      "cz": "Ano. Tak se dejme do práce. Ať ho můžeme hodit panu B. na dvorek.",
+      "text": "Yes. Let's get to work. We can drop it in Mr. B.'s front yard afterwards.",
+      "tagged": "[mischievously] Yes. Let's get to work. We can drop it in Mr. B.'s front yard afterwards.",
+      "czSec": 5.41,
+      "note": "Czech: quick, two pauses: mischievous about Mr. B."
+    },
+    "bar-m-rada": {
+      "speaker": "small",
+      "cz": "Vlastně je začínám mít docela ráda.",
+      "text": "I think I'm growing to like them.",
+      "tagged": "[fondly] I think I'm growing to like them.",
+      "czSec": 3.11,
+      "note": "Czech: high (z +1.2), a little loud: fond",
+      "gainDb": 3
+    },
+    "bar-v-kdyby0": {
+      "speaker": "big",
+      "cz": "Jen kdyby se nám tu tolik nepletli.",
+      "text": "If only they didn't get in our way so much.",
+      "tagged": "[grumbling] If only they didn't get in our way so much.",
+      "czSec": 2.74,
+      "note": "Czech: very narrow (z -1.6): grumbling"
+    },
+    "bar-v-kdyby1": {
+      "speaker": "big",
+      "cz": "Jen kdyby byli tam, kde je potřebujeme.",
+      "text": "If only they were where we need them.",
+      "tagged": "[wryly] If only they were where we need them.",
+      "czSec": 2.6,
+      "note": "Czech: quick (z +1.2): wry"
+    },
+    "bar-v-sbirka": {
+      "speaker": "big",
+      "cz": "Ta milá sbírka zrůdiček. Bude mi líto odsud odejít.",
+      "text": "Such a lovely collection of monstrosities. I'll be sorry to leave.",
+      "tagged": "[ironically] Such a lovely collection of monstrosities. I'll be sorry to leave.",
+      "czSec": 4.74,
+      "note": "Czech: low (z -1.8), quiet (z -1.5), a pause between the sentences: ironic"
+    },
+    "bar-m-dost0": {
+      "speaker": "small",
+      "cz": "Na to máš ještě dost času.",
+      "text": "This won't happen any time soon.",
+      "tagged": "[dryly] This won't happen any time soon.",
+      "czSec": 2.17,
+      "note": "Czech: quiet, narrow: dry",
+      "gainDb": 2
+    },
+    "bar-m-dost1": {
+      "speaker": "small",
+      "cz": "Bojím se, že ti to ještě dlouho líto být nemusí.",
+      "text": "You are going to have plenty of time to enjoy them.",
+      "tagged": "[teasingly] You are going to have plenty of time to enjoy them.",
+      "czSec": 3.67,
+      "note": "Czech: high (z +1.2): teasing"
+    },
+    "bar-v-lih": {
+      "speaker": "big",
+      "cz": "Kdybychom si je vzali s sebou a naložili do lihu, tak si můžeme otevřít obludárium.",
+      "text": "If we took them with us and preserved them in alcohol, we could open our own freak show.",
+      "tagged": "[enthusiastically] If we took them with us and preserved them in alcohol, we could open our own freak show.",
+      "czSec": 5.36,
+      "note": "Czech: high (z +1.6), quick (z +1.3): enthusiastic"
+    },
+    "bar-m-fdto": {
+      "speaker": "small",
+      "cz": "To ti nestačí FDTO?",
+      "text": "And FDTO isn't enough for you?",
+      "tagged": "[pointedly] And FDTO isn't enough for you?",
+      "czSec": 2.97,
+      "note": "Czech: low (z -1.4), very narrow (z -1.7), very slow (z -2.4): pointed"
+    },
+    "bar-x-vypr": {
+      "speaker": "fdto-boss",
+      "cz": "Všechno slyším!",
+      "text": "I can hear everything!",
+      "tagged": "[sternly] I can hear everything!",
+      "czSec": 3.72,
+      "note": "The FDTO boss (the briefing narrator, 'vypravěč') overhearing them. Czech: 178 Hz, slow (2.4 syl/s), narrow: stern"
+    },
+    "bar-m-promin": {
+      "speaker": "small",
+      "cz": "Promiňte šéfe. Já to tak nemyslela.",
+      "text": "Sorry, boss. I didn't mean to offend.",
+      "tagged": "[flustered] Sorry, boss. I didn't mean to offend.",
+      "czSec": 3.13,
+      "note": "Czech: very wide (z +2.4): flustered"
+    },
+    "bar-m-mutanti": {
+      "speaker": "small",
+      "cz": "Víš, konečně jsem si uvědomila, že i mutanti mají duši.",
+      "text": "You know, I finally realized that even mutants have a soul.",
+      "tagged": "[earnestly] You know, I finally realized that even mutants have a soul.",
+      "czSec": 4.6,
+      "note": "Czech: quiet (z -1.2): earnest"
+    },
+    "bar-v-ufouni": {
+      "speaker": "big",
+      "cz": "Možná, že dokonce i ufouni mohou mít duši.",
+      "text": "Maybe even aliens can have a soul.",
+      "tagged": "[thoughtfully] Maybe even aliens can have a soul.",
+      "czSec": 3.32,
+      "note": "Czech: even: thoughtful"
+    },
+    "bar-m-zmeni": {
+      "speaker": "small",
+      "cz": "Myslím, že tahle místnost nás změní navždy.",
+      "text": "I think that this level is going to change us forever.",
+      "tagged": "[solemnly] I think that this level is going to change us forever.",
+      "czSec": 3.32,
+      "note": "Czech: narrow, slow-ish: solemn"
+    },
+    "bar-m-noha": {
+      "speaker": "small",
+      "cz": "Ta noha je nejen odporná, ale i bezcharakterní. Podívej se na ni.",
+      "text": "That foot is not only repulsive but also shameless. Just look at it.",
+      "tagged": "[indignantly] That foot is not only repulsive but also shameless. Just look at it.",
+      "czSec": 5.9,
+      "note": "Czech: loud (z +1.2), wide: indignant"
+    },
+    "bar-v-pld": {
+      "speaker": "big",
+      "cz": "Podívej na toho plda. Vypadá pořád stejně a přitom je pořád odpornější.",
+      "text": "Look at that pld. It always looks the same, yet it grows more and more repulsive.",
+      "tagged": "[disgusted] Look at that pld. It always looks the same, yet it grows more and more repulsive.",
+      "czSec": 6.2,
+      "note": "Czech: high (z +1.5), slow, a pause: disgusted"
+    },
+    "bar-m-pudy": {
+      "speaker": "small",
+      "cz": "Ale i v něm dřímou mateřské pudy. Podívej, jak se stará o to maličké.",
+      "text": "But even this one has motherly instincts. Look how it cares for the little one.",
+      "tagged": "[touched] But even this one has motherly instincts. Look how it cares for the little one.",
+      "czSec": 5.46,
+      "note": "Czech: low (z -1.3), loud, a pause: touched"
+    },
+    "bar-v-traverza": {
+      "speaker": "big",
+      "cz": "Ano. Přizabil ho traverzou.",
+      "text": "Yes. It nearly killed the little one with an iron beam.",
+      "tagged": "[deadpan] Yes. It nearly killed the little one with an iron beam.",
+      "czSec": 3.09,
+      "note": "Czech: very narrow (z -2), loud, slow (z -1.7): deadpan"
+    },
+    "bar-m-rybka": {
+      "speaker": "small",
+      "cz": "Ta rybka je mi odněkud povědomá.",
+      "text": "This fish looks familiar to me.",
+      "tagged": "[puzzled] This fish looks familiar to me.",
+      "czSec": 2.79,
+      "note": "Czech: even: puzzled",
+      "gainDb": 2
+    },
+    "bar-v-fotka": {
+      "speaker": "big",
+      "cz": "Možná, že byla na té fotografii z elekrárny.",
+      "text": "Maybe it was in that photo from the power plant.",
+      "tagged": "[musing] Maybe it was in that photo from the power plant.",
+      "czSec": 3.34,
+      "note": "Czech: high for him (z +1): musing"
+    },
+    "bar-v-krab": {
+      "speaker": "big",
+      "cz": "Chudák ten krab. Tolik klepet a žádná hlava. I když... možná je mu takhle líp než nám.",
+      "text": "The poor crab. So many pincers and no head. Although... maybe he is better off than we are.",
+      "tagged": "[pityingly] The poor crab. So many pincers and no head. Although... maybe he is better off than we are.",
+      "czSec": 7.8,
+      "note": "Czech: very slow (z -1.9), two pauses: pitying, then philosophical"
+    },
+    "bar-m-kachna": {
+      "speaker": "small",
+      "cz": "Se žlutou kachničkou není člověk nikdy sám. Ani ryba.",
+      "text": "A man is never alone with a little yellow duck. Nor is a fish.",
+      "tagged": "[cheerfully] A man is never alone with a little yellow duck. Nor is a fish.",
+      "czSec": 4.6,
+      "note": "Czech: high, loud, a pause before 'Nor is a fish': cheerful"
+    },
+    "bar-m-barel": {
+      "speaker": "small",
+      "cz": "Tentokrát je naším úkolem vytlačit ven barel s tím svinstvem.",
+      "text": "This time, our goal is to push out the barrel with that filth.",
+      "tagged": "[firmly] This time, our goal is to push out the barrel with that filth.",
+      "czSec": 4.34,
+      "note": "Czech: even: firm"
+    },
+    "bar-v-genofond": {
+      "speaker": "big",
+      "cz": "A všechny tvory tu musíme nechat! Ať nezkazí genofond zdravé populace.",
+      "text": "But we have to leave all those creatures here. They mustn't contaminate the healthy population's gene pool.",
+      "tagged": "[sternly] But we have to leave all those creatures here. They mustn't contaminate the healthy population's gene pool.",
+      "czSec": 5.53,
+      "note": "Czech: low, a pause between the sentences: stern"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "bar-v-videt0",
+        "bar-v-co",
+        "bar-m-pobit",
+        "bar-v-priciny",
+        "bar-m-no"
+      ],
+      "delays": [
+        20,
+        5,
+        10,
+        10,
+        25
+      ],
+      "source": "src/rooms/barely.ts — uvod: adddel(10+random(20)), addv(0, videt0) | addm(0, videt1), addv(5, co), addm(10, pobit), addv(10, priciny), addm(random(30)+10, no) (how far it goes depends on pom1)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "bar-m-videt1"
+      ],
+      "delays": [
+        20
+      ],
+      "source": "src/rooms/barely.ts — uvod: the other opener"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "bar-v-sud",
+        "bar-m-panb"
+      ],
+      "delays": [
+        5,
+        5
+      ],
+      "source": "src/rooms/barely.ts — uvod: then addv(5, sud), addm(5, panb)"
+    },
+    {
+      "id": "creatures-a",
+      "lines": [
+        "bar-m-rada",
+        "bar-v-kdyby0"
+      ],
+      "delays": [
+        100,
+        7
+      ],
+      "source": "src/rooms/barely.ts — hl1..4 case 0: adddel(50+random(100)), addm(0, rada), addv(7, kdyby + random(2))"
+    },
+    {
+      "id": "creatures-b",
+      "lines": [
+        "bar-m-rada",
+        "bar-v-kdyby1"
+      ],
+      "delays": [
+        100,
+        7
+      ],
+      "source": "src/rooms/barely.ts — case 0: the other answer (rada repeated for context)"
+    },
+    {
+      "id": "souls",
+      "lines": [
+        "bar-m-mutanti",
+        "bar-v-ufouni",
+        "bar-m-zmeni"
+      ],
+      "delays": [
+        100,
+        10,
+        35
+      ],
+      "source": "src/rooms/barely.ts — case 1: addm(0, mutanti), addv(10, ufouni) (50%), addm(random(50)+10, zmeni)"
+    },
+    {
+      "id": "freakshow",
+      "lines": [
+        "bar-v-lih",
+        "bar-m-fdto",
+        "bar-x-vypr",
+        "bar-m-promin"
+      ],
+      "delays": [
+        100,
+        8,
+        3,
+        10
+      ],
+      "source": "src/rooms/barely.ts — case 2: addv(0, lih), addm(8, fdto), addd(3, vypr, 5) (the FDTO boss), addm(10, promin)"
+    },
+    {
+      "id": "collection-a",
+      "lines": [
+        "bar-v-sbirka",
+        "bar-m-dost0"
+      ],
+      "delays": [
+        100,
+        10
+      ],
+      "source": "src/rooms/barely.ts — case 3: addv(0, sbirka), addm(10, dost + random(2))"
+    },
+    {
+      "id": "collection-b",
+      "lines": [
+        "bar-v-sbirka",
+        "bar-m-dost1"
+      ],
+      "delays": [
+        100,
+        10
+      ],
+      "source": "src/rooms/barely.ts — case 3: the other answer (sbirka repeated for context)"
+    },
+    {
+      "id": "foot",
+      "lines": [
+        "bar-m-noha"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/barely.ts — near the leg: addm(3, noha)"
+    },
+    {
+      "id": "pld",
+      "lines": [
+        "bar-v-pld",
+        "bar-m-pudy",
+        "bar-v-traverza"
+      ],
+      "delays": [
+        10,
+        6,
+        2
+      ],
+      "source": "src/rooms/barely.ts — the big fish near the pld: addv(10, pld), addm(6, pudy), addv(2, traverza)"
+    },
+    {
+      "id": "fishy",
+      "lines": [
+        "bar-m-rybka",
+        "bar-v-fotka"
+      ],
+      "delays": [
+        10,
+        20
+      ],
+      "source": "src/rooms/barely.ts — the finned fish: addm(10, rybka), addv(random(30)+5, fotka) (70%)"
+    },
+    {
+      "id": "crab",
+      "lines": [
+        "bar-v-krab"
+      ],
+      "delays": [
+        10
+      ],
+      "source": "src/rooms/barely.ts — the crab: addv(10, krab)"
+    },
+    {
+      "id": "duck",
+      "lines": [
+        "bar-m-kachna"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/barely.ts — the duck: addm(5, kachna)"
+    },
+    {
+      "id": "goal",
+      "lines": [
+        "bar-m-barel",
+        "bar-v-genofond"
+      ],
+      "delays": [
+        6,
+        10
+      ],
+      "source": "src/rooms/barely.ts — stdKrajniHlaska: addm(6, barel), addv(random(10)+5, genofond) (30%, or always the first time)"
+    }
+  ]
+}

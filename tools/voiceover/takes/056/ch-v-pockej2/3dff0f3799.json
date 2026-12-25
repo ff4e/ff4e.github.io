@@ -1,0 +1,26 @@
+{
+  "take": "3dff0f3799",
+  "line": "ch-v-pockej2",
+  "scene": "lights-c",
+  "recipe": "4d03be40b322",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774598,
+  "tagged": "[sarcastically] Turn on the lights yourself, if you're so smart.",
+  "createdAt": "2026-12-07T11:55:28.461Z",
+  "cut": [
+    2.26,
+    5.28
+  ],
+  "dur": 2.73,
+  "check": {
+    "asr": "Turn on the lights yourself, if you're so smart.",
+    "ok": true
+  }
+}

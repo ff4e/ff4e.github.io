@@ -1,0 +1,26 @@
+{
+  "take": "496fffcf0b",
+  "line": "ob-v-nerus",
+  "scene": "ob-v-nerus",
+  "recipe": "d2256f974395",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 276465,
+  "tagged": "[whispering] Don't interrupt. The player is thinking again...",
+  "createdAt": "2026-12-18T16:44:24.578Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.24,
+  "check": {
+    "asr": "Don't interrupt. The player is thinking again.",
+    "ok": true
+  }
+}

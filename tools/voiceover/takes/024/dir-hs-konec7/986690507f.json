@@ -1,0 +1,26 @@
+{
+  "take": "986690507f",
+  "line": "dir-hs-konec7",
+  "scene": "hints-d",
+  "recipe": "e9d257915f44",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 137517,
+  "tagged": "[proclaiming, slowly, savoring every word] think really hard about it.",
+  "createdAt": "2026-12-06T20:08:05.984Z",
+  "cut": [
+    8.37,
+    10.8
+  ],
+  "dur": 2.44,
+  "check": {
+    "asr": "Think really hard about it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "c43b0ae58e",
+  "line": "ch-v-pockej1",
+  "scene": "lights-b",
+  "recipe": "37067865b428",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 289508,
+  "tagged": "[frustrated] I can't. The dang switch fell off.",
+  "createdAt": "2026-12-07T11:55:24.281Z",
+  "cut": [
+    2.78,
+    5.68
+  ],
+  "dur": 2.9,
+  "check": {
+    "asr": "I can't! The dang switch fell off!",
+    "ok": true
+  }
+}

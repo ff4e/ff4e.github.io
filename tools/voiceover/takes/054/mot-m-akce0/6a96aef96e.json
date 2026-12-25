@@ -1,0 +1,26 @@
+{
+  "take": "6a96aef96e",
+  "line": "mot-m-akce0",
+  "scene": "tech-a",
+  "recipe": "13de69d53ab4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471596,
+  "tagged": "[wistfully] It's a shame none of these technical marvels around us work anymore.",
+  "createdAt": "2026-12-07T11:52:40.594Z",
+  "cut": [
+    0,
+    4.36
+  ],
+  "dur": 4.31,
+  "check": {
+    "asr": "It's a shame none of these technical marvels around us work anymore.",
+    "ok": true
+  }
+}

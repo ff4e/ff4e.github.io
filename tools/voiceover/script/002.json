@@ -1,0 +1,633 @@
+{
+  "room": 2,
+  "name": "KUFRIK",
+  "lines": {
+    "KD-uvod": {
+      "speaker": "fdto-boss",
+      "cz": "Dobrý den, ryby. Tentokrát jde o záležitost mimořádného významu, proto se obracíme na vás jako na naše nejschopnější agenty pod vodou.",
+      "text": "Good morning, fish. This is an affair of the gravest importance and so we have chosen you, our ablest underwater agents.",
+      "tagged": "[gravely] Good morning, fish. This is an affair of the GRAVEST importance and so we have chosen you, our ablest underwater agents.",
+      "czSec": 10.8,
+      "note": "Czech: low for him (z -0.9), wide range, measured pauses: a solemn opening"
+    },
+    "KD-ufo": {
+      "speaker": "fdto-boss",
+      "cz": "Informátorům naší Fakt Děsně Tajné Organizace se podařilo získat několik amatérských záběrů mimozemského objektu, který se zřítil někam do vaší oblasti. Vaším úkolem, pokud ho přijmete, bude UFO najít a získat informace o principech a konstrukci mezihvězdného pohonu.",
+      "text": "Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
+      "tagged": "[crisp, official] Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
+      "czSec": 19.92,
+      "note": "Czech: brisk (rate z +0.9), even pitch: the official part of the briefing"
+    },
+    "KD-mesto": {
+      "speaker": "fdto-boss",
+      "cz": "Zároveň zkuste pohnout s našimi starými nevyřešenými případy. Především jsou to nejasnosti kolem potopení dávného mýtického města, shodou okolností v téže oblasti.",
+      "text": "You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
+      "tagged": "[briskly] You should also try to make progress on our old unsolved cases. First, look into the sinking of an ancient mythical city. It happens to be in the same area.",
+      "czSec": 12,
+      "note": "Czech: fastest of his lines (rate z +1.5), a little louder: businesslike"
+    },
+    "KD-bermudy": {
+      "speaker": "fdto-boss",
+      "cz": "S tím může souviset i záhada Bermudského trojúhelníku. Zjistěte, proč se v něm už po léta ztrácejí lodě a letadla.",
+      "text": "This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
+      "tagged": "[intrigued] This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
+      "czSec": 9.75,
+      "note": "Czech: slower (rate z -0.4), louder: lingers on the mystery"
+    },
+    "KD-silver": {
+      "speaker": "fdto-boss",
+      "cz": "Navíc jedna ze ztracených lodí údajně patřila legendárnímu kapitánu Silverovi. Kolem tohoto slavného piráta je stále mnoho nejasností. Nás především zajímá mapa místa, kam zakopal své poklady.",
+      "text": "One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
+      "tagged": "[with relish] One of the lost ships is rumored to have belonged to the legendary Captain Silver. Much about this famous pirate is still a mystery. What interests us most is the map showing where he buried his treasure.",
+      "czSec": 14.37,
+      "note": "Czech: loud (z +1), fast (rate z +1.3): enjoys the pirate story"
+    },
+    "KD-pocitac": {
+      "speaker": "fdto-boss",
+      "cz": "Jedním z nejdůležitějších úkolů je najít počítač, který v hlubinách ukryla nejmenovaná zločinná organizace. Obsahuje údaje o projektu, který by mohl změnit celý svět.",
+      "text": "One of your most important tasks is to find the computer hidden in the deep by a certain criminal organization. It contains data about a project which could change the entire world.",
+      "tagged": "[emphatically] One of your MOST important tasks is to find the computer hidden in the deep by a certain criminal organization. It contains data about a project which could change the ENTIRE world.",
+      "czSec": 12.86,
+      "note": "Czech: widest range (16.5 st, z +1.8), louder: pressing the importance"
+    },
+    "KD-zelva": {
+      "speaker": "fdto-boss",
+      "cz": "Také je třeba zajistit tajemnou želvu, želvu korálovou, jež uprchla z nápravně výchovné laboratoře FDTO. Není ozbrojena, ale zřejmě má telepatické schopnosti.",
+      "text": "You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
+      "tagged": "[deadpan] You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
+      "czSec": 13.33,
+      "note": "Czech: higher (z +0.9), wide range, slower, short pauses: absurd detail read with a straight face"
+    },
+    "KD-elektr": {
+      "speaker": "fdto-boss",
+      "cz": "Byli jsme upozorněni, že jistá jaderná elektrárna se zbavuje radiaktivního odpadu nelegálním způsobem. Prověřte to.",
+      "text": "We have been notified that a certain nuclear power plant has been dumping its radioactive waste illegally. Check it out.",
+      "tagged": "[stern] We have been notified that a certain nuclear power plant has been dumping its radioactive waste illegally. Check it out.",
+      "czSec": 10.59,
+      "note": "Czech: high (z +0.9), narrow range (z -1.2), slower: clipped, stern"
+    },
+    "KD-gral": {
+      "speaker": "fdto-boss",
+      "cz": "A také nezapomeňte najít svatý grál.",
+      "text": "And don't forget to find the holy grail.",
+      "tagged": "[stern] AND don't forget to find the holy grail.",
+      "czSec": 3.76,
+      "note": "Czech: highest (z +1.7), narrowest range (z -2), slow: a throwaway afterthought. \"[offhand] And don't\" lost the \"And\" in 3/3 takes, \"And...\" came out as \"Eh\": AND in caps | 2026-11-21 studio: tags \"[as an afterthought] AND don't forget to find the holy grail.\" -> \"[stern] AND don't forget to find the holy grail.\" | 2026-11-21 studio: tags \"[stern] AND don't forget to find the holy grail.\" -> \"[stern] AND don't forget to find the holy grail.\""
+    },
+    "KD-zaver": {
+      "speaker": "fdto-boss",
+      "cz": "A jako vždy: Bude-li někdo z vašeho týmu uvězněn či zabit, Altar se od všeho distancuje a místnost bude restartována.",
+      "text": "And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
+      "tagged": "[dryly] And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
+      "czSec": 10.33,
+      "note": "Czech: low (z -0.9), quiet (z -1.7), even pauses: the routine disclaimer, dry"
+    },
+    "KD-znici": {
+      "speaker": "fdto-boss",
+      "cz": "Tento disk se zničí za pět sekund.",
+      "text": "This disk will self-destruct in five seconds.",
+      "tagged": "[low, ominous] This disk will self-destruct in five seconds.",
+      "czSec": 2.94,
+      "note": "Czech: very low (z -2.2), very quiet (z -2.2), slow: the ominous sign-off"
+    },
+    "kuf-m-je": {
+      "speaker": "small",
+      "cz": "Jé, už zase...",
+      "text": "Oh no, not again...",
+      "tagged": "[groans] Oh no, not again...",
+      "czSec": 2.6,
+      "note": "Czech: very slow (rate z -3.1), narrow range, loud: a drawn-out groan",
+      "gainDb": 3
+    },
+    "kuf-v-noco": {
+      "speaker": "big",
+      "cz": "No, co naděláme.",
+      "text": "Well, there's nothing we can do about it.",
+      "tagged": "[flatly] Well, there's nothing we can do about it.",
+      "czSec": 2.02,
+      "note": "Czech: low (z -1.4), narrow range (z -1.9), slow: flat, resigned"
+    },
+    "kuf-v-hod": {
+      "speaker": "big",
+      "cz": "Hodíme to dolů a podíváme se na to.",
+      "text": "Let's push it down so we can take a look at it.",
+      "tagged": "[briskly] Let's push it down so we can take a look at it.",
+      "czSec": 2.55,
+      "note": "Czech: very fast (rate z +2.3), wide range: practical, gets on with it"
+    },
+    "kuf-v-doprace": {
+      "speaker": "big",
+      "cz": "Tak, pusťme se do práce.",
+      "text": "Well, let's get to work.",
+      "tagged": "[upbeat] Well... let's get to work.",
+      "czSec": 2.39,
+      "note": "Czech: higher (z +0.9), pause after the first word: rolling up his sleeves"
+    },
+    "kuf-v-dotoho": {
+      "speaker": "big",
+      "cz": "Tak, a teď už se do toho konečně pustíme.",
+      "text": "So, now we can finally get started.",
+      "tagged": "[upbeat] So, now we can FINALLY get started.",
+      "czSec": 2.98,
+      "note": "Czech: very quiet (z -2.2), fast: relieved, half to himself | 2026-11-21 studio: tags \"[quietly] So, now we can FINALLY get started.\" -> \"[enthusiastic] So, now we can FINALLY get started.\" | 2026-11-21 studio: tags \"[enthusiastic] So, now we can FINALLY get started.\" -> \"[upbeat] So, now we can FINALLY get started.\""
+    },
+    "kuf-m-ven": {
+      "speaker": "small",
+      "cz": "Naším prvním úkolem bude dostat se ven z místnosti.",
+      "text": "Our first task is to get out of this room.",
+      "tagged": "[enthusiastic] Our first task is to get OUT of this room.",
+      "czSec": 3.47,
+      "note": "Czech: very wide range (25.8 st, z +1.9), loud: keen"
+    },
+    "kuf-v-ukol": {
+      "speaker": "big",
+      "cz": "To bude ostatně naším úkolem ve všech místnostech.",
+      "text": "That'll be our task in every other room too, by the way.",
+      "tagged": "[dryly] That'll be our task in EVERY other room too, by the way.",
+      "czSec": 3.44,
+      "note": "Czech: higher, brisk: a dry aside"
+    },
+    "kuf-v-jeste": {
+      "speaker": "big",
+      "cz": "Nepodíváme se na to ještě jednou?",
+      "text": "Should we watch it again?",
+      "tagged": "[casually] Should we watch it again?",
+      "czSec": 2.59,
+      "note": "Czech: narrow range (z -1.6), quieter: a casual suggestion"
+    },
+    "kuf-m-disk": {
+      "speaker": "small",
+      "cz": "Jak? Disk se zničil.",
+      "text": "How? The disk self-destructed.",
+      "tagged": "[sarcastic] How? The disk self-destructed.",
+      "czSec": 2.52,
+      "note": "Czech: high (z +1.5), very slow (rate z -2.5), quiet: sarcastic"
+    },
+    "kuf-v-restart": {
+      "speaker": "big",
+      "cz": "Mohli bychom místnost restartovat.",
+      "text": "We could restart the level.",
+      "tagged": "[deadpan] We could restart the level.",
+      "czSec": 2.75,
+      "note": "Czech: narrow range (z -1.4), slower: deadpan"
+    },
+    "kuf-m-pravda": {
+      "speaker": "small",
+      "cz": "To je pravda...",
+      "text": "That's true...",
+      "tagged": "[grudgingly] That's true...",
+      "czSec": 1.38,
+      "note": "Czech: low for her (z -1.7), quiet: conceding",
+      "gainDb": 3
+    },
+    "kuf-m-dodilny": {
+      "speaker": "small",
+      "cz": "Pojď, vezmeme hráče do dílny a ukážeme mu pravidla bezpečnosti práce.",
+      "text": "Come on, let's take the player into the workshop and show them the safety rules.",
+      "tagged": "[upbeat] Come on, let's take the player into the workshop and show them the safety rules.",
+      "czSec": 5.02,
+      "note": "Czech: loud (z +1.4), quick: keen to move on | 2026-11-22 studio: tags \"[eagerly] Come on, let's take the player into the workshop and show him the work safety regulations.\" -> \"[upbeat] Come on, let's take the player into the workshop and show him the work safety regulations.\""
+    },
+    "kuf-v-napad": {
+      "speaker": "big",
+      "cz": "Dobrý nápad.",
+      "text": "Good idea.",
+      "tagged": "[approvingly] Good idea.",
+      "czSec": 1.59,
+      "note": "Czech: high for him (z +1.5), loud: approving"
+    },
+    "kuf-m-nezvednu": {
+      "speaker": "small",
+      "cz": "Já to nenadzvednu, zkus to ty.",
+      "text": "I can't lift it. Can you give it a try?",
+      "tagged": "[straining] I can't lift it. Can you give it a try?",
+      "czSec": 2.12,
+      "note": "Czech: loud (z +1.6), narrow range: straining, then asks"
+    },
+    "kuf-m-kousek": {
+      "speaker": "small",
+      "cz": "Ještě kousek, ať pod tebou můžu projet.",
+      "text": "Just a little bit higher so I can swim underneath you.",
+      "tagged": "[coaxing] Just a little bit higher so I can swim underneath you.",
+      "czSec": 3.39,
+      "note": "Czech: very high (z +2.9), quiet, narrow: coaxing"
+    },
+    "help1": {
+      "speaker": "small",
+      "cz": "Teď na nic nesahej, jen se dívej. Ukážeme ti, co bys s námi neměl dělat a co dělat umíme.",
+      "text": "For now, don't touch anything. Just watch. We'll show you what not to do with us, and what we can do.",
+      "tagged": "[friendly] For now, don't touch anything. Just watch. We'll show you what not to do with us, and what we can do.",
+      "czSec": 6.69,
+      "note": "Czech: even, no pauses. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
+    },
+    "help2": {
+      "speaker": "big",
+      "cz": "Než vstoupíme do dílny, uložíme si pozici - dělá se to klávesou F2.",
+      "text": "Before we go into the workshop, let's save the game. Just press F2.",
+      "tagged": "[matter-of-fact] Before we go into the workshop, let's save the game. Just press F2.",
+      "czSec": 6.55,
+      "note": "Czech: slow (rate z -1.1), pause before the key. Locked; plenty of time"
+    },
+    "help3": {
+      "speaker": "small",
+      "cz": "Nejprve ti ukážeme, co nám ubližuje.",
+      "text": "First we'll show you what can hurt us.",
+      "tagged": "[cheerfully] First we'll show you what can hurt us.",
+      "czSec": 3.23,
+      "note": "Czech: wide range (19 st): a cheerful announcement. Locked; enough time"
+    },
+    "help4": {
+      "speaker": "big",
+      "cz": "Já budu dělat figuranta.",
+      "text": "I'll volunteer to be the dummy.",
+      "tagged": "[gallantly] I'll volunteer to be the dummy.",
+      "czSec": 2.29,
+      "note": "Czech: very high for him (z +2.2), loud: mock-heroic. Locked 2.29 s"
+    },
+    "help5": {
+      "speaker": "small",
+      "cz": "Především bychom na sebe neměli házet předměty.",
+      "text": "First of all, we shouldn't drop things on each other.",
+      "tagged": "[calmly] First of all, we shouldn't drop things on each other.",
+      "czSec": 3.49,
+      "note": "Czech: quiet, even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock.",
+      "gainDb": 3
+    },
+    "help6": {
+      "speaker": "small",
+      "cz": "Stejně tak nesmíme podklesnout pod předmětem, který neseme - spadnul by na nás.",
+      "text": "We also can't swim downwards when carrying an object, because it would fall on us.",
+      "tagged": "[explaining] We also can't swim downwards when carrying an object, because it would fall on us.",
+      "czSec": 5.41,
+      "note": "Czech: even, a short pause. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+    },
+    "help7": {
+      "speaker": "big",
+      "cz": "Nyní začínáme znovu - můžeme však nahrát uloženou pozici klávesou F3.",
+      "text": "Now we can start again, or press F3 to load the saved game.",
+      "tagged": "[matter-of-fact] Now we can start again, or press F3 to load the saved game.",
+      "czSec": 6.34,
+      "note": "Czech: louder, pause at the dash. Locked; enough time"
+    },
+    "help8": {
+      "speaker": "big",
+      "cz": "Tak, a jsme na místě, kde jsme hru ukládali.",
+      "text": "And now we're back where we last saved the game.",
+      "tagged": "[matter-of-fact] And now we're back where we last saved the game.",
+      "czSec": 3.45,
+      "note": "Czech: narrow range, slower. Locked 3.45 s"
+    },
+    "help9": {
+      "speaker": "small",
+      "cz": "Další věc, kterou nesmíme dělat, je posunovat si předmět po hřbetě.",
+      "text": "Another thing we mustn't do is push objects along each other's backs.",
+      "tagged": "[warning] Another thing we mustn't do is push objects along each other's backs.",
+      "czSec": 5.09,
+      "note": "Czech: wide range (20 st): a warning. Locked; enough time"
+    },
+    "help10": {
+      "speaker": "small",
+      "cz": "Některé předměty mají takový tvar, že bych je mohla zároveň držet i posouvat - ale to také nesmím.",
+      "text": "Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
+      "tagged": "[a little quicker] Some objects are shaped so we could hold them and push them at the same time. But we're not allowed to do that either.",
+      "czSec": 6.48,
+      "note": "Czech: fast (rate z +1.3), so a slight lift in pace, not a rush. 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
+    },
+    "help11": {
+      "speaker": "big",
+      "cz": "Znovu nahrajeme pozici klávesou F3.",
+      "text": "We'll load the saved game again by pressing the F3 key.",
+      "tagged": "[firmly] We'll load the saved game again by pressing the F3 key.",
+      "czSec": 3.65,
+      "note": "Czech: loud, slow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+    },
+    "help12": {
+      "speaker": "small",
+      "cz": "Nesmíme ani přihazovat předměty na hromádku, kterou někdo z nás drží.",
+      "text": "We also can't drop additional objects on a pile that one of us is carrying.",
+      "tagged": "[calmly] We also can't drop additional objects on a pile that one of us is carrying.",
+      "czSec": 5.09,
+      "note": "Czech: quiet, narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+    },
+    "help13": {
+      "speaker": "small",
+      "cz": "A já, na rozdíl od většího kamaráda, nejen že nepohnu s ocelovými předměty, ale nesmím je ani držet.",
+      "text": "And unlike my bigger partner, I can't move or even carry steel objects.",
+      "tagged": "[explaining] And unlike my bigger partner, I can't move or even carry steel objects.",
+      "czSec": 7.22,
+      "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time | 2026-11-22 studio: tags \"[pouting] And unlike my bigger partner, I can't move or even carry steel objects.\" -> \"[explaining] And unlike my bigger partner, I can't move or even carry steel objects.\""
+    },
+    "help14": {
+      "speaker": "big",
+      "cz": "Naposledy jsme nahráli pozici. Teď ti ukážeme, co dělat umíme.",
+      "text": "That's the last time we'll load our saved game. Now we'll show you what we can do.",
+      "tagged": "[matter-of-fact] That's the last time we'll load our saved game. Now we'll show you what we can do.",
+      "czSec": 5.32,
+      "note": "Czech: pause between the sentences. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+    },
+    "help15": {
+      "speaker": "small",
+      "cz": "Předmět můžeme vždy zvedat a zase pouštět.",
+      "text": "We can always pick up objects and then let them fall.",
+      "tagged": "[explaining] We can always pick up objects and then let them fall.",
+      "czSec": 3.18,
+      "note": "Czech: quiet (z -1.5), narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock. | 2026-11-22 studio: tags \"[softly] We can always pick up objects and then let them fall.\" -> \"[explaining] We can always pick up objects and then let them fall.\""
+    },
+    "help16": {
+      "speaker": "small",
+      "cz": "Pokud se těsně před tím, než by nás měl zamáčknout, někde zachytí, můžeme ho i posouvat jedna po druhé...",
+      "text": "If something catches the object just before it crushes us, we can push it along each other's backs...",
+      "tagged": "[explaining] If something catches the object just before it crushes us, we can push it along each other's backs...",
+      "czSec": 7.76,
+      "note": "Czech: very wide range (25 st), trails off into help17. Locked; enough time"
+    },
+    "help17": {
+      "speaker": "small",
+      "cz": "... a dokonce ho na sebe pouštět.",
+      "text": "... and even drop it on each other.",
+      "tagged": "[lively] ... and even drop it on each other.",
+      "czSec": 2.04,
+      "note": "Czech: fast (rate z +1.4), wide range; continues help16, so the leading ... stays. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
+    },
+    "help18": {
+      "speaker": "small",
+      "cz": "To mohu udělat i sama... podklesnu pod ním... a nebo jej nasunu támhle na tu polici.",
+      "text": "I can even do this alone... swim down and let the support catch it... or push it onto that ledge.",
+      "tagged": "[playfully] I can even do this alone... swim down and let the support catch it... or push it onto that ledge.",
+      "czSec": 5.64,
+      "note": "Czech: high (z +1.9), no pauses: the '...' are commas in the tags. Locked 5.64 s"
+    },
+    "help19": {
+      "speaker": "small",
+      "cz": "Také můžeme posouvat předmět po jiném předmětu, který držíme, ne však přímo po zádech.",
+      "text": "We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
+      "tagged": "[explaining] We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
+      "czSec": 6.29,
+      "note": "Czech: wide range. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
+    },
+    "help20": {
+      "speaker": "big",
+      "cz": "Můžeme také pod předmětem volně proplouvat a předávat si jej.",
+      "text": "We can also swim freely under an object we're holding and pass it to the other fish.",
+      "tagged": "[matter-of-fact] We can also swim freely under an object we're holding and pass it to the other fish.",
+      "czSec": 5.02,
+      "note": "Czech: even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+    },
+    "help21": {
+      "speaker": "small",
+      "cz": "A pokud předmět hned spadne, můžeme ho jedna z druhé shodit.",
+      "text": "And we can push an object off the other fish's back, as long as it falls right away.",
+      "tagged": "[animated] And we can push an object off the other fish's back, as long as it falls right away.",
+      "czSec": 4.46,
+      "note": "Czech: very wide range (24 st). 2026-11-21: rush tag \"[rapidly]\" removed — it only served the dropped length lock."
+    },
+    "help22": {
+      "speaker": "big",
+      "cz": "Tak, to by asi bylo z pravidel všechno. Chceš-li vědět více, stiskni F1 a přečti si návod.",
+      "text": "That's about it for the rules. If you want to know more, press F1 and read the help section.",
+      "tagged": "[dryly] That's about it for the rules. If you want to know more, press F1 and read the help section.",
+      "czSec": 8.5,
+      "note": "Czech: slow (rate z -1.1), pauses. Locked; plenty of time"
+    },
+    "help23": {
+      "speaker": "small",
+      "cz": "Já bych to ještě shrnula. Předměty můžeme beztrestně pouze zvedat, pouštět, posouvat po pevné podložce, na něco je nasouvat nebo je ze sebe shazovat.",
+      "text": "In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
+      "tagged": "[summing up] In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
+      "czSec": 11.7,
+      "note": "Czech: even, a pause at each comma. Locked 11.7 s; enough time"
+    }
+  },
+  "scenes": [
+    {
+      "id": "briefing-1",
+      "lines": [
+        "KD-uvod",
+        "KD-ufo",
+        "KD-mesto",
+        "KD-bermudy"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/intro/kufrDemo.ts — caption order from public/data/Intro/script.txt; the cutscene waits for each line to end, so the delays are nominal"
+    },
+    {
+      "id": "briefing-2",
+      "lines": [
+        "KD-silver",
+        "KD-pocitac",
+        "KD-zelva",
+        "KD-elektr"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/intro/kufrDemo.ts — caption order from public/data/Intro/script.txt; the cutscene waits for each line to end, so the delays are nominal"
+    },
+    {
+      "id": "briefing-3",
+      "lines": [
+        "KD-gral",
+        "KD-zaver",
+        "KD-znici"
+      ],
+      "delays": [
+        10,
+        10,
+        10
+      ],
+      "source": "src/intro/kufrDemo.ts — caption order from public/data/Intro/script.txt; the cutscene waits for each line to end, so the delays are nominal"
+    },
+    {
+      "id": "start",
+      "lines": [
+        "kuf-m-je",
+        "kuf-v-noco",
+        "kuf-v-hod"
+      ],
+      "delays": [
+        6,
+        4,
+        9
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks); first attempt"
+    },
+    {
+      "id": "to-work",
+      "lines": [
+        "kuf-v-doprace",
+        "kuf-m-ven",
+        "kuf-v-ukol"
+      ],
+      "delays": [
+        10,
+        5,
+        0
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks); first attempt opener"
+    },
+    {
+      "id": "to-work-2",
+      "lines": [
+        "kuf-v-dotoho",
+        "kuf-m-ven",
+        "kuf-v-ukol"
+      ],
+      "delays": [
+        10,
+        5,
+        0
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks); opener on the second attempt (or at random later)"
+    },
+    {
+      "id": "again",
+      "lines": [
+        "kuf-v-jeste",
+        "kuf-m-disk",
+        "kuf-v-restart",
+        "kuf-m-pravda"
+      ],
+      "delays": [
+        20,
+        2,
+        6,
+        3
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks)"
+    },
+    {
+      "id": "workshop",
+      "lines": [
+        "kuf-m-dodilny",
+        "kuf-v-napad"
+      ],
+      "delays": [
+        30,
+        5
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks)"
+    },
+    {
+      "id": "cant-lift",
+      "lines": [
+        "kuf-m-nezvednu"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks)"
+    },
+    {
+      "id": "higher",
+      "lines": [
+        "kuf-m-kousek"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/kufrik.ts — addm/addv delays (80 ms ticks)"
+    },
+    {
+      "id": "demo-1",
+      "lines": [
+        "help1",
+        "help2",
+        "help3",
+        "help4"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "demo-2",
+      "lines": [
+        "help5",
+        "help6",
+        "help7",
+        "help8"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "demo-3",
+      "lines": [
+        "help9",
+        "help10",
+        "help11",
+        "help12"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "demo-4",
+      "lines": [
+        "help13",
+        "help14",
+        "help15",
+        "help16"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "demo-5",
+      "lines": [
+        "help17",
+        "help18",
+        "help19",
+        "help20"
+      ],
+      "delays": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "demo-6",
+      "lines": [
+        "help21",
+        "help22",
+        "help23"
+      ],
+      "delays": [
+        10,
+        10,
+        10
+      ],
+      "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    }
+  ]
+}

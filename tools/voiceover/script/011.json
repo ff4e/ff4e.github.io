@@ -1,0 +1,363 @@
+{
+  "room": 11,
+  "name": "DEUTSCHE",
+  "lines": {
+    "deu-m-valka": {
+      "speaker": "small",
+      "cz": "Válka pokračuje i v hlubinách.",
+      "text": "The war goes on even here, on the ocean floor.",
+      "tagged": "[wistfully] The war goes on even here, on the ocean floor.",
+      "czSec": 2.39,
+      "note": "Czech: wide range (z +1.4), quiet: a wistful look at the wreck",
+      "gainDb": 2
+    },
+    "deu-v-nepratelstvi": {
+      "speaker": "big",
+      "cz": "Nepřátelství nikdy neutichne.",
+      "text": "The hostility will never ebb.",
+      "tagged": "[dryly] The hostility will never ebb.",
+      "czSec": 2.43,
+      "note": "Czech: low-ish, narrow range: a dry, mock-solemn reply"
+    },
+    "deu-m-bojovat": {
+      "speaker": "small",
+      "cz": "Budou bojovat až do posledního... papouška.",
+      "text": "They will fight to the last... parrot.",
+      "tagged": "[mock-solemn] They will fight to the last... parrot.",
+      "czSec": 3.81,
+      "note": "Czech: loud (z +1.3), fast, a pause before papouška: a mock-solemn joke with the beat before the punchline",
+      "gainDb": 3
+    },
+    "deu-v-losa": {
+      "speaker": "big",
+      "cz": "A losa.",
+      "text": "And elk.",
+      "tagged": "[dryly] And elk.",
+      "czSec": 0.99,
+      "note": "Czech: very short and quiet, unvoiced: a dry aside completing her joke"
+    },
+    "deu-m-zvlastni": {
+      "speaker": "small",
+      "cz": "To je zvláštní. Myslela jsem, že losové žijí jen ve Švédsku.",
+      "text": "Now, this is strange. I thought that elk only live in Sweden.",
+      "tagged": "[puzzled] Now, this is strange. I thought that elk only live in Sweden.",
+      "czSec": 4.44,
+      "note": "Czech: low for her (z -1.4), a pause after the first sentence: puzzled"
+    },
+    "deu-v-slysel": {
+      "speaker": "big",
+      "cz": "Taky jsem slyšel, že tam hryžou turisty.",
+      "text": "Yes. I've also heard that they bite tourists there.",
+      "tagged": "[deadpan] Yes. I've also heard that they bite tourists there.",
+      "czSec": 2.56,
+      "note": "Czech: high for him (z +1.4), wide range: playing along, deadpan"
+    },
+    "deu-l-los": {
+      "speaker": "elk",
+      "cz": "Ja ruskij los.",
+      "text": "Ya rusky los.",
+      "tagged": "[mumbling] Ya rusky los.",
+      "czSec": 2.33,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: low for him (z -1), quiet: the elk corrects the fish under his breath — a Russian elk, not a Swedish one"
+    },
+    "deu-v-radsi": {
+      "speaker": "big",
+      "cz": "Toho losa bych měl mnohem radši, kdyby tu tolik nepřekážel.",
+      "text": "I'd like this elk a lot better if it weren't in our way.",
+      "tagged": "[a little annoyed] I'd like this elk a lot better if it weren't in our way.",
+      "czSec": 3.83,
+      "note": "Czech: fast (z +1.4), loud (z +1.3): mildly annoyed with the elk"
+    },
+    "deu-l-pozalsta": {
+      "speaker": "elk",
+      "cz": "Požalsta, izvinitě.",
+      "text": "Pozhalsta, izvinitye.",
+      "tagged": "[apologetically] Pozhalsta, izvinitye.",
+      "czSec": 4.16,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: his lowest (z -1.8), narrow range, quiet: excusing himself for blocking the way"
+    },
+    "deu-p-schnell": {
+      "speaker": "parrot",
+      "cz": "Schnell, schnell.",
+      "text": "Schnell, schnell.",
+      "tagged": "[impatiently] Schnell, schnell.",
+      "czSec": 1.93,
+      "unchecked": "German",
+      "note": "Czech: high (z +1.3), slow and drawn out: hurrying the elk along"
+    },
+    "deu-p-los": {
+      "speaker": "parrot",
+      "cz": "Was is den los?",
+      "text": "Was is den los?",
+      "tagged": "[sharply] Was is den los?",
+      "czSec": 1.68,
+      "unchecked": "German",
+      "note": "Czech: rasping, unvoiced: a sharp question (los = what's up, and elk in Russian)"
+    },
+    "deu-l-los0": {
+      "speaker": "elk",
+      "cz": "Ja los!",
+      "text": "Ja los!",
+      "tagged": "[proudly] Ja los!",
+      "czSec": 2.09,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: high for him (z +0.9), widest range (z +2.3), slow: answers the parrot's los with his own — I am the elk!"
+    },
+    "deu-l-los1": {
+      "speaker": "elk",
+      "cz": "Čto slučilos?",
+      "text": "Chto sluchilos?",
+      "tagged": "[drowsily] Chto sluchilos?",
+      "czSec": 2.43,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: quietest of his (z -1.9), wide range: woken up — what happened?"
+    },
+    "deu-p-jawohl": {
+      "speaker": "parrot",
+      "cz": "Jawohl, mein Herr!",
+      "text": "Jawohl, mein Herr!",
+      "tagged": "[crisply] Jawohl, mein Herr!",
+      "czSec": 1.6,
+      "unchecked": "German",
+      "note": "Czech: loud (z +1.4), fast: snapping to attention"
+    },
+    "deu-p-stimmt": {
+      "speaker": "parrot",
+      "cz": "Das stimmt, mein Herr!",
+      "text": "Das stimmt, mein Herr!",
+      "tagged": "[eagerly] Das stimmt, mein Herr!",
+      "czSec": 1.86,
+      "unchecked": "German",
+      "note": "Czech: mid loudness, raspy: eager agreement"
+    },
+    "deu-p-streng": {
+      "speaker": "parrot",
+      "cz": "Streng geheim!",
+      "text": "Streng geheim!",
+      "tagged": "[whispering] Streng geheim!",
+      "czSec": 1.71,
+      "unchecked": "German",
+      "note": "Czech: by far his quietest (z -2.1): top secret, whispered"
+    },
+    "deu-p-ordnung": {
+      "speaker": "parrot",
+      "cz": "Das ist ein Ordnung, Herr Oberleitnant!",
+      "text": "Das ist ein Ordnung, Herr Oberleitnant!",
+      "tagged": "[crisply] Das ist ein Ordnung, Herr Oberleitnant!",
+      "czSec": 2.72,
+      "unchecked": "German",
+      "note": "Czech: fast (z +1.2), loud-ish: a crisp report"
+    },
+    "deu-p-skoll": {
+      "speaker": "parrot",
+      "cz": "Skoll!",
+      "text": "Skoll!",
+      "tagged": "[cheerfully] Skoll!",
+      "czSec": 1.47,
+      "unchecked": "German",
+      "note": "Czech: slow, drawn out: a toast"
+    },
+    "deu-p-trinken0": {
+      "speaker": "parrot",
+      "cz": "Guten Morgen, mein Herr! Wollen Sie noch ein Tee haben?",
+      "text": "Guten Morgen, mein Herr! Wollen Sie noch ein Tee haben?",
+      "tagged": "[obligingly] Guten Morgen, mein Herr! Wollen Sie noch ein Tee haben?",
+      "czSec": 3.88,
+      "unchecked": "German",
+      "note": "Czech: low for him (z -1.1), wide range (z +1.6), a pause: the obliging orderly with the tea"
+    },
+    "deu-p-trinken1": {
+      "speaker": "parrot",
+      "cz": "Guten Tag, mein Herr! Wollen Sie etwas zum trinken?",
+      "text": "Guten Tag, mein Herr! Wollen Sie etwas zum trinken?",
+      "tagged": "[obligingly] Guten Tag, mein Herr! Wollen Sie etwas zum trinken?",
+      "czSec": 3.67,
+      "unchecked": "German",
+      "note": "Czech: low-ish, fastish: offering a drink"
+    },
+    "deu-l-ja": {
+      "speaker": "elk",
+      "cz": "Ja los...",
+      "text": "Ya los...",
+      "tagged": "[drowsily] Ya los...",
+      "czSec": 2.86,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: very slow (z -1.9): drawled, half asleep"
+    },
+    "deu-l-neznaju": {
+      "speaker": "elk",
+      "cz": "Ja ničevo neznaju.",
+      "text": "Ya nichevo nyeznayu.",
+      "tagged": "[defensively] Ya nichevo nyeznayu.",
+      "czSec": 3.94,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: loud (z +1.5), fastish for him: I know nothing"
+    },
+    "deu-l-nesmotrel": {
+      "speaker": "elk",
+      "cz": "Ja ničevo nesmotrel.",
+      "text": "Ya nichevo nyesmotrel.",
+      "tagged": "[evasively] Ya nichevo nyesmotrel.",
+      "czSec": 4.11,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: mid, plain: I saw nothing"
+    },
+    "deu-l-zivjot": {
+      "speaker": "elk",
+      "cz": "Pusť živjot mogučij Sovětskij Sojuz!",
+      "text": "Pustye zhivyot moguchy Sovietsky Soyuz!",
+      "tagged": "[solemnly] Pustye zhivyot moguchy Sovietsky Soyuz!",
+      "czSec": 7.13,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: low-ish, narrow range, slow and long (7 s): a solemn slogan"
+    },
+    "deu-l-necital": {
+      "speaker": "elk",
+      "cz": "Ja ničevo nečital.",
+      "text": "Ja nichego nechital.",
+      "tagged": "[innocently] Ja nichego nechital.",
+      "czSec": 5.55,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: slow, loud-ish: I read nothing"
+    },
+    "deu-l-tovarisci": {
+      "speaker": "elk",
+      "cz": "Tovarišči, braťja i sestri, dorogije druzja...",
+      "text": "Tovarishchi, bratya i sestri, dorogiye druzya...",
+      "tagged": "[like an orator] Tovarishchi, bratya i sestri, dorogiye druzya...",
+      "czSec": 14.95,
+      "unchecked": "transliterated Russian",
+      "note": "Czech: his highest (z +1.6), very slow with long pauses (15 s): the opening of a grand speech"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "deu-m-valka",
+        "deu-v-nepratelstvi",
+        "deu-m-bojovat",
+        "deu-v-losa"
+      ],
+      "delays": [
+        20,
+        10,
+        15,
+        3
+      ],
+      "source": "src/rooms/deutsche.ts — room_uvod: adddel(10+random(20)), addm(0, valka), addv(10, nepratelstvi); on the first attempt also addm(random(20)+5, bojovat), addv(3, losa)"
+    },
+    {
+      "id": "elk-blocking",
+      "lines": [
+        "deu-v-radsi",
+        "deu-l-pozalsta",
+        "deu-p-schnell"
+      ],
+      "delays": [
+        10,
+        10,
+        0
+      ],
+      "source": "src/rooms/deutsche.ts — room_olosech (small fish near the elk, 3%), variant 1: addv(10, radsi), addd(random(10)+5, l-pozalsta), addd(0, p-schnell)"
+    },
+    {
+      "id": "elk-sweden",
+      "lines": [
+        "deu-m-zvlastni",
+        "deu-v-slysel",
+        "deu-l-los"
+      ],
+      "delays": [
+        10,
+        8,
+        10
+      ],
+      "source": "src/rooms/deutsche.ts — room_olosech variant 2: addm(10, zvlastni), addv(8, slysel), addd(10, l-los)"
+    },
+    {
+      "id": "los-a",
+      "lines": [
+        "deu-p-los",
+        "deu-l-los0"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter (every random(300) + 30 per line so far): addd(20, p-los), addd(random(20)+5, l-los + random(2))"
+    },
+    {
+      "id": "los-b",
+      "lines": [
+        "deu-p-los",
+        "deu-l-los1"
+      ],
+      "delays": [
+        20,
+        15
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter: the other elk answer"
+    },
+    {
+      "id": "parrot-a",
+      "lines": [
+        "deu-p-trinken0",
+        "deu-p-jawohl",
+        "deu-p-stimmt"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter: the parrot's single lines, each addd(20, …) on its own trigger minutes apart (gaps 25 nominal)"
+    },
+    {
+      "id": "parrot-b",
+      "lines": [
+        "deu-p-trinken1",
+        "deu-p-streng",
+        "deu-p-ordnung",
+        "deu-p-skoll"
+      ],
+      "delays": [
+        20,
+        25,
+        25,
+        25
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter: more of the parrot's single lines, each on its own trigger (gaps 25 nominal)"
+    },
+    {
+      "id": "elk-a",
+      "lines": [
+        "deu-l-ja",
+        "deu-l-neznaju",
+        "deu-l-nesmotrel"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter: the elk's single lines, each addd(20, …) on its own trigger (gaps 25 nominal)"
+    },
+    {
+      "id": "elk-b",
+      "lines": [
+        "deu-l-zivjot",
+        "deu-l-necital",
+        "deu-l-tovarisci"
+      ],
+      "delays": [
+        20,
+        25,
+        25
+      ],
+      "source": "src/rooms/deutsche.ts — background chatter: more of the elk's single lines (zivjot and tovarisci are followed by addset(loos, 30): his animation), each on its own trigger"
+    }
+  ]
+}

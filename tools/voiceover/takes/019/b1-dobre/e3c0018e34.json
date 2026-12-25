@@ -1,0 +1,26 @@
+{
+  "take": "e3c0018e34",
+  "line": "b1-dobre",
+  "scene": "end-b2",
+  "recipe": "6b1d955b84df",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700746,
+  "tagged": "Okay!",
+  "createdAt": "2026-12-06T20:05:02.899Z",
+  "cut": [
+    4.35,
+    5.52
+  ],
+  "dur": 0.99,
+  "check": {
+    "asr": "Okay!",
+    "ok": true
+  }
+}

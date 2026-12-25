@@ -1,0 +1,26 @@
+{
+  "take": "fa1190b6e6",
+  "line": "pra-v-zavazis",
+  "scene": "soup",
+  "recipe": "252f82e58323",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135762,
+  "tagged": "[mildly annoyed] You're in my way there. Try to hide somewhere else.",
+  "createdAt": "2026-12-06T19:55:07.508Z",
+  "cut": [
+    5.86,
+    8.99
+  ],
+  "dur": 3.01,
+  "check": {
+    "asr": "You're in my way there. Try to hide somewhere else.",
+    "ok": true
+  }
+}

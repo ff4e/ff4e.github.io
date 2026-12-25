@@ -1,0 +1,26 @@
+{
+  "take": "c80587b85f",
+  "line": "vl-v-lodni",
+  "scene": "hook",
+  "recipe": "efdb902916bb",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 604280,
+  "tagged": "[explaining] This is a boat hook. It's used to pull up boats...",
+  "createdAt": "2026-12-07T11:44:36.874Z",
+  "cut": [
+    4.38,
+    7.68
+  ],
+  "dur": 3.16,
+  "check": {
+    "asr": "This is a boat hook. It's used to pull up boats.",
+    "ok": true
+  }
+}

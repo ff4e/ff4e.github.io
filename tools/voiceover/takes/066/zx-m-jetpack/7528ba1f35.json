@@ -1,0 +1,26 @@
+{
+  "take": "7528ba1f35",
+  "line": "zx-m-jetpack",
+  "scene": "jetpack",
+  "recipe": "bd058bfa9eb7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 814726,
+  "tagged": "[nostalgically] I never thought I'd be putting the jetpack together again.",
+  "createdAt": "2026-12-07T13:22:19.055Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.36,
+  "check": {
+    "asr": "I never thought I'd be putting the jetpack together again.",
+    "ok": true
+  }
+}

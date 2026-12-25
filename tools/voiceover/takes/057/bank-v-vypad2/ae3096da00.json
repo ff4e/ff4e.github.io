@@ -1,0 +1,26 @@
+{
+  "take": "ae3096da00",
+  "line": "bank-v-vypad2",
+  "scene": "look-b",
+  "recipe": "f3dc8c8c3564",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 80207,
+  "tagged": "[uneasily] You know, I'd really rather get out of here.",
+  "createdAt": "2026-12-07T11:59:29.037Z",
+  "cut": [
+    3.34,
+    6.72
+  ],
+  "dur": 3.15,
+  "check": {
+    "asr": "You know, I'd really rather get out of here.",
+    "ok": true
+  }
+}

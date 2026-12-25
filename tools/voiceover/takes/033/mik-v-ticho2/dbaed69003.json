@@ -1,0 +1,26 @@
+{
+  "take": "dbaed69003",
+  "line": "mik-v-ticho2",
+  "scene": "hush",
+  "recipe": "b8d384dca758",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50277,
+  "tagged": "[exasperated] What is it now?!",
+  "createdAt": "2026-12-06T21:34:28.568Z",
+  "cut": [
+    2.13,
+    3.76
+  ],
+  "dur": 1.52,
+  "check": {
+    "asr": "What is it now?",
+    "ok": true
+  }
+}

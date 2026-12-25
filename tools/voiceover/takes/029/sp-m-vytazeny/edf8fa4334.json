@@ -1,0 +1,26 @@
+{
+  "take": "edf8fa4334",
+  "line": "sp-m-vytazeny",
+  "scene": "intro-a",
+  "recipe": "4460ba0087b4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 459763,
+  "tagged": "[wryly] Unplugged plug.",
+  "createdAt": "2026-12-06T21:21:51.370Z",
+  "cut": [
+    8.08,
+    9.99
+  ],
+  "dur": 1.81,
+  "check": {
+    "asr": "Unplugged plug.",
+    "ok": true
+  }
+}

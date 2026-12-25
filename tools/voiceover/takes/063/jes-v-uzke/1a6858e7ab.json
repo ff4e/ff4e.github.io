@@ -1,0 +1,26 @@
+{
+  "take": "1a6858e7ab",
+  "line": "jes-v-uzke",
+  "scene": "narrow",
+  "recipe": "ef9399d236e1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 610042,
+  "tagged": "[frustrated] It's too narrow for me. You have to do it on your own down there.",
+  "createdAt": "2026-12-07T13:17:05.028Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 4.11,
+  "check": {
+    "asr": "It's too narrow for me. You have to do it on your own down there.",
+    "ok": true
+  }
+}

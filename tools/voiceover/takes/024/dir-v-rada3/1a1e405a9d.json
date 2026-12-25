@@ -1,0 +1,26 @@
+{
+  "take": "1a1e405a9d",
+  "line": "dir-v-rada3",
+  "scene": "replies-late",
+  "recipe": "c6df1be402a3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 274849,
+  "tagged": "[sighs] Too bad I have no ears. I would plug them.",
+  "createdAt": "2026-12-06T20:07:16.216Z",
+  "cut": [
+    4.61,
+    8.2
+  ],
+  "dur": 3.53,
+  "check": {
+    "asr": "Too bad I have no ears. I would plug them.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "d018e7c5d8",
+  "line": "re-v-pokoj",
+  "scene": "corals-c",
+  "recipe": "7c589068455c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 782061,
+  "tagged": "[wearily] God forbid.",
+  "createdAt": "2026-12-06T21:28:53.553Z",
+  "cut": [
+    3.61,
+    5.6
+  ],
+  "dur": 1.87,
+  "check": {
+    "asr": "God forbid.",
+    "ok": true
+  }
+}

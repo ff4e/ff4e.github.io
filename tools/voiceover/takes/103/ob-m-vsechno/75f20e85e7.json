@@ -1,0 +1,26 @@
+{
+  "take": "75f20e85e7",
+  "line": "ob-m-vsechno",
+  "scene": "m-vsechno",
+  "recipe": "cd217201c095",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 855009,
+  "tagged": "[dramatically] Sorry for everything.",
+  "createdAt": "2026-12-18T20:18:44.909Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "Sorry for everything.",
+    "ok": true
+  }
+}

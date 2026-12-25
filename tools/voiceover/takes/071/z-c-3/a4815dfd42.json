@@ -1,0 +1,26 @@
+{
+  "take": "a4815dfd42",
+  "line": "z-c-3",
+  "scene": "hour-count-1",
+  "recipe": "d4d4ff0b812c",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 284810,
+  "tagged": "three,",
+  "createdAt": "2026-12-07T13:51:36.916Z",
+  "cut": [
+    3.81,
+    4.53
+  ],
+  "dur": 0.96,
+  "check": {
+    "asr": "Three.",
+    "ok": true
+  }
+}

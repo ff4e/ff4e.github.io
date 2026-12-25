@@ -1,0 +1,26 @@
+{
+  "take": "ccb25d7fe7",
+  "line": "lod-v-internovat",
+  "scene": "what-to-do-1",
+  "recipe": "efeaf0818b68",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253986,
+  "tagged": "[firmly] We can't leave it this way. We must incarcerate them.",
+  "createdAt": "2026-12-06T20:03:25.512Z",
+  "cut": [
+    1.72,
+    5.47
+  ],
+  "dur": 3.59,
+  "check": {
+    "asr": "We can't leave it this way. We must incarcerate them.",
+    "ok": true
+  }
+}

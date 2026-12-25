@@ -1,0 +1,26 @@
+{
+  "take": "7910c4bd0f",
+  "line": "zx-v-nahravani",
+  "scene": "loading",
+  "recipe": "fe887419ccc7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 176927,
+  "tagged": "[curiously] I wonder what's loading right now.",
+  "createdAt": "2026-12-07T13:22:11.438Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.09,
+  "check": {
+    "asr": "I wonder what's loading right now.",
+    "ok": true
+  }
+}

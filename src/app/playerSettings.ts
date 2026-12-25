@@ -1,5 +1,5 @@
 /**
- * The player's own options: subtitle language and the three volume buses.
+ * The player's own options: subtitle and voice language and the three volume buses.
  *
  * Small, but it earns a file by being read from nearly everywhere — the panel, the map,
  * the room, the cutscene, the help screens and the geometry all ask it something — while
@@ -26,19 +26,22 @@ import {
   saveSettings,
   type Settings,
   type SubtitleMode,
+  type VoiceLanguage,
   type VolumeBus,
 } from '../core/settings.js';
 
 /**
- * The three names this module needs from `main.ts`.
+ * The names this module needs from `main.ts`.
  *
- * `audio` is the engine the volume buses live on; `ensureDeskyData` reloads the room-name
- * plaques when the language changes; `setInfo` refreshes the dev caption, which prints the
- * subtitle mode.
+ * `ensureDeskyData` reloads the room-name plaques when the language changes; `setInfo`
+ * refreshes the dev caption, which prints the subtitle mode; `switchVoices` changes the voice
+ * language and reloads the voices that are in (voiceSwitch.ts, which reaches the room loader,
+ * so it is handed over rather than imported).
  */
 export interface PlayerSettingsHost {
   readonly ensureDeskyData: () => Promise<void> | void;
   readonly setInfo: () => void;
+  readonly switchVoices: (lang: VoiceLanguage) => Promise<void>;
 }
 
 let host!: PlayerSettingsHost;
@@ -79,6 +82,16 @@ export function setSubtitleMode(mode: SubtitleMode): void {
   void host.ensureDeskyData(); // language may have changed -> reload the room-name plaques
   host.setInfo();
 }
+/**
+ * Set the voice language (the port's VOICES row): persisted, and applied at once, to the
+ * current room's voices and the global packages too (voiceSwitch.ts).
+ */
+export function setVoiceMode(lang: VoiceLanguage): void {
+  if (settings.voices === lang) return;
+  settings.voices = lang;
+  saveSettings(settings);
+  void host.switchVoices(lang);
+}
 /** Set a volume slider index (tahlo_snd/talk/music) and apply it live. */
 export function setVolume(bus: VolumeBus, index: number): void {
   settings.volume[bus] = index;
@@ -113,4 +126,5 @@ export function applyVolumeSettings(): void {
 export function initPlayerSettings(h: PlayerSettingsHost): void {
   host = h;
   settings = loadSettings(deviceClass(window) === 'desktop' ? undefined : navigator.language);
+  void host.switchVoices(settings.voices); // before boot fetches the first package, so nothing to reload
 }

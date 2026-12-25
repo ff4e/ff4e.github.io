@@ -1,0 +1,26 @@
+{
+  "take": "37db0b9f72",
+  "line": "pap-m-zvlastni",
+  "scene": "strange",
+  "recipe": "4043fef7430e",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 53412,
+  "tagged": "[curiously] This is a very strange object.",
+  "createdAt": "2026-12-07T11:50:42.147Z",
+  "cut": [
+    0,
+    2.71
+  ],
+  "dur": 2.63,
+  "check": {
+    "asr": "This is a very strange object.",
+    "ok": true
+  }
+}

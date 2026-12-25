@@ -1,0 +1,26 @@
+{
+  "take": "c60667c495",
+  "line": "1st-v-navod3",
+  "scene": "tutorial",
+  "recipe": "206f46e42f9d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50917,
+  "tagged": "[explaining patiently] There you can also see which one of us is currently active.",
+  "createdAt": "2026-12-06T19:52:15.283Z",
+  "cut": [
+    8.14,
+    11.91
+  ],
+  "dur": 3.68,
+  "check": {
+    "asr": "There, you can also see which one of us is currently active.",
+    "ok": true
+  }
+}

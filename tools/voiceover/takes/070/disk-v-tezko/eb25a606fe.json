@@ -1,0 +1,26 @@
+{
+  "take": "eb25a606fe",
+  "line": "disk-v-tezko",
+  "scene": "lift",
+  "recipe": "c7a6a9025f46",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 350184,
+  "tagged": "[gloomily] It will be difficult.",
+  "createdAt": "2026-12-07T13:37:59.764Z",
+  "cut": [
+    2.19,
+    4
+  ],
+  "dur": 1.6,
+  "check": {
+    "asr": "It will be difficult.",
+    "ok": true
+  }
+}

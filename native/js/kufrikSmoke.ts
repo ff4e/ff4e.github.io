@@ -370,7 +370,7 @@ export async function runKufrikSmoke(): Promise<number> {
     return 2;
   }
   localStorage.clear();
-  initGame({ verbose: false, demo: false, onLeave: (num, why) => { left = { num, why }; } });
+  initGame({ verbose: false, demo: false, voices: 'cz', onLeave: (num, why) => { left = { num, why }; } });
   await loadSubtitleAssets();
   watchSound();
   pinRandom(2);

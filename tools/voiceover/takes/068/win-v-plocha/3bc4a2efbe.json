@@ -1,0 +1,26 @@
+{
+  "take": "3bc4a2efbe",
+  "line": "win-v-plocha",
+  "scene": "desktop",
+  "recipe": "b03073e2f409",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 923364,
+  "tagged": "[disapprovingly] This is how it looks when you don't keep your desktop tidy.",
+  "createdAt": "2026-12-07T13:26:10.075Z",
+  "cut": [
+    0,
+    3.52
+  ],
+  "dur": 3.59,
+  "check": {
+    "asr": "This is how it looks when you don't keep your desktop tidy.",
+    "ok": true
+  }
+}

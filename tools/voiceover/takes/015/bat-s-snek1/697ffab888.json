@@ -1,0 +1,26 @@
+{
+  "take": "697ffab888",
+  "line": "bat-s-snek1",
+  "scene": "snail-a",
+  "recipe": "b228ee1f766a",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 759270,
+  "tagged": "[apologetically] Really, I can easily crawl away. Just say the word.",
+  "createdAt": "2026-12-06T20:00:15.195Z",
+  "cut": [
+    2.22,
+    6.24
+  ],
+  "dur": 4,
+  "check": {
+    "asr": "Really, I can easily crawl away. Just say the word.",
+    "ok": true
+  }
+}

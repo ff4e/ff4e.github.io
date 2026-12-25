@@ -1,0 +1,26 @@
+{
+  "take": "6b14016f5a",
+  "line": "zd1-v-styd",
+  "scene": "shell-b",
+  "recipe": "f497ed048afa",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 440591,
+  "tagged": "[disapprovingly] They should be ashamed of themselves. This is obvious subliminal advertising!",
+  "createdAt": "2026-12-06T20:05:22.288Z",
+  "cut": [
+    2.99,
+    7.68
+  ],
+  "dur": 4.58,
+  "check": {
+    "asr": "They should be ashamed of themselves. This is obvious subliminal advertising.",
+    "ok": true
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "room": 37,
+  "name": "ZELVA",
+  "lines": {
+    "zel-v-zelva0": {
+      "speaker": "big",
+      "cz": "Ha, vidíš ji? To bude jistě ta telepatická želva.",
+      "text": "Can you see it? This must be that telepathic turtle.",
+      "tagged": "[eagerly] Can you see it? This must be that telepathic turtle.",
+      "czSec": 4.71,
+      "note": "Czech: low, a pause after the question: eager"
+    },
+    "zel-v-zelva1": {
+      "speaker": "big",
+      "cz": "Ha, to je ona. Želva s telepatickými schopnostmi.",
+      "text": "Yes, this is it. The telepathic turtle.",
+      "tagged": "[triumphantly] Yes, this is it. The telepathic turtle.",
+      "czSec": 4.24,
+      "note": "Czech: loud, a pause: triumphant"
+    },
+    "zel-m-fotky0": {
+      "speaker": "small",
+      "cz": "No, já nevím, podle těch fotek by to mohla být ona.",
+      "text": "Well, I don't know. Judging from those photos, that could be it.",
+      "tagged": "[doubtfully] Well, I don't know. Judging from those photos, that could be it.",
+      "czSec": 3.65,
+      "note": "Czech: low, narrow, loud: doubtful"
+    },
+    "zel-m-fotky1": {
+      "speaker": "small",
+      "cz": "Nejsem si jistá... a co ty telepatické schopnosti?",
+      "text": "I am not sure... what about those telepathic powers?",
+      "tagged": "[skeptically] I am not sure... what about those telepathic powers?",
+      "czSec": 4.18,
+      "note": "Czech: a wide range (z +1.3), quiet (z -1.4), a pause: skeptical"
+    },
+    "zel-v-zmistnosti0": {
+      "speaker": "big",
+      "cz": "V každém případě ji vystrkáme z místnosti.",
+      "text": "In any case we have to get it out of the room.",
+      "tagged": "[decisively] In any case we have to get it out of the room.",
+      "czSec": 2.82,
+      "note": "Czech: quiet (z -1.2): decisive"
+    },
+    "zel-v-zmistnosti1": {
+      "speaker": "big",
+      "cz": "Vyneseme ven z místnosti tu želvu.",
+      "text": "Let's get that turtle out of the room.",
+      "tagged": "[determined] Let's get that turtle out of the room.",
+      "czSec": 2.55,
+      "note": "Czech: quick: determined"
+    },
+    "zel-m-coto0": {
+      "speaker": "small",
+      "cz": "Co to děláš?",
+      "text": "What are you doing?",
+      "tagged": "[alarmed] What are you doing?",
+      "czSec": 1.89,
+      "note": "Czech: very high (z +1.9), slow (z -1.5): alarmed"
+    },
+    "zel-m-coto1": {
+      "speaker": "small",
+      "cz": "Proč jsi to udělal?",
+      "text": "What have you done?",
+      "tagged": "[confused] What have you done?",
+      "czSec": 1.9,
+      "note": "Czech: high: confused",
+      "gainDb": 1
+    },
+    "zel-m-coto2": {
+      "speaker": "small",
+      "cz": "Co to mělo znamenat?",
+      "text": "What was that supposed to mean?",
+      "tagged": "[annoyed] What was that supposed to mean?",
+      "czSec": 1.73,
+      "note": "Czech: low (z -1.1), quick: annoyed"
+    },
+    "zel-v-coto0": {
+      "speaker": "big",
+      "cz": "Kam plaveš?",
+      "text": "Where are you swimming?",
+      "tagged": "[puzzled] Where are you swimming?",
+      "czSec": 1.49,
+      "note": "Czech: narrow, very slow (z -2.4): puzzled"
+    },
+    "zel-v-coto1": {
+      "speaker": "big",
+      "cz": "Co tě to napadlo?",
+      "text": "What got into you?",
+      "tagged": "[sharply] What got into you?",
+      "czSec": 1.89,
+      "note": "Czech: low (z -1.1), loud: sharp"
+    },
+    "zel-v-coto2": {
+      "speaker": "big",
+      "cz": "Co se to s tebou děje?",
+      "text": "What's happening to you?",
+      "tagged": "[worried] What's happening to you?",
+      "czSec": 1.85,
+      "note": "Czech: high for him (z +1.9): worried"
+    },
+    "zel-m-nevim0": {
+      "speaker": "small",
+      "cz": "Já nevím...",
+      "text": "I don't know...",
+      "tagged": "[bewildered] I don't know...",
+      "czSec": 1.54,
+      "note": "Czech: a huge range (z +2.7), slow: bewildered",
+      "gainDb": 2
+    },
+    "zel-m-nevim1": {
+      "speaker": "small",
+      "cz": "Já si nic neuvědomuju...",
+      "text": "I don't even know I'm doing it...",
+      "tagged": "[confused] I don't even know I'm doing it...",
+      "czSec": 2.29,
+      "note": "Czech: loud: confused"
+    },
+    "zel-v-nevim0": {
+      "speaker": "big",
+      "cz": "Nevím, co se se mnou děje...",
+      "text": "I don't know what's happening to me...",
+      "tagged": "[uneasily] I don't know what's happening to me...",
+      "czSec": 2.35,
+      "note": "Czech: neutral, trailing off: uneasy"
+    },
+    "zel-v-nevim1": {
+      "speaker": "big",
+      "cz": "Já nevím, to samo...",
+      "text": "It just happened...",
+      "tagged": "[helplessly] It just happened...",
+      "czSec": 2.09,
+      "note": "Czech: a wide range (z +2.3), slow: helpless"
+    },
+    "zel-v-cosedeje": {
+      "speaker": "big",
+      "cz": "Co se to s námi jen děje?",
+      "text": "What's happening to us?",
+      "tagged": "[worried] What's happening to us?",
+      "czSec": 2.24,
+      "note": "Czech: neutral: worried"
+    },
+    "zel-m-cimtoje": {
+      "speaker": "small",
+      "cz": "Čím to může být způsobeno?",
+      "text": "What could cause it?",
+      "tagged": "[puzzled] What could cause it?",
+      "czSec": 2.5,
+      "note": "Czech: loud: puzzled",
+      "gainDb": 6
+    },
+    "zel-m-tazelva": {
+      "speaker": "small",
+      "cz": "To dělá ta želva!",
+      "text": "It's that turtle doing it!",
+      "tagged": "[realizing] It's that turtle doing it!",
+      "czSec": 1.82,
+      "note": "Czech: loud, both fish at once: the penny drops"
+    },
+    "zel-v-tazelva": {
+      "speaker": "big",
+      "cz": "To dělá ta želva!",
+      "text": "It's that turtle doing it!",
+      "tagged": "[realizing] It's that turtle doing it!",
+      "czSec": 1.79,
+      "note": "Czech: high, loud (z +1.3), both fish at once: the penny drops"
+    },
+    "zel-m-jasne": {
+      "speaker": "small",
+      "cz": "Tak teď už je to jasné - je to ona. Tu hledáme!",
+      "text": "So there's no doubt now: this is it. The one we're looking for!",
+      "tagged": "[triumphantly] So there's no doubt now: this is it. The one we're looking for!",
+      "czSec": 4.76,
+      "note": "Czech: very high (z +2.2), two pauses: triumphant"
+    },
+    "zel-v-pochyby": {
+      "speaker": "big",
+      "cz": "Teď už není pochyb, je to ta želva, kterou hledáme!",
+      "text": "Doubtless, this is the turtle we are looking for!",
+      "tagged": "[firmly] Doubtless, this is the turtle we are looking for!",
+      "czSec": 3.25,
+      "note": "Czech: quick (z +1.5): firm"
+    },
+    "zel-m-potvora0": {
+      "speaker": "small",
+      "cz": "Ta potvora!",
+      "text": "That beast!",
+      "tagged": "[seething] That beast!",
+      "czSec": 1.6,
+      "note": "Czech: low (z -1.2), very quiet (z -2.7), narrow: seething"
+    },
+    "zel-m-potvora1": {
+      "speaker": "small",
+      "cz": "Nech toho, ty mrcho!",
+      "text": "Stop it, you devil!",
+      "tagged": "[angrily] Stop it, you devil!",
+      "czSec": 1.98,
+      "note": "Czech: slow: angry"
+    },
+    "zel-v-stacit0": {
+      "speaker": "big",
+      "cz": "To už by tedy mohlo stačit!",
+      "text": "Enough is enough!",
+      "tagged": "[furious] Enough is enough!",
+      "czSec": 2.32,
+      "note": "Czech: very high for him (z +2.1), loud (z +1.8): furious"
+    },
+    "zel-v-stacit1": {
+      "speaker": "big",
+      "cz": "Bavíš se dobře?",
+      "text": "Are you enjoying yourself?",
+      "tagged": "[sarcastically] Are you enjoying yourself?",
+      "czSec": 1.75,
+      "note": "Czech: quiet (z -1.7), unvoiced: sarcastic, to the turtle"
+    },
+    "zel-v-bizarni": {
+      "speaker": "big",
+      "cz": "Tolik bizarních tvarů se najde jen na korálovém útesu.",
+      "text": "So many bizarre shapes can only be found on a coral reef.",
+      "tagged": "[admiringly] So many bizarre shapes can only be found on a coral reef.",
+      "czSec": 4.34,
+      "note": "Czech: low (z -1.5), loud (z +2): admiring"
+    },
+    "zel-m-priroda": {
+      "speaker": "small",
+      "cz": "Příroda se na těch korálech vyřádila.",
+      "text": "Mother Nature went wild with these corals.",
+      "tagged": "[amused] Mother Nature went wild with these corals.",
+      "czSec": 3.03,
+      "note": "Czech: low, quick: amused"
+    },
+    "zel-v-tvary": {
+      "speaker": "big",
+      "cz": "Jak může vzniknout tolik bizarních tvarů?",
+      "text": "Where do so many bizarre shapes come from?",
+      "tagged": "[musing] Where do so many bizarre shapes come from?",
+      "czSec": 3.46,
+      "note": "Czech: wide, quiet (z -1.4), slow: musing",
+      "gainDb": 1
+    },
+    "zel-m-jednoduse": {
+      "speaker": "small",
+      "cz": "Jednoduše - programátoři vytvoří zapeklitý problém a grafici to pak nakreslí.",
+      "text": "It's easy - designers create a tricky problem and leave the drawing to the graphic artists.",
+      "tagged": "[wryly] It's easy - designers create a tricky problem and leave the drawing to the graphic artists.",
+      "czSec": 5.92,
+      "note": "Czech: quick, a short pause: wry"
+    },
+    "zel-v-ukol": {
+      "speaker": "big",
+      "cz": "V této místnosti je naším úkolem dostat ven tu želvu.",
+      "text": "Our goal in this room is to get that turtle out.",
+      "tagged": "[determined] Our goal in this room is to get that turtle out.",
+      "czSec": 3.48,
+      "note": "Czech: low (z -1.5), wide (z +1.9), quick: the task, determined"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "zel-v-zelva0",
+        "zel-m-fotky0",
+        "zel-v-zmistnosti0"
+      ],
+      "delays": [
+        22,
+        12,
+        5
+      ],
+      "source": "src/rooms/zelva.ts — uvod (before the turtle has acted): addv(10+random(25), zelva + random(2)), addm(nah(5,20), fotky + random(2)), addv(5, zmistnosti0)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "zel-v-zelva1",
+        "zel-m-fotky1"
+      ],
+      "delays": [
+        22,
+        12
+      ],
+      "source": "src/rooms/zelva.ts — uvod: the other pair"
+    },
+    {
+      "id": "intro-later",
+      "lines": [
+        "zel-v-zmistnosti1"
+      ],
+      "delays": [
+        40
+      ],
+      "source": "src/rooms/zelva.ts — uvod on later attempts: addv(random(60)+10, zmistnosti1)"
+    },
+    {
+      "id": "control-small-a",
+      "lines": [
+        "zel-v-coto0",
+        "zel-m-nevim0",
+        "zel-v-cosedeje"
+      ],
+      "delays": [
+        5,
+        4,
+        25
+      ],
+      "source": "src/rooms/zelva.ts — the turtle makes the little fish swim: addv(random(10), coto + pom1); then addm(random(3)+3, nevim + random(2)); later addv(random(30)+10, cosedeje)"
+    },
+    {
+      "id": "control-small-b",
+      "lines": [
+        "zel-v-coto1",
+        "zel-m-nevim1"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/zelva.ts — the little fish moved: another question and answer"
+    },
+    {
+      "id": "control-small-c",
+      "lines": [
+        "zel-v-coto2",
+        "zel-m-nevim0"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/zelva.ts — the third question (nevim0 repeated for context)"
+    },
+    {
+      "id": "control-big-a",
+      "lines": [
+        "zel-m-coto0",
+        "zel-v-nevim0",
+        "zel-m-cimtoje"
+      ],
+      "delays": [
+        5,
+        4,
+        25
+      ],
+      "source": "src/rooms/zelva.ts — the turtle makes the big fish swim: addm(random(10), coto + pom1); addv(random(3)+3, nevim + random(2)); later addm(random(30)+10, cimtoje)"
+    },
+    {
+      "id": "control-big-b",
+      "lines": [
+        "zel-m-coto1",
+        "zel-v-nevim1"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/zelva.ts — the big fish moved: another question and answer"
+    },
+    {
+      "id": "control-big-c",
+      "lines": [
+        "zel-m-coto2",
+        "zel-v-nevim0"
+      ],
+      "delays": [
+        5,
+        4
+      ],
+      "source": "src/rooms/zelva.ts — the third question (nevim0 repeated for context)"
+    },
+    {
+      "id": "realize-a",
+      "lines": [
+        "zel-v-tazelva",
+        "zel-m-tazelva",
+        "zel-m-jasne"
+      ],
+      "delays": [
+        1,
+        1,
+        12
+      ],
+      "source": "src/rooms/zelva.ts — the fifth time: addv(0, tazelva) and the little fish's tazelva at the same moment (talkNow); then addm(random(20)+4, jasne) or addv(random(20)+4, pochyby)"
+    },
+    {
+      "id": "realize-b",
+      "lines": [
+        "zel-m-tazelva",
+        "zel-v-pochyby"
+      ],
+      "delays": [
+        1,
+        12
+      ],
+      "source": "src/rooms/zelva.ts — the other conclusion (the little fish's tazelva repeated for context)"
+    },
+    {
+      "id": "annoyed-a",
+      "lines": [
+        "zel-m-potvora0",
+        "zel-v-stacit0"
+      ],
+      "delays": [
+        30,
+        30
+      ],
+      "source": "src/rooms/zelva.ts — after the turtle has been found out, 60% each time it moves a fish: addm(random(60), potvora + random(2)) for the little fish, addv(random(60), stacit + random(2)) for the big one; separate triggers"
+    },
+    {
+      "id": "annoyed-b",
+      "lines": [
+        "zel-m-potvora1",
+        "zel-v-stacit1"
+      ],
+      "delays": [
+        30,
+        30
+      ],
+      "source": "src/rooms/zelva.ts — the other lines; separate triggers"
+    },
+    {
+      "id": "shapes-a",
+      "lines": [
+        "zel-v-bizarni",
+        "zel-m-priroda"
+      ],
+      "delays": [
+        50,
+        50
+      ],
+      "source": "src/rooms/zelva.ts — hlouposti: addv(50, bizarni) or addm(50, priroda); separate triggers"
+    },
+    {
+      "id": "shapes-b",
+      "lines": [
+        "zel-v-tvary",
+        "zel-m-jednoduse"
+      ],
+      "delays": [
+        50,
+        50
+      ],
+      "source": "src/rooms/zelva.ts — hlouposti: addv(50, tvary); 60%: addm(50, jednoduse)"
+    },
+    {
+      "id": "edge",
+      "lines": [
+        "zel-v-ukol"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/zelva.ts — stdKrajniHlaska: addv(5, ukol)"
+    }
+  ]
+}

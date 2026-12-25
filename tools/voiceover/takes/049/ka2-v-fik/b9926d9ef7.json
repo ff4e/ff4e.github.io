@@ -1,0 +1,26 @@
+{
+  "take": "b9926d9ef7",
+  "line": "ka2-v-fik",
+  "scene": "tentacles",
+  "recipe": "87136d8dec9c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 110908,
+  "tagged": "[slyly] ... so what if we cut one off?!",
+  "createdAt": "2026-12-07T11:36:18.189Z",
+  "cut": [
+    4.94,
+    7.44
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "So what if we cut one off?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "adda920cc1",
+  "line": "vrak-m-knihy1",
+  "scene": "keep-a",
+  "recipe": "3d2e5759a669",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 434072,
+  "tagged": "Life after life.",
+  "createdAt": "2026-11-22T00:33:26.313Z",
+  "cut": [
+    9.14,
+    10.73
+  ],
+  "dur": 1.57,
+  "check": {
+    "asr": "Life after life.",
+    "ok": true
+  }
+}

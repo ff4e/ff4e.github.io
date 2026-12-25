@@ -1,0 +1,26 @@
+{
+  "take": "decfec6843",
+  "line": "sec-v-ven0",
+  "scene": "shouts",
+  "recipe": "5a9787630d77",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 419777,
+  "tagged": "[calling out] I'm trapped in here.",
+  "createdAt": "2026-12-06T20:08:32.488Z",
+  "cut": [
+    0,
+    1.53
+  ],
+  "dur": 1.51,
+  "check": {
+    "asr": "I'm trapped in here!",
+    "ok": true
+  }
+}

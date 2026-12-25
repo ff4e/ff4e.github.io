@@ -1,0 +1,26 @@
+{
+  "take": "75234447a1",
+  "line": "war-v-doly",
+  "scene": "mines",
+  "recipe": "1f1239e85933",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 548604,
+  "tagged": "[hopefully] Do you think that these mines contain Captain Silver's treasure?",
+  "createdAt": "2026-12-07T13:23:39.825Z",
+  "cut": [
+    0,
+    3.31
+  ],
+  "dur": 3.26,
+  "check": {
+    "asr": "Do you think that these mines contain Captain Silver's treasure?",
+    "ok": true
+  }
+}

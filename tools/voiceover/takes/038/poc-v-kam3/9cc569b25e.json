@@ -1,0 +1,26 @@
+{
+  "take": "9cc569b25e",
+  "line": "poc-v-kam3",
+  "scene": "intro-d",
+  "recipe": "8687db1118f0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860021,
+  "tagged": "[relieved] When I was climbing in, I expected worse.",
+  "createdAt": "2026-12-06T21:45:11.364Z",
+  "cut": [
+    2.25,
+    5.52
+  ],
+  "dur": 2.98,
+  "check": {
+    "asr": "When I was climbing in, I expected worse.",
+    "ok": true
+  }
+}

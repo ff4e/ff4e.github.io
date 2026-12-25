@@ -1,7 +1,8 @@
 /**
  * UI test: the control-panel Options sub-panel (Uovl.pas o_options). Covers the
  * scroll open/close state machine, the three volume sliders, the subtitle
- * cz/en/off buttons, the help overlay, and cross-reload persistence.
+ * cz/en/off buttons, the port's voice cz/en buttons, the help overlay, and
+ * cross-reload persistence.
  */
 import { reloadApp, selectRoom, tickSleep, withApp } from './ui-lib.mjs';
 import { checkDeviceLanguageDefaults } from './ui-device-language.mjs';
@@ -53,6 +54,42 @@ await withApp(async ({ p, expect }) => {
   await p.evaluate(() => window.__ff.panelAction(21)); // english
   expect((await p.evaluate(() => window.__ff.subtitleMode())) === 'en', 'subtitles EN');
   expect((await p.evaluate(() => window.__ff.titDef())) === 'en', 'tit_def follows last cz/en choice');
+
+  // The port's VOICES row (hud.ts OPTIONS_LAYOUT moves SUBTITLES and HELP to make room).
+  for (const [name, x, y, want] of [
+    ['subtitles cz', 28, 246, 20], ['subtitles off', 124, 246, 22], ['voices cz', 28, 321, 25],
+    ['voices en', 75, 321, 26], ['no voices off', 124, 321, 0], ['help', 56, 359, 23],
+  ]) {
+    const got = await p.evaluate(({ x, y }) => window.__ff.panelHit(x, y), { x, y });
+    expect(got === want, `options hit ${name} @(${x},${y}) = ${got} (want ${want})`);
+  }
+  expect((await p.evaluate(() => window.__ff.voiceMode())) === 'cz', 'Czech voices, as the probe harness pins them');
+  // The English packages are built at deploy (npm run build:voices-en), so a dev tree may not
+  // have them; the dev server answers a missing one with index.html, hence the magic check.
+  const englishBuilt = await p.evaluate(async () => {
+    const b = new Uint8Array(await (await fetch('/data/Sound/en/x00.ffs2')).arrayBuffer());
+    return String.fromCharCode(...b.subarray(0, 4)) === 'FFS2';
+  });
+  const cheers = () => p.evaluate(() => window.__ff.soundPkgSize('x00-en'));
+  // The room's own line, timed by the package that is in: English lengths are patched in.
+  const otresy = () => p.evaluate(() => window.__ff.lineSeconds('uts-m-otresy'));
+  const czSeconds = await otresy();
+  expect((await cheers()) === 0, 'Czech voices: no English exit cheers at boot');
+  await p.evaluate(() => window.__ff.panelAction(26)); // voices: english
+  await p.evaluate(() => window.__ff.voicesSwitched());
+  expect((await p.evaluate(() => window.__ff.voiceMode())) === 'en', 'voices EN');
+  const enSeconds = await otresy();
+  if (englishBuilt) {
+    expect((await cheers()) > 0, 'English voices: the English exit cheers are in without a reload');
+    expect(enSeconds > 0 && enSeconds !== czSeconds, `English voices: the room's own voices are reloaded at once (${czSeconds.toFixed(2)} s -> ${enSeconds.toFixed(2)} s)`);
+  } else expect(true, 'English voice packages not built here: their reload is not checked (npm run build:voices-en)');
+  await p.evaluate(() => window.__ff.panelAction(25)); // voices: czech
+  await p.evaluate(() => window.__ff.voicesSwitched());
+  expect((await p.evaluate(() => window.__ff.voiceMode())) === 'cz', 'voices CZ');
+  expect((await cheers()) === 0, 'Czech voices: the English exit cheers are dropped at once');
+  expect((await otresy()) === czSeconds, 'Czech voices: and the room\'s Czech is back');
+  await p.evaluate(() => window.__ff.panelAction(26)); // english, to check it persists
+  await p.evaluate(() => window.__ff.voicesSwitched());
 
   // Help button opens the help overlay; pages load; arrows page; a key closes it.
   await p.evaluate(() => window.__ff.panelAction(23));
@@ -189,6 +226,7 @@ await withApp(async ({ p, expect }) => {
   const v = await p.evaluate(() => window.__ff.volumes());
   expect(v.effect === 0 && v.voice === 7 && v.music === 12, `volumes persisted (${JSON.stringify(v)})`);
   expect((await p.evaluate(() => window.__ff.subtitleMode())) === 'en', 'subtitle mode persisted');
+  expect((await p.evaluate(() => window.__ff.voiceMode())) === 'en', 'voice language persisted');
 
   // On the world map, the Options overlay floats centred over the map. Opening Help
   // from it must CLOSE the Options overlay first (it would otherwise render on top of

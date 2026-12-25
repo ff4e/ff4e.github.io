@@ -1,0 +1,26 @@
+{
+  "take": "04a8f6d16c",
+  "line": "mik-v-proto",
+  "scene": "after-a",
+  "recipe": "fcfe29fd74b8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 904377,
+  "tagged": "[satisfied] That's better.",
+  "createdAt": "2026-12-06T21:34:33.930Z",
+  "cut": [
+    0,
+    1.47
+  ],
+  "dur": 1.45,
+  "check": {
+    "asr": "That's better.",
+    "ok": true
+  }
+}

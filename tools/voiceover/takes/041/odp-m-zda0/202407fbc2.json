@@ -1,0 +1,26 @@
+{
+  "take": "202407fbc2",
+  "line": "odp-m-zda0",
+  "scene": "duck-a",
+  "recipe": "7eefa46ffe87",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 518234,
+  "tagged": "[flatly] I think it looks dumb.",
+  "createdAt": "2026-12-06T23:26:09.812Z",
+  "cut": [
+    2.85,
+    4.56
+  ],
+  "dur": 1.57,
+  "check": {
+    "asr": "I think it looks dumb.",
+    "ok": true
+  }
+}

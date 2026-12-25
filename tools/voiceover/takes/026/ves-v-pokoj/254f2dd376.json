@@ -1,0 +1,26 @@
+{
+  "take": "254f2dd376",
+  "line": "ves-v-pokoj",
+  "scene": "broken-fish",
+  "recipe": "a10f88def45f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 451795,
+  "tagged": "[relieved] And it's over.",
+  "createdAt": "2026-12-04T22:36:44.633Z",
+  "cut": [
+    0,
+    1.57
+  ],
+  "dur": 1.57,
+  "check": {
+    "asr": "And it's over.",
+    "ok": true
+  }
+}

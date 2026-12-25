@@ -1,0 +1,26 @@
+{
+  "take": "fe1b6afd23",
+  "line": "zd2-m-nevid0",
+  "scene": "symbol-a",
+  "recipe": "f0fa561f316d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824825,
+  "tagged": "[wryly] Fortunately, I can't see much of it.",
+  "createdAt": "2026-12-04T22:42:59.783Z",
+  "cut": [
+    4.83,
+    7.76
+  ],
+  "dur": 3,
+  "check": {
+    "asr": "Fortunately, I can't see much of it.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3599a8435b",
+  "line": "dr-2-netrva",
+  "scene": "row-2",
+  "recipe": "5da048bb4e04",
+  "model": "eleven_v4",
+  "speaker": "viking-impatient",
+  "voiceVersion": 2,
+  "voiceId": "3OVQ5nEr181Mp1SKtCeF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 555439,
+  "tagged": "[doubtfully] Isn't this journey to Valhalla taking a bit too long?",
+  "createdAt": "2026-12-04T21:05:08.311Z",
+  "cut": [
+    5.11,
+    8.79
+  ],
+  "dur": 3.57,
+  "check": {
+    "asr": "Isn't this journey to Valhalla taking a bit too long?",
+    "ok": true
+  }
+}

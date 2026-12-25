@@ -1,0 +1,26 @@
+{
+  "take": "5fb412d9cd",
+  "line": "zr-v-hej",
+  "scene": "shout-a",
+  "recipe": "c40bfd400f1f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 621235,
+  "tagged": "[calling out] Hey, are you down there?",
+  "createdAt": "2026-12-06T19:58:09.114Z",
+  "cut": [
+    0,
+    1.68
+  ],
+  "dur": 1.67,
+  "check": {
+    "asr": "Hey, are you down there?",
+    "ok": true
+  }
+}

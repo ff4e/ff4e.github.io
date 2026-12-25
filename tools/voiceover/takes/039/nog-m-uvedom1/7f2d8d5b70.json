@@ -1,0 +1,26 @@
+{
+  "take": "7f2d8d5b70",
+  "line": "nog-m-uvedom1",
+  "scene": "intro",
+  "recipe": "65770e2a2182",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 549190,
+  "tagged": "[brightly] There are only four squares of wall here.",
+  "createdAt": "2026-12-06T23:22:34.680Z",
+  "cut": [
+    6.48,
+    9.04
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "There are only four squares of wall here.",
+    "ok": true
+  }
+}

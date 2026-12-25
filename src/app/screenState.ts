@@ -68,6 +68,7 @@ export const helpScreens = {
 export const ui = {
   panel: null as FfpPanel | null, // the parsed control-panel graphic (panel.ffp)
   panelPressed: 0, // region currently held down (for the lit-button feedback), or 0
+  panelSliding: false, // the side panel is sliding in or out (panelToggle.ts): paint every frame
   // Per-frame draw caches: the panel and world-map compositions are re-blitted only
   // when their inputs change (see drawPanel/drawMap). null forces the next repaint.
   panelSig: null as string | null,

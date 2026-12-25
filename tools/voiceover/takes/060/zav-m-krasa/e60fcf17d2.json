@@ -1,0 +1,26 @@
+{
+  "take": "e60fcf17d2",
+  "line": "zav-m-krasa",
+  "scene": "beauty",
+  "recipe": "173d59058b87",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 394899,
+  "tagged": "[in awe] It's beautiful! Everything here sparkles...",
+  "createdAt": "2026-12-07T13:10:25.418Z",
+  "cut": [
+    0,
+    4.07
+  ],
+  "dur": 4.02,
+  "check": {
+    "asr": "It's beautiful. Everything here sparkles.",
+    "ok": true
+  }
+}

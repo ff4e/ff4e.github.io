@@ -1,0 +1,26 @@
+{
+  "take": "b2b45e5d70",
+  "line": "pra-v-ukladani",
+  "scene": "save",
+  "recipe": "36a7d0ad0f52",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 393159,
+  "tagged": "Remember what we said about saving the game.",
+  "createdAt": "2026-12-06T19:55:00.850Z",
+  "cut": [
+    6.08,
+    8.56
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "Remember what we said about saving the game.",
+    "ok": true
+  }
+}

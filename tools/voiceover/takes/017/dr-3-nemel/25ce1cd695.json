@@ -1,0 +1,26 @@
+{
+  "take": "25ce1cd695",
+  "line": "dr-3-nemel",
+  "scene": "beard-2",
+  "recipe": "759380f9fafb",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 810901,
+  "tagged": "[firmly] He did not. And that's final.",
+  "createdAt": "2026-12-04T21:05:27.972Z",
+  "cut": [
+    21.7,
+    24.48
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "He did not. And that's final.",
+    "ok": true
+  }
+}

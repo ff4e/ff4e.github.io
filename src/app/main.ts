@@ -59,7 +59,7 @@ import { aiKufr, aiKufrFrames, disposeAiKufr } from './cutscene.js';
 import { endShowmode, inShowmode, initCutscene, skipCutscene, startCutscene, startShowmode } from './cutscenePlay.js';
 import { inReplay, replayAtShowmodeSpot } from './replayMode.js';
 import { cancelSolve, inAutoPlay, inSolvemode } from './solveMode.js';
-import { loadUndoHistory, undoAvailable, undoHistoryForSave, undoMove } from './undo.js';
+import { loadUndoHistory, undoAvailable, undoByKey, undoHistoryForSave, undoMove } from './undo.js';
 import {
   closeMapOverlay,
   dismissLegImage,
@@ -73,6 +73,7 @@ import {
   showMap,
 } from './mapNav.js';
 import { initBoot, runBoot } from './boot.js';
+import { switchVoices } from './voiceSwitch.js';
 import { armChatter, initLogicTick, step } from './logicTick.js';
 import { openSaveStore } from './persist.js';
 import { cancelStoreReview, noteReviewSolve } from './storeReview.js';
@@ -115,6 +116,7 @@ import {
   initPlayerSettings,
   musicLevel,
   setSubtitleMode,
+  setVoiceMode,
   setVolume,
   settings,
   subLang,
@@ -376,7 +378,7 @@ initCheats({
     setForceRoomRedraw(v);
   },
 });
-//#region Player settings wiring | anchors: initPlayerSettings | Hands `playerSettings.ts` its two names and loads the persisted options. Subtitle language and the volume buses are in that module.
+//#region Player settings wiring | anchors: initPlayerSettings | Hands `playerSettings.ts` its three names and loads the persisted options. Subtitle and voice language and the volume buses are in that module.
 // Called HERE, where `const settings = loadSettings()` used to sit: after the save store is
 // open, which is what makes the `ff.*` read legal (persist.ts).
 initPlayerSettings({
@@ -385,6 +387,9 @@ initPlayerSettings({
   },
   get setInfo() {
     return setInfo;
+  },
+  get switchVoices() {
+    return switchVoices;
   },
 });
 
@@ -1165,8 +1170,14 @@ function panelAction(region: number, panelX = 0): void {
     case 23: // help screens (oblhelp / akce_help)
       openHelp();
       break;
-    case 24: // take back one move — the touch bar's Undo (no Uovl region: see keyTables.ts)
+    case 24: // take back one move — the panel's UNDO and the touch bar's Undo (no Uovl region: see keyTables.ts)
       undoMove();
+      break;
+    case 25: // voices: Czech (the port's row, hud.ts OPTIONS_LAYOUT)
+      setVoiceMode('cz');
+      break;
+    case 26: // voices: English
+      setVoiceMode('en');
       break;
   }
   setInfo();
@@ -1490,7 +1501,7 @@ window.addEventListener('keydown', (e) => {
   // in this handler matched on `e.key` rather than on a physical `e.code`.
   if (e.key === '-') {
     e.preventDefault();
-    undoMove();
+    if (undoByKey(e)) lightPanel(24); // the panel's UNDO button (render/panelUndo.ts)
     return;
   }
 

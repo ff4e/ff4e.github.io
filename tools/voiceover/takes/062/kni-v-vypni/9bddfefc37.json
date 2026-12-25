@@ -1,0 +1,26 @@
+{
+  "take": "9bddfefc37",
+  "line": "kni-v-vypni",
+  "scene": "bulk",
+  "recipe": "97e5ae190e88",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 346969,
+  "tagged": "[exasperated] Could you restart the level, please? We don't seem to be getting along very well now.",
+  "createdAt": "2026-12-07T13:14:46.723Z",
+  "cut": [
+    14.25,
+    18.88
+  ],
+  "dur": 4.59,
+  "check": {
+    "asr": "Could you restart the level please? We don't seem to be getting along very well now.",
+    "ok": true
+  }
+}

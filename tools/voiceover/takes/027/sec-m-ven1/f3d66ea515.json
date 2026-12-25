@@ -1,0 +1,26 @@
+{
+  "take": "f3d66ea515",
+  "line": "sec-m-ven1",
+  "scene": "out",
+  "recipe": "fa1ca90b61f8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 518696,
+  "tagged": "[warmly] So, we are together again.",
+  "createdAt": "2026-12-04T22:38:23.829Z",
+  "cut": [
+    2.21,
+    4.96
+  ],
+  "dur": 2.57,
+  "check": {
+    "asr": "So, we are together again.",
+    "ok": true
+  }
+}

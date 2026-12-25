@@ -1,0 +1,26 @@
+{
+  "take": "4e61c22f58",
+  "line": "ncp-v-dostala",
+  "scene": "intro",
+  "recipe": "731cf8d99403",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 761773,
+  "tagged": "[puzzled] How did you manage to get there?",
+  "createdAt": "2026-12-06T21:32:59.390Z",
+  "cut": [
+    3.02,
+    5.2
+  ],
+  "dur": 1.99,
+  "check": {
+    "asr": "How did you manage to get there?",
+    "ok": true
+  }
+}

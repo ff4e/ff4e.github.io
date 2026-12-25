@@ -1,0 +1,26 @@
+{
+  "take": "28382a0c44",
+  "line": "puc-m-stalo",
+  "scene": "done",
+  "recipe": "ad246a151cad",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 916684,
+  "tagged": "[cheerfully] But it paid off, didn't it?",
+  "createdAt": "2026-12-06T23:27:34.595Z",
+  "cut": [
+    1.98,
+    3.81
+  ],
+  "dur": 1.75,
+  "check": {
+    "asr": "But it paid off, didn't it?",
+    "ok": true
+  }
+}

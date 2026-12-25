@@ -1,0 +1,26 @@
+{
+  "take": "24ea5a6a45",
+  "line": "win-m-costim1",
+  "scene": "suggest",
+  "recipe": "3dbe4a59c98a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774333,
+  "tagged": "[eagerly] What if we try to minimize the biggest windows?",
+  "createdAt": "2026-12-07T13:25:29.482Z",
+  "cut": [
+    4.34,
+    7.18
+  ],
+  "dur": 2.67,
+  "check": {
+    "asr": "What if we try to minimize the biggest windows?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5a0e0220d8",
+  "line": "sec-m-program",
+  "scene": "feelings",
+  "recipe": "3ca4deecc60c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769917,
+  "tagged": "[dryly] But of course, they are controlled by a computer program. Just like the ripples in the water and your silly talk.",
+  "createdAt": "2026-12-06T20:09:20.107Z",
+  "cut": [
+    17.65,
+    24.4
+  ],
+  "dur": 6.73,
+  "check": {
+    "asr": "But of course, they are controlled by a computer program, just like the ripples in the water and your silly talk.",
+    "ok": true
+  }
+}

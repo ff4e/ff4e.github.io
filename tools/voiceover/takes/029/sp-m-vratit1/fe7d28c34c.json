@@ -1,0 +1,26 @@
+{
+  "take": "fe7d28c34c",
+  "line": "sp-m-vratit1",
+  "scene": "back-b",
+  "recipe": "037e517437ad",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 925837,
+  "tagged": "[incredulous] Their what? ‘Where are you running? I need to order eight swords.' I think Providence itself pulled that plug. Just imagine hearing such things at home. Day after day.",
+  "createdAt": "2026-12-06T21:22:30.316Z",
+  "cut": [
+    13.6,
+    25.44
+  ],
+  "dur": 11.8,
+  "check": {
+    "asr": "\"There what? Where are you running? I need to order eight swords!\" I think Providence itself pulled that plug. Just imagine hearing such things at home, day after day.",
+    "ok": true
+  }
+}

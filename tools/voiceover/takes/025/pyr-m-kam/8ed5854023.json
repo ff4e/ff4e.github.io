@@ -1,0 +1,26 @@
+{
+  "take": "8ed5854023",
+  "line": "pyr-m-kam",
+  "scene": "intro",
+  "recipe": "b1e8c85499f6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 7408,
+  "tagged": "Where are we now?",
+  "createdAt": "2026-12-04T22:31:41.630Z",
+  "cut": [
+    0,
+    1.37
+  ],
+  "dur": 1.39,
+  "check": {
+    "asr": "Where are we now?",
+    "ok": true
+  }
+}

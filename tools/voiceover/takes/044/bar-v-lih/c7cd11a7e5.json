@@ -1,0 +1,26 @@
+{
+  "take": "c7cd11a7e5",
+  "line": "bar-v-lih",
+  "scene": "freakshow",
+  "recipe": "f0b6bb07d523",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 669234,
+  "tagged": "[enthusiastically] If we took them with us and preserved them in alcohol, we could open our own freak show.",
+  "createdAt": "2026-12-06T23:34:17.013Z",
+  "cut": [
+    0,
+    4.73
+  ],
+  "dur": 4.72,
+  "check": {
+    "asr": "If we took them with us and preserved them in alcohol, we could open our own freak show!",
+    "ok": true
+  }
+}

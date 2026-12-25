@@ -1,0 +1,26 @@
+{
+  "take": "02f126c132",
+  "line": "tru-m-vzit2",
+  "scene": "take",
+  "recipe": "0e8b42616eb1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 317357,
+  "tagged": "[wistfully] Aren't you sorry to leave all these treasures behind?",
+  "createdAt": "2026-12-07T13:12:48.965Z",
+  "cut": [
+    4.13,
+    7.3
+  ],
+  "dur": 3.04,
+  "check": {
+    "asr": "Aren't you sorry to leave all these treasures behind?",
+    "ok": true
+  }
+}

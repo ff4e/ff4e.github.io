@@ -1,0 +1,26 @@
+{
+  "take": "02a56c8bea",
+  "line": "KD-bermudy",
+  "scene": "briefing-1",
+  "recipe": "f65e830959f3",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 823450,
+  "tagged": "[intrigued] This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
+  "createdAt": "2026-11-21T21:54:36.503Z",
+  "cut": [
+    38.38,
+    47.6
+  ],
+  "dur": 9.17,
+  "check": {
+    "asr": "This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
+    "ok": true
+  }
+}

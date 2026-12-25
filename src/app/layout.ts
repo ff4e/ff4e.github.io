@@ -23,9 +23,9 @@
  * The original ran a fixed window with each room's playfield centred inside it, so an
  * object was a constant on-screen size in every room. The **stage box** (STAGE_W x STAGE_H)
  * is that window: it contains every room (max 795x585) and the world map (640x480), and
- * `stageScale` is how big it is drawn. The panel is scaled by the same number, so it too is
- * a constant size across rooms. **`stageScale` is the OBJECT-SIZE REFERENCE and nothing
- * else** — that is the one job it kept.
+ * `stageScale` is how big it is drawn. The panel is scaled by the same number up to
+ * `PANEL_MAX_SCALE`, so it too is a constant size across rooms. **`stageScale` is the
+ * OBJECT-SIZE REFERENCE and nothing else** — that is the one job it kept.
  *
  * ── The scaling, in one line ─────────────────────────────────────────────────
  *
@@ -74,7 +74,9 @@
  * viewport, and (c) harmless to a width-bound room when the window grows taller.** Making
  * it (c) means sizing it from the width alone — a panel 345px wide and 879px tall on a
  * 2000x552 window. Accepted deliberately (Martin, 2026-08-31); the previous model had the
- * same defect and slightly worse (-4.83%).
+ * same defect and slightly worse (-4.83%). Since `PANEL_MAX_SCALE` it is confined to
+ * windows small enough that the panel is still growing: past the cap a taller window no
+ * longer widens it.
  *
  * ── The deliberate deviations from the original ──────────────────────────────
  *  - **The room is not letterboxed into a fixed 800x600 unless `fixed` asks for it.** The
@@ -295,6 +297,15 @@ export const MAX_CELL_PX_TOUCH = 34;
 function marginAxes(m: ViewportMargin): { x: number; y: number } {
   return typeof m === 'number' ? { x: m, y: m } : m;
 }
+/**
+ * The largest the side panel is drawn beside the room: 1.25 CSS px per native px, 194x494.
+ *
+ * The panel is a column of buttons, not part of the picture, and at the stage's scale it grew
+ * to 297px wide in a 2048-wide full screen — more than the game needs to be pressed, and
+ * width the room could have had (Martin, 2026-12-16). The desktop panel window opens at the
+ * same 1.25 (`desktop/main.cjs`). Below it the panel shrinks with the stage, as before.
+ */
+export const PANEL_MAX_SCALE = 1.25;
 /** Control-panel native size (mirrors PANEL_W/PANEL_H in data/ffp.ts). */
 export const PANEL_NATIVE_W = 155;
 export const PANEL_NATIVE_H = 395;
@@ -409,8 +420,11 @@ export interface StageLayout {
 export function computeStageScale(availW: number, availH: number, panel = true): number {
   const footprintW = STAGE_W + sideFootprint(panel);
   const footprintH = STAGE_H;
-  const s = Math.min(availW / footprintW, availH / footprintH);
+  let s = Math.min(availW / footprintW, availH / footprintH);
   if (!Number.isFinite(s) || s <= 0) return MIN_STAGE_SCALE;
+  // Past PANEL_MAX_SCALE the panel stops growing, so only the stage takes the rest of the
+  // width. Never smaller than `s`: the panel is then narrower than it would have been.
+  if (s > PANEL_MAX_SCALE) s = Math.min((availW - sideFootprint(panel) * PANEL_MAX_SCALE) / STAGE_W, availH / footprintH);
   const floor = Math.min(MIN_STAGE_SCALE, availW / footprintW);
   return Math.max(floor, s);
 }
@@ -448,6 +462,10 @@ export function effectiveFitMode(mode: FitMode, panel = true): FitMode {
  * story pages, the intro): it gives the content that width back and changes nothing else,
  * so the object-size reference and a map-floated Options panel are unchanged. Reserving it
  * there cost the map ~145px of width at 842x596.
+ *
+ * `panelBeside` is false when the panel is a window of its own (the desktop app,
+ * `panelWindow.ts`): still the mouse game, but nothing of the panel shares this viewport,
+ * so it is left out of the object-size reference on every screen, not just reserved.
  */
 export function computeStageLayout(
   viewportW: number,
@@ -456,19 +474,21 @@ export function computeStageLayout(
   panel = true,
   margin: ViewportMargin = VIEWPORT_MARGIN,
   reservePanel = panel,
+  panelBeside = true,
 ): StageLayout {
   const fit = effectiveFitMode(mode, panel);
   const m = marginAxes(margin);
   const availW = Math.max(0, viewportW - 2 * m.x);
   const availH = Math.max(0, viewportH - 2 * m.y);
-  const scale = computeStageScale(availW, availH, panel);
+  const scale = computeStageScale(availW, availH, panel && panelBeside);
   // Zero when the panel is gone, and both for the same reason: the row has one item left,
   // so there is no gap between anything, and the panel canvas is not drawn at all
   // (drawPanel returns before it reads these). A layout that still reported them would be
   // describing a column that is `display: none`.
-  const gap = panel ? STAGE_GAP * scale : 0;
-  const panelW = panel ? PANEL_NATIVE_W * scale : 0;
-  const panelH = panel ? PANEL_NATIVE_H * scale : 0;
+  const panelScale = Math.min(scale, PANEL_MAX_SCALE);
+  const gap = panel ? STAGE_GAP * panelScale : 0;
+  const panelW = panel ? PANEL_NATIVE_W * panelScale : 0;
+  const panelH = panel ? PANEL_NATIVE_H * panelScale : 0;
   // The panel is part of the artwork, so it is reserved in NATIVE px and scales with the
   // game — which is also the one place a taller window can cost a width-bound room a little
   // size. See the header; it is an accepted impossibility, not an oversight.

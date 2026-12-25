@@ -1,0 +1,26 @@
+{
+  "take": "65c4b9127a",
+  "line": "map-v-dal",
+  "scene": "moved",
+  "recipe": "8353aeee1c3b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 154039,
+  "tagged": "[contentedly] Let's keep up the good work.",
+  "createdAt": "2026-12-07T11:47:07.050Z",
+  "cut": [
+    2.12,
+    4.08
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "Let's keep up the good work.",
+    "ok": true
+  }
+}

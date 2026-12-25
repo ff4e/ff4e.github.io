@@ -1,0 +1,26 @@
+{
+  "take": "125525adda",
+  "line": "KD-elektr",
+  "scene": "briefing-2",
+  "recipe": "08f555964c61",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269795,
+  "tagged": "[stern] We have been notified that a certain nuclear power plant has been dumping its radioactive waste illegally. Check it out.",
+  "createdAt": "2026-11-21T21:54:50.675Z",
+  "cut": [
+    35.18,
+    41.92
+  ],
+  "dur": 6.61,
+  "check": {
+    "asr": "We have been notified that a certain nuclear power plant has been dumping its radioactive waste illegally. Check it out.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "4a63aad7a4",
+  "line": "sv-v-obojzivelny",
+  "scene": "tank-a",
+  "recipe": "a30441962272",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207922,
+  "tagged": "[helpfully] Maybe it was an amphibious tank.",
+  "createdAt": "2026-12-04T14:38:15.051Z",
+  "cut": [
+    2.49,
+    4.73
+  ],
+  "dur": 2.08,
+  "check": {
+    "asr": "Maybe it was an amphibious tank.",
+    "ok": true
+  }
+}

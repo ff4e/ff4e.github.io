@@ -1,0 +1,26 @@
+{
+  "take": "f41d83ec5c",
+  "line": "jed-x-nedam",
+  "scene": "clam",
+  "recipe": "01630e6084d4",
+  "model": "eleven_v4",
+  "speaker": "pearl-clam",
+  "voiceVersion": 1,
+  "voiceId": "Ty4vglJMVkhhaTXYU0fx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 112653,
+  "tagged": "[lazily] Nope.",
+  "createdAt": "2026-12-06T22:00:50.343Z",
+  "cut": [
+    5.09,
+    6.48
+  ],
+  "dur": 1.2,
+  "check": {
+    "asr": "Nope.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "dfa06eb27a",
+  "line": "ob-m-ceka",
+  "scene": "ob-m-ceka",
+  "recipe": "cf894f276e15",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 451781,
+  "tagged": "[indignantly] Do they expect us to solve it for them?!",
+  "createdAt": "2026-12-18T20:00:41.660Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.33,
+  "check": {
+    "asr": "Do they expect us to solve it for them?",
+    "ok": true
+  }
+}

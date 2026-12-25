@@ -1,0 +1,26 @@
+{
+  "take": "5d8d89a6c2",
+  "line": "ufo-m-ne",
+  "scene": "steel-a",
+  "recipe": "527faa64aa38",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 752953,
+  "tagged": "[dismayed] My goodness! What would I do in a room like that?",
+  "createdAt": "2026-12-06T20:06:29.955Z",
+  "cut": [
+    8.38,
+    11.95
+  ],
+  "dur": 3.4,
+  "check": {
+    "asr": "My goodness, what would I do in a room like that?",
+    "ok": true
+  }
+}

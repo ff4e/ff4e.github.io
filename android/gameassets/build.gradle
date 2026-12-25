@@ -1,0 +1,38 @@
+// The game's data — public/data, public/enhanced and public/enhanced-ai, ~450 MB — as a Play
+// install-time asset pack, for the release bundles alone.
+//
+// Why: Google Play caps an app bundle's base module at 200 MB compressed (Play Console help,
+// "Optimize your app's size and stay within Google Play app size limits"), and this data alone
+// is more. An install-time pack (1.5 GB cap) is installed with the app, as split APKs, and its
+// assets join the app's own: the same AssetManager paths, so the web view's asset server and
+// the TV host (media_android.c) read `public/data/...` exactly as before. A plain debug APK
+// (tools/run-android.mjs) cannot carry a pack, so the app leaves the data in its own assets
+// for debug builds and drops it only from release ones (app/build.gradle).
+//
+// The pack's assets are a copy of what `cap sync` put in app/src/main/assets/public, made at
+// build time (`syncGameAssets`) into src/main/assets, which is ignored by git.
+plugins {
+    id 'com.android.asset-pack'
+}
+
+assetPack {
+    packName = 'gameassets'
+    dynamicDelivery {
+        deliveryType = 'install-time'
+    }
+}
+
+def synced = file('../app/src/main/assets/public')
+tasks.register('syncGameAssets', Sync) {
+    description = 'Copy the synced web build\'s large asset directories into this pack.'
+    doFirst {
+        if (!new File(synced, 'data').isDirectory()) {
+            throw new GradleException("${synced} has no data/: run `npm run build:android` first")
+        }
+    }
+    from(synced) {
+        rootProject.ext.packedAssetDirs.each { include "${it}/**" }
+    }
+    into(file('src/main/assets/public'))
+}
+tasks.matching { it.name != 'syncGameAssets' && it.name != 'clean' }.configureEach { dependsOn 'syncGameAssets' }

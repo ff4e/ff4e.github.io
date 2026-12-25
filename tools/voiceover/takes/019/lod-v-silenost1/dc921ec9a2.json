@@ -1,0 +1,26 @@
+{
+  "take": "dc921ec9a2",
+  "line": "lod-v-silenost1",
+  "scene": "intro-b",
+  "recipe": "fbf2b2def900",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 821278,
+  "tagged": "[knowingly] I always knew it: the gods must be crazy.",
+  "createdAt": "2026-12-06T20:03:01.742Z",
+  "cut": [
+    0,
+    3.84
+  ],
+  "dur": 3.79,
+  "check": {
+    "asr": "I always knew it. The gods must be crazy.",
+    "ok": true
+  }
+}

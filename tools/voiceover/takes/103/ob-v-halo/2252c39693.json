@@ -1,0 +1,26 @@
+{
+  "take": "2252c39693",
+  "line": "ob-v-halo",
+  "scene": "ob-v-halo",
+  "recipe": "b442488f786d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 168291,
+  "tagged": "[shouting] Hellooo! We are here! Did you forget about us?",
+  "createdAt": "2026-12-18T16:45:34.978Z",
+  "cut": [
+    0,
+    4
+  ],
+  "dur": 3.87,
+  "check": {
+    "asr": "Hello! We are here! Did you forget about us?",
+    "ok": true
+  }
+}

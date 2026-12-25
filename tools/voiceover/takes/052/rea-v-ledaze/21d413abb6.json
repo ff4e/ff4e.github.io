@@ -1,0 +1,26 @@
+{
+  "take": "21d413abb6",
+  "line": "rea-v-ledaze",
+  "scene": "rods-b",
+  "recipe": "32cd2bcc95e0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 121583,
+  "tagged": "[thoughtfully] Unless, of course, this reactor works on some completely different principle.",
+  "createdAt": "2026-12-07T11:49:01.321Z",
+  "cut": [
+    0,
+    5.06
+  ],
+  "dur": 5.08,
+  "check": {
+    "asr": "Unless, of course, this reactor works on some completely different principle.",
+    "ok": true
+  }
+}

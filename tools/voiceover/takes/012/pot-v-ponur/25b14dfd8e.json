@@ -1,0 +1,26 @@
+{
+  "take": "25b14dfd8e",
+  "line": "pot-v-ponur",
+  "scene": "look-b",
+  "recipe": "732959ca3941",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 246161,
+  "tagged": "[hushed] Can you sense that atmosphere of doom and decay?",
+  "createdAt": "2026-12-04T14:15:29.463Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.29,
+  "check": {
+    "asr": "Can you sense that atmosphere of doom and decay?",
+    "ok": true
+  }
+}

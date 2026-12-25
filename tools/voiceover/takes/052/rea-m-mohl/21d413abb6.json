@@ -1,0 +1,26 @@
+{
+  "take": "21d413abb6",
+  "line": "rea-m-mohl",
+  "scene": "rods-b",
+  "recipe": "ca22b87ab764",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 121583,
+  "tagged": "[playfully] It could, of course, be a nucleo-particle megadisruptor with ultramezon colliders.",
+  "createdAt": "2026-12-07T11:49:01.321Z",
+  "cut": [
+    5.06,
+    10.77
+  ],
+  "dur": 5.55,
+  "check": {
+    "asr": "It could, of course, be a nucleoparticle mega-disruptor with ultrameson colliders.",
+    "ok": true
+  }
+}

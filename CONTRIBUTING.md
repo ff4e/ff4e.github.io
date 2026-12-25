@@ -45,6 +45,10 @@ line-range map: if a file is big enough to want one, split it instead.
 - The original `*.avi` movie files are **build source only**; the site ships the transcoded
   `*.mp4` produced by `tools/build-movies.mjs`. `public/data/{Writes,Program,256col}/` are
   runtime/staging/original-binary dirs and are intentionally not tracked.
+- The one exception is the **English voice-over**: `public/data/Sound/en/` is not 1998 data and is
+  not tracked. The deploy and the app release lanes build it from `tools/voiceover/takes/`, speech generated with ElevenLabs
+  (a paid plan) in voices designed for this project. No original recording was uploaded or cloned.
+  See `tools/voiceover/README.md`.
 
 ## Native audio on Mac
 
@@ -60,9 +64,9 @@ real samples off the end. AAC payloads and the encoder-priming edit stay intact.
 
 ## Native App Store reviews
 
-`src/app/storeReview.ts` requests Apple's review prompt after the 4th, 12th and 30th
-distinct genuine solve, only on iOS. Replays, demonstrations, developer auto-solves
-and cheats do not queue requests. The request waits two seconds on the map, after
+`src/app/storeReview.ts` requests the store's review prompt (Apple's, or Google Play's on
+Android) after the 4th, 12th and 30th distinct genuine solve, only in the native apps.
+Replays, demonstrations, developer auto-solves and cheats do not queue requests. The request waits two seconds on the map, after
 any win dialogue/story page; leaving the map or still being busy when the delay expires
 skips that opportunity. Restarting, loading or otherwise rebuilding the room also
 discards a pending opportunity, including during the win countdown.
@@ -70,23 +74,28 @@ Existing progress is not backfilled on launch. `ff.reviewMilestone` stores the h
 attempted milestone across launches, not proof of a displayed prompt or submitted rating.
 Apple controls presentation (including its limits and the user's review-request setting);
 TestFlight does not display the prompt. See [Apple's guidance](https://developer.apple.com/documentation/storekit/requesting-app-store-reviews).
+Google Play likewise keeps a quota, and shows nothing to a build not installed from Play.
 
 `src/platform/storeReview.ts` lazily loads Capacitor only for the native host and calls
-the app-local `StoreReviewPlugin.swift`, registered in `SafeAreaBridgeViewController`.
+the app-local `StoreReviewPlugin.swift`, registered in `SafeAreaBridgeViewController`, or on
+Android `StoreReviewPlugin.java` (Google Play's in-app review), registered in `MainActivity`.
 No third-party review plugin is needed. The web build does not request reviews.
 
 ## Deploy
 
 - Pushing a `v*` tag triggers the GitHub Actions Pages build (see `.github/workflows/`).
-  The live site is https://ff4e.github.io/.
+  The live site is https://fishfillets.net/.
 
 The web build is published to **GitHub Pages** via `.github/workflows/deploy.yml` (build on
-a pushed version tag `v*`, then Pages deploy — or run it manually via *workflow_dispatch*). Because `copyPublicDir` is disabled (see `vite.config.ts`),
+a pushed version tag `v*`, then Pages deploy — or run it manually via *workflow_dispatch*). It
+installs ffmpeg and builds the English voice packages (`npm run build:voices-en`, about two minutes).
+Because `copyPublicDir` is disabled (see `vite.config.ts`),
 `tools/stage-pages-assets.mjs` copies `public/*` into `dist/` (dereferencing the `public/data`
-symlink) and writes `.nojekyll` before the Pages artifact is uploaded. Optional
-**Cloudflare Web Analytics** is injected at build time only when the `CF_BEACON_TOKEN`
-secret (→ `VITE_CF_BEACON_TOKEN`) is set; otherwise analytics is a no-op (see
-`src/platform/analytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
+symlink) and writes `.nojekyll` before the Pages artifact is uploaded. The workflow also sets
+`VITE_STATS_URL`, which makes the website report page and room visits to the **play-statistics Worker**
+in [`stats/`](stats/README.md); without it, as in dev and in the app builds, nothing is sent
+(see `src/platform/stats.ts`). `VITE_CF_BEACON_TOKEN` likewise turns on **Cloudflare Web
+Analytics** (`src/platform/webAnalytics.ts`). The build stamps `__APP_VERSION__` / `__BUILD_HASH__` /
 `__BUILD_DATE__` (logged to the console at boot).
 
 Vite builds two HTML entry points: the game at `/` and the project page at

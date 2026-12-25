@@ -1,0 +1,26 @@
+{
+  "take": "12fb337c89",
+  "line": "jes-v-netopyr1",
+  "scene": "bat-what",
+  "recipe": "3dea3fe33c61",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 105979,
+  "tagged": "[matter-of-factly] It's a sculpture of a bat.",
+  "createdAt": "2026-12-07T13:17:32.820Z",
+  "cut": [
+    5.15,
+    7
+  ],
+  "dur": 1.58,
+  "check": {
+    "asr": "It's a sculpture of a bat.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "933f1bf845",
+  "line": "let-m-oko",
+  "scene": "eye",
+  "recipe": "5d39ba30a2fc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 157772,
+  "tagged": "[unimpressed] This is not a glass eye but a gyroscope. At least in this level.",
+  "createdAt": "2026-12-06T19:59:42.552Z",
+  "cut": [
+    9.27,
+    14
+  ],
+  "dur": 4.59,
+  "check": {
+    "asr": "This is not a glass eye, but a gyroscope. At least in this level.",
+    "ok": true
+  }
+}

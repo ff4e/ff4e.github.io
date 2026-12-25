@@ -1,0 +1,26 @@
+{
+  "take": "13939f8997",
+  "line": "dr-1-procja",
+  "scene": "whack-a",
+  "recipe": "60ff9328feef",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970263,
+  "tagged": "[muttering] Why did I have to get a ship full of laughing buffoons?",
+  "createdAt": "2026-12-04T21:06:22.557Z",
+  "cut": [
+    12.11,
+    16
+  ],
+  "dur": 3.77,
+  "check": {
+    "asr": "Why did I have to get a ship full of laughing buffoons?",
+    "ok": true
+  }
+}

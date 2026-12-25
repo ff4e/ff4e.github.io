@@ -1,0 +1,26 @@
+{
+  "take": "96099dbec2",
+  "line": "help3",
+  "scene": "demo-1",
+  "recipe": "3b75acffd0dc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294969,
+  "tagged": "[cheerfully] First we'll show you what can hurt us.",
+  "createdAt": "2026-11-21T22:36:11.350Z",
+  "cut": [
+    13.3,
+    16.04
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "First, we'll show you what can hurt us.",
+    "ok": true
+  }
+}

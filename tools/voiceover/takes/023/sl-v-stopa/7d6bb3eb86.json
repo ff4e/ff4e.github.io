@@ -1,0 +1,26 @@
+{
+  "take": "7d6bb3eb86",
+  "line": "sl-v-stopa",
+  "scene": "intro",
+  "recipe": "90508384d09a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 370615,
+  "tagged": "[eagerly] I think that we are finally on the trail of that mysterious city.",
+  "createdAt": "2026-12-04T22:27:10.362Z",
+  "cut": [
+    0,
+    3.67
+  ],
+  "dur": 3.74,
+  "check": {
+    "asr": "I think that we are finally on the trail of that mysterious city!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5c6a9d0a7e",
+  "line": "kuch-v-kreslo1",
+  "scene": "chair-b",
+  "recipe": "b8d72131090d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 835971,
+  "tagged": "[firmly] There should be no chairs in the kitchen.",
+  "createdAt": "2026-12-06T23:45:30.906Z",
+  "cut": [
+    0,
+    2.42
+  ],
+  "dur": 2.4,
+  "check": {
+    "asr": "There should be no chairs in the kitchen.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ccfdd31390",
+  "line": "pt1-m-nemuzu",
+  "scene": "glass",
+  "recipe": "9457605f1f83",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294620,
+  "tagged": "[a bit defensive] I can't do anything else for you.",
+  "createdAt": "2026-12-04T14:06:32.174Z",
+  "cut": [
+    3.08,
+    5.28
+  ],
+  "dur": 2.18,
+  "check": {
+    "asr": "I can't do anything else for you!",
+    "ok": true
+  }
+}

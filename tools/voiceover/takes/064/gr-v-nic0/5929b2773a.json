@@ -1,0 +1,26 @@
+{
+  "take": "5929b2773a",
+  "line": "gr-v-nic0",
+  "scene": "grail-a",
+  "recipe": "58f95707c1d3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 42676,
+  "tagged": "[calmly] A halo means nothing. The Holy Grail could look quite plain.",
+  "createdAt": "2026-12-07T13:18:50.285Z",
+  "cut": [
+    6.83,
+    11.2
+  ],
+  "dur": 4.08,
+  "check": {
+    "asr": "A halo means nothing. The Holy Grail could look quite plain.",
+    "ok": true
+  }
+}

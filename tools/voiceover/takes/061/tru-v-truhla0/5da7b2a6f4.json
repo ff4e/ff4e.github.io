@@ -1,0 +1,26 @@
+{
+  "take": "5da7b2a6f4",
+  "line": "tru-v-truhla0",
+  "scene": "chest",
+  "recipe": "b44c5f784e3d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 784980,
+  "tagged": "[briskly] It would be much easier with the chest closed.",
+  "createdAt": "2026-12-07T13:12:41.511Z",
+  "cut": [
+    4.84,
+    7.3
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "it would be much easier with the chest closed.",
+    "ok": true
+  }
+}

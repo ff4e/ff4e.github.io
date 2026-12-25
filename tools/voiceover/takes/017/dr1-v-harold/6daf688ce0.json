@@ -1,0 +1,26 @@
+{
+  "take": "6daf688ce0",
+  "line": "dr1-v-harold",
+  "scene": "intro-b",
+  "recipe": "b4dbbc134081",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 593568,
+  "tagged": "[eagerly] It could also belong to the niece of Harold the Great.",
+  "createdAt": "2026-12-04T14:52:58.844Z",
+  "cut": [
+    0,
+    2.83
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "It could also belong to the niece of Harold the Great!",
+    "ok": true
+  }
+}

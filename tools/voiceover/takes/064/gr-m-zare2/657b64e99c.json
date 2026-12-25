@@ -1,0 +1,26 @@
+{
+  "take": "657b64e99c",
+  "line": "gr-m-zare2",
+  "scene": "grail-c",
+  "recipe": "21afce41ae49",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27209,
+  "tagged": "[exasperated] Can't you see where they've put it? High up, right in the middle of the cave!",
+  "createdAt": "2026-12-07T13:19:03.884Z",
+  "cut": [
+    1.96,
+    7.05
+  ],
+  "dur": 4.91,
+  "check": {
+    "asr": "Can't you see where they've put it? High up, right in the middle of the cave!",
+    "ok": true
+  }
+}

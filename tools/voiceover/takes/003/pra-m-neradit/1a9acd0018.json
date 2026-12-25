@@ -1,0 +1,26 @@
+{
+  "take": "1a9acd0018",
+  "line": "pra-m-neradit",
+  "scene": "book-reminder",
+  "recipe": "a387ca3c849c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 309270,
+  "tagged": "Shhhh. We said no hints.",
+  "createdAt": "2026-12-06T19:55:22.388Z",
+  "cut": [
+    2.02,
+    4.48
+  ],
+  "dur": 2.42,
+  "check": {
+    "asr": "Shhh! We said no hints!",
+    "ok": true
+  }
+}

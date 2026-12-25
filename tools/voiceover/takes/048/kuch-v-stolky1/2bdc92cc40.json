@@ -1,0 +1,26 @@
+{
+  "take": "2bdc92cc40",
+  "line": "kuch-v-stolky1",
+  "scene": "tables-b",
+  "recipe": "e93c11e24289",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 907547,
+  "tagged": "[irritably] These tables are in the way.",
+  "createdAt": "2026-12-06T23:45:00.232Z",
+  "cut": [
+    0,
+    1.94
+  ],
+  "dur": 1.95,
+  "check": {
+    "asr": "These tables are in the way!",
+    "ok": true
+  }
+}

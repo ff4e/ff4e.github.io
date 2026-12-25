@@ -1,0 +1,192 @@
+{
+  "vit-hs-demoni0": {
+    "take": "823ca1c269",
+    "recipe": "3abe5a141a30",
+    "approved": "2026-12-06T21:03:56.358Z"
+  },
+  "vit-hs-dite0": {
+    "take": "0bc5afe842",
+    "recipe": "33b7a5eafdb9",
+    "approved": "2026-12-06T21:03:50.333Z"
+  },
+  "vit-hs-jidelna1": {
+    "take": "87e75150d9",
+    "recipe": "79cbe50a6160",
+    "approved": "2026-12-06T21:02:47.620Z"
+  },
+  "vit-hs-jidelna2": {
+    "take": "168e86af12",
+    "recipe": "6704689e9867",
+    "approved": "2026-12-04T23:55:36.061Z"
+  },
+  "vit-hs-kacir": {
+    "take": "0a082ce1cd",
+    "recipe": "7d2d736ccec5",
+    "approved": "2026-12-06T21:04:12.676Z"
+  },
+  "vit-hs-klid1": {
+    "take": "b41dbda299",
+    "recipe": "a7f4906272e0",
+    "approved": "2026-12-04T23:53:45.253Z"
+  },
+  "vit-hs-klid2": {
+    "take": "b41dbda299",
+    "recipe": "0f7e91841962",
+    "approved": "2026-12-04T23:53:52.017Z"
+  },
+  "vit-hs-klid3": {
+    "take": "b41dbda299",
+    "recipe": "2a7ce495880b",
+    "approved": "2026-12-04T23:53:58.881Z"
+  },
+  "vit-hs-klid4": {
+    "take": "b41dbda299",
+    "recipe": "9ad4862227b4",
+    "approved": "2026-12-04T23:54:03.969Z"
+  },
+  "vit-hs-lod0": {
+    "take": "f9dce71295",
+    "recipe": "8cf1e7102eeb",
+    "approved": "2026-12-06T21:03:12.542Z"
+  },
+  "vit-hs-pojis0": {
+    "take": "75b8cfbc3c",
+    "recipe": "b45522f93387",
+    "approved": "2026-12-06T21:03:30.075Z"
+  },
+  "vit-hs-reklama1": {
+    "take": "72bb87c0ad",
+    "recipe": "f6f80d7d9642",
+    "approved": "2026-12-05T00:05:58.098Z"
+  },
+  "vit-hs-reklama2": {
+    "take": "72bb87c0ad",
+    "recipe": "644f5a0e9f03",
+    "approved": "2026-12-05T00:05:59.859Z"
+  },
+  "vit-hs-reklama3": {
+    "take": "72bb87c0ad",
+    "recipe": "ac2997bccf84",
+    "approved": "2026-12-05T00:06:01.405Z"
+  },
+  "vit-hs-reklama4": {
+    "take": "72bb87c0ad",
+    "recipe": "a92a60abece7",
+    "approved": "2026-12-05T00:06:02.341Z"
+  },
+  "vit-hs-reklama5": {
+    "take": "78930bdd50",
+    "recipe": "5581b18671f9",
+    "approved": "2026-12-05T00:06:03.256Z"
+  },
+  "vit-hs-soud0": {
+    "take": "bd3342a5bf",
+    "recipe": "3ea4a4d02949",
+    "approved": "2026-12-04T23:55:55.935Z"
+  },
+  "vit-hs-vitejteA": {
+    "take": "e9a5c0b366",
+    "recipe": "f81bf8d7304d",
+    "approved": "2026-12-04T23:52:54.369Z"
+  },
+  "vit-hs-vitejteB": {
+    "take": "e9a5c0b366",
+    "recipe": "e8a32ee78435",
+    "approved": "2026-12-04T23:53:09.674Z"
+  },
+  "vit-hs-vitejteC": {
+    "take": "e9a5c0b366",
+    "recipe": "102d577af7f0",
+    "approved": "2026-12-04T23:53:19.183Z"
+  },
+  "vit-hs-vitejteD": {
+    "take": "e9a5c0b366",
+    "recipe": "8201d30c775b",
+    "approved": "2026-12-04T23:53:29.962Z"
+  },
+  "vit-hs-vodovod0": {
+    "take": "06759fbe4d",
+    "recipe": "d7086c0cd824",
+    "approved": "2026-12-06T21:03:39.534Z"
+  },
+  "vit-m-hlava": {
+    "take": "1ad72b6f66",
+    "recipe": "414f01c83c35",
+    "approved": "2026-12-04T23:51:49.244Z"
+  },
+  "vit-m-jak": {
+    "take": "d82d8b992a",
+    "recipe": "a620b312f310",
+    "approved": "2026-12-06T21:02:18.079Z"
+  },
+  "vit-m-jakze": {
+    "take": "e76ab0286c",
+    "recipe": "d181343a3f5d",
+    "approved": "2026-12-04T23:50:37.847Z"
+  },
+  "vit-m-nebo": {
+    "take": "144b1a6ca4",
+    "recipe": "093490a5350f",
+    "approved": "2026-12-04T23:51:13.220Z"
+  },
+  "vit-m-nechutne": {
+    "take": "e76ab0286c",
+    "recipe": "5fded8e676c2",
+    "approved": "2026-12-04T23:50:50.564Z"
+  },
+  "vit-m-nezkusime": {
+    "take": "9f0c8ebb9c",
+    "recipe": "8320a05fe1e7",
+    "approved": "2026-12-04T23:51:22.165Z"
+  },
+  "vit-m-tak": {
+    "take": "c22765db73",
+    "recipe": "4c07a95a8603",
+    "approved": "2026-12-04T23:52:12.792Z"
+  },
+  "vit-m-vecnost": {
+    "take": "d82d8b992a",
+    "recipe": "19b37a655923",
+    "approved": "2026-12-06T21:02:03.561Z"
+  },
+  "vit-v-automat": {
+    "take": "144b1a6ca4",
+    "recipe": "ec94c85cecef",
+    "approved": "2026-12-04T23:51:03.222Z"
+  },
+  "vit-v-hlava": {
+    "take": "1ad72b6f66",
+    "recipe": "32ef7658e666",
+    "approved": "2026-12-04T23:51:56.900Z"
+  },
+  "vit-v-krabi": {
+    "take": "c22765db73",
+    "recipe": "ff9f4ee463da",
+    "approved": "2026-12-04T23:52:08.221Z"
+  },
+  "vit-v-nevsimla": {
+    "take": "1ad72b6f66",
+    "recipe": "aac843d163a0",
+    "approved": "2026-12-04T23:51:42.021Z"
+  },
+  "vit-v-noa": {
+    "take": "41cd243858",
+    "recipe": "3e87bcf360d5",
+    "approved": "2026-12-04T23:52:30.424Z"
+  },
+  "vit-v-pockej": {
+    "take": "c22765db73",
+    "recipe": "61fe2278545b",
+    "approved": "2026-12-04T23:52:20.526Z"
+  },
+  "vit-v-proc": {
+    "take": "9f0c8ebb9c",
+    "recipe": "3bfc252f4968",
+    "approved": "2026-12-04T23:51:32.669Z"
+  },
+  "vit-v-vazne": {
+    "take": "e76ab0286c",
+    "recipe": "27902af0d97e",
+    "approved": "2026-12-04T23:50:45.424Z"
+  }
+}

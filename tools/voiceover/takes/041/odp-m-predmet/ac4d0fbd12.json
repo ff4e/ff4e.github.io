@@ -1,0 +1,26 @@
+{
+  "take": "ac4d0fbd12",
+  "line": "odp-m-predmet",
+  "scene": "animated-c",
+  "recipe": "6cce4bc96941",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 16480,
+  "tagged": "[complaining] And there isn't even a funny animated object here.",
+  "createdAt": "2026-12-06T23:25:56.741Z",
+  "cut": [
+    0,
+    3.15
+  ],
+  "dur": 3.14,
+  "check": {
+    "asr": "And there isn't even a funny animated object here!",
+    "ok": true
+  }
+}

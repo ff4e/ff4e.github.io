@@ -1,0 +1,26 @@
+{
+  "take": "34c7b2dc71",
+  "line": "kor-m-lezekrkem",
+  "scene": "fed-up-c",
+  "recipe": "3579575f6519",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 698174,
+  "tagged": "[fed up] I'm getting sick of it...",
+  "createdAt": "2026-12-06T21:37:10.539Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 1.91,
+  "check": {
+    "asr": "I'm getting sick of it!",
+    "ok": true
+  }
+}

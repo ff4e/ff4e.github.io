@@ -1,0 +1,26 @@
+{
+  "take": "d128ab22fb",
+  "line": "dr1-x-erik",
+  "scene": "intro-b",
+  "recipe": "0edf10acf3d8",
+  "model": "eleven_v4",
+  "speaker": "dragon-head",
+  "voiceVersion": 1,
+  "voiceId": "xKo5o4PYpP7nTl9Gcgcp",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 593569,
+  "tagged": "[matter-of-fact] I always thought I was the fishing boat of Eric the Unready... But today I learned the truth. Oh well, it's never too late to start a new life!",
+  "createdAt": "2026-12-06T20:02:10.351Z",
+  "cut": [
+    10.04,
+    20.16
+  ],
+  "dur": 10.1,
+  "check": {
+    "asr": "I always thought I was the fishing boat of Eric the Unready, but today I learned the truth. Oh well, it's never too late to start a new life.",
+    "ok": true
+  }
+}

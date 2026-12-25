@@ -1,0 +1,26 @@
+{
+  "take": "23a3a6a6b5",
+  "line": "rea-v-radeji",
+  "scene": "rods-d",
+  "recipe": "6cf8df37936d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 382247,
+  "tagged": "[firmly] I'd rather stick to a more rational explanation.",
+  "createdAt": "2026-12-07T11:49:14.346Z",
+  "cut": [
+    0,
+    2.95
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "I'd rather stick to a more rational explanation.",
+    "ok": true
+  }
+}

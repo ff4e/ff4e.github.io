@@ -1,0 +1,26 @@
+{
+  "take": "16c857c2c3",
+  "line": "zr-v-vzdyt",
+  "scene": "careful",
+  "recipe": "4e6b40be6392",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 279611,
+  "tagged": "[dryly] Don't say I didn't warn you!",
+  "createdAt": "2026-12-04T14:04:28.019Z",
+  "cut": [
+    1.15,
+    3.12
+  ],
+  "dur": 1.7,
+  "check": {
+    "asr": "Don't say I didn't warn you.",
+    "ok": true
+  }
+}

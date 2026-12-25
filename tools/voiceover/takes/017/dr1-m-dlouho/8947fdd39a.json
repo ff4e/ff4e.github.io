@@ -1,0 +1,26 @@
+{
+  "take": "8947fdd39a",
+  "line": "dr1-m-dlouho",
+  "scene": "intro-a",
+  "recipe": "56b41dd3eaa6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 104159,
+  "tagged": "This ship must have sunk a LONG time ago.",
+  "createdAt": "2026-12-06T20:02:00.793Z",
+  "cut": [
+    0,
+    2.97
+  ],
+  "dur": 2.97,
+  "check": {
+    "asr": "This ship must have sunk a long time ago.",
+    "ok": true
+  }
+}

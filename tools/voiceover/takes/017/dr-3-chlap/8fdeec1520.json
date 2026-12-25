@@ -1,0 +1,26 @@
+{
+  "take": "8fdeec1520",
+  "line": "dr-3-chlap",
+  "scene": "beard-4",
+  "recipe": "482173721de9",
+  "model": "eleven_v4",
+  "speaker": "viking-elder",
+  "voiceVersion": 2,
+  "voiceId": "F7ukH8Cx9PErYMpXLzjx",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 61264,
+  "tagged": "[scoffing] A warrior with braids. It's unheard of.",
+  "createdAt": "2026-12-04T21:06:01.219Z",
+  "cut": [
+    4.43,
+    8.75
+  ],
+  "dur": 4.15,
+  "check": {
+    "asr": "Heh, a warrior with braids. It's unheard of!",
+    "ok": true
+  }
+}

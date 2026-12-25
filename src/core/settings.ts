@@ -5,7 +5,8 @@
  * (`tahlo_snd/talk/music`) mapped to a level through the `Volumes[]` table
  * (Uovl.pas:19), and the subtitle mode is Czech / English / off
  * (`titles = tit_cz | tit_eng | tit_no`, with `tit_def` remembering the last
- * non-off choice for the help screens).
+ * non-off choice for the help screens). The port adds the voice language: the 1998
+ * Czech recordings or the English voice-over (tools/voiceover).
  */
 
 import { isFitMode, type FitMode } from '../app/layout.js';
@@ -18,6 +19,9 @@ export type VolumeBus = 'effect' | 'voice' | 'music';
 
 /** Subtitle language, extending the port's cz/en with an off state (tit_no). */
 export type SubtitleMode = 'cz' | 'en' | 'off';
+
+/** The language the fish speak: the 1998 Czech voices or the port's English voice-over. */
+export type VoiceLanguage = 'cz' | 'en';
 
 /**
  * Which art tier the game draws in: the 1998 palette art, the truecolor enhanced art,
@@ -84,6 +88,8 @@ export interface Settings {
   subtitles: SubtitleMode;
   /** Last non-off subtitle language (tit_def) — used by the help screens. */
   titDef: 'cz' | 'en';
+  /** The voice language (the port's; the original only speaks Czech). */
+  voices: VoiceLanguage;
   /**
    * Whether the intro movie has already been shown (the original's `START`
    * registry flag, flipped `START`→`NO` after the first run — UMain.pas:677-682).
@@ -102,13 +108,14 @@ export interface Settings {
 
 const STORAGE_KEY = 'ff.options';
 
-/** Czech devices default to Czech subtitles; other devices use English. */
+/** Czech devices default to Czech subtitles and voices; other devices use English. */
 export function defaultSettings(language = 'en'): Settings {
   const czech = /^cs(?:-|$)/i.test(language);
   return {
     volume: { ...DEFAULT_INDEX },
     subtitles: czech ? 'cz' : 'en',
     titDef: czech ? 'cz' : 'en',
+    voices: czech ? 'cz' : 'en',
     introSeen: false,
     fitMode: 'medium',
   };
@@ -137,6 +144,8 @@ export function loadSettings(language?: string): Settings {
       if (j.subtitles !== 'off') s.titDef = j.subtitles;
     }
     if (j.titDef === 'cz' || j.titDef === 'en') s.titDef = j.titDef;
+    // A save from before the voice setting speaks the language its player reads.
+    s.voices = j.voices === 'cz' || j.voices === 'en' ? j.voices : s.titDef;
     if (typeof j.introSeen === 'boolean') s.introSeen = j.introSeen;
     // Legacy 'capped' → 'medium'; otherwise accept any current fit mode.
     const fm = (j as { fitMode?: unknown }).fitMode;

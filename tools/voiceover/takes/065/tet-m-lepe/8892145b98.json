@@ -1,0 +1,26 @@
+{
+  "take": "8892145b98",
+  "line": "tet-m-lepe",
+  "scene": "stack",
+  "recipe": "6a22e607ddb4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 469463,
+  "tagged": "[ruefully] Hmm... I should have arranged it better.",
+  "createdAt": "2026-12-07T13:20:51.279Z",
+  "cut": [
+    3.33,
+    6.24
+  ],
+  "dur": 2.93,
+  "check": {
+    "asr": "Hmm, I should have arranged it better.",
+    "ok": true
+  }
+}

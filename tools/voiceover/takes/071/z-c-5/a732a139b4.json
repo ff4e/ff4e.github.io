@@ -1,0 +1,26 @@
+{
+  "take": "a732a139b4",
+  "line": "z-c-5",
+  "scene": "hour-count-2",
+  "recipe": "e61cb50bfb32",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 194537,
+  "tagged": "five,",
+  "createdAt": "2026-12-07T13:51:54.539Z",
+  "cut": [
+    0.68,
+    1.44
+  ],
+  "dur": 0.94,
+  "check": {
+    "asr": "Five.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a834e2e68d",
+  "line": "d1-4-brb2",
+  "scene": "stop-c",
+  "recipe": "1facd168b8f5",
+  "model": "eleven_v4",
+  "speaker": "band-bassist",
+  "voiceVersion": 3,
+  "voiceId": "Oj3WoABsL1nULbkPcdEF",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700312,
+  "tagged": "How's that possible?",
+  "createdAt": "2026-12-06T19:59:11.756Z",
+  "cut": [
+    2.2,
+    4.06
+  ],
+  "dur": 1.81,
+  "check": {
+    "asr": "How's that possible?",
+    "ok": true
+  }
+}

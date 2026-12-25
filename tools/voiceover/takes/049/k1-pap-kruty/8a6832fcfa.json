@@ -1,0 +1,27 @@
+{
+  "take": "8a6832fcfa",
+  "line": "k1-pap-kruty",
+  "scene": "parrot-idle-a",
+  "recipe": "dae1a00fca5b",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 533337,
+  "tagged": "[muttering] Crrruel Captain Silverrrr...",
+  "createdAt": "2026-12-18T16:14:05.888Z",
+  "cut": [
+    2.85,
+    5.58
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "Cruel Captain Silver.",
+    "ok": true,
+    "reason": "not checked: the parrot's rolled Rs, spelled out"
+  }
+}

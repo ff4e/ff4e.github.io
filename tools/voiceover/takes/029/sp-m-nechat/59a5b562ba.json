@@ -1,0 +1,26 @@
+{
+  "take": "59a5b562ba",
+  "line": "sp-m-nechat",
+  "scene": "leave-a",
+  "recipe": "e6af939e13e5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 741221,
+  "tagged": "[hopefully] What if we just leave that plug here?",
+  "createdAt": "2026-12-06T21:23:08.317Z",
+  "cut": [
+    0,
+    2.41
+  ],
+  "dur": 2.38,
+  "check": {
+    "asr": "What if we just leave that plug here?",
+    "ok": true
+  }
+}

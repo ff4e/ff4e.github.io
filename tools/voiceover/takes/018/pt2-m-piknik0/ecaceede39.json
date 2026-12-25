@@ -1,0 +1,26 @@
+{
+  "take": "ecaceede39",
+  "line": "pt2-m-piknik0",
+  "scene": "picnic-a",
+  "recipe": "c4194caa8710",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 113547,
+  "tagged": "It looks like their picnic is coming to an end.",
+  "createdAt": "2026-12-04T14:59:58.535Z",
+  "cut": [
+    0,
+    2.7
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "It looks like their picnic is coming to an end.",
+    "ok": true
+  }
+}

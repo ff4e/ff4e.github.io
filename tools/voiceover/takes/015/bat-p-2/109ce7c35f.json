@@ -1,0 +1,26 @@
+{
+  "take": "109ce7c35f",
+  "line": "bat-p-2",
+  "scene": "call-a",
+  "recipe": "95ebee3f2a78",
+  "model": "eleven_v4",
+  "speaker": "snail-brother",
+  "voiceVersion": 1,
+  "voiceId": "KpYsyrztg30i3X4TCbQJ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 784902,
+  "tagged": "[hopefully] Are you there, brother?",
+  "createdAt": "2026-12-04T14:35:05.587Z",
+  "cut": [
+    0.78,
+    2.26
+  ],
+  "dur": 1.2,
+  "check": {
+    "asr": "Are you there, brother?",
+    "ok": true
+  }
+}

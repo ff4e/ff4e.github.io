@@ -1,0 +1,26 @@
+{
+  "take": "b9926d9ef7",
+  "line": "ka2-v-napad",
+  "scene": "tentacles",
+  "recipe": "59463d9987b8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 110908,
+  "tagged": "[sheepishly] I'm sorry. It was just an idea.",
+  "createdAt": "2026-12-07T11:36:18.189Z",
+  "cut": [
+    7.44,
+    10.16
+  ],
+  "dur": 2.58,
+  "check": {
+    "asr": "I'm sorry, it was just an idea.",
+    "ok": true
+  }
+}

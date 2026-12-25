@@ -1,0 +1,26 @@
+{
+  "take": "5ea1b8482d",
+  "line": "help6",
+  "scene": "demo-2",
+  "recipe": "d3ff22e0abe3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471805,
+  "tagged": "[explaining] We also can't swim downwards when carrying an object, because it would fall on us.",
+  "createdAt": "2026-11-21T22:36:19.216Z",
+  "cut": [
+    3.24,
+    8.3
+  ],
+  "dur": 4.88,
+  "check": {
+    "asr": "We also can't swim downwards when carrying an object because it would fall on us.",
+    "ok": true
+  }
+}

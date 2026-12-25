@@ -1,0 +1,26 @@
+{
+  "take": "fe7d28c34c",
+  "line": "sp-v-vratit1",
+  "scene": "back-b",
+  "recipe": "b6d05038a6be",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 925837,
+  "tagged": "[solemnly] We can put it back in place as a token of our esteem for the citizens' heroic effort to keep their city afloat. As a memorial to their ingenuity, skill and... persistence.",
+  "createdAt": "2026-12-06T21:22:30.316Z",
+  "cut": [
+    1.87,
+    13.6
+  ],
+  "dur": 11.55,
+  "check": {
+    "asr": "We can put it back in place as a token of our esteem for the citizens' heroic effort to keep their city afloat, as a memorial to their ingenuity, skill, and persistence.",
+    "ok": true
+  }
+}

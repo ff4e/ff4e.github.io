@@ -1,0 +1,26 @@
+{
+  "take": "0cc757bad2",
+  "line": "dr-1-aztambudem",
+  "scene": "row-1",
+  "recipe": "9f4f9833faa8",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 72100,
+  "tagged": "[patiently] I'll let you know once we get there.",
+  "createdAt": "2026-12-04T21:05:01.889Z",
+  "cut": [
+    2.56,
+    5.15
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "I'll let you know once we get there.",
+    "ok": true
+  }
+}

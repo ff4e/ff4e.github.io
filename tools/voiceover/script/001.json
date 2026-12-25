@@ -1,0 +1,432 @@
+{
+  "room": 1,
+  "name": "PRVNI",
+  "lines": {
+    "1st-m-cotobylo": {
+      "speaker": "small",
+      "cz": "Co to bylo?",
+      "text": "What was that?",
+      "tagged": "[startled] What was that?",
+      "czSec": 1.58,
+      "note": "Czech: high pitch (z +1.1), loud, narrow range, rising end: a startled question | 2026-11-21 studio: tags \"[startled, alarmed] What was that?\" -> \"[startled] What was that?\" | 2026-11-21 studio: tags \"[startled] What was that?\" -> \"[startled] What was that?\""
+    },
+    "1st-v-netusim": {
+      "speaker": "big",
+      "cz": "Nemám tušení.",
+      "text": "I have no idea.",
+      "tagged": "[calm, unbothered, dry] I have no idea.",
+      "czSec": 1.7,
+      "note": "Czech: normal level, falling end: flat, unbothered",
+      "gainDb": 1
+    },
+    "1st-v-ven": {
+      "speaker": "big",
+      "cz": "Měli bychom se podívat ven.",
+      "text": "We should go and have a look outside.",
+      "tagged": "[matter-of-fact] We should go and have a look outside.",
+      "czSec": 2.37,
+      "note": "Czech: brisk (rate z +1.2), falling: decisive, practical"
+    },
+    "1st-m-pockej": {
+      "speaker": "small",
+      "cz": "Počkej na mě, jdu s tebou!",
+      "text": "Wait! I'm going with you.",
+      "tagged": "[urgent] Wait! I'm going with you!",
+      "czSec": 2.64,
+      "note": "Czech: starts +5 st high and drops, wide range 19 st, slower: calling out after him | 2026-11-21 studio: tags \"[calling after him, eager] Wait! I'm going with you!\" -> \"[calling after him] Wait! I'm going with you!\" | 2026-11-21 studio: tags \"[calling after him] Wait! I'm going with you!\" -> \"[urgent] Wait! I'm going with you!\""
+    },
+    "1st-m-proc": {
+      "speaker": "small",
+      "cz": "Proč se nic neděje?",
+      "text": "Why isn't anything happening?",
+      "tagged": "[puzzled] Why isn't ANYTHING happening?",
+      "czSec": 1.99,
+      "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored | 2026-11-21 studio: tags \"[impatient, puzzled] Why isn't ANYTHING happening?\" -> \"[puzzled] Why isn't ANYTHING happening?\"",
+      "gainDb": 1
+    },
+    "1st-m-hej": {
+      "speaker": "small",
+      "cz": "Hej, hráči!",
+      "text": "Hey, player!",
+      "tagged": "[calling out loudly, drawn out] Hey... player!",
+      "czSec": 1.89,
+      "note": "Czech: very high (z +1.9), very slow (rate z -2.1): drawn-out call to the player"
+    },
+    "1st-v-navod1": {
+      "speaker": "big",
+      "cz": "Můžeš nás ovládat kurzorovými šipkami a mezerníkem mezi námi přepínat.",
+      "text": "You can control us with arrow keys and use the space bar to switch fish.",
+      "tagged": "[friendly, explaining to the player] You can control us with arrow keys and use the space bar to switch fish.",
+      "czSec": 5.83,
+      "note": "Czech: higher than usual (z +1.8), louder, brisk: helpful tutorial voice"
+    },
+    "1st-m-navod2": {
+      "speaker": "small",
+      "cz": "Také můžeš použít přímé ovládání - klávesy jsou napsány na ovládacím panelu.",
+      "text": "Or you can use direct control -- the keys are shown on the control panel.",
+      "tagged": "[eagerly chiming in] Or you can use direct control -- the keys are shown on the control panel.",
+      "czSec": 5.53,
+      "note": "Czech: loud (z +1.7), fast, wide range 20 st: eager, keen to add something"
+    },
+    "1st-v-navod3": {
+      "speaker": "big",
+      "cz": "Tam také vidíš, kdo z nás je zrovna aktivní.",
+      "text": "There you can also see which one of us is currently active.",
+      "tagged": "[explaining patiently] There you can also see which one of us is currently active.",
+      "czSec": 3.82,
+      "note": "Czech: average: calm explanation"
+    },
+    "1st-m-navod4": {
+      "speaker": "small",
+      "cz": "A nebo myškou - někam ukaž levým tlačítkem a když tam můžeme dojet…",
+      "text": "Or you can control us with the mouse -- left-click somewhere and...",
+      "tagged": "[animated, enthusiastic] Or you can control us with the mouse -- left-click somewhere and...",
+      "czSec": 5.8,
+      "note": "Czech: widest range (27 st, z +1.8): very animated; ends mid-sentence for the big fish"
+    },
+    "1st-v-navod5": {
+      "speaker": "big",
+      "cz": "…aniž bychom něčím hýbali…",
+      "text": "...if we can get there without moving anything...",
+      "tagged": "[continuing her sentence, carefully] ...if we can get there without moving anything...",
+      "czSec": 2.65,
+      "note": "Czech: low, rising end (+7 st/s): continuation, hands the sentence back"
+    },
+    "1st-m-navod6": {
+      "speaker": "small",
+      "cz": "…tak tam jedeme.",
+      "text": "...we'll follow your clicks.",
+      "tagged": "[finishing the sentence, simply] ...we'll follow your clicks.",
+      "czSec": 1.68,
+      "note": "Czech: low for her (z -1.6), narrow, flat: plain sentence ending"
+    },
+    "1st-v-navod7": {
+      "speaker": "big",
+      "cz": "A když někam klikneš pravým, tak tím směrem zkrátka zkusíme jet, překážky nepřekážky…",
+      "text": "And when you right-click somewhere, we'll try to get there, pushing aside all obstacles in our way.",
+      "tagged": "[explaining, with a touch of bravado] And when you right-click somewhere, we'll try to get there, pushing aside ALL obstacles in our way.",
+      "czSec": 6.66,
+      "note": "Czech: wide range (13 st), falling to the end: confident, a little boastful"
+    },
+    "1st-m-navod8": {
+      "speaker": "small",
+      "cz": "No a tvým cílem by mělo být dostat nás oba ven.",
+      "text": "Your goal should be to get both of us outside.",
+      "tagged": "[earnest, encouraging] Your goal should be to get BOTH of us outside.",
+      "czSec": 3.78,
+      "note": "Czech: climbs +7.5 st mid-line, then falls; louder: earnest"
+    },
+    "1st-v-davej": {
+      "speaker": "big",
+      "cz": "A dávej pozor, ať nám neublížíš. Když nám něco hodíš na hlavu nebo…",
+      "text": "And be careful not to hurt us. If you drop something on us or...",
+      "tagged": "[serious, warning] And be careful not to hurt us. [ominous] If you drop something on us or...",
+      "czSec": 5.6,
+      "note": "Czech: louder (z +1.2), 0.44 s pause, trails off: a warning that gets interrupted",
+      "gainDb": 2
+    },
+    "1st-m-nechtoho": {
+      "speaker": "small",
+      "cz": "Už toho nech, to mu řekneme v příští místnosti.",
+      "text": "Oh, stop it. We'll tell the player in the next level.",
+      "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell the player in the next level.",
+      "czSec": 3.59,
+      "note": "Czech: quiet (z -1.4), fast: cuts him off, conspiratorial",
+      "gainDb": 4
+    },
+    "1st-v-takdobre": {
+      "speaker": "big",
+      "cz": "Tak dobře.",
+      "text": "Okay.",
+      "tagged": "[sighs] Okay.",
+      "czSec": 1.18,
+      "note": "Czech: very quiet (z -2.7), low, steep fall: grudging, resigned | 2026-11-21: \"[sighs, resigned, quietly] Okay.\" made the model say \"Okay. Okay.\" in 5 of 6 takes; simplified.",
+      "gainDb": 2
+    },
+    "1st-m-neprojedu": {
+      "speaker": "small",
+      "cz": "Tudy neprojedu. Zavazí mi ten ocelový válec.",
+      "text": "I can't get through here. That steel cylinder is in the way.",
+      "tagged": "[frustrated, complaining] I can't get through here. That steel cylinder is in the way.",
+      "czSec": 3.69,
+      "note": "Czech: fast (rate z +1.8), louder, flat: grumbling complaint"
+    },
+    "1st-m-nepohnu": {
+      "speaker": "small",
+      "cz": "S tou ocelí nepohnu. Nechceš mi pomoct?",
+      "text": "I can't move that cylinder. Can you help me?",
+      "tagged": "[straining, effortful] I can't move that cylinder. [sweetly, asking for help] Can you help me?",
+      "czSec": 3.18,
+      "note": "Czech: huge range (28 st) with an 11 st dip, rising end: strain, then a sweet request"
+    },
+    "1st-v-takukaz": {
+      "speaker": "big",
+      "cz": "Tak ukaž…",
+      "text": "No problem...",
+      "tagged": "[casual, unhurried, quietly confident] No problem...",
+      "czSec": 1.76,
+      "note": "Czech: quiet, narrowest range (3 st, z -2.1), slow: easy-going, \"let me see\"",
+      "gainDb": 1
+    },
+    "1st-m-hmmm": {
+      "speaker": "small",
+      "cz": "Hmmm… Pohneš s tím. To já bych nedokázala!",
+      "text": "Wow, you moved it! I could never do that!",
+      "tagged": "[impressed, admiring] Wow... you moved it! [laughs softly] I could NEVER do that!",
+      "czSec": 4.55,
+      "note": "Czech: starts with a thoughtful \"Hmmm\" and a pause, low then wide range, slow: admiring, half-teasing"
+    },
+    "1st-m-diky": {
+      "speaker": "small",
+      "cz": "Díky, už můžu jít s tebou.",
+      "text": "Thanks, now I can go with you.",
+      "tagged": "[warmly, relieved] Thanks, now I can go with you.",
+      "czSec": 2.76,
+      "note": "Czech: quiet, narrow range: warm thanks"
+    },
+    "1st-v-nemuzu": {
+      "speaker": "big",
+      "cz": "Zatraceně, nemůžu tudy prolézt.",
+      "text": "Darn it, I can't get through.",
+      "tagged": "[straining, exasperated] Darn it... I can't get through!",
+      "czSec": 4.27,
+      "note": "Czech: slow (rate z -1.5), pitch climbs +6-8 st at the end: struggling, exasperated"
+    },
+    "1st-v-pribral": {
+      "speaker": "big",
+      "cz": "Nějak jsem asi přibral.",
+      "text": "I must have gained some weight.",
+      "tagged": "[sheepish, muttering to himself] I must have gained some weight.",
+      "czSec": 2.18,
+      "note": "Czech: quiet (z -1.4), low, narrow range: embarrassed mutter",
+      "gainDb": 3
+    },
+    "1st-v-posunout": {
+      "speaker": "big",
+      "cz": "Nemůžeš posunout tu židli kousek vlevo?",
+      "text": "Could you push the chair a little bit to the left?",
+      "tagged": "[politely asking] Could you push the chair a little bit to the left?",
+      "czSec": 3.33,
+      "note": "Czech: higher (z +1.2), rising end: polite request"
+    },
+    "1st-v-chyba": {
+      "speaker": "big",
+      "cz": "Tak to byla chyba. Správné řešení musí být takové, abychom odjeli oba.",
+      "text": "Oops! That was a mistake. Both of us need a way out before we can go on.",
+      "tagged": "[dismayed] Oops! [sighs] That was a mistake. [explaining] Both of us need a way out before we can go on.",
+      "czSec": 6.2,
+      "note": "Czech: widest range for him (17 st, z +2.1), 0.45 s pause: dismay, then explanation"
+    },
+    "1st-v-nedostanu": {
+      "speaker": "big",
+      "cz": "Já už se teď ven nedostanu. Musíš celou místnost hrát znovu.",
+      "text": "There's no way I can get out now. You'll have to restart the level.",
+      "tagged": "[resigned, a little gloomy] There's no way I can get out now. [matter-of-fact] You'll have to restart the level.",
+      "czSec": 5.74,
+      "note": "Czech: 0.49 s pause, ordinary level, falling end: resigned"
+    },
+    "1st-v-stiskni": {
+      "speaker": "big",
+      "cz": "Stiskni tlačítko zpětného výmazu.",
+      "text": "You have to press the long arrow on your keyboard.",
+      "tagged": "[instructive, a bit formal] You have to press the long arrow on your keyboard.",
+      "czSec": 2.81,
+      "note": "Czech: starts high (+6 st) and steps down: formal instruction"
+    },
+    "1st-m-backspace": {
+      "speaker": "small",
+      "cz": "On myslí backspace.",
+      "text": "Humans call it a backspace key.",
+      "tagged": "[dryly, correcting him, aside to the player] Humans call it a backspace key.",
+      "czSec": 1.85,
+      "note": "Czech: flat, then a sharp drop at the very end: dry correction",
+      "gainDb": 2
+    },
+    "1st-v-jedno": {
+      "speaker": "big",
+      "cz": "To je jedno.",
+      "text": "Whatever. It was funnier in Czech.",
+      "tagged": "[dismissive, grumbling] Whatever. [deadpan] It was funnier in Czech.",
+      "czSec": 1.58,
+      "note": "Czech: low (z -1.6), then a +10 st jump at the end: grumpy brush-off",
+      "gainDb": 2
+    },
+    "1st-v-najit": {
+      "speaker": "big",
+      "cz": "Můžeš si to najít i na ovládacím panelu.",
+      "text": "You can also find the restart option on the control panel.",
+      "tagged": "[quickly, matter-of-fact] You can also find the restart option on the control panel.",
+      "czSec": 3.08,
+      "note": "Czech: fastest line (rate z +2.3), flat: rattled off"
+    },
+    "1st-m-pokud": {
+      "speaker": "small",
+      "cz": "Pokud máš pocit, že jsi už řešení zkazil, nevadí.",
+      "text": "If you think you've gone wrong, no problem. You can restart the level.",
+      "tagged": "[reassuring, friendly] If you think you've gone wrong, no problem. You can restart the level.",
+      "czSec": 4.03,
+      "note": "Czech: wide range (19 st), even level: reassuring"
+    },
+    "1st-v-znovu": {
+      "speaker": "big",
+      "cz": "Chceš-li to zkustit znovu, stiskni tlačítko zpětného výmazu.",
+      "text": "You just have to press the long arrow on your keyboard.",
+      "tagged": "[helpfully explaining] You just have to press the long arrow on your keyboard.",
+      "czSec": 4.29,
+      "note": "Czech: higher (z +1.2), falling: helpful instruction"
+    },
+    "1st-x-ocel": {
+      "speaker": "steel-cylinder",
+      "cz": "Jsem těžký ocelový válec. Pohnout se mnou není nic jednoduchého. Taková malá rybka, jako je támhleta oranžová, vůbec nemá šanci. Rozmáčknul bych ji jedna dvě.",
+      "text": "I'm a heavy steel cylinder. It's not easy to move me around. A tiny fish like the orange one over there simply has no chance. I could squash her in no time.",
+      "tagged": "[slow, booming, pompous] I'm a heavy steel cylinder. [proudly] It's not easy to move me around. [condescending, savouring every word] A tiny fish like the orange one over there simply has NO chance. [smug, mock-menacing] I could squash her in no time. [deep chuckle]",
+      "czSec": 21.9,
+      "note": "Czech: very slow (2.5 syl/s), very low (83 Hz), huge range, pauses: slow, pompous bragging"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "1st-m-cotobylo",
+        "1st-v-netusim",
+        "1st-v-ven",
+        "1st-m-pockej"
+      ],
+      "delays": [
+        17,
+        6,
+        15,
+        3
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "call",
+      "lines": [
+        "1st-m-proc",
+        "1st-m-hej"
+      ],
+      "delays": [
+        5,
+        9
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "tutorial",
+      "lines": [
+        "1st-v-navod1",
+        "1st-m-navod2",
+        "1st-v-navod3",
+        "1st-m-navod4",
+        "1st-v-navod5",
+        "1st-m-navod6",
+        "1st-v-navod7",
+        "1st-m-navod8",
+        "1st-v-davej",
+        "1st-m-nechtoho",
+        "1st-v-takdobre"
+      ],
+      "delays": [
+        10,
+        26,
+        5,
+        107,
+        0,
+        2,
+        27,
+        20,
+        35,
+        0,
+        5
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "cylinder",
+      "lines": [
+        "1st-m-neprojedu",
+        "1st-m-nepohnu",
+        "1st-v-takukaz",
+        "1st-m-hmmm"
+      ],
+      "delays": [
+        4,
+        25,
+        25,
+        4
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "chair",
+      "lines": [
+        "1st-v-nemuzu",
+        "1st-v-pribral",
+        "1st-v-posunout"
+      ],
+      "delays": [
+        10,
+        4,
+        25
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "restart",
+      "lines": [
+        "1st-m-pokud",
+        "1st-v-znovu",
+        "1st-m-backspace",
+        "1st-v-jedno",
+        "1st-v-najit"
+      ],
+      "delays": [
+        11,
+        7,
+        0,
+        0,
+        9
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "mistake",
+      "lines": [
+        "1st-v-chyba",
+        "1st-v-nedostanu",
+        "1st-v-stiskni",
+        "1st-m-backspace",
+        "1st-v-jedno",
+        "1st-v-najit"
+      ],
+      "delays": [
+        30,
+        11,
+        55,
+        0,
+        0,
+        5
+      ],
+      "source": "src/rooms/prvni.ts — addm/addv delays; a queued \"set\" adds its delay + 1 tick; player actions ~25 ticks"
+    },
+    {
+      "id": "cylinder-brag",
+      "lines": [
+        "1st-x-ocel"
+      ],
+      "delays": [
+        6
+      ],
+      "source": "src/rooms/prvni.ts — the cylinder speaks every 300-900 ticks"
+    },
+    {
+      "id": "thanks",
+      "lines": [
+        "1st-m-diky"
+      ],
+      "source": "not queued by src/rooms/prvni.ts; kept because the FFT has it"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "pyr-m-comy": {
+    "take": "b4262976b7",
+    "recipe": "6e4c7186ece9",
+    "approved": "2026-12-05T00:13:06.200Z"
+  },
+  "pyr-m-dest": {
+    "take": "5c748f6ce2",
+    "recipe": "98127b8eca4b",
+    "approved": "2026-12-06T21:08:03.578Z"
+  },
+  "pyr-m-kam": {
+    "take": "8ed5854023",
+    "recipe": "b1e8c85499f6",
+    "approved": "2026-12-05T00:12:45.767Z"
+  },
+  "pyr-m-nic": {
+    "take": "b4262976b7",
+    "recipe": "a3844388cedc",
+    "approved": "2026-12-05T00:13:12.728Z"
+  },
+  "pyr-m-plaz": {
+    "take": "13e82394c6",
+    "recipe": "e7c80d55e186",
+    "approved": "2026-12-06T21:07:56.519Z"
+  },
+  "pyr-m-zkus": {
+    "take": "b4262976b7",
+    "recipe": "bfc0ddf5f134",
+    "approved": "2026-12-05T00:13:09.804Z"
+  },
+  "pyr-v-druha": {
+    "take": "13e82394c6",
+    "recipe": "1b6dc8e73448",
+    "approved": "2026-12-06T21:07:59.949Z"
+  },
+  "pyr-v-sark": {
+    "take": "b4262976b7",
+    "recipe": "28ff128e6650",
+    "approved": "2026-12-05T00:13:02.589Z"
+  },
+  "pyr-v-sbohem": {
+    "take": "8f91df3b5f",
+    "recipe": "1de825a1bad9",
+    "approved": "2026-12-05T00:13:35.936Z"
+  },
+  "pyr-v-sfing": {
+    "take": "6561233f71",
+    "recipe": "c955b50ea3d8",
+    "approved": "2026-12-05T00:13:27.042Z"
+  },
+  "pyr-v-vsim": {
+    "take": "8ed5854023",
+    "recipe": "23bdfb788566",
+    "approved": "2026-12-05T00:12:57.977Z"
+  }
+}

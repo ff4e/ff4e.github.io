@@ -1,0 +1,26 @@
+{
+  "take": "95b7ec2464",
+  "line": "jed-m-perlorodka0",
+  "scene": "beg",
+  "recipe": "eaaff02cca2a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 183581,
+  "tagged": "[sweetly] I need one more pearl.",
+  "createdAt": "2026-12-06T21:40:47.165Z",
+  "cut": [
+    0,
+    1.98
+  ],
+  "dur": 1.99,
+  "check": {
+    "asr": "I need one more pearl.",
+    "ok": true
+  }
+}

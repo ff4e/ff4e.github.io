@@ -1,0 +1,26 @@
+{
+  "take": "0c84d15ceb",
+  "line": "ch-m-doufam",
+  "scene": "dog-near-b",
+  "recipe": "9e2cab9c79e7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 869005,
+  "tagged": "[nervously] I hope it doesn't shock me...",
+  "createdAt": "2026-12-07T11:56:38.617Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "I hope it doesn't shock me.",
+    "ok": true
+  }
+}

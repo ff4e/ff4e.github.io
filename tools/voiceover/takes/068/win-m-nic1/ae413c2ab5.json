@@ -1,0 +1,26 @@
+{
+  "take": "ae413c2ab5",
+  "line": "win-m-nic1",
+  "scene": "original-b",
+  "recipe": "db165c5563c9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979910,
+  "tagged": "[flatly] No talking...",
+  "createdAt": "2026-12-07T13:25:49.522Z",
+  "cut": [
+    1.68,
+    3.29
+  ],
+  "dur": 1.45,
+  "check": {
+    "asr": "No talking.",
+    "ok": true
+  }
+}

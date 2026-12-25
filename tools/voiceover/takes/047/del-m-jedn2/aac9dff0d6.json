@@ -1,0 +1,26 @@
+{
+  "take": "aac9dff0d6",
+  "line": "del-m-jedn2",
+  "scene": "simple-a",
+  "recipe": "e6a3d4a2f49a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 702753,
+  "tagged": "[wryly] The authors must have made a mistake.",
+  "createdAt": "2026-12-06T23:43:31.860Z",
+  "cut": [
+    2.92,
+    5.44
+  ],
+  "dur": 2.28,
+  "check": {
+    "asr": "The authors must have made a mistake.",
+    "ok": true
+  }
+}

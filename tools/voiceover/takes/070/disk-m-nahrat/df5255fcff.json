@@ -1,0 +1,26 @@
+{
+  "take": "df5255fcff",
+  "line": "disk-m-nahrat",
+  "scene": "laptop-a",
+  "recipe": "98c6f940cd13",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 151549,
+  "tagged": "[hopefully] Couldn't we just copy that plan from the floppy to our notebook and leave?",
+  "createdAt": "2026-12-07T13:38:11.093Z",
+  "cut": [
+    0,
+    3.79
+  ],
+  "dur": 3.82,
+  "check": {
+    "asr": "Couldn't we just copy that plan from the floppy to our notebook and leave?",
+    "ok": true
+  }
+}

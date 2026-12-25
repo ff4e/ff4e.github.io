@@ -1,0 +1,26 @@
+{
+  "take": "c7cd11a7e5",
+  "line": "bar-m-promin",
+  "scene": "freakshow",
+  "recipe": "1566c64ca79d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 669234,
+  "tagged": "[flustered] Sorry, boss. I didn't mean to offend.",
+  "createdAt": "2026-12-06T23:34:17.013Z",
+  "cut": [
+    9.59,
+    12.8
+  ],
+  "dur": 3.12,
+  "check": {
+    "asr": "Sorry boss, I didn't mean to offend.",
+    "ok": true
+  }
+}

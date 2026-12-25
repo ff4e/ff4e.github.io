@@ -1,0 +1,26 @@
+{
+  "take": "ec73a271dd",
+  "line": "1st-x-ocel",
+  "scene": "cylinder-brag",
+  "recipe": "bbdbae5b3a99",
+  "model": "eleven_v4",
+  "speaker": "steel-cylinder",
+  "voiceVersion": 1,
+  "voiceId": "iT6hbX2SlrpmI7qzQOab",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 957082,
+  "tagged": "[slow, booming, pompous] I'm a heavy steel cylinder. [proudly] It's not easy to move me around. [condescending, savouring every word] A tiny fish like the orange one over there simply has NO chance. [smug, mock-menacing] I could squash her in no time. [deep chuckle]",
+  "createdAt": "2026-12-06T19:52:49.911Z",
+  "cut": [
+    0,
+    16.24
+  ],
+  "dur": 15.99,
+  "check": {
+    "asr": "I'm a heavy steel cylinder. It's not easy to move me around. A tiny fish like the orange one over there simply has no chance. I could squash her in no time.",
+    "ok": true
+  }
+}

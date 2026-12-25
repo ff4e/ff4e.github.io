@@ -1,0 +1,26 @@
+{
+  "take": "c80587b85f",
+  "line": "vl-m-hak",
+  "scene": "hook",
+  "recipe": "848e82c202c9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 604280,
+  "tagged": "[wondering] Did Silver have this hook for a hand? How would he fit in his cabin?",
+  "createdAt": "2026-12-07T11:44:36.874Z",
+  "cut": [
+    0,
+    4.38
+  ],
+  "dur": 4.28,
+  "check": {
+    "asr": "Did Silver have this hook for a hand? How would he fit in his cabin?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b875b513e1",
+  "line": "zx-m-knight",
+  "scene": "knight",
+  "recipe": "10c22b7a82e3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 989460,
+  "tagged": "[excitedly] Can you see that Knight Lore guy?",
+  "createdAt": "2026-12-07T13:22:08.399Z",
+  "cut": [
+    0,
+    1.92
+  ],
+  "dur": 2,
+  "check": {
+    "asr": "Can you see that Night Lore guy?",
+    "ok": true
+  }
+}

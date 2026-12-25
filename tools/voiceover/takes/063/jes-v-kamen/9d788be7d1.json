@@ -1,0 +1,26 @@
+{
+  "take": "9d788be7d1",
+  "line": "jes-v-kamen",
+  "scene": "white-fish",
+  "recipe": "9cf99e569a27",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629569,
+  "tagged": "[dryly] A fish? I thought it was just a stone.",
+  "createdAt": "2026-12-07T13:17:09.213Z",
+  "cut": [
+    2.5,
+    5.36
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "A fish? I thought it was just a stone.",
+    "ok": true
+  }
+}

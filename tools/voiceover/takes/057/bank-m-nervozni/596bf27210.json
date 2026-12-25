@@ -1,0 +1,26 @@
+{
+  "take": "596bf27210",
+  "line": "bank-m-nervozni",
+  "scene": "hand",
+  "recipe": "436d3de311b4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 223974,
+  "tagged": "[uneasily] That hand gives me the creeps...",
+  "createdAt": "2026-12-07T11:59:43.984Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.55,
+  "check": {
+    "asr": "That hand gives me the creeps.",
+    "ok": true
+  }
+}

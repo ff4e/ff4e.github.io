@@ -1,0 +1,26 @@
+{
+  "take": "87ff315c48",
+  "line": "lod-v-silenost2",
+  "scene": "intro-c",
+  "recipe": "194305a38cd4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 518171,
+  "tagged": "[darkly] God is mad and the whole world is his plaything.",
+  "createdAt": "2026-12-04T22:13:14.506Z",
+  "cut": [
+    0,
+    3.86
+  ],
+  "dur": 3.76,
+  "check": {
+    "asr": "God is mad, and the whole world is his plaything.",
+    "ok": true
+  }
+}

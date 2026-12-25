@@ -1,0 +1,26 @@
+{
+  "take": "2bf080ffe1",
+  "line": "puc-m-oblicej",
+  "scene": "intro-c",
+  "recipe": "3e983050f44b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 564487,
+  "tagged": "[dismissively] You're imagining it. It's a perfectly ordinary face.",
+  "createdAt": "2026-12-06T23:27:10.541Z",
+  "cut": [
+    2.88,
+    6.56
+  ],
+  "dur": 3.67,
+  "check": {
+    "asr": "You're imagining it. It's a perfectly ordinary face.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "50d963dc16",
+  "line": "war-m-hrad",
+  "scene": "intro-b",
+  "recipe": "30cc94321781",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979114,
+  "tagged": "[dramatically] I am imprisoned under the castle.",
+  "createdAt": "2026-12-07T13:23:34.199Z",
+  "cut": [
+    0,
+    2.72
+  ],
+  "dur": 2.5,
+  "check": {
+    "asr": "I am imprisoned under the castle!",
+    "ok": true
+  }
+}

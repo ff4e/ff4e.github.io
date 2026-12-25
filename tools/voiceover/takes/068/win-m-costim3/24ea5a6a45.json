@@ -1,0 +1,26 @@
+{
+  "take": "24ea5a6a45",
+  "line": "win-m-costim3",
+  "scene": "suggest",
+  "recipe": "213187494ab7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774333,
+  "tagged": "[cheekily] What about shutting it all down and booting into DOS?",
+  "createdAt": "2026-12-07T13:25:29.482Z",
+  "cut": [
+    9.62,
+    12.6
+  ],
+  "dur": 2.92,
+  "check": {
+    "asr": "What about shutting it all down and booting into DOS?",
+    "ok": true
+  }
+}

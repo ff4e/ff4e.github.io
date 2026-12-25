@@ -1,0 +1,26 @@
+{
+  "take": "d9b765e773",
+  "line": "poc-v-vyresil",
+  "scene": "prize",
+  "recipe": "66b63b6ca80a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 271323,
+  "tagged": "[pompously] Whoever solves, I mean solved, all the remaining levels first will win, I mean won, an MMX-based machine with a 3Dfx card, plenty of RAM, a huge hard disk...",
+  "createdAt": "2026-12-06T21:45:25.722Z",
+  "cut": [
+    10.57,
+    22.1
+  ],
+  "dur": 11.38,
+  "check": {
+    "asr": "Whoever solves, I mean, solved, all the remaining levels first will win, I mean, won, an M&MX-based machine with a 3DFX card, plenty of RAM, a huge hard disk.",
+    "ok": true
+  }
+}

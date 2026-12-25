@@ -1,0 +1,26 @@
+{
+  "take": "e03ff2864a",
+  "line": "b1-spletl",
+  "scene": "cheat-hit",
+  "recipe": "dce731962718",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 196609,
+  "tagged": "[sheepishly] I probably made a mistake...",
+  "createdAt": "2026-12-06T20:04:52.130Z",
+  "cut": [
+    5.95,
+    8.8
+  ],
+  "dur": 2.67,
+  "check": {
+    "asr": "I probably made a mistake.",
+    "ok": true
+  }
+}

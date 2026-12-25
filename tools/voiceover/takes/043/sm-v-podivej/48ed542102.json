@@ -1,0 +1,26 @@
+{
+  "take": "48ed542102",
+  "line": "sm-v-podivej",
+  "scene": "vanity",
+  "recipe": "633bd137db4b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 871431,
+  "tagged": "[earnestly] Just look at it. It keeps running forward but stays in one place. Isn't it the most fitting example of what I was speaking about?",
+  "createdAt": "2026-12-06T23:31:55.137Z",
+  "cut": [
+    4.75,
+    12.4
+  ],
+  "dur": 7.61,
+  "check": {
+    "asr": "Just look at it. It keeps running forward but stays in one place. Isn't it the most fitting example of what I was speaking about?",
+    "ok": true
+  }
+}

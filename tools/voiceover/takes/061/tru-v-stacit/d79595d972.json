@@ -1,0 +1,26 @@
+{
+  "take": "d79595d972",
+  "line": "tru-v-stacit",
+  "scene": "doubt",
+  "recipe": "27078764ce6b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 514205,
+  "tagged": "[dismissively] But I did tell them. That should be enough.",
+  "createdAt": "2026-12-18T20:00:09.671Z",
+  "cut": [
+    0,
+    2.76
+  ],
+  "dur": 2.77,
+  "check": {
+    "asr": "But I did tell them. That should be enough.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "b932bf5723",
+  "line": "lod-m-hrac",
+  "scene": "what-to-do-2",
+  "recipe": "c1e65fbf1b7f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 824517,
+  "tagged": "[cheerfully] We will leave this to the player.",
+  "createdAt": "2026-12-04T22:13:29.037Z",
+  "cut": [
+    17.84,
+    19.92
+  ],
+  "dur": 1.95,
+  "check": {
+    "asr": "We will leave this to the player.",
+    "ok": true
+  }
+}

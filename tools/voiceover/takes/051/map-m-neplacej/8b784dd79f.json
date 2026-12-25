@@ -1,0 +1,26 @@
+{
+  "take": "8b784dd79f",
+  "line": "map-m-neplacej",
+  "scene": "intro-a",
+  "recipe": "5582bec125cc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 954399,
+  "tagged": "[sternly] Stop talking nonsense and try to think instead.",
+  "createdAt": "2026-12-07T11:46:37.651Z",
+  "cut": [
+    11.66,
+    15.04
+  ],
+  "dur": 3.3,
+  "check": {
+    "asr": "Stop talking nonsense and try to think instead.",
+    "ok": true
+  }
+}

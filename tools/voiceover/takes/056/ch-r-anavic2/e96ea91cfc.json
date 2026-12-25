@@ -1,0 +1,27 @@
+{
+  "take": "e96ea91cfc",
+  "line": "ch-r-anavic2",
+  "scene": "local",
+  "recipe": "27e546cd31a9",
+  "model": "macos-say:Fred",
+  "speaker": "robodog",
+  "voiceVersion": 1,
+  "voiceId": "",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 0,
+  "tagged": "And who cares about a few soldiers?",
+  "createdAt": "2026-12-18T16:32:48.488Z",
+  "cut": [
+    0,
+    2.52
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "And who cares about a few soldiers?",
+    "ok": true,
+    "reason": "macOS voice Fred: says the text as written"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "692983b36f",
+  "line": "zel-m-potvora0",
+  "scene": "annoyed-a",
+  "recipe": "61885e2dcfc3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 410440,
+  "tagged": "[seething] That beast!",
+  "createdAt": "2026-12-06T21:43:13.276Z",
+  "cut": [
+    0,
+    1.57
+  ],
+  "dur": 1.61,
+  "check": {
+    "asr": "That beast!",
+    "ok": true
+  }
+}

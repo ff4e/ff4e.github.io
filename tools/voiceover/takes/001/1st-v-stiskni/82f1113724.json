@@ -1,0 +1,27 @@
+{
+  "take": "82f1113724",
+  "line": "1st-v-stiskni",
+  "scene": "mistake",
+  "recipe": "732ac2c0b172",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2004,
+  "tagged": "[instructive, a bit formal] You have to press the long arrow on your keyboard.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    10.77,
+    13.57
+  ],
+  "dur": 2.61,
+  "check": {
+    "asr": "You have to press the long arrow on your keyboard.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

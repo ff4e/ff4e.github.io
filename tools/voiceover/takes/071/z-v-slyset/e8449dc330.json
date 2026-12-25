@@ -1,0 +1,26 @@
+{
+  "take": "e8449dc330",
+  "line": "z-v-slyset",
+  "scene": "home-b",
+  "recipe": "12187b251385",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 834584,
+  "tagged": "[whispering] Shhh, he could hear us.",
+  "createdAt": "2026-12-07T13:40:21.228Z",
+  "cut": [
+    5.66,
+    7.78
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "Shh, he could hear us.",
+    "ok": true
+  }
+}

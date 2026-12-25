@@ -1,0 +1,26 @@
+{
+  "take": "50d963dc16",
+  "line": "war-m-ocel",
+  "scene": "intro-b",
+  "recipe": "4491a1b6a841",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979114,
+  "tagged": "[puzzled] How did the steel get into this castle?",
+  "createdAt": "2026-12-07T13:23:34.199Z",
+  "cut": [
+    2.72,
+    5.48
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "How did the steel get into this castle?",
+    "ok": true
+  }
+}

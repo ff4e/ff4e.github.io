@@ -1,0 +1,26 @@
+{
+  "take": "2293078840",
+  "line": "zd2-x-hus1",
+  "scene": "old-man-shoo",
+  "recipe": "8bb619a05b17",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 898591,
+  "tagged": "[nervously] Don't come any closer!",
+  "createdAt": "2026-12-06T20:10:10.678Z",
+  "cut": [
+    1.64,
+    3.53
+  ],
+  "dur": 2.13,
+  "check": {
+    "asr": "Don't come any closer!",
+    "ok": true
+  }
+}

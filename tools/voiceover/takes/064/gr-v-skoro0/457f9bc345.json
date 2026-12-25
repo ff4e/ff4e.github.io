@@ -1,0 +1,26 @@
+{
+  "take": "457f9bc345",
+  "line": "gr-v-skoro0",
+  "scene": "almost",
+  "recipe": "8cbf51620b52",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 860101,
+  "tagged": "[relieved] Almost all of them are gone, now!",
+  "createdAt": "2026-12-07T13:19:30.860Z",
+  "cut": [
+    0,
+    2.35
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "Almost all of them are gone now!",
+    "ok": true
+  }
+}

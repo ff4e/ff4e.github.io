@@ -1,0 +1,26 @@
+{
+  "take": "ff13246488",
+  "line": "pap-m-magnet",
+  "scene": "intro",
+  "recipe": "20c07908d740",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 426949,
+  "tagged": "[dismissively] Oh, come on. This magnet's only here to get in our way.",
+  "createdAt": "2026-12-07T11:50:36.650Z",
+  "cut": [
+    2.57,
+    6.51
+  ],
+  "dur": 3.89,
+  "check": {
+    "asr": "Oh, come on! This magnet's only here to get in our way!",
+    "ok": true
+  }
+}

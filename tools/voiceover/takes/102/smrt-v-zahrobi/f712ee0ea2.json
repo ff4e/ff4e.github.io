@@ -1,0 +1,26 @@
+{
+  "take": "f712ee0ea2",
+  "line": "smrt-v-zahrobi",
+  "scene": "smrt-v-zahrobi",
+  "recipe": "b651af8be42b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629326,
+  "tagged": "[urgently] Restart the level! The afterlife isn't much fun.",
+  "createdAt": "2026-12-18T16:41:45.155Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.13,
+  "check": {
+    "asr": "Restart the level! The afterlife isn't much fun.",
+    "ok": true
+  }
+}

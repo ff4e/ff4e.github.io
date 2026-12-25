@@ -1,0 +1,26 @@
+{
+  "take": "593838f4f9",
+  "line": "kuch-m-objev3",
+  "scene": "intro-c",
+  "recipe": "dd1a66687b40",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 427447,
+  "tagged": "[proudly] And now we are in Captain Silver's kitchen.",
+  "createdAt": "2026-12-06T23:44:50.678Z",
+  "cut": [
+    0,
+    3.29
+  ],
+  "dur": 3.2,
+  "check": {
+    "asr": "And now we are in Captain Silver's kitchen.",
+    "ok": true
+  }
+}

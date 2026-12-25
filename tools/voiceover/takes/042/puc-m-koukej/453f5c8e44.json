@@ -1,0 +1,26 @@
+{
+  "take": "453f5c8e44",
+  "line": "puc-m-koukej",
+  "scene": "intro-a",
+  "recipe": "349afeb2a66b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 826477,
+  "tagged": "[amazed] Look what you can find in a dump like this.",
+  "createdAt": "2026-12-06T23:26:58.888Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.83,
+  "check": {
+    "asr": "Look what you can find in a dump like this!",
+    "ok": true
+  }
+}

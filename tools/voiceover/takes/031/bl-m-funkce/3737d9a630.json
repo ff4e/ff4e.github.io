@@ -1,0 +1,26 @@
+{
+  "take": "3737d9a630",
+  "line": "bl-m-funkce",
+  "scene": "intro-a",
+  "recipe": "b8973dbd32e4",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 729904,
+  "tagged": "[confidingly] They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
+  "createdAt": "2026-12-06T21:30:13.190Z",
+  "cut": [
+    2.49,
+    9.45
+  ],
+  "dur": 6.84,
+  "check": {
+    "asr": "They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
+    "ok": true
+  }
+}

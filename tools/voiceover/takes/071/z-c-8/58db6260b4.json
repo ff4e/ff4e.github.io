@@ -1,0 +1,26 @@
+{
+  "take": "58db6260b4",
+  "line": "z-c-8",
+  "scene": "hour-count-3",
+  "recipe": "b495da1414db",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 260581,
+  "tagged": "eight,",
+  "createdAt": "2026-12-07T13:52:06.121Z",
+  "cut": [
+    0,
+    0.56
+  ],
+  "dur": 0.73,
+  "check": {
+    "asr": "8.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "c6d8d9eada",
+  "line": "pap-m-nejde",
+  "scene": "pistol-b",
+  "recipe": "4f4053d06177",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 290275,
+  "tagged": "[mocking] As if you don't know that you can't turn objects in this game.",
+  "createdAt": "2026-12-07T11:51:18.826Z",
+  "cut": [
+    5.93,
+    9.6
+  ],
+  "dur": 3.64,
+  "check": {
+    "asr": "As if you don't know that you can't turn objects in this game.",
+    "ok": true
+  }
+}

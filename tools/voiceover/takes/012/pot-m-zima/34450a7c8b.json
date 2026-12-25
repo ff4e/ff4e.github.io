@@ -1,0 +1,26 @@
+{
+  "take": "34450a7c8b",
+  "line": "pot-m-zima",
+  "scene": "hat-c",
+  "recipe": "5791f9ac53a1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721375,
+  "tagged": "[a little embarrassed] My ears were freezing.",
+  "createdAt": "2026-12-04T14:14:44.434Z",
+  "cut": [
+    1.88,
+    4.48
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "My ears were freezing.",
+    "ok": true
+  }
+}

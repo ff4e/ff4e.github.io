@@ -1,0 +1,26 @@
+{
+  "take": "734241e9e2",
+  "line": "poh-m-sestra",
+  "scene": "argument",
+  "recipe": "8fdcb8059efc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 392977,
+  "tagged": "[teasing] And what did you expect? That they would kidnap your sister?",
+  "createdAt": "2026-12-07T12:02:13.851Z",
+  "cut": [
+    6.26,
+    10.16
+  ],
+  "dur": 3.81,
+  "check": {
+    "asr": "And what did you expect? That they would kidnap your sister?",
+    "ok": true
+  }
+}

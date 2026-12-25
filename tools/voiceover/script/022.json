@@ -1,0 +1,222 @@
+{
+  "room": 22,
+  "name": "UFO",
+  "lines": {
+    "ufo-v-znicilo": {
+      "speaker": "big",
+      "cz": "Blížíme se konci naší cesty: tohle je jistě to UFO, co nám zničilo domeček.",
+      "text": "We must be getting near the end of our mission. This is surely the UFO that destroyed our house.",
+      "tagged": "[solemnly] We must be getting near the end of our mission. This is surely the UFO that destroyed our house.",
+      "czSec": 5.92,
+      "note": "Czech: a wider range, 0.55 s pause: a solemn conclusion"
+    },
+    "ufo-m-osmy": {
+      "speaker": "small",
+      "cz": "Myslíš? Vždyť je to teprve osmý level od začátku.",
+      "text": "Are you sure? This is only the eighth level.",
+      "tagged": "[skeptically] Are you sure? This is only the eighth level.",
+      "czSec": 3.9,
+      "note": "Czech: quiet (z -2.1), 0.38 s pause: skeptical"
+    },
+    "ufo-m-valce": {
+      "speaker": "small",
+      "cz": "Ty ocelové válce mi jdou pěkně na nervy.",
+      "text": "These steel cylinders are pretty obnoxious.",
+      "tagged": "[annoyed] These steel cylinders are pretty obnoxious.",
+      "czSec": 2.81,
+      "note": "Czech: low for her (z -1.7), fast (z +2.1), loud: annoyed"
+    },
+    "ufo-m-moc": {
+      "speaker": "small",
+      "cz": "Oceli je tu tentokrát trochu moc.",
+      "text": "There is just too much steel here.",
+      "tagged": "[sighs] There is just too much steel here.",
+      "czSec": 2.91,
+      "note": "Czech: narrow (z -1.5), slow, quiet: a weary sigh"
+    },
+    "ufo-v-hur": {
+      "speaker": "big",
+      "cz": "Může být i hůř. Já si třeba dovedu představit místo, kde nebude nic než ocel.",
+      "text": "It could be worse. I for one can imagine a room where there is nothing but steel.",
+      "tagged": "[dryly] It could be worse. I for one can imagine a room where there is nothing but steel.",
+      "czSec": 5.62,
+      "note": "Czech: average, 0.43 s pause: dry"
+    },
+    "ufo-m-ne": {
+      "speaker": "small",
+      "cz": "To snad ne. Co bych v takové místnosti dělala?",
+      "text": "My goodness! What would I do in a room like that?",
+      "tagged": "[dismayed] My goodness! What would I do in a room like that?",
+      "czSec": 4.1,
+      "note": "Czech: slow (z -1.2), 0.3 s pause: dismayed"
+    },
+    "ufo-v-vpredu": {
+      "speaker": "big",
+      "cz": "Konečně bys mě nechala jít vpředu.",
+      "text": "For once, you'd let me go in front.",
+      "tagged": "[pointedly] For once, you'd let me go in front.",
+      "czSec": 2.74,
+      "note": "Czech: high for him (z +1.4), flat (z -1.8), loud (z +1.8): a pointed jab"
+    },
+    "ufo-m-zvlastni": {
+      "speaker": "small",
+      "cz": "Zvláštní je, že ta změť oceli funguje jako účinnější překážka než bezpečnostní systém toho UFA.",
+      "text": "It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
+      "tagged": "[thoughtfully] It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
+      "czSec": 6.59,
+      "note": "Czech: higher, loud: musing"
+    },
+    "ufo-v-rikam": {
+      "speaker": "big",
+      "cz": "Pořád ti říkám, že náš život je řízen jakousi vyšší, cizí inteligencí.",
+      "text": "I keep telling you that our lives are controlled by some higher alien intelligence.",
+      "tagged": "[knowingly] I keep telling you that our lives are controlled by some higher alien intelligence.",
+      "czSec": 5.46,
+      "note": "Czech: low (z -0.8), slowish (z -1): knowing"
+    },
+    "ufo-m-vidim": {
+      "speaker": "small",
+      "cz": "To vidím taky. Jenom si nejsem jistá, že je vyšší.",
+      "text": "I can see that, too. But I'm not so sure it's higher.",
+      "tagged": "[dryly] I can see that, too. But I'm not so sure it's higher.",
+      "czSec": 4.41,
+      "note": "Czech: low (z -1.4), narrow (z -1.7), 0.34 s pause: a dry put-down",
+      "gainDb": 2
+    },
+    "ufo-v-dovnitr": {
+      "speaker": "big",
+      "cz": "Co tam tak můžeme najít, jestli se dostaneme dovnitř?",
+      "text": "What do you think we'll find if we manage to get inside?",
+      "tagged": "[wondering] What do you think we'll find if we manage to get inside?",
+      "czSec": 3.04,
+      "note": "Czech: low, fast (z +2.3), quiet: wondering aloud"
+    },
+    "ufo-m-tajemstvi": {
+      "speaker": "small",
+      "cz": "Tajemství cizí civilizace, nové technologie, nové zdroje energie...",
+      "text": "Secrets of another civilization, new technologies, new sources of energy...",
+      "tagged": "[dreamily] Secrets of another civilization, new technologies, new sources of energy...",
+      "czSec": 4.92,
+      "note": "Czech: high (z +0.9): dreaming of it",
+      "gainDb": 3
+    },
+    "ufo-v-zjistit0": {
+      "speaker": "big",
+      "cz": "Hlavně bychom měli zjistit, proč sem vlastně přiletěli.",
+      "text": "First, let's find out why they came at all.",
+      "tagged": "[thoughtfully] First, let's find out why they came at all.",
+      "czSec": 3.46,
+      "note": "Czech: low (z -1.2), quiet (z -1.4), narrow: thoughtful"
+    },
+    "ufo-v-zjistit1": {
+      "speaker": "big",
+      "cz": "Víš, nejvíc by mě zajímalo, proč ztroskotali právě tady.",
+      "text": "You know, most of all I wonder why they crashed right here.",
+      "tagged": "[puzzled] You know, most of all I wonder why they crashed right here.",
+      "czSec": 4.11,
+      "note": "Czech: high for him (z +1.4), wider range: puzzled"
+    },
+    "ufo-m-tady": {
+      "speaker": "small",
+      "cz": "Však jsi to viděl. Všechno se děje právě tady.",
+      "text": "You saw it yourself. Everything happens right here.",
+      "tagged": "[teasing] You saw it yourself. Everything happens right here.",
+      "czSec": 3.72,
+      "note": "Czech: high (z +1.3), wide range (z +1.7): teasing"
+    },
+    "ufo-m-nevim": {
+      "speaker": "small",
+      "cz": "Taky nevím, proč každé UFO padá právě na náš domeček.",
+      "text": "I don't know why the UFOs keep crashing into our house, either.",
+      "tagged": "[wryly] I don't know why the UFOs keep crashing into our house, either.",
+      "czSec": 4.18,
+      "note": "Czech: a wide range: wry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "ufo-v-znicilo",
+        "ufo-m-osmy"
+      ],
+      "delays": [
+        30,
+        7
+      ],
+      "source": "src/rooms/ufo.ts — uvod odd (first attempt, or random): addv(20+random(20), znicilo), addm(random(10)+2, osmy)"
+    },
+    {
+      "id": "steel-a",
+      "lines": [
+        "ufo-m-valce",
+        "ufo-v-hur",
+        "ufo-m-ne",
+        "ufo-v-vpredu"
+      ],
+      "delays": [
+        190,
+        10,
+        1,
+        3
+      ],
+      "source": "src/rooms/ufo.ts — uvod >= 2 (second attempt, or random): adddel(random(300)+40), addm(0, valce or moc), addv(10, hur), addm(1, ne), addv(3, vpredu)"
+    },
+    {
+      "id": "steel-b",
+      "lines": [
+        "ufo-m-moc",
+        "ufo-v-hur"
+      ],
+      "delays": [
+        190,
+        10
+      ],
+      "source": "src/rooms/ufo.ts — uvod >= 2: the other opening (hur repeated for context)"
+    },
+    {
+      "id": "security",
+      "lines": [
+        "ufo-m-zvlastni",
+        "ufo-v-rikam",
+        "ufo-m-vidim"
+      ],
+      "delays": [
+        0,
+        15,
+        11
+      ],
+      "source": "src/rooms/ufo.ts — remark 1 (the long wreck pushed below y 9, or later): addm(0, zvlastni), addv(5+random(15), rikam), addset(busy), addm(10, vidim)"
+    },
+    {
+      "id": "inside-a",
+      "lines": [
+        "ufo-v-dovnitr",
+        "ufo-m-tajemstvi",
+        "ufo-v-zjistit0",
+        "ufo-m-tady"
+      ],
+      "delays": [
+        0,
+        10,
+        60,
+        5
+      ],
+      "source": "src/rooms/ufo.ts — remark 2: addv(0, dovnitr), addm(5+random(10), tajemstvi), addv(10+random(90), zjistit + random(2)), addm(5, tady or nevim)"
+    },
+    {
+      "id": "inside-b",
+      "lines": [
+        "ufo-m-tajemstvi",
+        "ufo-v-zjistit1",
+        "ufo-m-nevim"
+      ],
+      "delays": [
+        10,
+        60,
+        5
+      ],
+      "source": "src/rooms/ufo.ts — remark 2: the other variants (tajemstvi repeated for context)"
+    }
+  ]
+}

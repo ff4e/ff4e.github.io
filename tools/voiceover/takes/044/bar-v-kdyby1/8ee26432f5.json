@@ -1,0 +1,26 @@
+{
+  "take": "8ee26432f5",
+  "line": "bar-v-kdyby1",
+  "scene": "creatures-b",
+  "recipe": "94f65b91e108",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 494583,
+  "tagged": "[wryly] If only they were where we need them.",
+  "createdAt": "2026-12-06T23:34:05.210Z",
+  "cut": [
+    2.19,
+    4.48
+  ],
+  "dur": 2.21,
+  "check": {
+    "asr": "If only they were where we need them.",
+    "ok": true
+  }
+}

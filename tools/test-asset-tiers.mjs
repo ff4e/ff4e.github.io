@@ -118,7 +118,7 @@ const CASES = [
     // about the ACT: a room entry is fatal, a gesture is not.
     tier: 'mustHave',
     label: 'story page for leg 3',
-    url: '**/data/Menu/003.$dv',
+    url: '**/data/Menu/**003.$dv', // either language
     reach: (p) => p.evaluate(() => void window.__ff.enterRoomAwait(37).catch(() => {})), // leg 3, depth 15
   },
   {
@@ -164,7 +164,7 @@ const CASES = [
     // `mustHave` row above is the same file on the path a WIN takes.
     tier: 'shouldHave',
     label: 'story page for leg 3',
-    url: '**/data/Menu/003.$dv',
+    url: '**/data/Menu/**003.$dv', // either language
     reach: (p) => p.evaluate(() => window.__ff.showLegImage(3)),
   },
   {

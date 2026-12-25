@@ -1,0 +1,26 @@
+{
+  "take": "e8449dc330",
+  "line": "z-m-netusi",
+  "scene": "home-b",
+  "recipe": "daf7635d1150",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 834584,
+  "tagged": "[dismissively] How could he? He surely doesn't even know how long it took us.",
+  "createdAt": "2026-12-07T13:40:21.228Z",
+  "cut": [
+    7.78,
+    11.68
+  ],
+  "dur": 3.76,
+  "check": {
+    "asr": "How could he? He surely doesn't even know how long it took us.",
+    "ok": true
+  }
+}

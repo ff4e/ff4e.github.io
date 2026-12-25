@@ -1,0 +1,26 @@
+{
+  "take": "f054ea967d",
+  "line": "b1-znovu",
+  "scene": "end-b1",
+  "recipe": "e9c4150946b6",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 519303,
+  "tagged": "Shall we play another one?",
+  "createdAt": "2026-12-04T23:38:29.942Z",
+  "cut": [
+    2.43,
+    3.99
+  ],
+  "dur": 1.45,
+  "check": {
+    "asr": "Shall we play another one?",
+    "ok": true
+  }
+}

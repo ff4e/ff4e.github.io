@@ -1,0 +1,26 @@
+{
+  "take": "e38a9c6f18",
+  "line": "sch-m-moc1",
+  "scene": "moc1",
+  "recipe": "74b413830f03",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 613237,
+  "tagged": "Sorry, I was momentarily distracted.",
+  "createdAt": "2026-11-22T00:36:08.419Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 3.09,
+  "check": {
+    "asr": "Sorry, I was momentarily distracted.",
+    "ok": true
+  }
+}

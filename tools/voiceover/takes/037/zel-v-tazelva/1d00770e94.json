@@ -1,0 +1,26 @@
+{
+  "take": "1d00770e94",
+  "line": "zel-v-tazelva",
+  "scene": "realize-a",
+  "recipe": "030d6ac36a9c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 539062,
+  "tagged": "[realizing] It's that turtle doing it!",
+  "createdAt": "2026-12-06T21:43:05.042Z",
+  "cut": [
+    0,
+    1.79
+  ],
+  "dur": 1.83,
+  "check": {
+    "asr": "It's that turtle doing it!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bf2767c586",
+  "line": "z-c-tisíc",
+  "scene": "hour-count-4",
+  "recipe": "d3a3337abdd3",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 253385,
+  "tagged": "thousand,",
+  "createdAt": "2026-12-07T13:52:22.038Z",
+  "cut": [
+    3.62,
+    4.64
+  ],
+  "dur": 1,
+  "check": {
+    "asr": "Thousand.",
+    "ok": true
+  }
+}

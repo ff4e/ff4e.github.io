@@ -1,0 +1,26 @@
+{
+  "take": "999450027d",
+  "line": "lod-m-modry",
+  "scene": "what-to-do-3",
+  "recipe": "06e69ea62c67",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 629160,
+  "tagged": "[decisively] The blue one.",
+  "createdAt": "2026-12-04T22:13:37.201Z",
+  "cut": [
+    2.08,
+    3.3
+  ],
+  "dur": 1.11,
+  "check": {
+    "asr": "The Blue One.",
+    "ok": true
+  }
+}

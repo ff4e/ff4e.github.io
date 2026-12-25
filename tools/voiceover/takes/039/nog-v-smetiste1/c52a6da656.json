@@ -1,0 +1,26 @@
+{
+  "take": "c52a6da656",
+  "line": "nog-v-smetiste1",
+  "scene": "heap-b",
+  "recipe": "6210153c46ef",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 163718,
+  "tagged": "[baffled] This garbage heap still looks kind of strange...",
+  "createdAt": "2026-12-06T23:22:41.966Z",
+  "cut": [
+    0,
+    3.36
+  ],
+  "dur": 3.52,
+  "check": {
+    "asr": "This garbage heap still looks kind of strange.",
+    "ok": true
+  }
+}

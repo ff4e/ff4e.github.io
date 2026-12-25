@@ -1,0 +1,26 @@
+{
+  "take": "c5877ee23e",
+  "line": "pz-m-spoje3",
+  "scene": "intro-b",
+  "recipe": "fba0e10a4256",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 628609,
+  "tagged": "[uneasily] I am surrounded by electronics here.",
+  "createdAt": "2026-12-07T13:34:24.382Z",
+  "cut": [
+    8.29,
+    11.36
+  ],
+  "dur": 2.87,
+  "check": {
+    "asr": "I am surrounded by electronics here.",
+    "ok": true
+  }
+}

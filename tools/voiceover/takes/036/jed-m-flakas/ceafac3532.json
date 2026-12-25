@@ -1,0 +1,26 @@
+{
+  "take": "ceafac3532",
+  "line": "jed-m-flakas",
+  "scene": "slacking-b",
+  "recipe": "888bcf6277a9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 584486,
+  "tagged": "[resentfully] You are just sitting up there and I have to do all the work myself!",
+  "createdAt": "2026-12-06T21:40:41.840Z",
+  "cut": [
+    0,
+    4.05
+  ],
+  "dur": 4.15,
+  "check": {
+    "asr": "You are just sitting up there and I have to do all the work myself!",
+    "ok": true
+  }
+}

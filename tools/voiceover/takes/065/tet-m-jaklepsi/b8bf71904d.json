@@ -1,0 +1,26 @@
+{
+  "take": "b8bf71904d",
+  "line": "tet-m-jaklepsi",
+  "scene": "idea-a",
+  "recipe": "b9466bb85629",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 862537,
+  "tagged": "[skeptically] What do you mean, better?",
+  "createdAt": "2026-12-07T13:20:30.606Z",
+  "cut": [
+    5.65,
+    7.64
+  ],
+  "dur": 1.87,
+  "check": {
+    "asr": "What do you mean \"better\"?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8380dbb113",
+  "line": "d1-2-brb0",
+  "scene": "stop-a",
+  "recipe": "78b86e268970",
+  "model": "eleven_v4",
+  "speaker": "band-keys2",
+  "voiceVersion": 2,
+  "voiceId": "uEbe5uGpj2VYKB4bbH2o",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 109693,
+  "tagged": "[groaning] Oh, no!",
+  "createdAt": "2026-12-04T21:04:16.233Z",
+  "cut": [
+    6.43,
+    9.01
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "Oh no!",
+    "ok": true
+  }
+}

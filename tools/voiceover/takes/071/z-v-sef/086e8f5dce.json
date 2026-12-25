@@ -1,0 +1,26 @@
+{
+  "take": "086e8f5dce",
+  "line": "z-v-sef",
+  "scene": "home-a",
+  "recipe": "48991a20b451",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 205533,
+  "tagged": "[proudly] The boss called a moment ago. He was very satisfied with our performance.",
+  "createdAt": "2026-12-07T13:40:13.962Z",
+  "cut": [
+    5.36,
+    9.7
+  ],
+  "dur": 4.21,
+  "check": {
+    "asr": "The boss called a moment ago. He was very satisfied with our performance.",
+    "ok": true
+  }
+}

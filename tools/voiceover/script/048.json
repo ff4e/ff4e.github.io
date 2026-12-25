@@ -1,0 +1,532 @@
+{
+  "room": 48,
+  "name": "KUCHYNE",
+  "lines": {
+    "kuch-m-objev0": {
+      "speaker": "small",
+      "cz": "To je ale hezká kuchyně.",
+      "text": "Oh my, what a nice kitchen.",
+      "tagged": "[delighted] Oh my, what a nice kitchen.",
+      "czSec": 2.22,
+      "note": "Czech: loud (z +1.4): delighted"
+    },
+    "kuch-m-objev1": {
+      "speaker": "small",
+      "cz": "Vida, objevili jsme lodní kuchyni.",
+      "text": "Well, we've found the ship's kitchen.",
+      "tagged": "[cheerfully] Well, we've found the ship's kitchen.",
+      "czSec": 3.05,
+      "note": "Czech: even, a little loud: cheerful"
+    },
+    "kuch-m-objev2": {
+      "speaker": "small",
+      "cz": "Zatracená kuchyně.",
+      "text": "Darned kitchen.",
+      "tagged": "[grumbling] Darned kitchen.",
+      "czSec": 1.88,
+      "note": "Czech: low (z -1.4), very quiet (z -2.1), narrow: grumbling",
+      "gainDb": 9
+    },
+    "kuch-m-objev3": {
+      "speaker": "small",
+      "cz": "Tak, a jsme v kuchyni kapitána Silvera.",
+      "text": "And now we are in Captain Silver's kitchen.",
+      "tagged": "[proudly] And now we are in Captain Silver's kitchen.",
+      "czSec": 3.38,
+      "note": "Czech: wide, a pause before the name: proud announcement"
+    },
+    "kuch-v-varil": {
+      "speaker": "big",
+      "cz": "Nemyslím, že si vařil sám.",
+      "text": "I don't think he did his own cooking.",
+      "tagged": "[dryly] I don't think he did his own cooking.",
+      "czSec": 2.62,
+      "note": "Czech: low (z -1.3), narrow, slow: dry"
+    },
+    "kuch-v-problem": {
+      "speaker": "big",
+      "cz": "Ale to není náš problém.",
+      "text": "But that's not our problem.",
+      "tagged": "[dismissively] But that's not our problem.",
+      "czSec": 1.66,
+      "note": "Czech: wide (z +1.9), quick (z +1.6): dismissive"
+    },
+    "kuch-m-noproblem": {
+      "speaker": "small",
+      "cz": "Tady vůbec moc problémů není. Já můžu odplout hned.",
+      "text": "There aren't many problems here. I can swim out right now.",
+      "tagged": "[smugly] There aren't many problems here. I can swim out right now.",
+      "czSec": 3.84,
+      "note": "Czech: a pause between the sentences: smug"
+    },
+    "kuch-v-podivej": {
+      "speaker": "big",
+      "cz": "No tak se podívej, kde jsem já.",
+      "text": "But just look where I am.",
+      "tagged": "[grumpily] But just look where I am.",
+      "czSec": 2.37,
+      "note": "Czech: quiet: grumpy"
+    },
+    "kuch-v-stolky0": {
+      "speaker": "big",
+      "cz": "Nechápu, jak sem dostali ty servírovací stolky.",
+      "text": "I can't understand how these serving tables got here.",
+      "tagged": "[puzzled] I can't understand how these serving tables got here.",
+      "czSec": 3.72,
+      "note": "Czech: quiet (z -1): puzzled"
+    },
+    "kuch-v-stolky1": {
+      "speaker": "big",
+      "cz": "Ty stolky mně tady hrozně zavazí.",
+      "text": "These tables are in the way.",
+      "tagged": "[irritably] These tables are in the way.",
+      "czSec": 2.79,
+      "note": "Czech: low (z -1.4), narrow: irritable"
+    },
+    "kuch-v-stolky2": {
+      "speaker": "big",
+      "cz": "Mám už z téhle komůrky silně klaustrofobní pocit.",
+      "text": "This little chamber gives me the creeps.",
+      "tagged": "[uneasily] This little chamber gives me the creeps.",
+      "czSec": 3.78,
+      "note": "Czech: high, loud: uneasy",
+      "gainDb": 2
+    },
+    "kuch-v-odsud0": {
+      "speaker": "big",
+      "cz": "Nemůžu se odsud dostat!",
+      "text": "I can't get out of here!",
+      "tagged": "[panicked] I can't get out of here!",
+      "czSec": 2.32,
+      "note": "Czech: very high for him (z +2.4): panicked"
+    },
+    "kuch-m-premyslim0": {
+      "speaker": "small",
+      "cz": "Zrovna přemýšlím, jak ti pomoci.",
+      "text": "I'm just thinking about how to help you.",
+      "tagged": "[defensively] I'm just thinking about how to help you.",
+      "czSec": 2.79,
+      "note": "Czech: very high (z +2.7): defensive"
+    },
+    "kuch-v-odsud1": {
+      "speaker": "big",
+      "cz": "Pomoz mi nějak!",
+      "text": "Help me, will you?",
+      "tagged": "[pleading] Help me, will you?",
+      "czSec": 1.99,
+      "note": "Czech: loud (z +1.9), slow (z -1.3): pleading"
+    },
+    "kuch-m-premyslim1": {
+      "speaker": "small",
+      "cz": "Přemýšlím...",
+      "text": "I am thinking...",
+      "tagged": "[pondering] I am thinking...",
+      "czSec": 1.87,
+      "note": "Czech: extremely slow (z -3.4), narrow, trailing off: pondering",
+      "gainDb": 4
+    },
+    "kuch-m-premyslim2": {
+      "speaker": "small",
+      "cz": "Už se na tom pracuje.",
+      "text": "I'm working on it.",
+      "tagged": "[distractedly] I'm working on it.",
+      "czSec": 1.85,
+      "note": "Czech: quiet: distracted, busy"
+    },
+    "kuch-m-hrnec0": {
+      "speaker": "small",
+      "cz": "Fuj, v tom hrnci je něco připečené!",
+      "text": "Yuck, there's something burnt onto this pot!",
+      "tagged": "[disgusted] Yuck, there's something burnt onto this pot!",
+      "czSec": 3.07,
+      "note": "Czech: very narrow (z -1.3), quiet, slow: disgusted"
+    },
+    "kuch-m-hrnec1": {
+      "speaker": "small",
+      "cz": "Ten hrnec není ani umytý.",
+      "text": "This pot hasn't even been washed.",
+      "tagged": "[appalled] This pot hasn't even been washed.",
+      "czSec": 2.46,
+      "note": "Czech: high (z +1.3), very wide (z +1.9): appalled"
+    },
+    "kuch-m-hrnec2": {
+      "speaker": "small",
+      "cz": "Tady asi nikdo neumývá nádobí.",
+      "text": "Nobody washes the dishes here.",
+      "tagged": "[indignantly] Nobody washes the dishes here.",
+      "czSec": 2.75,
+      "note": "Czech: very wide (z +2.2), loud (z +1.8): indignant"
+    },
+    "kuch-v-kreslo0": {
+      "speaker": "big",
+      "cz": "Kdyby tu nebylo to křeslo, ušetřili by jsme si spoustu práce.",
+      "text": "If that chair weren't here, it would save us a lot of work.",
+      "tagged": "[complaining] If that chair weren't here, it would save us a lot of work.",
+      "czSec": 4.13,
+      "note": "Czech: narrow (z -1.2), quick: complaining"
+    },
+    "kuch-v-ja": {
+      "speaker": "big",
+      "cz": "Hlavně já.",
+      "text": "Especially me.",
+      "tagged": "[pointedly] Especially me.",
+      "czSec": 1.55,
+      "note": "Czech: high (z +1.2), very slow (z -2): pointed"
+    },
+    "kuch-m-kreslo0": {
+      "speaker": "small",
+      "cz": "Co vlastně dělá křeslo v kuchyni?",
+      "text": "What is a chair doing in a kitchen?",
+      "tagged": "[puzzled] What is a chair doing in a kitchen?",
+      "czSec": 2.79,
+      "note": "Czech: even: puzzled"
+    },
+    "kuch-v-kreslo1": {
+      "speaker": "big",
+      "cz": "Křeslo nemá co dělat v kuchyni.",
+      "text": "There should be no chairs in the kitchen.",
+      "tagged": "[firmly] There should be no chairs in the kitchen.",
+      "czSec": 2.23,
+      "note": "Czech: wide (z +1.1): firm"
+    },
+    "kuch-m-kreslo2": {
+      "speaker": "small",
+      "cz": "Každý si chce někdy odpočinout.",
+      "text": "Everybody wants to rest sometimes.",
+      "tagged": "[mildly] Everybody wants to rest sometimes.",
+      "czSec": 2.45,
+      "note": "Czech: low, very narrow (z -1.4): mild"
+    },
+    "kuch-m-stolky": {
+      "speaker": "small",
+      "cz": "Ty stolky jsem už někde viděla.",
+      "text": "I've seen these tables somewhere before.",
+      "tagged": "[musing] I've seen these tables somewhere before.",
+      "czSec": 2.11,
+      "note": "Czech: quick (z +1.5): musing",
+      "gainDb": 6
+    },
+    "kuch-v-serie": {
+      "speaker": "big",
+      "cz": "To víš, sériová dřevařská práce.",
+      "text": "They are mass-produced, you know.",
+      "tagged": "[dryly] They are mass-produced, you know.",
+      "czSec": 3.39,
+      "note": "Czech: low, narrow, slow: dry"
+    },
+    "kuch-m-pekne": {
+      "speaker": "small",
+      "cz": "Ale jsou pěkné. Taky si takové pořídíme.",
+      "text": "But they are nice. We'll order a few, too.",
+      "tagged": "[cheerfully] But they are nice. We'll order a few, too.",
+      "czSec": 3.81,
+      "note": "Czech: low (z -1.2), wide (z +1.4), a pause: cheerful"
+    },
+    "kuch-v-obavam": {
+      "speaker": "big",
+      "cz": "Obávám se, že do této části se dostanu jenom já.",
+      "text": "I am afraid that only I can get into this part.",
+      "tagged": "[resignedly] I am afraid that only I can get into this part.",
+      "czSec": 4.13,
+      "note": "Czech: loud (z +2.3), wide: resigned complaint"
+    },
+    "kuch-m-zapeklite": {
+      "speaker": "small",
+      "cz": "Vypadá to, že jsou i v této lodi skutečně zapeklité problémy.",
+      "text": "It seems that even this ship has some really tricky problems.",
+      "tagged": "[wryly] It seems that even this ship has some really tricky problems.",
+      "czSec": 5.27,
+      "note": "Czech: even: wry (the room script queues it with addv, but it is the small fish's recording)",
+      "gainDb": 2
+    },
+    "kuch-v-mec": {
+      "speaker": "big",
+      "cz": "Proč je tu ten meč?",
+      "text": "Why is that sword here?",
+      "tagged": "[suspiciously] Why is that sword here?",
+      "czSec": 1.99,
+      "note": "Czech: low (z -1.8), narrow (z -1.5), quiet, slow: suspicious",
+      "gainDb": 3
+    },
+    "kuch-m-porcovani": {
+      "speaker": "small",
+      "cz": "Asi ho používali k porcování masa.",
+      "text": "Maybe they used it to cut the meat.",
+      "tagged": "[matter-of-fact] Maybe they used it to cut the meat.",
+      "czSec": 2.93,
+      "note": "Czech: narrow (z -1.3), loud (z +1.3): matter-of-fact"
+    },
+    "kuch-v-nedela": {
+      "speaker": "big",
+      "cz": "To jistě. Ale s mečem se to obvykle nedělá v kuchyni.",
+      "text": "Certainly. But swordplay isn't usually done in the kitchen.",
+      "tagged": "[dryly] Certainly. But swordplay isn't usually done in the kitchen.",
+      "czSec": 3.9,
+      "note": "Czech: quiet (z -1.3), quick, a pause after Certainly: dry"
+    },
+    "kuch-m-kuchari": {
+      "speaker": "small",
+      "cz": "Ještě, že už tu nejsou kuchaři. Ještě by nás mohli chtít uvařit.",
+      "text": "We're lucky the cooks are gone. They might try to cook us.",
+      "tagged": "[nervously] We're lucky the cooks are gone. They might try to cook us.",
+      "czSec": 4.92,
+      "note": "Czech: a pause between the sentences: nervous"
+    },
+    "kuch-v-svitek0": {
+      "speaker": "big",
+      "cz": "Na tom svitku je nějaký recept.",
+      "text": "There's some kind of recipe on that parchment.",
+      "tagged": "[curious] There's some kind of recipe on that parchment.",
+      "czSec": 2.45,
+      "note": "Czech: even: curious"
+    },
+    "kuch-v-svitek1": {
+      "speaker": "big",
+      "cz": "Na tom svitku je asi nějaké kulinářské tajemství.",
+      "text": "There must be some culinary secret on that parchment.",
+      "tagged": "[intrigued] There must be some culinary secret on that parchment.",
+      "czSec": 3.6,
+      "note": "Czech: quick (z +1.1): intrigued",
+      "gainDb": 1
+    },
+    "kuch-m-recept": {
+      "speaker": "small",
+      "cz": "Třeba recept na úpravu ryb.",
+      "text": "Maybe a recipe for cooking fish.",
+      "tagged": "[uneasily] Maybe a recipe for cooking fish.",
+      "czSec": 2.32,
+      "note": "Czech: high (z +1.3), quiet (z -1.6): uneasy",
+      "gainDb": 1
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "kuch-m-objev0"
+      ],
+      "delays": [
+        25
+      ],
+      "source": "src/rooms/kuchyne.ts — uvod: addm(9+random(35), objev0 | objev1 | objev3 | objev2)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "kuch-m-objev1"
+      ],
+      "delays": [
+        25
+      ],
+      "source": "src/rooms/kuchyne.ts — uvod"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "kuch-m-objev3",
+        "kuch-v-varil",
+        "kuch-v-problem",
+        "kuch-m-noproblem",
+        "kuch-v-podivej"
+      ],
+      "delays": [
+        30,
+        12,
+        7,
+        14,
+        5
+      ],
+      "source": "src/rooms/kuchyne.ts — uvod (always on the first attempt): addm(objev3), addv(12, varil), addv(7, problem), addm(14, noproblem), addv(5, podivej)"
+    },
+    {
+      "id": "tables-a",
+      "lines": [
+        "kuch-v-stolky0"
+      ],
+      "delays": [
+        50
+      ],
+      "source": "src/rooms/kuchyne.ts — addv(9+random(100), stolky0)"
+    },
+    {
+      "id": "tables-b",
+      "lines": [
+        "kuch-v-stolky1",
+        "kuch-m-objev2"
+      ],
+      "delays": [
+        9,
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — addv(9, stolky1), addm(9, objev2) (40%; objev2 also comes alone on the zatr timer and in the intro)"
+    },
+    {
+      "id": "claustro",
+      "lines": [
+        "kuch-v-stolky2"
+      ],
+      "delays": [
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — klaus timer: addv(9, stolky2)"
+    },
+    {
+      "id": "stuck-a",
+      "lines": [
+        "kuch-v-odsud0",
+        "kuch-v-odsud1",
+        "kuch-m-premyslim0"
+      ],
+      "delays": [
+        9,
+        9,
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — pryc timer: addv(9, odsud0), addv(9, odsud1) (30%), addm(9, premyslim0)"
+    },
+    {
+      "id": "stuck-b",
+      "lines": [
+        "kuch-v-odsud0",
+        "kuch-m-premyslim1"
+      ],
+      "delays": [
+        9,
+        16
+      ],
+      "source": "src/rooms/kuchyne.ts — or addm(16, premyslim1) (odsud0 repeated for context)"
+    },
+    {
+      "id": "stuck-c",
+      "lines": [
+        "kuch-v-odsud1",
+        "kuch-m-premyslim2"
+      ],
+      "delays": [
+        9,
+        6
+      ],
+      "source": "src/rooms/kuchyne.ts — addv(9, odsud1) alone (30%), and addm(6, premyslim2) while the small fish moves (odsud1 repeated for context)"
+    },
+    {
+      "id": "pot-a",
+      "lines": [
+        "kuch-m-hrnec0",
+        "kuch-m-hrnec2"
+      ],
+      "delays": [
+        9,
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — the pot: addm(9, hrnec0), addm(9, hrnec2) (35%); or hrnec1 or hrnec2 alone"
+    },
+    {
+      "id": "pot-b",
+      "lines": [
+        "kuch-m-hrnec1"
+      ],
+      "delays": [
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — the pot: addm(9, hrnec1)"
+    },
+    {
+      "id": "chair-a",
+      "lines": [
+        "kuch-v-kreslo0",
+        "kuch-v-ja",
+        "kuch-m-kreslo0"
+      ],
+      "delays": [
+        9,
+        16,
+        9
+      ],
+      "source": "src/rooms/kuchyne.ts — the chair: addv(9, kreslo0), addv(16, ja) (70%), addm(9, kreslo0)"
+    },
+    {
+      "id": "chair-b",
+      "lines": [
+        "kuch-v-kreslo1",
+        "kuch-m-kreslo2"
+      ],
+      "delays": [
+        9,
+        7
+      ],
+      "source": "src/rooms/kuchyne.ts — or addv(9, kreslo1), addm(7, kreslo2) (65%)"
+    },
+    {
+      "id": "serving-tables",
+      "lines": [
+        "kuch-m-stolky",
+        "kuch-v-serie",
+        "kuch-m-pekne"
+      ],
+      "delays": [
+        4,
+        8,
+        8
+      ],
+      "source": "src/rooms/kuchyne.ts — near the table: addm(4, stolky), addv(8, serie), addm(8, pekne)"
+    },
+    {
+      "id": "below",
+      "lines": [
+        "kuch-v-obavam"
+      ],
+      "delays": [
+        5
+      ],
+      "source": "src/rooms/kuchyne.ts — the big fish down below: addv(5, obavam)"
+    },
+    {
+      "id": "sword",
+      "lines": [
+        "kuch-v-mec",
+        "kuch-m-porcovani",
+        "kuch-v-nedela"
+      ],
+      "delays": [
+        5,
+        8,
+        7
+      ],
+      "source": "src/rooms/kuchyne.ts — near the sword: addv(5, mec), addm(8, porcovani), addv(7, nedela)"
+    },
+    {
+      "id": "scroll-a",
+      "lines": [
+        "kuch-v-svitek0",
+        "kuch-m-recept"
+      ],
+      "delays": [
+        7,
+        8
+      ],
+      "source": "src/rooms/kuchyne.ts — the paper moves: addv(7, svitek + random(2)), addm(8, recept | kuchari)"
+    },
+    {
+      "id": "scroll-b",
+      "lines": [
+        "kuch-v-svitek1",
+        "kuch-m-kuchari"
+      ],
+      "delays": [
+        7,
+        8
+      ],
+      "source": "src/rooms/kuchyne.ts — the other pair"
+    },
+    {
+      "id": "tricky",
+      "lines": [
+        "kuch-m-zapeklite"
+      ],
+      "delays": [
+        16
+      ],
+      "source": "src/rooms/kuchyne.ts — addv(16, zapeklite) (the small fish's recording)"
+    }
+  ]
+}

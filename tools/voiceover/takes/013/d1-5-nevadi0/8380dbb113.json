@@ -1,0 +1,26 @@
+{
+  "take": "8380dbb113",
+  "line": "d1-5-nevadi0",
+  "scene": "stop-a",
+  "recipe": "ad5bd94c88ac",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 109693,
+  "tagged": "[cheerfully] Take it easy, boys. Solo for Olaf!",
+  "createdAt": "2026-12-04T21:04:16.233Z",
+  "cut": [
+    9.01,
+    12.48
+  ],
+  "dur": 3.35,
+  "check": {
+    "asr": "Take it easy boys! Solo for Olaf!",
+    "ok": true
+  }
+}

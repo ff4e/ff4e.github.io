@@ -1,0 +1,26 @@
+{
+  "take": "61a7a6ff41",
+  "line": "kor-m-tudiru",
+  "scene": "hole",
+  "recipe": "0e1d9841fde0",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721747,
+  "tagged": "[decisively] We should find a way to plug that hole first.",
+  "createdAt": "2026-12-06T21:37:18.882Z",
+  "cut": [
+    2.38,
+    5.12
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "We should find a way to plug that hole first.",
+    "ok": true
+  }
+}

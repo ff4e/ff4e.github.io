@@ -1,0 +1,679 @@
+{
+  "room": 103,
+  "name": "x03",
+  "lines": {
+    "ob-m-neverim": {
+      "speaker": "small",
+      "cz": "Nevěřím, že to půjde...",
+      "text": "I don't believe we can make it...",
+      "tagged": "[gloomily] I don't believe we can make it...",
+      "czSec": 2.05,
+      "gainDb": 2
+    },
+    "ob-m-nedosataneme": {
+      "speaker": "small",
+      "cz": "Už se odsud nikdy nedostaneme.",
+      "text": "We aren't going to get out of here.",
+      "tagged": "[despairing] We aren't going to get out of here.",
+      "czSec": 2.65,
+      "gainDb": 2
+    },
+    "ob-m-naveky": {
+      "speaker": "small",
+      "cz": "Jsme tu na věky zavření.",
+      "text": "We are stuck here forever.",
+      "tagged": "[wailing] We are stuck here forever.",
+      "czSec": 2.08
+    },
+    "ob-v-jit0": {
+      "speaker": "big",
+      "cz": "Musí to nějak jít.",
+      "text": "There must be a way out.",
+      "tagged": "[calmly] There must be a way out.",
+      "czSec": 1.73
+    },
+    "ob-v-jit1": {
+      "speaker": "big",
+      "cz": "Řešení tu je, jen ho nevidíme.",
+      "text": "There is a solution, only we cannot see it.",
+      "tagged": "[encouragingly] There is a solution, only we cannot see it.",
+      "czSec": 2.52
+    },
+    "ob-v-musi": {
+      "speaker": "big",
+      "cz": "Hlavu vzhůru, nějak to jít musí.",
+      "text": "Chin up. There must be a way.",
+      "tagged": "[encouragingly] Chin up. There must be a way.",
+      "czSec": 4.24
+    },
+    "ob-v-klid": {
+      "speaker": "big",
+      "cz": "Jen klid.",
+      "text": "Take it easy.",
+      "tagged": "[calmly] Take it easy.",
+      "czSec": 1.32
+    },
+    "ob-v-neobvykle": {
+      "speaker": "big",
+      "cz": "V tom bude něco neobvyklého...",
+      "text": "There is something strange about it...",
+      "tagged": "[thoughtfully] There is something strange about it...",
+      "czSec": 2.37,
+      "gainDb": 3
+    },
+    "ob-m-teorie": {
+      "speaker": "small",
+      "cz": "Nepokoušej se zase rozvíjet ty svoje teorie.",
+      "text": "Just spare me your theories, please.",
+      "tagged": "[wearily] Just spare me your theories, please.",
+      "czSec": 3.18
+    },
+    "ob-v-mamto": {
+      "speaker": "big",
+      "cz": "Mám to! Když posuneme támhle tu ...",
+      "text": "I've got it. If we push that one...",
+      "tagged": "[excitedly] I've got it. If we push that one...",
+      "czSec": 3.81
+    },
+    "ob-m-pokracuj": {
+      "speaker": "small",
+      "cz": "Pokračuj!",
+      "text": "Go on!",
+      "tagged": "[ironically] Go on!",
+      "czSec": 1.17,
+      "note": "2026-12-18 studio: tags \"[eagerly] Go on!\" -> \"[ironically] Go on!\""
+    },
+    "ob-v-napad": {
+      "speaker": "big",
+      "cz": "Ale ne, byl to jen takový nápad...",
+      "text": "Never mind. It was just an idea...",
+      "tagged": "[deflated] Never mind. It was just an idea...",
+      "czSec": 3.69
+    },
+    "ob-v-vyzkousej": {
+      "speaker": "big",
+      "cz": "Co kdybychom vyzkoušeli támhle...",
+      "text": "What if we try that...",
+      "tagged": "[thoughtfully] What if we try that...",
+      "czSec": 2.53
+    },
+    "ob-m-co": {
+      "speaker": "small",
+      "cz": "Co?",
+      "text": "What?",
+      "tagged": "[puzzled] What?",
+      "czSec": 0.99
+    },
+    "ob-v-alenic": {
+      "speaker": "big",
+      "cz": "Ale nic, to byl jen takový nápad.",
+      "text": "Nothing. Just an idea.",
+      "tagged": "[dismissively] Nothing. Just an idea.",
+      "czSec": 3.47
+    },
+    "ob-m-zase": {
+      "speaker": "small",
+      "cz": "Už zase...",
+      "text": "Not again.",
+      "tagged": "[sighs] Not again.",
+      "czSec": 1.52,
+      "gainDb": 3
+    },
+    "ob-v-nebavi": {
+      "speaker": "big",
+      "cz": "Už mě to nebaví.",
+      "text": "I'm tired of it.",
+      "tagged": "[bored] I'm tired of it.",
+      "czSec": 1.76
+    },
+    "ob-v-hrej": {
+      "speaker": "big",
+      "cz": "No tak, hrej, chceme se dostat ven.",
+      "text": "Just play, we want to get out.",
+      "tagged": "[impatiently] Just play, we want to get out.",
+      "czSec": 3.69
+    },
+    "ob-v-sami": {
+      "speaker": "big",
+      "cz": "Jestli nezačne ten hráč něco dělat, vyřešíme si to sami.",
+      "text": "If the player keeps doing nothing, we'll solve it ourselves.",
+      "tagged": "[grumbling] If the player keeps doing nothing, we'll solve it ourselves.",
+      "czSec": 4.48
+    },
+    "ob-m-pst": {
+      "speaker": "small",
+      "cz": "Pssst, neruš hráče, přemýšlí...",
+      "text": "Shhh, don't disturb the player. They're thinking again...",
+      "tagged": "[whispering] Shhh, don't disturb the player. They're thinking again...",
+      "czSec": 3.25,
+      "gainDb": 5
+    },
+    "ob-m-hlavu": {
+      "speaker": "small",
+      "cz": "Zachovej chladnou hlavu.",
+      "text": "Keep calm.",
+      "tagged": "[soothingly] Keep calm.",
+      "czSec": 1.79,
+      "gainDb": 3
+    },
+    "ob-m-klid": {
+      "speaker": "small",
+      "cz": "Jen klid.",
+      "text": "Take it easy.",
+      "tagged": "[soothingly] Take it easy.",
+      "czSec": 1.35
+    },
+    "ob-m-jesteneco": {
+      "speaker": "small",
+      "cz": "Tak bude se ještě něco dít?",
+      "text": "Anything else going to happen?",
+      "tagged": "[impatiently] Anything else going to happen?",
+      "czSec": 1.91
+    },
+    "ob-m-nedeje": {
+      "speaker": "small",
+      "cz": "Proč se nic neděje?",
+      "text": "Why aren't we doing anything?",
+      "tagged": "[bored] Why aren't we doing anything?",
+      "czSec": 1.57
+    },
+    "ob-m-proc": {
+      "speaker": "small",
+      "cz": "Proč se nic neděje?",
+      "text": "Why are we idle?",
+      "tagged": "[whining] Why are we idle?",
+      "czSec": 1.76
+    },
+    "ob-m-ceka": {
+      "speaker": "small",
+      "cz": "On snad čeká, že to vyřešíme za něj?!",
+      "text": "Do they expect us to solve it for them?!",
+      "tagged": "[indignantly] Do they expect us to solve it for them?!",
+      "czSec": 3.45
+    },
+    "ob-v-nerus": {
+      "speaker": "big",
+      "cz": "Neruš, hráč přemýšlí...",
+      "text": "Don't interrupt. The player is thinking again...",
+      "tagged": "[whispering] Don't interrupt. The player is thinking again...",
+      "czSec": 2.83,
+      "gainDb": 2
+    },
+    "ob-m-jetam": {
+      "speaker": "small",
+      "cz": "Je tam ten hráč vůbec?",
+      "text": "Is the player there at all?",
+      "tagged": "[suspiciously] Is the player there at all?",
+      "czSec": 1.82,
+      "gainDb": 3
+    },
+    "ob-v-leskne": {
+      "speaker": "big",
+      "cz": "Nevím, obrazovka se zevnitř děsně leskne.",
+      "text": "I don't know. There's too much glare on this side of the screen.",
+      "tagged": "[peering] I don't know. There's too much glare on this side of the screen.",
+      "czSec": 4.04
+    },
+    "ob-v-prestavka": {
+      "speaker": "big",
+      "cz": "Malá přestávka nezaškodí.",
+      "text": "A little break won't hurt.",
+      "tagged": "[cheerfully] A little break won't hurt.",
+      "czSec": 2.32
+    },
+    "ob-o-nebavi": {
+      "speaker": "both",
+      "cz": "Už nás to čekání nebaví!",
+      "text": "We are tired of waiting!",
+      "tagged": "[impatiently] We are tired of waiting!",
+      "czSec": 3.07
+    },
+    "ob-o-halo": {
+      "speaker": "both",
+      "cz": "Halóóó!",
+      "text": "Hello!",
+      "tagged": "[shouting, slowly] Hello!",
+      "czSec": 1.91,
+      "note": "2026-12-18 studio: tags \"[shouting] Hello!\" -> \"[shouting, slowly] Hello!\""
+    },
+    "ob-v-nelekl": {
+      "speaker": "big",
+      "cz": "Nelekl ses?",
+      "text": "Did you flinch?",
+      "tagged": "[teasing] Did you flinch?",
+      "czSec": 1.57
+    },
+    "ob-m-mysleli": {
+      "speaker": "small",
+      "cz": "My jsme jen mysleli, jestli jsi na nás nezapomněl.",
+      "text": "We were just afraid that you might have forgotten about us.",
+      "tagged": "[innocently] We were just afraid that you might have forgotten about us.",
+      "czSec": 3.51
+    },
+    "ob-v-nehybes": {
+      "speaker": "big",
+      "cz": "Hele, proč s námi nehýbeš?",
+      "text": "Look, why don't you move us a little bit?",
+      "tagged": "[complaining] Look, why don't you move us a little bit?",
+      "czSec": 2.83
+    },
+    "ob-m-resit": {
+      "speaker": "small",
+      "cz": "My jsme hra, nás máš řešit.",
+      "text": "We're the game. You're supposed to play!",
+      "tagged": "[reproachfully] We're the game. You're supposed to play!",
+      "czSec": 3.08
+    },
+    "ob-v-akvarium": {
+      "speaker": "big",
+      "cz": "Na koukání si pořiď akvárium.",
+      "text": "Buy yourself a fish tank if you just want to watch.",
+      "tagged": "[mocking] Buy yourself a fish tank if you just want to watch.",
+      "czSec": 2.64
+    },
+    "ob-v-halo": {
+      "speaker": "big",
+      "cz": "Halóóó! My jsme tady! Nezapomněl jsi na nás?",
+      "text": "Hellooo! We are here! Did you forget about us?",
+      "tagged": "[shouting] Hellooo! We are here! Did you forget about us?",
+      "czSec": 4.95
+    },
+    "ob-m-tezky": {
+      "speaker": "small",
+      "cz": "Těžký, co?",
+      "text": "Difficult, isn't it?",
+      "tagged": "[teasing] Difficult, isn't it?",
+      "czSec": 1.53
+    },
+    "ob-v-jidlo": {
+      "speaker": "big",
+      "cz": "Hele, hráči, neskočil bys nám pro něco k jídlu? Dej nám to do adresáře TMP, hned to sníme.",
+      "text": "Look, player, could you get us something to eat? Put it in the TEMP directory, we'll eat it right away.",
+      "tagged": "[politely] Look, player, could you get us something to eat? Put it in the TEMP directory, we'll eat it right away.",
+      "czSec": 8.2
+    },
+    "ob-m-strach": {
+      "speaker": "small",
+      "cz": "Prosím tě, až přestaneš hrát, nevypínej počítač... je tady pak hrozná tma a mám strach.",
+      "text": "When you stop playing, don't turn off the computer, please. It's so dark and scary here if you do.",
+      "tagged": "[pleading] When you stop playing, don't turn off the computer, please. It's so dark and scary here if you do.",
+      "czSec": 7.11
+    },
+    "ob-m-jakdlouho": {
+      "speaker": "small",
+      "cz": "Jak dlouho to ještě budeme řešit?",
+      "text": "How much longer will this take us?",
+      "tagged": "[impatiently] How much longer will this take us?",
+      "czSec": 2.38
+    },
+    "ob-v-zvykacka": {
+      "speaker": "big",
+      "cz": "Tak dlouho, jak dlouho vydrží chuť téhle žvýkačky...",
+      "text": "Until this gum loses its flavor.",
+      "tagged": "[casually] Until this gum loses its flavor.",
+      "czSec": 3.46
+    },
+    "ob-m-zvykacka": {
+      "speaker": "small",
+      "cz": "Cože, hotovo? Vždyť ta žvýkačka chutná ještě pořád skvěle.",
+      "text": "What, done already? But this chewing gum still tastes great.",
+      "tagged": "[surprised] What, done already? But this chewing gum still tastes great.",
+      "czSec": 5.92
+    },
+    "ob-v-ostani": {
+      "speaker": "big",
+      "cz": "Co myslíš, jak jsou na tom ostatní?",
+      "text": "How do you think the others are faring?",
+      "tagged": "[musing] How do you think the others are faring?",
+      "czSec": 2.62
+    },
+    "ob-m-kdo": {
+      "speaker": "small",
+      "cz": "To jako kdo?",
+      "text": "What others?",
+      "tagged": "[puzzled] What others?",
+      "czSec": 1.43
+    },
+    "ob-v-kdoresi": {
+      "speaker": "big",
+      "cz": "No ostatní, kdo to řeší. Třeba už mají víc místností.",
+      "text": "The other players. Maybe they've solved more levels than we have.",
+      "tagged": "[explaining] The other players. Maybe they've solved more levels than we have.",
+      "czSec": 4.56
+    },
+    "ob-m-pravdepodobne": {
+      "speaker": "small",
+      "cz": "To je dost pravděpodobné.",
+      "text": "It's very likely.",
+      "tagged": "[gloomily] It's very likely.",
+      "czSec": 2.04,
+      "gainDb": 3
+    },
+    "ob-m-ach": {
+      "speaker": "small",
+      "cz": "Ach jo.",
+      "text": "Oh, dear.",
+      "tagged": "[sighs] Oh, dear.",
+      "czSec": 1.61,
+      "gainDb": 6
+    },
+    "ob-v-copak": {
+      "speaker": "big",
+      "cz": "Copak?",
+      "text": "What happened?",
+      "tagged": "[gently] What happened?",
+      "czSec": 1.16,
+      "gainDb": 3
+    },
+    "ob-m-lito": {
+      "speaker": "small",
+      "cz": "Přišlo mi to tak nějak líto.",
+      "text": "I just feel so sorry...",
+      "tagged": "[sadly] I just feel so sorry...",
+      "czSec": 2.38,
+      "gainDb": 7
+    },
+    "ob-v-colito": {
+      "speaker": "big",
+      "cz": "Co ti přišlo líto?",
+      "text": "Sorry for what?",
+      "tagged": "[puzzled] Sorry for what?",
+      "czSec": 1.99
+    },
+    "ob-m-vsechno": {
+      "speaker": "small",
+      "cz": "No... všechno.",
+      "text": "Sorry for everything.",
+      "tagged": "[dramatically] Sorry for everything.",
+      "czSec": 2.57,
+      "note": "2026-12-18 studio: tags \"[dramatically] Sorry for everything.\" -> \"[sadly] Sorry for everything.\" | 2026-12-18 studio: tags \"[sadly] Sorry for everything.\" -> \"[dramatically] Sorry for everything.\""
+    },
+    "ob-v-covsechno": {
+      "speaker": "big",
+      "cz": "Co všechno?",
+      "text": "What, everything?",
+      "tagged": "[baffled] What, everything?",
+      "czSec": 1.27
+    },
+    "ob-m-uplnevse": {
+      "speaker": "small",
+      "cz": "Úplně všechno! A vůbec, starej se o sebe!",
+      "text": "Absolutely everything! And anyway, mind your own business!",
+      "tagged": "[snapping] Absolutely everything! And anyway, mind your own business!",
+      "czSec": 3.09
+    }
+  },
+  "scenes": [
+    {
+      "id": "ob-m-neverim",
+      "lines": [
+        "ob-m-neverim"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-nedosataneme",
+      "lines": [
+        "ob-m-nedosataneme"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-naveky",
+      "lines": [
+        "ob-m-naveky"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-jit0",
+      "lines": [
+        "ob-v-jit0"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-jit1",
+      "lines": [
+        "ob-v-jit1"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-musi",
+      "lines": [
+        "ob-v-musi"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-klid",
+      "lines": [
+        "ob-v-klid"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "v-neobvykle",
+      "lines": [
+        "ob-v-neobvykle",
+        "ob-m-teorie"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "v-mamto",
+      "lines": [
+        "ob-v-mamto",
+        "ob-m-pokracuj",
+        "ob-v-napad",
+        "ob-m-zase"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "v-vyzkousej",
+      "lines": [
+        "ob-v-vyzkousej",
+        "ob-m-co",
+        "ob-v-alenic"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-nebavi",
+      "lines": [
+        "ob-v-nebavi"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-hrej",
+      "lines": [
+        "ob-v-hrej"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-sami",
+      "lines": [
+        "ob-v-sami"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-pst",
+      "lines": [
+        "ob-m-pst"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-hlavu",
+      "lines": [
+        "ob-m-hlavu"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-klid",
+      "lines": [
+        "ob-m-klid"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-jesteneco",
+      "lines": [
+        "ob-m-jesteneco"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-nedeje",
+      "lines": [
+        "ob-m-nedeje"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-proc",
+      "lines": [
+        "ob-m-proc"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-ceka",
+      "lines": [
+        "ob-m-ceka"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-nerus",
+      "lines": [
+        "ob-v-nerus"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "m-jetam",
+      "lines": [
+        "ob-m-jetam",
+        "ob-v-leskne"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-prestavka",
+      "lines": [
+        "ob-v-prestavka"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-o-nebavi",
+      "lines": [
+        "ob-o-nebavi"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "o-halo",
+      "lines": [
+        "ob-o-halo",
+        "ob-v-nelekl",
+        "ob-m-mysleli"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-nehybes",
+      "lines": [
+        "ob-v-nehybes"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "m-resit",
+      "lines": [
+        "ob-m-resit",
+        "ob-v-akvarium"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-halo",
+      "lines": [
+        "ob-v-halo"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-tezky",
+      "lines": [
+        "ob-m-tezky"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-v-jidlo",
+      "lines": [
+        "ob-v-jidlo"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-strach",
+      "lines": [
+        "ob-m-strach"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "m-jakdlouho",
+      "lines": [
+        "ob-m-jakdlouho",
+        "ob-v-zvykacka"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "ob-m-zvykacka",
+      "lines": [
+        "ob-m-zvykacka"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "v-ostani",
+      "lines": [
+        "ob-v-ostani",
+        "ob-m-kdo",
+        "ob-v-kdoresi",
+        "ob-m-pravdepodobne"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "m-ach",
+      "lines": [
+        "ob-m-ach",
+        "ob-v-copak",
+        "ob-m-lito",
+        "ob-v-colito"
+      ],
+      "source": "src/core/chatter.ts"
+    },
+    {
+      "id": "m-vsechno",
+      "lines": [
+        "ob-m-vsechno",
+        "ob-v-covsechno",
+        "ob-m-uplnevse"
+      ],
+      "source": "src/core/chatter.ts"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "take": "888cc0183c",
+  "line": "kor-m-bizarni",
+  "scene": "remarks-c",
+  "recipe": "dbc8b933c520",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 393889,
+  "tagged": "[curiously] I wonder why the coral have such bizarre shapes.",
+  "createdAt": "2026-12-06T21:36:41.008Z",
+  "cut": [
+    0,
+    3.37
+  ],
+  "dur": 3.34,
+  "check": {
+    "asr": "I wonder why the coral have such bizarre shapes.",
+    "ok": true
+  }
+}

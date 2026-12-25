@@ -1,0 +1,26 @@
+{
+  "take": "bf5f31353d",
+  "line": "sc-v-casopis",
+  "scene": "magazine",
+  "recipe": "6419b0fcfcb5",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774858,
+  "tagged": "[pointedly] Especially if they don't know the computer games magazine Score.",
+  "createdAt": "2026-12-18T20:00:32.104Z",
+  "cut": [
+    2.91,
+    6.77
+  ],
+  "dur": 3.78,
+  "check": {
+    "asr": "especially if they don't know the Computer Games magazine's score.",
+    "ok": true
+  }
+}

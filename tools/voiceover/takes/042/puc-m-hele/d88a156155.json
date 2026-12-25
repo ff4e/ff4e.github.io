@@ -1,0 +1,26 @@
+{
+  "take": "d88a156155",
+  "line": "puc-m-hele",
+  "scene": "pld-c",
+  "recipe": "1546fbdf00f9",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 719602,
+  "tagged": "[queasily] Oh, my, this is repulsive.",
+  "createdAt": "2026-12-06T23:27:23.595Z",
+  "cut": [
+    0,
+    3.01
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "Oh my, this is repulsive.",
+    "ok": true
+  }
+}

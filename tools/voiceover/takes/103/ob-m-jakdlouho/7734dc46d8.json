@@ -1,0 +1,26 @@
+{
+  "take": "7734dc46d8",
+  "line": "ob-m-jakdlouho",
+  "scene": "m-jakdlouho",
+  "recipe": "9885755e8d64",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 619051,
+  "tagged": "[impatiently] How much longer will this take us?",
+  "createdAt": "2026-12-18T16:45:55.631Z",
+  "cut": [
+    0,
+    2.36
+  ],
+  "dur": 2.34,
+  "check": {
+    "asr": "How much longer will this take us?",
+    "ok": true
+  }
+}

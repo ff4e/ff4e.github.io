@@ -1,0 +1,26 @@
+{
+  "take": "a8a4071fa7",
+  "line": "sch-m-moc2",
+  "scene": "moc2",
+  "recipe": "51ef18e101e6",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 336469,
+  "tagged": "[puzzled, to herself] Where am I going with this shell?",
+  "createdAt": "2026-12-06T19:56:45.421Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Where am I going with this shell?",
+    "ok": true
+  }
+}

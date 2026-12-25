@@ -1,0 +1,26 @@
+{
+  "take": "6daf688ce0",
+  "line": "dr1-v-snorr",
+  "scene": "intro-b",
+  "recipe": "e249d8c48e0a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 593568,
+  "tagged": "[musing] Or possibly to the aunt of Snorr the Courageous.",
+  "createdAt": "2026-12-04T14:52:58.844Z",
+  "cut": [
+    2.83,
+    6.51
+  ],
+  "dur": 3.39,
+  "check": {
+    "asr": "Or possibly to the ant of Snore the Courageous.",
+    "ok": true
+  }
+}

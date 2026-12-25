@@ -1,0 +1,26 @@
+{
+  "take": "d653a4f203",
+  "line": "KD-zaver",
+  "scene": "briefing-3",
+  "recipe": "1a76bc9e7000",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611538,
+  "tagged": "[dryly] And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
+  "createdAt": "2026-12-06T19:53:22.515Z",
+  "cut": [
+    2.6,
+    10.98
+  ],
+  "dur": 8.19,
+  "check": {
+    "asr": "And as usual, if anyone on your team is caught or killed, Alter will deny any knowledge of your existence and the level will be restarted.",
+    "ok": true
+  }
+}

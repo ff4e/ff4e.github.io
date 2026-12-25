@@ -1,0 +1,26 @@
+{
+  "take": "b2a045cebc",
+  "line": "kuch-m-kreslo0",
+  "scene": "chair-a",
+  "recipe": "c588a5a40aff",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 901418,
+  "tagged": "[puzzled] What is a chair doing in a kitchen?",
+  "createdAt": "2026-12-06T23:45:26.508Z",
+  "cut": [
+    5.03,
+    7.68
+  ],
+  "dur": 2.63,
+  "check": {
+    "asr": "What is a chair doing in a kitchen?",
+    "ok": true
+  }
+}

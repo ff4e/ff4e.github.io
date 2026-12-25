@@ -1,0 +1,26 @@
+{
+  "take": "eb6472145e",
+  "line": "wc-v-hygiena",
+  "scene": "prasecinky",
+  "recipe": "5b6f7c742589",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 159044,
+  "tagged": "[defensively] A flush toilet is more hygienic, and under water it's better for the environment, too.",
+  "createdAt": "2026-12-06T19:57:55.441Z",
+  "cut": [
+    5.48,
+    10.48
+  ],
+  "dur": 4.86,
+  "check": {
+    "asr": "A flush toilet is more hygienic, and underwater it's better for the environment too.",
+    "ok": true
+  }
+}

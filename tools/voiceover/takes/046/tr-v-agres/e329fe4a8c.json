@@ -1,0 +1,26 @@
+{
+  "take": "e329fe4a8c",
+  "line": "tr-v-agres",
+  "scene": "hit-a",
+  "recipe": "da8af3ae5f16",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 302548,
+  "tagged": "[amazed] I've never seen such an aggressive snowman.",
+  "createdAt": "2026-12-06T23:42:41.455Z",
+  "cut": [
+    1.08,
+    4.16
+  ],
+  "dur": 3.02,
+  "check": {
+    "asr": "I've never seen such an aggressive snowman!",
+    "ok": true
+  }
+}

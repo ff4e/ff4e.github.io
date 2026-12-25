@@ -1,0 +1,216 @@
+{
+  "room": 6,
+  "name": "KOSTE",
+  "lines": {
+    "kos-m-uklid0": {
+      "speaker": "small",
+      "cz": "Tady jsme už dlouho nebyli.",
+      "text": "It's been a long time since we've been here...",
+      "tagged": "[wistfully] It's been a long time since we've been here...",
+      "czSec": 2.14,
+      "note": "Czech: high (z +1.5), average otherwise: a slightly wistful look around",
+      "gainDb": 4
+    },
+    "kos-m-uklid1": {
+      "speaker": "small",
+      "cz": "Tady se už dlouho neuklízelo.",
+      "text": "Nobody has cleaned up in here for a long time.",
+      "tagged": "[disapprovingly] Nobody has cleaned up in here for a long time.",
+      "czSec": 2.51,
+      "note": "Czech: wide range (19.5 st, z +1.9), a little quiet: disapproving",
+      "gainDb": 1
+    },
+    "kos-m-uklid2": {
+      "speaker": "small",
+      "cz": "Já jsem věděla, že tu budeme muset uklízet.",
+      "text": "I knew we'd have to clean this room up.",
+      "tagged": "[resigned] I knew we'd have to clean this room up.",
+      "czSec": 3.37,
+      "note": "Czech: lowish (z -0.5), even: a resigned told-you-so"
+    },
+    "kos-v-poradek0": {
+      "speaker": "big",
+      "cz": "Aspoň tu uděláme pořádek.",
+      "text": "At least we can tidy things up.",
+      "tagged": "At least we can tidy things up.",
+      "czSec": 2.44,
+      "note": "Czech: narrow (z -0.8), brisk: plain and practical, untagged"
+    },
+    "kos-v-poradek1": {
+      "speaker": "big",
+      "cz": "Konečně tu bude pořádek.",
+      "text": "At least it'll finally be tidy in here.",
+      "tagged": "[pleased] At least it'll finally be tidy in here.",
+      "czSec": 2.25,
+      "note": "Czech: high for him (z +1.4), loud (z +1.6), fast: pleased"
+    },
+    "kos-v-poradek2": {
+      "speaker": "big",
+      "cz": "Tady budu muset zametat já.",
+      "text": "I'll have to do the sweeping.",
+      "tagged": "[resigned] I'll have to do the sweeping.",
+      "czSec": 2.57,
+      "note": "Czech: low (z -1.4), quiet (z -1.2): resigned to the chore"
+    },
+    "kos-v-koste0": {
+      "speaker": "big",
+      "cz": "Ještě že tu máme to koště.",
+      "text": "It's a good thing we have that broom.",
+      "tagged": "[relieved] It's a good thing we have that broom.",
+      "czSec": 2.57,
+      "note": "Czech: slightly high, slow (rate z -1.1): mild relief"
+    },
+    "kos-v-koste1": {
+      "speaker": "big",
+      "cz": "Podáš mi, prosím tě, to koště?",
+      "text": "Could you please hand me that broom?",
+      "tagged": "[politely] Could you please hand me that broom?",
+      "czSec": 2.59,
+      "note": "Czech: higher (z +0.9), slow (rate z -1.4): a polite request"
+    },
+    "kos-v-koste2": {
+      "speaker": "big",
+      "cz": "Podáš mi, prosím tě, to koště? A zkus mi ho nehodit na hlavu.",
+      "text": "Could you please hand me that broom? And try not to drop it on my head.",
+      "tagged": "[politely] Could you please hand me that broom? [dryly] And try not to drop it on my head.",
+      "czSec": 5.02,
+      "note": "Czech: wide range (19 st, z +2.1), quiet, 0.55 s pause: the polite request, then a dry dig (queued after the broom fell on him)"
+    },
+    "kos-m-zamet0": {
+      "speaker": "small",
+      "cz": "Myslím, že bude stačit, když to všechno zameteš dolů.",
+      "text": "I think it'll be fine if you just sweep it all down there.",
+      "tagged": "[casually] I think it'll be fine if you just sweep it all down there.",
+      "czSec": 3.41,
+      "note": "Czech: quiet (z -1.4), brisk: a casual suggestion"
+    },
+    "kos-m-zamet1": {
+      "speaker": "small",
+      "cz": "Tam se toho vejde.",
+      "text": "It should all fit.",
+      "tagged": "[reassuringly] It should all fit.",
+      "czSec": 2.04,
+      "note": "Czech: low (z -1), narrow, louder (z +1.4), slowest (rate z -2.2): a deliberate reassurance"
+    },
+    "kos-m-zamet2": {
+      "speaker": "small",
+      "cz": "Jenom to zameť dolů a padáme.",
+      "text": "Just sweep it down and we'll be out of here.",
+      "tagged": "[a little impatient] Just sweep it down and we'll be out of here.",
+      "czSec": 2.53,
+      "note": "Czech: high (z +1.2), narrow, loud (z +1.5), fast: a little impatient"
+    },
+    "kos-m-zamet3": {
+      "speaker": "small",
+      "cz": "Na uhlák se vykašli a nameť to dolů.",
+      "text": "Forget that coal bucket and just sweep it all down.",
+      "tagged": "[dismissively] Forget that coal bucket and just sweep it all down.",
+      "czSec": 2.86,
+      "note": "Czech: low (z -1.2), even: waving the bin away"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-0",
+      "lines": [
+        "kos-m-uklid0",
+        "kos-v-poradek0"
+      ],
+      "delays": [
+        30,
+        10
+      ],
+      "source": "src/rooms/koste.ts — room_uvod: addm(random(40)+10, uklid + random(3)), addv(random(20), poradek + random(3)); the two variants are picked independently"
+    },
+    {
+      "id": "intro-1",
+      "lines": [
+        "kos-m-uklid1",
+        "kos-v-poradek1"
+      ],
+      "delays": [
+        30,
+        10
+      ],
+      "source": "src/rooms/koste.ts — room_uvod: the second uklid/poradek variants"
+    },
+    {
+      "id": "intro-2",
+      "lines": [
+        "kos-m-uklid2",
+        "kos-v-poradek2"
+      ],
+      "delays": [
+        30,
+        10
+      ],
+      "source": "src/rooms/koste.ts — room_uvod: the third uklid/poradek variants"
+    },
+    {
+      "id": "koste0",
+      "lines": [
+        "kos-v-koste0"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/koste.ts — room_uvod reaches 2: addv(0, koste + random(2)), alone; later visits random(5), only 0-2 speak"
+    },
+    {
+      "id": "koste1",
+      "lines": [
+        "kos-v-koste1"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/koste.ts — room_uvod reaches 2: the second koste variant, alone"
+    },
+    {
+      "id": "koste2",
+      "lines": [
+        "kos-v-koste2"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/koste.ts — roompole[0] = 1 (the broom fell on him and he died): koste2 once, alone"
+    },
+    {
+      "id": "sweep-0",
+      "lines": [
+        "kos-m-zamet0",
+        "kos-m-zamet1"
+      ],
+      "delays": [
+        40,
+        20
+      ],
+      "source": "src/rooms/koste.ts — room_namet: broom at y>=15, 3% chance: addm(40, zamet 0/2/3), then 70% addm(random(20)+10, zamet1)"
+    },
+    {
+      "id": "sweep-2",
+      "lines": [
+        "kos-m-zamet2",
+        "kos-m-zamet1"
+      ],
+      "delays": [
+        40,
+        20
+      ],
+      "source": "src/rooms/koste.ts — room_namet: zamet2, then 70% zamet1"
+    },
+    {
+      "id": "sweep-3",
+      "lines": [
+        "kos-m-zamet3",
+        "kos-m-zamet1"
+      ],
+      "delays": [
+        40,
+        20
+      ],
+      "source": "src/rooms/koste.ts — room_namet: zamet3, then 70% zamet1"
+    }
+  ]
+}

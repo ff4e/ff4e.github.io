@@ -1,0 +1,26 @@
+{
+  "take": "b9577370a1",
+  "line": "smrt-v-1",
+  "scene": "smrt-v-1",
+  "recipe": "33cc9a6361d3",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 611122,
+  "tagged": "[dismayed] Darn.",
+  "createdAt": "2026-12-18T19:47:14.625Z",
+  "cut": [
+    0,
+    1.36
+  ],
+  "dur": 1.16,
+  "check": {
+    "asr": "Darn.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bcba38dbc6",
+  "line": "sm-m-kramy0",
+  "scene": "junk-a",
+  "recipe": "252eb905f629",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 794242,
+  "tagged": "[glumly] This is a pile of garbage.",
+  "createdAt": "2026-12-06T23:31:11.726Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.43,
+  "check": {
+    "asr": "This is a pile of garbage.",
+    "ok": true
+  }
+}

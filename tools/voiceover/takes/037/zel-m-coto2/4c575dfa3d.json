@@ -1,0 +1,26 @@
+{
+  "take": "4c575dfa3d",
+  "line": "zel-m-coto2",
+  "scene": "control-big-c",
+  "recipe": "c3e98cb4ffa5",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 815507,
+  "tagged": "[annoyed] What was that supposed to mean?",
+  "createdAt": "2026-12-06T21:42:59.995Z",
+  "cut": [
+    0,
+    2.09
+  ],
+  "dur": 2,
+  "check": {
+    "asr": "What was that supposed to mean?",
+    "ok": true
+  }
+}

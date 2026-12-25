@@ -1,0 +1,26 @@
+{
+  "take": "f4e517a63d",
+  "line": "sp-m-vydrz",
+  "scene": "leave-b",
+  "recipe": "8cc461cb23c7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 11547,
+  "tagged": "[encouragingly] Hold on. We'll figure it out.",
+  "createdAt": "2026-12-06T21:23:12.550Z",
+  "cut": [
+    3.34,
+    5.84
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "Hold on, we'll figure it out.",
+    "ok": true
+  }
+}

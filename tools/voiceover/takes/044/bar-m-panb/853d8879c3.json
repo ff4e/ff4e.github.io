@@ -1,0 +1,26 @@
+{
+  "take": "853d8879c3",
+  "line": "bar-m-panb",
+  "scene": "intro-c",
+  "recipe": "d02c460ea056",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 249312,
+  "tagged": "[mischievously] Yes. Let's get to work. We can drop it in Mr. B.'s front yard afterwards.",
+  "createdAt": "2026-12-06T23:33:56.904Z",
+  "cut": [
+    4.89,
+    10.16
+  ],
+  "dur": 5.26,
+  "check": {
+    "asr": "Yes, let's get to work. We can drop it in Mr. B's front yard afterwards.",
+    "ok": true
+  }
+}

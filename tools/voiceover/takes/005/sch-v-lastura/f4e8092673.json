@@ -1,0 +1,26 @@
+{
+  "take": "f4e8092673",
+  "line": "sch-v-lastura",
+  "scene": "intro",
+  "recipe": "476616c9c2a8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 908944,
+  "tagged": "[matter-of-fact] It's some kind of shell. We'll probably have to push it upstairs again.",
+  "createdAt": "2026-11-22T00:35:53.456Z",
+  "cut": [
+    2.29,
+    6.32
+  ],
+  "dur": 3.89,
+  "check": {
+    "asr": "It's some kind of shell. We'll probably have to push it upstairs again.",
+    "ok": true
+  }
+}

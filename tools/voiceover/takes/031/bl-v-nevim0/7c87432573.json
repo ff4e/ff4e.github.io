@@ -1,0 +1,26 @@
+{
+  "take": "7c87432573",
+  "line": "bl-v-nevim0",
+  "scene": "coral-a",
+  "recipe": "0bf8561b205c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 711199,
+  "tagged": "[dryly] I don't know. But we have to get it down anyway.",
+  "createdAt": "2026-12-06T21:30:21.603Z",
+  "cut": [
+    4.74,
+    8
+  ],
+  "dur": 3.15,
+  "check": {
+    "asr": "I don't know. But we have to get it down anyway.",
+    "ok": true
+  }
+}

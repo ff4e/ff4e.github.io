@@ -1,0 +1,26 @@
+{
+  "take": "33d48b4235",
+  "line": "b1-voda3",
+  "scene": "match-3",
+  "recipe": "1bb53f865326",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 866387,
+  "tagged": "[slowly] Miss!",
+  "createdAt": "2026-12-04T23:37:20.534Z",
+  "cut": [
+    0,
+    1.51
+  ],
+  "dur": 1.39,
+  "check": {
+    "asr": "Miss.",
+    "ok": true
+  }
+}

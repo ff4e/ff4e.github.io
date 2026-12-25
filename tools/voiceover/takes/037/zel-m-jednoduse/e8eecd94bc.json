@@ -1,0 +1,26 @@
+{
+  "take": "e8eecd94bc",
+  "line": "zel-m-jednoduse",
+  "scene": "shapes-b",
+  "recipe": "2f979a9f9ebc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774840,
+  "tagged": "[wryly] It's easy - designers create a tricky problem and leave the drawing to the graphic artists.",
+  "createdAt": "2026-12-06T21:43:26.046Z",
+  "cut": [
+    2.95,
+    9.2
+  ],
+  "dur": 6.06,
+  "check": {
+    "asr": "It's easy. Designers create a tricky problem and leave the drawing to the graphic artists.",
+    "ok": true
+  }
+}

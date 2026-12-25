@@ -29,6 +29,13 @@ PROGRESS.md
 # it and is intentionally not ignored.
 tools/studio/cache/
 
+# English voice-over scene audio, takes not chosen and builds — regenerable from tools/voiceover/
+# (cast.json, script/, selected/ and the chosen takes in takes/ ARE committed).
+tools/voiceover/cache/
+# English room packages for the temporary ?voice=en switch — built from tools/voiceover/takes
+# (`npm run vo -- pack` locally, `npm run build:voices-en` at deploy), never committed.
+public/data/Sound/en/
+
 # Upscaler experiment galleries: side-by-side comparison sheets used to CHOOSE the
 # models (room-matrix, map-contest, …). ~430 MB of derived PNGs — the generators
 # (tools/build-room-matrix.mjs and friends) are committed, so these are reproducible
@@ -54,3 +61,9 @@ public/enhanced/_kufr/frames/
 # Throwaway probe/debug scripts a session writes while working. Never part of the
 # shipped app or the test suite — tools/ is where a script that earns its keep goes.
 .scratch/
+
+# The desktop app's packaged builds (desktop/build.mjs).
+desktop/release/
+
+# The statistics Worker's local database and build (npm run stats:dev).
+stats/.wrangler/

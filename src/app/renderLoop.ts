@@ -34,6 +34,9 @@ import { syncZoomHint } from './zoomHint.js';
 import { syncPortraitHint } from './portraitHint.js';
 import { drawMap } from './mapDraw.js';
 import { drawHelp, drawPanel, tickPanelScroll } from './panel.js';
+import { syncPanelWindow } from './panelWindow.js';
+import { syncWindowFit } from './windowFit.js';
+import { syncPanelToggle } from './panelToggle.js';
 import { enhancedArtActive, graphics, renderOnDirty, renderer } from './renderSettings.js';
 import { tickMapLaunch } from './roomLaunch.js';
 import { ui } from './screenState.js';
@@ -54,6 +57,9 @@ export interface RenderLoopHost {
 }
 
 let host!: RenderLoopHost;
+
+/** The room last painted. Every rebuild restarts `count`, so two of them in one tick (a held undo) sign alike. */
+let paintedRoom: typeof room = null;
 
 /** Hand this module its view of the game. Called once, from `main.ts`, during boot. */
 export function initRenderLoop(h: RenderLoopHost): void {
@@ -184,6 +190,7 @@ export function loop(now: number): void {
   // carrying the parchment has actually been painted, because drawMap() is what sets
   // `painted` (UMain.pas:1489-1493 — the paint sets daRealyRun, Spust runs after it).
   tickMapLaunch();
+  syncPanelToggle(now); // before the layout: a sliding panel is laid out per frame
   syncPanelReserve();
   syncTouchSwipe();
   syncPhoneViewport(now);
@@ -302,8 +309,9 @@ export function loop(now: number): void {
     // anyone who has not asked for that.
     const aiFrame = room !== null && aiRoomRenderActive(room);
     const dirtyOnly = renderOnDirty || (aiFrame && lastRoomBackend === 'cpu');
-    if (!dirtyOnly || forceRoomRedraw || roomAnimating() || zxAnim || waterAnim || sig !== lastRoomSig) {
+    if (!dirtyOnly || forceRoomRedraw || roomAnimating() || zxAnim || waterAnim || sig !== lastRoomSig || room !== paintedRoom) {
       draw();
+      paintedRoom = room;
       setLastWaterPaint(now); // any room paint satisfies the water for this interval
       setRoomPaints(roomPaints + 1);
       setPerfPaint(perfPaint + 1);
@@ -326,6 +334,8 @@ export function loop(now: number): void {
       updateRoomSubtitles(true);
     }
   }
+  syncPanelWindow();
+  syncWindowFit();
   drawPanel();
   // After every draw branch: the overlay is a view of "is this screen still loading",
   // and hiding it here means the frame underneath has already been painted this tick.

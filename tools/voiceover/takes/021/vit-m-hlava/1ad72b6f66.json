@@ -1,0 +1,26 @@
+{
+  "take": "1ad72b6f66",
+  "line": "vit-m-hlava",
+  "scene": "comment-solo",
+  "recipe": "414f01c83c35",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 448852,
+  "tagged": "[wearily] I'm getting a headache from that head.",
+  "createdAt": "2026-12-04T22:24:24.240Z",
+  "cut": [
+    4.64,
+    7.24
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "I'm getting a headache from that head.",
+    "ok": true
+  }
+}

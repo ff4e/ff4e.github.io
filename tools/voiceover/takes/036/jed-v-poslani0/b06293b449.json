@@ -1,0 +1,26 @@
+{
+  "take": "b06293b449",
+  "line": "jed-v-poslani0",
+  "scene": "intro-a",
+  "recipe": "68441a52b259",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 269224,
+  "tagged": "[sternly] Listen... Don't forget our mission!",
+  "createdAt": "2026-12-06T21:40:21.725Z",
+  "cut": [
+    3.91,
+    6.48
+  ],
+  "dur": 2.52,
+  "check": {
+    "asr": "Listen, don't forget our mission.",
+    "ok": true
+  }
+}

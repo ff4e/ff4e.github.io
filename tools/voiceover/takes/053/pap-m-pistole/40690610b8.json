@@ -1,0 +1,26 @@
+{
+  "take": "40690610b8",
+  "line": "pap-m-pistole",
+  "scene": "pistol-a",
+  "recipe": "ff1063001858",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 745103,
+  "tagged": "[intrigued] It looks like a pistol to me.",
+  "createdAt": "2026-12-07T11:51:13.233Z",
+  "cut": [
+    1.71,
+    3.83
+  ],
+  "dur": 1.99,
+  "check": {
+    "asr": "It looks like a pistol to me.",
+    "ok": true
+  }
+}

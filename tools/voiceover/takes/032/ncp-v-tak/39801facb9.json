@@ -1,0 +1,26 @@
+{
+  "take": "39801facb9",
+  "line": "ncp-v-tak",
+  "scene": "done",
+  "recipe": "0c21d58490df",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 653029,
+  "tagged": "[satisfied] There!",
+  "createdAt": "2026-12-06T21:33:27.150Z",
+  "cut": [
+    0,
+    1.18
+  ],
+  "dur": 1.19,
+  "check": {
+    "asr": "There.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3160a377c4",
+  "line": "vrak-m-cteni2",
+  "scene": "cteni2",
+  "recipe": "639eb4c2c7f7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 911877,
+  "tagged": "[reproachfully] I told you not to buy that Complete Dictionary of Abnormal Terms.",
+  "createdAt": "2026-12-06T19:56:27.251Z",
+  "cut": [
+    0,
+    4.16
+  ],
+  "dur": 4.18,
+  "check": {
+    "asr": "I told you not to buy that complete dictionary of abnormal terms.",
+    "ok": true
+  }
+}

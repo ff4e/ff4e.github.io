@@ -1,0 +1,26 @@
+{
+  "take": "ef0a47195d",
+  "line": "ufo-v-zjistit1",
+  "scene": "inside-b",
+  "recipe": "06aed3bb6a7b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 505653,
+  "tagged": "[puzzled] You know, most of all I wonder why they crashed right here.",
+  "createdAt": "2026-12-06T20:06:50.993Z",
+  "cut": [
+    6.25,
+    10.52
+  ],
+  "dur": 4.18,
+  "check": {
+    "asr": "You know, most of all, I wonder why they crashed right here.",
+    "ok": true
+  }
+}

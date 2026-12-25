@@ -1,0 +1,26 @@
+{
+  "take": "72bb87c0ad",
+  "line": "vit-hs-reklama2",
+  "scene": "advert",
+  "recipe": "644f5a0e9f03",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896131,
+  "tagged": "[high squeaky caricature voice, eagerly] To Moon Street. I need to order eight swords.",
+  "createdAt": "2026-12-05T00:02:29.268Z",
+  "cut": [
+    1.57,
+    4.81
+  ],
+  "dur": 3.06,
+  "check": {
+    "asr": "To Moon Street! I need to order eight swords!",
+    "ok": true
+  }
+}

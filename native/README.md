@@ -1,4 +1,4 @@
-# Native host (macOS and Apple TV; Xbox is next)
+# Native host (macOS, Apple TV and Android TV; Xbox is next)
 
 > **Experimental. Not shipped, not part of the web or iOS build, and `src/` does not depend on
 > it.** Nothing under `native/` is imported by the game; it only imports *from* `src/`. Its
@@ -344,10 +344,13 @@ map still work.
   outline on the row and a caption card of the touch UI's glass beside it naming the row and
   its value. Rows: effect, talk
   and music volume (left/right step the 0..12 slider), subtitles (Čeština / English / off),
-  Help, and Exit options — the 1998 face's own, and nothing the face has no place for (a
+  voices (Čeština / English: the port's row, which the face makes room for from its own pixels,
+  `hud.ts` OPTIONS_LAYOUT), Help, and Exit options — and nothing the face has no place for (a
   subtitle-font row was tried and taken out). Every change is persisted to the browser's key
-  (`ff.options`) and applied at once: the bus gain, the next line's language and the map's
-  plaques (`optionsModel.ts`).
+  (`ff.options`) and applied at once: the bus gain, the next line's language, the map's
+  plaques, and the voice packages, reloaded in the new language (`optionsModel.ts`,
+  `src/app/voiceSwitch.ts`). The smoke gates speak the 1998 Czech whatever the Mac's language
+  (`GameOptions.voices`): they time lines by the 1998 FFTs.
 - **Help** is the browser's ten pages (`src/data/helpText.ts`, ALTAR's text and the cropped
   diagrams), typeset natively into the original 640×480 page box by the stylesheet's rules
   (`helpPaint.ts`); left/right page (wrapping), anything else closes. Approximate by nature: the
@@ -995,6 +998,8 @@ Other flags:
   assets, the sound — prints one line and quits (`native/js/startupProbe.ts`). It is what runs
   in the Apple TV Simulator, and a `native:check` step.
 - `--read-log FILE` lists every asset the run read (see "Apple TV": the app's asset subset).
+- `--offscreen WxH[@D]` (headless) presents into a W×H texture instead of a window, and
+  `--tv-mix` mixes as the Apple TV does: the App Store assets' (see "Apple TV").
 
 From a Rosetta shell, prefix the commands with `arch -arm64`, or the universal tools
 build x86_64.
@@ -1007,6 +1012,7 @@ universal purchase): the bundle id `io.github.ff4e.fishfillets4ever`, under the 
     npm run native:tvos                       # device build, unsigned: compiles and links?
     npm run native:tvos -- --simulator        # the Apple TV Simulator
     npm run release:testflight:tvos -- --build N        # a signed archive (tools/, read its header)
+    npm run release:testflight:tvos -- --build next     # N one past App Store Connect's latest tvOS build
 
 Every tvOS build, the device's included, needs Xcode's tvOS Simulator runtime: `actool` will
 not compile the asset catalog for tvOS without one (`xcodebuild -downloadPlatform tvOS`).
@@ -1046,10 +1052,11 @@ as too small on a TV); the Top Shelf the same mark on black, its ring 70 % of th
 
 **What it ships** (`native/tvos/stage.mjs`): `game.js` and the part of `public/` the native
 host reads, by rule — the `ai` tier's art, the rooms, their subtitles and the staged speech,
-the AAC music, the AI movies, the fonts, the help figures. Not the faithful and `enhanced`
+the English voice-over (`data/Sound/en/`, which the release lane packs first:
+`tools/english-voices.mjs`), the AAC music, the AI movies, the fonts, the help figures. Not the faithful and `enhanced`
 tiers, the 1998 help bitmaps, the WAV originals, the faithful movies, nor the 1998 `.ffs`
 speech the `.ffs2` was staged from. **348 MB of 689** (the app, signed and with its asset
-catalog: 347 MB on disk; tvOS allows 4 GB). The rules are checked, not trusted:
+catalog: 347 MB on disk; tvOS allows 4 GB), and the English voice-over adds 39 MB. The rules are checked, not trusted:
 `native:check` runs every smoke with `--read-log` and then `stage.mjs --check`
 (`tvos-assets`), which fails on any file the game read that the app would not ship. (The
 smokes' read is a lower bound — ZAVER's art, a story page nobody reached — which is why the
@@ -1161,12 +1168,30 @@ provisioning profile"*, 2026-11-24 — while the App Store profile the export ma
 device. Every archive-only run also exports locally and checks the result: Apple
 Distribution, an App Store profile, and the iCloud entitlement (an unsigned app would export
 without it). **What the account holder must do first:** install an Xcode with the tvOS 27
-SDK; sign Xcode in to the developer account (Settings → Accounts: without it the local export
-fails, *"No Accounts"*); accept the current Program License Agreement (without it the export
-fails, *"PLA Update available"*: Apple makes no new profile); add the tvOS platform to the app
-in App Store Connect before the first upload. The archive itself is unsigned and never
-touches the account. tvOS builds are numbered on their own, from 1: App Store Connect keeps
-each platform's versions and builds apart.
+SDK; accept the current Program License Agreement (without it the export fails, *"PLA Update
+available"*: Apple makes no new profile); add the tvOS platform to the app in App Store
+Connect before the first upload. The archive itself is unsigned and never touches the account.
+
+**The account: the App Store Connect API key.** The export reaches the developer account with
+an API key when the shell has one:
+
+    export ASC_KEY_ID=<key id> ASC_ISSUER_ID=<issuer id>
+    # the .p8: ~/.appstoreconnect/private_keys/AuthKey_<key id>.p8, or ASC_KEY_PATH=<file>
+
+(App Store Connect → Users and Access → Integrations → App Store Connect API; never commit the
+key or its ids.) `xcodebuild` gets it as `-authenticationKeyPath/-authenticationKeyID/
+-authenticationKeyIssuerID` (`tools/asc-api.mjs`). Without the variables the lane falls back to
+Xcode's signed-in account (Settings → Accounts), whose session expires — the export then fails
+with *"No Accounts"* or *"Failed to Use Accounts"*, as several tvOS uploads did. The lane prints
+which one it uses.
+
+**Build numbers.** tvOS builds are numbered on their own, from 1: App Store Connect keeps each
+platform's versions and builds apart. With the key the lane asks App Store Connect for the
+latest tvOS build before it builds anything and refuses a `--build` that is not higher;
+`--build next` takes the one after it. The export keeps the number as archived
+(`manageAppVersionAndBuildNumber` off — on, Apple's default, it silently bumped a taken number:
+`--build 11` and `12` went up as 12 and 13), and the lane checks both the archive's and the
+exported app's `CFBundleVersion`.
 
 **Symbols.** The archive carries the app's dSYM, for App Store Connect to symbolicate a crash
 with — build 1 had none (*"Upload Symbols Failed"*): CMake writes "Generate Debug Symbols: NO"
@@ -1176,6 +1201,140 @@ for a Release build whose flags have no `-g`, and pins the products to its own t
 libraries unstripped for the app to link), and the app writes its dSYM where the archive
 collects it (`native/CMakeLists.txt`). The app itself ships stripped, as before. The lane
 stops unless the archive's dSYM has the app binary's UUID (`dwarfdump --uuid`).
+
+### The App Store assets (`native/tvos/store-assets.mjs`, `native/js/storeAssets.ts`)
+
+    node native/tvos/store-assets.mjs --out DIR               # screenshots and the app preview
+    node native/tvos/store-assets.mjs --out DIR --sheet 17    # a contact sheet, to choose moments
+
+The listing's screenshots (3840×2160 PNG, RGB) and its app preview (1920×1080, 30 fps,
+H.264 High@4.0 at 11 Mbps, AAC 256 kb/s 48 kHz stereo, +faststart, 25–29 s) are rendered
+offline from the game itself, never screen-recorded, so they are what an Apple TV shows and
+come out the same every time. The host runs headless with `--offscreen WxH[@D]`: a stand-in
+window of a TV's pixels (D per point: a 4K Apple TV's 2, which sizes the subtitles as on one)
+that `present` and `presentTexture` draw into with the window's own pass — the AI tier, the
+colour grade, the room's size cap, the subtitles, the UI layer — and that `windowSize`,
+`presentRect` and `grabFrame` answer for. `--tv-mix` gives the mixer the Apple TV's trims
+(the music 3 dB down). `--store-capture JOB` (`storeAssets.ts`) then plays a room as a player
+does, the remote's legend and the title-safe area as on a TV, English subtitles, a throwaway
+store: its recorded solution typed move by move through the keyboard's router at a player's
+pace, on a manual clock (every frame exactly 1000/fps ms of game time), with `Math.random`
+pinned, and hands back each frame's pixels (`grabFrame`, appended to a pipe) and what the
+headless mixer mixed in that time (`SdlAudioBackend.captureTo`). The script picks the rooms
+and moments (`SHOTS`, `CLIPS`), joins the cuts with short dips to black, fades the sound in
+and out at the ends, and encodes with ffmpeg (libx264; Apple's AAC encoder where ffmpeg has
+it). The interactive loop and the capture present a frame through the same
+`native/js/presentFrame.ts`. Nothing in `src/` knows about any of it.
+
+The output is the same bytes on every run, and the script checks it: each screenshot is
+rendered twice and the two must match. The clock starts at a fixed 1 000 000 ms, not at the
+host's time since launch: the map's selection pulse and the hints' are phases of `now`, so a
+start that varied with the boot varied the picture. x264 runs on one thread (its threaded
+rate control varies run to run) and the audio reaches the AAC encoder in fixed 1024-sample
+frames. A failed or interrupted run removes its temporary folder (well over a gigabyte for
+the preview's lossless cuts), and a host whose frames' encoder died is stopped, not left
+blocked on the pipe.
+
+## Android TV
+
+The same host, the same bundle, built for Android with the NDK and started by SDL's Java
+activity. It is the TV half of the Android app (`android/`), whose phone and tablet half is the
+web build in a WebView (Capacitor, `MainActivity`): two builds of one app, under one Google Play
+listing, one per Play track:
+
+- **`mobile`** — phones and tablets, on Play's mobile track: the web view, no native code.
+- **`tv`** — the Android TV track: the native host, a library module (`android/tv`) only this
+  flavor depends on. Its manifest makes Play offer it to TVs alone, and among them only to one
+  with **Vulkan 1.1** (`android.hardware.vulkan.version`, required; `android.software.leanback`,
+  required). That filter is most of how reliable it is: Android requires Vulkan 1.1 of 64-bit
+  devices launched with Android 10 or later, but many TVs run a 32-bit system, and some boxes
+  (Mali-450) have no Vulkan at all — without the filter they would install it and stop at the
+  no-GPU message. `TvActivity` (`android/tv/src/main/java/.../TvActivity.java`) extends SDL's
+  `SDLActivity`; only a TV's launcher lists it (`LEANBACK_LAUNCHER`, the 320×180 banner
+  `tools/build-android-icons.mjs` draws), and the `tv` flavor leaves `MainActivity` out. Its
+  version code is the phone build's plus 1 000 000 (Play wants them unique across tracks).
+
+- **The data is the phone app's.** The host reads `public/` from the APK's assets — Capacitor's
+  copy of `dist/`, which already holds everything the AI tier reads — through SDL, which takes a
+  relative path as an asset. The TV adds only its JS bundle (`assets/tv/game.js`, staged from
+  `native/build/game.js`) and the native library (~4.5 MB a 64-bit ABI). The `.mp4` movies are
+  stored uncompressed, which reading them through a file descriptor needs. A release bundle
+  carries `public/data`, `public/enhanced` and `public/enhanced-ai` in an install-time asset
+  pack (`android/gameassets`: Play caps the base module at 200 MB); its split APK joins the
+  app's assets under the same paths, so nothing here reads it differently — checked with
+  bundletool's split install, the movies included.
+- **The build** (`android/tv/build.gradle`): CMake builds `native/CMakeLists.txt` with
+  `ANDROID` set — the host as `libmain.so`, SDL linked whole (its JNI entry points are
+  referenced by nothing else) — for arm64-v8a, armeabi-v7a (many TVs run a 32-bit system on
+  64-bit chips) and x86_64. SDL's Java side comes from the very tarball CMake pins: `fetchSdl`
+  reads its URL and SHA-256 from `CMakeLists.txt`, checks the hash and unpacks it, and CMake
+  reuses that tree (`FETCHCONTENT_SOURCE_DIR_SDL3`). SDLActivity refuses to start with a Java
+  side from another SDL.
+
+        npm run build:android                 # dist/, cap sync, and native/build/game.js
+        npm run run:android -- --tv           # build the `tv` flavor, install, start TvActivity
+        adb logcat -s ff4e SDL/APP            # the host's log and the bundle's print()
+
+**Android 9 and Vulkan.** SDL GPU's Vulkan driver, so SPIR-V. The device is created without the
+four Vulkan features SDL asks for by default and the game never uses — depth clamp, clip
+distance, indirect first instance, anisotropy (`create_device`) — which some Android GPUs,
+Mali's above all, lack: SDL would refuse a GPU the game runs on. (No depth clamp: every pipeline
+keeps depth clipping, which a quad at z = 0 never meets.) `host/shaders.glsl` is
+`shaders.metal` line for line, compiled per entry point by the NDK's `glslc` at configure time
+(`test/native-shaders.test.ts` keeps the two lists one). SDL GPU flips Vulkan's viewport so its
+NDC are Metal's: nothing about y differs. The code is embedded 4-byte aligned, as
+`VkShaderModuleCreateInfo` requires; unaligned, the emulator's driver hung. The library and the
+`tv` flavor target Android 9 (API 28, `AMediaDataSource`); the Vulkan 1.1 filter is the real floor.
+
+**The decoders** (`host/media_android.c`), the NDK's MediaExtractor and MediaCodec:
+
+- AAC from memory, through an `AMediaDataSource`. One decoder is kept and flushed between
+  files: making one costs tens of milliseconds, a room has dozens of lines. Codec2's decoders
+  (Android 10 on) drop the encoder's priming themselves, older ones and a reused one may not,
+  so the priming is told from the count (an AAC-LC packet is 1024 frames); the end is the edit
+  list's length, read from the MP4 `nativeAudioTiming` restated (MediaExtractor reports no
+  padding for these files). `--smoke-audio` passes on Android — all 79 checks: every one of the
+  1 797 sounds exactly `delka` long and aligned with the 1998 samples at lag 0, the music to
+  the sample.
+- The movies into an `AImageReader`, not MediaCodec's byte buffers: a hardware decoder's
+  byte-buffer layout is its own, an `AImage` describes every plane. Each shown frame is
+  converted to the BGRA `movie.c` expects on the CPU (BT.709, video range — the matrix
+  Core Video and Chromium take for an HD movie that names none, as these do not).
+
+**The remote** reaches SDL as keys (`SDL_HINT_TV_REMOTE_AS_JOYSTICK` off), which
+`android_remote_key` sends as the Siri Remote's clicks of a click ring: the d-pad's edges, its
+centre, Back, Play/Pause. No touch surface, so no swipes; a keyboard on the TV shares those keys.
+A gamepad is still a gamepad. **Back at the map's root goes Home**: `systemBack(true)` says the
+system owns Back there, as on tvOS, and since every press reaches the game here, the press that
+lands there is handed on (`SDL_SendAndroidBackButton`; `TvActivity` moves the task to the back —
+never finishing it: SDL cannot run `main()` twice in one process).
+
+**The rest:** the title-safe area is Android TV's 5 % at every edge (`n_safeArea`; Android
+reports no overscan); the mix is the Apple TV's (the music's −3 dB trim); the store is the
+ordinary `store.json` in the app's own storage, which Android keeps, and backs up; stdout and
+stderr go to logcat; a debuggable build takes the host's arguments from the launch intent, so
+the smokes run on a TV:
+
+    adb shell am start -n io.github.ff4e.fishfillets4ever/.TvActivity \
+      --es args "'--root /data/user/0/io.github.ff4e.fishfillets4ever/files/public --headless --smoke-audio --store /data/user/0/io.github.ff4e.fishfillets4ever/files/s.json'"
+
+(the smokes read originals the app does not ship: push `public/` to `/data/local/tmp`, then
+`adb shell run-as io.github.ff4e.fishfillets4ever cp -r /data/local/tmp/... files/public`).
+
+**What has run, and where.** On the Android emulator (API 36, Apple silicon):
+
+- On the tablet image with the host GPU, `TvActivity` started by hand ran end to end: the start
+  splash, the intro, the map, a room (the remote moved and switched the fish), the top bar,
+  Back to the map and Home at its root, and back into the same game, with the sound paused in
+  the background.
+- The Google TV image's emulated GPU never got that far, for reasons of its own. With the host
+  GPU it hangs in the 17th `vkCreateShaderModule`, the first after a submit. With SwiftShader,
+  `vkMapMemory` hands back memory its goldfish address space never mapped (PROT_NONE).
+- Uploads are staged in bands of at most 2 MiB (`copy_rect`, `host_texture_upload`): SDL would
+  give a bigger one a 64 MiB block of host-visible memory of its own, more than a TV should
+  spare, and more than that emulator maps.
+
+Nothing has run on a TV yet.
 
 ## Does it play? The smoke gate (`native/js/smoke.ts`)
 
@@ -1548,6 +1707,11 @@ iCloud refuse. 16 checks, ~7 s; the DIR is wiped first. In `native:check` and th
 `native-macos` job after the KUFRIK smoke.
 
 ## What it does not do yet
+
+- **Run on an Android TV.** Everything in "Android TV" above is from the emulator: the remote's
+  key codes on real remotes, a hardware decoder's frames, the YUV conversion's cost at 1440p60
+  on a TV's CPU (a frame the player drops is never converted, but the movie may stutter), the
+  start-up decode on a slow device, and Vulkan on real TV GPUs are all unverified.
 
 - **The faithful side panel** is not drawn: a TV plays from the legend and the top bar.
 - **Run on an Apple TV.** The tvOS app builds, archives (unsigned; signed once the account

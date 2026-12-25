@@ -1,0 +1,26 @@
+{
+  "take": "ba9f009965",
+  "line": "ufo-v-rikam",
+  "scene": "security",
+  "recipe": "0284175b6dff",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 60295,
+  "tagged": "[knowingly] I keep telling you that our lives are controlled by some higher alien intelligence.",
+  "createdAt": "2026-12-06T20:06:37.260Z",
+  "cut": [
+    6,
+    10.73
+  ],
+  "dur": 4.57,
+  "check": {
+    "asr": "I keep telling you that our lives are controlled by some higher alien intelligence.",
+    "ok": true
+  }
+}

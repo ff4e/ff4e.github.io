@@ -1,0 +1,26 @@
+{
+  "take": "35710d5650",
+  "line": "ncp-m-tvrdy",
+  "scene": "coral",
+  "recipe": "c79d20bdce35",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 21884,
+  "tagged": "[with effort] Oh my, this is a hard coral.",
+  "createdAt": "2026-12-06T21:33:17.598Z",
+  "cut": [
+    0,
+    3.45
+  ],
+  "dur": 3.48,
+  "check": {
+    "asr": "Oh my! This is a hard coral!",
+    "ok": true
+  }
+}

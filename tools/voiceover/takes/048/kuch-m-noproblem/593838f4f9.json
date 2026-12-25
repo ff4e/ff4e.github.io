@@ -1,0 +1,26 @@
+{
+  "take": "593838f4f9",
+  "line": "kuch-m-noproblem",
+  "scene": "intro-c",
+  "recipe": "d7bfdfbaf3bc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 427447,
+  "tagged": "[smugly] There aren't many problems here. I can swim out right now.",
+  "createdAt": "2026-12-06T23:44:50.678Z",
+  "cut": [
+    7.36,
+    11.06
+  ],
+  "dur": 3.58,
+  "check": {
+    "asr": "There aren't many problems here. I can swim out right now.",
+    "ok": true
+  }
+}

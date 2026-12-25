@@ -1,0 +1,26 @@
+{
+  "take": "579eb06845",
+  "line": "b1-6",
+  "scene": "call-b1-f6",
+  "recipe": "cd62244e2fc7",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 554943,
+  "tagged": "Six!",
+  "createdAt": "2026-12-07T13:48:18.614Z",
+  "cut": [
+    0.42,
+    1.6
+  ],
+  "dur": 1.08,
+  "check": {
+    "asr": "SIX!",
+    "ok": true
+  }
+}

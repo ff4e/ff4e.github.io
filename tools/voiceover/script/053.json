@@ -1,0 +1,330 @@
+{
+  "room": 53,
+  "name": "PAPRSKY",
+  "lines": {
+    "pap-v-ha": {
+      "speaker": "big",
+      "cz": "Ha. Další zdroj energie.",
+      "text": "Look. Another energy source.",
+      "tagged": "[pleased] Look. Another energy source.",
+      "czSec": 2.81,
+      "note": "Czech: high (z +1.3), wide (z +1.4), slow (z -1.6): pleased"
+    },
+    "pap-m-magnet": {
+      "speaker": "small",
+      "cz": "Dej pokoj, ten magnet je tady jen proto, aby nám překážel.",
+      "text": "Oh, come on. This magnet's only here to get in our way.",
+      "tagged": "[dismissively] Oh, come on. This magnet's only here to get in our way.",
+      "czSec": 4.74,
+      "note": "Czech: even, a little slow: dismissive"
+    },
+    "pap-v-potrebovat": {
+      "speaker": "big",
+      "cz": "Já myslím, že ho ještě budeme potřebovat.",
+      "text": "I think we are going to need it.",
+      "tagged": "[insistently] I think we are going to need it.",
+      "czSec": 2.54,
+      "note": "Czech: high (z +1.2), flat (z -1.6), loud, very quick (z +1.8): insistent"
+    },
+    "pap-m-zvlastni": {
+      "speaker": "small",
+      "cz": "To je ale zvláštní předmět.",
+      "text": "This is a very strange object.",
+      "tagged": "[curiously] This is a very strange object.",
+      "czSec": 2.33,
+      "note": "Czech: even: curious",
+      "gainDb": 2
+    },
+    "pap-v-prekvapeni": {
+      "speaker": "big",
+      "cz": "Myslím, že v Ufu bude spousta takových překvapení.",
+      "text": "I think that UFO is going to be full of such surprises.",
+      "tagged": "[knowingly] I think that UFO is going to be full of such surprises.",
+      "czSec": 3.16,
+      "note": "Czech: wide (z +1), quick (z +1.1): knowing"
+    },
+    "pap-m-teorie": {
+      "speaker": "small",
+      "cz": "Nerozvíjej svoje teorie a raději to nějak vyřešme.",
+      "text": "Enough theories. Let's solve this instead.",
+      "tagged": "[impatiently] Enough theories. Let's solve this instead.",
+      "czSec": 3.88,
+      "note": "Czech: loud (z +0.9), quick: impatient"
+    },
+    "pap-m-radio": {
+      "speaker": "small",
+      "cz": "Tohle vypadá jako rádio.",
+      "text": "This looks like a radio.",
+      "tagged": "[excited] This looks like a radio.",
+      "czSec": 2.29,
+      "note": "Czech: very high (z +3.1), loud: excited"
+    },
+    "pap-v-radio": {
+      "speaker": "big",
+      "cz": "Kde by se tady vzalo rádio?",
+      "text": "How could a radio get here?",
+      "tagged": "[doubtfully] How could a radio get here?",
+      "czSec": 2.41,
+      "note": "Czech: low (z -1.6), narrow: doubtful"
+    },
+    "pap-m-nechme": {
+      "speaker": "small",
+      "cz": "Nechme toho.",
+      "text": "Never mind.",
+      "tagged": "[resigned] Never mind.",
+      "czSec": 1.31,
+      "note": "Czech: quiet (z -1.4), slow: resigned",
+      "gainDb": 4
+    },
+    "pap-v-divny": {
+      "speaker": "big",
+      "cz": "To je ale divný rádio.",
+      "text": "This is a strange radio.",
+      "tagged": "[flatly] This is a strange radio.",
+      "czSec": 2.11,
+      "note": "Czech: low, narrow (z -1): flat"
+    },
+    "pap-m-coje": {
+      "speaker": "small",
+      "cz": "Co je to tady?",
+      "text": "What have we here?",
+      "tagged": "[wondering] What have we here?",
+      "czSec": 1.65,
+      "note": "Near the gun. Czech: wide (z +1.3), very quiet (z -1.7), slow (z -1.5): wondering",
+      "gainDb": 1
+    },
+    "pap-m-pistole": {
+      "speaker": "small",
+      "cz": "Připomíná to pistoli.",
+      "text": "It looks like a pistol to me.",
+      "tagged": "[intrigued] It looks like a pistol to me.",
+      "czSec": 2.04,
+      "note": "Czech: high, wide (z +1.3): intrigued"
+    },
+    "pap-v-laserova": {
+      "speaker": "big",
+      "cz": "Třeba je to laserová zbraň.",
+      "text": "Maybe it's a laser weapon.",
+      "tagged": "[eagerly] Maybe it's a laser weapon.",
+      "czSec": 2.24,
+      "note": "Czech: loud (z +1), narrow: eager"
+    },
+    "pap-m-jejedno": {
+      "speaker": "small",
+      "cz": "To je jedno, tu snad nepotřebujeme.",
+      "text": "It doesn't matter. We don't need it.",
+      "tagged": "[dismissively] It doesn't matter. We don't need it.",
+      "czSec": 2.69,
+      "note": "Czech: quick (z +1): dismissive"
+    },
+    "pap-v-nemir": {
+      "speaker": "big",
+      "cz": "Hlavně s ní nemiř na mě!",
+      "text": "Just don't point it at me!",
+      "tagged": "[alarmed] Just don't point it at me!",
+      "czSec": 2.15,
+      "note": "Czech: loud (z +1.1), wide: alarmed"
+    },
+    "pap-m-nejde": {
+      "speaker": "small",
+      "cz": "Jako bys nevěděl, že v této hře nejde předměty otáčet!",
+      "text": "As if you don't know that you can't turn objects in this game.",
+      "tagged": "[mocking] As if you don't know that you can't turn objects in this game.",
+      "czSec": 3.75,
+      "note": "Czech: high, loud (z +1.4), quick (z +1.2): mocking"
+    },
+    "pap-m-ocel": {
+      "speaker": "small",
+      "cz": "Je tu nějak moc těch ocelových konstrukcí.",
+      "text": "There are too many steel structures here.",
+      "tagged": "[uneasily] There are too many steel structures here.",
+      "czSec": 3.02,
+      "note": "Czech: very wide (z +2.1), quiet: uneasy",
+      "gainDb": 3
+    },
+    "pap-v-vufu": {
+      "speaker": "big",
+      "cz": "Nezapomínej, že jsme uvnitř létajícího talíře!",
+      "text": "Don't forget we're inside a flying saucer!",
+      "tagged": "[pointedly] Don't forget we're inside a flying saucer!",
+      "czSec": 3.49,
+      "note": "Czech: high (z +1.2), wide (z +1.3): pointed"
+    },
+    "pap-m-naucit": {
+      "speaker": "small",
+      "cz": "Možná bych se mohla naučit manipulovat s těmi ocelovými válci.",
+      "text": "Maybe I could learn how to move these steel cylinders.",
+      "tagged": "[eagerly] Maybe I could learn how to move these steel cylinders.",
+      "czSec": 3.85,
+      "note": "Czech: very quick (z +2.4): eager"
+    },
+    "pap-m-nepohnu": {
+      "speaker": "small",
+      "cz": "Ne, s tím nepohnu.",
+      "text": "No, I can't move it.",
+      "tagged": "[disappointed] No, I can't move it.",
+      "czSec": 2.02,
+      "note": "After trying. Czech: low, wide, quiet (z -1.4), slow, a pause after 'No': disappointed",
+      "gainDb": 4
+    },
+    "pap-v-tesno": {
+      "speaker": "big",
+      "cz": "Je  tu nějak těsno.",
+      "text": "It's a bit cramped in here.",
+      "tagged": "[muttering] It's a bit cramped in here.",
+      "czSec": 1.96,
+      "note": "Czech: low (z -1.4), very quiet (z -2.1), slow: muttered",
+      "gainDb": 2
+    },
+    "pap-m-mraz": {
+      "speaker": "small",
+      "cz": "Běhá mi z těch magnetů mráz po zádech.",
+      "text": "These magnets are giving me the creeps.",
+      "tagged": "[nervously] These magnets are giving me the creeps.",
+      "czSec": 2.71,
+      "note": "Czech: narrow (z -1.1), loud: nervous"
+    },
+    "pap-v-pole": {
+      "speaker": "big",
+      "cz": "To magnetické pole má asi povzbuzující účinky.",
+      "text": "This magnetic field probably has some invigorating effects.",
+      "tagged": "[cheerfully] This magnetic field probably has some invigorating effects.",
+      "czSec": 3.75,
+      "note": "Czech: even: cheerful"
+    },
+    "pap-m-nedobre": {
+      "speaker": "small",
+      "cz": "Mně to teda moc dobře nedělá.",
+      "text": "It's doing me no good.",
+      "tagged": "[grumpily] It's doing me no good.",
+      "czSec": 2.62,
+      "note": "Czech: narrow (z -1), loud (z +1.2): grumpy"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "pap-v-ha",
+        "pap-m-magnet",
+        "pap-v-potrebovat"
+      ],
+      "delays": [
+        51,
+        7,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — zacatek: addv(42+9, ha), addm(5+random(4), magnet), addv(5+random(4), potrebovat) (35%)"
+    },
+    {
+      "id": "strange",
+      "lines": [
+        "pap-m-zvlastni",
+        "pap-v-prekvapeni",
+        "pap-m-teorie"
+      ],
+      "delays": [
+        30,
+        9,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — addm(random(42)+9, zvlastni), addv(9, prekvapeni), addm(5+random(4), teorie) (50%)"
+    },
+    {
+      "id": "radio",
+      "lines": [
+        "pap-m-radio",
+        "pap-v-radio",
+        "pap-m-nechme",
+        "pap-v-divny"
+      ],
+      "delays": [
+        9,
+        7,
+        7,
+        16
+      ],
+      "source": "src/rooms/paprsky.ts — addm(9, radio), then addv(radio), addm(nechme) (60%), addv(16, divny); or divny/nechme, or radio/teorie"
+    },
+    {
+      "id": "steel",
+      "lines": [
+        "pap-m-ocel",
+        "pap-v-vufu",
+        "pap-m-naucit",
+        "pap-m-nepohnu"
+      ],
+      "delays": [
+        9,
+        7,
+        9,
+        19
+      ],
+      "source": "src/rooms/paprsky.ts — addm(9, ocel), addv(5+random(4), vufu), addm(9, naucit) (40%), addm(15+random(8), nepohnu); naucit/nepohnu also alone"
+    },
+    {
+      "id": "field-a",
+      "lines": [
+        "pap-v-pole",
+        "pap-m-nedobre"
+      ],
+      "delays": [
+        9,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — addv(9, pole), addm(5+random(4), nedobre) (70%)"
+    },
+    {
+      "id": "field-b",
+      "lines": [
+        "pap-v-pole",
+        "pap-m-mraz"
+      ],
+      "delays": [
+        9,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — or addm(5+random(4), mraz) (pole repeated for context)"
+    },
+    {
+      "id": "cramped",
+      "lines": [
+        "pap-v-tesno"
+      ],
+      "delays": [
+        9
+      ],
+      "source": "src/rooms/paprsky.ts — addv(9, tesno)"
+    },
+    {
+      "id": "pistol-a",
+      "lines": [
+        "pap-m-coje",
+        "pap-m-pistole",
+        "pap-v-laserova"
+      ],
+      "delays": [
+        9,
+        16,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — near the gun: addm(9, coje), addm(16, pistole), addv(5+random(4), laserova)"
+    },
+    {
+      "id": "pistol-b",
+      "lines": [
+        "pap-v-laserova",
+        "pap-m-jejedno",
+        "pap-v-nemir",
+        "pap-m-nejde"
+      ],
+      "delays": [
+        7,
+        12,
+        7,
+        7
+      ],
+      "source": "src/rooms/paprsky.ts — addm(12, jejedno), addv(5+random(4), nemir), addm(5+random(4), nejde) (laserova repeated for context)"
+    }
+  ]
+}

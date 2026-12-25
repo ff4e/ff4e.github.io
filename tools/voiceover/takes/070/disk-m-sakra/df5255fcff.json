@@ -1,0 +1,26 @@
+{
+  "take": "df5255fcff",
+  "line": "disk-m-sakra",
+  "scene": "laptop-a",
+  "recipe": "88a8ac9c473c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 151549,
+  "tagged": "[embarrassed] Oh, darn! I left it at home.",
+  "createdAt": "2026-12-07T13:38:11.093Z",
+  "cut": [
+    5.76,
+    8.81
+  ],
+  "dur": 2.93,
+  "check": {
+    "asr": "Oh darn, I left it at home.",
+    "ok": true
+  }
+}

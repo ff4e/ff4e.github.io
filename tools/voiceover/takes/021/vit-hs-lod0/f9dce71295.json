@@ -1,0 +1,26 @@
+{
+  "take": "f9dce71295",
+  "line": "vit-hs-lod0",
+  "scene": "harbour",
+  "recipe": "8cf1e7102eeb",
+  "model": "eleven_v4",
+  "speaker": "city-ruler",
+  "voiceVersion": 5,
+  "voiceId": "eheQ6OrMpl7Z1dvO9rDX",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 715446,
+  "tagged": "[proclaiming officially, slowly, savoring every word] The delayed ship from Lemuria has now docked at pier #5. This ship continues on to Utopia, Mu and Atlantis.",
+  "createdAt": "2026-12-06T20:05:45.273Z",
+  "cut": [
+    0,
+    9.36
+  ],
+  "dur": 9.47,
+  "check": {
+    "asr": "The delayed ship from Lemuria has now docked at pier number five. This ship continues on to Utopia, Mu, and Atlantis.",
+    "ok": true
+  }
+}

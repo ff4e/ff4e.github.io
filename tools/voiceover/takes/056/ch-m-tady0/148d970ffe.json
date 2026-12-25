@@ -1,0 +1,26 @@
+{
+  "take": "148d970ffe",
+  "line": "ch-m-tady0",
+  "scene": "dark-a",
+  "recipe": "10c130ebdb60",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 674374,
+  "tagged": "[timidly] Here.",
+  "createdAt": "2026-12-07T11:55:39.629Z",
+  "cut": [
+    1.33,
+    2.88
+  ],
+  "dur": 1.14,
+  "check": {
+    "asr": "Here.",
+    "ok": true
+  }
+}

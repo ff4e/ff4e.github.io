@@ -1,0 +1,26 @@
+{
+  "take": "6a839ef134",
+  "line": "lod-m-micek",
+  "scene": "balls",
+  "recipe": "2f2aae2ef92c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 158768,
+  "tagged": "I thought that was a table tennis ball up there.",
+  "createdAt": "2026-12-06T20:03:48.729Z",
+  "cut": [
+    10.05,
+    12.66
+  ],
+  "dur": 2.47,
+  "check": {
+    "asr": "I thought that was a table tennis ball up there.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "aac9dff0d6",
+  "line": "del-m-jedn0",
+  "scene": "simple-a",
+  "recipe": "17a492760b17",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 702753,
+  "tagged": "[suspiciously] That was a little too simple, wasn't it?",
+  "createdAt": "2026-12-06T23:43:31.860Z",
+  "cut": [
+    0,
+    2.92
+  ],
+  "dur": 2.92,
+  "check": {
+    "asr": "That was a little too simple, wasn't it?",
+    "ok": true
+  }
+}

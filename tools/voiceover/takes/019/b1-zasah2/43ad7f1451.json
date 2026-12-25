@@ -1,0 +1,26 @@
+{
+  "take": "43ad7f1451",
+  "line": "b1-zasah2",
+  "scene": "cheat-hit",
+  "recipe": "b754c5268423",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 196608,
+  "tagged": "Hit!",
+  "createdAt": "2026-12-04T23:37:57.553Z",
+  "cut": [
+    0,
+    0.7
+  ],
+  "dur": 0.72,
+  "check": {
+    "asr": "HIT!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "e738f5a958",
+  "line": "re-m-ahoj",
+  "scene": "hello",
+  "recipe": "f453a827a888",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 880463,
+  "tagged": "[playfully] Hi, crab!",
+  "createdAt": "2026-12-06T21:28:59.712Z",
+  "cut": [
+    0,
+    1.52
+  ],
+  "dur": 1.52,
+  "check": {
+    "asr": "Hi, crab!",
+    "ok": true
+  }
+}

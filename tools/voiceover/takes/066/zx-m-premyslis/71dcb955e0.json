@@ -1,0 +1,26 @@
+{
+  "take": "71dcb955e0",
+  "line": "zx-m-premyslis",
+  "scene": "thinking",
+  "recipe": "8e8a0a2efd42",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829296,
+  "tagged": "[curiously] What are you thinking about now?",
+  "createdAt": "2026-12-07T13:22:03.162Z",
+  "cut": [
+    0,
+    1.99
+  ],
+  "dur": 1.89,
+  "check": {
+    "asr": "What are you thinking about now?",
+    "ok": true
+  }
+}

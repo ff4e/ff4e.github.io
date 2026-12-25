@@ -1,0 +1,26 @@
+{
+  "take": "c13aa78bdd",
+  "line": "bar-m-kachna",
+  "scene": "duck",
+  "recipe": "8d526c024f3a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 385444,
+  "tagged": "[cheerfully] A man is never alone with a little yellow duck. Nor is a fish.",
+  "createdAt": "2026-12-06T23:34:49.495Z",
+  "cut": [
+    0,
+    4.4
+  ],
+  "dur": 4.35,
+  "check": {
+    "asr": "A man is never alone with a little yellow duck, nor is a fish.",
+    "ok": true
+  }
+}

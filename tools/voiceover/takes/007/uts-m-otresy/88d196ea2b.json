@@ -1,0 +1,26 @@
+{
+  "take": "88d196ea2b",
+  "line": "uts-m-otresy",
+  "scene": "cave-in",
+  "recipe": "ec4a3c87431b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 505912,
+  "tagged": "[dismayed] My goodness... the impact caused a cave-in!",
+  "createdAt": "2026-12-06T19:56:58.731Z",
+  "cut": [
+    0,
+    3.79
+  ],
+  "dur": 3.71,
+  "check": {
+    "asr": "My goodness, the impact caused a cave-in!",
+    "ok": true
+  }
+}

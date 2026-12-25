@@ -1,0 +1,26 @@
+{
+  "take": "452e681234",
+  "line": "sec-v-pockej",
+  "scene": "feelings",
+  "recipe": "a0c7e7d3fb7d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769916,
+  "tagged": "[intently] No, wait, watch all these crabs for a moment... look into their eyes...",
+  "createdAt": "2026-12-04T22:39:24.253Z",
+  "cut": [
+    6.16,
+    11.04
+  ],
+  "dur": 4.65,
+  "check": {
+    "asr": "No, wait. Watch all these crabs for a moment. Look into their eyes.",
+    "ok": true
+  }
+}

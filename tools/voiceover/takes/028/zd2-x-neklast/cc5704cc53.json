@@ -1,0 +1,26 @@
+{
+  "take": "cc5704cc53",
+  "line": "zd2-x-neklast",
+  "scene": "old-man-fish",
+  "recipe": "a6da396e0d0c",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 126207,
+  "tagged": "[indignantly] Just forget about laying your eggs here.",
+  "createdAt": "2026-12-06T20:10:34.797Z",
+  "cut": [
+    0,
+    2.51
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "Just forget about laying your eggs here.",
+    "ok": true
+  }
+}

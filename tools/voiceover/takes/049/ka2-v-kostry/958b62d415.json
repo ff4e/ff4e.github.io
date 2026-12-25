@@ -1,0 +1,26 @@
+{
+  "take": "958b62d415",
+  "line": "ka2-v-kostry",
+  "scene": "skeletons",
+  "recipe": "f0febf8a2c90",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 571378,
+  "tagged": "[dryly] Skeletons seem to be a favorite motif with the game's authors.",
+  "createdAt": "2026-12-07T11:36:28.299Z",
+  "cut": [
+    0,
+    3.72
+  ],
+  "dur": 3.74,
+  "check": {
+    "asr": "Skeletons seem to be a favorite motif with the game's authors.",
+    "ok": true
+  }
+}

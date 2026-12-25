@@ -1,0 +1,26 @@
+{
+  "take": "8d819ca848",
+  "line": "pt1-m-vylezt1",
+  "scene": "chase-b",
+  "recipe": "6ce4cffc9fdf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 190094,
+  "tagged": "[uneasy] I hope they can't get out of that boat.",
+  "createdAt": "2026-12-04T14:06:23.799Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.66,
+  "check": {
+    "asr": "I hope they can't get out of that boat.",
+    "ok": true
+  }
+}

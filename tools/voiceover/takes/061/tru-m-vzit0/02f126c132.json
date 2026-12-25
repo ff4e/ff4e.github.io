@@ -1,0 +1,26 @@
+{
+  "take": "02f126c132",
+  "line": "tru-m-vzit0",
+  "scene": "take",
+  "recipe": "2fae7938a2e3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 317357,
+  "tagged": "[hopefully] Shall we take something with us?",
+  "createdAt": "2026-12-07T13:12:48.965Z",
+  "cut": [
+    0,
+    1.74
+  ],
+  "dur": 1.84,
+  "check": {
+    "asr": "Shall we take something with us?",
+    "ok": true
+  }
+}

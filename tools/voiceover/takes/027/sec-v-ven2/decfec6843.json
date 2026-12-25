@@ -1,0 +1,26 @@
+{
+  "take": "decfec6843",
+  "line": "sec-v-ven2",
+  "scene": "shouts",
+  "recipe": "48067991e052",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 419777,
+  "tagged": "[calling out] How can I get out of here?",
+  "createdAt": "2026-12-06T20:08:32.488Z",
+  "cut": [
+    3.15,
+    4.88
+  ],
+  "dur": 1.63,
+  "check": {
+    "asr": "How can I get out of here?",
+    "ok": true
+  }
+}

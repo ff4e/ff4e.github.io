@@ -1,0 +1,26 @@
+{
+  "take": "c61474005d",
+  "line": "kor-v-odsud",
+  "scene": "left",
+  "recipe": "423962129be9",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 451610,
+  "tagged": "[with effort] I can't budge this from here. I'd have to get at it from the left.",
+  "createdAt": "2026-12-06T21:37:14.529Z",
+  "cut": [
+    0,
+    4.43
+  ],
+  "dur": 4.36,
+  "check": {
+    "asr": "I can't budge this from here. I'd have to get at it from the left.",
+    "ok": true
+  }
+}

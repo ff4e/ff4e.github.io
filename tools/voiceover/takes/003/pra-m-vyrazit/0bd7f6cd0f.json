@@ -1,0 +1,26 @@
+{
+  "take": "0bd7f6cd0f",
+  "line": "pra-m-vyrazit",
+  "scene": "tricky",
+  "recipe": "4af11c1a49c2",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428499,
+  "tagged": "[suggesting] Couldn't we push it aside with that axe?",
+  "createdAt": "2026-11-21T22:04:46.838Z",
+  "cut": [
+    7.31,
+    9.71
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Couldn't we push it aside with that axe?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "bd53a423c2",
+  "line": "pt2-m-piknik2",
+  "scene": "picnic-c",
+  "recipe": "f60884f45542",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 390540,
+  "tagged": "That's all that's left of the picnic.",
+  "createdAt": "2026-12-06T20:02:48.542Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 2.17,
+  "check": {
+    "asr": "That's all that's left of the picnic.",
+    "ok": true
+  }
+}

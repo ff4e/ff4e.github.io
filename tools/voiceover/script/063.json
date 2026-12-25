@@ -1,0 +1,346 @@
+{
+  "room": 63,
+  "name": "JESKYNE",
+  "lines": {
+    "jes-m-netopyr": {
+      "speaker": "small",
+      "cz": "Ten netopýr musí mít ale ukrutnou sílu.",
+      "text": "That bat must be terribly strong.",
+      "tagged": "[impressed] That bat must be terribly strong.",
+      "czSec": 4.53,
+      "note": "The bat holding up the stone. Czech: very loud (z +2.1): impressed"
+    },
+    "jes-v-tojo": {
+      "speaker": "big",
+      "cz": "Hmm..., to jó.",
+      "text": "Well, yes.",
+      "tagged": "[thoughtfully] Well, yes.",
+      "czSec": 2.29,
+      "note": "Czech: 'Hmm..., to jó': very quiet (z -2), very slow (z -2.5): thoughtful"
+    },
+    "jes-m-tvor": {
+      "speaker": "small",
+      "cz": "Ten červený tvor má trochu zvláštní tvar.",
+      "text": "That red creature has a slightly strange shape.",
+      "tagged": "[puzzled] That red creature has a slightly strange shape.",
+      "czSec": 4.46,
+      "note": "Czech: wide, loud, slow (z -1.7): puzzled",
+      "gainDb": 4
+    },
+    "jes-v-nestezuj": {
+      "speaker": "big",
+      "cz": "Nestěžuj si. Něco mi říká, že se to bude ještě hodit.",
+      "text": "Don't complain. Something tells me it'll come in handy.",
+      "tagged": "[briskly] Don't complain. Something tells me it'll come in handy.",
+      "czSec": 4.08,
+      "note": "Not called by the room script; grouped with the red creature it seems to answer. Czech: very high (z +2.3), quick (z +1.4), a pause: brisk"
+    },
+    "jes-v-uzke": {
+      "speaker": "big",
+      "cz": "Je to na mě úzké. Musíš to dole zvládnout sama.",
+      "text": "It's too narrow for me. You have to do it on your own down there.",
+      "tagged": "[frustrated] It's too narrow for me. You have to do it on your own down there.",
+      "czSec": 4.78,
+      "note": "Czech: high (z +1.1), very loud (z +1.9), a pause: frustrated"
+    },
+    "jes-m-ryba": {
+      "speaker": "small",
+      "cz": "Ta bílá ryba tu neuvěřitelně překáží.",
+      "text": "That white fish is really in the way.",
+      "tagged": "[annoyed] That white fish is really in the way.",
+      "czSec": 3.9,
+      "note": "Czech: loud (z +1.5): annoyed"
+    },
+    "jes-v-kamen": {
+      "speaker": "big",
+      "cz": "Ryba? Myslel jsem, že je to jen kámen.",
+      "text": "A fish? I thought it was just a stone.",
+      "tagged": "[dryly] A fish? I thought it was just a stone.",
+      "czSec": 3.47,
+      "note": "Czech: narrow (z -1.5), a short pause: dry",
+      "gainDb": 1
+    },
+    "jes-v-gral": {
+      "speaker": "big",
+      "cz": "Zdá se mi, že grál bychom měli hledat úplně jinde...",
+      "text": "I think that we should be looking for the Grail somewhere else...",
+      "tagged": "[gloomily] I think that we should be looking for the Grail somewhere else...",
+      "czSec": 4.83,
+      "note": "Czech: wide, loud (z +1.7), a pause: gloomy (she answers 'don't get depressed')"
+    },
+    "jes-m-deprese": {
+      "speaker": "small",
+      "cz": "Nepropadej depresi. Tohle vyřešíme raz dva.",
+      "text": "Don't get depressed. We will solve this in no time.",
+      "tagged": "[encouragingly] Don't get depressed. We will solve this in no time.",
+      "czSec": 4.34,
+      "note": "Czech: a pause: encouraging"
+    },
+    "jes-v-nevim": {
+      "speaker": "big",
+      "cz": "No nevím...",
+      "text": "I'm not so sure...",
+      "tagged": "[doubtfully] I'm not so sure...",
+      "czSec": 1.91,
+      "note": "Czech: slow (z -1.6): doubtful",
+      "gainDb": 4
+    },
+    "jes-m-takvidis": {
+      "speaker": "small",
+      "cz": "Tak vidíš, už jsi tu.",
+      "text": "You're here already!",
+      "tagged": "[warmly] You're here already!",
+      "czSec": 2.47,
+      "note": "When the big fish gets down. Czech: high (z +1.3), narrow, slow (z -1.9): warm"
+    },
+    "jes-m-potvora0": {
+      "speaker": "small",
+      "cz": "Co je to za opalizující potvoru?",
+      "text": "What kind of color-shifting monster is this?",
+      "tagged": "[repulsed] What kind of color-shifting monster is this?",
+      "czSec": 2.54,
+      "note": "Czech: quick (z +1.5): repulsed"
+    },
+    "jes-m-potvora1": {
+      "speaker": "small",
+      "cz": "To je ale nestvůra.",
+      "text": "This is an abomination.",
+      "tagged": "[disgusted] This is an abomination.",
+      "czSec": 1.83,
+      "note": "Czech: low (z -1.6), quiet (z -1.1): disgusted"
+    },
+    "jes-m-potvora2": {
+      "speaker": "small",
+      "cz": "To je urážka Stvořitele.",
+      "text": "This is an offense against Nature.",
+      "tagged": "[indignantly] This is an offense against Nature.",
+      "czSec": 2.19,
+      "note": "Czech: narrow (z -1.1), quick: indignant"
+    },
+    "jes-v-potvora0": {
+      "speaker": "big",
+      "cz": "To je kladivoun pableskující.",
+      "text": "It is called the Flashy hammerhead.",
+      "tagged": "[authoritatively] It is called the Flashy hammerhead.",
+      "czSec": 2.45,
+      "note": "A made-up species name. Czech: high, loud: like a naturalist"
+    },
+    "jes-v-potvora1": {
+      "speaker": "big",
+      "cz": "To je odporník lesklý.",
+      "text": "It is called the Glossy repulsor.",
+      "tagged": "[deadpan] It is called the Glossy repulsor.",
+      "czSec": 2.12,
+      "note": "Czech: narrow (z -1.2), quiet: deadpan"
+    },
+    "jes-m-netopyr0": {
+      "speaker": "small",
+      "cz": "Ten netopýr je něčím zvláštní.",
+      "text": "This bat is kind of strange.",
+      "tagged": "[curiously] This bat is kind of strange.",
+      "czSec": 2.67,
+      "note": "Czech: low (z -1.4): curious",
+      "gainDb": 4
+    },
+    "jes-v-netopyr0": {
+      "speaker": "big",
+      "cz": "Je to netopýr flegmatik.",
+      "text": "This is a very phlegmatic bat.",
+      "tagged": "[deadpan] This is a very phlegmatic bat.",
+      "czSec": 2.16,
+      "note": "Czech: low (z -1.1), narrow (z -1.7): deadpan"
+    },
+    "jes-m-netopyr1": {
+      "speaker": "small",
+      "cz": "Je to netopýr vycpaný.",
+      "text": "This is a stuffed bat.",
+      "tagged": "[knowingly] This is a stuffed bat.",
+      "czSec": 2.05,
+      "note": "Czech: very high (z +2.1), narrow (z -1.4): knowing",
+      "gainDb": 2
+    },
+    "jes-v-netopyr1": {
+      "speaker": "big",
+      "cz": "Je to socha netopýra.",
+      "text": "It's a sculpture of a bat.",
+      "tagged": "[matter-of-factly] It's a sculpture of a bat.",
+      "czSec": 1.88,
+      "note": "Czech: quick (z +1.2): matter-of-fact"
+    },
+    "jes-m-netopyr2": {
+      "speaker": "small",
+      "cz": "Je to krápník podobný netopýru.",
+      "text": "It's a stalagmite shaped like a bat.",
+      "tagged": "[playfully] It's a stalagmite shaped like a bat.",
+      "czSec": 2.69,
+      "note": "Czech: very wide (z +2.4), quiet: playful"
+    },
+    "jes-v-netopyr2": {
+      "speaker": "big",
+      "cz": "Je to obyčejný krápník.",
+      "text": "It's a plain stalagmite.",
+      "tagged": "[dryly] It's a plain stalagmite.",
+      "czSec": 2.03,
+      "note": "Czech: low (z -1.7), wide (z +1.3): dry",
+      "gainDb": 3
+    },
+    "jes-m-netopyr3": {
+      "speaker": "small",
+      "cz": "Je to úplně obyčejný kus šutru.",
+      "text": "It's just an ordinary piece of rock.",
+      "tagged": "[flatly] It's just an ordinary piece of rock.",
+      "czSec": 2.74,
+      "note": "Czech: even: flat"
+    },
+    "jes-v-nechut0": {
+      "speaker": "big",
+      "cz": "Myslím, že tu 'potvoru’ budeš potřebovat.",
+      "text": "I think you are going to need that 'monster'.",
+      "tagged": "[pointedly] I think you are going to need that 'monster'.",
+      "czSec": 3.51,
+      "note": "Czech: low, narrow: pointed"
+    },
+    "jes-v-nechut1": {
+      "speaker": "big",
+      "cz": "Myslím, že bys měla překonat nechuť k té 'nestvůře’.",
+      "text": "I think you'll have to get over your dislike of that ‘abomination'.",
+      "tagged": "[patiently] I think you'll have to get over your dislike of that ‘abomination'.",
+      "czSec": 3.65,
+      "note": "Czech: even: patient"
+    }
+  },
+  "scenes": [
+    {
+      "id": "bat-strength",
+      "lines": [
+        "jes-m-netopyr",
+        "jes-v-tojo"
+      ],
+      "delays": [
+        10,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — the bat holding the stone: addm(random(20), netopyr), addv(random(5), tojo)"
+    },
+    {
+      "id": "creature",
+      "lines": [
+        "jes-m-tvor",
+        "jes-v-nestezuj"
+      ],
+      "delays": [
+        3,
+        10
+      ],
+      "source": "src/rooms/jeskyne.ts — looking at the red creature: addm(random(5), tvor); nestezuj is in the FFT but not called by the script"
+    },
+    {
+      "id": "narrow",
+      "lines": [
+        "jes-v-uzke"
+      ],
+      "delays": [
+        0
+      ],
+      "source": "src/rooms/jeskyne.ts — big fish at the narrow passage: addv(0, uzke)"
+    },
+    {
+      "id": "white-fish",
+      "lines": [
+        "jes-m-ryba",
+        "jes-v-kamen"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — addm(random(5), ryba), addv(random(5), kamen)"
+    },
+    {
+      "id": "grail",
+      "lines": [
+        "jes-v-gral",
+        "jes-m-deprese",
+        "jes-v-nevim"
+      ],
+      "delays": [
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — kecy: addv(random(5), gral), addm(random(5), deprese), addv(random(5), nevim) (fewer on two of three)"
+    },
+    {
+      "id": "here",
+      "lines": [
+        "jes-m-takvidis"
+      ],
+      "delays": [
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — big fish down below: addm(random(5), takvidis)"
+    },
+    {
+      "id": "monster",
+      "lines": [
+        "jes-m-potvora0",
+        "jes-m-potvora1",
+        "jes-m-potvora2",
+        "jes-v-potvora0",
+        "jes-v-potvora1"
+      ],
+      "delays": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — addm(1, potvora<random(3)>), addv(random(5), potvora<random(3)>) (potvora2 is not in the FFT)"
+    },
+    {
+      "id": "bat-what",
+      "lines": [
+        "jes-m-netopyr0",
+        "jes-v-netopyr0",
+        "jes-v-netopyr1",
+        "jes-v-netopyr2"
+      ],
+      "delays": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — addm(1, netopyr0), addv(random(5), netopyr<random(3)>)"
+    },
+    {
+      "id": "bat-what-b",
+      "lines": [
+        "jes-v-netopyr2",
+        "jes-m-netopyr1",
+        "jes-m-netopyr2",
+        "jes-m-netopyr3"
+      ],
+      "delays": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — then addm(random(5), netopyr<1..3>) (netopyr2 repeated for context)"
+    },
+    {
+      "id": "dislike",
+      "lines": [
+        "jes-v-nechut0",
+        "jes-v-nechut1"
+      ],
+      "delays": [
+        3,
+        3
+      ],
+      "source": "src/rooms/jeskyne.ts — addv(random(5), nechut<random(2)>)"
+    }
+  ]
+}

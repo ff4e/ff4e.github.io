@@ -1,0 +1,26 @@
+{
+  "take": "a7aa09f557",
+  "line": "bl-m-snecku1",
+  "scene": "rhyme-b",
+  "recipe": "b01256e8b898",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294062,
+  "tagged": "[defiantly] But I can try, can't I? Shalimuddy, shalimuddy...",
+  "createdAt": "2026-12-06T21:31:47.468Z",
+  "cut": [
+    4.6,
+    9.44
+  ],
+  "dur": 4.95,
+  "check": {
+    "asr": "But I can try, can't I? Shelly moody. Shelly moody.",
+    "ok": true
+  }
+}

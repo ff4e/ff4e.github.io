@@ -1,0 +1,26 @@
+{
+  "take": "426921c8c3",
+  "line": "sv-v-zebrik",
+  "scene": "ladder",
+  "recipe": "de95bafdd731",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 869790,
+  "tagged": "I think we are going to need that ladder.",
+  "createdAt": "2026-12-04T14:38:32.149Z",
+  "cut": [
+    0,
+    2.49
+  ],
+  "dur": 2.62,
+  "check": {
+    "asr": "I think we are going to need that ladder.",
+    "ok": true
+  }
+}

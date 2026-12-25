@@ -1,0 +1,27 @@
+{
+  "take": "e3adf86be5",
+  "line": "1st-v-jedno",
+  "scene": "restart",
+  "recipe": "b6b54db3dd60",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2003,
+  "tagged": "[dismissive, grumbling] Whatever. [deadpan] It was funnier in Czech.",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    8.94,
+    11.76
+  ],
+  "dur": 2.57,
+  "check": {
+    "asr": "Whatever. It was funnier in Czech.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

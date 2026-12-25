@@ -1,0 +1,26 @@
+{
+  "take": "b6c95f2e3c",
+  "line": "bank-m-prehnal1",
+  "scene": "corpse-a",
+  "recipe": "2a23607d039d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 480616,
+  "tagged": "[appalled] This is just too much!",
+  "createdAt": "2026-12-07T12:00:04.717Z",
+  "cut": [
+    2.56,
+    4.8
+  ],
+  "dur": 2.03,
+  "check": {
+    "asr": "This is just too much!",
+    "ok": true
+  }
+}

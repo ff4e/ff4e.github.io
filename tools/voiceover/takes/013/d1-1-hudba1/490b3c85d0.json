@@ -1,0 +1,26 @@
+{
+  "take": "490b3c85d0",
+  "line": "d1-1-hudba1",
+  "scene": "stop-b",
+  "recipe": "f9715ea208e1",
+  "model": "eleven_v4",
+  "speaker": "band-keys",
+  "voiceVersion": 2,
+  "voiceId": "G1OZEDVGnLTdsBKjKCo6",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 721489,
+  "tagged": "[a little indignant] They stopped playing!",
+  "createdAt": "2026-12-04T21:04:23.568Z",
+  "cut": [
+    0,
+    1.75
+  ],
+  "dur": 1.75,
+  "check": {
+    "asr": "They stopped playing!",
+    "ok": true
+  }
+}

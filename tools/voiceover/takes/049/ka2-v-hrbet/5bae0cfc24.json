@@ -1,0 +1,26 @@
+{
+  "take": "5bae0cfc24",
+  "line": "ka2-v-hrbet",
+  "scene": "hatch",
+  "recipe": "21747b858b24",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 91266,
+  "tagged": "[wearily] My back aches.",
+  "createdAt": "2026-12-07T11:36:39.714Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.11,
+  "check": {
+    "asr": "My back aches",
+    "ok": true
+  }
+}

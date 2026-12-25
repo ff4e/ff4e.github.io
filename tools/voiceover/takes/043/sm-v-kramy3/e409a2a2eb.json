@@ -1,0 +1,26 @@
+{
+  "take": "e409a2a2eb",
+  "line": "sm-v-kramy3",
+  "scene": "junk-d",
+  "recipe": "3ef79cdea654",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 738284,
+  "tagged": "[grumbling] There is so much filth here.",
+  "createdAt": "2026-12-06T23:31:25.810Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 2.85,
+  "check": {
+    "asr": "There is so much filth here.",
+    "ok": true
+  }
+}

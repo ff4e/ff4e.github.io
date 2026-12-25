@@ -1,0 +1,26 @@
+{
+  "take": "20b884d7a3",
+  "line": "smrt-m-3",
+  "scene": "smrt-m-3",
+  "recipe": "260c27073af8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 300736,
+  "tagged": "[wincing] That must have hurt.",
+  "createdAt": "2026-12-18T16:40:51.576Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "That must have hurt.",
+    "ok": true
+  }
+}

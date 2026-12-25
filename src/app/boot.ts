@@ -35,8 +35,12 @@ import { parseBmp, type Bmp } from '../data/bmp.js';
 import { parseFfp } from '../data/ffp.js';
 import { roomByNumber } from '../data/roomTable.js';
 import { initAnalytics } from '../platform/analytics.js';
+import { initWebAnalytics } from '../platform/webAnalytics.js';
+import { onVisit, snapshotVisit } from './visitLog.js';
 import { initHaptics } from '../platform/haptics.js';
 import { initButtonHaptics } from './buttonHaptics.js';
+import { initSystemBack } from './systemBack.js';
+import { initBackgroundAudio } from './backgroundAudio.js';
 import { initOrientationLock } from '../platform/orientationLock.js';
 import { syncOrientationLock } from './orientationSync.js';
 import { decodeAsset, requiredBytes } from '../render/assetFetch.js';
@@ -83,6 +87,7 @@ export async function runBoot(): Promise<void> {
   // first-run Tap to start, a load note, the fatal screen's Reload — tick like the rest.
   initHaptics(); // warm the Taptic plugin on the native host; no-op in a browser
   initButtonHaptics(); // a tick for every button press; the tick itself is native-only
+  initSystemBack(); // Android's Back gesture as Escape; no-op elsewhere
   setFont(await FontData.load('/data/Intro'));
   // Enhanced subtitle fonts — all bundled + OFL/GPL so they render identically on every
   // platform. Mulish/Manrope/Jost are variable (weight axis 100-900); FFSubtitle is the
@@ -201,7 +206,8 @@ export async function runBoot(): Promise<void> {
   setBooted(true);
   initGpuLossRecovery();
   console.info(`Fish Fillets 4ever v${__APP_VERSION__} (${__BUILD_HASH__} · ${__BUILD_DATE__})`);
-  initAnalytics(); // web analytics (platform layer): no-op in dev / without a token
+  initAnalytics(onVisit, snapshotVisit); // room visits (platform layer): no-op in dev / without an endpoint
+  initWebAnalytics();
   // The feedback form. Reads the live game state only when the player opens it — there is
   // no collection before that, and nothing is ever sent without a click (see feedback.ts).
   ui.feedback = initFeedback({
@@ -254,6 +260,7 @@ export async function runBoot(): Promise<void> {
     if (!document.hidden) audio.handleVisible();
   };
   document.addEventListener('visibilitychange', wakeAudioOnReturn);
+  initBackgroundAudio(); // Android: silence the game while it is in the background
 
   // And the last resort, for the interruption that ends with the app already on screen —
   // a phone call, Siri — where nothing announces anything and nothing changes visibility:

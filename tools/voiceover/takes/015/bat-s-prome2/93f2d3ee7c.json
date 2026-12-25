@@ -1,0 +1,26 @@
+{
+  "take": "93f2d3ee7c",
+  "line": "bat-s-prome2",
+  "scene": "ring-c",
+  "recipe": "e0152b0c7343",
+  "model": "eleven_v4",
+  "speaker": "snail",
+  "voiceVersion": 3,
+  "voiceId": "cGyhbCoUbfK9hfVir7UQ",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 642668,
+  "tagged": "[politely] Could you pick up the phone, please?",
+  "createdAt": "2026-12-06T20:00:07.835Z",
+  "cut": [
+    0,
+    2.08
+  ],
+  "dur": 2.16,
+  "check": {
+    "asr": "Could you pick up the phone, please?",
+    "ok": true
+  }
+}

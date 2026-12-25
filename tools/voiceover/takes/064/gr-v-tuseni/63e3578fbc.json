@@ -1,0 +1,26 @@
+{
+  "take": "63e3578fbc",
+  "line": "gr-v-tuseni",
+  "scene": "hunch",
+  "recipe": "a36153aa64c2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 923778,
+  "tagged": "[mysteriously] I get the feeling it's not what it seems.",
+  "createdAt": "2026-12-07T13:19:09.077Z",
+  "cut": [
+    0,
+    3.31
+  ],
+  "dur": 3.28,
+  "check": {
+    "asr": "I get the feeling it's not what it seems.",
+    "ok": true
+  }
+}

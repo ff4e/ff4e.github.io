@@ -1,0 +1,26 @@
+{
+  "take": "ae3096da00",
+  "line": "bank-m-prohlednout",
+  "scene": "look-b",
+  "recipe": "18b34250ad94",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 80207,
+  "tagged": "[eagerly] We have to look over everything here very carefully.",
+  "createdAt": "2026-12-07T11:59:29.037Z",
+  "cut": [
+    0,
+    3.34
+  ],
+  "dur": 3.37,
+  "check": {
+    "asr": "We have to look over everything here very carefully.",
+    "ok": true
+  }
+}

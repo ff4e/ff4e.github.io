@@ -1,0 +1,26 @@
+{
+  "take": "d6d1f66148",
+  "line": "gr-v-vsechny0",
+  "scene": "take-holy",
+  "recipe": "fcb9bc9b3692",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 220712,
+  "tagged": "[cautiously] I'd rather take all of them.",
+  "createdAt": "2026-12-07T13:19:13.589Z",
+  "cut": [
+    3.75,
+    6
+  ],
+  "dur": 2.02,
+  "check": {
+    "asr": "I'd rather take all of them.",
+    "ok": true
+  }
+}

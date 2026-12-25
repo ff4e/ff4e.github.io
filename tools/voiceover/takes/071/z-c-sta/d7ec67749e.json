@@ -1,0 +1,26 @@
+{
+  "take": "d7ec67749e",
+  "line": "z-c-sta",
+  "scene": "token-z-c-sta",
+  "recipe": "c7f704a1f55e",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 945779,
+  "tagged": "hundred,",
+  "createdAt": "2026-12-07T13:54:42.916Z",
+  "cut": [
+    0,
+    0.88
+  ],
+  "dur": 0.84,
+  "check": {
+    "asr": "hundred.",
+    "ok": true
+  }
+}

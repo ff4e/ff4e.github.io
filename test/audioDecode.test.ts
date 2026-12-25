@@ -2,14 +2,14 @@ import { readFileSync } from 'node:fs';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({
-  native: false,
+  platform: null as 'ios' | 'android' | null,
   load: vi.fn(),
   register: vi.fn(),
   available: vi.fn<() => Promise<{ available: boolean }>>(),
   decode: vi.fn<(options: { audio: string }) => Promise<{ wav: string }>>(),
   timing: vi.fn<(bytes: ArrayBuffer) => ArrayBuffer>(),
 }));
-vi.mock('../src/platform/nativeHost.js', () => ({ isNativeHost: () => mocks.native }));
+vi.mock('../src/platform/nativeHost.js', () => ({ nativePlatform: () => mocks.platform }));
 vi.mock('../src/platform/nativeAudioTiming.js', () => ({ nativeAudioTiming: mocks.timing }));
 vi.mock('@capacitor/core', () => {
   mocks.load();
@@ -27,7 +27,7 @@ let decodeAudioData: typeof import('../src/platform/audioDecode.js')['decodeAudi
 beforeEach(async () => {
   vi.resetModules();
   vi.clearAllMocks();
-  mocks.native = false;
+  mocks.platform = null;
   mocks.timing.mockReset().mockImplementation(bytes => bytes);
   mocks.available.mockReset().mockResolvedValue({ available: false });
   mocks.decode.mockReset().mockResolvedValue({ wav: 'UklGRg==' });
@@ -46,8 +46,17 @@ describe('platform audio decoding', () => {
     expect(mocks.timing).not.toHaveBeenCalled();
   });
 
+  it('leaves Android to its own WebView decoder without loading Capacitor', async () => {
+    mocks.platform = 'android';
+    const bytes = new Uint8Array([3]).buffer;
+    expect(await decodeAudioData(context, bytes)).toBe(decoded);
+    expect(context.decodeAudioData).toHaveBeenCalledExactlyOnceWith(bytes);
+    expect(mocks.load).not.toHaveBeenCalled();
+    expect(mocks.register).not.toHaveBeenCalled();
+  });
+
   it('checks the native platform once across concurrent sounds but leaves iPhone/iPad decoding alone', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     const bytes = [new Uint8Array([1]).buffer, new Uint8Array([2]).buffer];
     await Promise.all(bytes.map(body => decodeAudioData(context, body)));
     expect(mocks.available).toHaveBeenCalledTimes(1);
@@ -58,7 +67,7 @@ describe('platform audio decoding', () => {
   });
 
   it('sends exact binary AAC bytes on Mac, including inputs larger than the argument-list limit', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     const bytes = Uint8Array.from({ length: 300_000 }, (_, i) => i % 256);
     expect(await decodeAudioData(context, bytes.buffer)).toBe(decoded);
@@ -70,7 +79,7 @@ describe('platform audio decoding', () => {
   });
 
   it('does not share one sound result with another concurrent sound', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     mocks.decode.mockImplementation(async ({ audio }) => ({ wav: audio }));
     const bytes = [new Uint8Array([1, 2]).buffer, new Uint8Array([3, 4]).buffer];
@@ -82,7 +91,7 @@ describe('platform audio decoding', () => {
   });
 
   it('passes sample-accurate timing to native decoding without changing the caller bytes', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     const bytes = new Uint8Array([1, 2]).buffer;
     mocks.timing.mockReturnValue(new Uint8Array([3, 4]).buffer);
@@ -92,7 +101,7 @@ describe('platform audio decoding', () => {
   });
 
   it('propagates unsupported native input without invoking the decoder', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     mocks.timing.mockImplementation(() => { throw new Error('invalid timing'); });
     await expect(decodeAudioData(context, new ArrayBuffer(1))).rejects.toThrow('invalid timing');
@@ -100,7 +109,7 @@ describe('platform audio decoding', () => {
   });
 
   it('does not let Promise resolution treat the Capacitor proxy as a thenable', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     mocks.register.mockReturnValue(new Proxy({ isAvailable: mocks.available, decode: mocks.decode }, {
       get(target, key, receiver) {
@@ -112,14 +121,14 @@ describe('platform audio decoding', () => {
   });
 
   it('propagates a platform-check failure rather than pretending the unsupported decoder worked', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockRejectedValue(new Error('bridge unavailable'));
     await expect(decodeAudioData(context, new ArrayBuffer(1))).rejects.toThrow('bridge unavailable');
     expect(context.decodeAudioData).not.toHaveBeenCalled();
   });
 
   it('propagates native decode errors instead of returning silent audio', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     mocks.decode.mockRejectedValue(new Error('invalid audio'));
     await expect(decodeAudioData(context, new ArrayBuffer(1))).rejects.toThrow('invalid audio');
@@ -127,7 +136,7 @@ describe('platform audio decoding', () => {
   });
 
   it('rejects a malformed native response', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     mocks.decode.mockResolvedValue({ wav: 'not base64!' });
     await expect(decodeAudioData(context, new ArrayBuffer(1))).rejects.toThrow();
@@ -135,7 +144,7 @@ describe('platform audio decoding', () => {
   });
 
   it('propagates PCM parsing failures from Web Audio', async () => {
-    mocks.native = true;
+    mocks.platform = 'ios';
     mocks.available.mockResolvedValue({ available: true });
     context.decodeAudioData.mockRejectedValue(new Error('bad PCM'));
     await expect(decodeAudioData(context, new ArrayBuffer(1))).rejects.toThrow('bad PCM');

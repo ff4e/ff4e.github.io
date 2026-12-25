@@ -51,6 +51,7 @@ import { roomLoading } from './seams/framePacing.js';
 import { onLeaveRoom, returnFromRoom } from './seams/mapNav.js';
 import { DEFAULT_LINE_TICKS, EFFECT_VOL, LOGIC_MS, LOGIC_SEC } from './seams/stageGeometry.js';
 import { initNativeSettings, subLang, subsOn } from './seams/playerSettings.js';
+import type { VoiceLanguage } from '../../src/core/settings.js';
 import { aiFrame } from './frame.js';
 import { disposeKufrArt } from './cutsceneScreen.js';
 import { showTutorialHint } from './tutorialHint.js';
@@ -80,6 +81,11 @@ export interface GameOptions {
   readonly onLeave?: (num: number, why: LeaveReason) => void;
   /** Ⓐ on a map corner button: the native Options (`menus.ts`), which the map cannot import. */
   readonly openCorner?: (action: MapAction) => void;
+  /**
+   * A voice language in place of the player's: the gates speak the 1998 Czech, as they time
+   * lines by the 1998 FFTs, whatever the Mac's language and whether the English is packed.
+   */
+  readonly voices?: VoiceLanguage;
 }
 
 /** The game's state that `main.ts` keeps at module scope. One native session = one game. */
@@ -463,7 +469,7 @@ let legPending: { room: number; replay?: string | undefined } | null = null;
 /**
  * zobraz_obrazek (UMain.pas:831): a leg's story page, the AI-upscaled one. A page that
  * cannot be shown completes the transition without it, as the browser's does.
- * restates src/app/mapNav.ts `export async function showLegImage(` @ 376a76f28cb9
+ * restates src/app/mapNav.ts `export async function showLegImage(` @ 597d70969bec
  */
 export async function showLegImage(leg: number, pending?: { room: number; replay?: string | undefined }): Promise<void> {
   if (!(await openLegPage(leg))) {
@@ -565,7 +571,7 @@ export function initGame(o: GameOptions): ReturnType<typeof openSaveStore> {
   opts = o;
   loadStore(); // first, and loudly: persist.ts would swallow an unreadable store
   store = openSaveStore();
-  initNativeSettings(__native.locale());
+  initNativeSettings(__native.locale(), o.voices);
   initSound(); // reads the persisted volumes, so after the save migration
   globalSounds = loadGlobalSounds();
   // Fatal, as on the browser's boot path: a room entry waits on this, so a failure left
@@ -638,7 +644,7 @@ export function roomReady(): boolean {
  * A key down while a room is up (the map's are `mapScreen.ts`'s). Escape — the gamepad's Ⓑ —
  * goes back to the map, as the browser's does; while KUFRIK's briefcase story plays it skips
  * the story instead, and every other key is swallowed.
- * restates src/app/main.ts `window.addEventListener('keydown',` @ 6ff168e62d28
+ * restates src/app/main.ts `window.addEventListener('keydown',` @ 04e6ac56b35e
  */
 export function keyDown(code: string): void {
   // While the briefcase story plays, input is swallowed; Escape skips it (zrus_kufr).
@@ -727,7 +733,7 @@ export function isPaused(): boolean {
  * Advance the game by the wall-clock time since the last frame: at most one 80 ms step,
  * dropping a backlog rather than fast-forwarding (`MAX_STEPS_PER_FRAME`, renderLoop.ts);
  * paused while the room is loading or its art has not landed. Returns the sub-tick alpha.
- * restates src/app/renderLoop.ts `export function loop(` @ 93dcdefa23f9
+ * restates src/app/renderLoop.ts `export function loop(` @ 9785d49a440e
  */
 export function advance(dt: number): number {
   soundTime(dt);

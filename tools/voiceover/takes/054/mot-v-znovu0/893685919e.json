@@ -1,0 +1,26 @@
+{
+  "take": "893685919e",
+  "line": "mot-v-znovu0",
+  "scene": "again",
+  "recipe": "f7aa77a44ad2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 422342,
+  "tagged": "[reluctantly] I'm afraid we'll have to turn it on again.",
+  "createdAt": "2026-12-07T11:52:53.780Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 2.95,
+  "check": {
+    "asr": "I'm afraid we'll have to turn it on again.",
+    "ok": true
+  }
+}

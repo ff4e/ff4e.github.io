@@ -1,0 +1,26 @@
+{
+  "take": "1a1e405a9d",
+  "line": "dir-v-rada2",
+  "scene": "replies-late",
+  "recipe": "1eacb789e03c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 274849,
+  "tagged": "[dryly] Great advice, as always.",
+  "createdAt": "2026-12-06T20:07:16.216Z",
+  "cut": [
+    0,
+    2.42
+  ],
+  "dur": 2.31,
+  "check": {
+    "asr": "Great advice, as always.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "dbaed69003",
+  "line": "mik-v-ticho0",
+  "scene": "hush",
+  "recipe": "66a206bf9dc0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50277,
+  "tagged": "[shouting] Shut up!",
+  "createdAt": "2026-12-06T21:34:28.568Z",
+  "cut": [
+    0,
+    1
+  ],
+  "dur": 1.08,
+  "check": {
+    "asr": "Shut up!",
+    "ok": true
+  }
+}

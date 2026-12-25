@@ -1,0 +1,26 @@
+{
+  "take": "35aafb57fb",
+  "line": "br-v-shodit",
+  "scene": "shower",
+  "recipe": "85dd24d9db9c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 769270,
+  "tagged": "[dryly] Hardly. But we could knock it down.",
+  "createdAt": "2026-12-06T23:24:22.099Z",
+  "cut": [
+    9.48,
+    12.32
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "Hardly, but we could knock it down.",
+    "ok": true
+  }
+}

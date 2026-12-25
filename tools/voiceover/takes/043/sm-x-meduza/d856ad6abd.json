@@ -1,0 +1,26 @@
+{
+  "take": "d856ad6abd",
+  "line": "sm-x-meduza",
+  "scene": "jellyfish",
+  "recipe": "96127cb634cc",
+  "model": "eleven_v4",
+  "speaker": "jellyfish",
+  "voiceVersion": 1,
+  "voiceId": "Vu4vljyKwE6KbDf6ZLYo",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 530992,
+  "tagged": "[panting, indignant] I am jogging to lose weight, you fools!",
+  "createdAt": "2026-12-18T16:13:18.055Z",
+  "cut": [
+    7.44,
+    11.44
+  ],
+  "dur": 3.95,
+  "check": {
+    "asr": "I am jogging to lose weight, you fools!",
+    "ok": true
+  }
+}

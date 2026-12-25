@@ -1,0 +1,26 @@
+{
+  "take": "61807128b9",
+  "line": "poh-v-automat",
+  "scene": "intro-b",
+  "recipe": "cf8dc1f3c2a0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 446403,
+  "tagged": "[dryly] Can't you see? It powers that Coca-cola vending machine over there.",
+  "createdAt": "2026-12-07T12:01:39.871Z",
+  "cut": [
+    2.13,
+    6.29
+  ],
+  "dur": 4.06,
+  "check": {
+    "asr": "Can't you see? It powers that Coca-Cola vending machine over there.",
+    "ok": true
+  }
+}

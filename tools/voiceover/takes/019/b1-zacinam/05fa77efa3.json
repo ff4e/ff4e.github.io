@@ -1,0 +1,26 @@
+{
+  "take": "05fa77efa3",
+  "line": "b1-zacinam",
+  "scene": "end-b1",
+  "recipe": "7877e4b95b24",
+  "model": "eleven_v4",
+  "speaker": "god-honest",
+  "voiceVersion": 1,
+  "voiceId": "5LcAO6WyBt7t6MOI3s9e",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 519304,
+  "tagged": "[eagerly] Me first!",
+  "createdAt": "2026-12-06T20:05:07.532Z",
+  "cut": [
+    4.8,
+    5.92
+  ],
+  "dur": 0.93,
+  "check": {
+    "asr": "Me first!",
+    "ok": true
+  }
+}

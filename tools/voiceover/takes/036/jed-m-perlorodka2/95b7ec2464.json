@@ -1,0 +1,26 @@
+{
+  "take": "95b7ec2464",
+  "line": "jed-m-perlorodka2",
+  "scene": "beg",
+  "recipe": "f90e8ce0382d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 183581,
+  "tagged": "[ingratiatingly] My dearest friend, couldn't you possibly lend me just one little pearl?",
+  "createdAt": "2026-12-06T21:40:47.165Z",
+  "cut": [
+    4.1,
+    8.72
+  ],
+  "dur": 4.58,
+  "check": {
+    "asr": "My dearest friend, couldn't you possibly lend me just one little pearl?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "8947fdd39a",
+  "line": "dr1-v-urcite",
+  "scene": "intro-a",
+  "recipe": "6ba6efa2a732",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 104159,
+  "tagged": "[matter-of-fact] Definitely. It's one of the earliest drakkars. Judging by the shape of the head, the number of spirals and the color of the water, I'd say it belonged to the grandfather of Eric the Red.",
+  "createdAt": "2026-12-06T20:02:00.793Z",
+  "cut": [
+    2.97,
+    14.69
+  ],
+  "dur": 11.49,
+  "check": {
+    "asr": "\"Definitely. It's one of the earliest Drakars. Judging by the shape of the head, the number of spirals, and the color of the water, I'd say it belonged to the grandfather of Eric the Red.\"",
+    "ok": true
+  }
+}

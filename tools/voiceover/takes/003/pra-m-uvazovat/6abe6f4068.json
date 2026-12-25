@@ -1,0 +1,26 @@
+{
+  "take": "6abe6f4068",
+  "line": "pra-m-uvazovat",
+  "scene": "soup",
+  "recipe": "5ddd847a3eca",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135761,
+  "tagged": "[quickly, to herself] I shouldn't be thinking about this.",
+  "createdAt": "2026-11-21T22:07:09.010Z",
+  "cut": [
+    0,
+    2.03
+  ],
+  "dur": 2.23,
+  "check": {
+    "asr": "I shouldn't be thinking about this.",
+    "ok": true
+  }
+}

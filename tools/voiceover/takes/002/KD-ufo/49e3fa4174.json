@@ -1,0 +1,26 @@
+{
+  "take": "49e3fa4174",
+  "line": "KD-ufo",
+  "scene": "briefing-1",
+  "recipe": "cc7db427eebf",
+  "model": "eleven_v4",
+  "speaker": "fdto-boss",
+  "voiceVersion": 1,
+  "voiceId": "4sEbYVtKU9xduULbvOht",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 823451,
+  "tagged": "[crisp, official] Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
+  "createdAt": "2026-12-06T19:53:02.173Z",
+  "cut": [
+    8.44,
+    26.57
+  ],
+  "dur": 17.91,
+  "check": {
+    "asr": "Informants for the FDTO, the Fish Detective Training Organization, got amateur snapshots of an extraterrestrial object. It crashed somewhere in your area. Your mission, if you choose to accept it, is to find the UFO and learn all you can about how its interstellar propulsion is built and how it works.",
+    "ok": true
+  }
+}

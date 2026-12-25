@@ -1,0 +1,26 @@
+{
+  "take": "e1c88a609a",
+  "line": "pra-v-dopredu",
+  "scene": "candle",
+  "recipe": "3744f839b1f4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 243636,
+  "tagged": "[dryly] Sometimes you have to think faaar ahead.",
+  "createdAt": "2026-11-21T22:05:51.151Z",
+  "cut": [
+    2.47,
+    5.36
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "Sometimes you have to think far ahead.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "e68dcc9953",
+  "line": "sm-m-codela",
+  "scene": "boat-b",
+  "recipe": "0ba7827941a3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 586897,
+  "tagged": "[puzzled] And what is he doing in a dump?",
+  "createdAt": "2026-12-06T23:31:44.110Z",
+  "cut": [
+    3.15,
+    5.52
+  ],
+  "dur": 2.25,
+  "check": {
+    "asr": "And what is he doing in a dump?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "47306e8cb3",
+  "line": "ch-m-vubec",
+  "scene": "meaning",
+  "recipe": "c0dea905eef3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 312468,
+  "tagged": "[quietly] And also the meaning of life, the universe and everything.",
+  "createdAt": "2026-12-07T11:56:32.051Z",
+  "cut": [
+    3.04,
+    7.2
+  ],
+  "dur": 4.03,
+  "check": {
+    "asr": "and also the meaning of life, the universe, and everything.",
+    "ok": true
+  }
+}

@@ -1,3 +1,37 @@
+/**
+ * Hold the `-` key as macOS repeats it (every 30 ms) and require each move taken back to be
+ * a picture of its own: the undone moves used to outrun the painting, so the fish jumped.
+ */
+export async function checkUndoKeyHold(p, expect) {
+  const start = await p.evaluate(() => window.__ff.moves());
+  for (let i = 0; i < 8; i++) {
+    await p.evaluate(() => window.__ff.press('little', window.__ff.state().little.facingRight ? 3 : 4));
+    await p.waitForFunction((n) => window.__ff.moves() === n && window.__ff.phase() === 'idle', start + i + 1);
+  }
+  const drawn = await p.evaluate(async (start) => {
+    const f = window.__ff, seen = [f.moves()];
+    let paints = f.throttleInfo().roomPaints, watching = true;
+    const watch = () => {
+      const n = f.throttleInfo().roomPaints;
+      if (n !== paints && f.moves() !== seen.at(-1)) seen.push(f.moves());
+      paints = n;
+      if (watching) requestAnimationFrame(watch);
+    };
+    watch();
+    const key = (repeat) => window.dispatchEvent(new KeyboardEvent('keydown', { key: '-', code: 'Minus', repeat, cancelable: true }));
+    key(false);
+    for (let i = 0; i < 100 && f.moves() > start; i++) {
+      await new Promise((r) => setTimeout(r, 30));
+      key(true);
+    }
+    await new Promise((r) => setTimeout(r, 200));
+    watching = false;
+    return seen;
+  }, start);
+  expect(drawn.length === 9 && drawn.every((n, i) => n === start + 8 - i),
+    `a held - key shows every move it takes back (${drawn.map((n) => n - start).join(' ')})`);
+}
+
 /** Shared by the existing tablet and phone probes: real pointer holds, real undo history. */
 export async function checkUndoHold(p, expect, selector, touch = null) {
   await p.keyboard.press('1');

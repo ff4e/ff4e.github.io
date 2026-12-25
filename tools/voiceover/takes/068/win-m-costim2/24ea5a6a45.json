@@ -1,0 +1,26 @@
+{
+  "take": "24ea5a6a45",
+  "line": "win-m-costim2",
+  "scene": "suggest",
+  "recipe": "030fa5707542",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 774333,
+  "tagged": "[helpfully] What if we try to close some of these windows?",
+  "createdAt": "2026-12-07T13:25:29.482Z",
+  "cut": [
+    7.18,
+    9.62
+  ],
+  "dur": 2.38,
+  "check": {
+    "asr": "What if we try to close some of these windows?",
+    "ok": true
+  }
+}

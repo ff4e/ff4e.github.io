@@ -1,0 +1,26 @@
+{
+  "take": "ba515ef465",
+  "line": "zel-v-nevim1",
+  "scene": "control-big-b",
+  "recipe": "4731e1d3ceef",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2469,
+  "tagged": "[helplessly] It just happened...",
+  "createdAt": "2026-12-06T21:42:56.043Z",
+  "cut": [
+    1.67,
+    3.6
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "It just happened.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "108f2275c5",
+  "line": "br-v-nerozvadet2",
+  "scene": "toilets-c",
+  "recipe": "daa841b9e17a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 933401,
+  "tagged": "[curtly] Yes, I know about that. We won't comment on it.",
+  "createdAt": "2026-12-06T23:24:16.761Z",
+  "cut": [
+    1.88,
+    5.28
+  ],
+  "dur": 3.3,
+  "check": {
+    "asr": "Yes, I know about that. We won't comment on it.",
+    "ok": true
+  }
+}

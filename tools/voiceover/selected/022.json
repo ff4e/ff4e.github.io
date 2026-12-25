@@ -1,0 +1,82 @@
+{
+  "ufo-m-moc": {
+    "take": "a95a6adde8",
+    "recipe": "cd4b0221ad99",
+    "approved": "2026-12-06T21:04:43.353Z"
+  },
+  "ufo-m-ne": {
+    "take": "5d8d89a6c2",
+    "recipe": "527faa64aa38",
+    "approved": "2026-12-06T21:04:34.912Z"
+  },
+  "ufo-m-nevim": {
+    "take": "ef0a47195d",
+    "recipe": "bf1ccc91f52c",
+    "approved": "2026-12-06T21:05:24.728Z"
+  },
+  "ufo-m-osmy": {
+    "take": "1e65624f9a",
+    "recipe": "e8cb4e56313c",
+    "approved": "2026-12-06T21:04:21.462Z"
+  },
+  "ufo-m-tady": {
+    "take": "7648c34bb2",
+    "recipe": "160b3b907842",
+    "approved": "2026-12-06T21:05:16.769Z"
+  },
+  "ufo-m-tajemstvi": {
+    "take": "42edebba6a",
+    "recipe": "9f3ba8a99317",
+    "approved": "2026-12-06T21:05:07.245Z"
+  },
+  "ufo-m-valce": {
+    "take": "760654389c",
+    "recipe": "97276a97c94e",
+    "approved": "2026-12-06T21:04:25.395Z"
+  },
+  "ufo-m-vidim": {
+    "take": "ba9f009965",
+    "recipe": "c9fc4b054134",
+    "approved": "2026-12-06T21:04:59.862Z"
+  },
+  "ufo-m-zvlastni": {
+    "take": "ba9f009965",
+    "recipe": "69a4d49a7be7",
+    "approved": "2026-12-06T21:04:48.095Z"
+  },
+  "ufo-v-dovnitr": {
+    "take": "7648c34bb2",
+    "recipe": "1c3ce61ca18e",
+    "approved": "2026-12-06T21:05:03.728Z"
+  },
+  "ufo-v-hur": {
+    "take": "5d8d89a6c2",
+    "recipe": "01f534cfdb3c",
+    "approved": "2026-12-06T21:04:30.462Z"
+  },
+  "ufo-v-rikam": {
+    "take": "ba9f009965",
+    "recipe": "0284175b6dff",
+    "approved": "2026-12-06T21:04:52.728Z"
+  },
+  "ufo-v-vpredu": {
+    "take": "5d8d89a6c2",
+    "recipe": "f917cb3cc36b",
+    "approved": "2026-12-06T21:04:39.195Z"
+  },
+  "ufo-v-zjistit0": {
+    "take": "7648c34bb2",
+    "recipe": "2aa03b75ea76",
+    "approved": "2026-12-06T21:05:12.932Z"
+  },
+  "ufo-v-zjistit1": {
+    "take": "ef0a47195d",
+    "recipe": "06aed3bb6a7b",
+    "approved": "2026-12-06T21:05:19.979Z"
+  },
+  "ufo-v-znicilo": {
+    "take": "aa7a8ee47e",
+    "recipe": "62ec93f1c28f",
+    "approved": "2026-12-05T21:23:16.539Z"
+  }
+}

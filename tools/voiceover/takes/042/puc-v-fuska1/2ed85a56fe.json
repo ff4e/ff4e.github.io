@@ -1,0 +1,26 @@
+{
+  "take": "2ed85a56fe",
+  "line": "puc-v-fuska1",
+  "scene": "work-b",
+  "recipe": "034f5e4e6f35",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 28260,
+  "tagged": "[wearily] It's quite demanding.",
+  "createdAt": "2026-12-06T23:27:30.371Z",
+  "cut": [
+    0,
+    2.4
+  ],
+  "dur": 2.32,
+  "check": {
+    "asr": "It's quite demanding.",
+    "ok": true
+  }
+}

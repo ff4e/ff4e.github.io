@@ -1,0 +1,26 @@
+{
+  "take": "8358fbd1b9",
+  "line": "vl-leb-kecy4",
+  "scene": "skull-b",
+  "recipe": "9a2d14434125",
+  "model": "eleven_v4",
+  "speaker": "captain-skull",
+  "voiceVersion": 1,
+  "voiceId": "5K1i56ntdHoa4bF6uICy",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 722912,
+  "tagged": "[thick pirate accent, loudly, proudly] See my facial muscles at work? Not bad for a skeleton, is it?",
+  "createdAt": "2026-12-18T16:14:45.099Z",
+  "cut": [
+    6.37,
+    11.04
+  ],
+  "dur": 4.41,
+  "check": {
+    "asr": "See my facial muscles at work? Not bad for a skeleton, is it?",
+    "ok": true
+  }
+}

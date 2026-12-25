@@ -1,0 +1,26 @@
+{
+  "take": "d510e9c550",
+  "line": "disk-x-nepohnes",
+  "scene": "cockroach-a",
+  "recipe": "57c428615de7",
+  "model": "eleven_v4",
+  "speaker": "disk-cockroach",
+  "voiceVersion": 1,
+  "voiceId": "NTujrbmsvGHd239sQ7zT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 630478,
+  "tagged": "[cockily] You won't move me easily!",
+  "createdAt": "2026-12-18T16:14:49.536Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "You won't move me easily!",
+    "ok": true
+  }
+}

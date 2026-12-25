@@ -1,0 +1,26 @@
+{
+  "take": "fd90984019",
+  "line": "ob-v-hrej",
+  "scene": "ob-v-hrej",
+  "recipe": "38d16b2608a0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 115508,
+  "tagged": "[impatiently] Just play, we want to get out.",
+  "createdAt": "2026-12-18T16:43:34.038Z",
+  "cut": [
+    0,
+    2.24
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "Just play. We want to get out.",
+    "ok": true
+  }
+}

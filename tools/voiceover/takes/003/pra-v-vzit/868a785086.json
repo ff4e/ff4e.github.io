@@ -1,0 +1,26 @@
+{
+  "take": "868a785086",
+  "line": "pra-v-vzit",
+  "scene": "tricky",
+  "recipe": "972ab748d1b7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428500,
+  "tagged": "[warning] You can't pick up the axe!",
+  "createdAt": "2026-12-06T19:54:44.891Z",
+  "cut": [
+    10.97,
+    12.82
+  ],
+  "dur": 1.76,
+  "check": {
+    "asr": "You can't pick up the axe!",
+    "ok": true
+  }
+}

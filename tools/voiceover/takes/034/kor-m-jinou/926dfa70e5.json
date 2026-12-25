@@ -1,0 +1,26 @@
+{
+  "take": "926dfa70e5",
+  "line": "kor-m-jinou",
+  "scene": "fed-up-a",
+  "recipe": "5682a4ac1c1c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 198172,
+  "tagged": "[pointedly] Do you think he knows any other tune?",
+  "createdAt": "2026-12-06T21:37:02.690Z",
+  "cut": [
+    0,
+    2.73
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "Do you think he knows any other tune?",
+    "ok": true
+  }
+}

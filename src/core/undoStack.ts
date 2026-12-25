@@ -50,6 +50,18 @@ export function undoTargetIndex(history: readonly UndoPoint[], currentRec: strin
   return top - 1; // -1 when the bottom point IS the current one: nothing to undo
 }
 
+/** Between two steps of a held undo, whether it is a button or the key. */
+export const UNDO_REPEAT_MS = 80;
+
+/**
+ * Should this keydown of the undo key take a move back? Every press does. A HELD key is
+ * repeated by the system, on a Mac up to 66 times a second, which takes a whole attempt back
+ * before the player can see where to let go — so its repeats step at the buttons' rate.
+ */
+export function undoKeyDue(repeat: boolean, now: number, last: number): boolean {
+  return !repeat || now - last >= UNDO_REPEAT_MS;
+}
+
 /** Shallow value equality for the flat number arrays a `ScriptSnapshot` is made of. */
 function same(a: readonly number[], b: readonly number[]): boolean {
   if (a.length !== b.length) return false;

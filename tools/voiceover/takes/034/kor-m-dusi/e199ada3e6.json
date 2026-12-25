@@ -1,0 +1,26 @@
+{
+  "take": "e199ada3e6",
+  "line": "kor-m-dusi",
+  "scene": "remarks-a",
+  "recipe": "eb3efc382ebc",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 327500,
+  "tagged": "[pensively] What do you think? Do corals have souls?",
+  "createdAt": "2026-12-06T21:36:31.613Z",
+  "cut": [
+    0,
+    3.31
+  ],
+  "dur": 3.28,
+  "check": {
+    "asr": "What do you think? Do corals have souls?",
+    "ok": true
+  }
+}

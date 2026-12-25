@@ -1,0 +1,26 @@
+{
+  "take": "deb748386d",
+  "line": "ob-m-tezky",
+  "scene": "ob-m-tezky",
+  "recipe": "bdf3e0d46725",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 665141,
+  "tagged": "[teasing] Difficult, isn't it?",
+  "createdAt": "2026-12-18T16:45:38.262Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.1,
+  "check": {
+    "asr": "Difficult, isn't it?",
+    "ok": true
+  }
+}

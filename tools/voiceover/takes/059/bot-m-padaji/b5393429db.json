@@ -1,0 +1,26 @@
+{
+  "take": "b5393429db",
+  "line": "bot-m-padaji",
+  "scene": "falling",
+  "recipe": "d683344a6e11",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 887878,
+  "tagged": "[impatiently] These amphoras fall unbearably slowly.",
+  "createdAt": "2026-12-07T13:08:46.968Z",
+  "cut": [
+    0,
+    3.15
+  ],
+  "dur": 3.11,
+  "check": {
+    "asr": "These amphoras fall unbearably slowly.",
+    "ok": true
+  }
+}

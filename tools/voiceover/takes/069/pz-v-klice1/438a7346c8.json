@@ -1,0 +1,26 @@
+{
+  "take": "438a7346c8",
+  "line": "pz-v-klice1",
+  "scene": "intro-a",
+  "recipe": "d6e2b36140d4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 459328,
+  "tagged": "[matter-of-factly] These must be some hardware keys.",
+  "createdAt": "2026-12-07T13:34:17.013Z",
+  "cut": [
+    4.29,
+    6.57
+  ],
+  "dur": 2.04,
+  "check": {
+    "asr": "These must be some hardware keys.",
+    "ok": true
+  }
+}

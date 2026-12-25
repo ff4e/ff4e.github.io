@@ -1,0 +1,26 @@
+{
+  "take": "752c47cb14",
+  "line": "ob-v-vyzkousej",
+  "scene": "v-vyzkousej",
+  "recipe": "ba44cbe1d6c4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 52227,
+  "tagged": "[thoughtfully] What if we try that...",
+  "createdAt": "2026-12-18T16:43:22.650Z",
+  "cut": [
+    0,
+    1.95
+  ],
+  "dur": 1.96,
+  "check": {
+    "asr": "What if we try that?",
+    "ok": true
+  }
+}

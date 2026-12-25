@@ -1,0 +1,26 @@
+{
+  "take": "7de80fc454",
+  "line": "tr-m-au2",
+  "scene": "hit-b",
+  "recipe": "95a74d1f541d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 878059,
+  "tagged": "[yelps] Ouch!",
+  "createdAt": "2026-12-06T23:42:45.146Z",
+  "cut": [
+    0,
+    1.76
+  ],
+  "dur": 1.93,
+  "check": {
+    "asr": "Ah! Ouch!",
+    "ok": true
+  }
+}

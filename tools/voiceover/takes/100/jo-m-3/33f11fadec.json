@@ -1,0 +1,26 @@
+{
+  "take": "33f11fadec",
+  "line": "jo-m-3",
+  "scene": "jo-m-3",
+  "recipe": "8f7ae7dd1eee",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 974691,
+  "tagged": "[contented hum] Mm-hmm!",
+  "createdAt": "2026-12-18T20:42:01.558Z",
+  "cut": [
+    0,
+    1.6
+  ],
+  "dur": 1.47,
+  "check": {
+    "asr": "Mm-hmm.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "206601de7c",
+  "line": "sl-v-barbarka",
+  "scene": "smash",
+  "recipe": "774bb6ff3d4a",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 914073,
+  "tagged": "[appalled] You barbarian! Can't you be a little more careful?!",
+  "createdAt": "2026-12-06T20:07:04.334Z",
+  "cut": [
+    0,
+    3.77
+  ],
+  "dur": 3.67,
+  "check": {
+    "asr": "You barbarian! Can't you be a little more careful?",
+    "ok": true
+  }
+}

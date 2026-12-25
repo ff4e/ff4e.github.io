@@ -1,0 +1,26 @@
+{
+  "take": "834b5d696b",
+  "line": "mot-m-zvuky1",
+  "scene": "big-on-b",
+  "recipe": "04cb78f9ad60",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 749023,
+  "tagged": "[frightened] This is terrible! Turn it off before it's too late!",
+  "createdAt": "2026-12-07T11:53:13.617Z",
+  "cut": [
+    0,
+    3.51
+  ],
+  "dur": 3.52,
+  "check": {
+    "asr": "This is terrible! Turn it off before it's too late!",
+    "ok": true
+  }
+}

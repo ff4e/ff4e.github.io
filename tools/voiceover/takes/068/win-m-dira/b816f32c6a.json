@@ -1,0 +1,26 @@
+{
+  "take": "b816f32c6a",
+  "line": "win-m-dira",
+  "scene": "hole",
+  "recipe": "9ec9f6b11878",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 982003,
+  "tagged": "[frustrated] This system has to have a hole somewhere.",
+  "createdAt": "2026-12-07T13:26:01.416Z",
+  "cut": [
+    0,
+    2.79
+  ],
+  "dur": 2.72,
+  "check": {
+    "asr": "This system has to have a hole somewhere.",
+    "ok": true
+  }
+}

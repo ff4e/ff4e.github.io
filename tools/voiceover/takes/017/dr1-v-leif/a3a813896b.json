@@ -1,0 +1,26 @@
+{
+  "take": "a3a813896b",
+  "line": "dr1-v-leif",
+  "scene": "intro-a",
+  "recipe": "22feef00ae92",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 104154,
+  "tagged": "[thoughtfully] Or maybe to the great-uncle of Leif the Skillful.",
+  "createdAt": "2026-12-04T14:52:28.140Z",
+  "cut": [
+    16.7,
+    19.87
+  ],
+  "dur": 2.94,
+  "check": {
+    "asr": "or maybe to the great uncle of Leaf the Skillful.",
+    "ok": true
+  }
+}

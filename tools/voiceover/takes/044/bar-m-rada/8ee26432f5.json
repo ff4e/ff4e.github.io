@@ -1,0 +1,26 @@
+{
+  "take": "8ee26432f5",
+  "line": "bar-m-rada",
+  "scene": "creatures-b",
+  "recipe": "27d3af77d245",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 494583,
+  "tagged": "[fondly] I think I'm growing to like them.",
+  "createdAt": "2026-12-06T23:34:05.210Z",
+  "cut": [
+    0,
+    2.19
+  ],
+  "dur": 2.2,
+  "check": {
+    "asr": "I think I'm growing to like them.",
+    "ok": true
+  }
+}

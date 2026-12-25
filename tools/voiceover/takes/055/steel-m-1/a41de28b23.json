@@ -1,0 +1,26 @@
+{
+  "take": "a41de28b23",
+  "line": "steel-m-1",
+  "scene": "quiet-b",
+  "recipe": "3cf8f4bdbf38",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 135172,
+  "tagged": "[nervously] Boy is it quiet...",
+  "createdAt": "2026-12-07T11:54:02.776Z",
+  "cut": [
+    0,
+    2.32
+  ],
+  "dur": 2.26,
+  "check": {
+    "asr": "Boy is it quiet",
+    "ok": true
+  }
+}

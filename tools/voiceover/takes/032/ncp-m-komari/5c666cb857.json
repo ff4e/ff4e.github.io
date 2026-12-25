@@ -1,0 +1,26 @@
+{
+  "take": "5c666cb857",
+  "line": "ncp-m-komari",
+  "scene": "coral-pun",
+  "recipe": "be5e94d70e49",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 596803,
+  "tagged": "[complaining] There are so many carols here...",
+  "createdAt": "2026-12-06T21:33:12.619Z",
+  "cut": [
+    0,
+    2.49
+  ],
+  "dur": 2.45,
+  "check": {
+    "asr": "There are so many carols here!",
+    "ok": true
+  }
+}

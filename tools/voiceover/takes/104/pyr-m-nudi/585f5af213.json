@@ -1,0 +1,26 @@
+{
+  "take": "585f5af213",
+  "line": "pyr-m-nudi",
+  "scene": "pyr-m-nudi",
+  "recipe": "29dcac803f6b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 829273,
+  "tagged": "[amused] Look, that woman seems bored!",
+  "createdAt": "2026-12-18T16:46:28.187Z",
+  "cut": [
+    0,
+    3.04
+  ],
+  "dur": 2.88,
+  "check": {
+    "asr": "Look, that woman seems bored.",
+    "ok": true
+  }
+}

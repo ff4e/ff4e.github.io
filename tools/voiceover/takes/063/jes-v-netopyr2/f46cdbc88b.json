@@ -1,0 +1,26 @@
+{
+  "take": "f46cdbc88b",
+  "line": "jes-v-netopyr2",
+  "scene": "bat-what-b",
+  "recipe": "ba8b65e04769",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 509214,
+  "tagged": "[dryly] It's a plain stalagmite.",
+  "createdAt": "2026-12-07T13:17:39.050Z",
+  "cut": [
+    0,
+    2.16
+  ],
+  "dur": 2.12,
+  "check": {
+    "asr": "It's a plain stalagmite.",
+    "ok": true
+  }
+}

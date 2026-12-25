@@ -190,7 +190,8 @@ function prog(s: Script): void {
     } else {
       switch (v[R.main_aktivni]) {
         case R.ibudik:
-          if (s.random(100) === 1) {
+          // Deviation: the original (and FFNG) also asks during the pre-ring countdown.
+          if (s.random(100) === 1 && s.playing(50)) {
             v[R.main_nemam] = 200 + s.random(200);
             s.addv(1, 'bat-v-vyp');
           }

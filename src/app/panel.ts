@@ -24,6 +24,7 @@ import {
   type OptionsState,
   type PanelState,
 } from '../render/hud.js';
+import { OBLUNDO, undoInk } from '../render/panelUndo.js';
 import { aiPanel, ensureAiPanel } from './art.js';
 import { audio } from './audioEngine.js';
 import { feedbar, helpClose, panelCanvas, panelCol, panelCtx } from './dom.js';
@@ -37,6 +38,9 @@ import { toggleTouchOptions, touchOptionsOpen } from './touchOptions.js';
 import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } from './optionsLayout.js';
 import { touchUi } from './touchButtons.js';
 import { panelLight } from './panelLight.js';
+import { undoAvailable } from './undo.js';
+import { panelInWindow, panelWindowCss } from './panelWindow.js';
+import { panelCollapsed, panelShown, slidePanelColumn } from './panelToggle.js';
 import type { VolumeBus } from '../core/settings.js';
 import { ui, O_NORMAL, O_OPTIONS, O_SC_DOWN, O_SC_UP, PANEL_SCROLL_MS, SCMAX, SCMIN, helpScreens } from './screenState.js';
 
@@ -91,6 +95,9 @@ export function panelState(): PanelState {
     load: p === 13 ? SVITICI : host.saveExists() ? ORANZOVY : SEDY,
     abort: p === 14 ? SVITICI : ORANZOVY,
     restart: p === 15 ? SVITICI : ORANZOVY,
+    // The port's button: grey with nothing to take back, as the touch bar's Undo is
+    // (buttonAvailability.ts), and for the same reason not with canUndo's at-rest gate.
+    undo: p === OBLUNDO ? SVITICI : undoAvailable() ? ORANZOVY : SEDY,
     pressedDir,
   };
 }
@@ -100,6 +107,7 @@ export function optionsState(): OptionsState {
   return {
     volume: { ...settings.volume },
     subtitles: settings.subtitles,
+    voices: settings.voices,
     helpActive: ui.helpOpen,
     scrollFrame: ui.ostav === O_SC_UP || ui.ostav === O_SC_DOWN ? ui.scroll : -1,
   };
@@ -222,7 +230,8 @@ export function drawPanel(): void {
   // touch overlay — on a phone scaled to fill it, and cut in two in landscape
   // (`optionsLayout.ts`). The column is moved into that dialog, so it never takes width
   // away from the room or floats over Help.
-  const visible = (ui.screen === 'room' || asMapOverlay || asTouchOverlay) &&
+  // ...and beside a room whose player hid it (panelToggle.ts).
+  const visible = ((ui.screen === 'room' && !panelCollapsed()) || asMapOverlay || asTouchOverlay) &&
     !ui.helpOpen && (!touchUi() || asTouchOverlay);
   // Hide the COLUMN, not just the canvas inside it. `display: none` takes an element
   // out of the flex row entirely, and with it the row's gap; hiding only the canvas
@@ -238,7 +247,8 @@ export function drawPanel(): void {
   // Written through a guard like every other DOM touch in this function: drawPanel runs
   // per frame, and an unconditional assignment here would be the one line in it that
   // does style work on an idle room.
-  const wantBar = !(visible && ui.ostav === O_OPTIONS);
+  // Not in the desktop app's panel window, which is the panel's own shape with no room under it.
+  const wantBar = !(visible && ui.ostav === O_OPTIONS) || panelInWindow();
   if (feedbar && feedbar.hidden !== wantBar) feedbar.hidden = wantBar;
   // Float the panel over the map when opened from the Options corner; otherwise
   // it sits statically beside the play area (its normal in-room position). The COLUMN
@@ -283,13 +293,18 @@ export function drawPanel(): void {
   let paint: () => void;
   if (ui.ostav === O_NORMAL) {
     const st = panelState();
-    sig = `n|${st.velka}|${st.mala}|${st.space}|${st.save}|${st.load}|${st.abort}|${st.restart}|${st.pressedDir}`;
+    sig = `n|${st.velka}|${st.mala}|${st.space}|${st.save}|${st.load}|${st.abort}|${st.restart}|${st.undo}|${st.pressedDir}`;
     paint = ai
       ? () => ai.drawPanel(ctx, st)
-      : () => ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(composePanel(ui.panel!.images, st), ui.panel!.palette)), PANEL_W, PANEL_H), 0, 0);
+      : () => {
+          const { images, palette } = ui.panel!;
+          const indexed = composePanel(images, st);
+          undoInk(indexed, images, palette);
+          ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(indexed, palette)), PANEL_W, PANEL_H), 0, 0);
+        };
   } else {
     const st = optionsState();
-    sig = `o|${st.volume.effect}|${st.volume.voice}|${st.volume.music}|${st.subtitles}|${st.helpActive ? 1 : 0}|${st.scrollFrame}`;
+    sig = `o|${st.volume.effect}|${st.volume.voice}|${st.volume.music}|${st.subtitles}|${st.voices}|${st.helpActive ? 1 : 0}|${st.scrollFrame}`;
     paint = ai
       ? () => ai.drawOptions(ctx, st)
       : () => ctx.putImageData(new ImageData(new Uint8ClampedArray(panelToRgba(composeOptions(ui.panel!.images, ui.panel!.cudl, st), ui.panel!.palette)), PANEL_W, PANEL_H), 0, 0);
@@ -306,13 +321,15 @@ export function drawPanel(): void {
   // Fixed panel size at the stage scale — constant across all rooms (no longer
   // tracks the room height, so it stops resizing room-to-room). Only touch the DOM
   // when it actually changes (a resize), so idle frames do no style work.
-  const touchCss = asTouchOverlay ? touchFaceCss(layout) : null;
-  const panelW = touchCss ? touchCss.w : stage.panelW;
-  const panelH = touchCss ? touchCss.h : stage.panelH;
+  // Sized by its container when it has one of its own: the touch dialog, or the desktop panel window.
+  const ownCss = asTouchOverlay ? touchFaceCss(layout) : panelWindowCss();
+  const panelW = ownCss ? ownCss.w : stage.panelW;
+  const panelH = ownCss ? ownCss.h : stage.panelH;
   const pw = `${Math.round(panelW)}px`;
   const ph = `${Math.round(panelH)}px`;
   if (panelCanvas.style.width !== pw) panelCanvas.style.width = pw;
   if (panelCanvas.style.height !== ph) panelCanvas.style.height = ph;
+  slidePanelColumn(ui.screen === 'room' && !ownCss ? panelShown() : 1, Math.round(panelW));
   // The ai panel composites at ×4 into a 620×1580 store shown at ~145px wide, so
   // without this it is point-sampled and loses the detail it was upscaled for.
   const pFilter = scalingFilterFor(panelCanvas.width, Math.round(panelW));

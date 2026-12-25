@@ -1,0 +1,26 @@
+{
+  "take": "f0728e0ea5",
+  "line": "vrak-v-knihy2",
+  "scene": "toss-a",
+  "recipe": "6d3e80724b09",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 970899,
+  "tagged": "Goldilocks and the Three Lobsters.",
+  "createdAt": "2026-11-22T00:33:40.001Z",
+  "cut": [
+    7.74,
+    10.07
+  ],
+  "dur": 2.13,
+  "check": {
+    "asr": "Goldilocks and the Three Lobsters.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "5056037de5",
+  "line": "kos-v-koste1",
+  "scene": "koste1",
+  "recipe": "8de4b05b9e41",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 34400,
+  "tagged": "[politely] Could you please hand me that broom?",
+  "createdAt": "2026-11-22T00:37:47.623Z",
+  "cut": [
+    0,
+    2
+  ],
+  "dur": 1.86,
+  "check": {
+    "asr": "Could you please hand me that broom?",
+    "ok": true
+  }
+}

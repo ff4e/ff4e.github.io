@@ -1,0 +1,26 @@
+{
+  "take": "f77efc3f59",
+  "line": "poh-v-ukol",
+  "scene": "edge",
+  "recipe": "9e4e2d0e7912",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 876863,
+  "tagged": "[patiently] Our goal in this level is to get that cage out, with the animal inside.",
+  "createdAt": "2026-12-07T12:02:18.393Z",
+  "cut": [
+    0,
+    4.8
+  ],
+  "dur": 4.82,
+  "check": {
+    "asr": "Our goal in this level is to get that cage out with the animal inside.",
+    "ok": true
+  }
+}

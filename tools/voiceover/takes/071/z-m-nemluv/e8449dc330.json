@@ -1,0 +1,26 @@
+{
+  "take": "e8449dc330",
+  "line": "z-m-nemluv",
+  "scene": "home-b",
+  "recipe": "728964ae8881",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 834584,
+  "tagged": "[resentfully] Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+  "createdAt": "2026-12-07T13:40:21.228Z",
+  "cut": [
+    0,
+    5.66
+  ],
+  "dur": 5.64,
+  "check": {
+    "asr": "Don't mention the boss to me. He sits in his cozy office while we do all the dirty work.",
+    "ok": true
+  }
+}

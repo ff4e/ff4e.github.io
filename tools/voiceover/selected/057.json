@@ -1,0 +1,200 @@
+{
+  "bank-m-bojim": {
+    "take": "f5fcbf223d",
+    "recipe": "3da56b4ba77a",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-fuj": {
+    "take": "a28b47e272",
+    "recipe": "697933c9d4b0",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-hlavakolem": {
+    "take": "3ad914bb28",
+    "recipe": "e9678acfb4bf",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-jejda": {
+    "take": "c026b6c36e",
+    "recipe": "14e4cafe6a67",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-kouka": {
+    "take": "a28b47e272",
+    "recipe": "f0ca5e9efe0b",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-labolator1": {
+    "take": "fb5c98a5c7",
+    "recipe": "96ffd42069e3",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-labolator2": {
+    "take": "097ac17bca",
+    "recipe": "8f52399de64e",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-labolator3": {
+    "take": "d952e165f0",
+    "recipe": "327a4b7397a9",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-mrtvolka": {
+    "take": "3451548d69",
+    "recipe": "8062018c4c54",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-nerus": {
+    "take": "8177f1ca00",
+    "recipe": "83fe7ba6939e",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-nervozni": {
+    "take": "596bf27210",
+    "recipe": "436d3de311b4",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-nesetkala": {
+    "take": "620b6cc0e7",
+    "recipe": "2b8414f743d4",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-ocicka": {
+    "take": "f5fcbf223d",
+    "recipe": "dfbfe72f7e6c",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-organismy": {
+    "take": "9a6279edc0",
+    "recipe": "b8b413df3075",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-prehnal1": {
+    "take": "b6c95f2e3c",
+    "recipe": "2a23607d039d",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-prehnal2": {
+    "take": "3451548d69",
+    "recipe": "f5ed35867c68",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-prohlednout": {
+    "take": "ae3096da00",
+    "recipe": "18b34250ad94",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-rozbila": {
+    "take": "992c0095d6",
+    "recipe": "6f9b831c7b34",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-tvorove": {
+    "take": "4807b8c7d0",
+    "recipe": "b906f654775c",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-m-zkumavka": {
+    "take": "5a9638ac21",
+    "recipe": "6b336d6ea543",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-flaska": {
+    "take": "992c0095d6",
+    "recipe": "8267132c56ca",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-jeste": {
+    "take": "54b4ea8599",
+    "recipe": "f24945cb71a4",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-mnozeni": {
+    "take": "620b6cc0e7",
+    "recipe": "2db55a9d735c",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-nahazet": {
+    "take": "54b4ea8599",
+    "recipe": "4d4e6b9bfea0",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-neproplavu1": {
+    "take": "8972707b8f",
+    "recipe": "e750b2545817",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-neproplavu2": {
+    "take": "8972707b8f",
+    "recipe": "cae0bfe20156",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-pokusy1": {
+    "take": "fb5c98a5c7",
+    "recipe": "6a4e109bfbfe",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-pokusy2": {
+    "take": "097ac17bca",
+    "recipe": "3e89c2162941",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-pomoc": {
+    "take": "f5fcbf223d",
+    "recipe": "566da9b84b46",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-potvory": {
+    "take": "d0c9432a22",
+    "recipe": "6ac2092da7b8",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-vypad1": {
+    "take": "f4bc183e7c",
+    "recipe": "61254514953d",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-vypad2": {
+    "take": "ae3096da00",
+    "recipe": "f3dc8c8c3564",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  },
+  "bank-v-zije": {
+    "take": "8177f1ca00",
+    "recipe": "2ff7b943a851",
+    "auto": true,
+    "approved": "2026-12-07T20:50:43.623Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f5fcbf223d",
+  "line": "bank-m-ocicka",
+  "scene": "door",
+  "recipe": "dfbfe72f7e6c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 932526,
+  "tagged": "[wondering] Why does it have three eyes?",
+  "createdAt": "2026-12-07T11:59:12.849Z",
+  "cut": [
+    3.55,
+    5.93
+  ],
+  "dur": 2.22,
+  "check": {
+    "asr": "Why does it have three eyes?",
+    "ok": true
+  }
+}

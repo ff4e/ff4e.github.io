@@ -1,22 +1,29 @@
 /**
- * Web analytics (platform layer).
- *
- * Cloudflare Web Analytics: a cookieless, privacy-friendly beacon (page views +
- * RUM performance) that works on GitHub Pages with no consent banner. It is loaded
- * ONLY in a production build and ONLY when a beacon token is supplied at build time
- * via `VITE_CF_BEACON_TOKEN`, so dev runs and token-less builds send nothing.
- *
- * This lives in the platform layer, never in engine/game logic: a non-web target
- * (console/desktop) simply doesn't call it, or provides its own implementation.
- * Custom in-game event telemetry (rooms reached, completions) is intentionally NOT
- * here — that is a deferred, separate beacon per the release plan.
+ * Play statistics (platform layer): one message when the game opens and one per room visit,
+ * to our own Cloudflare Worker. When anything is sent at all, and what it may say about the
+ * visitor, is in `stats.ts`.
  */
-export function initAnalytics(): void {
-  const token = import.meta.env.VITE_CF_BEACON_TOKEN;
-  if (!import.meta.env.PROD || !token) return;
-  const s = document.createElement('script');
-  s.defer = true;
-  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-  s.setAttribute('data-cf-beacon', JSON.stringify({ token }));
-  document.head.appendChild(s);
+import type { VisitReport } from '../core/roomVisit.js';
+import type { VisitEvent } from '../core/statsEvents.js';
+import { reportPage } from './stats.js';
+
+export function initAnalytics(
+  onVisit: (sink: (seq: number, report: VisitReport) => void) => void,
+  snapshotVisit: () => void,
+): void {
+  const stats = reportPage('game');
+  if (!stats) return;
+  let last = '';
+  onVisit((seq, report) => {
+    const event: VisitEvent = { type: 'visit', session: stats.session, seq, ...report };
+    // Leaving a page fires both events below, with nothing new in the second.
+    const key = JSON.stringify(event);
+    if (key === last) return;
+    last = key;
+    stats.send(event);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) snapshotVisit();
+  });
+  window.addEventListener('pagehide', snapshotVisit);
 }

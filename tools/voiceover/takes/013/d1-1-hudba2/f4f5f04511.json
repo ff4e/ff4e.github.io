@@ -1,0 +1,26 @@
+{
+  "take": "f4f5f04511",
+  "line": "d1-1-hudba2",
+  "scene": "stop-c",
+  "recipe": "ac9f1d7788a3",
+  "model": "eleven_v4",
+  "speaker": "band-keys",
+  "voiceVersion": 2,
+  "voiceId": "G1OZEDVGnLTdsBKjKCo6",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700311,
+  "tagged": "[exasperated] The music stopped again!",
+  "createdAt": "2026-12-04T21:04:31.988Z",
+  "cut": [
+    0,
+    2.19
+  ],
+  "dur": 2.19,
+  "check": {
+    "asr": "The music stopped again!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "35be28ec5f",
+  "line": "disk-m-ukol",
+  "scene": "intro-b",
+  "recipe": "61b07f827c28",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 708682,
+  "tagged": "[matter-of-factly] Our goal is to push out that disk.",
+  "createdAt": "2026-12-07T13:37:54.019Z",
+  "cut": [
+    10.18,
+    12.64
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Our goal is to push out that disc.",
+    "ok": true
+  }
+}

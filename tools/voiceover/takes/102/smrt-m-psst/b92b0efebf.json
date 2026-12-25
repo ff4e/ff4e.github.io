@@ -1,0 +1,26 @@
+{
+  "take": "b92b0efebf",
+  "line": "smrt-m-psst",
+  "scene": "smrt-m-psst",
+  "recipe": "d920e84df1d3",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 404480,
+  "tagged": "[whispering, scolding] Shhh, children might be playing this game!",
+  "createdAt": "2026-12-18T16:39:25.984Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 3.05,
+  "check": {
+    "asr": "Shhh, children might be playing this game.",
+    "ok": true
+  }
+}

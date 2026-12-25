@@ -1,0 +1,134 @@
+{
+  "poh-m-dobre": {
+    "take": "98ea5f0d87",
+    "recipe": "14c6b6c541ce",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-dobryden0": {
+    "take": "251e823423",
+    "recipe": "acf95a7aa908",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-dobryden1": {
+    "take": "251e823423",
+    "recipe": "12b53c87cbec",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-motor": {
+    "take": "61807128b9",
+    "recipe": "de1cd727a132",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-pohadali": {
+    "take": "734241e9e2",
+    "recipe": "60a3683cd5e2",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-princip": {
+    "take": "af69941fe1",
+    "recipe": "0f51dbed020b",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-projekt": {
+    "take": "da9e3c2ce3",
+    "recipe": "7f2324574714",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-reaktor": {
+    "take": "61807128b9",
+    "recipe": "a1dbbdac2b6f",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-sest": {
+    "take": "98ea5f0d87",
+    "recipe": "f54ca8f49eaa",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-sestra": {
+    "take": "734241e9e2",
+    "recipe": "8fdcb8059efc",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-m-tosnadne": {
+    "take": "239bb60a44",
+    "recipe": "06e80a99ac86",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-automat": {
+    "take": "61807128b9",
+    "recipe": "cf8dc1f3c2a0",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-biosila": {
+    "take": "239bb60a44",
+    "recipe": "ca8a25bf43d9",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-forma": {
+    "take": "af69941fe1",
+    "recipe": "5e63ac833580",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-klec": {
+    "take": "98ea5f0d87",
+    "recipe": "389f7a8dd08a",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-neuveri": {
+    "take": "da9e3c2ce3",
+    "recipe": "bcbcf68d6fc6",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-pomoct": {
+    "take": "af69941fe1",
+    "recipe": "da93a59a959e",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-setkani": {
+    "take": "734241e9e2",
+    "recipe": "f517a59d4f52",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-takhle": {
+    "take": "239bb60a44",
+    "recipe": "9cdeaa349d21",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-tocit": {
+    "take": "61807128b9",
+    "recipe": "fce4bbbeefc9",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-ukol": {
+    "take": "f77efc3f59",
+    "recipe": "9e4e2d0e7912",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  },
+  "poh-v-zarizeni": {
+    "take": "98ea5f0d87",
+    "recipe": "55c8d510a1ce",
+    "auto": true,
+    "approved": "2026-12-07T20:51:03.256Z"
+  }
+}

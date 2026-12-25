@@ -1,0 +1,26 @@
+{
+  "take": "31769a1430",
+  "line": "ob-v-nelekl",
+  "scene": "o-halo",
+  "recipe": "69ce254ca340",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 755556,
+  "tagged": "[teasing] Did you flinch?",
+  "createdAt": "2026-12-18T16:44:55.986Z",
+  "cut": [
+    1.05,
+    2.71
+  ],
+  "dur": 1.48,
+  "check": {
+    "asr": "Did you flinch?",
+    "ok": true
+  }
+}

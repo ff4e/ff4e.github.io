@@ -1,0 +1,26 @@
+{
+  "take": "db6fa80ae0",
+  "line": "map-m-sneci",
+  "scene": "snails",
+  "recipe": "3f4e8be3a01f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 771187,
+  "tagged": "[musing] We'd need more of these snails.",
+  "createdAt": "2026-12-07T11:46:55.379Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.56,
+  "check": {
+    "asr": "We'd need more of these snails.",
+    "ok": true
+  }
+}

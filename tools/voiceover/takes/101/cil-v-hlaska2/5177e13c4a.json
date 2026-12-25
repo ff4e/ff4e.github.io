@@ -1,0 +1,26 @@
+{
+  "take": "5177e13c4a",
+  "line": "cil-v-hlaska2",
+  "scene": "cil-v-hlaska2",
+  "recipe": "a0ee349acf98",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 117416,
+  "tagged": "[earnestly] The Agency relies upon us. We must not fail.",
+  "createdAt": "2026-12-18T16:39:13.373Z",
+  "cut": [
+    0,
+    3.6
+  ],
+  "dur": 3.71,
+  "check": {
+    "asr": "The agency relies upon us. We must not fail.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "ae712acfe7",
+  "line": "pt1-m-vylezt0",
+  "scene": "chase-a",
+  "recipe": "76937fabb34b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 261287,
+  "tagged": "[a little worried] Do you think they could get out of this boat?",
+  "createdAt": "2026-12-04T14:06:18.410Z",
+  "cut": [
+    0,
+    2.49
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Do you think they could get out of this boat?",
+    "ok": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "cil-m-hlaska0": {
+    "take": "aaa5725c3e",
+    "recipe": "f5baa63ca731",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-m-hlaska1": {
+    "take": "e5e33b021d",
+    "recipe": "a7da5cd543d2",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-m-hlaska2": {
+    "take": "52b1fd446e",
+    "recipe": "1b9aeca427d2",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-m-hlaska3": {
+    "take": "a25d9472c1",
+    "recipe": "7ca8c7adecca",
+    "approved": "2026-12-18T16:56:19.325Z"
+  },
+  "cil-v-hlaska0": {
+    "take": "b1ec549ad5",
+    "recipe": "f872d4e0f71a",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-v-hlaska1": {
+    "take": "aff85bb0fe",
+    "recipe": "b2849be138b1",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-v-hlaska2": {
+    "take": "5177e13c4a",
+    "recipe": "a0ee349acf98",
+    "auto": true,
+    "approved": "2026-12-18T16:56:16.165Z"
+  },
+  "cil-v-hlaska3": {
+    "take": "44dd32f468",
+    "recipe": "9fce4368c7cd",
+    "approved": "2026-12-18T16:55:24.159Z"
+  }
+}

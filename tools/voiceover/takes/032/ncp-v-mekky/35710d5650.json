@@ -1,0 +1,26 @@
+{
+  "take": "35710d5650",
+  "line": "ncp-v-mekky",
+  "scene": "coral",
+  "recipe": "89dca979ee04",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 21884,
+  "tagged": "[surprised] Oh my, this is a soft coral.",
+  "createdAt": "2026-12-06T21:33:17.598Z",
+  "cut": [
+    3.45,
+    6.4
+  ],
+  "dur": 2.69,
+  "check": {
+    "asr": "Oh my, this is a soft coral.",
+    "ok": true
+  }
+}

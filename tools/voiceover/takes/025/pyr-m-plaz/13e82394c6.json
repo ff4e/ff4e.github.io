@@ -1,0 +1,26 @@
+{
+  "take": "13e82394c6",
+  "line": "pyr-m-plaz",
+  "scene": "worm",
+  "recipe": "e7c80d55e186",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 159959,
+  "tagged": "[uneasily] What's that crawling over there?",
+  "createdAt": "2026-12-06T20:08:11.647Z",
+  "cut": [
+    0,
+    2.38
+  ],
+  "dur": 2.47,
+  "check": {
+    "asr": "What's that crawling over there?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "1abc8c9a76",
+  "line": "pap-m-ocel",
+  "scene": "steel",
+  "recipe": "9290f836d0f7",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 892954,
+  "tagged": "[uneasily] There are too many steel structures here.",
+  "createdAt": "2026-12-07T11:50:54.357Z",
+  "cut": [
+    0,
+    3.14
+  ],
+  "dur": 3.09,
+  "check": {
+    "asr": "There are too many steel structures here.",
+    "ok": true
+  }
+}

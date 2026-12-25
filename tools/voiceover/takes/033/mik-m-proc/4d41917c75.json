@@ -1,0 +1,26 @@
+{
+  "take": "4d41917c75",
+  "line": "mik-m-proc",
+  "scene": "eyes",
+  "recipe": "2b8042cc080a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 728371,
+  "tagged": "[playfully] White fish, why do you have such big eyes?",
+  "createdAt": "2026-12-06T21:34:48.836Z",
+  "cut": [
+    0,
+    3.42
+  ],
+  "dur": 3.34,
+  "check": {
+    "asr": "Whitefish, why do you have such big eyes?",
+    "ok": true
+  }
+}

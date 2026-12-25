@@ -1,0 +1,26 @@
+{
+  "take": "de393f47cf",
+  "line": "help20",
+  "scene": "demo-5",
+  "recipe": "34cacd9d033f",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 175343,
+  "tagged": "[matter-of-fact] We can also swim freely under an object we're holding and pass it to the other fish.",
+  "createdAt": "2026-12-06T19:54:17.209Z",
+  "cut": [
+    15.18,
+    20.24
+  ],
+  "dur": 4.7,
+  "check": {
+    "asr": "We can also swim freely under an object we're holding and pass it to the other fish.",
+    "ok": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "room": 14,
+  "name": "LETADLO",
+  "lines": {
+    "let-m-divna": {
+      "speaker": "small",
+      "cz": "Co je to za divnou loď?",
+      "text": "What's that strange-looking ship?",
+      "tagged": "What's that strange-looking ship?",
+      "czSec": 1.97,
+      "note": "Czech: narrow range (z -1.4), plain question: no tag",
+      "gainDb": 2
+    },
+    "let-v-vrak0": {
+      "speaker": "big",
+      "cz": "To je vrak dopravního letadla LC-10 Lemura.",
+      "text": "This is the wreck of an LC-10 Lemura airliner.",
+      "tagged": "[matter-of-fact] This is the wreck of an LC-10 Lemura airliner.",
+      "czSec": 4.23,
+      "note": "Czech: loud (z +1.4), highish: the expert's matter-of-fact identification"
+    },
+    "let-v-vrak1": {
+      "speaker": "big",
+      "cz": "To je vrak dopravního letadla Atlantobus.",
+      "text": "This is the wreck of an Atlantobus airliner.",
+      "tagged": "[matter-of-fact] This is the wreck of an Atlantobus airliner.",
+      "czSec": 3.52,
+      "note": "Czech: fast (z +1.3), highish: matter-of-fact"
+    },
+    "let-v-vrak2": {
+      "speaker": "big",
+      "cz": "To je vrak dopravního letadla Poseidon 737.",
+      "text": "This is the wreck of a Poseidon 737 airliner.",
+      "tagged": "[matter-of-fact] This is the wreck of a Poseidon 737 airliner.",
+      "czSec": 4.55,
+      "note": "Czech: slow (z -1.4), highish: matter-of-fact"
+    },
+    "let-v-oko": {
+      "speaker": "big",
+      "cz": "Vidíš to oko? Němý svědek tragédie... Někdo v důvěře usedl do letadla - a zůstalo z něho jen skleněné oko.",
+      "text": "Can you see that eye? The silent witness to the tragedy... Somebody trusted this airplane - and the glass eye is all that's left of him.",
+      "tagged": "[solemnly] Can you see that eye? The silent witness to the tragedy... Somebody trusted this airplane - and the glass eye is all that's left of him.",
+      "czSec": 9.06,
+      "note": "Czech: low (z -1.2), quiet, narrow range, two pauses: mock-solemn"
+    },
+    "let-m-oko": {
+      "speaker": "small",
+      "cz": "To není skleněné oko, ale gyroskop. Aspoň v této místnosti.",
+      "text": "This is not a glass eye but a gyroscope. At least in this level.",
+      "tagged": "[unimpressed] This is not a glass eye but a gyroscope. At least in this level.",
+      "czSec": 5.83,
+      "note": "Czech: loud (z +1.4), fast, a long pause before the last sentence: deflating his melodrama"
+    },
+    "let-m-sedadlo": {
+      "speaker": "small",
+      "cz": "Sedadla. Proč jsou tu všude sedadla?",
+      "text": "Seats. Why are there so many seats here?",
+      "tagged": "[puzzled] Seats. Why are there so many seats here?",
+      "czSec": 3.72,
+      "note": "Czech: high (z +1.4), quiet, a pause after Sedadla: puzzled",
+      "gainDb": 2
+    },
+    "let-v-budrada": {
+      "speaker": "big",
+      "cz": "Buď ráda. Jak by ses jinak dostala ven?",
+      "text": "Be thankful. How else would you get out?",
+      "tagged": "[dryly] Be thankful. How else would you get out?",
+      "czSec": 3.84,
+      "note": "Czech: low (z -1.2), quiet, wide range (z +1.6): dry"
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro-a",
+      "lines": [
+        "let-m-divna",
+        "let-v-vrak0"
+      ],
+      "delays": [
+        35,
+        10
+      ],
+      "source": "src/rooms/letadlo.ts — intro: adddel(10 * attempt) after the first, addm(20+random(30), divna) (100% on the first attempt, then less), addv(random(10)+5, vrak + random(3), not the previous room's pick)"
+    },
+    {
+      "id": "intro-b",
+      "lines": [
+        "let-m-divna",
+        "let-v-vrak1"
+      ],
+      "delays": [
+        35,
+        10
+      ],
+      "source": "src/rooms/letadlo.ts — intro: the second plane name"
+    },
+    {
+      "id": "intro-c",
+      "lines": [
+        "let-m-divna",
+        "let-v-vrak2"
+      ],
+      "delays": [
+        35,
+        10
+      ],
+      "source": "src/rooms/letadlo.ts — intro: the third plane name"
+    },
+    {
+      "id": "eye",
+      "lines": [
+        "let-v-oko",
+        "let-m-oko"
+      ],
+      "delays": [
+        15,
+        5
+      ],
+      "source": "src/rooms/letadlo.ts — the eye porthole remark (1% per tick): addv(random(30), oko), addm(5, oko)"
+    },
+    {
+      "id": "seats",
+      "lines": [
+        "let-m-sedadlo",
+        "let-v-budrada"
+      ],
+      "delays": [
+        0,
+        12
+      ],
+      "source": "src/rooms/letadlo.ts — the small fish pushing a seat (1%): addm(0, sedadlo), the first time (or 30%) addv(5+random(15), budrada)"
+    }
+  ]
+}

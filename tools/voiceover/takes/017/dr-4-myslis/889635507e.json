@@ -1,0 +1,27 @@
+{
+  "take": "889635507e",
+  "line": "dr-4-myslis",
+  "scene": "beard-3",
+  "recipe": "b115f7ecc291",
+  "model": "eleven_v4",
+  "speaker": "viking-youngster",
+  "voiceVersion": 2,
+  "voiceId": "WKlapyPAsurxKdfUOohs",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 58129,
+  "tagged": "[hesitantly] D-d-do you think that a b-b-beard would suit me b-b-better?",
+  "createdAt": "2026-12-04T21:05:37.208Z",
+  "cut": [
+    0,
+    4.79
+  ],
+  "dur": 4.81,
+  "check": {
+    "asr": "Do you think that a beard would suit me better?",
+    "ok": true,
+    "reason": "not checked: a stutter (Whisper drops it)"
+  }
+}

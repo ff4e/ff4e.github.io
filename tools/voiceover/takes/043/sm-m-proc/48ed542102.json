@@ -1,0 +1,26 @@
+{
+  "take": "48ed542102",
+  "line": "sm-m-proc",
+  "scene": "vanity",
+  "recipe": "e9ec25e4b5f8",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 871431,
+  "tagged": "[flatly] Why?",
+  "createdAt": "2026-12-06T23:31:55.137Z",
+  "cut": [
+    3.76,
+    4.75
+  ],
+  "dur": 0.84,
+  "check": {
+    "asr": "Why?",
+    "ok": true
+  }
+}

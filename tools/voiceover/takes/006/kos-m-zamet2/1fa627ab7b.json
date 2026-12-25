@@ -1,0 +1,26 @@
+{
+  "take": "1fa627ab7b",
+  "line": "kos-m-zamet2",
+  "scene": "sweep-2",
+  "recipe": "530f02508c52",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 593265,
+  "tagged": "[a little impatient] Just sweep it down and we'll be out of here.",
+  "createdAt": "2026-11-22T00:37:55.614Z",
+  "cut": [
+    0,
+    2.42
+  ],
+  "dur": 2.53,
+  "check": {
+    "asr": "Just sweep it down and we'll be out of here.",
+    "ok": true
+  }
+}

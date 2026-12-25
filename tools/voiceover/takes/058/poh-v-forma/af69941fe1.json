@@ -1,0 +1,26 @@
+{
+  "take": "af69941fe1",
+  "line": "poh-v-forma",
+  "scene": "life-form",
+  "recipe": "5e63ac833580",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 839597,
+  "tagged": "[intrigued] Look, there's some strange life form over there. Shall we try to make contact?",
+  "createdAt": "2026-12-07T12:02:01.775Z",
+  "cut": [
+    0,
+    5.19
+  ],
+  "dur": 5.1,
+  "check": {
+    "asr": "Look, there's some strange life form over there. Shall we try to make contact?",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f7ae647c54",
+  "line": "gr-m-vsechny0",
+  "scene": "right",
+  "recipe": "24bfd1426718",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 528605,
+  "tagged": "[grudgingly] Hmm... It seems you were right. We'll take them all.",
+  "createdAt": "2026-12-07T13:19:17.750Z",
+  "cut": [
+    0,
+    4.4
+  ],
+  "dur": 4.39,
+  "check": {
+    "asr": "Hmm, it seems you were right. We'll take them all.",
+    "ok": true
+  }
+}

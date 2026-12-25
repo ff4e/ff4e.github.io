@@ -1,0 +1,26 @@
+{
+  "take": "8cf85e3a9b",
+  "line": "d1-1-hudba0",
+  "scene": "stop-a",
+  "recipe": "666ab863cf43",
+  "model": "eleven_v4",
+  "speaker": "band-keys",
+  "voiceVersion": 2,
+  "voiceId": "G1OZEDVGnLTdsBKjKCo6",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 109694,
+  "tagged": "[glumly] The music's gone!",
+  "createdAt": "2026-12-06T19:58:56.985Z",
+  "cut": [
+    0,
+    1.87
+  ],
+  "dur": 1.9,
+  "check": {
+    "asr": "The music's gone!",
+    "ok": true
+  }
+}

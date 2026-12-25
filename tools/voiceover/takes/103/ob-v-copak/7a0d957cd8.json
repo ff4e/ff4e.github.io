@@ -1,0 +1,26 @@
+{
+  "take": "7a0d957cd8",
+  "line": "ob-v-copak",
+  "scene": "m-ach",
+  "recipe": "ecee0518d927",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 725331,
+  "tagged": "[gently] What happened?",
+  "createdAt": "2026-12-18T16:46:17.457Z",
+  "cut": [
+    2.07,
+    3.32
+  ],
+  "dur": 1.08,
+  "check": {
+    "asr": "What happened?",
+    "ok": true
+  }
+}

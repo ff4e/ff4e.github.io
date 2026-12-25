@@ -1,7 +1,9 @@
 import { browserPlayOverridden, isBrowserPlayPaused } from './platform/browserAvailability.js';
 import { isNativeHost } from './platform/nativeHost.js';
+import { reportPage } from './platform/stats.js';
 
 if (isBrowserPlayPaused(navigator, location.protocol) && !browserPlayOverridden()) {
+  reportPage('redirect'); // here, while the linking site is still known
   location.replace('/about.html#browser');
 } else {
   const aboutLink = document.getElementById('about-link');

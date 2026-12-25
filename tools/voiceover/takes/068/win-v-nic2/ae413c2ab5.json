@@ -1,0 +1,26 @@
+{
+  "take": "ae413c2ab5",
+  "line": "win-v-nic2",
+  "scene": "original-b",
+  "recipe": "ba49bcc7beee",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979910,
+  "tagged": "[mournfully] No music...",
+  "createdAt": "2026-12-07T13:25:49.522Z",
+  "cut": [
+    3.29,
+    4.7
+  ],
+  "dur": 1.32,
+  "check": {
+    "asr": "No music.",
+    "ok": true
+  }
+}

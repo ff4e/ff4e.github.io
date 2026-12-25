@@ -1,0 +1,26 @@
+{
+  "take": "5183d9d878",
+  "line": "bl-v-zvlastni1",
+  "scene": "intro-b",
+  "recipe": "e9c5764f54b0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 216022,
+  "tagged": "[thoughtfully] This is a very unusual room.",
+  "createdAt": "2026-12-06T21:30:17.445Z",
+  "cut": [
+    0,
+    2.72
+  ],
+  "dur": 2.78,
+  "check": {
+    "asr": "This is a very unusual room.",
+    "ok": true
+  }
+}

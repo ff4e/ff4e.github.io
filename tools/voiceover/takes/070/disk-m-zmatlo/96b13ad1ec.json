@@ -1,0 +1,26 @@
+{
+  "take": "96b13ad1ec",
+  "line": "disk-m-zmatlo",
+  "scene": "confuse",
+  "recipe": "7645f18b2417",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 369005,
+  "tagged": "[suspiciously] What if there is no plan on this floppy? What if it's only here to confuse us?",
+  "createdAt": "2026-12-07T13:38:24.855Z",
+  "cut": [
+    0,
+    5.3
+  ],
+  "dur": 5.26,
+  "check": {
+    "asr": "What if there is no plan on this floppy? What if it's only here to confuse us?",
+    "ok": true
+  }
+}

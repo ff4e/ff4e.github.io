@@ -1,0 +1,26 @@
+{
+  "take": "d0c9432a22",
+  "line": "bank-v-potvory",
+  "scene": "creatures-a",
+  "recipe": "6ac2092da7b8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 434394,
+  "tagged": "[astonished] There are an incredible number of different creatures here!",
+  "createdAt": "2026-12-07T11:59:17.459Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.34,
+  "check": {
+    "asr": "There are an incredible number of different creatures here!",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a65854d6c3",
+  "line": "kuch-m-objev1",
+  "scene": "intro-b",
+  "recipe": "d19cc8322054",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 525662,
+  "tagged": "[cheerfully] Well, we've found the ship's kitchen.",
+  "createdAt": "2026-12-06T23:44:45.348Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Well, we've found the ship's kitchen!",
+    "ok": true
+  }
+}

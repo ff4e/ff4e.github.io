@@ -1,0 +1,26 @@
+{
+  "take": "cf6c70c697",
+  "line": "sm-m-kramy1",
+  "scene": "junk-b",
+  "recipe": "6e388048951d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 301133,
+  "tagged": "[wryly] This must be the wreck of a junk shop.",
+  "createdAt": "2026-12-06T23:31:14.557Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "This must be the wreck of a junk shop.",
+    "ok": true
+  }
+}

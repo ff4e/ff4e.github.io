@@ -1,0 +1,26 @@
+{
+  "take": "8fc24c4b09",
+  "line": "bar-v-pld",
+  "scene": "pld",
+  "recipe": "119e7df3a13b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 293850,
+  "tagged": "[disgusted] Look at that pld. It always looks the same, yet it grows more and more repulsive.",
+  "createdAt": "2026-12-06T23:34:36.648Z",
+  "cut": [
+    0,
+    6.91
+  ],
+  "dur": 6.85,
+  "check": {
+    "asr": "Look at that PLD! It always looks the same, yet it grows more and more repulsive.",
+    "ok": true
+  }
+}

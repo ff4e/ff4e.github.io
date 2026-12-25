@@ -1,0 +1,26 @@
+{
+  "take": "3593f043c6",
+  "line": "pra-v-valec",
+  "scene": "book",
+  "recipe": "ddedd64b6f33",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27545,
+  "tagged": "[explaining] So that it will catch that steel cylinder when I push it.",
+  "createdAt": "2026-11-21T22:05:31.011Z",
+  "cut": [
+    4.9,
+    8
+  ],
+  "dur": 2.96,
+  "check": {
+    "asr": "so that it will catch that steel cylinder when I push it.",
+    "ok": true
+  }
+}

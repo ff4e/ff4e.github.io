@@ -1,0 +1,26 @@
+{
+  "take": "8e7bb53033",
+  "line": "bot-m-zivy",
+  "scene": "alive",
+  "recipe": "1d5cf9c78f38",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 692453,
+  "tagged": "[amazed] Is it alive or is it some kind of spell?",
+  "createdAt": "2026-12-07T13:08:52.185Z",
+  "cut": [
+    0,
+    3.44
+  ],
+  "dur": 3.39,
+  "check": {
+    "asr": "Is it alive? Or is it some kind of spell?",
+    "ok": true
+  }
+}

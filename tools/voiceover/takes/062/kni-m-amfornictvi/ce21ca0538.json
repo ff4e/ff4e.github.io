@@ -1,0 +1,26 @@
+{
+  "take": "ce21ca0538",
+  "line": "kni-m-amfornictvi",
+  "scene": "pottery",
+  "recipe": "ebc60e30fdbf",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 277942,
+  "tagged": "[smugly] No, it should be amphoraware.",
+  "createdAt": "2026-12-07T13:14:54.074Z",
+  "cut": [
+    5.26,
+    8.24
+  ],
+  "dur": 2.88,
+  "check": {
+    "asr": "No, it should be M4Aware.",
+    "ok": true
+  }
+}

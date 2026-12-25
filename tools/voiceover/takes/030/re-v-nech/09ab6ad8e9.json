@@ -1,0 +1,26 @@
+{
+  "take": "09ab6ad8e9",
+  "line": "re-v-nech",
+  "scene": "useful-b",
+  "recipe": "ad7d7bdb5c68",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 408386,
+  "tagged": "[sternly] Leave that crab alone.",
+  "createdAt": "2026-12-06T21:29:07.611Z",
+  "cut": [
+    2.45,
+    4.22
+  ],
+  "dur": 1.72,
+  "check": {
+    "asr": "Leave that crab alone.",
+    "ok": true
+  }
+}

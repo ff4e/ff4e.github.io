@@ -1,0 +1,26 @@
+{
+  "take": "fb4ca72609",
+  "line": "jed-m-perly0",
+  "scene": "intro-c",
+  "recipe": "c741be488872",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 498003,
+  "tagged": "[awed] So many pearls.",
+  "createdAt": "2026-12-06T21:40:30.867Z",
+  "cut": [
+    0,
+    2.27
+  ],
+  "dur": 2.29,
+  "check": {
+    "asr": "So many pearls.",
+    "ok": true
+  }
+}

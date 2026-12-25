@@ -1,0 +1,26 @@
+{
+  "take": "28382a0c44",
+  "line": "puc-v-fuska2",
+  "scene": "done",
+  "recipe": "7787711a0647",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 916684,
+  "tagged": "[relieved] It was a lot of work.",
+  "createdAt": "2026-12-06T23:27:34.595Z",
+  "cut": [
+    0,
+    1.98
+  ],
+  "dur": 2.02,
+  "check": {
+    "asr": "It was a lot of work.",
+    "ok": true
+  }
+}

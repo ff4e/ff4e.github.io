@@ -1,0 +1,26 @@
+{
+  "take": "d21b4fb354",
+  "line": "wc-v-zmatek",
+  "scene": "david",
+  "recipe": "d56599a1ede8",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 896298,
+  "tagged": "[dryly] You've got it all wrong.",
+  "createdAt": "2026-11-22T00:42:23.621Z",
+  "cut": [
+    14.35,
+    16.16
+  ],
+  "dur": 1.75,
+  "check": {
+    "asr": "You've got it all wrong.",
+    "ok": true
+  }
+}

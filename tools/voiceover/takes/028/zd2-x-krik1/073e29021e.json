@@ -1,0 +1,26 @@
+{
+  "take": "073e29021e",
+  "line": "zd2-x-krik1",
+  "scene": "old-man-moved",
+  "recipe": "b68ebcfb11fc",
+  "model": "eleven_v4",
+  "speaker": "elevator-old-man",
+  "voiceVersion": 1,
+  "voiceId": "Y6q39dKIuW2Xbj9PvGhD",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 207546,
+  "tagged": "[shrieking] Help!",
+  "createdAt": "2026-12-04T23:46:41.468Z",
+  "cut": [
+    1.42,
+    3.38
+  ],
+  "dur": 1.93,
+  "check": {
+    "asr": "AHHH! HELP!",
+    "ok": true
+  }
+}

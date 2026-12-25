@@ -39,7 +39,7 @@ const AUDIO_SEAMS = new Set([...SEAMED].filter((n) => n.startsWith('audio-')).ma
 const REAL = new Set([
   'aiFilter', 'cutscenePlay', 'fishFrame', 'frameClock', 'gameState', 'initQuiet', 'keyTables', 'layout', 'logicTick',
   'movement', 'paintClock', 'panelLight', 'persist', 'phoneUndoFocus', 'replayMode', 'roomActionEvent',
-  'roomGates', 'roomLoad', 'saveMigration', 'screenState', 'showmodeHolds', 'solveMode', 'undo',
+  'roomGates', 'roomLoad', 'saveMigration', 'screenState', 'showmodeHolds', 'solveMode', 'undo', 'visitLog', 'voiceSwitch',
 ]);
 
 /**

@@ -1,0 +1,26 @@
+{
+  "take": "5134a6f19a",
+  "line": "sv-m-pravdepodob",
+  "scene": "tank-b",
+  "recipe": "579a92d36d25",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 405406,
+  "tagged": "[grudgingly] Sounds likely.",
+  "createdAt": "2026-12-06T20:01:42.560Z",
+  "cut": [
+    2.85,
+    5.12
+  ],
+  "dur": 2.29,
+  "check": {
+    "asr": "Sounds likely.",
+    "ok": true
+  }
+}

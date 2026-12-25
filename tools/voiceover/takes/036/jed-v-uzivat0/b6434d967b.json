@@ -1,0 +1,26 @@
+{
+  "take": "b6434d967b",
+  "line": "jed-v-uzivat0",
+  "scene": "slacking-a",
+  "recipe": "7e96ab938b9b",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 320472,
+  "tagged": "[innocently] Didn't you say that you like pearls?",
+  "createdAt": "2026-12-06T21:40:36.395Z",
+  "cut": [
+    4.08,
+    6.48
+  ],
+  "dur": 2,
+  "check": {
+    "asr": "Didn't you say that you like pearls?",
+    "ok": true
+  }
+}

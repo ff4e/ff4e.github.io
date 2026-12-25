@@ -1,0 +1,26 @@
+{
+  "take": "ccfdd31390",
+  "line": "pt1-v-valec",
+  "scene": "glass",
+  "recipe": "80fb160be85c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294620,
+  "tagged": "[doubtful] You want to support that steel tube with a glass?",
+  "createdAt": "2026-12-04T14:06:32.174Z",
+  "cut": [
+    0,
+    3.08
+  ],
+  "dur": 3.07,
+  "check": {
+    "asr": "You want to support that steel tube with a glass?",
+    "ok": true
+  }
+}

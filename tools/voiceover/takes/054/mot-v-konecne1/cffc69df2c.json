@@ -1,0 +1,26 @@
+{
+  "take": "cffc69df2c",
+  "line": "mot-v-konecne1",
+  "scene": "off-small",
+  "recipe": "c68ffc000346",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 149952,
+  "tagged": "[quietly] What a relief.",
+  "createdAt": "2026-12-07T11:53:20.105Z",
+  "cut": [
+    1.38,
+    3.04
+  ],
+  "dur": 1.41,
+  "check": {
+    "asr": "What a relief.",
+    "ok": true
+  }
+}

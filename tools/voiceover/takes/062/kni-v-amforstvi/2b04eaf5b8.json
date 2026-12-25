@@ -1,0 +1,26 @@
+{
+  "take": "2b04eaf5b8",
+  "line": "kni-v-amforstvi",
+  "scene": "pottery",
+  "recipe": "26eff2e0b2a1",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 277944,
+  "tagged": "[pedantically] You mean an amphory warehouse.",
+  "createdAt": "2026-12-07T13:15:04.964Z",
+  "cut": [
+    2.76,
+    5.3
+  ],
+  "dur": 2.46,
+  "check": {
+    "asr": "You mean an amphory warehouse.",
+    "ok": true
+  }
+}

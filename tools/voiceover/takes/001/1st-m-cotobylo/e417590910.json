@@ -1,0 +1,26 @@
+{
+  "take": "e417590910",
+  "line": "1st-m-cotobylo",
+  "scene": "intro@1st-m-cotobylo",
+  "recipe": "095e731ebb27",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 876759,
+  "tagged": "[startled] What was that?",
+  "createdAt": "2026-11-21T23:38:44.335Z",
+  "cut": [
+    0,
+    1.41
+  ],
+  "dur": 1.25,
+  "check": {
+    "asr": "What was that?",
+    "ok": true
+  }
+}

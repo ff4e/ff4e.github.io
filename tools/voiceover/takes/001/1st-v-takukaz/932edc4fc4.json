@@ -1,0 +1,27 @@
+{
+  "take": "932edc4fc4",
+  "line": "1st-v-takukaz",
+  "scene": "cylinder",
+  "recipe": "da0f21190b9c",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 2002,
+  "tagged": "[casual, unhurried, quietly confident] No problem...",
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "cut": [
+    7.78,
+    9.18
+  ],
+  "dur": 1.07,
+  "check": {
+    "asr": "No problem.",
+    "ok": true
+  },
+  "source": "Eleven v4 pilot 2026-11-21"
+}

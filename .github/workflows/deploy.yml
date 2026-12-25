@@ -1,14 +1,12 @@
 # Deploy the public Web build to GitHub Pages.
 #
 # Runs when a version tag (v*) is pushed, and on demand (workflow_dispatch).
-# Builds the Vite site, stages the runtime assets from public/ into dist/ (vite is
+# Builds the Vite site, builds the English voice packages from tools/voiceover/takes,
+# stages the runtime assets from public/ into dist/ (vite is
 # configured with copyPublicDir:false), then publishes dist/ to GitHub Pages.
 #
 # Requires (set once, by a maintainer):
 #   - Settings → Pages → Build and deployment → Source = "GitHub Actions".
-#   - Optional secret CF_BEACON_TOKEN — the Cloudflare Web Analytics beacon token;
-#     when present it is baked into the build (VITE_CF_BEACON_TOKEN), otherwise the
-#     beacon is simply omitted.
 #
 # Release flow: bump package.json version, commit to main, then tag and push:
 #   git tag v1.0.0 && git push origin v1.0.0
@@ -42,8 +40,18 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # Baked in at build time; empty when the secret is unset -> no beacon.
-          VITE_CF_BEACON_TOKEN: ${{ secrets.CF_BEACON_TOKEN }}
+          # Where the website reports page and room visits (stats/), and its Cloudflare Web
+          # Analytics token (public: every page carries it). Only here: the app builds have neither.
+          VITE_STATS_URL: https://stats.fishfillets.net
+          VITE_CF_BEACON_TOKEN: 7220bdd8ed4945b697727c6ea3730671
+      # The English voice-over (the Voices option) is built from the committed takes in
+      # tools/voiceover/takes into public/data/Sound/en/, never committed itself.
+      # ffmpeg is the only tool it needs.
+      - name: Build the English voice packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npm run build:voices-en > /tmp/voices-en.log || { cat /tmp/voices-en.log; exit 1; }
+          ls public/data/Sound/en/*.ffs2 | wc -l
       - name: Stage assets into dist/
         run: node tools/stage-pages-assets.mjs
       - uses: actions/configure-pages@v5

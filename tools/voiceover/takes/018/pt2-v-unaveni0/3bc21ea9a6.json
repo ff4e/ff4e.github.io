@@ -1,0 +1,26 @@
+{
+  "take": "3bc21ea9a6",
+  "line": "pt2-v-unaveni0",
+  "scene": "picnic-a",
+  "recipe": "58fc2a1eea52",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 113553,
+  "tagged": "[deadpan] I think those party-goers are a little tired and emotional.",
+  "createdAt": "2026-12-06T20:02:43.838Z",
+  "cut": [
+    2.72,
+    6.37
+  ],
+  "dur": 3.41,
+  "check": {
+    "asr": "I think those party goers are a little tired and emotional.",
+    "ok": true
+  }
+}

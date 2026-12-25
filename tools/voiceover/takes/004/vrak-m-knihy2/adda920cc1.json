@@ -1,0 +1,26 @@
+{
+  "take": "adda920cc1",
+  "line": "vrak-m-knihy2",
+  "scene": "keep-a",
+  "recipe": "b9d7aa08745c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 434072,
+  "tagged": "Memories of the future.",
+  "createdAt": "2026-11-22T00:33:26.313Z",
+  "cut": [
+    10.73,
+    12.48
+  ],
+  "dur": 1.57,
+  "check": {
+    "asr": "Memories of the future.",
+    "ok": true
+  }
+}

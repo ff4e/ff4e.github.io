@@ -1,0 +1,26 @@
+{
+  "take": "03549523d3",
+  "line": "vrak-m-cteni1",
+  "scene": "cteni1",
+  "recipe": "c8bd7a8f87fb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 595897,
+  "tagged": "[cheekily] If you worked out instead of reading nonsense, you'd fit in there.",
+  "createdAt": "2026-12-06T19:56:23.981Z",
+  "cut": [
+    0,
+    4.08
+  ],
+  "dur": 3.96,
+  "check": {
+    "asr": "If you worked out instead of reading nonsense, you'd fit in there.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "3b88cf1c88",
+  "line": "re-v-obejit",
+  "scene": "useful-a",
+  "recipe": "1974e210020e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 621958,
+  "tagged": "[firmly] Let's try to do without that nervous crab.",
+  "createdAt": "2026-12-06T21:29:03.006Z",
+  "cut": [
+    2.15,
+    5.04
+  ],
+  "dur": 2.64,
+  "check": {
+    "asr": "Let's try to do without that nervous crab.",
+    "ok": true
+  }
+}

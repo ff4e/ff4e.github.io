@@ -1,0 +1,26 @@
+{
+  "take": "497bc76d3b",
+  "line": "uts-v-projet0",
+  "scene": "cave-in",
+  "recipe": "1a57a348ef80",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 505911,
+  "tagged": "I can't go through this cave-in, we have to find another exit.",
+  "createdAt": "2026-11-22T00:39:22.434Z",
+  "cut": [
+    3.8,
+    7.52
+  ],
+  "dur": 3.61,
+  "check": {
+    "asr": "I can't go through this cave-in. We have to find another exit.",
+    "ok": true
+  }
+}

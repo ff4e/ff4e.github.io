@@ -1,0 +1,26 @@
+{
+  "take": "f07be771c8",
+  "line": "ch-m-odpoved1",
+  "scene": "robodog-b",
+  "recipe": "82c7a679e814",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 123427,
+  "tagged": "[eagerly] Including the murder of John Lennon and the Tunguska meteor.",
+  "createdAt": "2026-12-07T11:56:18.488Z",
+  "cut": [
+    2.18,
+    6.16
+  ],
+  "dur": 4.08,
+  "check": {
+    "asr": "including the murder of John Lennon and the Tunguska meteor.",
+    "ok": true
+  }
+}

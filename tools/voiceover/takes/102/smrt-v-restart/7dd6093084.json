@@ -1,0 +1,26 @@
+{
+  "take": "7dd6093084",
+  "line": "smrt-v-restart",
+  "scene": "smrt-v-restart",
+  "recipe": "579913f4bdf7",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 153408,
+  "tagged": "[cheerfully] Fortunately, we can restart the level.",
+  "createdAt": "2026-12-18T16:41:37.214Z",
+  "cut": [
+    0,
+    2.64
+  ],
+  "dur": 2.54,
+  "check": {
+    "asr": "Fortunately, we can restart the level.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "39ac083e87",
+  "line": "bar-m-noha",
+  "scene": "foot",
+  "recipe": "65cfeb7b4751",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 693945,
+  "tagged": "[indignantly] That foot is not only repulsive but also shameless. Just look at it.",
+  "createdAt": "2026-12-06T23:34:31.169Z",
+  "cut": [
+    0,
+    5.12
+  ],
+  "dur": 5.02,
+  "check": {
+    "asr": "That foot is not only repulsive, but also shameless. Just look at it!",
+    "ok": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "zd1-m-cesta": {
+    "take": "01d817e612",
+    "recipe": "61efdc4c84ca",
+    "approved": "2026-12-06T21:00:40.066Z"
+  },
+  "zd1-m-dolu": {
+    "take": "5d72721158",
+    "recipe": "fadba0458079",
+    "approved": "2026-12-06T21:00:05.458Z"
+  },
+  "zd1-m-last": {
+    "take": "6cc6f38c84",
+    "recipe": "6e7f9ae9bd92",
+    "approved": "2026-12-06T21:00:08.424Z"
+  },
+  "zd1-m-poved": {
+    "take": "bccbbe658a",
+    "recipe": "625aac810ea9",
+    "approved": "2026-12-06T21:00:20.366Z"
+  },
+  "zd1-m-slap": {
+    "take": "0b06cb8d0c",
+    "recipe": "9662bf8a4c49",
+    "approved": "2026-12-06T21:00:49.805Z"
+  },
+  "zd1-m-stejne": {
+    "take": "a140ca90f3",
+    "recipe": "fc3163dc90af",
+    "approved": "2026-12-06T21:00:36.417Z"
+  },
+  "zd1-m-tlac": {
+    "take": "e1cfe17ba0",
+    "recipe": "78085aee8882",
+    "approved": "2026-12-06T21:00:01.449Z"
+  },
+  "zd1-v-civil": {
+    "take": "e1cfe17ba0",
+    "recipe": "44e47eca68f8",
+    "approved": "2026-12-06T20:59:57.410Z"
+  },
+  "zd1-v-krecek": {
+    "take": "0b06cb8d0c",
+    "recipe": "ed7cc688fbb9",
+    "approved": "2026-12-06T21:00:44.141Z"
+  },
+  "zd1-v-lebka": {
+    "take": "a140ca90f3",
+    "recipe": "6d7f5e639dc1",
+    "approved": "2026-12-06T21:00:31.116Z"
+  },
+  "zd1-v-styd": {
+    "take": "6b14016f5a",
+    "recipe": "f497ed048afa",
+    "approved": "2026-12-06T21:00:27.459Z"
+  },
+  "zd1-v-talis": {
+    "take": "b0fbe9096c",
+    "recipe": "90b81a26bce9",
+    "approved": "2026-12-06T21:00:16.214Z"
+  },
+  "zd1-x-huhu1": {
+    "take": "5ab2da8df8",
+    "recipe": "ac5a6700863e",
+    "approved": "2026-12-06T21:01:02.624Z"
+  },
+  "zd1-x-huhu2": {
+    "take": "5ab2da8df8",
+    "recipe": "9d5c19aa05f8",
+    "approved": "2026-12-06T21:01:16.762Z"
+  },
+  "zd1-x-huhu3": {
+    "take": "5ab2da8df8",
+    "recipe": "355a0a427d5d",
+    "approved": "2026-12-06T21:01:29.033Z"
+  },
+  "zd1-x-huhu4": {
+    "take": "5bc28b8f48",
+    "recipe": "c9e4c7cbb7c2",
+    "approved": "2026-12-06T21:01:39.971Z"
+  },
+  "zd1-x-huhu5": {
+    "take": "5bc28b8f48",
+    "recipe": "4f252b4f051d",
+    "approved": "2026-12-06T21:01:45.221Z"
+  },
+  "zd1-x-huhu6": {
+    "take": "5bc28b8f48",
+    "recipe": "d5ef6816df6f",
+    "approved": "2026-12-06T21:01:57.374Z"
+  }
+}

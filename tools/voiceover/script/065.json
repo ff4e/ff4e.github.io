@@ -1,0 +1,205 @@
+{
+  "room": 65,
+  "name": "TETRIS",
+  "lines": {
+    "tet-m-vypadala": {
+      "speaker": "small",
+      "cz": "Tak takhle vypadala nejúspěšnější hra všech dob.",
+      "text": "So this is what the most successful game of all time looked like.",
+      "tagged": "[in mock awe] So this is what the most successful game of all time looked like.",
+      "czSec": 3.49,
+      "note": "Czech: wide: mock awe"
+    },
+    "tet-v-ucta": {
+      "speaker": "big",
+      "cz": "Jenom úcta k její památce mi brání v tom, abych řekl, jak to vypadá...",
+      "text": "Only deep respect for its memory prevents me from saying what it looks like...",
+      "tagged": "[solemnly] Only deep respect for its memory prevents me from saying what it looks like...",
+      "czSec": 4.57,
+      "note": "Czech: low (z -1.8), quiet (z -1.8): mock solemn"
+    },
+    "tet-m-usudek": {
+      "speaker": "small",
+      "cz": "Ale každý si může udělat úsudek sám.",
+      "text": "But everybody can judge for themselves.",
+      "tagged": "[pointedly] But everybody can judge for themselves.",
+      "czSec": 2.69,
+      "note": "Czech: very quick (z +1.8): pointed"
+    },
+    "tet-v-myslim": {
+      "speaker": "big",
+      "cz": "Víš, co si myslím?",
+      "text": "You know what I think?",
+      "tagged": "[conspiratorially] You know what I think?",
+      "czSec": 1.89,
+      "note": "Czech: high (z +1.3), wide (z +1.3), slow (z -2.1): conspiratorial"
+    },
+    "tet-m-ano": {
+      "speaker": "small",
+      "cz": "Ano?",
+      "text": "Well?",
+      "tagged": "[warily] Well?",
+      "czSec": 1.26,
+      "note": "Czech: low (z -1.2), narrow, quiet (z -1.8), slow: wary",
+      "gainDb": 2
+    },
+    "tet-v-lepsi": {
+      "speaker": "big",
+      "cz": "Dokázali bychom udělat lepší tetris, než je tahle místnost.",
+      "text": "I think we could make a better Tetris game than this.",
+      "tagged": "[confidently] I think we could make a better Tetris game than this.",
+      "czSec": 3.54,
+      "note": "Czech: high, quick (z +1.4): confident"
+    },
+    "tet-m-jaklepsi": {
+      "speaker": "small",
+      "cz": "Jak lepší?",
+      "text": "What do you mean, better?",
+      "tagged": "[skeptically] What do you mean, better?",
+      "czSec": 1.46,
+      "note": "Czech: very wide (z +2.2), quiet, slow: skeptical"
+    },
+    "tet-v-hybat": {
+      "speaker": "big",
+      "cz": "No, přinejmenším tak, aby se tam dalo hýbat kostkou nejen doprava.",
+      "text": "For one thing, you could move the pieces left as well as right.",
+      "tagged": "[emphatically] For one thing, you could move the pieces left as well as right.",
+      "czSec": 4.85,
+      "note": "Czech: wide (z +1.4), loud (z +1.4): emphatic"
+    },
+    "tet-m-predmety": {
+      "speaker": "small",
+      "cz": "Pravda je, že tu máme spoustu vhodných předmětů.",
+      "text": "True, we've got plenty of suitable objects here.",
+      "tagged": "[matter-of-factly] True, we've got plenty of suitable objects here.",
+      "czSec": 3.63,
+      "note": "Czech: narrow, loud: matter-of-fact"
+    },
+    "tet-v-uprava": {
+      "speaker": "big",
+      "cz": "Myslím, že by stačila jen malá úprava kódu, aby si hráč mohl vychutnat trochu originálního tetrisu.",
+      "text": "I think a little patch to the code would let the player enjoy some original Tetris.",
+      "tagged": "[seriously] I think a little patch to the code would let the player enjoy some original Tetris.",
+      "czSec": 6.66,
+      "note": "Czech: low, narrow (z -1.4), loud: serious"
+    },
+    "tet-m-program": {
+      "speaker": "small",
+      "cz": "Tak to zkus naprogramovat.",
+      "text": "Okay, try to program it.",
+      "tagged": "[daring] Okay, try to program it.",
+      "czSec": 2.14,
+      "note": "Czech: very high (z +2.3): a dare"
+    },
+    "tet-m-pozor": {
+      "speaker": "small",
+      "cz": "Dej si pozor, ať nám něco neuděláš.",
+      "text": "Be careful not to hurt us.",
+      "tagged": "[nervously] Be careful not to hurt us.",
+      "czSec": 3.2,
+      "note": "Czech: loud (z +1.2): nervous",
+      "gainDb": 4
+    },
+    "tet-v-hotovo": {
+      "speaker": "big",
+      "cz": "A je to hotovo. Napiš XTETRIS a můžeš se dát do toho. Ovládej to šipkama nebo numerickou klávesnicí.",
+      "text": "Okay, I'm done. Type XTETRIS and you can get to it. Control the pieces with the arrow keys or the numpad.",
+      "tagged": "[proudly] Okay, I'm done. Type XTETRIS and you can get to it. Control the pieces with the arrow keys or the numpad.",
+      "czSec": 8.1,
+      "note": "To the player. Czech: two pauses: proud"
+    },
+    "tet-v-kostky": {
+      "speaker": "big",
+      "cz": "Asi tam budeme muset ty kostky naskládat úsporněji.",
+      "text": "We'll probably have to stack the pieces more efficiently.",
+      "tagged": "[thoughtfully] We'll probably have to stack the pieces more efficiently.",
+      "czSec": 3.78,
+      "note": "Czech: narrow (z -1.1): thoughtful"
+    },
+    "tet-m-lepe": {
+      "speaker": "small",
+      "cz": "Hmmm... měla jsem to tam naskládat nějak lépe.",
+      "text": "Hmm... I should have arranged it better.",
+      "tagged": "[ruefully] Hmm... I should have arranged it better.",
+      "czSec": 3.45,
+      "note": "Czech: loud (z +1.2): rueful",
+      "gainDb": 2
+    }
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "lines": [
+        "tet-m-vypadala",
+        "tet-v-ucta",
+        "tet-m-usudek"
+      ],
+      "delays": [
+        25,
+        5,
+        9
+      ],
+      "source": "src/rooms/tetris.ts — zacatek: addm(9+random(35), vypadala), addv(5, ucta), addm(9, usudek) (attempts < 5 or 50%)"
+    },
+    {
+      "id": "idea-a",
+      "lines": [
+        "tet-v-myslim",
+        "tet-m-ano",
+        "tet-v-lepsi",
+        "tet-m-jaklepsi",
+        "tet-v-hybat"
+      ],
+      "delays": [
+        9,
+        9,
+        9,
+        16,
+        6
+      ],
+      "source": "src/rooms/tetris.ts — pocitadlo: addv(9, myslim), addm(9, ano) (50%), addv(9, lepsi), addm(16, jaklepsi), addv(6, hybat) (50%)"
+    },
+    {
+      "id": "idea-b",
+      "lines": [
+        "tet-v-hybat",
+        "tet-m-predmety",
+        "tet-v-uprava",
+        "tet-m-program"
+      ],
+      "delays": [
+        6,
+        16,
+        16,
+        6
+      ],
+      "source": "src/rooms/tetris.ts — addm(16, predmety) (70%), addv(16, uprava), addm(6, program) (hybat repeated for context)"
+    },
+    {
+      "id": "idea-c",
+      "lines": [
+        "tet-m-program",
+        "tet-m-pozor",
+        "tet-v-hotovo"
+      ],
+      "delays": [
+        6,
+        60,
+        60
+      ],
+      "source": "src/rooms/tetris.ts — addm(60, pozor) (50%), addv(60, hotovo) (program repeated for context)"
+    },
+    {
+      "id": "stack",
+      "lines": [
+        "tet-v-kostky",
+        "tet-m-lepe"
+      ],
+      "delays": [
+        9,
+        18
+      ],
+      "source": "src/rooms/tetris.ts — pieces stacked too high: addv(9, kostky), addm(15+random(7), lepe)"
+    }
+  ]
+}

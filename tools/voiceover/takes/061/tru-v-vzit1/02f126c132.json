@@ -1,0 +1,26 @@
+{
+  "take": "02f126c132",
+  "line": "tru-v-vzit1",
+  "scene": "take",
+  "recipe": "d485c5ebbfc0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 317357,
+  "tagged": "[sternly] Don't forget our mission.",
+  "createdAt": "2026-12-07T13:12:48.965Z",
+  "cut": [
+    10.22,
+    11.89
+  ],
+  "dur": 1.44,
+  "check": {
+    "asr": "Don't forget our mission.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "a9a4e813dc",
+  "line": "bat-v-zved0",
+  "scene": "ring-a",
+  "recipe": "e7d74723c2a4",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 625047,
+  "tagged": "Shouldn't I pick it up?",
+  "createdAt": "2026-12-06T19:59:57.974Z",
+  "cut": [
+    2.2,
+    3.68
+  ],
+  "dur": 1.4,
+  "check": {
+    "asr": "Shouldn't I pick it up?",
+    "ok": true
+  }
+}

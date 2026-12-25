@@ -1,0 +1,26 @@
+{
+  "take": "338df322a5",
+  "line": "tet-v-hotovo",
+  "scene": "idea-c",
+  "recipe": "8af67ad9f8f2",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 597111,
+  "tagged": "[proudly] Okay, I'm done. Type XTETRIS and you can get to it. Control the pieces with the arrow keys or the numpad.",
+  "createdAt": "2026-12-07T13:20:45.808Z",
+  "cut": [
+    4.2,
+    12.64
+  ],
+  "dur": 8.4,
+  "check": {
+    "asr": "Okay, I'm done. Type X-T-E-T-R-I-S and you can get to it. Control the pieces with the arrow keys or the numpad.",
+    "ok": true
+  }
+}

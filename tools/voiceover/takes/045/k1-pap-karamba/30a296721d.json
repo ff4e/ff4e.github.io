@@ -1,0 +1,27 @@
+{
+  "take": "30a296721d",
+  "line": "k1-pap-karamba",
+  "scene": "parrot-death",
+  "recipe": "0595fd8671f3",
+  "model": "eleven_v4",
+  "speaker": "silver-parrot",
+  "voiceVersion": 1,
+  "voiceId": "FQaznowPxvBJG1YbHWwv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 863442,
+  "tagged": "[squawks] Ay... caramba!!!",
+  "createdAt": "2026-12-18T16:13:34.359Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.11,
+  "check": {
+    "asr": "Ruck! Aye, caramba!",
+    "ok": true,
+    "reason": "not checked: Spanish (caramba)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "f4f5f04511",
+  "line": "d1-3-brb2",
+  "scene": "stop-c",
+  "recipe": "4c67833b6c17",
+  "model": "eleven_v4",
+  "speaker": "band-whistler",
+  "voiceVersion": 3,
+  "voiceId": "14wWPIFMpknCn6zxCXrp",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700311,
+  "tagged": "[groaning] Oh, no!",
+  "createdAt": "2026-12-04T21:04:31.988Z",
+  "cut": [
+    4.11,
+    6.58
+  ],
+  "dur": 2.49,
+  "check": {
+    "asr": "Oh no!",
+    "ok": true
+  }
+}

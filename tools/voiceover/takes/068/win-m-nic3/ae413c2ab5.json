@@ -1,0 +1,26 @@
+{
+  "take": "ae413c2ab5",
+  "line": "win-m-nic3",
+  "scene": "original-b",
+  "recipe": "314a377880e1",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 979910,
+  "tagged": "[dryly] Only a beep from time to time...",
+  "createdAt": "2026-12-07T13:25:49.522Z",
+  "cut": [
+    4.7,
+    7
+  ],
+  "dur": 2.21,
+  "check": {
+    "asr": "only a beep from time to time.",
+    "ok": true
+  }
+}

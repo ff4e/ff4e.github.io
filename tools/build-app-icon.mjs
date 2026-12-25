@@ -44,7 +44,9 @@
 // Usage: `node tools/build-app-icon.mjs`
 //
 // The Apple TV's icon and Top Shelf are the same emblem (`native/tvos/make-art.mjs` imports
-// `emblem` and `MARK_DEF` from here; importing this module builds nothing).
+// `emblem` and `MARK_DEF` from here; importing this module builds nothing), and so are the
+// Android launcher icon and launch screen (`tools/build-android-icons.mjs`, which takes the
+// sea from `SEA_DEF` too).
 import { chromium } from 'playwright';
 import { realpathSync, writeFileSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
@@ -161,7 +163,7 @@ export const MARK_DEF = `
     <stop offset="100%" stop-color="${MARK[2]}"/>
   </linearGradient>`;
 
-const SEA_DEF = (seaR, seaY) => `
+export const SEA_DEF = (seaR, seaY) => `
   <radialGradient id="sea" cx="50%" cy="${seaY}%" r="${seaR}%">
     <stop offset="0%" stop-color="#0f2138"/>
     <stop offset="60%" stop-color="#081426"/>
@@ -203,7 +205,7 @@ const iconDoc = (side, emblemSize, seaR, seaY) =>
 //
 // 420 puts the ring about 139 pt across on that phone (435 px * 874 / 2732), a third of the
 // screen's short side, either way up.
-const SPLASH_BG = '#101018'; // index.html: `body { background: #101018 }`
+export const SPLASH_BG = '#101018'; // index.html: `body { background: #101018 }`
 
 const splashDoc = (side) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${side} ${side}">

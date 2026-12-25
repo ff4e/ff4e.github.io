@@ -1,0 +1,189 @@
+{
+  "room": 60,
+  "name": "ZAVAL",
+  "lines": {
+    "zav-v-sto": {
+      "speaker": "big",
+      "cz": "Povšimni si, že tato místnost obsahuje sto devět předmětů!",
+      "text": "Please note that this level contains one hundred and nine objects!",
+      "tagged": "[proudly] Please note that this level contains one hundred and nine objects!",
+      "czSec": 4.34,
+      "note": "Czech: quickish: a proud announcement"
+    },
+    "zav-v-trpyt": {
+      "speaker": "big",
+      "cz": "A všechny se krásně třpytí.",
+      "text": "And all of them gleam beautifully.",
+      "tagged": "[softly] And all of them gleam beautifully.",
+      "czSec": 2.55,
+      "note": "Czech: high, narrow, quiet (z -1.4), slow (z -1.7): admiring, soft",
+      "gainDb": 3
+    },
+    "zav-m-pohnout": {
+      "speaker": "small",
+      "cz": "Povšimni si toho, že se nemůžu pohnout.",
+      "text": "Please note that I can't move a fin here.",
+      "tagged": "[indignantly] Please note that I can't move a fin here.",
+      "czSec": 3.95,
+      "note": "Mocking the big fish's 'please note'. Czech: high, very wide (z +2.2), loud: indignant"
+    },
+    "zav-m-krasa": {
+      "speaker": "small",
+      "cz": "To je ale krása! Všechno se tu třpytí...",
+      "text": "It's beautiful! Everything here sparkles...",
+      "tagged": "[in awe] It's beautiful! Everything here sparkles...",
+      "czSec": 4.74,
+      "note": "Czech: slow (z -1.5), a pause: in awe",
+      "gainDb": 2
+    },
+    "zav-v-venku": {
+      "speaker": "big",
+      "cz": "Ještě krásnější to bude, až budeme venku.",
+      "text": "It'll be much nicer when we get out.",
+      "tagged": "[dryly] It'll be much nicer when we get out.",
+      "czSec": 3.31,
+      "note": "Czech: narrow (z -1.3), loud, quick (z +1.4): dry"
+    },
+    "zav-v-zaval": {
+      "speaker": "big",
+      "cz": "To je ale nebezpečný zával. Máme štěstí, že jsme zůstaly naživu.",
+      "text": "This is a very dangerous cave-in. We are lucky we stayed alive.",
+      "tagged": "[gravely] This is a very dangerous cave-in. We are lucky we stayed alive.",
+      "czSec": 5.36,
+      "note": "Czech: very low (z -2.2), a pause: grave"
+    },
+    "zav-m-hopskok": {
+      "speaker": "small",
+      "cz": "Neříkej hop, dokud nepřeskočíš.",
+      "text": "Don't speak too soon. We're still in here.",
+      "tagged": "[warily] Don't speak too soon. We're still in here.",
+      "czSec": 2.66,
+      "note": "Czech: quiet (z -1.5), quick (z +1.3): a wary warning"
+    },
+    "zav-m-kameny": {
+      "speaker": "small",
+      "cz": "Nezdá se ti, že jsou ty kameny jinak poskládané?",
+      "text": "Don't you think these stones are arranged differently?",
+      "tagged": "[suspiciously] Don't you think these stones are arranged differently?",
+      "czSec": 3.84,
+      "note": "Czech: high, quick (z +1.3): suspicious",
+      "gainDb": 2
+    },
+    "zav-v-zeleny": {
+      "speaker": "big",
+      "cz": "Máš pravdu. Ten zelený byl určitě támhle!",
+      "text": "You're right. That green one was definitely over there!",
+      "tagged": "[puzzled] You're right. That green one was definitely over there!",
+      "czSec": 3.81,
+      "note": "Czech: wide (z +1.3), quiet, a pause: puzzled"
+    },
+    "zav-v-restart": {
+      "speaker": "big",
+      "cz": "Mám pocit, že po každém restartu jsou tu jinak poskládané drahokamy.",
+      "text": "I think these jewels rearrange themselves after every restart.",
+      "tagged": "[thoughtfully] I think these jewels rearrange themselves after every restart.",
+      "czSec": 5.5,
+      "note": "Czech: wide (z +1.1), a pause: thinking it through"
+    },
+    "zav-m-pravda": {
+      "speaker": "small",
+      "cz": "Jé... Asi máš pravdu. Třeba někdy vytvoří nějaký smysluplný obrazec.",
+      "text": "Yeah, I think you're right. Maybe one day they'll form a pattern that makes sense.",
+      "tagged": "[thoughtfully] Yeah, I think you're right. Maybe one day they'll form a pattern that makes sense.",
+      "czSec": 6.62,
+      "note": "Czech: low (z -1.2), quiet (z -1.3), two pauses: musing"
+    },
+    "zav-m-hrac": {
+      "speaker": "small",
+      "cz": "Hele, náš hráč už se nabažil barviček.",
+      "text": "Look, our player's obviously had their fill of colors.",
+      "tagged": "[mockingly] Look, our player's obviously had their fill of colors.",
+      "czSec": 3.7,
+      "note": "After several restarts. Czech: low (z -1.4): a mocking aside"
+    },
+    "zav-v-zachranit": {
+      "speaker": "big",
+      "cz": "Teď by nás pro změnu mohl zkusit zachránit.",
+      "text": "Maybe now they could try to save us for a change.",
+      "tagged": "[sarcastically] Maybe now they could try to save us for a change.",
+      "czSec": 3.24,
+      "note": "Czech: narrow (z -1.1), loud (z +1.5): sarcastic"
+    }
+  },
+  "scenes": [
+    {
+      "id": "objects",
+      "lines": [
+        "zav-v-sto",
+        "zav-v-trpyt",
+        "zav-m-pohnout"
+      ],
+      "delays": [
+        1,
+        6,
+        9
+      ],
+      "source": "src/rooms/zaval.ts — case 0: addv(1, sto), addv(6, trpyt) (2/3), addm(9, pohnout) (big fish not moved yet)"
+    },
+    {
+      "id": "beauty",
+      "lines": [
+        "zav-m-krasa",
+        "zav-v-venku"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/zaval.ts — case 1: addm(1, krasa), addv(9, venku)"
+    },
+    {
+      "id": "cave-in",
+      "lines": [
+        "zav-v-zaval",
+        "zav-m-hopskok"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/zaval.ts — case 2: addv(1, zaval), addm(9, hopskok)"
+    },
+    {
+      "id": "stones",
+      "lines": [
+        "zav-m-kameny",
+        "zav-v-zeleny"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/zaval.ts — case 3: addm(1, kameny), addv(9, zeleny)"
+    },
+    {
+      "id": "restart",
+      "lines": [
+        "zav-v-restart",
+        "zav-m-pravda"
+      ],
+      "delays": [
+        1,
+        8
+      ],
+      "source": "src/rooms/zaval.ts — case 4: addv(1, restart), addm(8, pravda)"
+    },
+    {
+      "id": "player",
+      "lines": [
+        "zav-m-hrac",
+        "zav-v-zachranit"
+      ],
+      "delays": [
+        1,
+        9
+      ],
+      "source": "src/rooms/zaval.ts — after 5+ restarts in a row: addm(1, hrac), addv(9, zachranit)"
+    }
+  ]
+}

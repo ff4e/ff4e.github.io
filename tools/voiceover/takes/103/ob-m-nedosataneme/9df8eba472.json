@@ -1,0 +1,26 @@
+{
+  "take": "9df8eba472",
+  "line": "ob-m-nedosataneme",
+  "scene": "ob-m-nedosataneme",
+  "recipe": "42f77af94616",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 734140,
+  "tagged": "[despairing] We aren't going to get out of here.",
+  "createdAt": "2026-12-18T16:42:30.937Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.37,
+  "check": {
+    "asr": "We aren't going to get out of here.",
+    "ok": true
+  }
+}

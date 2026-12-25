@@ -1,0 +1,26 @@
+{
+  "take": "f4c0a65503",
+  "line": "jes-v-nevim",
+  "scene": "grail",
+  "recipe": "b05b1c834548",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 223648,
+  "tagged": "[doubtfully] I'm not so sure...",
+  "createdAt": "2026-12-07T13:17:15.079Z",
+  "cut": [
+    7.12,
+    8.8
+  ],
+  "dur": 1.75,
+  "check": {
+    "asr": "I'm not so sure.",
+    "ok": true
+  }
+}

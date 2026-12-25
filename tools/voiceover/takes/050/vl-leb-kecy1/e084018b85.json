@@ -1,0 +1,26 @@
+{
+  "take": "e084018b85",
+  "line": "vl-leb-kecy1",
+  "scene": "skull-a",
+  "recipe": "569043fea3f9",
+  "model": "eleven_v4",
+  "speaker": "captain-skull",
+  "voiceVersion": 1,
+  "voiceId": "5K1i56ntdHoa4bF6uICy",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 238903,
+  "tagged": "[thick pirate accent, loudly, confidingly] This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
+  "createdAt": "2026-12-18T16:14:36.895Z",
+  "cut": [
+    2.23,
+    9.4
+  ],
+  "dur": 7.15,
+  "check": {
+    "asr": "This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
+    "ok": true
+  }
+}

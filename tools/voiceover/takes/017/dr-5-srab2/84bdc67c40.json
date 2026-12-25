@@ -1,0 +1,26 @@
+{
+  "take": "84bdc67c40",
+  "line": "dr-5-srab2",
+  "scene": "coward-a",
+  "recipe": "b227271ea360",
+  "model": "eleven_v4",
+  "speaker": "viking-coward",
+  "voiceVersion": 2,
+  "voiceId": "CUNlV8Y69GsAgBtHv1t4",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 818543,
+  "tagged": "[nervously] Are we safe now?",
+  "createdAt": "2026-12-04T21:06:11.202Z",
+  "cut": [
+    1.37,
+    3.1
+  ],
+  "dur": 1.45,
+  "check": {
+    "asr": "Are we safe now?",
+    "ok": true
+  }
+}

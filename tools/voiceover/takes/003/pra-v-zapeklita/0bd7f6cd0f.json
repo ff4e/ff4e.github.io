@@ -1,0 +1,26 @@
+{
+  "take": "0bd7f6cd0f",
+  "line": "pra-v-zapeklita",
+  "scene": "tricky",
+  "recipe": "8142b64a3cff",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 428499,
+  "tagged": "[thoughtfully] Hmm... This is tricky. If we push aside the honey, we will be smashed by that can of apricot jam.",
+  "createdAt": "2026-11-21T22:04:46.838Z",
+  "cut": [
+    0,
+    7.31
+  ],
+  "dur": 7.27,
+  "check": {
+    "asr": "Hmm, this is tricky. If we push aside the honey, we will be smashed by that can of apricot jam.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "9a0ad8246f",
+  "line": "mot-m-konecne1",
+  "scene": "off-big",
+  "recipe": "0296b0b8cf3b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 452057,
+  "tagged": "[quietly] Finally.",
+  "createdAt": "2026-12-07T11:53:23.277Z",
+  "cut": [
+    1.23,
+    2.48
+  ],
+  "dur": 1.1,
+  "check": {
+    "asr": "Finally.",
+    "ok": true
+  }
+}

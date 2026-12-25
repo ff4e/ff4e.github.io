@@ -10,11 +10,11 @@
  * (`#touchopts :focus-visible`: `--menu-accent`, offset from the box) on the stone face, the
  * ink on the card. The words are in the UI's language.
  *
- * The face is composited exactly as `AiPanel.drawOptions` composites it — the base image,
- * the subtitle highlight, the three slider handles — at the face's scale rather than the
- * art's. The privacy link and the feedback strip are left out: a TV has no browser tab.
+ * The face is composited exactly as `AiPanel.drawOptions` composites it — the base image
+ * relaid out for the voices row, the subtitle and voice highlights, the three slider handles —
+ * at the face's scale rather than the art's. The privacy link and the feedback strip are left out: a TV has no browser tab.
  */
-import { OPTIONS_IMG, OPTAKT_IMG, OBLMYSI } from '../../src/render/hud.js';
+import { OPTIONS_IMG, OPTIONS_LAYOUT, OBLMYSI, optionsHighlights, type Blit } from '../../src/render/hud.js';
 import { PANEL_H, PANEL_IMAGES, PANEL_W, CUDL_SIZE } from '../../src/data/ffp.js';
 import type { Image2D } from '../../src/render/surface2d.js';
 import { ui as screenUi } from '../../src/app/screenState.js';
@@ -56,9 +56,6 @@ export function ensureOptionsArt(): Promise<void> {
 // restates src/render/panelAi.ts `export const AI_PANEL_SCALE =` @ 3b71f037787a
 const AI_PANEL_SCALE = 4;
 
-/** Subtitle-highlight left edge per mode (Uovl.pas:465-467). */
-// restates src/render/hud.ts `const SUBTITLE_HIGHLIGHT_X:` @ da6eb22f2d31
-const SUBTITLE_HIGHLIGHT_X: Record<'cz' | 'en' | 'off', number> = { cz: 5, en: 52, off: 100 };
 /** Slider-handle Y per bus (Cudlik …, 85/134/183; Uovl.pas:470-472). */
 // restates src/render/hud.ts `const HANDLE_Y =` @ ccfbdcc24290
 const HANDLE_Y = { effect: 85, voice: 134, music: 183 } as const;
@@ -69,13 +66,14 @@ const ROW_BOX: Readonly<Record<OptionsRow, readonly [number, number, number, num
   voice: OBLMYSI[18]!.slice(1) as unknown as [number, number, number, number],
   music: OBLMYSI[19]!.slice(1) as unknown as [number, number, number, number],
   subtitles: [OBLMYSI[20]![1]!, OBLMYSI[20]![2]!, OBLMYSI[22]![3]!, OBLMYSI[22]![4]!],
+  voices: [OBLMYSI[25]![1]!, OBLMYSI[25]![2]!, OBLMYSI[26]![3]!, OBLMYSI[26]![4]!],
   help: OBLMYSI[23]!.slice(1) as unknown as [number, number, number, number],
   done: OBLMYSI[16]!.slice(1) as unknown as [number, number, number, number],
 };
 
 const ROW_NAME: Readonly<Record<OptionsRow, UiString>> = {
   effect: 'effectVolume', voice: 'talkVolume', music: 'musicVolume', subtitles: 'subtitles',
-  help: 'help', done: 'exitOptions',
+  voices: 'voices', help: 'help', done: 'exitOptions',
 };
 /** Each language in its own name; "off" in the UI's. */
 const subName = (mode: 'cz' | 'en' | 'off'): string => (mode === 'cz' ? 'Čeština' : mode === 'en' ? 'English' : t('subsOff'));
@@ -93,6 +91,8 @@ function rowValue(row: OptionsRow): string {
       return `${settings.volume[row]} / 12`;
     case 'subtitles':
       return subName(settings.subtitles);
+    case 'voices':
+      return subName(settings.voices);
     case 'help':
       return t('helpValue');
     case 'done':
@@ -121,13 +121,15 @@ export function paintOptions(ui: Ui, w: number, h: number, row: number): [number
     const P = (v: number): number => v * f;
     // KresliOptions (Uovl.pas:461), as AiPanel.drawOptions composites it — without the scroll
     // frame (there is no in-room panel face for Options to scroll up from: it opens at once,
-    // as the tablet's does) and without Help's lit button (Help opens over the face).
-    // restates src/render/panelAi.ts `drawOptions(ctx: CanvasRenderingContext2D, st: OptionsState): void {` @ bbdbca474dbf
+    // as the tablet's does), without Help's lit button (Help opens over the face), and with the
+    // relaid face's copies cut rather than faded in: Surface2D has no gradient to fade them with.
+    // restates src/render/panelAi.ts `drawOptions(ctx: CanvasRenderingContext2D, st: OptionsState): void {` @ b6c76c588574
     ui.image(a.images[OPTIONS_IMG]!, x0, y0, faceW, faceH, true, 1, 'options-face');
-    const akt = a.images[OPTAKT_IMG]!;
-    const region = (left: number, top: number, width: number, height: number): void =>
-      ui.imageRect(akt, left * S, top * S, width * S, (height + 1) * S, x0 + P(left), y0 + P(top), P(width), P(height + 1), 'options-akt');
-    region(SUBTITLE_HIGHLIGHT_X[settings.subtitles], 250, 47, 33);
+    const blit = ([img, sx, sy, bw, bh, dx, dy]: Blit, tag: string): void =>
+      ui.imageRect(a.images[img]!, sx * S, sy * S, bw * S, bh * S, x0 + P(dx), y0 + P(dy), P(bw), P(bh), tag);
+    for (const b of OPTIONS_LAYOUT) blit(b, 'options-layout');
+    const st = { volume: settings.volume, subtitles: settings.subtitles, voices: settings.voices, helpActive: false, scrollFrame: -1 };
+    for (const b of optionsHighlights(st)) blit(b, 'options-akt');
     for (const bus of ['effect', 'voice', 'music'] as const) {
       const cx = 17 + 10 * clampSlider(settings.volume[bus]);
       ui.image(a.cudl, x0 + P(cx - 8), y0 + P(HANDLE_Y[bus] - 8), P(CUDL_SIZE), P(CUDL_SIZE), true, 1, `handle-${bus}`);

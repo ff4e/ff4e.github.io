@@ -1,0 +1,26 @@
+{
+  "take": "a9ead370f9",
+  "line": "ob-m-pravdepodobne",
+  "scene": "v-ostani",
+  "recipe": "4056fb4a9d64",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 775370,
+  "tagged": "[gloomily] It's very likely.",
+  "createdAt": "2026-12-18T16:46:10.826Z",
+  "cut": [
+    7.27,
+    9.2
+  ],
+  "dur": 1.74,
+  "check": {
+    "asr": "It's very likely.",
+    "ok": true
+  }
+}

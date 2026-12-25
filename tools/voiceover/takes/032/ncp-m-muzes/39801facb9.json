@@ -1,0 +1,26 @@
+{
+  "take": "39801facb9",
+  "line": "ncp-m-muzes",
+  "scene": "done",
+  "recipe": "c222ebde860f",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 653029,
+  "tagged": "[sweetly] Now you can get out, can't you?",
+  "createdAt": "2026-12-06T21:33:27.150Z",
+  "cut": [
+    1.18,
+    3.76
+  ],
+  "dur": 2.35,
+  "check": {
+    "asr": "Now you can get out, can't you?",
+    "ok": true
+  }
+}

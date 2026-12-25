@@ -1,0 +1,26 @@
+{
+  "take": "9ead637cc9",
+  "line": "lod-m-ozizlana",
+  "scene": "club",
+  "recipe": "26d1588eb04c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 201978,
+  "tagged": "[wryly] A pld probably chewed on it.",
+  "createdAt": "2026-12-06T20:03:42.537Z",
+  "cut": [
+    3.78,
+    6.88
+  ],
+  "dur": 3.05,
+  "check": {
+    "asr": "A PLD probably chewed on it.",
+    "ok": true
+  }
+}

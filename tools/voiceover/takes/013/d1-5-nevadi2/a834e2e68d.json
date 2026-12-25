@@ -1,0 +1,26 @@
+{
+  "take": "a834e2e68d",
+  "line": "d1-5-nevadi2",
+  "scene": "stop-c",
+  "recipe": "44257f376a2d",
+  "model": "eleven_v4",
+  "speaker": "viking-chief",
+  "voiceVersion": 2,
+  "voiceId": "C7faZCZh2bySSz1q7CDT",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 700312,
+  "tagged": "[warmly] Never mind, boys. We'll do our own singing, just like in the old days!",
+  "createdAt": "2026-12-06T19:59:11.756Z",
+  "cut": [
+    8.76,
+    14.08
+  ],
+  "dur": 5.29,
+  "check": {
+    "asr": "Never mind, boys. We'll do our own singing, just like in the old days.",
+    "ok": true
+  }
+}

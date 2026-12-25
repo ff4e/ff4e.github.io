@@ -19,6 +19,7 @@ import { ITEM_WALL } from '../core/room.js';
 import type { ScriptSnapshot } from '../core/script.js';
 import { hapticBlocked } from '../platform/haptics.js';
 import { reportRoomAction } from './roomActionEvent.js';
+import { noteVisit } from './visitLog.js';
 
 /**
  * The four names this module needs from `main.ts`.
@@ -323,6 +324,7 @@ export function restartRoom(): boolean {
   if (!room || ui.screen !== 'room' || cutscene) return false;
   host.endShowmode(); // a player restart aborts the KUFRIK demonstration (unlike a death-restart)
   clearUndoHistory(); // Restart means "throw this attempt away" — it is not undoable
+  noteVisit('restarts');
   setPokus(pokus + 1);
   const previousRoom = room;
   host.buildRoom(true);

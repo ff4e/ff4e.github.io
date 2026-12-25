@@ -1,0 +1,26 @@
+{
+  "take": "5ce8c7e400",
+  "line": "poc-m-vyvrtka",
+  "scene": "corkscrew",
+  "recipe": "10b808346e28",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 449557,
+  "tagged": "[impatiently] Put down that corkscrew and come and help me.",
+  "createdAt": "2026-12-06T21:45:48.421Z",
+  "cut": [
+    0,
+    2.8
+  ],
+  "dur": 2.76,
+  "check": {
+    "asr": "Put down that corkscrew and come and help me!",
+    "ok": true
+  }
+}

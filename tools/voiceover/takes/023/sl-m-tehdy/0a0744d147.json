@@ -1,0 +1,26 @@
+{
+  "take": "0a0744d147",
+  "line": "sl-m-tehdy",
+  "scene": "zeus",
+  "recipe": "20c047579909",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 961387,
+  "tagged": "[dryly] Hmm. It was another age.",
+  "createdAt": "2026-12-04T22:27:27.780Z",
+  "cut": [
+    6.69,
+    9.28
+  ],
+  "dur": 2.61,
+  "check": {
+    "asr": "Hmm, it was another age.",
+    "ok": true
+  }
+}

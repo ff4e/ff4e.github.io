@@ -1,0 +1,26 @@
+{
+  "take": "a140ca90f3",
+  "line": "zd1-m-stejne",
+  "scene": "skull",
+  "recipe": "fc3163dc90af",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 398429,
+  "tagged": "[dismissively] All human skulls look the same... Unlike fish skeletons.",
+  "createdAt": "2026-12-04T22:19:45.360Z",
+  "cut": [
+    2.19,
+    6.4
+  ],
+  "dur": 4.12,
+  "check": {
+    "asr": "All human skulls look the same, unlike fish skeletons.",
+    "ok": true
+  }
+}
