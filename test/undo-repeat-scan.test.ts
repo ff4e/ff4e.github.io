@@ -17,7 +17,10 @@
  * `tools/lines-studio/scan.json`. It cannot see a conversation the solution never reaches,
  * nor one whose trigger an undo-and-replay of a single move does not fire again. Each
  * conversation also carries where in the code it was queued from and what it followed
- * (`conversationOrigins.ts`), the evidence for a grouping the one-tick rule got wrong.
+ * (`conversationOrigins.ts`), the evidence for a grouping the one-tick rule got wrong,
+ * and how often a play-through without undo says it (`plainPlays`): a conversation the room
+ * says again and again anyway (LODE's game of battleships, an ouch, idle chatter) is
+ * "heard again" after an undo only because its lines recur, not because the undo rewound it.
  *
  * Options: `FF_TEST_SEED`, `FF_UNDO_REPEAT_SCAN_WAIT` (most ticks to let the room talk
  * after a move, default 1500) and `FF_UNDO_REPEAT_SCAN_SKIP` (rooms to leave out).
@@ -55,6 +58,9 @@ interface Conversation {
   repeats: number;
   /** Where it was queued from, and what it followed (`conversationOrigins.ts`). */
   origins?: Origins;
+  /** Times the room started it in a play-through of the same solution without any undo.
+   *  More than one: it recurs by design, and an undo repeat of it is not really a repeat. */
+  plainPlays?: number;
 }
 interface RoomResult {
   num: number;
@@ -70,7 +76,12 @@ const rooms = ROOMS.map((r, i) => ({ jmeno: r.jmeno, num: i + 1 })).filter(
 );
 const results: Record<string, RoomResult> = {};
 
-function scanRoom(jmeno: string, num: number): RoomResult {
+/**
+ * Play the room's solution, letting it talk itself out after every move. With `undo`, each
+ * move that started lines is undone and played again, and the conversations that come
+ * again because of it are collected.
+ */
+function playRoom(jmeno: string, undo: boolean) {
   const found = new Map<string, Conversation>();
   setUndoRepeatDecisions({});
   setUndoRepeatObserver((e: UndoRepeatEvent) => {
@@ -84,17 +95,18 @@ function scanRoom(jmeno: string, num: number): RoomResult {
   const h = roomHarness(jmeno);
   clock = () => h.mix.now;
   const moves = decodeMoves(roomScript(jmeno)!.solution!).length;
-  const result: RoomResult = { num, moves, conversations: [] };
   const talkOut = (): void => {
     for (let i = 0; i < WAIT && h.s().isDialog(); i++) h.tick();
   };
   let m = 0;
+  let error: string | undefined;
+  let seen = new Map<string, Origins>();
   try {
     for (; m < moves; m++) {
       const before = h.s().heardCount();
       h.play();
       talkOut();
-      if (h.s().heardCount() === before) continue;
+      if (!undo || h.s().heardCount() === before) continue;
       if (!undoMove()) continue;
       h.back();
       h.play();
@@ -104,26 +116,38 @@ function scanRoom(jmeno: string, num: number): RoomResult {
     // The last move leaves the room, so it banks no point: that is the end, not a stop.
     // Elsewhere the harness has lost step with the recording (timing-driven rooms such as
     // the lifts), and the rest of the room goes unscanned.
-    if (m < moves - 1) {
-      result.stoppedAt = m;
-      result.error = (e as Error).message.split('\n')[0]!;
-    }
+    if (m < moves - 1) error = (e as Error).message.split('\n')[0]!;
   } finally {
     setUndoRepeatObserver(null);
-    const seen = origins.stop();
-    for (const c of found.values()) {
-      const o = seen.get(c.opener);
-      if (o) c.origins = o;
-    }
+    seen = origins.stop();
   }
-  result.conversations = [...found.values()].sort((a, b) => b.repeats - a.repeats || a.opener.localeCompare(b.opener));
+  return { found, seen, moves, stoppedAt: error === undefined ? undefined : m, error };
+}
+
+function scanRoom(jmeno: string, num: number): RoomResult {
+  // A conversation the room says more than once without any undo (a game's moves, an
+  // ouch, idle chatter) recurs by design: an undo that "takes it back" only reorders it.
+  seedRandom(`${SEED}:${jmeno}:plain`);
+  const plain = playRoom(jmeno, false).seen;
+  seedRandom(`${SEED}:${jmeno}`);
+  const run = playRoom(jmeno, true);
+  const result: RoomResult = { num, moves: run.moves, conversations: [] };
+  if (run.stoppedAt !== undefined) {
+    result.stoppedAt = run.stoppedAt;
+    result.error = run.error!;
+  }
+  for (const c of run.found.values()) {
+    const o = run.seen.get(c.opener);
+    if (o) c.origins = o;
+    c.plainPlays = plain.get(c.opener)?.plays ?? 0;
+  }
+  result.conversations = [...run.found.values()].sort((a, b) => b.repeats - a.repeats || a.opener.localeCompare(b.opener));
   return result;
 }
 
 describe.runIf(SCAN !== '')('undo-repeat scan', () => {
   for (const { jmeno, num } of rooms) {
     it(jmeno, { timeout: 30 * 60_000 }, () => {
-      seedRandom(`${SEED}:${jmeno}`);
       results[jmeno] = scanRoom(jmeno, num);
       expect(results[jmeno]).toBeDefined();
     });

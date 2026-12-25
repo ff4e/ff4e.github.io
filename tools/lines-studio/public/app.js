@@ -9,6 +9,8 @@ const MODE_TEXT = {
   p25: 'p25 — 25% chance',
 };
 let data;
+/** Shown under the current filter: a conversation that recurs without undo can be hidden. */
+const shown = (c) => !($('#norecur').checked && c.plainPlays > 1);
 let current = null;
 const $ = (s) => document.querySelector(s);
 const el = (tag, props = {}, ...kids) => {
@@ -54,11 +56,12 @@ function renderNav() {
   const nav = $('#rooms');
   nav.replaceChildren();
   for (const r of data.rooms) {
-    if (!r.conversations.length) continue;
-    const decided = r.conversations.filter((c) => data.decisions[c.opener]).length;
+    const convs = r.conversations.filter(shown);
+    if (!convs.length) continue;
+    const decided = convs.filter((c) => data.decisions[c.opener]).length;
     const b = el('button', { className: r.jmeno === current ? 'on' : '', onclick: () => ((current = r.jmeno), renderNav(), renderRoom()) },
       el('span', {}, `${r.num} ${r.jmeno}`),
-      el('span', { className: decided === r.conversations.length ? 'done' : 'n' }, `${decided}/${r.conversations.length}`));
+      el('span', { className: decided === convs.length ? 'done' : 'n' }, `${decided}/${convs.length}`));
     nav.append(b);
   }
 }
@@ -78,6 +81,7 @@ function card(r, c) {
       el('td', { className: 'cz', textContent: l.cz })));
   }
   box.append(t);
+  if (c.plainPlays > 1) box.append(el('div', { className: 'recur', textContent: `↻ Recurs by design: said ${c.plainPlays}× in a play-through of the solution without any undo. The undo did not rewind it; its lines just come again. Replay is usually right.` }));
   const o = c.origins;
   if (o) {
     const where = el('div', { className: 'origin', textContent: `queued from ${o.sites.join(', ')}` });
@@ -125,14 +129,21 @@ function renderRoom() {
   main.append(el('h2', { textContent: `${r.num} ${r.jmeno}` }));
   if (r.stoppedAt !== null) main.append(el('p', { className: 'note', textContent: `The scan stopped at move ${r.stoppedAt} of ${r.moves}: the rest of the room is not covered.` }));
   const only = $('#undecided').checked;
-  for (const c of r.conversations) if (!only || !data.decisions[c.opener]) main.append(card(r, c));
+  for (const c of r.conversations.filter(shown)) if (!only || !data.decisions[c.opener]) main.append(card(r, c));
+  const hidden = r.conversations.length - r.conversations.filter(shown).length;
+  if (hidden) main.append(el('p', { className: 'note', textContent: `${hidden} conversation(s) that recur without undo hidden.` }));
 }
 
 $('#undecided').onchange = renderRoom;
+$('#norecur').onchange = () => {
+  if (!data.rooms.find((r) => r.jmeno === current)?.conversations.some(shown)) current = data.rooms.find((r) => r.conversations.some(shown))?.jmeno ?? null;
+  renderNav();
+  renderRoom();
+};
 fetch('/api/data').then((r) => r.json()).then((d) => {
   data = d;
   if (!d.scan) status('No scan.json: run FF_UNDO_REPEAT_SCAN=1 npx vitest run test/undo-repeat-scan.test.ts', true);
-  current = d.rooms.find((r) => r.conversations.length)?.jmeno ?? null;
+  current = d.rooms.find((r) => r.conversations.some(shown))?.jmeno ?? null;
   renderNav();
   renderRoom();
 });

@@ -38,3 +38,4 @@ button.play { cursor: pointer; }
 .decide .clear { margin-left: auto; font-size: 11px; cursor: pointer; }
 .origin { font: 11px ui-monospace, monospace; color: #888; margin-top: 4px; }
 .warn { color: #a60; font-size: 12px; margin-top: 2px; }
+.recur { color: #369; font-size: 12px; margin-top: 4px; }

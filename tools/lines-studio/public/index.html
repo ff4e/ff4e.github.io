@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <title>Lines studio — undo repeats</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header>
@@ -12,10 +12,11 @@
       A decision applies only to a play that follows an undo; with none, the line replays as before.
       Saved to <code>src/data/undoRepeats.json</code>.</p>
     <label><input type="checkbox" id="undecided"> only undecided</label>
+    <label><input type="checkbox" id="norecur" checked> hide conversations that recur without undo</label>
     <span id="status"></span>
   </header>
   <nav id="rooms"></nav>
   <main id="room"></main>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

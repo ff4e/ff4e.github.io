@@ -23,7 +23,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -58,7 +59,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -98,7 +100,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-m-pustis",
@@ -117,7 +120,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-m-zpatky",
@@ -136,7 +140,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-v-nahore",
@@ -155,7 +160,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-v-problem",
@@ -179,7 +185,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-v-ukladani",
@@ -198,7 +205,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pra-v-vzit",
@@ -222,7 +230,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -247,7 +256,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -272,7 +282,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -302,7 +313,8 @@
       "separate": false,
       "follows": [],
       "plays": 6
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "kos-m-zamet3",
@@ -326,7 +338,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -351,7 +364,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "uts-m-matrace",
@@ -370,7 +384,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "uts-m-snek",
@@ -389,7 +404,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "uts-v-konecne",
@@ -413,7 +429,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -438,7 +455,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -469,7 +487,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -494,7 +513,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pt1-v-valec",
@@ -518,7 +538,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -554,7 +575,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "deu-v-radsi",
@@ -583,7 +605,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -613,7 +636,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -648,7 +672,8 @@
       "separate": false,
       "follows": [],
       "plays": 13
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -683,7 +708,8 @@
       "separate": false,
       "follows": [],
       "plays": 5
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "sv-m-tank",
@@ -727,7 +753,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -752,7 +779,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 3
     },
     {
      "opener": "dr-5-srab4",
@@ -771,7 +799,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 3
     },
     {
      "opener": "dr-5-srab2",
@@ -790,7 +819,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "dr-5-srab3",
@@ -809,7 +839,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 2
     }
    ]
   },
@@ -835,7 +866,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ],
    "stoppedAt": 542,
@@ -890,7 +922,8 @@
       "separate": false,
       "follows": [],
       "plays": 11
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b1-d",
@@ -940,7 +973,8 @@
       "separate": false,
       "follows": [],
       "plays": 10
-     }
+     },
+     "plainPlays": 8
     },
     {
      "opener": "b2-b",
@@ -971,7 +1005,8 @@
       "separate": false,
       "follows": [],
       "plays": 10
-     }
+     },
+     "plainPlays": 11
     },
     {
      "opener": "b1-e",
@@ -1009,7 +1044,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 10
     },
     {
      "opener": "b1-h",
@@ -1052,7 +1088,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b1-i",
@@ -1092,7 +1129,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 9
     },
     {
      "opener": "b2-h",
@@ -1123,7 +1161,8 @@
       "separate": false,
       "follows": [],
       "plays": 10
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b2-i",
@@ -1154,7 +1193,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 6
     },
     {
      "opener": "b1-c",
@@ -1189,7 +1229,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 8
     },
     {
      "opener": "b1-f",
@@ -1228,7 +1269,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 7
     },
     {
      "opener": "b2-c",
@@ -1293,7 +1335,8 @@
       "separate": false,
       "follows": [],
       "plays": 10
-     }
+     },
+     "plainPlays": 9
     },
     {
      "opener": "b2-d",
@@ -1330,7 +1373,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b2-e",
@@ -1361,7 +1405,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 4
     },
     {
      "opener": "b2-f",
@@ -1398,7 +1443,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 6
     },
     {
      "opener": "b2-j",
@@ -1464,7 +1510,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 3
     },
     {
      "opener": "b1-a",
@@ -1495,7 +1542,8 @@
       "separate": false,
       "follows": [],
       "plays": 7
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b1-g",
@@ -1527,7 +1575,8 @@
       "separate": false,
       "follows": [],
       "plays": 7
-     }
+     },
+     "plainPlays": 4
     },
     {
      "opener": "b1-j",
@@ -1564,7 +1613,8 @@
       "separate": false,
       "follows": [],
       "plays": 7
-     }
+     },
+     "plainPlays": 6
     },
     {
      "opener": "b2-g",
@@ -1629,7 +1679,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 5
     },
     {
      "opener": "b2-a",
@@ -1694,7 +1745,8 @@
       "separate": false,
       "follows": [],
       "plays": 6
-     }
+     },
+     "plainPlays": 7
     }
    ]
   },
@@ -1748,7 +1800,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -1778,7 +1831,8 @@
        }
       ],
       "plays": 3
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "sl-m-jekot",
@@ -1807,7 +1861,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "sl-v-opatrne",
@@ -1826,7 +1881,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "sl-v-pust",
@@ -1845,7 +1901,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -1881,7 +1938,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "dir-hs-uvod3",
@@ -1912,7 +1970,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "dir-hs-uvod4",
@@ -1938,7 +1997,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -1968,7 +2028,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pyr-m-plaz",
@@ -1988,7 +2049,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2013,7 +2075,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "ves-v-pokoj",
@@ -2032,7 +2095,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2057,7 +2121,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "sec-m-ven0",
@@ -2076,7 +2141,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2154,7 +2220,8 @@
       "separate": false,
       "follows": [],
       "plays": 8
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2184,7 +2251,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ],
    "stoppedAt": 4,
@@ -2222,7 +2290,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bl-v-koral1",
@@ -2252,7 +2321,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2277,7 +2347,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2303,7 +2374,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2333,7 +2405,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2368,7 +2441,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2403,7 +2477,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "poc-m-myslis",
@@ -2442,7 +2517,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2482,7 +2558,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -2537,7 +2614,8 @@
        }
       ],
       "plays": 14
-     }
+     },
+     "plainPlays": 4
     },
     {
      "opener": "tr-m-au2",
@@ -2556,7 +2634,8 @@
       "separate": false,
       "follows": [],
       "plays": 9
-     }
+     },
+     "plainPlays": 7
     }
    ]
   },
@@ -2596,7 +2675,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "kuch-v-stolky0",
@@ -2615,7 +2695,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "kuch-v-stolky1",
@@ -2635,7 +2716,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "kuch-v-stolky2",
@@ -2654,7 +2736,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2679,7 +2762,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 3
     },
     {
      "opener": "k1-pap-trhnisi",
@@ -2698,7 +2782,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2738,7 +2823,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 2
     },
     {
      "opener": "map-v-restart",
@@ -2762,7 +2848,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "map-m-pohnout",
@@ -2786,7 +2873,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "map-m-uz",
@@ -2805,7 +2893,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "map-v-oci",
@@ -2824,7 +2913,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 3
     }
    ],
    "stoppedAt": 5978,
@@ -2856,7 +2946,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2893,7 +2984,8 @@
       "separate": false,
       "follows": [],
       "plays": 7
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pap-m-coje",
@@ -2922,7 +3014,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "pap-m-zvlastni",
@@ -2951,7 +3044,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -2986,7 +3080,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "ch-v-halo1",
@@ -3010,7 +3105,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3035,7 +3131,8 @@
       "separate": false,
       "follows": [],
       "plays": 10
-     }
+     },
+     "plainPlays": 2
     },
     {
      "opener": "bank-v-zije",
@@ -3059,7 +3156,8 @@
       "separate": true,
       "follows": [],
       "plays": 6
-     }
+     },
+     "plainPlays": 2
     },
     {
      "opener": "bank-m-hlavakolem",
@@ -3078,7 +3176,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 2
     },
     {
      "opener": "bank-m-jejda",
@@ -3097,7 +3196,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-m-nervozni",
@@ -3116,7 +3216,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-m-nesetkala",
@@ -3135,7 +3236,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-m-zkumavka",
@@ -3154,7 +3256,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-v-flaska",
@@ -3173,7 +3276,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-v-jeste",
@@ -3192,7 +3296,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-v-mnozeni",
@@ -3211,7 +3316,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-v-nahazet",
@@ -3230,7 +3336,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "bank-v-pokusy1",
@@ -3250,7 +3357,8 @@
       "separate": true,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3275,7 +3383,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "poh-m-dobryden1",
@@ -3294,7 +3403,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3324,7 +3434,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3395,7 +3506,8 @@
       "separate": true,
       "follows": [],
       "plays": 1016
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "tru-v-vkupe",
@@ -3444,7 +3556,8 @@
       "separate": true,
       "follows": [],
       "plays": 1017
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "tru-m-trpyt",
@@ -3463,7 +3576,8 @@
       "separate": false,
       "follows": [],
       "plays": 648
-     }
+     },
+     "plainPlays": 455
     },
     {
      "opener": "tru-m-truhla1",
@@ -3487,7 +3601,8 @@
       "separate": false,
       "follows": [],
       "plays": 383
-     }
+     },
+     "plainPlays": 248
     },
     {
      "opener": "tru-m-truhla0",
@@ -3511,7 +3626,8 @@
       "separate": false,
       "follows": [],
       "plays": 317
-     }
+     },
+     "plainPlays": 235
     },
     {
      "opener": "tru-m-vzit2",
@@ -3535,7 +3651,8 @@
       "separate": false,
       "follows": [],
       "plays": 240
-     }
+     },
+     "plainPlays": 165
     },
     {
      "opener": "tru-m-vzit0",
@@ -3559,7 +3676,8 @@
       "separate": false,
       "follows": [],
       "plays": 224
-     }
+     },
+     "plainPlays": 164
     },
     {
      "opener": "tru-m-vzit1",
@@ -3583,7 +3701,8 @@
       "separate": false,
       "follows": [],
       "plays": 221
-     }
+     },
+     "plainPlays": 165
     }
    ]
   },
@@ -3626,7 +3745,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "kni-m-svicny",
@@ -3650,7 +3770,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "kni-v-prolezt",
@@ -3692,7 +3813,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3724,7 +3846,8 @@
       "separate": false,
       "follows": [],
       "plays": 5
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "jes-m-potvora1",
@@ -3750,7 +3873,8 @@
       "separate": false,
       "follows": [],
       "plays": 4
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "jes-m-potvora2",
@@ -3775,7 +3899,8 @@
       "separate": false,
       "follows": [],
       "plays": 3
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "jes-m-ryba",
@@ -3799,7 +3924,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "jes-v-gral",
@@ -3830,7 +3956,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -3870,7 +3997,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "gr-m-svaty0",
@@ -3894,7 +4022,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "gr-v-tuseni",
@@ -3918,7 +4047,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ],
    "stoppedAt": 356,
@@ -3951,7 +4081,8 @@
       "separate": false,
       "follows": [],
       "plays": 6
-     }
+     },
+     "plainPlays": 2
     },
     {
      "opener": "zx-m-jetpack",
@@ -3970,7 +4101,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "zx-m-ocel",
@@ -3989,7 +4121,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     },
     {
      "opener": "zx-m-premyslis",
@@ -4023,7 +4156,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "zx-v-hry",
@@ -4042,7 +4176,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 0
     }
    ]
   },
@@ -4082,7 +4217,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -4119,7 +4255,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 1
     }
    ]
   },
@@ -4144,7 +4281,8 @@
       "separate": false,
       "follows": [],
       "plays": 155
-     }
+     },
+     "plainPlays": 7
     },
     {
      "opener": "disk-x-au2",
@@ -4163,7 +4301,8 @@
       "separate": false,
       "follows": [],
       "plays": 146
-     }
+     },
+     "plainPlays": 8
     },
     {
      "opener": "disk-x-au0",
@@ -4182,7 +4321,8 @@
       "separate": false,
       "follows": [],
       "plays": 134
-     }
+     },
+     "plainPlays": 8
     },
     {
      "opener": "disk-x-vir1",
@@ -4209,7 +4349,8 @@
       "separate": false,
       "follows": [],
       "plays": 23
-     }
+     },
+     "plainPlays": 12
     },
     {
      "opener": "disk-x-vir2",
@@ -4236,7 +4377,8 @@
       "separate": false,
       "follows": [],
       "plays": 11
-     }
+     },
+     "plainPlays": 9
     },
     {
      "opener": "disk-x-vir0",
@@ -4268,7 +4410,8 @@
        }
       ],
       "plays": 10
-     }
+     },
+     "plainPlays": 10
     },
     {
      "opener": "disk-m-tvorecci",
@@ -4302,7 +4445,8 @@
       "separate": false,
       "follows": [],
       "plays": 5
-     }
+     },
+     "plainPlays": 0
     },
     {
      "opener": "disk-m-nahrat",
@@ -4341,7 +4485,8 @@
       "separate": false,
       "follows": [],
       "plays": 2
-     }
+     },
+     "plainPlays": 2
     }
    ],
    "stoppedAt": 5296,
