@@ -1,1 +1,194 @@
-{}
+{
+  "1st-m-hmmm": {
+    "mode": "replay"
+  },
+  "bank-m-jejda": {
+    "mode": "skip"
+  },
+  "bank-m-nervozni": {
+    "mode": "skip"
+  },
+  "bank-m-nesetkala": {
+    "mode": "skip"
+  },
+  "bank-m-zkumavka": {
+    "mode": "skip"
+  },
+  "bank-v-flaska": {
+    "mode": "skip"
+  },
+  "bank-v-jeste": {
+    "mode": "skip"
+  },
+  "bank-v-mnozeni": {
+    "mode": "skip"
+  },
+  "bank-v-nahazet": {
+    "mode": "skip"
+  },
+  "br-m-bydli": {
+    "mode": "skip"
+  },
+  "gr-m-svaty0": {
+    "mode": "skip"
+  },
+  "gr-v-tuseni": {
+    "mode": "skip"
+  },
+  "jed-m-flakas": {
+    "mode": "skip"
+  },
+  "jes-m-ryba": {
+    "mode": "skip"
+  },
+  "kni-m-mise": {
+    "mode": "skip"
+  },
+  "kni-m-svicny": {
+    "mode": "skip"
+  },
+  "kni-v-prolezt": {
+    "mode": "skip"
+  },
+  "kuch-m-stolky": {
+    "mode": "skip"
+  },
+  "kuch-v-stolky0": {
+    "mode": "skip"
+  },
+  "kuch-v-stolky1": {
+    "mode": "skip"
+  },
+  "kuch-v-stolky2": {
+    "mode": "skip"
+  },
+  "let-v-oko": {
+    "mode": "skip"
+  },
+  "pap-m-coje": {
+    "mode": "skip"
+  },
+  "pap-m-radio": {
+    "mode": "skip"
+  },
+  "pap-m-zvlastni": {
+    "mode": "skip"
+  },
+  "poc-m-kram": {
+    "mode": "skip"
+  },
+  "poc-m-myslis": {
+    "mode": "skip"
+  },
+  "pot-m-vidis": {
+    "mode": "skip"
+  },
+  "pra-m-kniha": {
+    "mode": "replay"
+  },
+  "pra-m-pustis": {
+    "mode": "replay"
+  },
+  "pra-m-zpatky": {
+    "mode": "replay"
+  },
+  "pra-v-nahore": {
+    "mode": "replay"
+  },
+  "pra-v-problem": {
+    "mode": "replay"
+  },
+  "pra-v-ukladani": {
+    "mode": "replay"
+  },
+  "pra-v-vzit": {
+    "mode": "replay"
+  },
+  "pt1-v-pozor": {
+    "mode": "skip"
+  },
+  "pt1-v-valec": {
+    "mode": "skip"
+  },
+  "pt2-m-parnik": {
+    "mode": "skip"
+  },
+  "pyr-m-dest": {
+    "mode": "skip"
+  },
+  "pyr-m-plaz": {
+    "mode": "skip"
+  },
+  "pz-v-hej": {
+    "mode": "skip"
+  },
+  "re-v-koraly1": {
+    "mode": "skip"
+  },
+  "rea-m-doufam": {
+    "mode": "skip"
+  },
+  "sch-v-setkani": {
+    "mode": "skip"
+  },
+  "sec-m-balonky": {
+    "mode": "skip"
+  },
+  "sl-m-jekot": {
+    "mode": "skip"
+  },
+  "sl-v-opatrne": {
+    "mode": "skip"
+  },
+  "sl-v-pust": {
+    "mode": "skip"
+  },
+  "sl-v-skoda": {
+    "mode": "skip"
+  },
+  "sp-m-costim": {
+    "mode": "skip"
+  },
+  "sv-m-munice": {
+    "mode": "skip"
+  },
+  "sv-m-tank": {
+    "mode": "skip"
+  },
+  "uts-m-chudak": {
+    "mode": "skip"
+  },
+  "uts-m-matrace": {
+    "mode": "skip"
+  },
+  "uts-m-snek": {
+    "mode": "skip"
+  },
+  "uts-v-konecne": {
+    "mode": "skip"
+  },
+  "ves-m-krab": {
+    "mode": "skip"
+  },
+  "ves-v-pokoj": {
+    "mode": "skip"
+  },
+  "vrak-m-ostnatec": {
+    "mode": "skip"
+  },
+  "war-v-pohadka": {
+    "mode": "skip"
+  },
+  "wc-m-vlezt": {
+    "mode": "skip"
+  },
+  "zx-m-ocel": {
+    "mode": "skip"
+  },
+  "zx-m-premyslis": {
+    "mode": "skip"
+  },
+  "zx-v-hry": {
+    "mode": "skip"
+  }
+}
