@@ -14,7 +14,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/prvni.ts:137"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -38,7 +47,18 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kufrik.ts:86",
+       "src/rooms/kufrik.ts:95",
+       "src/rooms/kufrik.ts:96"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -66,7 +86,19 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:209",
+       "src/rooms/pravidla.ts:210",
+       "src/rooms/pravidla.ts:211",
+       "src/rooms/pravidla.ts:212"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-m-pustis",
@@ -76,7 +108,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:170"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-m-zpatky",
@@ -86,7 +127,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:102"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-v-nahore",
@@ -96,7 +146,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:91"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-v-problem",
@@ -110,7 +169,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:109",
+       "src/rooms/pravidla.ts:110"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-v-ukladani",
@@ -120,7 +189,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:152"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pra-v-vzit",
@@ -134,7 +212,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pravidla.ts:129",
+       "src/rooms/pravidla.ts:130"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -150,7 +238,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/vrak.ts:100"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -166,7 +263,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/schody.ts:75"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -186,7 +292,17 @@
        "prior": 1
       }
      ],
-     "repeats": 5
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/koste.ts:67",
+       "src/rooms/koste.ts:68"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     }
     },
     {
      "opener": "kos-m-zamet3",
@@ -200,7 +316,17 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/koste.ts:67",
+       "src/rooms/koste.ts:68"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     }
    ]
   },
@@ -216,7 +342,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:113"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "uts-m-matrace",
@@ -226,7 +361,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:143"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "uts-m-snek",
@@ -236,7 +380,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:90"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "uts-v-konecne",
@@ -250,7 +403,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/utes.ts:102",
+       "src/rooms/utes.ts:104"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -266,7 +429,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/wc.ts:52"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -286,7 +458,18 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zrc.ts:115",
+       "src/rooms/zrc.ts:120",
+       "src/rooms/zrc.ts:126"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -302,7 +485,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party1.ts:144"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pt1-v-valec",
@@ -316,7 +508,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party1.ts:140",
+       "src/rooms/party1.ts:141"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -340,7 +542,19 @@
        "prior": 101
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/deutsche.ts:89",
+       "src/rooms/deutsche.ts:90",
+       "src/rooms/deutsche.ts:91",
+       "src/rooms/deutsche.ts:92"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "deu-v-radsi",
@@ -358,7 +572,18 @@
        "prior": 111
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/deutsche.ts:85",
+       "src/rooms/deutsche.ts:86",
+       "src/rooms/deutsche.ts:87"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -378,7 +603,17 @@
        "prior": 2
       }
      ],
-     "repeats": 3
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/potopena.ts:102",
+       "src/rooms/potopena.ts:103"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     }
    ]
   },
@@ -403,7 +638,17 @@
        "prior": 1
       }
      ],
-     "repeats": 12
+     "repeats": 12,
+     "origins": {
+      "sites": [
+       "src/rooms/letadlo.ts:60",
+       "src/rooms/letadlo.ts:61"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 13
+     }
     }
    ]
   },
@@ -428,7 +673,17 @@
        "prior": 2
       }
      ],
-     "repeats": 4
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/svatba.ts:71",
+       "src/rooms/svatba.ts:72"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     }
     },
     {
      "opener": "sv-m-tank",
@@ -458,7 +713,21 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/svatba.ts:57",
+       "src/rooms/svatba.ts:58",
+       "src/rooms/svatba.ts:59",
+       "src/rooms/svatba.ts:60",
+       "src/rooms/svatba.ts:61",
+       "src/rooms/svatba.ts:62"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -474,7 +743,16 @@
        "prior": 252
       }
      ],
-     "repeats": 3
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     },
     {
      "opener": "dr-5-srab4",
@@ -484,7 +762,16 @@
        "prior": 252
       }
      ],
-     "repeats": 3
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     },
     {
      "opener": "dr-5-srab2",
@@ -494,7 +781,16 @@
        "prior": 252
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "dr-5-srab3",
@@ -504,7 +800,16 @@
        "prior": 252
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/drakar.ts:318"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     }
    ]
   },
@@ -520,7 +825,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/party2.ts:203",
+       "src/rooms/party2.ts:204"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ],
    "stoppedAt": 542,
@@ -546,7 +861,36 @@
        "prior": 201
       }
      ],
-     "repeats": 10
+     "repeats": 10,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:460",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 11
+     }
     },
     {
      "opener": "b1-d",
@@ -564,7 +908,39 @@
        "prior": 201
       }
      ],
-     "repeats": 9
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:460",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     }
     },
     {
      "opener": "b2-b",
@@ -578,7 +954,24 @@
        "prior": 102
       }
      ],
-     "repeats": 9
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     }
     },
     {
      "opener": "b1-e",
@@ -592,7 +985,31 @@
        "prior": 203
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     },
     {
      "opener": "b1-h",
@@ -610,7 +1027,32 @@
        "prior": 201
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     },
     {
      "opener": "b1-i",
@@ -628,7 +1070,29 @@
        "prior": 201
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     },
     {
      "opener": "b2-h",
@@ -642,7 +1106,24 @@
        "prior": 102
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     }
     },
     {
      "opener": "b2-i",
@@ -656,7 +1137,24 @@
        "prior": 103
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     },
     {
      "opener": "b1-c",
@@ -670,7 +1168,28 @@
        "prior": 202
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:474",
+       "src/rooms/lode.ts:475",
+       "src/rooms/lode.ts:476"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     },
     {
      "opener": "b1-f",
@@ -688,7 +1207,28 @@
        "prior": 201
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:467",
+       "src/rooms/lode.ts:468",
+       "src/rooms/lode.ts:469",
+       "src/rooms/lode.ts:470"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b2-c",
@@ -726,7 +1266,34 @@
        "prior": 104
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     }
     },
     {
      "opener": "b2-d",
@@ -740,7 +1307,30 @@
        "prior": 102
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:304",
+       "src/rooms/lode.ts:305",
+       "src/rooms/lode.ts:306",
+       "src/rooms/lode.ts:307",
+       "src/rooms/lode.ts:308",
+       "src/rooms/lode.ts:310"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b2-e",
@@ -754,7 +1344,24 @@
        "prior": 102
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b2-f",
@@ -768,7 +1375,30 @@
        "prior": 102
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:304",
+       "src/rooms/lode.ts:305",
+       "src/rooms/lode.ts:306",
+       "src/rooms/lode.ts:307",
+       "src/rooms/lode.ts:308",
+       "src/rooms/lode.ts:310"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b2-j",
@@ -806,7 +1436,35 @@
        "prior": 104
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323",
+       "src/rooms/lode.ts:333",
+       "src/rooms/lode.ts:334",
+       "src/rooms/lode.ts:335",
+       "src/rooms/lode.ts:336",
+       "src/rooms/lode.ts:339"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b1-a",
@@ -820,7 +1478,24 @@
        "prior": 202
       }
      ],
-     "repeats": 6
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     }
     },
     {
      "opener": "b1-g",
@@ -834,7 +1509,25 @@
        "prior": 203
       }
      ],
-     "repeats": 6
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:453",
+       "src/rooms/lode.ts:454"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     }
     },
     {
      "opener": "b1-j",
@@ -848,7 +1541,30 @@
        "prior": 203
       }
      ],
-     "repeats": 6
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:438",
+       "src/rooms/lode.ts:443",
+       "src/rooms/lode.ts:444",
+       "src/rooms/lode.ts:445",
+       "src/rooms/lode.ts:446",
+       "src/rooms/lode.ts:450",
+       "src/rooms/lode.ts:451",
+       "src/rooms/lode.ts:452",
+       "src/rooms/lode.ts:454",
+       "src/rooms/lode.ts:457",
+       "src/rooms/lode.ts:458",
+       "src/rooms/lode.ts:459",
+       "src/rooms/lode.ts:461",
+       "src/rooms/lode.ts:462",
+       "src/rooms/lode.ts:464"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     }
     },
     {
      "opener": "b2-g",
@@ -886,7 +1602,34 @@
        "prior": 104
       }
      ],
-     "repeats": 6
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     },
     {
      "opener": "b2-a",
@@ -924,7 +1667,34 @@
        "prior": 104
       }
      ],
-     "repeats": 5
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/lode.ts:286",
+       "src/rooms/lode.ts:291",
+       "src/rooms/lode.ts:292",
+       "src/rooms/lode.ts:293",
+       "src/rooms/lode.ts:294",
+       "src/rooms/lode.ts:298",
+       "src/rooms/lode.ts:299",
+       "src/rooms/lode.ts:300",
+       "src/rooms/lode.ts:301",
+       "src/rooms/lode.ts:313",
+       "src/rooms/lode.ts:314",
+       "src/rooms/lode.ts:315",
+       "src/rooms/lode.ts:316",
+       "src/rooms/lode.ts:317",
+       "src/rooms/lode.ts:318",
+       "src/rooms/lode.ts:319",
+       "src/rooms/lode.ts:320",
+       "src/rooms/lode.ts:321",
+       "src/rooms/lode.ts:323"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     }
     }
    ]
   },
@@ -964,7 +1734,21 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/ufo.ts:67",
+       "src/rooms/ufo.ts:86",
+       "src/rooms/ufo.ts:87",
+       "src/rooms/ufo.ts:88",
+       "src/rooms/ufo.ts:89",
+       "src/rooms/ufo.ts:90"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -980,7 +1764,21 @@
        "prior": 2
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:189"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "sl-v-opatrne",
+        "times": 1
+       }
+      ],
+      "plays": 3
+     }
     },
     {
      "opener": "sl-m-jekot",
@@ -998,7 +1796,18 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:255",
+       "src/rooms/sloupy.ts:256",
+       "src/rooms/sloupy.ts:257"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "sl-v-opatrne",
@@ -1008,7 +1817,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:186"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "sl-v-pust",
@@ -1018,7 +1836,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/sloupy.ts:198"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1042,7 +1869,19 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:110",
+       "src/rooms/diry.ts:89"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "dir-hs-uvod3",
@@ -1060,7 +1899,20 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:110",
+       "src/rooms/diry.ts:113",
+       "src/rooms/diry.ts:89"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "dir-hs-uvod4",
@@ -1074,7 +1926,19 @@
        "prior": 302
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/diry.ts:101",
+       "src/rooms/diry.ts:106",
+       "src/rooms/diry.ts:113",
+       "src/rooms/diry.ts:89"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1094,7 +1958,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pyramida.ts:123",
+       "src/rooms/pyramida.ts:124"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pyr-m-plaz",
@@ -1104,7 +1978,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pyramida.ts:104",
+       "src/rooms/pyramida.ts:106"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1120,7 +2004,16 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/ves.ts:149"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "ves-v-pokoj",
@@ -1130,7 +2023,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/ves.ts:167"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1146,7 +2048,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/secret.ts:152"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "sec-m-ven0",
@@ -1156,7 +2067,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/secret.ts:149"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1211,7 +2131,30 @@
        "prior": 2
       }
      ],
-     "repeats": 7
+     "repeats": 7,
+     "origins": {
+      "sites": [
+       "src/rooms/spunt.ts:164",
+       "src/rooms/spunt.ts:167",
+       "src/rooms/spunt.ts:168",
+       "src/rooms/spunt.ts:171",
+       "src/rooms/spunt.ts:172",
+       "src/rooms/spunt.ts:177",
+       "src/rooms/spunt.ts:178",
+       "src/rooms/spunt.ts:179",
+       "src/rooms/spunt.ts:180",
+       "src/rooms/spunt.ts:187",
+       "src/rooms/spunt.ts:188",
+       "src/rooms/spunt.ts:191",
+       "src/rooms/spunt.ts:192",
+       "src/rooms/spunt.ts:196",
+       "src/rooms/spunt.ts:197"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 8
+     }
     }
    ]
   },
@@ -1231,7 +2174,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/recycled.ts:101",
+       "src/rooms/recycled.ts:99"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ],
    "stoppedAt": 4,
@@ -1257,7 +2210,19 @@
        "prior": 2
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/bludiste.ts:87",
+       "src/rooms/bludiste.ts:91",
+       "src/rooms/bludiste.ts:98",
+       "src/rooms/bludiste.ts:99"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "bl-v-koral1",
@@ -1275,7 +2240,19 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bludiste.ts:87",
+       "src/rooms/bludiste.ts:94",
+       "src/rooms/bludiste.ts:98",
+       "src/rooms/bludiste.ts:99"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1291,7 +2268,16 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/ncp.ts:124"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     }
    ]
   },
@@ -1307,7 +2293,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mikro.ts:115",
+       "src/rooms/mikro.ts:121"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1327,7 +2323,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/koraly.ts:163",
+       "src/rooms/koraly.ts:169"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     }
    ]
   },
@@ -1352,7 +2358,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jednicky.ts:102",
+       "src/rooms/jednicky.ts:105"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1377,7 +2393,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pocitac.ts:115",
+       "src/rooms/pocitac.ts:116"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "poc-m-myslis",
@@ -1403,7 +2429,20 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pocitac.ts:71",
+       "src/rooms/pocitac.ts:72",
+       "src/rooms/pocitac.ts:73",
+       "src/rooms/pocitac.ts:74",
+       "src/rooms/pocitac.ts:75"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1432,7 +2471,18 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bathroom.ts:96",
+       "src/rooms/bathroom.ts:98",
+       "src/rooms/bathroom.ts:99"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1473,7 +2523,21 @@
        "prior": 1
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/trup.ts:108"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "tr-m-au2",
+        "times": 4
+       }
+      ],
+      "plays": 14
+     }
     },
     {
      "opener": "tr-m-au2",
@@ -1483,7 +2547,16 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/trup.ts:108"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 9
+     }
     }
    ]
   },
@@ -1512,7 +2585,18 @@
        "prior": 1
       }
      ],
-     "repeats": 3
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:189",
+       "src/rooms/kuchyne.ts:190",
+       "src/rooms/kuchyne.ts:191"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     },
     {
      "opener": "kuch-v-stolky0",
@@ -1522,7 +2606,16 @@
        "prior": 2
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:105"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "kuch-v-stolky1",
@@ -1532,7 +2625,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:118",
+       "src/rooms/kuchyne.ts:121"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "kuch-v-stolky2",
@@ -1542,7 +2645,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kuchyne.ts:127"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1558,7 +2670,16 @@
        "prior": 101
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kajuta2.ts:218"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "k1-pap-trhnisi",
@@ -1568,7 +2689,16 @@
        "prior": 101
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/kajuta2.ts:215"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1597,7 +2727,18 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:79",
+       "src/rooms/mapa.ts:80",
+       "src/rooms/mapa.ts:81"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "map-v-restart",
@@ -1611,7 +2752,17 @@
        "prior": 1
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:91",
+       "src/rooms/mapa.ts:92"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     },
     {
      "opener": "map-m-pohnout",
@@ -1625,7 +2776,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:95",
+       "src/rooms/mapa.ts:96"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "map-m-uz",
@@ -1635,7 +2796,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:99"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "map-v-oci",
@@ -1645,7 +2815,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/mapa.ts:88"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ],
    "stoppedAt": 5978,
@@ -1667,7 +2846,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/reaktor.ts:91",
+       "src/rooms/reaktor.ts:92"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1691,7 +2880,20 @@
        "prior": 1
       }
      ],
-     "repeats": 6
+     "repeats": 6,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:108",
+       "src/rooms/paprsky.ts:109",
+       "src/rooms/paprsky.ts:112",
+       "src/rooms/paprsky.ts:115",
+       "src/rooms/paprsky.ts:97"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 7
+     }
     },
     {
      "opener": "pap-m-coje",
@@ -1709,7 +2911,18 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:180",
+       "src/rooms/paprsky.ts:194",
+       "src/rooms/paprsky.ts:195"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "pap-m-zvlastni",
@@ -1727,7 +2940,18 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/paprsky.ts:80",
+       "src/rooms/paprsky.ts:81",
+       "src/rooms/paprsky.ts:84"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1753,7 +2977,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/chodba.ts:134"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "ch-v-halo1",
@@ -1767,7 +3000,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/chodba.ts:143",
+       "src/rooms/chodba.ts:144"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1783,7 +3026,16 @@
        "prior": 1
       }
      ],
-     "repeats": 9
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:243"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 10
+     }
     },
     {
      "opener": "bank-v-zije",
@@ -1797,7 +3049,17 @@
        "prior": 1
       }
      ],
-     "repeats": 5
+     "repeats": 5,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:352",
+       "src/rooms/banka.ts:368"
+      ],
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 6
+     }
     },
     {
      "opener": "bank-m-hlavakolem",
@@ -1807,7 +3069,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:282"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-m-jejda",
@@ -1817,7 +3088,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:336"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-m-nervozni",
@@ -1827,7 +3107,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:250"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-m-nesetkala",
@@ -1837,7 +3126,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:225"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-m-zkumavka",
@@ -1847,7 +3145,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:259"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-v-flaska",
@@ -1857,7 +3164,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:323"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-v-jeste",
@@ -1867,7 +3183,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:301"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-v-mnozeni",
@@ -1877,7 +3202,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:229"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-v-nahazet",
@@ -1887,7 +3221,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:297"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "bank-v-pokusy1",
@@ -1897,7 +3240,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/banka.ts:342",
+       "src/rooms/banka.ts:368"
+      ],
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1913,7 +3266,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pohon.ts:153"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "poh-m-dobryden1",
@@ -1923,7 +3285,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/pohon.ts:153"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1943,7 +3314,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/bottles.ts:109",
+       "src/rooms/bottles.ts:110"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -1996,7 +3377,25 @@
        "prior": 1
       }
      ],
-     "repeats": 1015
+     "repeats": 1015,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:37",
+       "src/rooms/truhla.ts:38",
+       "src/rooms/truhla.ts:39",
+       "src/rooms/truhla.ts:40",
+       "src/rooms/truhla.ts:41",
+       "src/rooms/truhla.ts:55",
+       "src/rooms/truhla.ts:57",
+       "src/rooms/truhla.ts:58",
+       "src/rooms/truhla.ts:60",
+       "src/rooms/truhla.ts:61"
+      ],
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 1016
+     }
     },
     {
      "opener": "tru-v-vkupe",
@@ -2030,7 +3429,22 @@
        "prior": 1
       }
      ],
-     "repeats": 1015
+     "repeats": 1015,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:49",
+       "src/rooms/truhla.ts:50",
+       "src/rooms/truhla.ts:55",
+       "src/rooms/truhla.ts:57",
+       "src/rooms/truhla.ts:58",
+       "src/rooms/truhla.ts:60",
+       "src/rooms/truhla.ts:61"
+      ],
+      "merged": false,
+      "separate": true,
+      "follows": [],
+      "plays": 1017
+     }
     },
     {
      "opener": "tru-m-trpyt",
@@ -2040,7 +3454,16 @@
        "prior": 1
       }
      ],
-     "repeats": 646
+     "repeats": 646,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:129"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 648
+     }
     },
     {
      "opener": "tru-m-truhla1",
@@ -2054,7 +3477,17 @@
        "prior": 2
       }
      ],
-     "repeats": 382
+     "repeats": 382,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:118",
+       "src/rooms/truhla.ts:119"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 383
+     }
     },
     {
      "opener": "tru-m-truhla0",
@@ -2068,7 +3501,17 @@
        "prior": 2
       }
      ],
-     "repeats": 316
+     "repeats": 316,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:118",
+       "src/rooms/truhla.ts:119"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 317
+     }
     },
     {
      "opener": "tru-m-vzit2",
@@ -2082,7 +3525,17 @@
        "prior": 2
       }
      ],
-     "repeats": 239
+     "repeats": 239,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 240
+     }
     },
     {
      "opener": "tru-m-vzit0",
@@ -2096,7 +3549,17 @@
        "prior": 2
       }
      ],
-     "repeats": 223
+     "repeats": 223,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 224
+     }
     },
     {
      "opener": "tru-m-vzit1",
@@ -2110,7 +3573,17 @@
        "prior": 2
       }
      ],
-     "repeats": 220
+     "repeats": 220,
+     "origins": {
+      "sites": [
+       "src/rooms/truhla.ts:122",
+       "src/rooms/truhla.ts:123"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 221
+     }
     }
    ]
   },
@@ -2138,7 +3611,22 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:121",
+       "src/rooms/knihovna.ts:122",
+       "src/rooms/knihovna.ts:123",
+       "src/rooms/knihovna.ts:124",
+       "src/rooms/knihovna.ts:125",
+       "src/rooms/knihovna.ts:126",
+       "src/rooms/knihovna.ts:127"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "kni-m-svicny",
@@ -2152,7 +3640,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:102",
+       "src/rooms/knihovna.ts:103"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "kni-v-prolezt",
@@ -2178,7 +3676,23 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/knihovna.ts:106",
+       "src/rooms/knihovna.ts:107",
+       "src/rooms/knihovna.ts:108",
+       "src/rooms/knihovna.ts:109",
+       "src/rooms/knihovna.ts:110",
+       "src/rooms/knihovna.ts:111",
+       "src/rooms/knihovna.ts:112",
+       "src/rooms/knihovna.ts:113"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -2198,7 +3712,19 @@
        "prior": 2
       }
      ],
-     "repeats": 4
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:137",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143",
+       "src/rooms/jeskyne.ts:149"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     }
     },
     {
      "opener": "jes-m-potvora1",
@@ -2212,7 +3738,19 @@
        "prior": 2
       }
      ],
-     "repeats": 3
+     "repeats": 3,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:138",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143",
+       "src/rooms/jeskyne.ts:149"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 4
+     }
     },
     {
      "opener": "jes-m-potvora2",
@@ -2226,7 +3764,18 @@
        "prior": 2
       }
      ],
-     "repeats": 2
+     "repeats": 2,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:139",
+       "src/rooms/jeskyne.ts:142",
+       "src/rooms/jeskyne.ts:143"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 3
+     }
     },
     {
      "opener": "jes-m-ryba",
@@ -2240,7 +3789,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:109",
+       "src/rooms/jeskyne.ts:110"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "jes-v-gral",
@@ -2258,7 +3817,20 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/jeskyne.ts:117",
+       "src/rooms/jeskyne.ts:118",
+       "src/rooms/jeskyne.ts:121",
+       "src/rooms/jeskyne.ts:122",
+       "src/rooms/jeskyne.ts:123"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -2286,7 +3858,19 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:120",
+       "src/rooms/gral.ts:121",
+       "src/rooms/gral.ts:123",
+       "src/rooms/gral.ts:124"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "gr-m-svaty0",
@@ -2300,7 +3884,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:132",
+       "src/rooms/gral.ts:133"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "gr-v-tuseni",
@@ -2314,7 +3908,17 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/gral.ts:128",
+       "src/rooms/gral.ts:129"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ],
    "stoppedAt": 356,
@@ -2337,7 +3941,17 @@
        "prior": 2
       }
      ],
-     "repeats": 4
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:133",
+       "src/rooms/zx.ts:134"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 6
+     }
     },
     {
      "opener": "zx-m-jetpack",
@@ -2347,7 +3961,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:156"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "zx-m-ocel",
@@ -2357,7 +3980,16 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:142"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "zx-m-premyslis",
@@ -2379,7 +4011,19 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:108",
+       "src/rooms/zx.ts:114",
+       "src/rooms/zx.ts:115",
+       "src/rooms/zx.ts:116"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     },
     {
      "opener": "zx-v-hry",
@@ -2389,7 +4033,16 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/zx.ts:101"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -2417,7 +4070,19 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/warcr2.ts:141",
+       "src/rooms/warcr2.ts:142",
+       "src/rooms/warcr2.ts:143",
+       "src/rooms/warcr2.ts:144"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -2444,7 +4109,17 @@
        "prior": 1
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/puzzle.ts:91",
+       "src/rooms/puzzle.ts:92"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ]
   },
@@ -2460,7 +4135,16 @@
        "prior": 120
       }
      ],
-     "repeats": 154
+     "repeats": 154,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 155
+     }
     },
     {
      "opener": "disk-x-au2",
@@ -2470,7 +4154,16 @@
        "prior": 120
       }
      ],
-     "repeats": 145
+     "repeats": 145,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 146
+     }
     },
     {
      "opener": "disk-x-au0",
@@ -2480,7 +4173,16 @@
        "prior": 120
       }
      ],
-     "repeats": 133
+     "repeats": 133,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:229"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 134
+     }
     },
     {
      "opener": "disk-x-vir1",
@@ -2494,7 +4196,20 @@
        "prior": 110
       }
      ],
-     "repeats": 16
+     "repeats": 16,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 23
+     }
     },
     {
      "opener": "disk-x-vir2",
@@ -2508,7 +4223,20 @@
        "prior": 110
       }
      ],
-     "repeats": 9
+     "repeats": 9,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 11
+     }
     },
     {
      "opener": "disk-x-vir0",
@@ -2522,7 +4250,25 @@
        "prior": 110
       }
      ],
-     "repeats": 8
+     "repeats": 8,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:165",
+       "src/rooms/disketa.ts:166",
+       "src/rooms/disketa.ts:167",
+       "src/rooms/disketa.ts:168",
+       "src/rooms/disketa.ts:169"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [
+       {
+        "opener": "disk-x-au0",
+        "times": 1
+       }
+      ],
+      "plays": 10
+     }
     },
     {
      "opener": "disk-m-tvorecci",
@@ -2544,7 +4290,19 @@
        "prior": 2
       }
      ],
-     "repeats": 4
+     "repeats": 4,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:134",
+       "src/rooms/disketa.ts:135",
+       "src/rooms/disketa.ts:136",
+       "src/rooms/disketa.ts:137"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 5
+     }
     },
     {
      "opener": "disk-m-nahrat",
@@ -2570,7 +4328,20 @@
        "prior": 2
       }
      ],
-     "repeats": 1
+     "repeats": 1,
+     "origins": {
+      "sites": [
+       "src/rooms/disketa.ts:123",
+       "src/rooms/disketa.ts:124",
+       "src/rooms/disketa.ts:125",
+       "src/rooms/disketa.ts:126",
+       "src/rooms/disketa.ts:127"
+      ],
+      "merged": false,
+      "separate": false,
+      "follows": [],
+      "plays": 2
+     }
     }
    ],
    "stoppedAt": 5296,

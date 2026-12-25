@@ -31,7 +31,7 @@ interface ScanRoom {
   num: number;
   moves: number;
   stoppedAt?: number;
-  conversations: { opener: string; repeats: number; lines: { name: string; prior: number }[] }[];
+  conversations: { opener: string; repeats: number; lines: { name: string; prior: number }[]; origins?: unknown }[];
 }
 
 const pad = (n: number): string => String(n).padStart(3, '0');
@@ -75,7 +75,7 @@ function data() {
     num: r.num,
     moves: r.moves,
     stoppedAt: r.stoppedAt ?? null,
-    conversations: r.conversations.map((c) => ({ opener: c.opener, repeats: c.repeats, lines: c.lines.map((l) => lineInfo(r.num, l.name, l.prior)) })),
+    conversations: r.conversations.map((c) => ({ opener: c.opener, repeats: c.repeats, origins: c.origins ?? null, lines: c.lines.map((l) => lineInfo(r.num, l.name, l.prior)) })),
     fishLines: [...fft(r.num).values()].filter((e) => isFish(e.name)).map((e) => ({ name: e.name, cz: vectorSubtitleText(e.cz.text).trim(), en: vectorSubtitleText(e.en.text).trim() })),
   }));
   return { scan: scan ? { seed: scan.seed, wait: scan.wait } : null, modes: MODES, rooms, decisions: loadDecisions() };

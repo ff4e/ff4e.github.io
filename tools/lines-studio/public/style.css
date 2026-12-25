@@ -36,3 +36,5 @@ button.play { cursor: pointer; }
 .modes .mode.on { background: #2a7; border-color: #2a7; color: #fff; }
 .save-alt { margin-top: 4px; }
 .decide .clear { margin-left: auto; font-size: 11px; cursor: pointer; }
+.origin { font: 11px ui-monospace, monospace; color: #888; margin-top: 4px; }
+.warn { color: #a60; font-size: 12px; margin-top: 2px; }

@@ -15,7 +15,9 @@
  * The result feeds the lines studio (`npm run studio:lines`): it is written to
  * `out/undo-repeat-scan/scan.json` and merged, room by room, into the committed
  * `tools/lines-studio/scan.json`. It cannot see a conversation the solution never reaches,
- * nor one whose trigger an undo-and-replay of a single move does not fire again.
+ * nor one whose trigger an undo-and-replay of a single move does not fire again. Each
+ * conversation also carries where in the code it was queued from and what it followed
+ * (`conversationOrigins.ts`), the evidence for a grouping the one-tick rule got wrong.
  *
  * Options: `FF_TEST_SEED`, `FF_UNDO_REPEAT_SCAN_WAIT` (most ticks to let the room talk
  * after a move, default 1500) and `FF_UNDO_REPEAT_SCAN_SKIP` (rooms to leave out).
@@ -28,6 +30,7 @@ import { setUndoRepeatDecisions, setUndoRepeatObserver, type UndoRepeatEvent } f
 import { decodeMoves } from '../src/core/solutionMoves.js';
 import { ROOMS } from '../src/data/roomTable.js';
 import { roomScript } from '../src/rooms/index.js';
+import { recordOrigins, type Origins } from './conversationOrigins.js';
 import { roomHarness } from './undoRoomHarness.js';
 import { seedRandom } from './rng.js';
 
@@ -50,6 +53,8 @@ interface Conversation {
   lines: { name: string; prior: number }[];
   /** Undo repeats heard over the scan. */
   repeats: number;
+  /** Where it was queued from, and what it followed (`conversationOrigins.ts`). */
+  origins?: Origins;
 }
 interface RoomResult {
   num: number;
@@ -74,7 +79,10 @@ function scanRoom(jmeno: string, num: number): RoomResult {
     if (e.lines.length > c.lines.length) c.lines = e.lines;
     found.set(e.opener, c);
   });
+  let clock = (): number => 0;
+  const origins = recordOrigins(() => clock());
   const h = roomHarness(jmeno);
+  clock = () => h.mix.now;
   const moves = decodeMoves(roomScript(jmeno)!.solution!).length;
   const result: RoomResult = { num, moves, conversations: [] };
   const talkOut = (): void => {
@@ -102,6 +110,11 @@ function scanRoom(jmeno: string, num: number): RoomResult {
     }
   } finally {
     setUndoRepeatObserver(null);
+    const seen = origins.stop();
+    for (const c of found.values()) {
+      const o = seen.get(c.opener);
+      if (o) c.origins = o;
+    }
   }
   result.conversations = [...found.values()].sort((a, b) => b.repeats - a.repeats || a.opener.localeCompare(b.opener));
   return result;

@@ -78,6 +78,14 @@ function card(r, c) {
       el('td', { className: 'cz', textContent: l.cz })));
   }
   box.append(t);
+  const o = c.origins;
+  if (o) {
+    const where = el('div', { className: 'origin', textContent: `queued from ${o.sites.join(', ')}` });
+    box.append(where);
+    if (o.merged) box.append(el('div', { className: 'warn', textContent: '⚠ Queued from two different functions on one tick: probably two triggers merged into one conversation. A decision applies to both.' }));
+    else if (o.separate) box.append(el('div', { className: 'warn', textContent: '⚠ Queued from separate blocks of one function: one trigger written in steps, or two triggers that fired together. Check the code lines above.' }));
+    for (const f of o.follows) box.append(el('div', { className: 'warn', textContent: `⚠ Started right as ${f.opener} ended (${f.times} of ${o.plays} plays): maybe a reply to it, split into its own conversation.` }));
+  }
   if (c.opener.startsWith('ob-')) box.append(el('div', { className: 'note', textContent: 'Shared idle chatter: this decision applies in every room.' }));
 
   // Buttons, not a <select>: the embedded browser panel does not apply a pick from a native
