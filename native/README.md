@@ -189,7 +189,7 @@ compositor's.
 The web grades the AI tier with a CSS `filter: contrast() saturate() brightness()` over the
 game's canvases (`src/app/aiFilter.ts`, `index.html`); the native host renders only that
 tier, so it grades always, with the same numbers read the same way: `AI_FILTER_DEFAULT`
-(1.05 / 1.10 / 1.03 today), or a deviation the web's dev bar left in `ff.aiFilter`
+(1.05 / 1.10 / 1 today), or a deviation the web's dev bar left in `ff.aiFilter`
 (`initAiFilter`, imported as it is). It is applied on the GPU, in the pass that presents the
 picture to the window (`css_grade` in `shaders.metal`, after `fs_present`'s box filter):
 each function's Filter Effects matrix, in the shorthand's order, on the sRGB-encoded values,
