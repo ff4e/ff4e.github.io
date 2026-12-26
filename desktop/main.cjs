@@ -356,6 +356,11 @@ ipcMain.on('ff4e:panel-visible', (e, visible) => {
   applyPanelVisibility();
 });
 
+// The map's EXIT corner.
+ipcMain.on('ff4e:quit', (e) => {
+  if (e.sender === roomWin?.webContents) app.quit();
+});
+
 app.on('before-quit', () => {
   quitting = true;
 });

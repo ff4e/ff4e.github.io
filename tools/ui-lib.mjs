@@ -468,6 +468,20 @@ export async function waitRoom(p, minCount = 0) {
 }
 
 /**
+ * What the `ai` map shows at a point inside the "I" of its EXIT label: 'dark' for the label,
+ * 'lit' for the label with its corner hovered, 'none' where it is painted out.
+ */
+export function exitLabel(p) {
+  return p.evaluate(() => {
+    const cv = document.getElementById('screen');
+    if (cv.width !== 2560) return `not the ai map (${cv.width} wide)`;
+    const [r, g, b] = cv.getContext('2d').getImageData(2310, 420, 1, 1).data;
+    if (r + g + b < 60) return 'dark';
+    return r > 230 && g > 160 && b < 60 ? 'lit' : 'none';
+  });
+}
+
+/**
  * Pick a room from the developer room dropdown and wait until that room really
  * is the live one.
  *

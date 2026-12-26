@@ -31,7 +31,8 @@ export const MAP_H = 480;
  * VCL constants; in the shipped mask their palette indices are:
  *   clNavy(12)→intro · clTeal(9)→exit · clOlive(4)→credits · clGreen(10)→options.
  * None collide with the branch-region mask indices (BRANCH_MASK), so the corners
- * are unambiguous. (Exit can't quit a browser tab, so it is left unwired here.)
+ * are unambiguous. (Exit can't quit a browser tab, so only the desktop app wires it:
+ * `liveMapCorner`, src/app/mapCorners.ts.)
  */
 export type MapAction = 'intro' | 'exit' | 'credits' | 'options';
 const CORNER_ACTION: Readonly<Record<number, MapAction>> = {

@@ -44,6 +44,7 @@ import { AiRoom, aiRoomGateAllows, loadAiRoom } from '../render/roomAi.js';
 import { SubtitleSystem } from '../render/subtitles.js';
 import { WorldMap } from '../render/worldMap.js';
 import { AiWorldMap, loadAiWorldMap } from '../render/worldMapAi.js';
+import { canQuit } from '../platform/desktopHost.js';
 import { frameEffectsActive, spriteCheats } from './cheats.js';
 
 /** What this module needs to see of the running game. */
@@ -481,7 +482,7 @@ async function ensureAiWorldMap(): Promise<void> {
   let held = false;
   try {
     if (!ui.worldMap) return;
-    aiWorldMap = await loadAiWorldMap('/data/', ui.worldMap);
+    aiWorldMap = await loadAiWorldMap('/data/', ui.worldMap, canQuit());
   } catch (e) {
     if (!isAssetError(e)) throw e;
     // Nothing was learned (a failure), or the deploy is broken (a 404) — and the map is

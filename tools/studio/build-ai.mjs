@@ -72,6 +72,7 @@ import {
   decodePngRgba, encodePngRgba, thinOutline, stretchToBBox, smoothEdges, generateVariantAt, layerPadFor, LAYER_PAD, SCALE,
   MAX_SCALE, scaleForRoomSize, variantName,
 } from './lib/upscale.mjs';
+import { exitPatchName, splitExitLabel } from '../lib/mapExit.mjs';
 import { RECIPE_ID, recipeUpscale } from './lib/outlineTransplant.mjs';
 import { SKELETON, SOURCE_TOUCHUPS, composeFrame, mirrorPng, wholeFishFrames } from './lib/wholeFish.mjs';
 
@@ -750,12 +751,19 @@ function buildMenu(byRoom, report) {
       // recoverable build failure into a MISSING asset, which at runtime is the silent
       // tier-fallback bug class. `next[a.out]` is left unset either way, so the next
       // build retries this target.
+      // The two map layers ship without the EXIT label, which goes out as its own patch.
+      const patch = exitPatchName(a.name);
+      const work = patch ? mkdtempSync(join(tmpdir(), 'mapexit-')) : null;
       try {
-        toWebp(png, outAbs);
+        const split = patch ? splitExitLabel(png, work) : null;
+        if (split) toWebp(split.label, join(dstDir, patch));
+        toWebp(split?.clean ?? png, outAbs);
       } catch (e) {
         console.error(`  ! ${a.out}: ${e.message}`);
         failed++;
         continue;
+      } finally {
+        if (work) rmSync(work, { recursive: true, force: true });
       }
     } else {
       copyFileSync(png, outAbs); // already the matted RGBA ×4 sprite

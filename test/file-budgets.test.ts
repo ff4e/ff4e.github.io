@@ -245,7 +245,8 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // tier's loader now rethrows everything, so the one caller that arms a hold and voids
   // the call needs an arm that releases it: a rejection escaping there is a room withheld
   // for ever, which is the frozen room the enhanced tier already documents.
-  ['src/app/art.ts', 686],
+  // 686 -> 687 for one import: whether the map's art includes the EXIT label.
+  ['src/app/art.ts', 687],
   // 567. Getting a room on screen and giving it a voice. Budgeted on arrival rather than
   // after growth: it crossed the 520 tripwire taking on the two post-art entry holds and
   // `loadExtraMusic`. The preload POLICY is deliberately not here — that is

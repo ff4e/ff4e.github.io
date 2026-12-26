@@ -16,6 +16,8 @@
  * What gets AI-upscaled here (smooth painted art — safe for super-resolution):
  *   mapa-0.BMP  -> mapa-0_ai.webp  (dark base layer, 640x480 -> 2560x1920, opaque)
  *   mapa-1.BMP  -> mapa-1_ai.webp  (lit  base layer,                        opaque)
+ *   (both base layers) -> mapa-N-exit_ai.webp  (the EXIT label, which is painted OUT of the
+ *                 shipped layers and laid back only in the desktop app: lib/mapExit.mjs)
  *   n0..n4.BMP  -> n0_ai.png..n4_ai.png   (room-ball sprites, 19x20 -> 76x80, RGBA)
  *   krokomer.BMP-> krokomer_ai.webp  (record-panel background frame + baked icons)
  *   ikonky.BMP  -> ikonky_ai.webp    (record-panel highlighted button icons)
@@ -55,6 +57,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { parseBmp, indicesToRgb24, bleedKey, smoothstep } from './lib/mapsrc.mjs';
+import { exitPatchName, splitExitLabel } from './lib/mapExit.mjs';
 
 const toolsDir = dirname(fileURLToPath(import.meta.url));
 const menuDir = join(dirname(toolsDir), 'public', 'data', 'Menu');
@@ -158,8 +161,12 @@ function buildLayer(name, bmp) {
       ['-y', '-v', 'error', '-f', 'rawvideo', '-pixel_format', 'rgb24',
         '-video_size', `${bmp.w}x${bmp.h}`, '-i', rawPath, inPng]);
     upscaleFile(inPng, aiPng, model);
+    const patch = exitPatchName(name);
+    const split = patch ? splitExitLabel(aiPng, work) : null;
+    if (split) run(`Encoding ${patch} (WebP q${WEBP_Q})`, 'cwebp',
+      ['-quiet', '-q', WEBP_Q, split.label, '-o', join(menuDir, patch)]);
     run(`Encoding ${outName} (WebP q${WEBP_Q})`, 'cwebp',
-      ['-quiet', '-q', WEBP_Q, aiPng, '-o', dst]);
+      ['-quiet', '-q', WEBP_Q, split?.clean ?? aiPng, '-o', dst]);
     console.log(`  wrote ${outName} (${bmp.w * SCALE}x${bmp.h * SCALE}, ${(statSync(dst).size / 1e3).toFixed(0)} KB)`);
   } finally {
     rmSync(work, { recursive: true, force: true });

@@ -9,6 +9,7 @@ if (window.opener === null) {
     panelDocked: config.panelDocked === true,
     setPanelVisible: (visible) => ipcRenderer.send('ff4e:panel-visible', visible === true),
     setContentSize: (size) => ipcRenderer.send('ff4e:content-size', size ?? null),
+    quit: () => ipcRenderer.send('ff4e:quit'),
     onPanelEvent: (listener) => {
       ipcRenderer.on('ff4e:panel', (_e, event) => listener(event));
     },

@@ -37,6 +37,8 @@ export interface DesktopHost {
    * a shell from before it existed simply does not offer it.
    */
   setContentSize?(size: DesktopContentSize | null): void;
+  /** Quit the app. Optional for the same reason. */
+  quit?(): void;
   /** Subscribe to the shell's panel events. */
   onPanelEvent(listener: (event: DesktopPanelEvent) => void): void;
 }
@@ -44,4 +46,12 @@ export interface DesktopHost {
 /** The desktop host, or null anywhere else. */
 export function desktopHost(): DesktopHost | null {
   return (globalThis as { ff4eDesktop?: DesktopHost }).ff4eDesktop ?? null;
+}
+
+/**
+ * Can the game quit itself? Only in the desktop app: a browser tab cannot be closed from
+ * inside, and a phone or TV app must not. The map's EXIT corner exists exactly where it can.
+ */
+export function canQuit(): boolean {
+  return typeof desktopHost()?.quit === 'function';
 }

@@ -220,7 +220,7 @@ function usableButtons(room: number): InfoButton[] {
  * Press a record-panel button (Run / Replay / Cancel) for `room`: daRun, daReplay, daCancel.
  * A Run or Replay of a solved depth-15 room shows the leg's story page first
  * (daClickAndRun, UMain.pas:958→966, and :1030).
- * restates src/app/main.ts `function clickMapAt(` @ 1005c9d2ed20
+ * restates src/app/main.ts `function clickMapAt(` @ 087a74b223ca
  */
 function activateInfoButton(room: number, btn: InfoButton | null): void {
   if (btn === 'run' || btn === 'replay') {
@@ -273,7 +273,7 @@ function press(): void {
 /**
  * Ⓐ on a corner button: what a click on it does (daIntro, daCredits, UMain.pas:1064-1135).
  * Exit is not selectable natively (`NATIVE_CORNERS`), so it never gets here.
- * restates src/app/mapNav.ts `export function dispatchMapCorner(` @ 39aefac50d91
+ * restates src/app/mapNav.ts `export function dispatchMapCorner(` @ 4103755541d6
  */
 function dispatchMapCorner(action: MapAction): void {
   switch (action) {

@@ -41,7 +41,8 @@ export async function loadMapArt(io: MapIo, lang: PlaqueLang): Promise<MapArt> {
   const worldMap = new WorldMap(bmps[0]!, bmps[1]!, bmps[2]!, bmps.slice(3));
   const [krokomer, ikonky, cisla] = await Promise.all(['krokomer.BMP', 'ikonky.BMP', 'cisla.BMP'].map(bmp));
   const desky = await loadDesky(io, lang);
-  // restates src/render/worldMapAi.ts `export async function loadAiWorldMap(` @ 146803054ba3
+  // (without the EXIT label's patches: natively Back at the map is the way out)
+  // restates src/render/worldMapAi.ts `export async function loadAiWorldMap(` @ 17bf5c53bc39
   const ai = await Promise.all(
     ['mapa-0_ai.webp', 'mapa-1_ai.webp', 'krokomer_ai.webp', 'ikonky_ai.webp', 'loading_ai.webp',
       'n0_ai.png', 'n1_ai.png', 'n2_ai.png', 'n3_ai.png', 'n4_ai.png'].map((f) => io.image(`/data/Menu/${f}`)),
