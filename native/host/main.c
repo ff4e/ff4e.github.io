@@ -22,9 +22,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#ifdef __APPLE__
-#include <TargetConditionals.h>
-#endif
 #ifdef _WIN32
 #include <io.h>
 #else
@@ -222,7 +219,18 @@ static SDL_GPUGraphicsPipeline *pipeline(const char *vs, Uint32 vs_uniforms, con
   return p;
 }
 
+/*
+ * The widest and tallest texture an Apple TV HD's GPU takes (A8, MTLGPUFamilyApple2; every
+ * later one takes 16384). Kept to on every platform, so that a picture too big for the HD
+ * fails the Mac's checks and not a player's TV.
+ */
+#define MAX_TEXTURE 8192
+
 static SDL_GPUTexture *make_texture(SDL_GPUTextureFormat fmt, int w, int h, SDL_GPUTextureUsageFlags usage) {
+  if (w > MAX_TEXTURE || h > MAX_TEXTURE) {
+    SDL_SetError("%d×%d is over %d", w, h, MAX_TEXTURE);
+    die("make_texture");
+  }
   SDL_GPUTextureCreateInfo ci = {0};
   ci.type = SDL_GPU_TEXTURETYPE_2D;
   ci.format = fmt;
@@ -1351,6 +1359,42 @@ static JSValue n_decodeImage(JSContext *ctx, JSValueConst self, int argc, JSValu
   JS_SetPropertyStr(ctx, o, "id", JS_NewInt32(ctx, add_texture(t, w, h)));
   JS_SetPropertyStr(ctx, o, "width", JS_NewInt32(ctx, w));
   JS_SetPropertyStr(ctx, o, "height", JS_NewInt32(ctx, h));
+  return o;
+}
+
+/*
+ * decodeImageBands(webp): decodeImage for an image taller than a texture may be (the credits'
+ * strip, 2560×13140): {width, height, bands: [{id, top, height}]}, each band `height` rows of
+ * the image from row `top`. Neighbours share two rows, one past each side of the seam between
+ * them, so a band sampled bilinearly up to its seam reads the texels the whole image would
+ * (nativeSurface.ts `drawTallImage`).
+ */
+static JSValue n_decodeImageBands(JSContext *ctx, JSValueConst self, int argc, JSValueConst *argv) {
+  size_t n = 0;
+  uint8_t *p = JS_GetArrayBuffer(ctx, &n, argv[0]);
+  if (!p) return JS_EXCEPTION;
+  int w = 0, h = 0;
+  uint8_t *rgba = WebPDecodeRGBA(p, n, &w, &h);
+  if (!rgba) return JS_ThrowTypeError(ctx, "WebP decode failed");
+  premultiply(rgba, (size_t)w * (size_t)h * 4);
+  JSValue bands = JS_NewArray(ctx);
+  Uint32 count = 0;
+  for (int top = 0;; top += MAX_TEXTURE - 2) {
+    const int rows = SDL_min(MAX_TEXTURE, h - top);
+    SDL_GPUTexture *t = make_texture(SDL_GPU_TEXTUREFORMAT_R8G8B8A8_UNORM, w, rows, SDL_GPU_TEXTUREUSAGE_SAMPLER);
+    upload(t, rgba + (size_t)top * (size_t)w * 4, w, rows, 4);
+    JSValue b = JS_NewObject(ctx);
+    JS_SetPropertyStr(ctx, b, "id", JS_NewInt32(ctx, add_texture(t, w, rows)));
+    JS_SetPropertyStr(ctx, b, "top", JS_NewInt32(ctx, top));
+    JS_SetPropertyStr(ctx, b, "height", JS_NewInt32(ctx, rows));
+    JS_SetPropertyUint32(ctx, bands, count++, b);
+    if (top + rows == h) break;
+  }
+  WebPFree(rgba);
+  JSValue o = JS_NewObject(ctx);
+  JS_SetPropertyStr(ctx, o, "width", JS_NewInt32(ctx, w));
+  JS_SetPropertyStr(ctx, o, "height", JS_NewInt32(ctx, h));
+  JS_SetPropertyStr(ctx, o, "bands", bands);
   return o;
 }
 
@@ -2514,7 +2558,7 @@ static void install(JSContext *ctx) {
       {"background", n_background, 12}, {"setBands", n_setBands, 2},
       {"disintegrate", n_disintegrate, 8},
       {"present", n_present, 0},       {"saveComposite", n_saveComposite, 1},
-      {"decodeImage", n_decodeImage, 1}, {"surfCreate", n_surfCreate, 2},
+      {"decodeImage", n_decodeImage, 1}, {"decodeImageBands", n_decodeImageBands, 1}, {"surfCreate", n_surfCreate, 2},
       {"surfQuad", n_surfQuad, 16},     {"surfClear", n_surfClear, 1},
       {"surfPut", n_surfPut, 2},        {"presentTexture", n_presentTexture, 1},
       {"setGrade", n_setGrade, 3},      {"presentProbe", n_presentProbe, 4},
@@ -2648,10 +2692,7 @@ static SDL_GPUDevice *create_device(void) {
 static void no_gpu(bool alert) {
   const char *why = SDL_GetError();
   char msg[512];
-#if defined(SDL_PLATFORM_TVOS) && TARGET_OS_SIMULATOR
-  SDL_snprintf(msg, sizeof msg, "SDL GPU (Metal) does not start in the Apple TV Simulator (%s). "
-               "The game needs a real Apple TV; --startup-probe checks the rest here.", why);
-#elif defined(SDL_PLATFORM_ANDROID)
+#if defined(SDL_PLATFORM_ANDROID)
   SDL_snprintf(msg, sizeof msg, "This TV cannot run the game: it needs Vulkan graphics, and SDL GPU (Vulkan) "
                "could not start (%s).", why);
 #else

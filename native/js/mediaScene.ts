@@ -14,7 +14,7 @@
  *       the roll each time after it opened (`creditsAt`, `paintCredits`), at the art's own
  *       size: PREFIX-<i>.rgba
  */
-import { NativeSurface } from './nativeSurface.js';
+import { NativeSurface, drawTallImage } from './nativeSurface.js';
 import { creditsAt, loadCreditsArt, paintCredits } from './creditsScreen.js';
 import { creditsTranslate } from '../../src/render/creditsAi.js';
 import { readBytes } from './shims.js';
@@ -83,9 +83,9 @@ export async function renderCreditsScene(times: number[], prefix: string, mutate
       if (mutate === 'nostat') {
         s.translate(0, t + mh);
         s.scale(1, -1);
-        s.drawImage(art.mov, 0, 0, W, mh);
+        drawTallImage(s, art.mov, 0, 0, W, mh);
       } else {
-        s.drawImage(art.mov, 0, t, W, mh);
+        drawTallImage(s, art.mov, 0, t, W, mh);
       }
       s.restore();
       if (mutate === 'unflipped') s.drawImage(art.stat, 0, 0, W, H);

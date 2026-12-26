@@ -1,8 +1,7 @@
 /**
  * `--startup-probe`: everything the game needs at start that is not the GPU, checked and
- * reported on one line, then quit. It is what can be run where SDL GPU cannot start — the
- * Apple TV Simulator (native/README.md, "Apple TV") — and it runs in `npm run native:check` too, so
- * it cannot rot: the bundle evaluated (it is running), the platform it was built for, the
+ * reported on one line, then quit. It is what can be run where SDL GPU cannot start, and it
+ * runs in `npm run native:check`, so it cannot rot: the bundle evaluated (it is running), the platform it was built for, the
  * store opened and written through the same shim and host calls the game uses, the assets
  * readable from the asset root, and the sound — the mixer opened on the system's output and
  * a music track decoded by the platform's AAC decoder. Exits non-zero on the first failure.

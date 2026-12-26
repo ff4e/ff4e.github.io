@@ -10,7 +10,7 @@
  *     `menus.ts`. Controls: native/README.md.
  *   ff4e-native <bundle.js> --root <public dir> [--headless] --startup-probe [--store F]
  *     what the game needs at start except the GPU (`startupProbe.ts`): the store, the assets,
- *     the sound. The one thing that runs in the Apple TV Simulator, where SDL GPU does not.
+ *     the sound.
  *   ff4e-native <bundle.js> --root <public dir> --headless --smoke ROOMS [--smoke-player ROOMS] --store F
  *     the smoke gate (`smoke.ts`): plays rooms through the real flow, headless, and exits
  *     non-zero unless each one is won.

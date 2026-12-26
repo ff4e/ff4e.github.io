@@ -100,7 +100,7 @@ others are small enough to read.
   generator); `native/host/platform_tvos.m` is the remote's absolute d-pad, its Menu/Back handler and the
   device log; the release lane is
   `tools/release-testflight-tvos.mjs` (sharing `tools/testflight-lib.mjs` with the iOS one).
-  `startupProbe.ts` checks the store, the assets and the sound without a GPU (the Simulator).
+  `startupProbe.ts` checks the store, the assets and the sound without a GPU.
 
 ### Map of `src/app/`
 

@@ -19,9 +19,9 @@
  * platform must be added to the app in App Store Connect (the app's page → "+" beside the
  * platforms → tvOS), or the upload is refused.
  *
- * ── tvOS 27 ─────────────────────────────────────────────────────────────────
- * The app requires tvOS 27 (Apple TV 4K 2nd generation and newer: native/CMakeLists.txt says
- * why), so it needs an Xcode with the tvOS 27 SDK; the script stops at once without one.
+ * ── tvOS ────────────────────────────────────────────────────────────────────
+ * The app runs on tvOS 17 and up (every Apple TV from the HD on: native/CMakeLists.txt says
+ * how); building it needs an Xcode with the tvOS 27 SDK.
  *
  * ── Signing ─────────────────────────────────────────────────────────────────
  * Not the iOS lane's way. An automatically signed archive first needs a tvOS DEVELOPMENT
