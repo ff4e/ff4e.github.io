@@ -1,0 +1,26 @@
+{
+  "take": "4f429a46bd",
+  "line": "tet-v-hotovo",
+  "scene": "idea-c",
+  "recipe": "cf542f8fcb53",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 597111,
+  "tagged": "[proudly] Okay, I'm done. On a computer, type XTETRIS and you can get to it. Steer the pieces the way you steer us.",
+  "createdAt": "2026-12-26T16:50:37.358Z",
+  "cut": [
+    4.31,
+    11.84
+  ],
+  "dur": 7.47,
+  "check": {
+    "asr": "Okay, I'm done. On a computer, type X Tetris and you can get to it. Steer the pieces the way you steer us.",
+    "ok": true
+  }
+}

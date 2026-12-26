@@ -111,11 +111,11 @@
     "sl-m-jekot": {
       "speaker": "small",
       "cz": "(a scream)",
-      "text": "Aaaah!",
-      "tagged": "[screams] Aaaah!",
+      "text": "Oooops!",
+      "tagged": "[ironical] Oooops!",
       "czSec": 1.1,
-      "unchecked": "a scream, no words",
-      "note": "No subtitle in the FFT: a short scream, voiced so it is her English voice."
+      "unchecked": "a drawn-out Oops: the check hears 'Oops!' and fails the spelling",
+      "note": "No subtitle in the FFT: a short scream in Czech; \"Oooops!\" in English at the owner's request (the figure topples over). | 2026-12-26 studio: tags \"[startled] Oooops!\" -> \"[startled, ironical] Oooops!\" | 2026-12-26 studio: tags \"[startled, ironical] Oooops!\" -> \"[ironical] Oooops!\""
     }
   },
   "scenes": [

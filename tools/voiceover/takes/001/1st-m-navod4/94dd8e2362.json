@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-m-navod4",
+  "scene": "tutorial",
+  "recipe": "f12b1b5cfbbb",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[animated, enthusiastic] And if you hold one direction for a while...",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    12.52,
+    14.96
+  ],
+  "dur": 2.44,
+  "check": {
+    "asr": "And if you hold one direction for a while?",
+    "ok": true
+  }
+}

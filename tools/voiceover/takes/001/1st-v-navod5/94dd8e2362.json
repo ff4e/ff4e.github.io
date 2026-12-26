@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-v-navod5",
+  "scene": "tutorial",
+  "recipe": "19985c607043",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[continuing her sentence, carefully] ...and there's nothing in our way...",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    14.96,
+    17.14
+  ],
+  "dur": 2.23,
+  "check": {
+    "asr": "And there's nothing in our way.",
+    "ok": true
+  }
+}

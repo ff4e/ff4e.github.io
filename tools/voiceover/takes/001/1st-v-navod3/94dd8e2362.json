@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-v-navod3",
+  "scene": "tutorial",
+  "recipe": "3ec99709108d",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[explaining patiently] If you're not sure which one of us is active, just try to move.",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    8.92,
+    12.52
+  ],
+  "dur": 3.55,
+  "check": {
+    "asr": "If you're not sure which one of us is active, just try to move.",
+    "ok": true
+  }
+}

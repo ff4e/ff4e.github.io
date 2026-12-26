@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-m-navod6",
+  "scene": "tutorial",
+  "recipe": "7cef8717032b",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[finishing the sentence, simply] ...we'll just keep swimming.",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    17.14,
+    18.87
+  ],
+  "dur": 1.69,
+  "check": {
+    "asr": "We'll just keep swimming.",
+    "ok": true
+  }
+}

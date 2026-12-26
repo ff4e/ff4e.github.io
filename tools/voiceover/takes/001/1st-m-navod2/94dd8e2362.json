@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-m-navod2",
+  "scene": "tutorial",
+  "recipe": "b1cfa78a9a14",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[eagerly chiming in] But only one of us can move at a time. The other one has to wait.",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    4.75,
+    8.92
+  ],
+  "dur": 4.11,
+  "check": {
+    "asr": "But only one of us can move at a time. The other one has to wait.",
+    "ok": true
+  }
+}

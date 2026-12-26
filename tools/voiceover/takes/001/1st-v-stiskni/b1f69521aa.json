@@ -1,0 +1,26 @@
+{
+  "take": "b1f69521aa",
+  "line": "1st-v-stiskni",
+  "scene": "mistake",
+  "recipe": "6500b32f8888",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 630406,
+  "tagged": "[instructive, a bit formal] You have to use the thing that puts everything back where it was.",
+  "createdAt": "2026-12-26T16:49:48.813Z",
+  "cut": [
+    10,
+    13.37
+  ],
+  "dur": 3.14,
+  "check": {
+    "asr": "You have to use the thing that puts everything back where it was.",
+    "ok": true
+  }
+}

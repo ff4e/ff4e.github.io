@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-v-navod7",
+  "scene": "tutorial",
+  "recipe": "177193899f22",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[explaining, with a touch of bravado] And if there is something in our way, we'll try to push it aside. Obstacles or NO obstacles.",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    18.87,
+    24.68
+  ],
+  "dur": 5.77,
+  "check": {
+    "asr": "And if there is something in our way, we'll try to push it aside. Obstacles or no obstacles.",
+    "ok": true
+  }
+}

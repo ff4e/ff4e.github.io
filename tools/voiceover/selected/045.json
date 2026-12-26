@@ -68,61 +68,57 @@
   "k1-pap-3xkruty": {
     "take": "a33e395e1a",
     "recipe": "5e760a45d4c5",
-    "auto": true,
-    "retake": {
-      "note": "another take (studio)",
-      "at": "2026-12-19T00:45:17.223Z"
-    }
+    "approved": "2026-12-26T17:46:49.524Z"
   },
   "k1-pap-drahokamy": {
     "take": "f53e963138",
     "recipe": "8371a18446e3",
-    "auto": true
+    "approved": "2026-12-26T17:46:28.451Z"
   },
   "k1-pap-drahousek": {
     "take": "d52d660c08",
     "recipe": "575f01d6123b",
-    "auto": true
+    "approved": "2026-12-26T17:46:29.704Z"
   },
   "k1-pap-karamba": {
     "take": "30a296721d",
     "recipe": "0595fd8671f3",
-    "auto": true
+    "approved": "2026-12-26T17:46:30.566Z"
   },
   "k1-pap-kruci": {
     "take": "a33e395e1a",
     "recipe": "73446921f8fc",
-    "auto": true
+    "approved": "2026-12-26T17:46:50.988Z"
   },
   "k1-pap-kruty": {
     "take": "a33e395e1a",
     "recipe": "dae1a00fca5b",
-    "auto": true
+    "approved": "2026-12-26T17:46:47.708Z"
   },
   "k1-pap-nestrkej": {
     "take": "ca5db8b6cd",
     "recipe": "00fddc398c8c",
-    "auto": true
+    "approved": "2026-12-26T17:46:32.013Z"
   },
   "k1-pap-noproto": {
     "take": "465f177a43",
     "recipe": "ac3c7b42fb91",
-    "auto": true
+    "approved": "2026-12-26T17:46:31.342Z"
   },
   "k1-pap-prcice": {
     "take": "ca5db8b6cd",
     "recipe": "b1cd083d1f6d",
-    "auto": true
+    "approved": "2026-12-26T17:46:33.449Z"
   },
   "k1-pap-prekazet": {
     "take": "ca5db8b6cd",
     "recipe": "0074847a5737",
-    "auto": true
+    "approved": "2026-12-26T17:46:32.679Z"
   },
   "k1-pap-problem": {
     "take": "79cbd607eb",
     "recipe": "65a865ab0da3",
-    "auto": true
+    "approved": "2026-12-26T17:46:24.519Z"
   },
   "k1-pap-sakris": {
     "take": "79cbd607eb",
@@ -133,17 +129,17 @@
   "k1-pap-sestlustej": {
     "take": "ca5db8b6cd",
     "recipe": "076338a3efbe",
-    "auto": true
+    "approved": "2026-12-26T17:46:34.586Z"
   },
   "k1-pap-sucharek": {
     "take": "a33e395e1a",
     "recipe": "be42a7960dbf",
-    "auto": true
+    "approved": "2026-12-26T17:46:35.364Z"
   },
   "k1-pap-trhnisi": {
     "take": "79cbd607eb",
     "recipe": "f75584778dfe",
-    "auto": true
+    "approved": "2026-12-26T17:46:54.939Z"
   },
   "k1-pap-vodprejskni": {
     "take": "465f177a43",
