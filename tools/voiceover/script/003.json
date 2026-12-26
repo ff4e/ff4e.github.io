@@ -257,6 +257,15 @@
       "tagged": "[cheekily] So that you could try it again - this time without ANY hints.",
       "czSec": 4.14,
       "note": "Czech: lowish, slightly louder, brisk: a cheeky challenge"
+    },
+    "pra-m-zpet": {
+      "speaker": "small",
+      "cz": "Nebo vrať pár tahů. Třeba to postačí.",
+      "text": "Or undo a few moves. Maybe that's enough.",
+      "tagged": "[helpful] Or undo a few moves. Maybe that's enough.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -401,6 +410,16 @@
         5
       ],
       "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; queued after that restart (roompole[0] latch)"
+    },
+    {
+      "id": "undo",
+      "lines": [
+        "pra-m-zpet"
+      ],
+      "delays": [
+        8
+      ],
+      "source": "src/rooms/pravidla.ts — after pra-v-spatne"
     }
   ]
 }

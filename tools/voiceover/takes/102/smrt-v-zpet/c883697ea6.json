@@ -1,0 +1,26 @@
+{
+  "take": "c883697ea6",
+  "line": "smrt-v-zpet",
+  "scene": "smrt-v-zpet",
+  "recipe": "19b1109013c0",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 22569,
+  "tagged": "[urgently] Quick, undo that! I want her back.",
+  "createdAt": "2026-12-26T18:14:14.528Z",
+  "cut": [
+    0,
+    2.56
+  ],
+  "dur": 2.63,
+  "check": {
+    "asr": "Quick! Undo that! I want her back!",
+    "ok": true
+  }
+}

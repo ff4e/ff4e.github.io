@@ -1,0 +1,26 @@
+{
+  "take": "98022a93cf",
+  "line": "1st-v-1998",
+  "scene": "undo-hint",
+  "recipe": "b4af3da37404",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 508148,
+  "tagged": "[dryly amused] That's new. In 1998 we had to live with our mistakes.",
+  "createdAt": "2026-12-26T18:13:49.675Z",
+  "cut": [
+    3.47,
+    7.92
+  ],
+  "dur": 4.37,
+  "check": {
+    "asr": "That's new. In 1998, we had to live with our mistakes.",
+    "ok": true
+  }
+}

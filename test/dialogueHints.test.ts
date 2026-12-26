@@ -13,6 +13,7 @@ const state = {
   options: false,
   tetris: false,
   menu: false,
+  reducedMotion: false,
 };
 vi.mock('../src/app/gameState.js', () => ({
   get room() { return state.room; },
@@ -30,6 +31,7 @@ vi.mock('../src/app/phoneControls.js', () => ({ phoneMenuOpen: () => state.menu,
 const wrap = { appendChild: vi.fn() };
 vi.mock('../src/app/dom.js', () => ({ wrap }));
 
+const { panelCue } = await import('../src/app/panelLight.js');
 const { showDialogueHint, clearDialogueHint, syncDialogueHint } = await import('../src/app/dialogueHints.js');
 const overlay = {
   id: '', innerHTML: '',
@@ -50,12 +52,16 @@ const button = (box: Box, bar: Box) => ({
 });
 const save = button({ left: 12, top: 100, width: 56, height: 56 }, LEFT_BAR);
 const load = button({ left: 12, top: 172, width: 56, height: 56 }, LEFT_BAR);
+const undo = button({ left: 12, top: 244, width: 56, height: 56 }, LEFT_BAR);
+const phoneUndo = button({ left: 780, top: 320, width: 56, height: 56 }, { left: 0, top: 0, width: 844, height: 390 });
 const menuSave = button({ left: 746, top: 146, width: 100, height: 44 }, PHONE_MENU);
 const menuLoad = button({ left: 746, top: 96, width: 100, height: 44 }, PHONE_MENU);
 const getElementById = vi.fn(() => null);
 const BUTTONS: Record<string, unknown> = {
   '#touchbar [data-region="12"]': save,
   '#touchbar [data-region="13"]': load,
+  '#touchbar [data-region="24"]': undo,
+  '#phone-controls [data-region="24"]': phoneUndo,
   '#phone-menu [data-region="12"]': menuSave,
   '#phone-menu [data-region="13"]': menuLoad,
 };
@@ -85,11 +91,12 @@ beforeEach(() => {
   Object.assign(state, {
     room: {}, showmode: null, cutscene: null, replaymode: null,
     screen: 'room', helpOpen: false, loading: false, touch: true, phone: false, options: false, tetris: false,
-    menu: false,
+    menu: false, reducedMotion: false,
   });
   arrowNext = false;
   Object.assign(arrow, { id: '', innerHTML: '', hidden: false, style: { transform: '' }, dataset: {} });
   vi.stubGlobal('document', { createElement, querySelector, getElementById, body, hidden: false });
+  vi.stubGlobal('window', { matchMedia: () => ({ matches: state.reducedMotion }) });
   vi.stubGlobal('innerWidth', 1024);
   vi.stubGlobal('innerHeight', 768);
   vi.spyOn(performance, 'now').mockReturnValue(100);
@@ -321,5 +328,32 @@ describe('tutorial dialogue hints', () => {
     state.showmode = {};
     syncDialogueHint(101);
     expect(load.classList.remove).toHaveBeenCalledTimes(1);
+  });
+
+  it("points at a tablet's Undo in the bar, and at a phone's on screen without opening the menu", () => {
+    showDialogueHint('help26', 3000);
+    expect(undo.classList.add).toHaveBeenCalledExactlyOnceWith('dialogue-hint-pulse');
+    state.phone = true;
+    showDialogueHint('1st-m-zpet', 3000);
+    expect(phoneUndo.classList.add).toHaveBeenCalledExactlyOnceWith('dialogue-hint-pulse');
+    syncDialogueHint(101);
+    expect(phoneUndo.classList.remove).not.toHaveBeenCalled();
+    expect(setPhoneMenuOpen).not.toHaveBeenCalled();
+  });
+
+  it("blinks the desktop panel's UNDO for as long as the line lasts, and only for Undo", () => {
+    state.touch = false;
+    const lit = (at: number) => { syncDialogueHint(at); return panelCue(); };
+    showDialogueHint('help2', 3000);
+    expect(lit(101)).toBe(0);
+    showDialogueHint('help26', 3000);
+    expect([lit(101), lit(699), lit(700), lit(1299), lit(1300)]).toEqual([24, 24, 0, 0, 24]);
+    expect(lit(3100)).toBe(0);
+    expect(createElement).not.toHaveBeenCalled();
+    state.reducedMotion = true;
+    showDialogueHint('help26', 3000);
+    expect([lit(101), lit(700)]).toEqual([24, 24]);
+    state.touch = true; // the controls changed under it
+    expect(lit(800)).toBe(0);
   });
 });

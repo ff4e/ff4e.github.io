@@ -70,6 +70,7 @@ export function ingamePreview(room: number, lang: 'en' | 'cz'): string | null {
   for (const scene of script.scenes) {
     if (!scene.delays) continue;
     scene.lines.forEach((line, k) => {
+      if (lang === 'cz' && script.lines[line]?.added) return;
       const file = lang === 'cz' ? czechWav(room, line) : builtLine(room, line);
       if (!existsSync(file)) return;
       tick += scene.delays![k] ?? 6;

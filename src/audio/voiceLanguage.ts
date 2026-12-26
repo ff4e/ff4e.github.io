@@ -10,10 +10,12 @@
  * line by its FFT `delka` (when the next queued line may start, lip-sync, the cutscene's
  * waits) — so the package comes with a table of English lengths, patched into a copy of the
  * room's FFT. The English subtitle of a line whose wording the voice-over changed is swapped
- * in the same copy, so the subtitle shows what is spoken. The 1998 files are never touched.
+ * in the same copy, so the subtitle shows what is spoken. So are the few lines only the English
+ * voice-over has (data/addedLines.ts). The 1998 files are never touched.
  */
 import { optionalAsset } from '../render/assetFetch.js';
 import { withSubtitles } from '../data/reviewedEnglish.js';
+import { withAddedLines, type AddedLine } from '../data/addedLines.js';
 import type { VoiceLanguage } from '../core/settings.js';
 
 export const ENGLISH_VOICE_DIR = '/data/Sound/en';
@@ -46,9 +48,15 @@ export function withVoiceLengths(fftBytes: Uint8Array, lengths: Readonly<Record<
   return out;
 }
 
-/** The FFT as English voices need it: their lengths and, where the wording changed, their subtitles. */
-export const englishFft = (fftBytes: Uint8Array, en: { lengths: Record<string, number>; subtitles: Record<string, string> }): Uint8Array =>
-  withSubtitles(withVoiceLengths(fftBytes, en.lengths), en.subtitles);
+export interface EnglishTable {
+  lengths: Record<string, number>;
+  subtitles: Record<string, string>;
+  added: Record<string, AddedLine>;
+}
+
+/** The FFT as English voices need it: their added lines, their lengths and, where the wording changed, their subtitles. */
+export const englishFft = (fftBytes: Uint8Array, en: EnglishTable): Uint8Array =>
+  withSubtitles(withVoiceLengths(withAddedLines(fftBytes, en.added), en.lengths), en.subtitles);
 
 /**
  * Lines a fetched English package voices; their loudness is set in tools/voiceover, not boosted here.
@@ -62,7 +70,7 @@ export const isEnglishVoiced = (name: string): boolean => language === 'en' && e
  * the design (a build that does not carry them), so the room keeps its Czech voices.
  * `niceToHave`: an optional voice-over must never be able to fail a room entry.
  */
-export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Array; lengths: Record<string, number>; subtitles: Record<string, string>; supplementFft?: Uint8Array } | null> {
+export async function fetchEnglishVoices(nnn: string): Promise<(EnglishTable & { body: Uint8Array; supplementFft?: Uint8Array }) | null> {
   try {
     const [b, l] = await Promise.all([
       optionalAsset(`${ENGLISH_VOICE_DIR}/${nnn}.ffs2`, 'niceToHave'),
@@ -72,14 +80,14 @@ export async function fetchEnglishVoices(nnn: string): Promise<{ body: Uint8Arra
     const body = new Uint8Array(await b.arrayBuffer());
     // The dev server answers a missing file with the app's index.html, so check what came back.
     if (String.fromCharCode(...body.subarray(0, 4)) !== 'FFS2') return null;
-    const j = (await l.json()) as { lengths?: Record<string, number>; subtitles?: Record<string, string>; supplement?: boolean };
+    const j = (await l.json()) as Partial<EnglishTable> & { supplement?: boolean };
     // A package that ships raw (x00, the effects) gets only a supplement: its English lines with an
     // FFT of just those, installed ahead of the untouched original (see requireSoundPkg).
     const f = j.supplement ? await optionalAsset(`${ENGLISH_VOICE_DIR}/${nnn}.fft`, 'niceToHave') : null;
     if (j.supplement && !f) return null;
     const lengths = j.lengths ?? (j as Record<string, number>);
     for (const name of Object.keys(lengths)) englishVoiced.add(name);
-    return { body, lengths, subtitles: j.subtitles ?? {},
+    return { body, lengths, subtitles: j.subtitles ?? {}, added: j.added ?? {},
       ...(f ? { supplementFft: new Uint8Array(await f.arrayBuffer()) } : {}) };
   } catch {
     return null;

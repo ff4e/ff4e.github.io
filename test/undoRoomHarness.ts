@@ -59,7 +59,12 @@ export class FakeMixer {
   }
 }
 
-export function roomHarness(jmeno: string, ticksOf: (name: string) => number = () => 40) {
+export function roomHarness(
+  jmeno: string,
+  ticksOf: (name: string) => number = () => 40,
+  /** The added lines (src/data/addedLines.ts) this run's voices have. */
+  hasLine: (name: string) => boolean = () => false,
+) {
   const num = ROOMS.findIndex((r) => r.jmeno === jmeno) + 1;
   const ffr = parseFfr(new Uint8Array(readFileSync(join(gameDataDir(), 'Graphic', `${String(num).padStart(3, '0')}.ffr`))));
   const def = roomScript(jmeno)!;
@@ -86,6 +91,7 @@ export function roomHarness(jmeno: string, ticksOf: (name: string) => number = (
         ksnd: (prior) => mix.kill(prior),
         music: (name, prior) => void mix.start(name, prior),
         musiccyc: (name, prior) => void mix.start(name, prior, true),
+        hasLine,
       }),
       (prior) => mix.playing(prior),
     );
@@ -168,7 +174,7 @@ export function roomHarness(jmeno: string, ticksOf: (name: string) => number = (
     expect(game.undoHistory.length).toBe(banked + 1);
     return game.engine!.srecord;
   };
-  return { mix, s, tick, ticks, until, move, undo, back, play };
+  return { mix, s, buildRoom, tick, ticks, until, move, undo, back, play };
 }
 
 type Harness = ReturnType<typeof roomHarness>;

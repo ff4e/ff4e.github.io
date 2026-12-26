@@ -1,0 +1,26 @@
+{
+  "take": "29e5e3cf91",
+  "line": "help25",
+  "scene": "undo-finale",
+  "recipe": "b7520c80530d",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 114036,
+  "tagged": "[nervous] Like this one...",
+  "createdAt": "2026-12-26T18:14:02.267Z",
+  "cut": [
+    3.17,
+    5.27
+  ],
+  "dur": 2.02,
+  "check": {
+    "asr": "Like this one?",
+    "ok": true
+  }
+}

@@ -294,6 +294,15 @@
       "tagged": "[lightly] How about we restart and try again?",
       "czSec": 2.61,
       "note": "Czech: quiet (z -1.6), fastest (rate z +2.5): a light, offhand suggestion"
+    },
+    "vrak-v-zpet": {
+      "speaker": "big",
+      "cz": "Nebo bychom mohli jen vrátit pár posledních tahů.",
+      "text": "Or we could just undo the last few moves.",
+      "tagged": "[thoughtful] Or we could just undo the last few moves.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -494,6 +503,16 @@
         60
       ],
       "source": "src/rooms/vrak.ts — room_vlevo: addv(5, snek); if the pipe is untouched addm(3, ocel), addm(40+random(40), restart). restart is also queued alone (40+random(40)) when the snail is pushed the wrong way"
+    },
+    {
+      "id": "undo",
+      "lines": [
+        "vrak-v-zpet"
+      ],
+      "delays": [
+        8
+      ],
+      "source": "src/rooms/vrak.ts — after vrak-m-restart"
     }
   ]
 }

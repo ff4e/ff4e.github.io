@@ -55,3 +55,15 @@ export function clearPanelLight(): void {
 export function panelLight(): number {
   return lit;
 }
+
+/**
+ * The region a tutorial line is pointing out, or 0: lit on and off by `dialogueHints.ts` while
+ * the fish mention it, whatever else is lit.
+ */
+let cue = 0;
+export function setPanelCue(region: number): void {
+  cue = region;
+}
+export function panelCue(): number {
+  return cue;
+}

@@ -737,7 +737,8 @@ browser's router swallows it, so nothing opens a menu over the story. The legend
 (the remote's "‹ Skip"; the keyboard, nothing). While the demonstration says how to save and
 load (help2, help7, help11), the legend's Save or Load pulses as the touch button does
 (`tutorialHint.ts`, with `dialogueHints.ts`'s rules); with the remote, whose Save and Load are in
-the top bar, its Menu pulses.
+the top bar, its Menu pulses. A line of the English voice-over that mentions Undo (`src/core/undoLines.ts`)
+pulses the legend's Undo, in any room.
 
 `--demo` and the smoke gate play KUFRIK's recorded solution as the map's Replay of it, not as a
 live run (`PLAYED_AS_REPLAY`, `game.ts`): the solution walks through the tutorial spot, and a

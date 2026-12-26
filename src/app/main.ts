@@ -727,6 +727,7 @@ function buildRoom(carryPole = false, carried: readonly number[] = []): void {
         },
         talkNow: (name, prior) => scriptTalk(name, prior),
         voicesReady: () => roomVoicesSettled,
+        hasLine: (line) => audio.has(line),
       }),
       (prior) => audio.talking(prior),
     );

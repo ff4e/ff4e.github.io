@@ -45,6 +45,9 @@ function init(s: Script): void {
 function prog(s: Script): void {
   const v = s.vars(R.room);
   const it = (i: number) => s.item(i);
+  const mentionUndo = (): void => {
+    if (s.canSay('vrak-v-zpet')) s.addv(8, 'vrak-v-zpet'); // added line
+  };
 
   if (s.noDialog() && s.alive('little') && s.alive('big')) {
     if (v[R.room_oknihach]! > 0) v[R.room_oknihach]!--;
@@ -127,13 +130,16 @@ function prog(s: Script): void {
       if (it(R.trubka).x === it(R.trubka).xStart && it(R.trubka).y === it(R.trubka).yStart) {
         s.addm(3, 'vrak-m-ocel');
         s.addm(40 + s.random(40), 'vrak-m-restart');
+        mentionUndo();
         v[R.room_restrt] = 1;
       }
     } else if (v[R.room_restrt] === 0 && it(R.sklibak).x < 8 && it(R.sklibak).y === 5) {
       s.addm(40 + s.random(40), 'vrak-m-restart');
+      mentionUndo();
       v[R.room_restrt] = 1;
     } else if (v[R.room_restrt] === 0 && it(R.sklibak).x > 10 && it(R.sklibak).y === 31) {
       s.addm(40 + s.random(40), 'vrak-m-restart');
+      mentionUndo();
       v[R.room_restrt] = 1;
     }
   }

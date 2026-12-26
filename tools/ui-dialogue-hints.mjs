@@ -209,6 +209,13 @@ export async function checkDialogueHints(p, expect) {
   await speak('help7');
   expect(await p.locator('.dialogue-hint-pulse').count() === 0, 'desktop narration has no button pulse');
   await p.selectOption('#touchmode', 'on');
+  // Sampled as it starts, for the same reason as above.
+  const undoCue = await p.evaluate(() => {
+    window.__ff.speakLine('help26');
+    const el = document.querySelector('.dialogue-hint-pulse');
+    return el?.dataset.region === '24' && el.getClientRects().length > 0;
+  });
+  expect(undoCue, 'a line about Undo highlights the visible Undo button');
   await speak('help2');
   await p.evaluate(() => window.__ff.showMap());
   await absent();

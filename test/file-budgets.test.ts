@@ -130,7 +130,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 2 217 -> 2 223: the Options face's VOICES row dispatches through `panelAction` like every
   // other panel region (25, 26), and `switchVoices` reaches the room loader, so it is handed to
   // playerSettings.ts as a host name. The switch itself is voiceSwitch.ts.
-  ['src/app/main.ts', 2223],
+  // 2 223 -> 2 224: buildRoom hands the Script `hasLine`, next to `voicesReady`: whether the
+  // loaded voices have a line the 1998 game does not (data/addedLines.ts).
+  ['src/app/main.ts', 2224],
   // 544. The KUFRIK demo, the cutscene movies and the recorded-solution replay — one
   // machine (a CapAction queue driven per logic tick) plus the AI-tier frame cache it
   // needs. It is over the 520 tripwire on arrival rather than by growth: it left
@@ -311,7 +313,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 767 -> 798: the hooks for undo-taken-back lines (`attemptFor`). The bookkeeping is
   // `src/core/heardLines.ts`; what stays here records the line `dialogy` starts and reads
   // the private queue and active line, which a carried line and DEUTSCHE's aside need.
-  ['src/core/script.ts', 798],
+  // 798 -> 805: `canSay` and its hook, which rooms ask before queueing an added line. The
+  // lines themselves are data (data/addedLines.ts).
+  ['src/core/script.ts', 805],
   // 720 -> 780 for `backgroundZx`, the canvas-2D half of the same change: the stripes
   // masked by the wall's alpha, plus the `paint`/`paintBg` split that lets it reuse the
   // wobbled-background half rather than copy it.

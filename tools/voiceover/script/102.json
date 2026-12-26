@@ -233,6 +233,24 @@
       "text": "And she is gone. I'm sure you liked her as much as I did. So you won't mind restarting the level.",
       "tagged": "[sadly] And she is gone. I'm sure you liked her as much as I did. So you won't mind restarting the level.",
       "czSec": 7.27
+    },
+    "smrt-v-zpet": {
+      "speaker": "big",
+      "cz": "Rychle to vrať! Chci ji zpátky.",
+      "text": "Quick, undo that! I want her back.",
+      "tagged": "[urgently] Quick, undo that! I want her back.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-m-zpet": {
+      "speaker": "small",
+      "cz": "Rychle to vrať! Sama to nezvládnu.",
+      "text": "Quick, undo that! I can't do this alone.",
+      "tagged": "[urgently] Quick, undo that! I can't do this alone.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -404,6 +422,20 @@
       "id": "smrt-v-autorest",
       "lines": [
         "smrt-v-autorest"
+      ],
+      "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-v-zpet",
+      "lines": [
+        "smrt-v-zpet"
+      ],
+      "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-m-zpet",
+      "lines": [
+        "smrt-m-zpet"
       ],
       "source": "src/core/deathlines.ts"
     }

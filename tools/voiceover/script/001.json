@@ -284,6 +284,33 @@
       "tagged": "[slow, booming, pompous] I'm a heavy steel cylinder. [proudly] It's not easy to move me around. [condescending, savouring every word] A tiny fish like the orange one over there simply has NO chance. [smug, mock-menacing] I could squash her in no time. [deep chuckle]",
       "czSec": 21.9,
       "note": "Czech: very slow (2.5 syl/s), very low (83 Hz), huge range, pauses: slow, pompous bragging"
+    },
+    "1st-m-zpet": {
+      "speaker": "small",
+      "cz": "A pokud to byl jen poslední tah, stačí ho vrátit.",
+      "text": "And if it was only the last move, just undo it.",
+      "tagged": "[cheerful, helpful] And if it was only the last move, just undo it.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "1st-v-1998": {
+      "speaker": "big",
+      "cz": "To je novinka. V roce 1998 jsme s chybami museli žít.",
+      "text": "That's new. In 1998 we had to live with our mistakes.",
+      "tagged": "[dryly amused] That's new. In 1998 we had to live with our mistakes.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "1st-v-vratit": {
+      "speaker": "big",
+      "cz": "Nebo vrať pár tahů, dokud nebude zpátky uvnitř.",
+      "text": "Or undo a few moves, until she comes back in.",
+      "tagged": "[hopeful] Or undo a few moves, until she comes back in.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -429,6 +456,28 @@
         "1st-m-diky"
       ],
       "source": "not queued by src/rooms/prvni.ts; kept because the FFT has it"
+    },
+    {
+      "id": "undo-hint",
+      "lines": [
+        "1st-m-zpet",
+        "1st-v-1998"
+      ],
+      "delays": [
+        8,
+        6
+      ],
+      "source": "src/rooms/prvni.ts — after 1st-v-najit in the \"gone wrong\" scene"
+    },
+    {
+      "id": "undo-stuck",
+      "lines": [
+        "1st-v-vratit"
+      ],
+      "delays": [
+        6
+      ],
+      "source": "src/rooms/prvni.ts — after 1st-v-najit in the \"mistake\" scene"
     }
   ]
 }

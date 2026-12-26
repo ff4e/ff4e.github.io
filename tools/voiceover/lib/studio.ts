@@ -140,7 +140,7 @@ export function studio(port: number, perAction: number, accountCap: number): voi
           const room = Number(q('room'));
           const line = q('line');
           if (!known(room, line)) return json(res, 404, { error: 'unknown line' });
-          if (u.pathname === '/audio/cz') return file(res, czechWav(room, line));
+          if (u.pathname === '/audio/cz') return loadScript(room).lines[line]!.added ? json(res, 404, { error: 'an added line has no Czech recording' }) : file(res, czechWav(room, line));
           if (u.pathname === '/api/level') {
             // The in-game take as heard (all post-processing and the line's own trim), and the Czech line.
             const take = loadSelected(room)[line]?.take;

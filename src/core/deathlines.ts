@@ -176,8 +176,12 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
     }
 
     if (hlrestart) {
-      if (f.aliveBig) s.addv(rnd(20) + 10, 'smrt-v-restart');
-      else if (f.aliveLittle) s.addm(rnd(20) + 10, 'smrt-m-restart');
+      // Added lines (src/data/addedLines.ts): half of these reminders mention Undo instead.
+      // Drawn only where the lines exist, so the 1998 mix is untouched without them.
+      const reminder = (who: 'm' | 'v'): string =>
+        s.canSay(`smrt-${who}-zpet`) && rnd(2) === 0 ? `smrt-${who}-zpet` : `smrt-${who}-restart`;
+      if (f.aliveBig) s.addv(rnd(20) + 10, reminder('v'));
+      else if (f.aliveLittle) s.addm(rnd(20) + 10, reminder('m'));
     }
   }
 }

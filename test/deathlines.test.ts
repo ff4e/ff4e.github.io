@@ -91,4 +91,20 @@ describe('StdSmrt death commentary', () => {
     drain(s, 58);
     expect(spoken.some((n) => n === 'smrt-m-restart')).toBe(true);
   });
+
+  it('mentions Undo in some of those reminders, only with voices that have the line', () => {
+    const reminders = (hasLine: boolean): Set<string> => {
+      const said = new Set<string>();
+      for (let i = 0; i < 60; i++) {
+        const spoken: string[] = [];
+        const s = new Script(setup().room, (n) => (spoken.push(n), 1), undefined, { hasLine: () => hasLine });
+        stdSmrt(s, { ...newDeathState(), hlasitSmrt: 50 }, 58, 1, flags(false, true));
+        drain(s, 58);
+        said.add(spoken.at(-1)!);
+      }
+      return said;
+    };
+    expect(reminders(true)).toEqual(new Set(['smrt-v-restart', 'smrt-v-zpet']));
+    expect(reminders(false)).toEqual(new Set(['smrt-v-restart']));
+  });
 });

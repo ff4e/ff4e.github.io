@@ -1,0 +1,26 @@
+{
+  "take": "29e5e3cf91",
+  "line": "help24",
+  "scene": "undo-finale",
+  "recipe": "0844fb6e9c66",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 114036,
+  "tagged": "[matter-of-fact] One more thing. Everyone makes a mistake sometimes.",
+  "createdAt": "2026-12-26T18:14:02.267Z",
+  "cut": [
+    0,
+    3.17
+  ],
+  "dur": 3.22,
+  "check": {
+    "asr": "One more thing. Everyone makes a mistake sometimes.",
+    "ok": true
+  }
+}

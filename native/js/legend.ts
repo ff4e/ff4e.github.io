@@ -144,12 +144,13 @@ export function legendItems(screen: LegendScreen, source: InputSource): LegendIt
       const pulsing = (it: LegendItem, on: boolean): LegendItem => (on ? { ...it, pulse: true } : it);
       if (remote) {
         return [item([EDGE], 'move'), fishItem([CLICK], 'switchFish'),
-          item([PLAY], 'undo', verbAvailable('undo')), pulsing(item([BACK], 'menu'), cue !== null)];
+          pulsing(item([PLAY], 'undo', verbAvailable('undo')), cue === 'undo'),
+          pulsing(item([BACK], 'menu'), cue === 'save' || cue === 'load')];
       }
       return [item([L], 'little'), item([R], 'big'), item([B], 'map'),
         pulsing(item([LB], 'save', verbAvailable('save')), cue === 'save'),
         pulsing(item([RB], 'load', verbAvailable('load')), cue === 'load'),
-        item([X], 'restart'), item([MENU], 'menu'), item([Y], 'undo', verbAvailable('undo'))];
+        item([X], 'restart'), item([MENU], 'menu'), pulsing(item([Y], 'undo', verbAvailable('undo')), cue === 'undo')];
     }
     case 'cutscene':
       return [item([remote ? BACK : B], 'skip')]; // A4: "B: Skip"; B2: Back (or a click) skips

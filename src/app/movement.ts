@@ -218,6 +218,8 @@ export function applyRecordStep(st: RecordStep): void {
  * room's init has run on it, as a restart does. Every other caller restores the bank
  * from the snapshot: GPU-loss recovery, the demo's checkpoint, and undo (the target
  * point's bank; with no snapshot, the rebuild's).
+ *
+ * `carried`: sounds an instant restore keeps playing, by priority; the room's own unless given.
  */
 export function restore(
   rec: string,
@@ -225,6 +227,7 @@ export function restore(
   preserveShowmode = false,
   animated = false,
   keepRoompole = false,
+  carried: readonly number[] = activeScript?.def.carriedSounds ?? [],
 ): void {
   if (!preserveShowmode) host.endShowmode(); // loading a saved game ends any KUFRIK demonstration
   const previousScript = activeScript?.s;
@@ -234,7 +237,7 @@ export function restore(
   // not clear the room-scoped cheats (or roompole) the way a room change does.
   // An instant restore (undo, GPU-loss recovery) keeps the room's own time-driven sounds
   // playing; a load replays into the saved attempt and starts them over, as a restart does.
-  host.buildRoom(true, animated ? [] : (activeScript?.def.carriedSounds ?? [])); // resets srecord; may leave pending fall dirs
+  host.buildRoom(true, animated ? [] : carried); // resets srecord; may leave pending fall dirs
   if (!room || !engine) return;
   room.clearAllDirs();
   room.fallToRest(); // settle the initial gravity instantly

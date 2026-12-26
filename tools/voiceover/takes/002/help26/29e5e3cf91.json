@@ -1,0 +1,26 @@
+{
+  "take": "29e5e3cf91",
+  "line": "help26",
+  "scene": "undo-finale",
+  "recipe": "9b93c365224e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 114036,
+  "tagged": "[calm, reassuring] No need to start again. Just undo the last move.",
+  "createdAt": "2026-12-26T18:14:02.267Z",
+  "cut": [
+    5.27,
+    8.66
+  ],
+  "dur": 3.28,
+  "check": {
+    "asr": "No need to start again, just undo the last move.",
+    "ok": true
+  }
+}

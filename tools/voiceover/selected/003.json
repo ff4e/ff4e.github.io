@@ -79,6 +79,11 @@
     "recipe": "f64ee755c1fe",
     "approved": "2026-12-06T20:29:18.165Z"
   },
+  "pra-m-zpet": {
+    "take": "7c540c54f0",
+    "recipe": "97c66e2008e6",
+    "auto": true
+  },
   "pra-v-dobrynapad": {
     "take": "0bd7f6cd0f",
     "recipe": "b5918bef48cb",

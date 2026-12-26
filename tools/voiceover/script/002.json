@@ -396,6 +396,51 @@
       "tagged": "[summing up] In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
       "czSec": 11.7,
       "note": "Czech: even, a pause at each comma. Locked 11.7 s; enough time"
+    },
+    "help24": {
+      "speaker": "big",
+      "cz": "Ještě jedna věc. Každý občas udělá chybu.",
+      "text": "One more thing. Everyone makes a mistake sometimes.",
+      "tagged": "[matter-of-fact] One more thing. Everyone makes a mistake sometimes.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "help25": {
+      "speaker": "small",
+      "cz": "Třeba takovouhle...",
+      "text": "Like this one...",
+      "tagged": "[nervous] Like this one...",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "help26": {
+      "speaker": "big",
+      "cz": "Není třeba začínat znovu. Stačí vrátit poslední tah.",
+      "text": "No need to start again. Just undo the last move.",
+      "tagged": "[calm, reassuring] No need to start again. Just undo the last move.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "help27": {
+      "speaker": "small",
+      "cz": "Uf! To se nikdy nestalo.",
+      "text": "Phew! That never happened.",
+      "tagged": "[relieved] Phew! That never happened.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "help28": {
+      "speaker": "big",
+      "cz": "Můžeš vrátit, kolik tahů chceš, třeba až na úplný začátek.",
+      "text": "You can undo as many moves as you like, all the way back to the start.",
+      "tagged": "[matter-of-fact] You can undo as many moves as you like, all the way back to the start.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -628,6 +673,24 @@
         10
       ],
       "source": "src/app/cutscene.ts showHelpText — the demo (help.cap) shows help1-23 in order, addv/addm(0); lines locked to their Czech length, delays nominal"
+    },
+    {
+      "id": "undo-finale",
+      "lines": [
+        "help24",
+        "help25",
+        "help26",
+        "help27",
+        "help28"
+      ],
+      "delays": [
+        8,
+        2,
+        14,
+        8,
+        2
+      ],
+      "source": "src/app/undoFinale.ts"
     }
   ]
 }

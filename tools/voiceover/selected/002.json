@@ -79,6 +79,31 @@
     "recipe": "78645db55809",
     "approved": "2026-11-22T00:23:23.004Z"
   },
+  "help24": {
+    "take": "29e5e3cf91",
+    "recipe": "0844fb6e9c66",
+    "auto": true
+  },
+  "help25": {
+    "take": "29e5e3cf91",
+    "recipe": "b7520c80530d",
+    "auto": true
+  },
+  "help26": {
+    "take": "29e5e3cf91",
+    "recipe": "9b93c365224e",
+    "auto": true
+  },
+  "help27": {
+    "take": "29e5e3cf91",
+    "recipe": "ec37be6a113c",
+    "auto": true
+  },
+  "help28": {
+    "take": "29e5e3cf91",
+    "recipe": "e8cbb34e6973",
+    "auto": true
+  },
   "help3": {
     "take": "96099dbec2",
     "recipe": "3b75acffd0dc",
