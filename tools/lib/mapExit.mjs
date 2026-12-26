@@ -17,6 +17,7 @@
  * from it would be the retouch.
  */
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +29,10 @@ const PATCH = { x: 2064, y: 256, w: 416, h: 288 };
 
 /** The label patch that goes with a map layer, or null for any other menu picture. */
 export const exitPatchName = (name) => (name === 'mapa-0' || name === 'mapa-1' ? `${name}-exit_ai.webp` : null);
+
+/** What the retouch adds to a map layer's build stamp, so repainting it rebuilds the layer. */
+export const exitStamp = (name) =>
+  exitPatchName(name) ? `:exit${createHash('md5').update(readFileSync(RETOUCH)).digest('hex').slice(0, 8)}` : '';
 
 function ffmpeg(args) {
   const r = spawnSync('ffmpeg', ['-y', '-v', 'error', ...args], { stdio: ['ignore', 'ignore', 'pipe'] });
