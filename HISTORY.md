@@ -103,7 +103,7 @@ the repo, and [`KNOWN_ISSUES.md`](KNOWN_ISSUES.md) for where the port still diff
   depth gate). The four **corner "buttons"** (mask-colour hit-test, `UMain.pas:1636`) are wired: top-left
   replays the **intro** movie, bottom-right opens the **Options** panel over the map, bottom-left rolls the
   **credits** (`src/render/credits.ts`, `CredStat1`+`CredMov` scroll); the Exit corner is intentionally inert
-  on the web. (Room-name plaques and the step counter are deferred.)
+  on the web, so the `ai` map is drawn without its label there (the desktop app keeps it, and it quits). (Room-name plaques and the step counter are deferred.)
 - **Intro movies (done):** on first run the ALTAR **logo → intro** play full-screen before the map
   (`src/app/intro.ts`, HTML5 `<video>`), then the persisted `introSeen` flag suppresses it (the original's
   `START`→`NO`, `UMain.pas:677`); a "click to start" splash unlocks audio, and click/Esc/any key skips. Also

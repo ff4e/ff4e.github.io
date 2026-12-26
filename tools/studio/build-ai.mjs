@@ -72,6 +72,7 @@ import {
   decodePngRgba, encodePngRgba, thinOutline, stretchToBBox, smoothEdges, generateVariantAt, layerPadFor, LAYER_PAD, SCALE,
   MAX_SCALE, scaleForRoomSize, variantName,
 } from './lib/upscale.mjs';
+import { exitPatchName, exitStamp, splitExitLabel } from '../lib/mapExit.mjs';
 import { RECIPE_ID, recipeUpscale } from './lib/outlineTransplant.mjs';
 import { SKELETON, SOURCE_TOUCHUPS, composeFrame, mirrorPng, wholeFishFrames } from './lib/wholeFish.mjs';
 
@@ -737,8 +738,12 @@ function buildMenu(byRoom, report) {
     const pic = index.pictures[hash];
     const alpha = pic ? pic.alpha : a.kind === 'sprite';
     const outAbs = join(dstDir, a.out);
-    const want = stampFor(hash, alpha, selections[hash] || defaultModelId) + `:q${WEBP_Q}`;
-    if (!FORCE && existsSync(outAbs) && prev[a.out] === want) { next[a.out] = want; skipped++; continue; }
+    // The two map layers ship without the EXIT label, which goes out as its own patch.
+    const patch = exitPatchName(a.name);
+    const suffix = `:q${WEBP_Q}${exitStamp(a.name)}`;
+    const want = stampFor(hash, alpha, selections[hash] || defaultModelId) + suffix;
+    const built = existsSync(outAbs) && (!patch || existsSync(join(dstDir, patch)));
+    if (!FORCE && built && prev[a.out] === want) { next[a.out] = want; skipped++; continue; }
     if (DRY) { report.generated += 0; next[a.out] = want; wrote++; continue; }
     const { png, model, planned } = variantFor(hash, srcAbs, alpha, report);
     if (!planned) assertScaled(srcAbs, png, hash);
@@ -750,18 +755,23 @@ function buildMenu(byRoom, report) {
       // recoverable build failure into a MISSING asset, which at runtime is the silent
       // tier-fallback bug class. `next[a.out]` is left unset either way, so the next
       // build retries this target.
+      const work = patch ? mkdtempSync(join(tmpdir(), 'mapexit-')) : null;
       try {
-        toWebp(png, outAbs);
+        const split = patch ? splitExitLabel(png, work) : null;
+        if (split) toWebp(split.label, join(dstDir, patch));
+        toWebp(split?.clean ?? png, outAbs);
       } catch (e) {
         console.error(`  ! ${a.out}: ${e.message}`);
         failed++;
         continue;
+      } finally {
+        if (work) rmSync(work, { recursive: true, force: true });
       }
     } else {
       copyFileSync(png, outAbs); // already the matted RGBA ×4 sprite
     }
     // Record the model ACTUALLY used, so a substituted build retries next time.
-    next[a.out] = stampFor(hash, alpha, model) + `:q${WEBP_Q}`;
+    next[a.out] = stampFor(hash, alpha, model) + suffix;
     wrote++;
   }
   if (!DRY) writeFileSync(stampFile, JSON.stringify(next));

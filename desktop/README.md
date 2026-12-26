@@ -54,7 +54,9 @@ What this app does:
   It stays hidden from room to room until you bring it back. Beside the room the panel is never
   drawn larger than 1.25x, the panel window's first size.
 - On the map there is no panel window. The map's Options float over it, as on the web.
-- Closing the room window quits the game.
+- Closing the room window quits the game, and so does the map's **EXIT** corner. Only this app
+  shows the label on the AI map: elsewhere the game cannot quit, so it is painted out
+  (`tools/lib/mapExit.mjs`).
 
 How it is built: the game opens the panel window itself with `window.open`, so both windows
 share one copy of the game. The panel's canvas is moved between them

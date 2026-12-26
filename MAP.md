@@ -173,6 +173,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | **Screens** | | |
 | `mapNav.ts` | 4.6 k | On and off the world map; the leg story pages, the first-run intro and the credits roll. |
 | `mapDraw.ts` | 3.5 k | Drawing the world map: deciding what is on it (panel, plaque, launch, the repaint signature), the faithful 640×480 composite, and the plaque loaders. The `ai` frame itself is painted by `render/mapPaintAi.ts`. |
+| `mapCorners.ts` | 0.2 k | Which map corners are buttons here: Exit only in the desktop app, which can quit. |
 | `mapInfoZoom.ts` | 0.2 k | Whether the record panel is enlarged (only on a phone), and the zoom-aware button hit test the pointer routers use. The enlarged drawing is `render/zoomedInfoPanel.ts`. |
 | `panel.ts` | 2.9 k | The side panel the game is actually played through, plus the options sub-panel and help. Hidden during touch gameplay; phones and tablets reuse its Options face in the touch overlay. |
 | `panelToggle.ts` | | The corner toggle that hides the control panel beside the room (the browser, and the desktop app in full screen or docked) and brings it back, with a 260 ms slide laid out per frame (`mixLayouts`); the room then takes the panel's width. Styled by `src/styles/panelToggle.css`. |

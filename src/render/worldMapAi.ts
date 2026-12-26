@@ -7,6 +7,10 @@
  *   - mapa-0_ai.webp / mapa-1_ai.webp — the two base layers (opaque, 2560x1920)
  *   - n0_ai.png .. n4_ai.png          — the room-ball sprites (RGBA, baked alpha)
  *   - loading_ai.webp                 — the room-entry parchment (opaque, 768x644)
+ *   - mapa-0-exit_ai.webp / mapa-1-exit_ai.webp — the EXIT label, desktop app only
+ * The base layers have the original's EXIT label painted out, because outside the desktop
+ * app it is a button that does nothing. Where the game can quit, the two small patches put
+ * it back over them (tools/lib/mapExit.mjs cuts both from one upscale).
  * The branch/corner MASK stays index-exact: the native 640x480 mask is nearest-
  * neighbour-scaled x4 to select lit vs dark regions, so the reveal/lighting and the
  * corner buttons behave byte-for-byte like the faithful path. All game logic (which
@@ -33,6 +37,12 @@ export const AI_MAP_SCALE = 4;
 export const AI_MAP_W = MAP_W * AI_MAP_SCALE;
 export const AI_MAP_H = MAP_H * AI_MAP_SCALE;
 
+/** Where the EXIT label's patches go on the ×4 map (must match tools/lib/mapExit.mjs PATCH). */
+const EXIT_PATCH = { x: 2064, y: 256 } as const;
+
+/** The EXIT label's two patches, for the dark and the lit layer. */
+export type ExitLabel = readonly [dark: Image2D, lit: Image2D];
+
 const NODE_FILES = ['n0_ai.png', 'n1_ai.png', 'n2_ai.png', 'n3_ai.png', 'n4_ai.png'] as const;
 export interface AiMapState {
   solved: ReadonlySet<number>;
@@ -53,14 +63,18 @@ export interface AiMapState {
  * simply the wrong one, and the only symptom was art quietly a tier below what the
  * player asked for. Now it throws for both kinds of failure, and the caller asks the
  * player.
+ *
+ * `withExit` also loads the EXIT label's patches: true only where the game can quit.
  */
-export async function loadAiWorldMap(base: string, wm: WorldMap): Promise<AiWorldMap> {
+export async function loadAiWorldMap(base: string, wm: WorldMap, withExit: boolean): Promise<AiWorldMap> {
   const load = async (file: string): Promise<ImageBitmap> => {
     const url = `${base}Menu/${file}`;
     const blob = await requiredBlob(url, 'the AI world map', 'mustHave');
     return decodeAsset(url, 'mustHave', () => createImageBitmap(blob));
   };
-  const [mapa0, mapa1, krokomer, ikonky, loading, ...nodes] = await Promise.all([
+  const [exitDark, exitLit, mapa0, mapa1, krokomer, ikonky, loading, ...nodes] = await Promise.all([
+    withExit ? load('mapa-0-exit_ai.webp') : null,
+    withExit ? load('mapa-1-exit_ai.webp') : null,
     load('mapa-0_ai.webp'),
     load('mapa-1_ai.webp'),
     load('krokomer_ai.webp'),
@@ -68,7 +82,8 @@ export async function loadAiWorldMap(base: string, wm: WorldMap): Promise<AiWorl
     load('loading_ai.webp'),
     ...NODE_FILES.map(load),
   ]);
-  return new AiWorldMap(wm, mapa0!, mapa1!, nodes, krokomer!, ikonky!, loading!);
+  const exit: ExitLabel | null = exitDark && exitLit ? [exitDark, exitLit] : null;
+  return new AiWorldMap(wm, mapa0!, mapa1!, nodes as ImageBitmap[], krokomer!, ikonky!, loading!, exit);
 }
 
 export class AiWorldMap {
@@ -90,6 +105,8 @@ export class AiWorldMap {
     readonly ikonky: Image2D,
     /** AI room-entry parchment (Menu/loading.BMP, blitted at 227,160 during a launch). */
     readonly loading: Image2D,
+    /** The EXIT label, laid back over both layers; null where the game cannot quit. */
+    private readonly exit: ExitLabel | null = null,
   ) {}
 
   /**
@@ -139,12 +156,14 @@ export class AiWorldMap {
     b.setBlend('source-over');
     b.clear();
     b.drawImage(this.mapa0, 0, 0, AI_MAP_W, AI_MAP_H);
+    if (this.exit) b.drawImage(this.exit[0], EXIT_PATCH.x, EXIT_PATCH.y);
 
     const t = this.tmp;
     t.setSmoothing(false);
     t.setBlend('source-over');
     t.clear();
     t.drawImage(this.mapa1, 0, 0, AI_MAP_W, AI_MAP_H);
+    if (this.exit) t.drawImage(this.exit[1], EXIT_PATCH.x, EXIT_PATCH.y);
     t.setBlend('destination-in');
     t.drawImage(this.maskNative, 0, 0, AI_MAP_W, AI_MAP_H); // NN up-scale of the lit mask
     t.setBlend('source-over');

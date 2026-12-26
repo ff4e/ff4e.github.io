@@ -1,7 +1,8 @@
 /**
  * UI probe: the desktop app's two windows (src/app/panelWindow.ts), and the room window kept
  * at the content's shape (src/app/windowFit.ts), and the corner toggle that hides the panel
- * when it is inside the room window (src/app/panelToggle.ts).
+ * when it is inside the room window (src/app/panelToggle.ts). And the map's EXIT corner, which
+ * is a button only here (`liveMapCorner`, src/app/mapCorners.ts).
  *
  * The desktop shell (desktop/) is not in the browser, so this stands in for it: an init
  * script puts a fake `window.ff4eDesktop` on the page before boot, records what the game
@@ -12,7 +13,7 @@
  * What it cannot see is the shell itself (the OS windows, the menu, the close that
  * hides): `desktop/README.md` says how that was checked.
  */
-import { reloadApp, selectRoom, tickSleep, withApp } from './ui-lib.mjs';
+import { exitLabel, reloadApp, selectRoom, tickSleep, waitFrames, withApp } from './ui-lib.mjs';
 
 await withApp(
   async ({ p, expect }) => {
@@ -20,6 +21,19 @@ await withApp(
     const visible = () => p.evaluate(() => window.__desk.visible);
     const colHome = () => p.evaluate(() => document.getElementById('panelcol') !== null);
     const roomW = () => p.evaluate(() => window.__ff.roomGeom()?.cssW ?? 0);
+
+    // The desktop app can quit, so the map has its EXIT label, and it lights and works.
+    await p.waitForFunction(() => window.__ff.mapPresented());
+    expect((await exitLabel(p)) === 'dark', `the map shows the EXIT label (${await exitLabel(p)})`);
+    const map = await p.locator('#screen').boundingBox();
+    const exitAt = [map.x + map.width * 0.97, map.y + map.height * 0.04];
+    await p.mouse.move(...exitAt);
+    await p.waitForFunction(() => window.__ff.mapHover() === 'exit');
+    await waitFrames(p, 2);
+    expect((await exitLabel(p)) === 'lit', `hovering the corner lights it (${await exitLabel(p)})`);
+    expect((await p.evaluate(() => window.__desk.quits)) === 0, 'hovering does not quit');
+    await p.mouse.click(...exitAt);
+    expect((await p.evaluate(() => window.__desk.quits)) === 1, 'clicking it asks the shell to quit');
 
     const popupP = p.context().waitForEvent('page');
     await selectRoom(p, 7, 3);
@@ -137,7 +151,7 @@ await withApp(
   {
     init: () => {
       const listeners = [];
-      window.__desk = { visible: null, content: undefined, emit: (e) => listeners.forEach((l) => l(e)) };
+      window.__desk = { visible: null, content: undefined, quits: 0, emit: (e) => listeners.forEach((l) => l(e)) };
       window.ff4eDesktop = {
         panelDocked: false,
         setPanelVisible: (v) => {
@@ -145,6 +159,9 @@ await withApp(
         },
         setContentSize: (size) => {
           window.__desk.content = size;
+        },
+        quit: () => {
+          window.__desk.quits++;
         },
         onPanelEvent: (l) => listeners.push(l),
       };

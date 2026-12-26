@@ -3,8 +3,9 @@
  * colour under the cursor selects intro/exit/credits/options. Verifies the
  * palette-index → action mapping and that non-corner pixels return null.
  */
-import { describe, it, expect } from 'vitest';
+import { afterEach, describe, it, expect, vi } from 'vitest';
 import { WorldMap, MAP_W, MAP_H } from '../src/render/worldMap.js';
+import { liveMapCorner } from '../src/app/mapCorners.js';
 import type { Bmp } from '../src/data/bmp.js';
 
 function solid(idx: number): Bmp {
@@ -46,5 +47,21 @@ describe('world-map corner actions', () => {
     expect(map.cornerAction(320, 240)).toBeNull(); // neutral fill
     expect(map.cornerAction(-1, 0)).toBeNull();
     expect(map.cornerAction(0, MAP_H)).toBeNull();
+  });
+});
+
+describe('the Exit corner is a button only where the game can quit', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it('is inert in a browser, and in a desktop shell that cannot quit', () => {
+    expect(liveMapCorner('exit')).toBeNull();
+    vi.stubGlobal('ff4eDesktop', {});
+    expect(liveMapCorner('exit')).toBeNull();
+    expect(liveMapCorner('options')).toBe('options');
+  });
+
+  it('is live in the desktop app', () => {
+    vi.stubGlobal('ff4eDesktop', { quit: () => {} });
+    expect(liveMapCorner('exit')).toBe('exit');
   });
 });

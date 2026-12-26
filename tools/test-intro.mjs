@@ -4,7 +4,7 @@
  * persisted introSeen flag, the corner hit-test, and the credits/options
  * overlays — all without actually playing the (large) MP4s (we skip through).
  */
-import { reloadApp, withApp } from './ui-lib.mjs';
+import { exitLabel, reloadApp, withApp } from './ui-lib.mjs';
 
 await withApp(async ({ p, expect }) => {
   await p.waitForFunction(() => window.__ff && window.__ff.hasMap());
@@ -114,7 +114,8 @@ await withApp(async ({ p, expect }) => {
   // actually be presented rather than racing its load.
   await p.waitForFunction(() => window.__ff.mapPresented());
 
-  // Corner hit-test: each corner colour maps to its action (Exit stays unwired).
+  // Corner hit-test: each corner colour maps to its action (Exit is wired only in the
+  // desktop app: tools/test-panel-window.mjs).
   const corners = await p.evaluate(() => ({
     intro: window.__ff.mapCorner(20, 20),
     exit: window.__ff.mapCorner(620, 20),
@@ -143,6 +144,12 @@ await withApp(async ({ p, expect }) => {
   await moveFrac(0.5, 0.5); // interior → no corner
   await p.waitForFunction(() => window.__ff.mapHover() === null).catch(() => {});
   expect(await p.evaluate(() => window.__ff.mapHover()) === null, 'the map interior clears the corner highlight');
+
+  await moveFrac(0.97, 0.04); // top-right → Exit, which a browser cannot do
+  await p.waitForFunction(() => document.getElementById('screen').style.cursor === 'default').catch(() => {});
+  expect(await p.evaluate(() => window.__ff.mapHover()) === null, 'the Exit corner does not light in a browser');
+  expect((await exitLabel(p)) === 'none', `the ai map has no EXIT label in a browser (${await exitLabel(p)})`);
+  await moveFrac(0.5, 0.5);
 
   // Top-left corner replays the intro (just intro.avi, not gated).
   await p.evaluate(() => window.__ff.clickMapCorner(20, 20));

@@ -23,6 +23,7 @@ import { O_NORMAL, O_OPTIONS, SCMAX, ui } from './screenState.js';
 import { contentScaleFor, scalingFilterFor } from './stageGeometry.js';
 import { touchUi } from './touchButtons.js';
 import { openTouchOptions } from './touchOptions.js';
+import { desktopHost } from '../platform/desktopHost.js';
 import { scheduleStoreReview } from './storeReview.js';
 import { musicUrl } from '../audio/music.js';
 import { saveSettings } from '../core/settings.js';
@@ -336,8 +337,8 @@ export function replayIntro(): void {
 
 /**
  * Handle a click on one of the map's corner "buttons" (UMain.pas daIntro/
- * daCredits/daOptions dispatch, 1064-1135). Exit is intentionally unwired — a
- * browser tab can't quit — so its corner is inert.
+ * daCredits/daOptions dispatch, 1064-1135). Exit quits the desktop app; everywhere
+ * else it is unwired — a browser tab can't quit — and `liveMapCorner` never sends it.
  */
 export function dispatchMapCorner(action: MapAction | null): void {
   switch (action) {
@@ -351,8 +352,7 @@ export function dispatchMapCorner(action: MapAction | null): void {
       void openCredits();
       break;
     case 'exit':
-    case null:
-      break; // Exit: no-op on the web; empty corner otherwise
+      desktopHost()?.quit?.();
   }
 }
 

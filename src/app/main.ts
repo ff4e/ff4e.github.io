@@ -72,6 +72,7 @@ import {
   showLegImage,
   showMap,
 } from './mapNav.js';
+import { liveMapCorner } from './mapCorners.js';
 import { initBoot, runBoot } from './boot.js';
 import { switchVoices } from './voiceSwitch.js';
 import { armChatter, initLogicTick, step } from './logicTick.js';
@@ -1762,8 +1763,8 @@ function clickMapAt(mx: number, my: number): void {
     else void enterRoom(room);
     return;
   }
-  const corner = ui.worldMap.cornerAction(mx, my);
-  if (corner && corner !== 'exit') hapticTap(); // Exit is unwired (mapNav.ts), so it is silent
+  const corner = liveMapCorner(ui.worldMap.cornerAction(mx, my));
+  if (corner) hapticTap();
   dispatchMapCorner(corner);
 }
 
@@ -1779,7 +1780,7 @@ function mapCoords(e: MouseEvent): { mx: number; my: number } {
 
 // World-map hover (UMain.pas PaintBox1MouseMove:1636): light the corner button
 // under the cursor and show a pointer over clickable spots (corners + room nodes).
-// The Exit corner is unwired on the web, so it neither lights nor points.
+// The Exit corner is unwired outside the desktop app, so there it neither lights nor points.
 canvas.addEventListener('mousemove', (e) => {
   if (ui.screen !== 'map' || !ui.worldMap || ui.mapOverlay !== 'none' || mapLaunching() !== null) {
     if (ui.mapHoverCorner) ui.mapHoverCorner = null;
@@ -1797,8 +1798,7 @@ canvas.addEventListener('mousemove', (e) => {
     canvas.style.cursor = btn ? 'pointer' : 'default';
     return;
   }
-  const corner = ui.worldMap.cornerAction(mx, my);
-  ui.mapHoverCorner = corner === 'exit' ? null : corner;
+  ui.mapHoverCorner = liveMapCorner(ui.worldMap.cornerAction(mx, my));
   // Track the hovered room node for its name plaque (KresliDesku on dAkce=daRun).
   const overRoomNum = ui.worldMap.hitTest(mx, my, solved, cheated);
   if (overRoomNum !== (ui.mapHoverRoom ?? 0)) {

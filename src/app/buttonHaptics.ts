@@ -29,7 +29,7 @@
  * The world map's corner buttons and record-panel icons are pixels, not elements, and
  * only the hit-test in `main.ts` knows a press landed on one. Those call `hapticTap()`
  * where the hit is resolved. The two it leaves silent are the canvas's `disabled`: the
- * unwired Exit corner, which never lights, and Replay with no stored record.
+ * Exit corner where it is unwired (mapCorners.ts), which never lights, and Replay with no stored record.
  */
 import { hapticTap } from '../platform/haptics.js';
 
