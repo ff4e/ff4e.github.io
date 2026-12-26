@@ -295,9 +295,10 @@
     "ob-m-strach": {
       "speaker": "small",
       "cz": "Prosím tě, až přestaneš hrát, nevypínej počítač... je tady pak hrozná tma a mám strach.",
-      "text": "When you stop playing, don't turn off the computer, please. It's so dark and scary here if you do.",
-      "tagged": "[pleading] When you stop playing, don't turn off the computer, please. It's so dark and scary here if you do.",
-      "czSec": 7.11
+      "text": "When you stop playing, please don't switch us off. It's so dark and scary here if you do.",
+      "tagged": "[pleading] When you stop playing, please don't switch us off. It's so dark and scary here if you do.",
+      "czSec": 7.11,
+      "gainDb": 1
     },
     "ob-m-jakdlouho": {
       "speaker": "small",

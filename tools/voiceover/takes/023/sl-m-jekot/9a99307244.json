@@ -1,0 +1,27 @@
+{
+  "take": "9a99307244",
+  "line": "sl-m-jekot",
+  "scene": "scream",
+  "recipe": "40c4e8c50e6c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 960571,
+  "tagged": "[ironical] Oooops!",
+  "createdAt": "2026-12-26T17:28:06.591Z",
+  "cut": [
+    0,
+    1.52
+  ],
+  "dur": 1.38,
+  "check": {
+    "asr": "Oops!",
+    "ok": true,
+    "reason": "not checked: a drawn-out Oops: the check hears 'Oops!' and fails the spelling"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "94dd8e2362",
+  "line": "1st-v-navod1",
+  "scene": "tutorial",
+  "recipe": "377922e0b74e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 50916,
+  "tagged": "[friendly, explaining to the player] You can move us up, down, left and right, and switch between us whenever you like.",
+  "createdAt": "2026-12-26T16:49:10.846Z",
+  "cut": [
+    0,
+    4.75
+  ],
+  "dur": 4.82,
+  "check": {
+    "asr": "You can move us up, down, left and right, and switch between us whenever you like.",
+    "ok": true
+  }
+}

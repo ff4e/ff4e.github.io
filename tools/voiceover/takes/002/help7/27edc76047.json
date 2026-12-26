@@ -1,0 +1,26 @@
+{
+  "take": "27edc76047",
+  "line": "help7",
+  "scene": "demo-2",
+  "recipe": "87f5bfd07142",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 471804,
+  "tagged": "[matter-of-fact] Now we can start again, or load the saved game.",
+  "createdAt": "2026-12-26T16:50:09.830Z",
+  "cut": [
+    8.49,
+    11.77
+  ],
+  "dur": 3.01,
+  "check": {
+    "asr": "Now we can start again or load the saved game.",
+    "ok": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "take": "85ffda491a",
+  "line": "help2",
+  "scene": "demo-1",
+  "recipe": "c5a8be0271cc",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 294968,
+  "tagged": "[matter-of-fact] Before we go into the workshop, let's save the game. Just choose Save.",
+  "createdAt": "2026-12-26T16:49:59.531Z",
+  "cut": [
+    7.17,
+    11.79
+  ],
+  "dur": 4.47,
+  "check": {
+    "asr": "Before we go into the workshop, let's save the game. Just choose Save.",
+    "ok": true
+  }
+}

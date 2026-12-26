@@ -45,14 +45,14 @@
   "pkg": "001",
   "sound": "1st-v-navod1",
   "speaker": "big fish",
-  "en": "You can control us with arrow keys and use the space bar to switch fish.",
+  "en": "You can move us up, down, left and right, and switch between us whenever you like.",
   "en1998": "You can control us with arrow keys and use the space bar to switch fish."
  },
  "001/1st-m-navod2": {
   "pkg": "001",
   "sound": "1st-m-navod2",
   "speaker": "small fish",
-  "en": "Or you can use direct control -- the keys are shown on the control panel.",
+  "en": "But only one of us can move at a time. The other one has to wait.",
   "en1998": "Or you can use the keyboard -- you can see the keys on the control panel.",
   "source": "claude-opus-5.5"
  },
@@ -60,7 +60,7 @@
   "pkg": "001",
   "sound": "1st-v-navod3",
   "speaker": "big fish",
-  "en": "There you can also see which one of us is currently active.",
+  "en": "If you’re not sure which one of us is active, just try to move.",
   "en1998": "There you can also see which one of us is presently active.",
   "source": "claude-opus-5.5"
  },
@@ -68,28 +68,28 @@
   "pkg": "001",
   "sound": "1st-m-navod4",
   "speaker": "small fish",
-  "en": "Or you can control us with the mouse -- left-click somewhere and…",
+  "en": "And if you hold one direction for a while…",
   "en1998": "Or you can control us with the mouse -- left-click somewhere and…"
  },
  "001/1st-v-navod5": {
   "pkg": "001",
   "sound": "1st-v-navod5",
   "speaker": "big fish",
-  "en": "…if we can get there without moving anything…",
+  "en": "…and there’s nothing in our way…",
   "en1998": "…if we can get there without moving anything…"
  },
  "001/1st-m-navod6": {
   "pkg": "001",
   "sound": "1st-m-navod6",
   "speaker": "small fish",
-  "en": "…we’ll follow your clicks.",
+  "en": "…we’ll just keep swimming.",
   "en1998": "…we’ll follow your clicks."
  },
  "001/1st-v-navod7": {
   "pkg": "001",
   "sound": "1st-v-navod7",
   "speaker": "big fish",
-  "en": "And when you right-click somewhere, we’ll try to get there, pushing aside all obstacles in our way.",
+  "en": "And if there is something in our way, we’ll try to push it aside. Obstacles or no obstacles.",
   "en1998": "And when you right-click somewhere, we’ll try to get there, pushing aside all obstacles in our way."
  },
  "001/1st-m-navod8": {
@@ -196,14 +196,14 @@
   "pkg": "001",
   "sound": "1st-v-stiskni",
   "speaker": "big fish",
-  "en": "You have to press the long arrow on your keyboard.",
+  "en": "You have to use the thing that puts everything back where it was.",
   "en1998": "You have to press the long arrow on your keyboard."
  },
  "001/1st-m-backspace": {
   "pkg": "001",
   "sound": "1st-m-backspace",
   "speaker": "small fish",
-  "en": "Humans call it a backspace key.",
+  "en": "Humans call it a restart.",
   "en1998": "Humans call it a backspace key."
  },
  "001/1st-v-jedno": {
@@ -217,7 +217,7 @@
   "pkg": "001",
   "sound": "1st-v-najit",
   "speaker": "big fish",
-  "en": "You can also find the restart option on the control panel.",
+  "en": "You’ll find it near Save and Load.",
   "en1998": "The restart option is also located on the control panel.",
   "source": "voice:gpt-6.2-astra"
  },
@@ -233,7 +233,7 @@
   "pkg": "001",
   "sound": "1st-v-znovu",
   "speaker": "big fish",
-  "en": "You just have to press the long arrow on your keyboard.",
+  "en": "Just use the thing that puts everything back where it was.",
   "en1998": "You just have to press the long arrow on your keyboard."
  },
  "001/1st-x-ocel": {
@@ -448,7 +448,7 @@
   "pkg": "002",
   "sound": "help2",
   "speaker": "unknown",
-  "en": "Before we go into the workshop, let’s save the game. Just press F2.",
+  "en": "Before we go into the workshop, let’s save the game. Just choose Save.",
   "en1998": "Before entering the workshop, let’s save the game - just press the F2 key.",
   "source": "voice:gpt-6.2-astra"
  },
@@ -484,7 +484,7 @@
   "pkg": "002",
   "sound": "help7",
   "speaker": "unknown",
-  "en": "Now we can start again, or press F3 to load the saved game.",
+  "en": "Now we can start again, or load the saved game.",
   "en1998": "Now we’ll start again - or we can load the saved game by pressing the F3 key.",
   "source": "voice:gpt-6.2-astra"
  },
@@ -515,7 +515,7 @@
   "pkg": "002",
   "sound": "help11",
   "speaker": "unknown",
-  "en": "We’ll load the saved game again by pressing the F3 key.",
+  "en": "We’ll load the saved game again.",
   "en1998": "Again, we load a saved game by pressing the F3 key.",
   "source": "gpt-6.2-astra"
  },
@@ -600,7 +600,7 @@
   "pkg": "002",
   "sound": "help22",
   "speaker": "unknown",
-  "en": "That’s about it for the rules. If you want to know more, press F1 and read the help section.",
+  "en": "That’s about it for the rules. If you want to know more, you’ll find it in Help.",
   "en1998": "That’s about it for the rules. If you want to know more, press F1 and read the help section."
  },
  "002/help23": {
@@ -10552,7 +10552,7 @@
   "pkg": "065",
   "sound": "tet-v-hotovo",
   "speaker": "big fish",
-  "en": "Okay, I’m done. Type XTETRIS and you can get to it. Control the pieces with the arrow keys or the numpad.",
+  "en": "Okay, I’m done. On a computer, type XTETRIS and you can get to it. Steer the pieces the way you steer us.",
   "en1998": "Okay, I’m done. Input XTETRIS and you can get to it. Control the cubes by arrow keys or numpad.",
   "source": "gpt-6.2-astra"
  },
@@ -12135,7 +12135,7 @@
   "pkg": "x03",
   "sound": "ob-m-strach",
   "speaker": "small fish",
-  "en": "When you stop playing, don’t turn off the computer, please. It’s so dark and scary here if you do.",
+  "en": "When you stop playing, please don’t switch us off. It’s so dark and scary here if you do.",
   "en1998": "When you stop playing, don’t turn off the computer, please. It’s so dark and scary here if you do."
  },
  "x03/ob-m-jakdlouho": {

@@ -55,56 +55,58 @@
     "1st-v-navod1": {
       "speaker": "big",
       "cz": "Můžeš nás ovládat kurzorovými šipkami a mezerníkem mezi námi přepínat.",
-      "text": "You can control us with arrow keys and use the space bar to switch fish.",
-      "tagged": "[friendly, explaining to the player] You can control us with arrow keys and use the space bar to switch fish.",
+      "text": "You can move us up, down, left and right, and switch between us whenever you like.",
+      "tagged": "[friendly, explaining to the player] You can move us up, down, left and right, and switch between us whenever you like.",
       "czSec": 5.83,
       "note": "Czech: higher than usual (z +1.8), louder, brisk: helpful tutorial voice"
     },
     "1st-m-navod2": {
       "speaker": "small",
       "cz": "Také můžeš použít přímé ovládání - klávesy jsou napsány na ovládacím panelu.",
-      "text": "Or you can use direct control -- the keys are shown on the control panel.",
-      "tagged": "[eagerly chiming in] Or you can use direct control -- the keys are shown on the control panel.",
+      "text": "But only one of us can move at a time. The other one has to wait.",
+      "tagged": "[eagerly chiming in] But only one of us can move at a time. The other one has to wait.",
       "czSec": 5.53,
       "note": "Czech: loud (z +1.7), fast, wide range 20 st: eager, keen to add something"
     },
     "1st-v-navod3": {
       "speaker": "big",
       "cz": "Tam také vidíš, kdo z nás je zrovna aktivní.",
-      "text": "There you can also see which one of us is currently active.",
-      "tagged": "[explaining patiently] There you can also see which one of us is currently active.",
+      "text": "If you're not sure which one of us is active, just try to move.",
+      "tagged": "[explaining patiently] If you're not sure which one of us is active, just try to move.",
       "czSec": 3.82,
-      "note": "Czech: average: calm explanation"
+      "note": "Czech: average: calm explanation",
+      "gainDb": 1
     },
     "1st-m-navod4": {
       "speaker": "small",
       "cz": "A nebo myškou - někam ukaž levým tlačítkem a když tam můžeme dojet…",
-      "text": "Or you can control us with the mouse -- left-click somewhere and...",
-      "tagged": "[animated, enthusiastic] Or you can control us with the mouse -- left-click somewhere and...",
+      "text": "And if you hold one direction for a while...",
+      "tagged": "[animated, enthusiastic] And if you hold one direction for a while...",
       "czSec": 5.8,
       "note": "Czech: widest range (27 st, z +1.8): very animated; ends mid-sentence for the big fish"
     },
     "1st-v-navod5": {
       "speaker": "big",
       "cz": "…aniž bychom něčím hýbali…",
-      "text": "...if we can get there without moving anything...",
-      "tagged": "[continuing her sentence, carefully] ...if we can get there without moving anything...",
+      "text": "...and there's nothing in our way...",
+      "tagged": "[continuing her sentence, carefully] ...and there's nothing in our way...",
       "czSec": 2.65,
       "note": "Czech: low, rising end (+7 st/s): continuation, hands the sentence back"
     },
     "1st-m-navod6": {
       "speaker": "small",
       "cz": "…tak tam jedeme.",
-      "text": "...we'll follow your clicks.",
-      "tagged": "[finishing the sentence, simply] ...we'll follow your clicks.",
+      "text": "...we'll just keep swimming.",
+      "tagged": "[finishing the sentence, simply] ...we'll just keep swimming.",
       "czSec": 1.68,
-      "note": "Czech: low for her (z -1.6), narrow, flat: plain sentence ending"
+      "note": "Czech: low for her (z -1.6), narrow, flat: plain sentence ending",
+      "gainDb": 3
     },
     "1st-v-navod7": {
       "speaker": "big",
       "cz": "A když někam klikneš pravým, tak tím směrem zkrátka zkusíme jet, překážky nepřekážky…",
-      "text": "And when you right-click somewhere, we'll try to get there, pushing aside all obstacles in our way.",
-      "tagged": "[explaining, with a touch of bravado] And when you right-click somewhere, we'll try to get there, pushing aside ALL obstacles in our way.",
+      "text": "And if there is something in our way, we'll try to push it aside. Obstacles or no obstacles.",
+      "tagged": "[explaining, with a touch of bravado] And if there is something in our way, we'll try to push it aside. Obstacles or NO obstacles.",
       "czSec": 6.66,
       "note": "Czech: wide range (13 st), falling to the end: confident, a little boastful"
     },
@@ -228,19 +230,19 @@
     "1st-v-stiskni": {
       "speaker": "big",
       "cz": "Stiskni tlačítko zpětného výmazu.",
-      "text": "You have to press the long arrow on your keyboard.",
-      "tagged": "[instructive, a bit formal] You have to press the long arrow on your keyboard.",
+      "text": "You have to use the thing that puts everything back where it was.",
+      "tagged": "[instructive, a bit formal] You have to use the thing that puts everything back where it was.",
       "czSec": 2.81,
       "note": "Czech: starts high (+6 st) and steps down: formal instruction"
     },
     "1st-m-backspace": {
       "speaker": "small",
       "cz": "On myslí backspace.",
-      "text": "Humans call it a backspace key.",
-      "tagged": "[dryly, correcting him, aside to the player] Humans call it a backspace key.",
+      "text": "Humans call it a restart.",
+      "tagged": "[dryly, correcting him, aside to the player] Humans call it a restart.",
       "czSec": 1.85,
       "note": "Czech: flat, then a sharp drop at the very end: dry correction",
-      "gainDb": 2
+      "gainDb": 4
     },
     "1st-v-jedno": {
       "speaker": "big",
@@ -254,8 +256,8 @@
     "1st-v-najit": {
       "speaker": "big",
       "cz": "Můžeš si to najít i na ovládacím panelu.",
-      "text": "You can also find the restart option on the control panel.",
-      "tagged": "[quickly, matter-of-fact] You can also find the restart option on the control panel.",
+      "text": "You'll find it near Save and Load.",
+      "tagged": "[quickly, matter-of-fact] You'll find it near Save and Load.",
       "czSec": 3.08,
       "note": "Czech: fastest line (rate z +2.3), flat: rattled off"
     },
@@ -270,8 +272,8 @@
     "1st-v-znovu": {
       "speaker": "big",
       "cz": "Chceš-li to zkustit znovu, stiskni tlačítko zpětného výmazu.",
-      "text": "You just have to press the long arrow on your keyboard.",
-      "tagged": "[helpfully explaining] You just have to press the long arrow on your keyboard.",
+      "text": "Just use the thing that puts everything back where it was.",
+      "tagged": "[helpfully explaining] Just use the thing that puts everything back where it was.",
       "czSec": 4.29,
       "note": "Czech: higher (z +1.2), falling: helpful instruction"
     },
