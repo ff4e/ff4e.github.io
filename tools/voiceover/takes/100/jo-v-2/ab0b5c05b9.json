@@ -1,8 +1,8 @@
 {
-  "take": "711e7327d5",
+  "take": "ab0b5c05b9",
   "line": "jo-v-2",
   "scene": "jo-v-2",
-  "recipe": "8458e191762b",
+  "recipe": "5891556e7a03",
   "model": "eleven_v4",
   "speaker": "big",
   "voiceVersion": 1,
@@ -11,16 +11,16 @@
     "stability": 0.4,
     "similarity": 0.75
   },
-  "seed": 444726,
-  "tagged": "[satisfied] Perfect.",
-  "createdAt": "2026-12-18T20:42:12.658Z",
+  "seed": 444728,
+  "tagged": "[enthusiastically] Perfect.",
+  "createdAt": "2026-12-26T19:02:44.646Z",
   "cut": [
     0,
-    1.36
+    1.12
   ],
-  "dur": 1.16,
+  "dur": 1.02,
   "check": {
-    "asr": "Perfect.",
+    "asr": "Perfect!",
     "ok": true
   }
 }
