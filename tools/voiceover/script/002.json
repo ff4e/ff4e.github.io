@@ -413,7 +413,8 @@
       "tagged": "[nervous] Like this one...",
       "czSec": 0,
       "added": true,
-      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "gainDb": 7
     },
     "help26": {
       "speaker": "big",
@@ -422,7 +423,8 @@
       "tagged": "[calm, reassuring] No need to start again. Just undo the last move.",
       "czSec": 0,
       "added": true,
-      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "gainDb": 1
     },
     "help27": {
       "speaker": "small",

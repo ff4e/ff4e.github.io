@@ -79,7 +79,8 @@
   "smrt-m-zpet": {
     "take": "f45a3ab914",
     "recipe": "cc35fdfa1a11",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-26T18:55:18.733Z"
   },
   "smrt-v-0": {
     "take": "e8a46b19dd",
@@ -156,7 +157,8 @@
   "smrt-v-zpet": {
     "take": "c883697ea6",
     "recipe": "19b1109013c0",
-    "auto": true
+    "auto": true,
+    "approved": "2026-12-26T18:55:18.733Z"
   },
   "smrt-x-obe": {
     "take": "99cacdab0e",

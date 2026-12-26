@@ -292,7 +292,8 @@
       "tagged": "[cheerful, helpful] And if it was only the last move, just undo it.",
       "czSec": 0,
       "added": true,
-      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "gainDb": 1
     },
     "1st-v-1998": {
       "speaker": "big",
@@ -310,7 +311,8 @@
       "tagged": "[hopeful] Or undo a few moves, until she comes back in.",
       "czSec": 0,
       "added": true,
-      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "gainDb": 1
     }
   },
   "scenes": [
