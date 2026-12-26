@@ -179,7 +179,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `panelToggle.ts` | | The corner toggle that hides the control panel beside the room (the browser, and the desktop app in full screen or docked) and brings it back, with a 260 ms slide laid out per frame (`mixLayouts`); the room then takes the panel's width. Styled by `src/styles/panelToggle.css`. |
 | `panelWindow.ts` | | The desktop app's two windows: moves the panel column into a `window.open` window of its own while a room is up (and back for every other screen), hands that window's keys to the keyboard router, and tells the shell when to show it. Closing it hides it until "Show Control Panel" or the next room; docking or full screen puts it back beside the room. |
 | `windowFit.ts` | | The desktop room window at the content's shape, as the original sized its room window to each room: tells the shell the room's (or the map's) native size, and has the layout fill the window. Only while the panel is a window of its own. |
-| `panelLight.ts` | | Which panel button a keyboard command lights: set by the held move on each rest tick and by Space/F2/F3/Backspace, out at the first rest tick with nothing dispatched (the original's AktualizujPanel). |
+| `panelLight.ts` | | Which panel button a keyboard command lights: set by the held move on each rest tick and by Space/F2/F3/Backspace, out at the first rest tick with nothing dispatched (the original's AktualizujPanel). Also the button a tutorial line points out. |
 | `touchButtons.ts` | | Shared touch/phone mode transitions, stage relayout and Options cleanup; tablet buttons dispatch through the panel's own `panelAction` table. |
 | `nativeMenu.ts` | | Shared touch/native rustic symbols and fixed room accents, enabled by device mode. |
 | `touchBarEdge.ts` | 7.2 k | Where the floating tablet buttons go, in either orientation: the usual edge unless the other covers less of the centred room, and moved in to the room's edge rather than left straddling it. |
@@ -188,7 +188,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `orientationSync.ts` | 0.8 k | Applies the phone presentation/free-room policy or tablet room-based locks. A no-op in every browser. |
 | `safeArea.ts` | 0.5 k | How big the display cutout is, read back from the `--sa-*` custom properties — the one place that knows their names. |
 | `touchSwipe.ts` | 1.6 k | Swipe to move: a finger drag on the room is delivered as a held arrow key, so every guard the keyboard has applies unchanged. |
-| `dialogueHints.ts` | 1.9 k | Touch-only swipe/tap illustration and Save/Load pulses with a pointing arrow (opening the phone's "..." menu) triggered by tutorial dialogue, with expiry and screen/demo lifecycle cleanup. Styled by `src/styles/dialogueHints.css`. |
+| `dialogueHints.ts` | 1.9 k | Swipe/tap illustration and Save/Load/Undo pulses with a pointing arrow on touch (opening the phone's "..." menu for Save/Load), and the desktop panel's UNDO blinking, triggered by tutorial dialogue, with expiry and screen/demo lifecycle cleanup. Styled by `src/styles/dialogueHints.css`. |
 | `roomActionBadge.ts` | 0.7 k | Touch-only "Saved"/"Loaded"/"Restarted" badge in the middle of the room, shown by the player's own action after its gates; styled by `src/styles/roomActions.css`. |
 | `roomActionEvent.ts` | 0.2 k | DOM-free hand-off of the player's last Save/Load/Restart to the badge, so `movement.ts` can report one without importing the document. |
 | `buttonAvailability.ts` | 0.8 k | Greys (`aria-disabled`) the touch Save, Load and Undo while a press cannot do anything — the panel's own CanSave/save-exists grey, empty undo, playback — but never in the KUFRIK demo. |
@@ -223,6 +223,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `stageGeometry.ts` | 2.2 k | How big the game is drawn, and the constants the simulation is timed by. |
 | `cheats.ts` | 6.2 k | The typed codes, the effects they switch on, and the Tetris minigame. |
 | `showmodeHolds.ts` | 1.1 k | Pauses lengthened by hand in the KUFRIK demonstration — its only deviation from the 1998 recording. |
+| `undoFinale.ts` | | What follows that recording with English voices: the fish show Undo, then take every move back. DOM-free. |
 | **Development** | | |
 | `debugHooks.ts` | 18.6 k | `window.__ff`, the debug/test interface the UI probes drive the game through. |
 | `devBar.ts` | 1.4 k | The developer bar, and the relayout watchers. |

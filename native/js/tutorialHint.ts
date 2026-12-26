@@ -1,9 +1,10 @@
 /**
- * The tutorial's Save/Load cue on a TV: the browser's `dialogueHints.ts` pulses the touch
+ * The tutorial's Save/Load/Undo cue on a TV: the browser's `dialogueHints.ts` pulses the touch
  * Save or Load button while KUFRIK's demonstration says how to use it (help2: save, help7 and
- * help11: load). A TV has no such buttons; the legend's item for the verb pulses instead (the
- * controller spec's A4) — the pad's Save (LB) or Load (RB), or, with the remote, whose Save
- * and Load are in the top bar, its Menu item, as a phone's cue opens its "..." menu.
+ * help11: load), and Undo while a line of the English voice-over mentions it (`UNDO_LINES`). A TV
+ * has no such buttons; the legend's item for the verb pulses instead (the controller spec's A4) —
+ * the pad's Save (LB), Load (RB) or Undo (Y), or, with the remote, its Undo (Play/Pause) and, for
+ * Save and Load, which are in the top bar, its Menu item, as a phone's cue opens its "..." menu.
  *
  * The lifecycle is the browser's: the cue starts with the line (whether or not it is voiced
  * or captioned) and lasts as long as it does; it goes with the room, with the demonstration
@@ -14,14 +15,16 @@
 import { cutscene, replaymode, room, showmode } from '../../src/app/gameState.js';
 import { ui } from '../../src/app/screenState.js';
 import { roomLoading } from './seams/framePacing.js';
+import { UNDO_LINES } from '../../src/core/undoLines.js';
 
-export type HintVerb = 'save' | 'load';
+export type HintVerb = 'save' | 'load' | 'undo';
 
-// restates src/app/dialogueHints.ts `const HINTS: ReadonlyMap<string, Hint> =` @ bb63d88f0e9c
+// restates src/app/dialogueHints.ts `const HINTS: ReadonlyMap<string, Hint> =` @ 26f13c7ba03a
 const HINTS: ReadonlyMap<string, HintVerb> = new Map([
   ['help2', 'save'],
   ['help7', 'load'],
   ['help11', 'load'],
+  ...UNDO_LINES.map((name) => [name, 'undo'] as const),
 ]);
 
 let current: { verb: HintVerb; owner: typeof room; demo: typeof showmode; until: number } | null = null;
@@ -39,7 +42,7 @@ export function showTutorialHint(name: string, durationMs: number): void {
 
 /**
  * The verb whose legend item pulses now, or null.
- * restates src/app/dialogueHints.ts `export function syncDialogueHint(` @ 900d10a62e4e
+ * restates src/app/dialogueHints.ts `export function syncDialogueHint(` @ 8652ed396321
  */
 export function tutorialHintVerb(now: number = performance.now()): HintVerb | null {
   if (!current) return null;

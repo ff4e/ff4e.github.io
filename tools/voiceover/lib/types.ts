@@ -124,8 +124,13 @@ export interface ScriptLine {
   text: string;
   /** What is sent: `text` with audio tags, punctuation and CAPS emphasis added; the words stay the same. */
   tagged: string;
-  /** Length of the Czech recording, seconds. */
+  /** Length of the Czech recording, seconds (0 for an `added` line). */
   czSec: number;
+  /**
+   * A line the 1998 game does not have (src/data/addedLines.ts), so with no Czech recording and no
+   * FFT entry: `pack` puts it in the English package with both subtitles, `text` and `cz`.
+   */
+  added?: boolean;
   /** Why the tags are what they are (Czech delivery, scene). */
   note?: string;
   /**

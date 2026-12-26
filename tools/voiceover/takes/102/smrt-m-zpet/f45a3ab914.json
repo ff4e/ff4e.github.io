@@ -1,0 +1,26 @@
+{
+  "take": "f45a3ab914",
+  "line": "smrt-m-zpet",
+  "scene": "smrt-m-zpet",
+  "recipe": "cc35fdfa1a11",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 733013,
+  "tagged": "[urgently] Quick, undo that! I can't do this alone.",
+  "createdAt": "2026-12-26T18:14:17.774Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.15,
+  "check": {
+    "asr": "Quick! Undo that! I can't do this alone!",
+    "ok": true
+  }
+}

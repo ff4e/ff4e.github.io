@@ -157,7 +157,7 @@ function talk(name: string, prior: number): number {
  * water, silent film, hooks) and the store review. Everything that decides how the room
  * PLAYS — and how it sounds, and what it subtitles, and KUFRIK's briefcase story and
  * tutorial demonstration, held back during a map Replay — is here, in the same order.
- * restates src/app/main.ts `function buildRoom(` @ 95a7c5e6b334
+ * restates src/app/main.ts `function buildRoom(` @ a30a5685f7b3
  */
 function buildRoom(carryPole = false, carried: readonly number[] = []): void {
   if (!ffr) return;
@@ -202,6 +202,7 @@ function buildRoom(carryPole = false, carried: readonly number[] = []): void {
       },
       talkNow: (name, prior) => talk(name, prior),
       voicesReady: () => roomVoicesSettled,
+      hasLine: (line) => audio.has(line),
     }),
     (prior) => audio.talking(prior),
   );

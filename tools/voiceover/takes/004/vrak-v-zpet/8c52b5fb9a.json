@@ -1,0 +1,26 @@
+{
+  "take": "8c52b5fb9a",
+  "line": "vrak-v-zpet",
+  "scene": "undo",
+  "recipe": "9fe15eafe9c6",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 472771,
+  "tagged": "[thoughtful] Or we could just undo the last few moves.",
+  "createdAt": "2026-12-26T18:14:11.359Z",
+  "cut": [
+    0,
+    2.96
+  ],
+  "dur": 3.03,
+  "check": {
+    "asr": "Or we could just undo the last few moves.",
+    "ok": true
+  }
+}

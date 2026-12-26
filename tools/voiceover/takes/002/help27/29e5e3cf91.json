@@ -1,0 +1,26 @@
+{
+  "take": "29e5e3cf91",
+  "line": "help27",
+  "scene": "undo-finale",
+  "recipe": "ec37be6a113c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 114036,
+  "tagged": "[relieved] Phew! That never happened.",
+  "createdAt": "2026-12-26T18:14:02.267Z",
+  "cut": [
+    8.66,
+    11.18
+  ],
+  "dur": 2.41,
+  "check": {
+    "asr": "Phew, that never happened.",
+    "ok": true
+  }
+}

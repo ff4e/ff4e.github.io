@@ -28,6 +28,7 @@ import type { CapAction } from '../intro/helpCap.js';
 import { KufrDemo } from '../intro/kufrDemo.js';
 import { SubtitleSystem } from '../render/subtitles.js';
 import { SHOWMODE_HOLDS } from './showmodeHolds.js';
+import { advanceUndoFinale, resetUndoFinale } from './undoFinale.js';
 
 /**
  * The five names this module needs from `main.ts` — all of them things a cutscene DOES
@@ -119,6 +120,7 @@ export function startShowmode(): void {
   setShowmodeRestarted(false);
   setShowmodeHold(0);
   setShowmodeSave(null);
+  resetUndoFinale();
   if (activeScript) activeScript.s.showmode = true;
   room.facingRight.big = false; // natoceni[velka] := smer_vlevo
   if (engine) engine.swim = null;
@@ -151,6 +153,7 @@ export function endShowmode(): void {
   setShowmodeRestarted(false);
   setShowmodeHold(0);
   setShowmodeSave(null);
+  resetUndoFinale();
   setLoadmode(null);
   setReplaymode(null); // a room change / exit also ends a best-solution replay
   cancelSolve(); // …and a dev solution replay: restart/load/room change all land here
@@ -165,12 +168,14 @@ export function inShowmode(): boolean {
 
 /**
  * Consume one recorded action per tick (DalsiPrikaz replay, URoom.pas:26971). At
- * end-of-file the demo ends and control returns to the player.
+ * end-of-file the demo ends and control returns to the player — after the Undo finale
+ * (`undoFinale.ts`), where its lines exist.
  */
 export function advanceShowmode(): void {
   if (!showmode || !room) return;
   if (showmode.idx >= showmode.actions.length) {
-    endShowmode();
+    if (advanceUndoFinale()) host.hracNespi(); // as after a replayed action
+    else endShowmode();
     return;
   }
   // A held tick is still the demo being active. Every replayed action calls `hracNespi`,

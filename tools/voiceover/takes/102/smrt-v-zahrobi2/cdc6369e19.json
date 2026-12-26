@@ -1,0 +1,26 @@
+{
+  "take": "cdc6369e19",
+  "line": "smrt-v-zahrobi2",
+  "scene": "smrt-v-zahrobi2",
+  "recipe": "af8b09d5b865",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 779564,
+  "tagged": "[pleading] Or just undo it. I'd like my body back.",
+  "createdAt": "2026-12-26T19:20:26.387Z",
+  "cut": [
+    0,
+    3.28
+  ],
+  "dur": 3.32,
+  "check": {
+    "asr": "Or just undo it. I'd like my body back.",
+    "ok": true
+  }
+}

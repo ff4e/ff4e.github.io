@@ -7,7 +7,8 @@
  *              selected, the original Czech segment for every other sound (grunts, effects,
  *              lines not voiced yet), so the room never goes silent.
  *  - NNN.json  English lengths in 22050 Hz samples, patched into the room's FFT `delka` by
- *              the game, because the game times every line by that length.
+ *              the game, because the game times every line by that length. Also the lines the
+ *              1998 game does not have (`added`), whole.
  *
  * Segments are encoded like tools/stage-voices.ts encodes the Czech: AAC 48 kbps mono in MP4,
  * 22050 Hz, no metadata, moov first.
@@ -17,6 +18,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildFfs2, parseFfs2 } from '../../../src/audio/ffs2.js';
+import type { AddedLine } from '../../../src/data/addedLines.js';
 import { FFS_SAMPLE_RATE } from '../../../src/audio/ffs.js';
 import { decode } from './audio.js';
 import { builtLine, buildRoom } from './build.js';
@@ -73,9 +75,11 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   const segments: Array<{ zvuk: number; body: Uint8Array }> = [];
   const lengths: Record<string, number> = {};
   const subtitles: Record<string, string> = {};
+  const added: Record<string, AddedLine> = {};
   let englishCount = 0;
   try {
-    for (const e of fftEntries(room)) {
+    const entries = fftEntries(room);
+    for (const e of entries) {
       if (e.delka <= 0) continue;
       const built = builtLine(room, e.name);
       if (english(e.name) && sel[e.name] && existsSync(built)) {
@@ -92,6 +96,17 @@ export function packRoom(room: number): { english: number; czech: number; file: 
       if (!seg) throw new Error(`${nnn}.ffs2 has no segment for ${e.name}`);
       segments.push({ zvuk: e.zvuk, body: czech.slice(seg.offset, seg.offset + seg.length) });
     }
+    let zvuk = Math.max(...entries.map((e) => e.zvuk));
+    for (const [name, l] of Object.entries(script.lines)) {
+      const built = builtLine(room, name);
+      if (!l.added || !sel[name] || !existsSync(built)) continue;
+      const colour = { small: 'M', big: 'V' }[l.speaker];
+      if (!colour) throw new Error(`${name}: an added line needs a subtitle colour for "${l.speaker}"`);
+      segments.push({ zvuk: ++zvuk, body: aac(built, tmp) });
+      lengths[name] = decode(built, FFS_SAMPLE_RATE).data.length;
+      added[name] = { zvuk, cz: `${colour}: ${fftText(l.cz)}`, en: `${colour}: ${fftText(l.text)}` };
+      englishCount++;
+    }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
@@ -99,6 +114,6 @@ export function packRoom(room: number): { english: number; czech: number; file: 
   const file = join(PACK_DIR, `${nnn}.ffs2`);
   writeFileSync(file, buildFfs2(FFS_SAMPLE_RATE, segments));
   if (raw) writeFileSync(join(PACK_DIR, `${nnn}.fft`), supplementFft(readFileSync(pkgFile(room, 'fft')), lengths));
-  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify({ lengths, subtitles, ...(raw ? { supplement: true } : {}) }, null, 1) + '\n');
+  writeFileSync(join(PACK_DIR, `${nnn}.json`), JSON.stringify({ lengths, subtitles, ...(Object.keys(added).length ? { added } : {}), ...(raw ? { supplement: true } : {}) }, null, 1) + '\n');
   return { english: englishCount, czech: segments.length - englishCount, file, subtitles: Object.keys(subtitles).length };
 }

@@ -91,4 +91,45 @@ describe('StdSmrt death commentary', () => {
     drain(s, 58);
     expect(spoken.some((n) => n === 'smrt-m-restart')).toBe(true);
   });
+
+  it('mentions Undo in some of those reminders, only with voices that have the line', () => {
+    const reminders = (hasLine: boolean): Set<string> => {
+      const said = new Set<string>();
+      for (let i = 0; i < 60; i++) {
+        const spoken: string[] = [];
+        const s = new Script(setup().room, (n) => (spoken.push(n), 1), undefined, { hasLine: () => hasLine });
+        stdSmrt(s, { ...newDeathState(), hlasitSmrt: 50 }, 58, 1, flags(false, true));
+        drain(s, 58);
+        said.add(spoken.at(-1)!);
+      }
+      return said;
+    };
+    expect(reminders(true)).toEqual(new Set(['smrt-v-restart', 'smrt-v-zpet']));
+    expect(reminders(false)).toEqual(new Set(['smrt-v-restart']));
+  });
+
+  it('follows the other calls to restart with Undo, only with voices that have the line', () => {
+    /** What was said after each call to restart, over many deaths. */
+    const after = (hasLine: boolean): Record<string, string[]> => {
+      const out: Record<string, Set<string>> = {};
+      for (let i = 0; i < 4000; i++) {
+        const spoken: string[] = [];
+        const s = new Script(setup().room, (n) => (spoken.push(n), 1), undefined, { hasLine: () => hasLine });
+        stdSmrt(s, { ...newDeathState(), hlasitSmrt: 50 }, 58, [5, 15][i % 2]!, i % 4 < 2 ? flags(true, false) : flags(false, true));
+        drain(s, 58, 120);
+        const call = ['smrt-v-zahrobi', 'smrt-m-zahrobi', 'smrt-m-5', 'smrt-v-autorest'].find((n) => spoken.includes(n));
+        if (call) (out[call] ??= new Set()).add(spoken.slice(spoken.indexOf(call) + 1).join());
+      }
+      return Object.fromEntries(Object.entries(out).map(([k, v]) => [k, [...v].sort()]));
+    };
+    expect(after(true)).toEqual({
+      'smrt-v-zahrobi': ['smrt-v-zahrobi2'],
+      'smrt-m-zahrobi': ['smrt-m-zahrobi2'],
+      'smrt-m-5': ['smrt-m-5zpet', 'smrt-m-restart', 'smrt-m-zpet'], // never two of them
+      'smrt-v-autorest': ['smrt-v-autorest2'],
+    });
+    expect(after(false)).toEqual({
+      'smrt-v-zahrobi': [''], 'smrt-m-zahrobi': [''], 'smrt-m-5': ['', 'smrt-m-restart'], 'smrt-v-autorest': [''],
+    });
+  });
 });

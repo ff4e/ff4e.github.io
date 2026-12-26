@@ -175,6 +175,16 @@ If ElevenLabs ever expires a design preview, design again with the stored descri
 4. Add new characters to cast.json with `voice design` / `voice pick`.
 5. `status`, `generate`, `studio`, `build`, `export`.
 
+## Lines the 1998 game does not have
+
+The English voice-over has a few lines of its own, about Undo, which the 1998 game does not have either
+(`"added": true` in `script/NNN.json`). They have no FFT entry and no Czech recording, so `cz` is a new translation, shown
+to a player with English voices and Czech subtitles, and the studio has no Czech to play. `pack` puts them in the English
+package whole (`added` in `NNN.json`), and the game appends them to its copy of the FFT (`src/data/addedLines.ts`). With
+Czech voices they do not exist: a room asks `s.canSay(name)` before queueing one. Only a fish can say one (the subtitle
+colour comes from the speaker). A line that mentions Undo is also listed in `src/core/undoLines.ts`, which highlights the
+Undo button while it is said.
+
 ## Packages outside the rooms
 
 The fish lines any room can play are scripted under pipeline numbers: 100 = x00 (the exit cheers, among the

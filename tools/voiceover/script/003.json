@@ -22,9 +22,9 @@
       "speaker": "big",
       "cz": "Hej, urovnej mi to tam nahoře nějak. Ale opatrně!",
       "text": "Hey, sort it out up there somehow. But be careful!",
-      "tagged": "[calling out] Hey, sort it out up there somehow. [warning] But be careful!",
+      "tagged": "[pleadingly] Hey, sort it out up there somehow. [warning] But be careful!",
       "czSec": 4.81,
-      "note": "Czech: higher (z +0.9), louder, two pauses: calls up, then a quick warning"
+      "note": "Czech: higher (z +0.9), louder, two pauses: calls up, then a quick warning | 2026-12-26 studio: tags \"[calling out] Hey, sort it out up there somehow. [warning] But be careful!\" -> \"[pleadingly] Hey, sort it out up there somehow. [warning] But be careful!\""
     },
     "pra-m-nepohnu": {
       "speaker": "small",
@@ -173,7 +173,7 @@
       "tagged": "[confidingly] Here's a hint, player. You have to get that book over there on the left.",
       "czSec": 5.52,
       "note": "Czech: average, narrow, one pause: an aside to the player",
-      "gainDb": 3
+      "gainDb": 5
     },
     "pra-v-valec": {
       "speaker": "big",
@@ -224,7 +224,7 @@
       "tagged": "[sympathetically] Things like that happen sometimes.",
       "czSec": 2.35,
       "note": "Czech: widest range (25.4 st, z +2), slowish: consoling",
-      "gainDb": 4
+      "gainDb": 6
     },
     "pra-v-dopredu": {
       "speaker": "big",
@@ -248,7 +248,8 @@
       "text": "We admit that we did this on purpose.",
       "tagged": "[deadpan] We admit that we did this on purpose.",
       "czSec": 4.1,
-      "note": "Czech: low (z -1.2), narrow, brisk: a deadpan admission"
+      "note": "Czech: low (z -1.2), narrow, brisk: a deadpan admission",
+      "gainDb": 1
     },
     "pra-m-znovu": {
       "speaker": "small",
@@ -257,6 +258,15 @@
       "tagged": "[cheekily] So that you could try it again - this time without ANY hints.",
       "czSec": 4.14,
       "note": "Czech: lowish, slightly louder, brisk: a cheeky challenge"
+    },
+    "pra-m-zpet": {
+      "speaker": "small",
+      "cz": "Nebo vrať pár tahů. Třeba to postačí.",
+      "text": "Or undo a few moves. Maybe that's enough.",
+      "tagged": "[helpful] Or undo a few moves. Maybe that's enough.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -401,6 +411,16 @@
         5
       ],
       "source": "src/rooms/pravidla.ts — addm/addv delays (80 ms ticks; random ranges at their midpoint); separate triggers ~25 ticks apart; queued after that restart (roompole[0] latch)"
+    },
+    {
+      "id": "undo",
+      "lines": [
+        "pra-m-zpet"
+      ],
+      "delays": [
+        8
+      ],
+      "source": "src/rooms/pravidla.ts — after pra-v-spatne"
     }
   ]
 }

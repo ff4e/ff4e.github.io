@@ -68,9 +68,9 @@
       "speaker": "big",
       "cz": "Bezvadný.",
       "text": "Perfect.",
-      "tagged": "[satisfied] Perfect.",
+      "tagged": "[enthusiastically] Perfect.",
       "czSec": 1.79,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs). | 2026-12-26 studio: tags \"[satisfied] Perfect.\" -> \"[enthusiastically] Perfect.\" | 2026-12-26 studio: tags \"[enthusiastically] Perfect.\" -> \"[enthusiastically] Perfect.\"",
       "gainDb": 3
     },
     "jo-v-3": {

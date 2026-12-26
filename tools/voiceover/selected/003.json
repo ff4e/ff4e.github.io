@@ -12,7 +12,7 @@
   "pra-m-kniha": {
     "take": "8f04c42066",
     "recipe": "af1c873cc912",
-    "approved": "2026-12-06T20:30:21.352Z"
+    "approved": "2026-12-26T19:11:03.847Z"
   },
   "pra-m-nepohnu": {
     "take": "49b90a41e3",
@@ -52,7 +52,7 @@
   "pra-m-stava": {
     "take": "e1c88a609a",
     "recipe": "d340ee734b01",
-    "approved": "2026-11-22T00:28:19.369Z"
+    "approved": "2026-12-26T19:11:27.368Z"
   },
   "pra-m-strach": {
     "take": "fa1190b6e6",
@@ -79,6 +79,11 @@
     "recipe": "f64ee755c1fe",
     "approved": "2026-12-06T20:29:18.165Z"
   },
+  "pra-m-zpet": {
+    "take": "7c540c54f0",
+    "recipe": "97c66e2008e6",
+    "approved": "2026-12-26T18:52:57.129Z"
+  },
   "pra-v-dobrynapad": {
     "take": "0bd7f6cd0f",
     "recipe": "b5918bef48cb",
@@ -95,9 +100,9 @@
     "approved": "2026-12-06T20:29:02.849Z"
   },
   "pra-v-nahore": {
-    "take": "3a72be2ad0",
-    "recipe": "a7b4f285f971",
-    "approved": "2026-12-06T20:29:08.948Z"
+    "take": "18e270c51c",
+    "recipe": "39f82cafd3f8",
+    "approved": "2026-12-26T19:09:14.144Z"
   },
   "pra-v-nezapomen": {
     "take": "8f04c42066",
@@ -122,7 +127,7 @@
   "pra-v-schvalne": {
     "take": "4e21d902e1",
     "recipe": "fca9399a34bb",
-    "approved": "2026-11-22T00:28:33.584Z"
+    "approved": "2026-12-26T19:13:01.548Z"
   },
   "pra-v-spatne": {
     "take": "2f653193df",

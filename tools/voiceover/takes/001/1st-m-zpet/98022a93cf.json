@@ -1,0 +1,26 @@
+{
+  "take": "98022a93cf",
+  "line": "1st-m-zpet",
+  "scene": "undo-hint",
+  "recipe": "27720f62ac85",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 508148,
+  "tagged": "[cheerful, helpful] And if it was only the last move, just undo it.",
+  "createdAt": "2026-12-26T18:13:49.675Z",
+  "cut": [
+    0,
+    3.47
+  ],
+  "dur": 3.35,
+  "check": {
+    "asr": "And if it was only the last move, just undo it.",
+    "ok": true
+  }
+}

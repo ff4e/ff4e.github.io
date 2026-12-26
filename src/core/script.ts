@@ -52,6 +52,8 @@ export interface SoundFns {
    * that does not care (tests, rooms with no voice package) is unaffected.
    */
   voicesReady?: () => boolean;
+  /** Is there a sound of this name in the loaded packages? See `Script.canSay`. */
+  hasLine?: (name: string) => boolean;
 }
 
 /** Persistent script state; captured banks omit zeros, item Vars keep their lengths. */
@@ -553,6 +555,11 @@ export class Script {
   /** addv: the big fish speaks. */
   addv(delay: number, name: string): void {
     this.addd(delay, name, MLUVI_VELKA);
+  }
+  /** Is this line, which the 1998 game does not have, in the loaded voices? Ask before queueing
+   *  one (`src/data/addedLines.ts`): only the English voice-over has them. */
+  canSay(name: string): boolean {
+    return this.sound.hasLine?.(name) ?? false;
   }
   /** addset: set a variable when reached in the queue. */
   addset(set: SetFn, value: number): void {

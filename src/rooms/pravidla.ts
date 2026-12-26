@@ -60,6 +60,9 @@ function prog(s: Script): void {
   const v = s.vars(R.room);
   const it = (i: number) => s.item(i);
   const alive = s.alive('little') && s.alive('big');
+  const mentionUndo = (): void => {
+    if (s.canSay('pra-m-zpet')) s.addm(8, 'pra-m-zpet'); // added line
+  };
 
   // Post-restart-latch quip (roompole[0] == 1): the fish tell you to try again.
   if (s.roompole[0] === 1 && v[R.room_restartovat] === 0 && alive && s.noDialog()) {
@@ -139,9 +142,11 @@ function prog(s: Script): void {
       v[R.room_cast2] = 3;
       s.addm(10, 'pra-m-chytit');
       s.addv(20 + s.random(60), 'pra-v-spatne');
+      mentionUndo();
       v[R.room_restartovat] = 1;
     } else if (v[R.room_restartovat] === 0 && it(R.mer).x === 35 && it(R.mer).y === 30) {
       s.addv(10 + s.random(30), 'pra-v-spatne');
+      mentionUndo();
       v[R.room_restartovat] = 1;
     } else if (
       v[R.room_osejvu] === 1 &&
@@ -203,6 +208,7 @@ function prog(s: Script): void {
       it(R.velkar).y < it(R.soup).y
     ) {
       s.addv(10 + s.random(30), 'pra-v-spatne');
+      mentionUndo();
       v[R.room_restartovat] = 1;
     } else if (v[R.room_oknize] === 0 && it(R.malar).y < 10) {
       v[R.room_oknize] = 1;
@@ -238,6 +244,7 @@ function prog(s: Script): void {
       s.addm(5, 'pra-m-restart');
     } else if (v[R.room_restartovat] === 0 && it(R.val2).x === 15 && it(R.val2).y === 11) {
       s.addv(10 + s.random(30), 'pra-v-spatne');
+      mentionUndo();
       v[R.room_restartovat] = 1;
     }
   }

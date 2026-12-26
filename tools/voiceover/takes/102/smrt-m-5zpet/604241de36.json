@@ -1,0 +1,26 @@
+{
+  "take": "604241de36",
+  "line": "smrt-m-5zpet",
+  "scene": "smrt-m-5zpet",
+  "recipe": "3caa797ec29c",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 988066,
+  "tagged": "[hopeful] Or we could just undo that.",
+  "createdAt": "2026-12-26T19:20:32.574Z",
+  "cut": [
+    0,
+    2.48
+  ],
+  "dur": 2.43,
+  "check": {
+    "asr": "Or we could just undo that.",
+    "ok": true
+  }
+}

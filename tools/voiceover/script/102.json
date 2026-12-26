@@ -7,7 +7,8 @@
       "cz": "No a je to v ...",
       "text": "Oh, shoot!",
       "tagged": "[dismayed] Oh, shoot!",
-      "czSec": 2.08
+      "czSec": 2.08,
+      "gainDb": 3
     },
     "smrt-m-psst": {
       "speaker": "small",
@@ -15,7 +16,7 @@
       "text": "Shhh, children might be playing this game!",
       "tagged": "[whispering, scolding] Shhh, children might be playing this game!",
       "czSec": 2.84,
-      "gainDb": 2
+      "gainDb": 6
     },
     "smrt-v-1": {
       "speaker": "big",
@@ -60,14 +61,16 @@
       "cz": "Strašlivý konec pro malou rybku...",
       "text": "A terrible end for a little fish...",
       "tagged": "[mock-solemn] A terrible end for a little fish...",
-      "czSec": 2.62
+      "czSec": 2.62,
+      "gainDb": 2
     },
     "smrt-v-7": {
       "speaker": "big",
       "cz": "Jaký je asi poločas rozpadu rybí kostřičky?",
       "text": "What's the half-life of a fish skeleton?",
       "tagged": "[musing] What's the half-life of a fish skeleton?",
-      "czSec": 3.44
+      "czSec": 3.44,
+      "gainDb": 1
     },
     "smrt-m-0": {
       "speaker": "small",
@@ -75,7 +78,7 @@
       "text": "So much for him.",
       "tagged": "[dryly] So much for him.",
       "czSec": 1.99,
-      "gainDb": 2
+      "gainDb": 4
     },
     "smrt-m-1": {
       "speaker": "small",
@@ -89,7 +92,8 @@
       "cz": "A jsem tady sama.",
       "text": "And now I am alone.",
       "tagged": "[sadly] And now I am alone.",
-      "czSec": 1.67
+      "czSec": 1.67,
+      "gainDb": 4
     },
     "smrt-m-3": {
       "speaker": "small",
@@ -97,7 +101,7 @@
       "text": "That must have hurt.",
       "tagged": "[wincing] That must have hurt.",
       "czSec": 2.16,
-      "gainDb": 4
+      "gainDb": 6
     },
     "smrt-m-4": {
       "speaker": "small",
@@ -128,7 +132,8 @@
       "cz": "Tady přeci papoušek není!",
       "text": "But there is no parrot here!",
       "tagged": "[puzzled] But there is no parrot here!",
-      "czSec": 2.48
+      "czSec": 2.48,
+      "gainDb": 2
     },
     "smrt-m-obe": {
       "speaker": "small",
@@ -136,14 +141,15 @@
       "text": "Shut up, you are dead.",
       "tagged": "[dryly] Shut up, you are dead.",
       "czSec": 3.13,
-      "gainDb": 2
+      "gainDb": 5
     },
     "smrt-m-6": {
       "speaker": "small",
       "cz": "Ani jsem mu nestačila říci, že ho miluji.",
       "text": "And I never told him I loved him.",
       "tagged": "[melodramatically] And I never told him I loved him.",
-      "czSec": 3.69
+      "czSec": 3.69,
+      "gainDb": 3
     },
     "smrt-m-restart": {
       "speaker": "small",
@@ -218,7 +224,8 @@
         "echoFeedback": 0.55,
         "echoToneHz": 2500,
         "highpassHz": 180
-      }
+      },
+      "gainDb": 3
     },
     "smrt-m-autorest": {
       "speaker": "small",
@@ -233,6 +240,84 @@
       "text": "And she is gone. I'm sure you liked her as much as I did. So you won't mind restarting the level.",
       "tagged": "[sadly] And she is gone. I'm sure you liked her as much as I did. So you won't mind restarting the level.",
       "czSec": 7.27
+    },
+    "smrt-v-zpet": {
+      "speaker": "big",
+      "cz": "Rychle to vrať! Chci ji zpátky.",
+      "text": "Quick, undo that! I want her back.",
+      "tagged": "[urgently] Quick, undo that! I want her back.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-m-zpet": {
+      "speaker": "small",
+      "cz": "Rychle to vrať! Sama to nezvládnu.",
+      "text": "Quick, undo that! I can't do this alone.",
+      "tagged": "[urgently] Quick, undo that! I can't do this alone.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-v-zahrobi2": {
+      "speaker": "big",
+      "cz": "Nebo to prostě vrať. Chtěl bych zpátky své tělo.",
+      "text": "Or just undo it. I'd like my body back.",
+      "tagged": "[pleading] Or just undo it. I'd like my body back.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      },
+      "gainDb": 1
+    },
+    "smrt-m-zahrobi2": {
+      "speaker": "small",
+      "cz": "Nebo to rychle vrať! Něco se mi právě otřelo o ploutev.",
+      "text": "Or undo it, quickly! Something just touched my fin.",
+      "tagged": "[spooked] Or undo it, quickly! Something just touched my fin.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
+    },
+    "smrt-m-5zpet": {
+      "speaker": "small",
+      "cz": "Nebo bychom to mohli prostě vrátit.",
+      "text": "Or we could just undo that.",
+      "tagged": "[hopeful] Or we could just undo that.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-v-autorest2": {
+      "speaker": "big",
+      "cz": "Nebo proti vrácení tahu. Prosím.",
+      "text": "Or undoing that. Please.",
+      "tagged": "Or undoing that. Please.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording. | 2026-12-26 studio: tags \"[sadly] Or undoing that. Please.\" -> \"Or undoing that. Please.\"",
+      "gainDb": 2
     }
   },
   "scenes": [
@@ -406,6 +491,48 @@
         "smrt-v-autorest"
       ],
       "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-v-zpet",
+      "lines": [
+        "smrt-v-zpet"
+      ],
+      "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-m-zpet",
+      "lines": [
+        "smrt-m-zpet"
+      ],
+      "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-v-zahrobi2",
+      "lines": [
+        "smrt-v-zahrobi2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-v-zahrobi"
+    },
+    {
+      "id": "smrt-m-zahrobi2",
+      "lines": [
+        "smrt-m-zahrobi2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-m-zahrobi"
+    },
+    {
+      "id": "smrt-m-5zpet",
+      "lines": [
+        "smrt-m-5zpet"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-m-5"
+    },
+    {
+      "id": "smrt-v-autorest2",
+      "lines": [
+        "smrt-v-autorest2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-v-autorest"
     }
   ]
 }

@@ -37,7 +37,7 @@ import { scalingFilterFor, stage } from './stageGeometry.js';
 import { toggleTouchOptions, touchOptionsOpen } from './touchOptions.js';
 import { composeLandscape, faceSize, optionsLayout, scratchCtx, touchFaceCss } from './optionsLayout.js';
 import { touchUi } from './touchButtons.js';
-import { panelLight } from './panelLight.js';
+import { panelCue, panelLight } from './panelLight.js';
 import { undoAvailable } from './undo.js';
 import { panelInWindow, panelWindowCss } from './panelWindow.js';
 import { panelCollapsed, panelShown, slidePanelColumn } from './panelToggle.js';
@@ -97,7 +97,7 @@ export function panelState(): PanelState {
     restart: p === 15 ? SVITICI : ORANZOVY,
     // The port's button: grey with nothing to take back, as the touch bar's Undo is
     // (buttonAvailability.ts), and for the same reason not with canUndo's at-rest gate.
-    undo: p === OBLUNDO ? SVITICI : undoAvailable() ? ORANZOVY : SEDY,
+    undo: p === OBLUNDO || panelCue() === OBLUNDO ? SVITICI : undoAvailable() ? ORANZOVY : SEDY,
     pressedDir,
   };
 }

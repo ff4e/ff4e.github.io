@@ -4,7 +4,7 @@
  * The automatic demonstration replays `help.cap`, a recorded input stream from 1998, one
  * action per idle tick (DalsiPrikaz in `stav_klid`, `URoom.pas:24435-24438`). This table is
  * the **only** deliberate departure from that recording; everything else about showmode is
- * a straight port.
+ * a straight port. (After the recording has ended, `undoFinale.ts` may add a finale of its own.)
  *
  * ## Why deviate at all
  *

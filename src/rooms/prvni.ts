@@ -164,6 +164,10 @@ function prog(s: Script): void {
       s.addd(3, 'set', 0, busyM);
       s.addv(5, '1st-v-najit');
       s.addset(busyV, 0);
+      if (s.canSay('1st-m-zpet')) {
+        s.addm(8, '1st-m-zpet'); // added lines: Undo
+        s.addv(6, '1st-v-1998');
+      }
       v[R.room_restrt] = 1;
     }
   }
@@ -187,6 +191,7 @@ function prog(s: Script): void {
       s.addv(0, '1st-v-jedno');
     }
     s.addv(5, '1st-v-najit');
+    if (s.canSay('1st-v-vratit')) s.addv(6, '1st-v-vratit'); // added line: Undo
     s.addset(busyV, 0);
     v[R.room_restrt] = 1;
   }

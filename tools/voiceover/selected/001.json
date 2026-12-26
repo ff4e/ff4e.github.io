@@ -78,6 +78,18 @@
     "recipe": "8c40a0b4f3f9",
     "approved": "2026-11-21T23:47:49.075Z"
   },
+  "1st-m-zpet": {
+    "take": "98022a93cf",
+    "recipe": "27720f62ac85",
+    "auto": true,
+    "approved": "2026-12-26T18:50:19.531Z"
+  },
+  "1st-v-1998": {
+    "take": "98022a93cf",
+    "recipe": "b4af3da37404",
+    "auto": true,
+    "approved": "2026-12-26T18:50:19.531Z"
+  },
   "1st-v-chyba": {
     "take": "ecccfae6fb",
     "recipe": "14839c1164ec",
@@ -168,6 +180,12 @@
     "take": "2b1a02d4c0",
     "recipe": "f29fa1f9623e",
     "approved": "2026-11-21T23:40:36.192Z"
+  },
+  "1st-v-vratit": {
+    "take": "4784e752ca",
+    "recipe": "748f3dea946d",
+    "auto": true,
+    "approved": "2026-12-26T18:50:19.531Z"
   },
   "1st-v-znovu": {
     "take": "a6066fde4a",

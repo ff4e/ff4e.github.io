@@ -1,0 +1,26 @@
+{
+  "take": "29e5e3cf91",
+  "line": "help28",
+  "scene": "undo-finale",
+  "recipe": "e8cbb34e6973",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 114036,
+  "tagged": "[matter-of-fact] You can undo as many moves as you like, all the way back to the start.",
+  "createdAt": "2026-12-26T18:14:02.267Z",
+  "cut": [
+    11.18,
+    15.04
+  ],
+  "dur": 3.75,
+  "check": {
+    "asr": "You can undo as many moves as you like, all the way back to the start.",
+    "ok": true
+  }
+}

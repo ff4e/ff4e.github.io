@@ -176,7 +176,7 @@ function english(list: number[], dry: boolean): void {
 
 function measure(room: number): void {
   const script = loadScript(room);
-  const rows = Object.entries(script.lines).map(([line, l]) => ({ ...measureLine(room, line, l.cz), speaker: l.speaker }));
+  const rows = Object.entries(script.lines).filter(([, l]) => !l.added).map(([line, l]) => ({ ...measureLine(room, line, l.cz), speaker: l.speaker }));
   addSpeakerZ(rows);
   for (const r of rows) {
     console.log(`${r.line.padEnd(24)} ${String(r.sec).padStart(5)}s f0 ${String(r.f0).padStart(4)} Hz (z ${r.z?.f0 ?? '-'}) range ${r.rangeSt} st (z ${r.z?.range ?? '-'})`

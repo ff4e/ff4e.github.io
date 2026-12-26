@@ -291,7 +291,7 @@ describe('no room script asks for a name nothing can answer', () => {
 
   // Every name-taking call on Script (see src/core/script.ts). `sndvol` is easy to
   // forget and is genuinely used (src/rooms/steel.ts:50).
-  const CALLS = 'addm|addv|addd|addset|snd|sndcyc|sndvol|talkNow|music|musiccyc';
+  const CALLS = 'addm|addv|addd|addset|snd|sndcyc|sndvol|talkNow|music|musiccyc|canSay';
 
   it.each(dead)('never passes %s to a dialogue call', (name) => {
     for (const { f, src } of rooms) {
