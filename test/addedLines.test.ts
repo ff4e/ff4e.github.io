@@ -27,12 +27,13 @@ const put = (item: number, x: number, y?: number): void => {
   if (y !== undefined) it.y = y;
 };
 
-/** Every 1998 line that mentions restarting in the first rooms, and what it is followed by. */
+/** The rooms' 1998 lines about restarting that Undo follows, and what follows them. */
 const cases: [string, string, () => void, string, string[]][] = [
   ['PRVNI', 'a wrong move', () => { put(4, 9); put(5, 6); }, '1st-v-najit', ['1st-m-zpet', '1st-v-1998']],
   ['PRVNI', 'the big fish is stuck', () => { game.room!.exitFish('little'); put(6, 23); put(2, 20); }, '1st-v-najit', ['1st-v-vratit']],
   ['PRAVIDLA', 'a wrong move', () => put(10, 35, 30), 'pra-v-spatne', ['pra-m-zpet']],
   ['VRAK', 'a wrong move', () => put(3, 7, 5), 'vrak-m-restart', ['vrak-v-zpet']],
+  ['KNIHOVNA', 'the quarrel', () => { game.activeScript!.s.roompole[1] = 1; }, 'kni-v-vypni', ['kni-v-zpet']],
 ];
 
 describe('added lines in the rooms', () => {

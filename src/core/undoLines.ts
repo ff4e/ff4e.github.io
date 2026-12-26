@@ -11,4 +11,9 @@ export const UNDO_LINES: readonly string[] = [
   'vrak-v-zpet', // VRAK: "Or we could just undo the last few moves."
   'smrt-v-zpet', // any room, the little fish just died
   'smrt-m-zpet', // any room, the big fish just died
+  'smrt-v-zahrobi2', // the dead big fish, after "Restart the level! The afterlife isn't much fun."
+  'smrt-m-zahrobi2', // the dead little fish, after "Restart the level! It's too scary here"
+  'smrt-m-5zpet', // after "So, let's start again..."
+  'smrt-v-autorest2', // a branch's last level, after "So you won't mind restarting the level."
+  'kni-v-zpet', // KNIHOVNA: "Or at least undo that last remark of mine."
 ];

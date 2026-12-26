@@ -43,6 +43,12 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
   let hlaska: Hlaska = 'none';
   let hlrestart = false;
   const rnd = (n: number) => s.random(n);
+  /** The same fish goes on with an added line (src/data/addedLines.ts) about Undo, where there is one. */
+  const thenSay = (who: 'm' | 'v', name: string): void => {
+    if (!s.canSay(name)) return;
+    if (who === 'v') s.addv(6, name);
+    else s.addm(6, name);
+  };
 
   const oneDeadNotExited =
     (!f.aliveLittle && !f.venkuLittle) || (!f.aliveBig && !f.venkuBig);
@@ -108,6 +114,8 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
           } while (h === st.poslVelke);
           st.poslVelke = h;
           s.addm(rnd(5), `smrt-m-${h}`);
+          // "So, let's start again...", unless a restart or Undo reminder follows anyway.
+          if (h === 5 && !hlrestart) thenSay('m', 'smrt-m-5zpet');
           break;
         }
         case 'joke':
@@ -124,6 +132,7 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
           if (st.poslVelke !== 10) {
             st.poslVelke = 10;
             s.addv(rnd(30) + 20, 'smrt-v-zahrobi');
+            thenSay('v', 'smrt-v-zahrobi2');
           }
           break;
         case 'auto':
@@ -157,6 +166,7 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
           if (st.poslMale !== 10 && (st.poslMale === 11 || rnd(100) < 50)) {
             st.poslMale = 10;
             s.addm(rnd(30) + 20, 'smrt-m-zahrobi');
+            thenSay('m', 'smrt-m-zahrobi2');
           } else {
             st.poslMale = 11;
             s.addv(rnd(30) + 20, 'smrt-v-posmrtny');
@@ -166,6 +176,7 @@ export function stdSmrt(s: Script, st: DeathState, now: number, depth: number, f
         case 'auto':
           st.poslMale = 20;
           s.addv(0, 'smrt-v-autorest');
+          thenSay('v', 'smrt-v-autorest2');
           break;
       }
     } else if (hlaska === 'both' && st.poslObou !== 1) {

@@ -110,6 +110,7 @@ function prog(s: Script): void {
         s.adddel(7);
         s.addset((val) => s.setBusy('big', val), 1);
         s.addv(1, 'kni-v-vypni');
+        if (s.canSay('kni-v-zpet')) s.addv(6, 'kni-v-zpet'); // added line: Undo
         s.addset((val) => s.setBusy('big', val), 0);
         break;
       case 2:

@@ -251,6 +251,64 @@
       "czSec": 0,
       "added": true,
       "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-v-zahrobi2": {
+      "speaker": "big",
+      "cz": "Nebo to prostě vrať. Chtěl bych zpátky své tělo.",
+      "text": "Or just undo it. I'd like my body back.",
+      "tagged": "[pleading] Or just undo it. I'd like my body back.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
+    },
+    "smrt-m-zahrobi2": {
+      "speaker": "small",
+      "cz": "Nebo to rychle vrať! Něco se mi právě otřelo o ploutev.",
+      "text": "Or undo it, quickly! Something just touched my fin.",
+      "tagged": "[spooked] Or undo it, quickly! Something just touched my fin.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording.",
+      "post": {
+        "rt60": 3.5,
+        "wet": 0.8,
+        "endTrimDb": 48,
+        "fadeMs": 200,
+        "echoMs": 90,
+        "echoGain": 0.35,
+        "echoFeedback": 0.55,
+        "echoToneHz": 2500,
+        "highpassHz": 180
+      }
+    },
+    "smrt-m-5zpet": {
+      "speaker": "small",
+      "cz": "Nebo bychom to mohli prostě vrátit.",
+      "text": "Or we could just undo that.",
+      "tagged": "[hopeful] Or we could just undo that.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
+    },
+    "smrt-v-autorest2": {
+      "speaker": "big",
+      "cz": "Nebo proti vrácení tahu. Prosím.",
+      "text": "Or undoing that. Please.",
+      "tagged": "[sadly] Or undoing that. Please.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -438,6 +496,34 @@
         "smrt-m-zpet"
       ],
       "source": "src/core/deathlines.ts"
+    },
+    {
+      "id": "smrt-v-zahrobi2",
+      "lines": [
+        "smrt-v-zahrobi2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-v-zahrobi"
+    },
+    {
+      "id": "smrt-m-zahrobi2",
+      "lines": [
+        "smrt-m-zahrobi2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-m-zahrobi"
+    },
+    {
+      "id": "smrt-m-5zpet",
+      "lines": [
+        "smrt-m-5zpet"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-m-5"
+    },
+    {
+      "id": "smrt-v-autorest2",
+      "lines": [
+        "smrt-v-autorest2"
+      ],
+      "source": "src/core/deathlines.ts — after smrt-v-autorest"
     }
   ]
 }

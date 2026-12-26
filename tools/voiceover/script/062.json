@@ -115,6 +115,15 @@
       "tagged": "[fed up] I can't bear the darned stuff any longer!",
       "czSec": 2.41,
       "note": "Czech: very high (z +2), very loud (z +2), quick (z +1.2): fed up"
+    },
+    "kni-v-zpet": {
+      "speaker": "big",
+      "cz": "Nebo aspoň vrať tu moji poslední poznámku.",
+      "text": "Or at least undo that last remark of mine.",
+      "tagged": "[sheepish] Or at least undo that last remark of mine.",
+      "czSec": 0,
+      "added": true,
+      "note": "Added line: the 1998 game has no Undo. No Czech recording."
     }
   },
   "scenes": [
@@ -177,6 +186,13 @@
         15
       ],
       "source": "src/rooms/knihovna.ts — case 3: addm(7, mise), addv(7, proc), addm(7, cetky), adddel(14), addm(1, kramy)"
+    },
+    {
+      "id": "kni-v-zpet",
+      "lines": [
+        "kni-v-zpet"
+      ],
+      "source": "src/rooms/knihovna.ts — after kni-v-vypni"
     }
   ]
 }

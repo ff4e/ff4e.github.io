@@ -1,0 +1,26 @@
+{
+  "take": "1a2b11d394",
+  "line": "kni-v-zpet",
+  "scene": "kni-v-zpet",
+  "recipe": "4d9cbb68328e",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 562287,
+  "tagged": "[sheepish] Or at least undo that last remark of mine.",
+  "createdAt": "2026-12-26T19:20:22.722Z",
+  "cut": [
+    0,
+    3.52
+  ],
+  "dur": 3.44,
+  "check": {
+    "asr": "Or at least undo that last remark of mine.",
+    "ok": true
+  }
+}

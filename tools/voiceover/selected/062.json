@@ -79,5 +79,10 @@
     "recipe": "97e5ae190e88",
     "auto": true,
     "approved": "2026-12-07T20:51:57.031Z"
+  },
+  "kni-v-zpet": {
+    "take": "1a2b11d394",
+    "recipe": "4d9cbb68328e",
+    "auto": true
   }
 }

@@ -1,0 +1,26 @@
+{
+  "take": "ac1fdf2f36",
+  "line": "smrt-v-autorest2",
+  "scene": "smrt-v-autorest2",
+  "recipe": "5d9d035cda47",
+  "model": "eleven_v4",
+  "speaker": "big",
+  "voiceVersion": 1,
+  "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 27426,
+  "tagged": "[sadly] Or undoing that. Please.",
+  "createdAt": "2026-12-26T19:20:35.561Z",
+  "cut": [
+    0,
+    3.2
+  ],
+  "dur": 3.06,
+  "check": {
+    "asr": "Or undoing that, please.",
+    "ok": true
+  }
+}

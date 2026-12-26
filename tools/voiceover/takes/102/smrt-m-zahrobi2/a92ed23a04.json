@@ -1,0 +1,26 @@
+{
+  "take": "a92ed23a04",
+  "line": "smrt-m-zahrobi2",
+  "scene": "smrt-m-zahrobi2",
+  "recipe": "125a317b4f5a",
+  "model": "eleven_v4",
+  "speaker": "small",
+  "voiceVersion": 1,
+  "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
+  "settings": {
+    "stability": 0.4,
+    "similarity": 0.75
+  },
+  "seed": 894375,
+  "tagged": "[spooked] Or undo it, quickly! Something just touched my fin.",
+  "createdAt": "2026-12-26T19:20:29.570Z",
+  "cut": [
+    0,
+    4
+  ],
+  "dur": 3.82,
+  "check": {
+    "asr": "Or undo it. Quickly! Something just touched my fin!",
+    "ok": true
+  }
+}

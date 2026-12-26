@@ -35,6 +35,11 @@
     "auto": true,
     "approved": "2026-12-18T19:49:12.310Z"
   },
+  "smrt-m-5zpet": {
+    "take": "604241de36",
+    "recipe": "3caa797ec29c",
+    "auto": true
+  },
   "smrt-m-6": {
     "take": "201b1ceeec",
     "recipe": "db1accccc3c2",
@@ -75,6 +80,11 @@
     "recipe": "41e68e68dd09",
     "auto": true,
     "approved": "2026-12-18T19:53:08.318Z"
+  },
+  "smrt-m-zahrobi2": {
+    "take": "a92ed23a04",
+    "recipe": "125a317b4f5a",
+    "auto": true
   },
   "smrt-m-zpet": {
     "take": "f45a3ab914",
@@ -131,6 +141,11 @@
     "recipe": "dd58c65db72e",
     "approved": "2026-12-18T19:51:22.484Z"
   },
+  "smrt-v-autorest2": {
+    "take": "ac1fdf2f36",
+    "recipe": "5d9d035cda47",
+    "auto": true
+  },
   "smrt-v-obe": {
     "take": "fef5cfa9e7",
     "recipe": "abd6133ee831",
@@ -153,6 +168,11 @@
     "recipe": "b651af8be42b",
     "auto": true,
     "approved": "2026-12-18T19:53:08.318Z"
+  },
+  "smrt-v-zahrobi2": {
+    "take": "cdc6369e19",
+    "recipe": "af8b09d5b865",
+    "auto": true
   },
   "smrt-v-zpet": {
     "take": "c883697ea6",
