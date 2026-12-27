@@ -20,8 +20,8 @@
  *     record panel, or, at the root, leaves the game (tvOS requires Back at the top level to
  *     go Home). The pad's Ⓑ does nothing on the plain map, on purpose (A3).
  *
- *   - the intro (`introScreen.ts`, #215's rules): on the start splash only Ⓐ — the pad's Ⓐ,
- *     the remote's click, Space or Enter — starts; during a movie any button skips it;
+ *   - the intro (`introScreen.ts`): on the start splash any button starts, but Back, a swipe
+ *     and a stick; during a movie any button skips it;
  *   - the credits roll over the map: any button closes it (Back included — it never leaves
  *     the game from there).
  *
@@ -466,11 +466,6 @@ function swipeFilter(down: boolean, code: string, now: number): boolean {
   return true;
 }
 
-// ── The intro ───────────────────────────────────────────────────────────────────────
-
-/** The splash's start button, from the pad and the remote (the keyboard's Space/Enter pass as they are). */
-const INTRO_START: Readonly<Record<string, string>> = { PadA: 'Space', RemoteSelect: 'Space' };
-
 // ── Entry points ────────────────────────────────────────────────────────────────────
 
 /** Where a press lands, for the input log. */
@@ -527,7 +522,7 @@ function route(ev: string, now: number): void {
   }
   if (menuOpen() || menuHeld.includes(code)) menuKey(down, code, now);
   else if (ui.screen === 'room') roomKey(down, code, now);
-  else if (ui.screen === 'intro' && down) introKeyDown(INTRO_START[code] ?? code);
+  else if (ui.screen === 'intro' && down) introKeyDown(code);
   else mapKey(down, code);
 }
 

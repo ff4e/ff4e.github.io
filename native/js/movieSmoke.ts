@@ -76,12 +76,15 @@ export async function runMovieSmoke(): Promise<number> {
     openSession();
     check(ui.screen === 'intro' && intro.playing && intro.gated, 'a first run opens on the intro\'s start splash');
     check((await frame()) !== 0, '...which is drawn');
-    for (const k of ['PadB', 'PadUp', 'PadDown', 'PadX', 'Escape', 'RemoteBack', 'RemoteLeft']) await tap(k);
+    for (const k of ['PadUp', 'PadRDown', 'RemoteSwipeLeft', 'Escape', 'RemoteBack', 'ShiftLeft']) await tap(k);
     await frame();
     check(legendScreen(null) === null, 'no button legend over the intro (A4: it has its own hint)');
-    check(intro.gated && !intro.movie, 'nothing but Ⓐ leaves the splash (Ⓑ, a stick, a d-pad, Ⓧ, Esc, the remote\'s Back and an edge click are ignored)');
-    await tap('PadA');
-    check(!intro.gated && intro.movie?.url === '/data/Movie/logo_ai.mp4', 'Ⓐ starts the AI logo movie');
+    check(intro.gated && !intro.movie, 'a stick, a swipe, Back (the remote\'s, Esc) and a bare modifier do not leave the splash');
+    await tap('RemotePlayPause');
+    check(!intro.gated && intro.movie?.url === '/data/Movie/logo_ai.mp4', 'any other button (the remote\'s Play/Pause) starts the AI logo movie');
+    await tap('RemotePlayPause');
+    check(intro.movie?.url === '/data/Movie/logo_ai.mp4', '...and pressed again at once does not skip it');
+    const started = performance.now();
     check(__native.audioVoices() === 0, '...with the game\'s sound killed (the movie carries its own)');
 
     // The logo for 4 s at 60 frames a second, on the headless clock.
@@ -116,6 +119,7 @@ export async function runMovieSmoke(): Promise<number> {
     check(worst <= 1e-5 && at === Math.round(4 * 22050) * ch,
       `the sound played is the movie's own track from its first sample: ${at / ch} frames in 4 s, max |Δ| ${worst.toExponential(1)}`);
 
+    while (performance.now() < started + 600) await new Promise((r) => setTimeout(r, 20)); // past the guard
     await tap('RemoteBack');
     check(intro.movie?.url === '/data/Movie/intro_ai.mp4' && __native.movieClock() === 0, 'any button (the remote\'s Back) skips the logo to the intro, from its start');
     __native.movieAdvance(500);
@@ -202,6 +206,17 @@ export async function runMovieSmoke(): Promise<number> {
       done = true;
     });
     check(done && !intro.playing, 'a movie that cannot be read counts as ended, as the browser\'s load error does');
+
+    const stuck: string[] = [];
+    for (const k of ['RemoteSelect', 'RemoteLeft', 'PadA', 'PadB', 'PadX', 'PadMenu', 'Space', 'KeyQ']) {
+      playIntroMovies([() => '/data/Movie/no-such-movie.mp4'], true, () => {});
+      await tap(k);
+      if (intro.gated) {
+        stuck.push(k);
+        intro.confirmStart();
+      }
+    }
+    check(stuck.length === 0, 'the remote\'s clicks, the pad\'s buttons and the keys all start from the splash; not: ' + (stuck.join(', ') || 'none'));
   } catch (e) {
     console.log(`movie smoke FAILED: ${e instanceof MovieSmokeFailure ? e.message : e instanceof Error ? `${e.message}\n${e.stack ?? ''}` : String(e)}`);
     return 1;
