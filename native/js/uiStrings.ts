@@ -50,8 +50,7 @@ const STRINGS = {
   backToMenu: ['Back to the menu', 'Zpět do menu'],
   backToMap: ['Back to the map', 'Zpět na mapu'],
   // The intro.
-  pressToStartBefore: ['Press ', 'Stiskni '],
-  pressToStartAfter: [' to start', ' a hraj'],
+  pressToStart: ['Press any button to start', 'Stiskni libovolné tlačítko a hraj'],
   skipHint: ['Press any button to skip', 'Stiskni libovolné tlačítko pro přeskočení'],
 } as const satisfies Record<string, readonly [string, string]>;
 

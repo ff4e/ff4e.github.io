@@ -630,8 +630,8 @@ that `setActive:YES` and a reopen succeed where SDL's restart failed, and the ro
 
 ### When they play (`native/js/introScreen.ts`)
 
-As in the browser (`boot.ts`, `mapNav.ts`): a **first run** opens on the start splash, and Ⓐ
-plays the ALTAR logo and then the intro, after which `introSeen` is saved in `ff.options` and
+As in the browser (`boot.ts`, `mapNav.ts`): a **first run** opens on the start splash, and any
+button plays the ALTAR logo and then the intro, after which `introSeen` is saved in `ff.options` and
 later sessions open on the map; the map's **Intro** corner plays the intro alone, at once.
 The game's sound is killed first (KillSnd; the movie carries its own), and the map comes back
 after the last movie, with its menu music. `--intro` plays the first-run sequence anyway.
@@ -642,16 +642,17 @@ counts as ended, as the browser's load error does, so a missing file cannot wedg
 The AI encodes are used when they are there, as the web's `ai` tier picks them (the HEAD
 probe is a file check), else the faithful ones.
 
-Controls are the controller spec's (A3 "Intro movies", B2): on the splash **only Ⓐ** (Space,
-Enter) starts — anything else is ignored, as a stray key on the web's splash is, so mashing a
-button cannot lose the intro; during a movie **any button** skips it (logo → intro → map),
+Controls: on the splash **any button** starts (the owner's rule, 2026-12-28; the controller
+spec's was only Ⓐ, which a TV remote does not have), except Back, a swipe on the remote and the
+pad's sticks — and so its d-pad, which arrives as the left stick does. A press in the first
+half second after it skips nothing, so mashing a button cannot lose the intro. During a movie
+**any button** skips it (logo → intro → map),
 except a bare modifier and Tab, as on the web. A gamepad's sticks arrive as keys (see
 Controls), so a stick pushed past its threshold skips too.
 
 What is drawn is the web's, in its CSS px at the window's density: the splash is the title
-cover (`/cover.webp`, min(88vw, 1100px) wide, 38% down, on black) and the start button under it
-— "▶ Press Ⓐ to start", Ⓐ as the controller's green chip (spec A4/A5); Mulish stands in for
-the web's `system-ui`, and the ▶ and the chip are drawn shapes (`native/js/uiDraw.ts`). A
+cover (`/cover.webp`, min(88vw, 1100px) wide, 38% down, on black) and, where the web has its start
+button, "Press any button to start" as plain text; Mulish stands in for the web's `system-ui`. A
 movie fills the window as `object-fit: contain` does (the host's letterboxed, box-filtered
 present), and the web's explicit Skip button is replaced, on a TV, by the hint "Press any
 button to skip" along the bottom (A4; no legend during the intro), drawn as an overlay the
@@ -780,7 +781,7 @@ either).
 
 `native/js/movieSmoke.ts`, 27 checks in ~11 s, through the real input routing (`uiInput.ts`, shared
 with the interactive loop) and frames: a first
-run opens on the splash, which Ⓑ, a stick, a d-pad, Ⓧ, Esc and the remote's Back and edge click do not leave and Ⓐ does, into the
+run opens on the splash, which a stick, a swipe, Esc and the remote's Back do not leave and any other button does, into the
 AI logo with the game's sound killed; four seconds of the logo at 60 refreshes a second on
 the headless clock, where **every frame shown is the one the sound has reached** (its time not
 after the clock, the next one's after it) and every frame of the ~60 fps movie is shown, and

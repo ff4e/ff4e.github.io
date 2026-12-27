@@ -8,14 +8,15 @@
  * the intro alone, straight away, from the map's top-left corner. Either way the game's sound
  * is killed first (KillSnd) — the movie carries its own — and the map comes back after it.
  *
- * Controls (the spec's): on the splash only Ⓐ (Space, Enter) starts — anything else is
- * ignored, as the web's splash ignores a stray key, so mashing a button cannot lose the
- * intro; during a movie any button skips it, logo → intro → map.
+ * Controls: on the splash any button starts (the owner's rule, 2026-12-28; the spec's was only
+ * Ⓐ, which a TV remote does not have), but Back, a swipe and a stick (`NOT_START`); during a
+ * movie any button skips it, logo → intro → map. A press in the first SKIP_GUARD_MS after the
+ * splash does not skip, so mashing a button cannot lose the intro.
  *
  * What is drawn is the web's, sized in its CSS px at the window's density: the splash is the
  * title cover (`/cover.webp`, centred 38% down, min(88vw, 1100px) wide, on black) with the
- * start button under it; a movie fills the window as `object-fit: contain` does (the host's
- * letterboxed present), and on a TV the explicit Skip button is replaced by a hint along the
+ * start prompt under it, as plain text; a movie fills the window as `object-fit: contain` does
+ * (the host's letterboxed present), and on a TV the explicit Skip button is replaced by a hint along the
  * bottom (A4: "Press any button to skip"; no legend during the intro). Native is AI-tier only,
  * so the movies are the AI encodes when they are there, as the web's `ai` tier picks them.
  */
@@ -29,7 +30,7 @@ import { NativeSurface, decodeImage, type NativeImage } from './nativeSurface.js
 import { GlyphAtlas } from './subtitleDraw.js';
 import type { NativeFace } from './subtitleFonts.js';
 import { readBytes } from './shims.js';
-import { fillDisc, fillPlay, fillRoundRect, fillText, loadUiFace, textWidth } from './uiDraw.js';
+import { fillText, loadUiFace, textWidth } from './uiDraw.js';
 
 // ── Which file (src/app/introOverlay.ts) ─────────────────────────────────────────────
 
@@ -180,22 +181,31 @@ export function openSession(force = false): void {
 
 // ── Input ─────────────────────────────────────────────────────────────────────────────
 
-const START = new Set(['Space', 'Enter', 'NumpadEnter']);
+/**
+ * What does not start from the splash: Back; and what a hand picking up the controller moves
+ * by accident, a swipe on the remote and the pad's sticks. The left stick and the d-pad arrive
+ * as the same codes (native/host/main.c), so the d-pad does not start either.
+ */
+const NOT_START = /^(RemoteBack|RemoteSwipe.*|PadR?(Up|Down|Left|Right)|Escape|Tab)$/;
+/** A press this soon after the splash belongs to the one that started: it skips nothing. */
+const SKIP_GUARD_MS = 500;
+let startedAt = -Infinity;
 const MODIFIER = /^(Shift|Control|Alt|Meta)/;
 
 /**
- * A key (or a pad button, which arrives as one) while the intro is up: Ⓐ starts from the
- * splash, anything else skips a playing movie. A bare modifier does not skip, nor Tab (the
+ * A key, or a pad's or remote's button, while the intro is up: it starts from the splash
+ * (`NOT_START` aside), and skips a playing movie. A bare modifier does not skip, nor Tab (the
  * browser leaves it to focus navigation).
  * restates src/app/main.ts `if (intro.playing) {` @ dcc36c87f742
  */
 export function introKeyDown(code: string): void {
   if (!intro.playing) return;
+  if (MODIFIER.test(code)) return;
   if (intro.gated) {
-    if (START.has(code)) intro.confirmStart();
+    if (!NOT_START.test(code) && intro.confirmStart()) startedAt = performance.now();
     return;
   }
-  if (code === 'Tab' || MODIFIER.test(code)) return;
+  if (code === 'Tab' || performance.now() - startedAt < SKIP_GUARD_MS) return;
   intro.skip();
 }
 
@@ -207,7 +217,7 @@ let splashSurface: NativeSurface | null = null;
 let hintSurface: NativeSurface | null = null;
 let drawnFor = '';
 let cover: NativeImage | null = null;
-let faces: { label: NativeFace; chip: NativeFace; hint: NativeFace } | null = null;
+let faces: { label: NativeFace; hint: NativeFace } | null = null;
 let facesLoad: Promise<void> | null = null;
 const atlas = new GlyphAtlas();
 
@@ -217,7 +227,6 @@ export function loadIntroArt(): Promise<void> {
     cover = decodeImage((await readBytes('/cover.webp')).slice().buffer);
     faces = {
       label: await loadUiFace('/fonts/Mulish.ttf', 600),
-      chip: await loadUiFace('/fonts/Mulish.ttf', 700),
       hint: await loadUiFace('/fonts/Mulish.ttf', 400),
     };
   })());
@@ -229,17 +238,14 @@ function windowBox(): { w: number; h: number; dpr: number } {
   return ws ? { w: ws[0], h: ws[1], dpr: ws[2] } : { w: 1280, h: 800, dpr: 1 };
 }
 
-/**
- * The web's start label for a TV, with Ⓐ as the controller's green chip (spec A5), and its
- * skip hint — in the UI's language (`uiStrings.ts`).
- */
-const startBefore = (): string => t('pressToStartBefore');
-const startAfter = (): string => t('pressToStartAfter');
+/** The splash's start prompt and the movies' skip hint, in the UI's language (`uiStrings.ts`). */
+const startHint = (): string => t('pressToStart');
 export const skipHint = (): string => t('skipHint');
 
 /**
- * The splash: #intro-cover's title art over black, and #intro-start under it (bottom 20%,
- * centred; 14px × 28px padding, a 1px #556 border, radius 8, #1a1a24, 600 18px #cdd).
+ * The splash: #intro-cover's title art over black, and the start prompt where the web has
+ * #intro-start (bottom 20%, centred, 600 #cdd) — text alone, as nothing on a TV is clicked, and
+ * 26px for the web's 18: without the button round it, it has to be read from across a room.
  */
 export function paintSplash(s: NativeSurface, dpr: number): void {
   const W = s.width, H = s.height;
@@ -252,34 +258,10 @@ export function paintSplash(s: NativeSurface, dpr: number): void {
   }
   if (!faces) return;
   s.setSmoothing(false);
-  const px = 18 * dpr;
-  const chipD = Math.round(20 * dpr);
-  const gap = 4 * dpr; // a space's worth either side of the chip
-  const playW = Math.round(0.72 * px), playH = Math.round(0.8 * px);
-  const wBefore = textWidth(faces.label, startBefore(), px), wAfter = textWidth(faces.label, startAfter(), px);
-  const playGap = textWidth(faces.label, ' ', px);
-  const contentW = playW + playGap + wBefore + chipD + gap + wAfter;
-  const bw = Math.round(contentW + 2 * 28 * dpr + 2 * dpr);
-  const bh = Math.round(px + 2 * 14 * dpr + 2 * dpr);
-  const bx = Math.round((W - bw) / 2);
-  const by = Math.round(H - 0.2 * H - bh);
-  fillRoundRect(s, bx, by, bw, bh, 8 * dpr, 0x555566);
-  fillRoundRect(s, bx + dpr, by + dpr, bw - 2 * dpr, bh - 2 * dpr, 7 * dpr, 0x1a1a24);
+  const px = 26 * dpr;
   const [asc, desc] = faces.label.metrics(px);
-  const baseline = by + bh / 2 + (asc + desc) / 2; // line-height 1: the glyph box centred
-  let x = bx + (bw - contentW) / 2;
-  fillPlay(s, x, by + (bh - playH) / 2, playW, playH, 0xccdddd);
-  x += playW + playGap;
-  fillText(s, atlas, faces.label, startBefore(), x, baseline, px, 0xccdddd);
-  x += wBefore;
-  const cy = by + (bh - chipD) / 2;
-  fillDisc(s, x, cy, chipD, 0x3d9a1f);
-  const apx = 11 * dpr;
-  const aw = textWidth(faces.chip, 'A', apx);
-  const [aa, ad] = faces.chip.metrics(apx);
-  fillText(s, atlas, faces.chip, 'A', x + (chipD - aw) / 2, cy + chipD / 2 + (aa + ad) / 2 - 0.1 * apx, apx, 0xffffff);
-  x += chipD + gap;
-  fillText(s, atlas, faces.label, startAfter(), x, baseline, px, 0xccdddd);
+  const midY = 0.8 * H - 24 * dpr; // the middle of the web's 48px button
+  fillText(s, atlas, faces.label, startHint(), (W - textWidth(faces.label, startHint(), px)) / 2, midY + (asc + desc) / 2, px, 0xccdddd);
 }
 
 /**
