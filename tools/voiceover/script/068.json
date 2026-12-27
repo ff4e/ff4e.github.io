@@ -8,7 +8,8 @@
       "text": "This is how it looks when you don't keep your desktop tidy.",
       "tagged": "[disapprovingly] This is how it looks when you don't keep your desktop tidy.",
       "czSec": 4.11,
-      "note": "Czech: high, wide (z +1.2), loud: disapproving"
+      "note": "Czech: high, wide (z +1.2), loud: disapproving",
+      "gainDb": 0.5
     },
     "win-m-costim0": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "Wouldn't it help if we chose “Line Up Icons” from the desktop menu?",
       "tagged": "[thoughtfully] Wouldn't it help if we chose “Line Up Icons” from the desktop menu?",
       "czSec": 5.27,
-      "note": "Czech: narrow: thinking aloud"
+      "note": "Czech: narrow: thinking aloud",
+      "gainDb": 1.5
     },
     "win-m-costim1": {
       "speaker": "small",
@@ -32,7 +34,8 @@
       "text": "What if we try to close some of these windows?",
       "tagged": "[helpfully] What if we try to close some of these windows?",
       "czSec": 2.84,
-      "note": "Czech: even: a suggestion"
+      "note": "Czech: even: a suggestion",
+      "gainDb": 0.5
     },
     "win-m-costim3": {
       "speaker": "small",
@@ -56,7 +59,8 @@
       "text": "Have you counted all these windows around us?",
       "tagged": "[curiously] Have you counted all these windows around us?",
       "czSec": 2.58,
-      "note": "Czech: quiet (z -1.2), quick (z +1.2): curious"
+      "note": "Czech: quiet (z -1.2), quick (z +1.2): curious",
+      "gainDb": 1
     },
     "win-m-nemusim": {
       "speaker": "small",
@@ -88,7 +92,8 @@
       "text": "This system has to have a hole somewhere.",
       "tagged": "[frustrated] This system has to have a hole somewhere.",
       "czSec": 3.11,
-      "note": "Czech: very wide (z +2.7): frustrated"
+      "note": "Czech: very wide (z +2.7): frustrated",
+      "gainDb": 0.5
     },
     "win-v-tamhle": {
       "speaker": "big",
@@ -129,7 +134,7 @@
       "tagged": "[wistfully] No animation...",
       "czSec": 1.99,
       "note": "A back-and-forth list. Czech: low (z -1), slow: wistful",
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "win-m-nic1": {
       "speaker": "small",
@@ -138,7 +143,7 @@
       "tagged": "[flatly] No talking...",
       "czSec": 2.03,
       "note": "Czech: very narrow (z -1.7, a monotone), loud (z +1.4): flat",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "win-v-nic2": {
       "speaker": "big",
@@ -147,7 +152,7 @@
       "tagged": "[mournfully] No music...",
       "czSec": 1.63,
       "note": "Czech: high (z +1.4), slow (z -1.8): mournful",
-      "gainDb": 3
+      "gainDb": 4
     },
     "win-m-nic3": {
       "speaker": "small",
@@ -156,7 +161,7 @@
       "tagged": "[dryly] Only a beep from time to time...",
       "czSec": 2.37,
       "note": "Czech: low (z -1.3): dry",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "win-v-hav": {
       "speaker": "big",
@@ -172,7 +177,8 @@
       "text": "But I'd like to play it sometime, anyway!",
       "tagged": "[wistfully] But I'd like to play it sometime, anyway!",
       "czSec": 2.51,
-      "note": "Czech: low (z -1.6), wide, quiet (z -1.4), quick: wistful"
+      "note": "Czech: low (z -1.6), wide, quiet (z -1.4), quick: wistful",
+      "gainDb": 0.5
     },
     "win-m-vga": {
       "speaker": "small",
@@ -188,7 +194,8 @@
       "text": "Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
       "tagged": "[wondering] Wait a moment, player. I need to get something straight. Those two fish are our younger selves.",
       "czSec": 7.66,
-      "note": "Starting the old game. Czech: high (z +1.1), long pauses: working it out"
+      "note": "Starting the old game. Czech: high (z +1.1), long pauses: working it out",
+      "gainDb": 0.5
     },
     "win-m-zavrene": {
       "speaker": "small",
@@ -197,7 +204,7 @@
       "tagged": "[sadly] You are right. They are locked in there, poor souls.",
       "czSec": 3.54,
       "note": "Czech: narrow (z -1.2), slow (z -1.1), a pause: sad",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "win-v-osvobodit": {
       "speaker": "big",
@@ -230,7 +237,7 @@
       "tagged": "[sympathetically] You're right. I can imagine how the smaller one feels, too.",
       "czSec": 3.76,
       "note": "Czech: low (z -1.5): sympathetic",
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "win-v-nehrajem": {
       "speaker": "big",

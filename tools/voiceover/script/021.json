@@ -202,7 +202,7 @@
       "tagged": "[disgusted] How disgusting!",
       "czSec": 1.9,
       "note": "Czech: low for her, narrow, slow: disgusted",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "vit-v-nevsimla": {
       "speaker": "big",
@@ -210,7 +210,8 @@
       "text": "That sculpture obviously hasn't noticed that the city sank a long time ago.",
       "tagged": "[dryly] That sculpture obviously hasn't noticed that the city sank a long time ago.",
       "czSec": 4.55,
-      "note": "Czech: high for him (z +1.5), fast: a dry remark"
+      "note": "Czech: high for him (z +1.5), fast: a dry remark",
+      "gainDb": 0.5
     },
     "vit-v-automat": {
       "speaker": "big",
@@ -227,7 +228,7 @@
       "tagged": "[wryly] Or it just can't face the truth.",
       "czSec": 2.53,
       "note": "Czech: fast, narrow: a wry alternative",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "vit-m-hlava": {
       "speaker": "small",
@@ -252,7 +253,8 @@
       "text": "Let's try to shut that head up somehow.",
       "tagged": "[impatiently] Let's try to shut that head up somehow.",
       "czSec": 2.44,
-      "note": "Czech: fast (z +1.1), a wide range: impatient"
+      "note": "Czech: fast (z +1.1), a wide range: impatient",
+      "gainDb": 0.5
     },
     "vit-v-proc": {
       "speaker": "big",
@@ -269,7 +271,7 @@
       "tagged": "[pondering] If we could get all these crabs up near the head...",
       "czSec": 3.92,
       "note": "Czech: a wider range (z +1.2), quiet: thinking aloud. Not played by the room script (nor by the original): voiced for completeness",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "vit-m-tak": {
       "speaker": "small",
@@ -278,7 +280,7 @@
       "tagged": "[expectantly] ...then...?",
       "czSec": 0.88,
       "note": "Czech: very short and quiet (z -2.2): waiting for the rest. Not played by the room script (nor by the original): voiced for completeness",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "vit-v-pockej": {
       "speaker": "big",
@@ -287,7 +289,7 @@
       "tagged": "[distracted] Wait, I have to think about it for a moment...",
       "czSec": 3,
       "note": "Czech: quiet (z -1.4), 0.33 s pause: distracted. Not played by the room script (nor by the original): voiced for completeness",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "vit-m-vecnost": {
       "speaker": "small",
@@ -296,7 +298,7 @@
       "tagged": "[sympathetically] Just imagine that head doing this for all eternity...",
       "czSec": 3.33,
       "note": "Czech: high (z +1.6), a wide range: sympathetic. Not played by the room script (nor by the original): voiced for completeness",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "vit-v-noa": {
       "speaker": "big",
@@ -305,7 +307,7 @@
       "tagged": "[flatly] So what?",
       "czSec": 1.54,
       "note": "Czech: low (z -1.7), flat (1 st), slow: utterly unmoved. Not played by the room script (nor by the original): voiced for completeness",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "vit-m-jak": {
       "speaker": "small",

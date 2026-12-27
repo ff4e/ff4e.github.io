@@ -9,7 +9,7 @@
       "tagged": "[slightly weary] What fell down here this time?",
       "czSec": 2.16,
       "note": "Czech: average pitch, narrowish, brisk: a weary \"not again\" (a question in Czech)",
-      "gainDb": 1
+      "gainDb": 2
     },
     "sch-v-lastura": {
       "speaker": "big",
@@ -33,7 +33,8 @@
       "text": "I'm sorry, I got a bit carried away.",
       "tagged": "[a little embarrassed] I'm sorry, I got a bit carried away.",
       "czSec": 2.74,
-      "note": "Czech: low for her (z -1.4), wide range (z +1.6), louder: caught overdoing it"
+      "note": "Czech: low for her (z -1.4), wide range (z +1.6), louder: caught overdoing it",
+      "gainDb": 1
     },
     "sch-m-moc1": {
       "speaker": "small",
@@ -50,7 +51,7 @@
       "tagged": "[puzzled, to herself] Where am I going with this shell?",
       "czSec": 2.33,
       "note": "Czech: high (z +1.4), quiet (z -1.4), slowest (rate z -1.7): wondering aloud",
-      "gainDb": 1
+      "gainDb": 2
     }
   },
   "scenes": [

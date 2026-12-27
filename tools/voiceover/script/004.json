@@ -9,7 +9,7 @@
       "tagged": "[grumbling] These shipwrecks grow more and more arrogant.",
       "czSec": 4.74,
       "note": "Czech: high for him (z +1.2), wide range, slow (rate z -1.2): a drawn-out grumble",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "vrak-v-vraky1": {
       "speaker": "big",
@@ -57,7 +57,8 @@
       "text": "See? You shouldn't have bought so many books.",
       "tagged": "[smugly] See? You shouldn't have bought so many books.",
       "czSec": 2.97,
-      "note": "Czech: low for her (z -1.3), narrow: a dry, told-you-so jab"
+      "note": "Czech: low for her (z -1.3), narrow: a dry, told-you-so jab",
+      "gainDb": 0.5
     },
     "vrak-m-kupovat1": {
       "speaker": "small",
@@ -73,7 +74,8 @@
       "text": "Why do you need so many books?",
       "tagged": "[incredulous] Why do you need so many books?",
       "czSec": 1.75,
-      "note": "Czech: very high (z +3.3), quiet: an incredulous question"
+      "note": "Czech: very high (z +3.3), quiet: an incredulous question",
+      "gainDb": 0.5
     },
     "vrak-m-knihy0": {
       "speaker": "small",
@@ -81,7 +83,8 @@
       "text": "ESP",
       "tagged": "[fondly] E.S.P.",
       "czSec": 2.02,
-      "note": "Czech: loud (z +1.6), wider range: the first title, said with relish. Spelled with dots so it is read as letters"
+      "note": "Czech: loud (z +1.6), wider range: the first title, said with relish. Spelled with dots so it is read as letters",
+      "gainDb": 1
     },
     "vrak-m-knihy1": {
       "speaker": "small",
@@ -90,7 +93,7 @@
       "tagged": "Life after life.",
       "czSec": 1.78,
       "note": "Czech: narrow (z -1.1), quiet: reading off a title, untagged",
-      "gainDb": 3
+      "gainDb": 4
     },
     "vrak-m-knihy2": {
       "speaker": "small",
@@ -106,7 +109,8 @@
       "text": "Holistic methods.",
       "tagged": "Holistic methods.",
       "czSec": 2,
-      "note": "Czech: low, narrow: reading off a title, untagged"
+      "note": "Czech: low, narrow: reading off a title, untagged",
+      "gainDb": 1
     },
     "vrak-m-knihy4": {
       "speaker": "small",
@@ -130,7 +134,8 @@
       "text": "What Daniken Didn't Know.",
       "tagged": "What Daniken Didn't Know.",
       "czSec": 2.15,
-      "note": "Czech: low, narrow: reading off a title, untagged"
+      "note": "Czech: low, narrow: reading off a title, untagged",
+      "gainDb": 0.5
     },
     "vrak-v-vyhodit": {
       "speaker": "big",
@@ -146,7 +151,8 @@
       "text": "The Three Little Shrimp",
       "tagged": "[dryly] The Three Little Shrimp.",
       "czSec": 2.77,
-      "note": "Czech: wide range (z +1.5), quiet: a dry, faintly mocking title"
+      "note": "Czech: wide range (z +1.5), quiet: a dry, faintly mocking title",
+      "gainDb": 1
     },
     "vrak-v-knihy1": {
       "speaker": "big",
@@ -194,7 +200,8 @@
       "text": "I can't hide here.",
       "tagged": "I can't hide here.",
       "czSec": 1.78,
-      "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself | 2026-11-22 studio: tags \"[quietly] I can't hide myself here.\" -> \"I can't hide myself here.\""
+      "note": "Czech: very low (z -1.9), very quiet (z -2), slow: muttered to himself | 2026-11-22 studio: tags \"[quietly] I can't hide myself here.\" -> \"I can't hide myself here.\"",
+      "gainDb": 0.5
     },
     "vrak-v-nevejdu1": {
       "speaker": "big",
@@ -203,7 +210,7 @@
       "tagged": "[mildly frustrated] I can't fit in here.",
       "czSec": 1.72,
       "note": "Czech: high for him (z +1.7), slow: a mild complaint",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "vrak-m-cteni0": {
       "speaker": "small",
@@ -219,7 +226,8 @@
       "text": "If you worked out instead of reading nonsense, you'd fit in there.",
       "tagged": "[cheekily] If you worked out instead of reading nonsense, you'd fit in there.",
       "czSec": 4.34,
-      "note": "Czech: fast (rate z +1.4), wider range: a cheeky dig at his size"
+      "note": "Czech: fast (rate z +1.4), wider range: a cheeky dig at his size",
+      "gainDb": 0.5
     },
     "vrak-m-cteni2": {
       "speaker": "small",
@@ -236,7 +244,7 @@
       "tagged": "[thinking aloud] Let's think. We can't get these books off the shelf.",
       "czSec": 3.88,
       "note": "Czech: brisk (rate z +1.2), 0.55 s pause after \"Zamysleme se\": thinking aloud",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "vrak-m-predmety": {
       "speaker": "small",
@@ -253,7 +261,7 @@
       "tagged": "[puzzled] How did that prickler get here?",
       "czSec": 2.32,
       "note": "Czech: a little high (z +0.7), quietish: a puzzled question",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "vrak-m-zivocich": {
       "speaker": "small",
@@ -277,7 +285,8 @@
       "text": "Could you push that snail over to me?",
       "tagged": "Could you push that snail over to me?",
       "czSec": 2.77,
-      "note": "Czech: average, brisk: a plain request, untagged"
+      "note": "Czech: average, brisk: a plain request, untagged",
+      "gainDb": 0.5
     },
     "vrak-m-ocel": {
       "speaker": "small",
@@ -285,7 +294,8 @@
       "text": "How am I supposed to get past that steel?!",
       "tagged": "[muttering] How am I supposed to get past that steel?!",
       "czSec": 3.27,
-      "note": "Czech: very quiet (z -2.1), 0.28 s pause: a grumbled objection"
+      "note": "Czech: very quiet (z -2.1), 0.28 s pause: a grumbled objection",
+      "gainDb": 0.5
     },
     "vrak-m-restart": {
       "speaker": "small",
@@ -293,7 +303,8 @@
       "text": "How about we restart and try again?",
       "tagged": "[lightly] How about we restart and try again?",
       "czSec": 2.61,
-      "note": "Czech: quiet (z -1.6), fastest (rate z +2.5): a light, offhand suggestion"
+      "note": "Czech: quiet (z -1.6), fastest (rate z +2.5): a light, offhand suggestion",
+      "gainDb": 1
     },
     "vrak-v-zpet": {
       "speaker": "big",

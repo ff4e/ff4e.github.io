@@ -17,7 +17,7 @@
       "tagged": "[calm, unbothered, dry] I have no idea.",
       "czSec": 1.7,
       "note": "Czech: normal level, falling end: flat, unbothered",
-      "gainDb": 1
+      "gainDb": 2
     },
     "1st-v-ven": {
       "speaker": "big",
@@ -42,7 +42,7 @@
       "tagged": "[puzzled] Why isn't ANYTHING happening?",
       "czSec": 1.99,
       "note": "Czech: quieter, pitch climbs then drops 8 st at the end: impatient, bored | 2026-11-21 studio: tags \"[impatient, puzzled] Why isn't ANYTHING happening?\" -> \"[puzzled] Why isn't ANYTHING happening?\"",
-      "gainDb": 1
+      "gainDb": 3
     },
     "1st-m-hej": {
       "speaker": "small",
@@ -125,7 +125,7 @@
       "tagged": "[serious, warning] And be careful not to hurt us. [ominous] If you drop something on us or...",
       "czSec": 5.6,
       "note": "Czech: louder (z +1.2), 0.44 s pause, trails off: a warning that gets interrupted",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "1st-m-nechtoho": {
       "speaker": "small",
@@ -134,7 +134,7 @@
       "tagged": "[interrupting, hushed and a bit annoyed] Oh, stop it. [quieter] We'll tell the player in the next level.",
       "czSec": 3.59,
       "note": "Czech: quiet (z -1.4), fast: cuts him off, conspiratorial",
-      "gainDb": 4
+      "gainDb": 7
     },
     "1st-v-takdobre": {
       "speaker": "big",
@@ -143,7 +143,7 @@
       "tagged": "[sighs] Okay.",
       "czSec": 1.18,
       "note": "Czech: very quiet (z -2.7), low, steep fall: grudging, resigned | 2026-11-21: \"[sighs, resigned, quietly] Okay.\" made the model say \"Okay. Okay.\" in 5 of 6 takes; simplified.",
-      "gainDb": 2
+      "gainDb": 4
     },
     "1st-m-neprojedu": {
       "speaker": "small",
@@ -159,7 +159,8 @@
       "text": "I can't move that cylinder. Can you help me?",
       "tagged": "[straining, effortful] I can't move that cylinder. [sweetly, asking for help] Can you help me?",
       "czSec": 3.18,
-      "note": "Czech: huge range (28 st) with an 11 st dip, rising end: strain, then a sweet request"
+      "note": "Czech: huge range (28 st) with an 11 st dip, rising end: strain, then a sweet request",
+      "gainDb": 0.5
     },
     "1st-v-takukaz": {
       "speaker": "big",
@@ -168,7 +169,7 @@
       "tagged": "[casual, unhurried, quietly confident] No problem...",
       "czSec": 1.76,
       "note": "Czech: quiet, narrowest range (3 st, z -2.1), slow: easy-going, \"let me see\"",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "1st-m-hmmm": {
       "speaker": "small",
@@ -201,7 +202,7 @@
       "tagged": "[sheepish, muttering to himself] I must have gained some weight.",
       "czSec": 2.18,
       "note": "Czech: quiet (z -1.4), low, narrow range: embarrassed mutter",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "1st-v-posunout": {
       "speaker": "big",
@@ -251,7 +252,7 @@
       "tagged": "[dismissive, grumbling] Whatever. [deadpan] It was funnier in Czech.",
       "czSec": 1.58,
       "note": "Czech: low (z -1.6), then a +10 st jump at the end: grumpy brush-off",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "1st-v-najit": {
       "speaker": "big",

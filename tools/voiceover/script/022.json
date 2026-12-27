@@ -16,7 +16,8 @@
       "text": "Are you sure? This is only the eighth level.",
       "tagged": "[skeptically] Are you sure? This is only the eighth level.",
       "czSec": 3.9,
-      "note": "Czech: quiet (z -2.1), 0.38 s pause: skeptical"
+      "note": "Czech: quiet (z -2.1), 0.38 s pause: skeptical",
+      "gainDb": 1
     },
     "ufo-m-valce": {
       "speaker": "small",
@@ -24,7 +25,8 @@
       "text": "These steel cylinders are pretty obnoxious.",
       "tagged": "[annoyed] These steel cylinders are pretty obnoxious.",
       "czSec": 2.81,
-      "note": "Czech: low for her (z -1.7), fast (z +2.1), loud: annoyed"
+      "note": "Czech: low for her (z -1.7), fast (z +2.1), loud: annoyed",
+      "gainDb": 1
     },
     "ufo-m-moc": {
       "speaker": "small",
@@ -32,7 +34,8 @@
       "text": "There is just too much steel here.",
       "tagged": "[sighs] There is just too much steel here.",
       "czSec": 2.91,
-      "note": "Czech: narrow (z -1.5), slow, quiet: a weary sigh"
+      "note": "Czech: narrow (z -1.5), slow, quiet: a weary sigh",
+      "gainDb": 1
     },
     "ufo-v-hur": {
       "speaker": "big",
@@ -64,7 +67,8 @@
       "text": "It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
       "tagged": "[thoughtfully] It's odd that this tangle of steel keeps us out of that UFO better than any security system.",
       "czSec": 6.59,
-      "note": "Czech: higher, loud: musing"
+      "note": "Czech: higher, loud: musing",
+      "gainDb": 1
     },
     "ufo-v-rikam": {
       "speaker": "big",
@@ -81,7 +85,7 @@
       "tagged": "[dryly] I can see that, too. But I'm not so sure it's higher.",
       "czSec": 4.41,
       "note": "Czech: low (z -1.4), narrow (z -1.7), 0.34 s pause: a dry put-down",
-      "gainDb": 2
+      "gainDb": 3
     },
     "ufo-v-dovnitr": {
       "speaker": "big",
@@ -98,7 +102,7 @@
       "tagged": "[dreamily] Secrets of another civilization, new technologies, new sources of energy...",
       "czSec": 4.92,
       "note": "Czech: high (z +0.9): dreaming of it",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "ufo-v-zjistit0": {
       "speaker": "big",

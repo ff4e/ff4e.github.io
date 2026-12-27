@@ -33,7 +33,7 @@
       "tagged": "[wondering] Did Silver have this hook for a hand? How would he fit in his cabin?",
       "czSec": 6.11,
       "note": "Czech: high, narrow (z -1.3), slow (z -1.2): wondering",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "vl-v-lodni": {
       "speaker": "big",
@@ -58,7 +58,7 @@
       "tagged": "[uneasily] I don't like the look of that eye.",
       "czSec": 2.48,
       "note": "The wandering eye. Czech: quiet: uneasy",
-      "gainDb": 5
+      "gainDb": 7
     },
     "vl-v-silha": {
       "speaker": "big",
@@ -66,7 +66,8 @@
       "text": "This eye has a sly squint.",
       "tagged": "[suspiciously] This eye has a sly squint.",
       "czSec": 2.58,
-      "note": "Czech: quiet (z -1.1), a little high: suspicious"
+      "note": "Czech: quiet (z -1.1), a little high: suspicious",
+      "gainDb": 1
     },
     "vl-leb-kecy0": {
       "speaker": "captain-skull",
@@ -82,7 +83,8 @@
       "text": "This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
       "tagged": "[thick pirate accent, loudly, confidingly] This scarf is very important. A human skull with an empty eye socket looks really disgusting, you know.",
       "czSec": 11.42,
-      "note": "Czech: low (z -1.6), narrow, quick (z +1.6), pauses: confiding chatter"
+      "note": "Czech: low (z -1.6), narrow, quick (z +1.6), pauses: confiding chatter",
+      "gainDb": 3
     },
     "vl-leb-kecy2": {
       "speaker": "captain-skull",
@@ -90,7 +92,8 @@
       "text": "After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
       "tagged": "[thick pirate accent, loudly, wistfully] After that unfortunate accident with a teaspoon, I have a completely different view of the world.",
       "czSec": 6.73,
-      "note": "Czech: quiet (z -1.2), narrow: wistful"
+      "note": "Czech: quiet (z -1.2), narrow: wistful",
+      "gainDb": 3
     },
     "vl-leb-kecy3": {
       "speaker": "captain-skull",

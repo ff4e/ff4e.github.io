@@ -8,7 +8,8 @@
       "text": "I have a suspicion that we are about to discover something terrible.",
       "tagged": "[gravely] I have a suspicion that we are about to discover something terrible.",
       "czSec": 4.46,
-      "note": "Czech: low for him (z -1.1), narrow range: a quiet, ominous opening"
+      "note": "Czech: low for him (z -1.1), narrow range: a quiet, ominous opening",
+      "gainDb": 1
     },
     "lod-v-silenost1": {
       "speaker": "big",
@@ -16,7 +17,8 @@
       "text": "I always knew it: the gods must be crazy.",
       "tagged": "[knowingly] I always knew it: the gods must be crazy.",
       "czSec": 4.53,
-      "note": "Czech: wider range, 0.47 s pause after \"dávno\": a knowing verdict"
+      "note": "Czech: wider range, 0.47 s pause after \"dávno\": a knowing verdict",
+      "gainDb": 0.5
     },
     "lod-v-silenost2": {
       "speaker": "big",
@@ -25,7 +27,7 @@
       "tagged": "[darkly] God is mad and the whole world is his plaything.",
       "czSec": 3.1,
       "note": "Czech: higher for him (z +0.7), brisk: a dark pronouncement",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "lod-m-pravda0": {
       "speaker": "small",
@@ -34,7 +36,7 @@
       "tagged": "[wryly] I think you're right for once.",
       "czSec": 2.86,
       "note": "Czech: high, narrow, slow — \"for once you are right\": a wry concession",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "lod-m-pravda1": {
       "speaker": "small",
@@ -43,7 +45,7 @@
       "tagged": "[reluctantly] I'm afraid you're right this time.",
       "czSec": 2.6,
       "note": "Czech: low for her (z -1), narrow: a reluctant concession",
-      "gainDb": 3
+      "gainDb": 4
     },
     "lod-m-pravda2": {
       "speaker": "small",
@@ -52,7 +54,7 @@
       "tagged": "[quietly] Yes, it is shocking.",
       "czSec": 2,
       "note": "Czech: low (z -1.3), quiet (z -1.9): subdued",
-      "gainDb": 8
+      "gainDb": 9
     },
     "lod-m-costim": {
       "speaker": "small",
@@ -77,7 +79,7 @@
       "tagged": "[puzzled] We must do what?",
       "czSec": 1.75,
       "note": "Czech: high (z +1.1), wide range, quiet: puzzled by the big word",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "lod-v-cvok": {
       "speaker": "big",
@@ -94,7 +96,7 @@
       "tagged": "You are right... Shall we take both of them?",
       "czSec": 2.98,
       "note": "Czech: widest range (z +1.6), slow, 0.49 s pause: untagged, the pause written as \"...\"",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "lod-v-golf": {
       "speaker": "big",
@@ -102,7 +104,8 @@
       "text": "Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
       "tagged": "[matter-of-fact] Of course. If we leave one of them here, who knows what he might think of? He could take up golf, for example.",
       "czSec": 7.34,
-      "note": "Czech: average, two pauses: a deadpan explanation"
+      "note": "Czech: average, two pauses: a deadpan explanation",
+      "gainDb": 0.5
     },
     "lod-m-jednoho": {
       "speaker": "small",
@@ -119,7 +122,7 @@
       "tagged": "[quietly] Okay. Which one?",
       "czSec": 2.12,
       "note": "Czech: very quiet (z -3.1), slow: a muttered question",
-      "gainDb": 7
+      "gainDb": 7.5
     },
     "lod-m-zluty": {
       "speaker": "small",
@@ -127,7 +130,8 @@
       "text": "The yellow one.",
       "tagged": "[decisively] The yellow one.",
       "czSec": 1.7,
-      "note": "Czech: high (z +1.6), wide range: a quick pick. The big fish says the other colour at the same moment (talkNow)"
+      "note": "Czech: high (z +1.6), wide range: a quick pick. The big fish says the other colour at the same moment (talkNow)",
+      "gainDb": -1
     },
     "lod-m-modry": {
       "speaker": "small",
@@ -177,7 +181,7 @@
       "tagged": "[gravely] Look at that club: something terrible happened to it.",
       "czSec": 4.74,
       "note": "Czech: wide range, 0.64 s pause after \"hůl\": mock-grave",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "lod-m-ozizlana": {
       "speaker": "small",
@@ -186,7 +190,7 @@
       "tagged": "[wryly] A pld probably chewed on it.",
       "czSec": 2.21,
       "note": "Czech: high (z +1.1), narrow: a dry guess",
-      "gainDb": 5
+      "gainDb": 6
     },
     "lod-v-hravost": {
       "speaker": "big",
@@ -203,7 +207,7 @@
       "tagged": "That's true. It would be much easier if that table tennis bat was somewhere else.",
       "czSec": 5.71,
       "note": "Czech: average: untagged",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "lod-v-micky": {
       "speaker": "big",
@@ -220,7 +224,7 @@
       "tagged": "[intrigued] Is there some hidden symbolism?",
       "czSec": 2.72,
       "note": "Czech: low (z -1.3), narrow, quiet: a hushed question",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "lod-v-kdovi": {
       "speaker": "big",
@@ -229,7 +233,7 @@
       "tagged": "[mysteriously] Who knows.",
       "czSec": 1.35,
       "note": "Czech: very slow (z -2.8), huge range (24 st): a drawn-out, mysterious \"Kdo ví?\"",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "lod-m-micek": {
       "speaker": "small",
@@ -245,7 +249,8 @@
       "text": "It's hard to say with this screen resolution.",
       "tagged": "[dryly] It's hard to say with this screen resolution.",
       "czSec": 2.76,
-      "note": "Czech: low (z -1.5): dry"
+      "note": "Czech: low (z -1.5): dry",
+      "gainDb": 0.5
     },
     "lod-m-bohove": {
       "speaker": "small",
@@ -301,7 +306,8 @@
       "text": "Hit!",
       "tagged": "[grudgingly] Hit.",
       "czSec": 1.48,
-      "note": "Czech: low, quiet (z -1.3), narrow: grudging"
+      "note": "Czech: low, quiet (z -1.3), narrow: grudging",
+      "gainDb": 2
     },
     "b1-zasah2": {
       "speaker": "god-honest",
@@ -398,7 +404,7 @@
       "tagged": "[sheepishly] I probably made a mistake...",
       "czSec": 1.89,
       "note": "Czech: fast, mostly unvoiced: a sheepish mumble",
-      "gainDb": 1
+      "gainDb": 3
     },
     "b2-voda1": {
       "speaker": "god-cheater",
@@ -423,7 +429,7 @@
       "tagged": "[muttering] Miss.",
       "czSec": 2.23,
       "note": "Czech: quiet (z -2.1), slow: muttered",
-      "gainDb": 6
+      "gainDb": 8
     },
     "b2-voda4": {
       "speaker": "god-cheater",
@@ -432,7 +438,7 @@
       "tagged": "[muttering] Miss.",
       "czSec": 2.03,
       "note": "Czech: quiet (z -1.7): muttered",
-      "gainDb": 3
+      "gainDb": 6
     },
     "b2-voda5": {
       "speaker": "god-cheater",
@@ -441,7 +447,7 @@
       "tagged": "[smugly] Miss!",
       "czSec": 1.97,
       "note": "Czech: average loudness: smug",
-      "gainDb": 1
+      "gainDb": 2
     },
     "b2-zasah1": {
       "speaker": "god-cheater",
@@ -466,7 +472,7 @@
       "tagged": "[sulkily] Hit.",
       "czSec": 1.65,
       "note": "Czech: quiet, flat: sulky",
-      "gainDb": 1
+      "gainDb": 2
     },
     "b2-zasah4": {
       "speaker": "god-cheater",
@@ -475,7 +481,7 @@
       "tagged": "[reluctantly] Hit.",
       "czSec": 2.49,
       "note": "Czech: slow (2.5 s), quiet: reluctant",
-      "gainDb": 2
+      "gainDb": 4
     },
     "b2-potop1": {
       "speaker": "god-cheater",
@@ -500,7 +506,7 @@
       "tagged": "[glumly] Sunk!",
       "czSec": 1.66,
       "note": "Czech: quiet, flat: glum",
-      "gainDb": 1
+      "gainDb": 2
     },
     "b2-vyhral": {
       "speaker": "god-cheater",

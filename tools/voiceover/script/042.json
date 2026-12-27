@@ -16,7 +16,8 @@
       "text": "Funny what people will throw out.",
       "tagged": "[wryly] Funny what people will throw out.",
       "czSec": 2.96,
-      "note": "Czech: high for him, quick: wry"
+      "note": "Czech: high for him, quick: wry",
+      "gainDb": 1
     },
     "puc-v-videl": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "I am sure I have seen this woman somewhere.",
       "tagged": "[puzzled] I am sure I have seen this woman somewhere.",
       "czSec": 2.46,
-      "note": "Czech: high for him (z +1.1): puzzled, trying to remember"
+      "note": "Czech: high for him (z +1.1): puzzled, trying to remember",
+      "gainDb": 1
     },
     "puc-m-oblicej": {
       "speaker": "small",
@@ -41,7 +43,7 @@
       "tagged": "[disgusted] Look at that thing.",
       "czSec": 1.84,
       "note": "Czech: very narrow (z -1.3), loud: disgusted",
-      "gainDb": 5
+      "gainDb": 6
     },
     "puc-m-pld1": {
       "speaker": "small",
@@ -58,7 +60,7 @@
       "tagged": "[queasily] Oh, my, this is repulsive.",
       "czSec": 2.36,
       "note": "Czech: low, very quiet (z -1.9), narrow: queasy",
-      "gainDb": 4
+      "gainDb": 5
     },
     "puc-m-slizka": {
       "speaker": "small",
@@ -74,7 +76,8 @@
       "text": "This is hard work.",
       "tagged": "[straining] This is hard work.",
       "czSec": 1.97,
-      "note": "Czech: low, very quiet (z -2.1), very narrow: straining"
+      "note": "Czech: low, very quiet (z -2.1), very narrow: straining",
+      "gainDb": 0.5
     },
     "puc-v-fuska1": {
       "speaker": "big",
@@ -83,7 +86,7 @@
       "tagged": "[wearily] It's quite demanding.",
       "czSec": 2.52,
       "note": "Czech: low, slow: weary understatement",
-      "gainDb": 2
+      "gainDb": 3
     },
     "puc-v-fuska2": {
       "speaker": "big",

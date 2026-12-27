@@ -8,7 +8,8 @@
       "text": "Look. A party boat.",
       "tagged": "[mildly amused] Look. A party boat.",
       "czSec": 3.2,
-      "note": "Czech: slow (z -1.3), mid pitch: Hleďme — mildly amused at the boat"
+      "note": "Czech: slow (z -1.3), mid pitch: Hleďme — mildly amused at the boat",
+      "gainDb": 1
     },
     "pt1-v-predtucha": {
       "speaker": "big",
@@ -33,7 +34,7 @@
       "tagged": "[a little nervous] Maybe you were right. This is a strange picnic.",
       "czSec": 4.53,
       "note": "Czech: high (z +1.6), wide range (z +1.4): a skeleton has just appeared",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pt1-m-vylezt0": {
       "speaker": "small",
@@ -42,7 +43,7 @@
       "tagged": "[a little worried] Do you think they could get out of this boat?",
       "czSec": 3.41,
       "note": "Czech: narrow range (z -1.3), low-ish: a worried question",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pt1-m-vylezt1": {
       "speaker": "small",
@@ -51,7 +52,7 @@
       "tagged": "[uneasy] I hope they can't get out of that boat.",
       "czSec": 2.48,
       "note": "Czech: fast (z +0.8), mid pitch: uneasy",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pt1-m-vylezt2": {
       "speaker": "small",
@@ -83,7 +84,8 @@
       "text": "You want to support that steel tube with a glass?",
       "tagged": "[doubtful] You want to support that steel tube with a glass?",
       "czSec": 4.5,
-      "note": "Czech: high for him (z +1.5), slow: a doubtful question"
+      "note": "Czech: high for him (z +1.5), slow: a doubtful question",
+      "gainDb": 1
     },
     "pt1-m-nemuzu": {
       "speaker": "small",

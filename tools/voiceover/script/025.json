@@ -25,7 +25,7 @@
       "tagged": "[uneasily] What's that crawling over there?",
       "czSec": 1.95,
       "note": "Czech: low (z -1.6), a huge range (24 st), slow, quiet: uneasy",
-      "gainDb": 3
+      "gainDb": 4
     },
     "pyr-v-druha": {
       "speaker": "big",
@@ -66,7 +66,7 @@
       "tagged": "[grumbling] You don't have to carry anything.",
       "czSec": 2.21,
       "note": "Czech: brisk, narrow: a grumble",
-      "gainDb": 8
+      "gainDb": 9.5
     },
     "pyr-v-sfing": {
       "speaker": "big",
@@ -75,7 +75,7 @@
       "tagged": "[soothingly] Don't be afraid.",
       "czSec": 1.42,
       "note": "Czech: narrow (z -1.4), quiet, slow: soothing",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pyr-m-dest": {
       "speaker": "small",
@@ -83,7 +83,8 @@
       "text": "What is written on these tablets?",
       "tagged": "[curiously] What is written on these tablets?",
       "czSec": 2.61,
-      "note": "Czech: low (z -1), fast (z +1.8), quiet: curious"
+      "note": "Czech: low (z -1), fast (z +1.8), quiet: curious",
+      "gainDb": 1
     },
     "pyr-v-sbohem": {
       "speaker": "big",

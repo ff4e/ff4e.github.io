@@ -21,6 +21,9 @@
       "generatedVoiceId": "Nsahzr8Mt2b6MILw1Dhv",
       "voiceId": "Nsahzr8Mt2b6MILw1Dhv",
       "note": "Pilot 2026-11-21: ~100 Hz median (Czech ~118 Hz).",
+      "post": {
+        "gainDb": 1
+      },
       "approved": {
         "version": 1,
         "at": "2026-12-04T16:12:14.920Z"
@@ -36,6 +39,9 @@
       "generatedVoiceId": "R49ZWTXVlMUJ7JLf0iqt",
       "voiceId": "R49ZWTXVlMUJ7JLf0iqt",
       "note": "Pilot 2026-11-21: ~292-298 Hz median (Czech ~270 Hz). A lower v2 (~220 Hz) was tried and rejected: \"I like the previous small fish voice\".",
+      "post": {
+        "gainDb": 2
+      },
       "approved": {
         "version": 1,
         "at": "2026-12-04T16:12:15.266Z"

@@ -9,7 +9,7 @@
       "tagged": "[wistfully] The war goes on even here, on the ocean floor.",
       "czSec": 2.39,
       "note": "Czech: wide range (z +1.4), quiet: a wistful look at the wreck",
-      "gainDb": 2
+      "gainDb": 3
     },
     "deu-v-nepratelstvi": {
       "speaker": "big",
@@ -26,7 +26,7 @@
       "tagged": "[mock-solemn] They will fight to the last... parrot.",
       "czSec": 3.81,
       "note": "Czech: loud (z +1.3), fast, a pause before papouška: a mock-solemn joke with the beat before the punchline",
-      "gainDb": 3
+      "gainDb": 4
     },
     "deu-v-losa": {
       "speaker": "big",
@@ -42,7 +42,8 @@
       "text": "Now, this is strange. I thought that elk only live in Sweden.",
       "tagged": "[puzzled] Now, this is strange. I thought that elk only live in Sweden.",
       "czSec": 4.44,
-      "note": "Czech: low for her (z -1.4), a pause after the first sentence: puzzled"
+      "note": "Czech: low for her (z -1.4), a pause after the first sentence: puzzled",
+      "gainDb": 0.5
     },
     "deu-v-slysel": {
       "speaker": "big",

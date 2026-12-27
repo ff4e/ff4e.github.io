@@ -16,7 +16,8 @@
       "text": "Stop making faces and come help me.",
       "tagged": "[a little impatient] Stop making faces and come help me.",
       "czSec": 2.89,
-      "note": "Czech: low for her (z -1.8), fast (z +1.3): losing patience with him at the mirror"
+      "note": "Czech: low for her (z -1.8), fast (z +1.3): losing patience with him at the mirror",
+      "gainDb": 1
     },
     "zr-m-prestan": {
       "speaker": "small",
@@ -25,7 +26,7 @@
       "tagged": "[dryly] Stop looking at yourself in the mirror and make yourself useful.",
       "czSec": 3.67,
       "note": "Czech: narrow range, a little quiet: a dry telling-off",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "zr-m-takfajn": {
       "speaker": "small",
@@ -42,7 +43,7 @@
       "tagged": "[resigned] As usual. He just leaves me behind.",
       "czSec": 3.19,
       "note": "Czech: wide range (z +1.4), slowish, quiet: a resigned complaint",
-      "gainDb": 4
+      "gainDb": 5
     },
     "zr-m-pockej": {
       "speaker": "small",
@@ -107,7 +108,7 @@
       "tagged": "[curious] Whose eyes are those?",
       "czSec": 2.29,
       "note": "Czech: wide range, fast: curious about the eyes in the periscope",
-      "gainDb": 2
+      "gainDb": 3
     },
     "zr-v-nevim": {
       "speaker": "big",
@@ -124,7 +125,7 @@
       "tagged": "[quietly] Careful...",
       "czSec": 1.34,
       "note": "Czech: low (z -1.1), quiet: a quiet warning",
-      "gainDb": 3
+      "gainDb": 6.5
     },
     "zr-v-vzdyt": {
       "speaker": "big",

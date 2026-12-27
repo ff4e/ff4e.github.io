@@ -8,7 +8,8 @@
       "text": "Yahoo!",
       "tagged": "[cheering] Yahoo!",
       "czSec": 1.82,
-      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs)."
+      "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
+      "gainDb": -2
     },
     "jo-m-1": {
       "speaker": "small",
@@ -26,7 +27,7 @@
       "tagged": "[delighted] Great!",
       "czSec": 1.58,
       "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
-      "gainDb": 1
+      "gainDb": 2
     },
     "jo-m-3": {
       "speaker": "small",
@@ -35,7 +36,7 @@
       "tagged": "[contented hum] Mm-hmm!",
       "czSec": 1.6,
       "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
-      "gainDb": 2
+      "gainDb": 4
     },
     "jo-m-4": {
       "speaker": "small",
@@ -44,7 +45,7 @@
       "tagged": "[pleased] Nice!",
       "czSec": 1.82,
       "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "jo-v-0": {
       "speaker": "big",
@@ -62,7 +63,7 @@
       "tagged": "[pleased] Splendid!",
       "czSec": 1.76,
       "note": "Exit cheer as the fish swims out (src/core/ambient.ts exitCheer). No subtitle in the FFT; the Czech was transcribed with Whisper (cs).",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "jo-v-2": {
       "speaker": "big",

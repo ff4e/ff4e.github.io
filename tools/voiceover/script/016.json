@@ -25,7 +25,7 @@
       "tagged": "[flatly] That's little consolation.",
       "czSec": 2.22,
       "note": "Czech: high, very narrow range (z -1.9), loud: flat",
-      "gainDb": 3
+      "gainDb": 4
     },
     "sv-v-chtel": {
       "speaker": "big",
@@ -34,7 +34,7 @@
       "tagged": "[thoughtfully] Come to think of it, I've always wanted to see the inside of a tank.",
       "czSec": 3.41,
       "note": "Czech: his lowest (z -2.1), quiet (z -1.6), wide range: musing",
-      "gainDb": 2
+      "gainDb": 3
     },
     "sv-m-doscasu": {
       "speaker": "small",
@@ -50,7 +50,8 @@
       "text": "How did this tank get into the sea?",
       "tagged": "[curious] How did this tank get into the sea?",
       "czSec": 3.09,
-      "note": "Czech: very high (z +1.8), quiet (z -1.8), slow: wondering"
+      "note": "Czech: very high (z +1.8), quiet (z -1.8), slow: wondering",
+      "gainDb": 1
     },
     "sv-v-obojzivelny": {
       "speaker": "big",
@@ -91,7 +92,7 @@
       "tagged": "[grudgingly] Sounds likely.",
       "czSec": 1.67,
       "note": "Czech: low (z -1.8), quiet, fast: grudging",
-      "gainDb": 6
+      "gainDb": 7.5
     },
     "sv-m-munice": {
       "speaker": "small",
@@ -100,7 +101,7 @@
       "tagged": "[a little worried] Do you think this ammunition is still live?",
       "czSec": 2.74,
       "note": "Czech: wide range: worried",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "sv-v-nevim": {
       "speaker": "big",
@@ -124,7 +125,8 @@
       "text": "To climb out? But we only have fins.",
       "tagged": "[doubtful] To climb out? But we only have fins.",
       "czSec": 4.2,
-      "note": "Czech: narrow range, slow, a pause: doubtful"
+      "note": "Czech: narrow range, slow, a pause: doubtful",
+      "gainDb": 1
     },
     "sv-v-ucpat": {
       "speaker": "big",

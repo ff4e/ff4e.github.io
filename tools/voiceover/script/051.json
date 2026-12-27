@@ -24,7 +24,8 @@
       "text": "So now our goal is to get that map out somehow.",
       "tagged": "[matter-of-factly] So now our goal is to get that map out somehow.",
       "czSec": 3.47,
-      "note": "Czech: even, quick: matter-of-fact"
+      "note": "Czech: even, quick: matter-of-fact",
+      "gainDb": 1
     },
     "map-v-jasne": {
       "speaker": "big",
@@ -57,7 +58,7 @@
       "tagged": "[musing] What could be on that map?",
       "czSec": 2.11,
       "note": "Czech: very narrow (z -2), very quiet (z -1.9): musing",
-      "gainDb": 5
+      "gainDb": 6.5
     },
     "map-v-poklady": {
       "speaker": "big",
@@ -82,7 +83,7 @@
       "tagged": "[musing] We'd need more of these snails.",
       "czSec": 1.96,
       "note": "Czech: low (z -1.2), quiet: musing",
-      "gainDb": 3
+      "gainDb": 4
     },
     "map-x-hlemyzdi": {
       "speaker": "escargot",
@@ -131,7 +132,8 @@
       "text": "Let's keep up the good work.",
       "tagged": "[contentedly] Let's keep up the good work.",
       "czSec": 1.86,
-      "note": "Czech: very low (z -1.9), very slow (z -2.3), wide: contented"
+      "note": "Czech: very low (z -1.9), very slow (z -2.3), wide: contented",
+      "gainDb": 0.5
     },
     "map-m-uz": {
       "speaker": "small",

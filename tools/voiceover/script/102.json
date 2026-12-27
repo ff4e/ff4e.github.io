@@ -8,7 +8,7 @@
       "text": "Oh, shoot!",
       "tagged": "[dismayed] Oh, shoot!",
       "czSec": 2.08,
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "smrt-m-psst": {
       "speaker": "small",
@@ -16,7 +16,7 @@
       "text": "Shhh, children might be playing this game!",
       "tagged": "[whispering, scolding] Shhh, children might be playing this game!",
       "czSec": 2.84,
-      "gainDb": 6
+      "gainDb": 6.5
     },
     "smrt-v-1": {
       "speaker": "big",
@@ -24,7 +24,8 @@
       "text": "Darn.",
       "tagged": "[dismayed] Darn.",
       "czSec": 2.08,
-      "note": "2026-12-18 studio: tags \"[muttering] Darn.\" -> \"Darn.\" | 2026-12-18 studio: tags \"Darn.\" -> \"[dismayed] Darn.\""
+      "note": "2026-12-18 studio: tags \"[muttering] Darn.\" -> \"Darn.\" | 2026-12-18 studio: tags \"Darn.\" -> \"[dismayed] Darn.\"",
+      "gainDb": 1
     },
     "smrt-v-2": {
       "speaker": "big",
@@ -39,7 +40,8 @@
       "text": "Scheisse!",
       "tagged": "[cursing] Scheisse!",
       "czSec": 1.4,
-      "unchecked": "German \"Scheisse!\", which the English check cannot spell"
+      "unchecked": "German \"Scheisse!\", which the English check cannot spell",
+      "gainDb": 1
     },
     "smrt-v-4": {
       "speaker": "big",
@@ -47,14 +49,16 @@
       "text": "Hmmm... and now I am alone.",
       "tagged": "[sadly] Hmmm... and now I am alone.",
       "czSec": 2.66,
-      "note": "2026-12-18 studio: tags \"[sadly, slowly] Hmmm... and now I am alone.\" -> \"[sadly] Hmmm... and now I am alone.\""
+      "note": "2026-12-18 studio: tags \"[sadly, slowly] Hmmm... and now I am alone.\" -> \"[sadly] Hmmm... and now I am alone.\"",
+      "gainDb": 0.5
     },
     "smrt-v-5": {
       "speaker": "big",
       "cz": "Jestlipak věděla, že má tak sexy kostru?",
       "text": "Did she know she has such a sexy skeleton?",
       "tagged": "[wryly] Did she know she has such a sexy skeleton?",
-      "czSec": 2.95
+      "czSec": 2.95,
+      "gainDb": 1.5
     },
     "smrt-v-6": {
       "speaker": "big",
@@ -62,7 +66,7 @@
       "text": "A terrible end for a little fish...",
       "tagged": "[mock-solemn] A terrible end for a little fish...",
       "czSec": 2.62,
-      "gainDb": 2
+      "gainDb": 3
     },
     "smrt-v-7": {
       "speaker": "big",
@@ -70,7 +74,7 @@
       "text": "What's the half-life of a fish skeleton?",
       "tagged": "[musing] What's the half-life of a fish skeleton?",
       "czSec": 3.44,
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "smrt-m-0": {
       "speaker": "small",
@@ -78,14 +82,15 @@
       "text": "So much for him.",
       "tagged": "[dryly] So much for him.",
       "czSec": 1.99,
-      "gainDb": 4
+      "gainDb": 5
     },
     "smrt-m-1": {
       "speaker": "small",
       "cz": "Ach nééé.",
       "text": "Oh, nooo.",
       "tagged": "[wailing] Oh, nooo.",
-      "czSec": 1.89
+      "czSec": 1.89,
+      "gainDb": -1
     },
     "smrt-m-2": {
       "speaker": "small",
@@ -101,7 +106,7 @@
       "text": "That must have hurt.",
       "tagged": "[wincing] That must have hurt.",
       "czSec": 2.16,
-      "gainDb": 6
+      "gainDb": 6.5
     },
     "smrt-m-4": {
       "speaker": "small",
@@ -109,14 +114,15 @@
       "text": "He didn't deserve such a terrible end...",
       "tagged": "[sadly] He didn't deserve such a terrible end...",
       "czSec": 3.81,
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "smrt-m-5": {
       "speaker": "small",
       "cz": "Tak znovu...",
       "text": "So, let's start again...",
       "tagged": "[sighs] So, let's start again...",
-      "czSec": 1.28
+      "czSec": 1.28,
+      "gainDb": 1.5
     },
     "smrt-x-obe": {
       "speaker": "silver-parrot",
@@ -149,7 +155,7 @@
       "text": "And I never told him I loved him.",
       "tagged": "[melodramatically] And I never told him I loved him.",
       "czSec": 3.69,
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "smrt-m-restart": {
       "speaker": "small",
@@ -199,7 +205,8 @@
         "echoFeedback": 0.55,
         "echoToneHz": 2500,
         "highpassHz": 180
-      }
+      },
+      "gainDb": -2
     },
     "smrt-v-posmrtny": {
       "speaker": "big",
@@ -225,7 +232,7 @@
         "echoToneHz": 2500,
         "highpassHz": 180
       },
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "smrt-m-autorest": {
       "speaker": "small",

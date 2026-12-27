@@ -14,7 +14,8 @@
       "cz": "Myslím, že tu ještě máme práci.",
       "text": "I think we still have a job to do here.",
       "tagged": "[insistently] I think we still have a job to do here.",
-      "czSec": 2.59
+      "czSec": 2.59,
+      "gainDb": 0.5
     },
     "cil-v-hlaska1": {
       "speaker": "big",
@@ -58,7 +59,8 @@
       "text": "We can't run away this close to the end.",
       "tagged": "We can't run away this close to the end.",
       "czSec": 2.39,
-      "note": "2026-12-18 studio: tags \"[quietly] We can't run away this close to the end.\" -> \"We can't run away this close to the end.\""
+      "note": "2026-12-18 studio: tags \"[quietly] We can't run away this close to the end.\" -> \"We can't run away this close to the end.\"",
+      "gainDb": 0.5
     }
   },
   "scenes": [

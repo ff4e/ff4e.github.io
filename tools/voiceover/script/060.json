@@ -17,7 +17,7 @@
       "tagged": "[softly] And all of them gleam beautifully.",
       "czSec": 2.55,
       "note": "Czech: high, narrow, quiet (z -1.4), slow (z -1.7): admiring, soft",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "zav-m-pohnout": {
       "speaker": "small",
@@ -34,7 +34,7 @@
       "tagged": "[in awe] It's beautiful! Everything here sparkles...",
       "czSec": 4.74,
       "note": "Czech: slow (z -1.5), a pause: in awe",
-      "gainDb": 2
+      "gainDb": 3
     },
     "zav-v-venku": {
       "speaker": "big",
@@ -50,7 +50,8 @@
       "text": "This is a very dangerous cave-in. We are lucky we stayed alive.",
       "tagged": "[gravely] This is a very dangerous cave-in. We are lucky we stayed alive.",
       "czSec": 5.36,
-      "note": "Czech: very low (z -2.2), a pause: grave"
+      "note": "Czech: very low (z -2.2), a pause: grave",
+      "gainDb": 1
     },
     "zav-m-hopskok": {
       "speaker": "small",
@@ -58,7 +59,8 @@
       "text": "Don't speak too soon. We're still in here.",
       "tagged": "[warily] Don't speak too soon. We're still in here.",
       "czSec": 2.66,
-      "note": "Czech: quiet (z -1.5), quick (z +1.3): a wary warning"
+      "note": "Czech: quiet (z -1.5), quick (z +1.3): a wary warning",
+      "gainDb": 1
     },
     "zav-m-kameny": {
       "speaker": "small",
@@ -67,7 +69,7 @@
       "tagged": "[suspiciously] Don't you think these stones are arranged differently?",
       "czSec": 3.84,
       "note": "Czech: high, quick (z +1.3): suspicious",
-      "gainDb": 2
+      "gainDb": 3
     },
     "zav-v-zeleny": {
       "speaker": "big",
@@ -83,7 +85,8 @@
       "text": "I think these jewels rearrange themselves after every restart.",
       "tagged": "[thoughtfully] I think these jewels rearrange themselves after every restart.",
       "czSec": 5.5,
-      "note": "Czech: wide (z +1.1), a pause: thinking it through"
+      "note": "Czech: wide (z +1.1), a pause: thinking it through",
+      "gainDb": 0.5
     },
     "zav-m-pravda": {
       "speaker": "small",

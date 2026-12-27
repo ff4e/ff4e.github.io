@@ -9,7 +9,7 @@
       "tagged": "[awed] Look at all these crabs...",
       "czSec": 2.41,
       "note": "Czech: a little loud, trailing off: awed",
-      "gainDb": 4
+      "gainDb": 5
     },
     "kor-v-spitu": {
       "speaker": "big",
@@ -26,7 +26,7 @@
       "tagged": "[conspiratorially] ...and the government's covering it up.",
       "czSec": 1.93,
       "note": "Czech: quiet, slow (z -1.4): a conspiracy-theory aside",
-      "gainDb": 4
+      "gainDb": 5
     },
     "kor-v-nicje": {
       "speaker": "big",
@@ -51,7 +51,7 @@
       "tagged": "[somberly] Look, everything here is so still and quiet.",
       "czSec": 4.13,
       "note": "Czech: low, a pause: somber",
-      "gainDb": 2
+      "gainDb": 3
     },
     "kor-m-vzdyt": {
       "speaker": "small",
@@ -60,7 +60,7 @@
       "tagged": "[quietly] But the anemones are moving.",
       "czSec": 2.57,
       "note": "Czech: very low (z -1.7), very quiet (z -3.2), narrow: a quiet objection",
-      "gainDb": 6
+      "gainDb": 8
     },
     "kor-v-treba": {
       "speaker": "big",
@@ -76,7 +76,8 @@
       "text": "I find a certain symbolism in that.",
       "tagged": "[pensively] I find a certain symbolism in that.",
       "czSec": 2.86,
-      "note": "Czech: low, quiet: pensive"
+      "note": "Czech: low, quiet: pensive",
+      "gainDb": 1.5
     },
     "kor-v-bermudy": {
       "speaker": "big",
@@ -109,7 +110,7 @@
       "tagged": "[pensively] What do you think? Do corals have souls?",
       "czSec": 3.08,
       "note": "Czech: slow (z -1.2): pensive",
-      "gainDb": 4
+      "gainDb": 6
     },
     "kor-m-pocit": {
       "speaker": "small",
@@ -118,7 +119,7 @@
       "tagged": "[uneasily] Do you get the feeling those corals are watching us?",
       "czSec": 3.76,
       "note": "Czech: low, a very wide range (z +2.1): uneasy",
-      "gainDb": 1
+      "gainDb": 2
     },
     "kor-m-bizarni": {
       "speaker": "small",
@@ -127,7 +128,7 @@
       "tagged": "[curiously] I wonder why the coral have such bizarre shapes.",
       "czSec": 4.97,
       "note": "Czech: wide (z +1.6), loud: curious",
-      "gainDb": 1
+      "gainDb": 2
     },
     "kor-v-juchacka": {
       "speaker": "big",
@@ -175,7 +176,8 @@
       "text": "Well, they probably don't get much fun down here.",
       "tagged": "[sympathetically] Well, they probably don't get much fun down here.",
       "czSec": 4.18,
-      "note": "Czech: narrow (z -1.2), loud: sympathetic"
+      "note": "Czech: narrow (z -1.2), loud: sympathetic",
+      "gainDb": 0.5
     },
     "kor-v-vali": {
       "speaker": "big",
@@ -191,7 +193,8 @@
       "text": "Not bad for an octopus...",
       "tagged": "[grudgingly] Not bad for an octopus...",
       "czSec": 2.3,
-      "note": "Czech: high (z +2.2), trailing off: grudging praise"
+      "note": "Czech: high (z +2.2), trailing off: grudging praise",
+      "gainDb": 0.5
     },
     "kor-m-jinou": {
       "speaker": "small",
@@ -215,7 +218,8 @@
       "text": "I'm getting sick of it...",
       "tagged": "[fed up] I'm getting sick of it...",
       "czSec": 1.81,
-      "note": "Czech: low, trailing off: fed up"
+      "note": "Czech: low, trailing off: fed up",
+      "gainDb": 0.5
     },
     "kor-v-lezekrkem": {
       "speaker": "big",
@@ -223,7 +227,8 @@
       "text": "I'm sick and tired of it...",
       "tagged": "[wearily] I'm sick and tired of it...",
       "czSec": 2.14,
-      "note": "Czech: slow (z -1.2), trailing off: weary"
+      "note": "Czech: slow (z -1.2), trailing off: weary",
+      "gainDb": 1
     },
     "kor-v-kostice": {
       "speaker": "big",
@@ -256,7 +261,7 @@
       "tagged": "[disappointed] That's not what I had in mind...",
       "czSec": 1.43,
       "note": "Czech: quick, trailing off: disappointed",
-      "gainDb": 5
+      "gainDb": 6
     },
     "kor-m-tudiru": {
       "speaker": "small",

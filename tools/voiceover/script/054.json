@@ -8,7 +8,8 @@
       "text": "I think we can learn something about interstellar propulsion here.",
       "tagged": "[hopefully] I think we can learn something about interstellar propulsion here.",
       "czSec": 5.36,
-      "note": "Czech: even, quick: hopeful"
+      "note": "Czech: even, quick: hopeful",
+      "gainDb": 1
     },
     "mot-v-konvencni": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "So. We found the engine. We could say that part of our mission is complete.",
       "tagged": "[satisfied] So. We found the engine. We could say that part of our mission is complete.",
       "czSec": 6.15,
-      "note": "Czech: low (z -1), a pause after 'So': satisfied"
+      "note": "Czech: low (z -1), a pause after 'So': satisfied",
+      "gainDb": 0.5
     },
     "mot-v-zavery": {
       "speaker": "big",
@@ -41,7 +43,7 @@
       "tagged": "[wistfully] It's a shame none of these technical marvels around us work anymore.",
       "czSec": 4.71,
       "note": "Czech: low (z -1), quick: wistful",
-      "gainDb": 3
+      "gainDb": 4
     },
     "mot-m-akce1": {
       "speaker": "small",
@@ -50,7 +52,7 @@
       "tagged": "[longingly] I'd like to see some of these extraterrestrial gizmos in action.",
       "czSec": 3.99,
       "note": "Czech: quiet, quick (z +1.1): longing",
-      "gainDb": 2
+      "gainDb": 3
     },
     "mot-m-akce2": {
       "speaker": "small",
@@ -59,7 +61,7 @@
       "tagged": "[curiously] I wonder if this engine could work under water.",
       "czSec": 4.39,
       "note": "Czech: quiet, quick: curious",
-      "gainDb": 2
+      "gainDb": 3
     },
     "mot-v-funkce0": {
       "speaker": "big",
@@ -67,7 +69,8 @@
       "text": "Maybe it's better for us if it doesn't work.",
       "tagged": "[warily] Maybe it's better for us if it doesn't work.",
       "czSec": 3.53,
-      "note": "Czech: even, quick: wary"
+      "note": "Czech: even, quick: wary",
+      "gainDb": 1
     },
     "mot-v-funkce1": {
       "speaker": "big",
@@ -148,7 +151,7 @@
       "tagged": "[relieved] Finally.",
       "czSec": 1.32,
       "note": "The small fish switched it off. Czech: low (z -1.2), flat (z -1.6), very quiet (z -1.9): a relieved breath",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "mot-v-konecne1": {
       "speaker": "big",
@@ -157,7 +160,7 @@
       "tagged": "[quietly] What a relief.",
       "czSec": 1.99,
       "note": "Czech: low (z -1.5), quiet: quiet relief",
-      "gainDb": 6
+      "gainDb": 7.5
     },
     "mot-v-zvuky0": {
       "speaker": "big",
@@ -181,7 +184,8 @@
       "text": "How can I turn it off?!",
       "tagged": "[panicking] How can I turn it off?!",
       "czSec": 2.86,
-      "note": "Czech: high (z +1.8), loud (z +1.6): panicking"
+      "note": "Czech: high (z +1.8), loud (z +1.6): panicking",
+      "gainDb": -3
     },
     "mot-m-nemuzu1": {
       "speaker": "small",
@@ -189,7 +193,8 @@
       "text": "I can't turn it off!",
       "tagged": "[desperately] I can't turn it off!",
       "czSec": 2.73,
-      "note": "Czech: high (z +1.7), loud (z +1.1): desperate"
+      "note": "Czech: high (z +1.7), loud (z +1.1): desperate",
+      "gainDb": -2
     },
     "mot-m-konecne0": {
       "speaker": "small",
@@ -198,7 +203,7 @@
       "tagged": "[relieved] Thanks.",
       "czSec": 1.6,
       "note": "The big fish switched it off. Czech: quiet (z -1.1), very slow (z -1.5): relieved",
-      "gainDb": 4
+      "gainDb": 6
     },
     "mot-m-konecne1": {
       "speaker": "small",
@@ -207,7 +212,7 @@
       "tagged": "[quietly] Finally.",
       "czSec": 1.37,
       "note": "Czech: very quiet (z -2.3): quiet relief",
-      "gainDb": 8
+      "gainDb": 11
     },
     "mot-v-znovu0": {
       "speaker": "big",
@@ -215,7 +220,8 @@
       "text": "I'm afraid we'll have to turn it on again.",
       "tagged": "[reluctantly] I'm afraid we'll have to turn it on again.",
       "czSec": 3.32,
-      "note": "After the engine ran. Czech: even, quick: reluctant"
+      "note": "After the engine ran. Czech: even, quick: reluctant",
+      "gainDb": 1
     }
   },
   "scenes": [

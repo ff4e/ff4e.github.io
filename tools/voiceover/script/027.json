@@ -32,7 +32,8 @@
       "text": "See, you're out now.",
       "tagged": "[pleased] See, you're out now.",
       "czSec": 2.96,
-      "note": "Czech: slow (z -1.9), a wide range, short pause: pleased"
+      "note": "Czech: slow (z -1.9), a wide range, short pause: pleased",
+      "gainDb": 0.5
     },
     "sec-m-ven1": {
       "speaker": "small",
@@ -40,7 +41,8 @@
       "text": "So, we are together again.",
       "tagged": "[warmly] So, we are together again.",
       "czSec": 2.64,
-      "note": "Czech: low (z -1.2), quietest (z -2.6), a wide range: warm"
+      "note": "Czech: low (z -1.2), quietest (z -2.6), a wide range: warm",
+      "gainDb": 0.5
     },
     "sec-v-zavreny": {
       "speaker": "big",
@@ -66,7 +68,7 @@
       "czSec": 3.45,
       "note": "Czech: low for her, average: suspicious. Fix round 1: the model added \"a\" before \"little\" in 3 of 3 takes (the FFT leaves it out); a pause and LITTLE in capitals, as for room 25's \"of... WALL\"",
       "unchecked": "Whisper adds an \"a\" before \"little bit\" that the fix-round takes do not say: cut after the pause, the same takes are heard as \"Little bit strange?\"",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "sec-v-ktery": {
       "speaker": "big",
@@ -98,7 +100,8 @@
       "text": "I think it's normal.",
       "tagged": "[unconcerned] I think it's normal.",
       "czSec": 2.22,
-      "note": "Czech: average: unconcerned"
+      "note": "Czech: average: unconcerned",
+      "gainDb": 0.5
     },
     "sec-v-normalni1": {
       "speaker": "big",
@@ -122,7 +125,8 @@
       "text": "This city looks suspiciously well preserved...",
       "tagged": "[suspiciously] This city looks suspiciously well preserved...",
       "czSec": 3.32,
-      "note": "Czech: a wider range: suspicious"
+      "note": "Czech: a wider range: suspicious",
+      "gainDb": 1
     },
     "sec-v-pocit": {
       "speaker": "big",
@@ -130,7 +134,8 @@
       "text": "I have a feeling that we're missing something.",
       "tagged": "[uneasily] I have a feeling that we're missing something.",
       "czSec": 3.04,
-      "note": "Czech: loud (z +1): uneasy"
+      "note": "Czech: loud (z +1): uneasy",
+      "gainDb": 2.5
     },
     "sec-m-pocity": {
       "speaker": "small",
@@ -146,7 +151,8 @@
       "text": "No, wait, watch all these crabs for a moment... look into their eyes...",
       "tagged": "[intently] No, wait, watch all these crabs for a moment... look into their eyes...",
       "czSec": 6.04,
-      "note": "Czech: fast, two pauses: intent"
+      "note": "Czech: fast, two pauses: intent",
+      "gainDb": 0.5
     },
     "sec-v-oci": {
       "speaker": "big",
@@ -170,7 +176,8 @@
       "text": "That statue has never stayed silent for so long.",
       "tagged": "[puzzled] That statue has never stayed silent for so long.",
       "czSec": 3.78,
-      "note": "Czech: low (z -1.2), fast (z +1.4): puzzled"
+      "note": "Czech: low (z -1.2), fast (z +1.4): puzzled",
+      "gainDb": 1
     },
     "sec-m-situace": {
       "speaker": "small",
@@ -178,7 +185,8 @@
       "text": "I think it's only waiting for the best opportunity.",
       "tagged": "[darkly] I think it's only waiting for the best opportunity.",
       "czSec": 3.25,
-      "note": "Czech: low (z -1.5), narrow (z -1.4): dark"
+      "note": "Czech: low (z -1.5), narrow (z -1.4): dark",
+      "gainDb": 1
     }
   },
   "scenes": [

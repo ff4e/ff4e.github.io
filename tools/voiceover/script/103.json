@@ -8,7 +8,7 @@
       "text": "I don't believe we can make it...",
       "tagged": "[gloomily] I don't believe we can make it...",
       "czSec": 2.05,
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "ob-m-nedosataneme": {
       "speaker": "small",
@@ -16,21 +16,23 @@
       "text": "We aren't going to get out of here.",
       "tagged": "[despairing] We aren't going to get out of here.",
       "czSec": 2.65,
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "ob-m-naveky": {
       "speaker": "small",
       "cz": "Jsme tu na věky zavření.",
       "text": "We are stuck here forever.",
       "tagged": "[wailing] We are stuck here forever.",
-      "czSec": 2.08
+      "czSec": 2.08,
+      "gainDb": -2
     },
     "ob-v-jit0": {
       "speaker": "big",
       "cz": "Musí to nějak jít.",
       "text": "There must be a way out.",
       "tagged": "[calmly] There must be a way out.",
-      "czSec": 1.73
+      "czSec": 1.73,
+      "gainDb": 1
     },
     "ob-v-jit1": {
       "speaker": "big",
@@ -51,7 +53,8 @@
       "cz": "Jen klid.",
       "text": "Take it easy.",
       "tagged": "[calmly] Take it easy.",
-      "czSec": 1.32
+      "czSec": 1.32,
+      "gainDb": 0.5
     },
     "ob-v-neobvykle": {
       "speaker": "big",
@@ -59,14 +62,15 @@
       "text": "There is something strange about it...",
       "tagged": "[thoughtfully] There is something strange about it...",
       "czSec": 2.37,
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "ob-m-teorie": {
       "speaker": "small",
       "cz": "Nepokoušej se zase rozvíjet ty svoje teorie.",
       "text": "Just spare me your theories, please.",
       "tagged": "[wearily] Just spare me your theories, please.",
-      "czSec": 3.18
+      "czSec": 3.18,
+      "gainDb": 0.5
     },
     "ob-v-mamto": {
       "speaker": "big",
@@ -81,28 +85,32 @@
       "text": "Go on!",
       "tagged": "[ironically] Go on!",
       "czSec": 1.17,
-      "note": "2026-12-18 studio: tags \"[eagerly] Go on!\" -> \"[ironically] Go on!\""
+      "note": "2026-12-18 studio: tags \"[eagerly] Go on!\" -> \"[ironically] Go on!\"",
+      "gainDb": -2
     },
     "ob-v-napad": {
       "speaker": "big",
       "cz": "Ale ne, byl to jen takový nápad...",
       "text": "Never mind. It was just an idea...",
       "tagged": "[deflated] Never mind. It was just an idea...",
-      "czSec": 3.69
+      "czSec": 3.69,
+      "gainDb": 1.5
     },
     "ob-v-vyzkousej": {
       "speaker": "big",
       "cz": "Co kdybychom vyzkoušeli támhle...",
       "text": "What if we try that...",
       "tagged": "[thoughtfully] What if we try that...",
-      "czSec": 2.53
+      "czSec": 2.53,
+      "gainDb": 1.5
     },
     "ob-m-co": {
       "speaker": "small",
       "cz": "Co?",
       "text": "What?",
       "tagged": "[puzzled] What?",
-      "czSec": 0.99
+      "czSec": 0.99,
+      "gainDb": 1.5
     },
     "ob-v-alenic": {
       "speaker": "big",
@@ -117,14 +125,15 @@
       "text": "Not again.",
       "tagged": "[sighs] Not again.",
       "czSec": 1.52,
-      "gainDb": 3
+      "gainDb": 5
     },
     "ob-v-nebavi": {
       "speaker": "big",
       "cz": "Už mě to nebaví.",
       "text": "I'm tired of it.",
       "tagged": "[bored] I'm tired of it.",
-      "czSec": 1.76
+      "czSec": 1.76,
+      "gainDb": 0.5
     },
     "ob-v-hrej": {
       "speaker": "big",
@@ -146,7 +155,7 @@
       "text": "Shhh, don't disturb the player. They're thinking again...",
       "tagged": "[whispering] Shhh, don't disturb the player. They're thinking again...",
       "czSec": 3.25,
-      "gainDb": 5
+      "gainDb": 6.5
     },
     "ob-m-hlavu": {
       "speaker": "small",
@@ -154,14 +163,15 @@
       "text": "Keep calm.",
       "tagged": "[soothingly] Keep calm.",
       "czSec": 1.79,
-      "gainDb": 3
+      "gainDb": 4
     },
     "ob-m-klid": {
       "speaker": "small",
       "cz": "Jen klid.",
       "text": "Take it easy.",
       "tagged": "[soothingly] Take it easy.",
-      "czSec": 1.35
+      "czSec": 1.35,
+      "gainDb": 0.5
     },
     "ob-m-jesteneco": {
       "speaker": "small",
@@ -175,7 +185,8 @@
       "cz": "Proč se nic neděje?",
       "text": "Why aren't we doing anything?",
       "tagged": "[bored] Why aren't we doing anything?",
-      "czSec": 1.57
+      "czSec": 1.57,
+      "gainDb": 0.5
     },
     "ob-m-proc": {
       "speaker": "small",
@@ -197,7 +208,7 @@
       "text": "Don't interrupt. The player is thinking again...",
       "tagged": "[whispering] Don't interrupt. The player is thinking again...",
       "czSec": 2.83,
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "ob-m-jetam": {
       "speaker": "small",
@@ -205,7 +216,7 @@
       "text": "Is the player there at all?",
       "tagged": "[suspiciously] Is the player there at all?",
       "czSec": 1.82,
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "ob-v-leskne": {
       "speaker": "big",
@@ -248,7 +259,8 @@
       "cz": "My jsme jen mysleli, jestli jsi na nás nezapomněl.",
       "text": "We were just afraid that you might have forgotten about us.",
       "tagged": "[innocently] We were just afraid that you might have forgotten about us.",
-      "czSec": 3.51
+      "czSec": 3.51,
+      "gainDb": 0.5
     },
     "ob-v-nehybes": {
       "speaker": "big",
@@ -283,7 +295,8 @@
       "cz": "Těžký, co?",
       "text": "Difficult, isn't it?",
       "tagged": "[teasing] Difficult, isn't it?",
-      "czSec": 1.53
+      "czSec": 1.53,
+      "gainDb": 1
     },
     "ob-v-jidlo": {
       "speaker": "big",
@@ -326,14 +339,16 @@
       "cz": "Co myslíš, jak jsou na tom ostatní?",
       "text": "How do you think the others are faring?",
       "tagged": "[musing] How do you think the others are faring?",
-      "czSec": 2.62
+      "czSec": 2.62,
+      "gainDb": 0.5
     },
     "ob-m-kdo": {
       "speaker": "small",
       "cz": "To jako kdo?",
       "text": "What others?",
       "tagged": "[puzzled] What others?",
-      "czSec": 1.43
+      "czSec": 1.43,
+      "gainDb": 1
     },
     "ob-v-kdoresi": {
       "speaker": "big",
@@ -348,7 +363,7 @@
       "text": "It's very likely.",
       "tagged": "[gloomily] It's very likely.",
       "czSec": 2.04,
-      "gainDb": 3
+      "gainDb": 5
     },
     "ob-m-ach": {
       "speaker": "small",
@@ -356,7 +371,7 @@
       "text": "Oh, dear.",
       "tagged": "[sighs] Oh, dear.",
       "czSec": 1.61,
-      "gainDb": 6
+      "gainDb": 8
     },
     "ob-v-copak": {
       "speaker": "big",
@@ -364,7 +379,7 @@
       "text": "What happened?",
       "tagged": "[gently] What happened?",
       "czSec": 1.16,
-      "gainDb": 3
+      "gainDb": 4
     },
     "ob-m-lito": {
       "speaker": "small",
@@ -372,7 +387,7 @@
       "text": "I just feel so sorry...",
       "tagged": "[sadly] I just feel so sorry...",
       "czSec": 2.38,
-      "gainDb": 7
+      "gainDb": 8.5
     },
     "ob-v-colito": {
       "speaker": "big",
@@ -387,7 +402,8 @@
       "text": "Sorry for everything.",
       "tagged": "[dramatically] Sorry for everything.",
       "czSec": 2.57,
-      "note": "2026-12-18 studio: tags \"[dramatically] Sorry for everything.\" -> \"[sadly] Sorry for everything.\" | 2026-12-18 studio: tags \"[sadly] Sorry for everything.\" -> \"[dramatically] Sorry for everything.\""
+      "note": "2026-12-18 studio: tags \"[dramatically] Sorry for everything.\" -> \"[sadly] Sorry for everything.\" | 2026-12-18 studio: tags \"[sadly] Sorry for everything.\" -> \"[dramatically] Sorry for everything.\"",
+      "gainDb": 0.5
     },
     "ob-v-covsechno": {
       "speaker": "big",
@@ -401,7 +417,8 @@
       "cz": "Úplně všechno! A vůbec, starej se o sebe!",
       "text": "Absolutely everything! And anyway, mind your own business!",
       "tagged": "[snapping] Absolutely everything! And anyway, mind your own business!",
-      "czSec": 3.09
+      "czSec": 3.09,
+      "gainDb": -1
     }
   },
   "scenes": [

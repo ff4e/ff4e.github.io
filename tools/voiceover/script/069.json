@@ -16,7 +16,8 @@
       "text": "What do you have up there?",
       "tagged": "[curiously] What do you have up there?",
       "czSec": 2.08,
-      "note": "Czech: narrow (z -1.2): curious"
+      "note": "Czech: narrow (z -1.2): curious",
+      "gainDb": 0.5
     },
     "pz-v-klice1": {
       "speaker": "big",
@@ -48,7 +49,8 @@
       "text": "What's down there?",
       "tagged": "[curiously] What's down there?",
       "czSec": 2.01,
-      "note": "Czech: high (z +1.1), narrow (z -1.1), slow: curious"
+      "note": "Czech: high (z +1.1), narrow (z -1.1), slow: curious",
+      "gainDb": 0.5
     },
     "pz-m-spoje1": {
       "speaker": "small",
@@ -64,7 +66,8 @@
       "text": "There are some integrated circuits here.",
       "tagged": "[interested] There are some integrated circuits here.",
       "czSec": 3.11,
-      "note": "Czech: high (z +1.2), loud (z +1.3): interested"
+      "note": "Czech: high (z +1.2), loud (z +1.3): interested",
+      "gainDb": 1
     },
     "pz-m-spoje3": {
       "speaker": "small",
@@ -72,7 +75,8 @@
       "text": "I am surrounded by electronics here.",
       "tagged": "[uneasily] I am surrounded by electronics here.",
       "czSec": 2.61,
-      "note": "Czech: very wide (z +1.8): uneasy"
+      "note": "Czech: very wide (z +1.8): uneasy",
+      "gainDb": 1
     },
     "pz-m-pocitace": {
       "speaker": "small",
@@ -80,7 +84,8 @@
       "text": "Computers. They've always fascinated me. But now I'm sick of them.",
       "tagged": "[wearily] Computers. They've always fascinated me. But now I'm sick of them.",
       "czSec": 6.73,
-      "note": "Czech: two pauses: weary"
+      "note": "Czech: two pauses: weary",
+      "gainDb": 0.5
     },
     "pz-x-pocitac": {
       "speaker": "grumpy-computer",
@@ -96,7 +101,8 @@
       "text": "Hey, how is it down there? It's quite boring here.",
       "tagged": "[bored] Hey, how is it down there? It's quite boring here.",
       "czSec": 4.39,
-      "note": "While she does all the moving. Czech: high, wide (z +1.1), slow (z -1.2): bored"
+      "note": "While she does all the moving. Czech: high, wide (z +1.1), slow (z -1.2): bored",
+      "gainDb": 1
     },
     "pz-m-nech": {
       "speaker": "small",
@@ -112,7 +118,8 @@
       "text": "Get out!",
       "tagged": "[impatiently] Get out!",
       "czSec": 1.27,
-      "note": "Czech: slow, no measurable pitch: impatient"
+      "note": "Czech: slow, no measurable pitch: impatient",
+      "gainDb": -2
     },
     "pz-v-dat": {
       "speaker": "big",
@@ -121,7 +128,7 @@
       "tagged": "[thoughtfully] We have to put these keys somewhere.",
       "czSec": 2.56,
       "note": "Czech: narrow (z -1.1), very quiet (z -2.2): thinking aloud",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "pz-m-nepasuje": {
       "speaker": "small",
@@ -129,7 +136,8 @@
       "text": "It doesn't seem to fit.",
       "tagged": "[frustrated] It doesn't seem to fit.",
       "czSec": 1.86,
-      "note": "A key dropped into the wrong place. Czech: quick (z +1.1): frustrated"
+      "note": "A key dropped into the wrong place. Czech: quick (z +1.1): frustrated",
+      "gainDb": 1
     }
   },
   "scenes": [

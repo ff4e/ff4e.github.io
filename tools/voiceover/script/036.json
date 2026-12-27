@@ -8,7 +8,8 @@
       "text": "It is lovely here.",
       "tagged": "[delighted] It is lovely here.",
       "czSec": 2.4,
-      "note": "Czech: low, loud (z +2.4), slow: delighted"
+      "note": "Czech: low, loud (z +2.4), slow: delighted",
+      "gainDb": 0.5
     },
     "jed-m-perly0": {
       "speaker": "small",
@@ -82,7 +83,7 @@
       "tagged": "[sweetly] I need one more pearl.",
       "czSec": 2.67,
       "note": "Czech: a very wide range (z +1.9): asking sweetly",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "jed-x-nedam": {
       "speaker": "pearl-clam",
@@ -106,7 +107,8 @@
       "text": "My dearest friend, couldn't you possibly lend me just one little pearl?",
       "tagged": "[ingratiatingly] My dearest friend, couldn't you possibly lend me just one little pearl?",
       "czSec": 6.18,
-      "note": "Czech: long, a short pause: laying the flattery on"
+      "note": "Czech: long, a short pause: laying the flattery on",
+      "gainDb": 1.5
     },
     "jed-m-trubka": {
       "speaker": "small",
@@ -115,7 +117,7 @@
       "tagged": "[thoughtfully] I wonder if it wouldn't be easier to shorten that steel pipe.",
       "czSec": 3.78,
       "note": "Czech: low (z -1.2), quick (z +1.9): thinking aloud",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "jed-v-ocet": {
       "speaker": "big",
@@ -123,7 +125,8 @@
       "text": "Cleopatra is rumored to have dissolved pearls in vinegar.",
       "tagged": "[knowingly] Cleopatra is rumored to have dissolved pearls in vinegar.",
       "czSec": 3.32,
-      "note": "Czech: high for him (z +1.1), loud (z +1.3): a learned aside"
+      "note": "Czech: high for him (z +1.1), loud (z +1.3): a learned aside",
+      "gainDb": 1.5
     },
     "jed-m-moc": {
       "speaker": "small",
@@ -131,7 +134,8 @@
       "text": "Do you think we have too many of them?",
       "tagged": "[suspiciously] Do you think we have too many of them?",
       "czSec": 3.13,
-      "note": "Czech: low, slow: suspicious"
+      "note": "Czech: low, slow: suspicious",
+      "gainDb": 1
     },
     "jed-v-vzdelat": {
       "speaker": "big",
@@ -155,7 +159,8 @@
       "text": "You haven't got a spare marble in your pocket, have you?",
       "tagged": "[dryly] You haven't got a spare marble in your pocket, have you?",
       "czSec": 5.05,
-      "note": "Czech: low (z -1), very narrow (z -1.3): dry"
+      "note": "Czech: low (z -1), very narrow (z -1.3): dry",
+      "gainDb": 1.5
     }
   },
   "scenes": [
