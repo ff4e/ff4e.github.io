@@ -8,7 +8,8 @@
       "text": "Look. Another energy source.",
       "tagged": "[pleased] Look. Another energy source.",
       "czSec": 2.81,
-      "note": "Czech: high (z +1.3), wide (z +1.4), slow (z -1.6): pleased"
+      "note": "Czech: high (z +1.3), wide (z +1.4), slow (z -1.6): pleased",
+      "gainDb": 0.5
     },
     "pap-m-magnet": {
       "speaker": "small",
@@ -33,7 +34,7 @@
       "tagged": "[curiously] This is a very strange object.",
       "czSec": 2.33,
       "note": "Czech: even: curious",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pap-v-prekvapeni": {
       "speaker": "big",
@@ -74,7 +75,7 @@
       "tagged": "[resigned] Never mind.",
       "czSec": 1.31,
       "note": "Czech: quiet (z -1.4), slow: resigned",
-      "gainDb": 4
+      "gainDb": 5
     },
     "pap-v-divny": {
       "speaker": "big",
@@ -82,7 +83,8 @@
       "text": "This is a strange radio.",
       "tagged": "[flatly] This is a strange radio.",
       "czSec": 2.11,
-      "note": "Czech: low, narrow (z -1): flat"
+      "note": "Czech: low, narrow (z -1): flat",
+      "gainDb": 0.5
     },
     "pap-m-coje": {
       "speaker": "small",
@@ -91,7 +93,7 @@
       "tagged": "[wondering] What have we here?",
       "czSec": 1.65,
       "note": "Near the gun. Czech: wide (z +1.3), very quiet (z -1.7), slow (z -1.5): wondering",
-      "gainDb": 1
+      "gainDb": 2
     },
     "pap-m-pistole": {
       "speaker": "small",
@@ -99,7 +101,8 @@
       "text": "It looks like a pistol to me.",
       "tagged": "[intrigued] It looks like a pistol to me.",
       "czSec": 2.04,
-      "note": "Czech: high, wide (z +1.3): intrigued"
+      "note": "Czech: high, wide (z +1.3): intrigued",
+      "gainDb": 1
     },
     "pap-v-laserova": {
       "speaker": "big",
@@ -115,7 +118,8 @@
       "text": "It doesn't matter. We don't need it.",
       "tagged": "[dismissively] It doesn't matter. We don't need it.",
       "czSec": 2.69,
-      "note": "Czech: quick (z +1): dismissive"
+      "note": "Czech: quick (z +1): dismissive",
+      "gainDb": 0.5
     },
     "pap-v-nemir": {
       "speaker": "big",
@@ -140,7 +144,7 @@
       "tagged": "[uneasily] There are too many steel structures here.",
       "czSec": 3.02,
       "note": "Czech: very wide (z +2.1), quiet: uneasy",
-      "gainDb": 3
+      "gainDb": 4
     },
     "pap-v-vufu": {
       "speaker": "big",
@@ -165,7 +169,7 @@
       "tagged": "[disappointed] No, I can't move it.",
       "czSec": 2.02,
       "note": "After trying. Czech: low, wide, quiet (z -1.4), slow, a pause after 'No': disappointed",
-      "gainDb": 4
+      "gainDb": 5
     },
     "pap-v-tesno": {
       "speaker": "big",
@@ -174,7 +178,7 @@
       "tagged": "[muttering] It's a bit cramped in here.",
       "czSec": 1.96,
       "note": "Czech: low (z -1.4), very quiet (z -2.1), slow: muttered",
-      "gainDb": 2
+      "gainDb": 4
     },
     "pap-m-mraz": {
       "speaker": "small",
@@ -182,7 +186,8 @@
       "text": "These magnets are giving me the creeps.",
       "tagged": "[nervously] These magnets are giving me the creeps.",
       "czSec": 2.71,
-      "note": "Czech: narrow (z -1.1), loud: nervous"
+      "note": "Czech: narrow (z -1.1), loud: nervous",
+      "gainDb": 1
     },
     "pap-v-pole": {
       "speaker": "big",

@@ -8,7 +8,8 @@
       "text": "Keep your advice to yourself.",
       "tagged": "[annoyed] Keep your advice to yourself.",
       "czSec": 3.23,
-      "note": "Czech: average, narrow: annoyed"
+      "note": "Czech: average, narrow: annoyed",
+      "gainDb": 1
     },
     "dir-m-rada1": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "We know that very well.",
       "tagged": "[impatiently] We know that very well.",
       "czSec": 2,
-      "note": "Czech: high (z +1.3), loud: impatient"
+      "note": "Czech: high (z +1.3), loud: impatient",
+      "gainDb": -1
     },
     "dir-m-rada2": {
       "speaker": "small",
@@ -25,7 +27,7 @@
       "tagged": "[muttering] Get lost.",
       "czSec": 1.52,
       "note": "Czech: low (z -1.2), quiet (z -1.8): muttered",
-      "gainDb": 7
+      "gainDb": 10
     },
     "dir-m-rada3": {
       "speaker": "small",
@@ -33,7 +35,8 @@
       "text": "My patience is running out.",
       "tagged": "[irritated] My patience is running out.",
       "czSec": 2.38,
-      "note": "Czech: fast (z +1.5), a wide range: irritated"
+      "note": "Czech: fast (z +1.5), a wide range: irritated",
+      "gainDb": -2
     },
     "dir-m-rada4": {
       "speaker": "small",
@@ -50,7 +53,8 @@
       "text": "Ignore it, let it talk.",
       "tagged": "[calmly] Ignore it, let it talk.",
       "czSec": 3.01,
-      "note": "Czech: quiet (z -1.8), slow: calm"
+      "note": "Czech: quiet (z -1.8), slow: calm",
+      "gainDb": 0.5
     },
     "dir-v-rada1": {
       "speaker": "big",
@@ -66,7 +70,8 @@
       "text": "Great advice, as always.",
       "tagged": "[dryly] Great advice, as always.",
       "czSec": 2.61,
-      "note": "Czech: fast (z +1.5), loud: dry sarcasm"
+      "note": "Czech: fast (z +1.5), loud: dry sarcasm",
+      "gainDb": 1
     },
     "dir-v-rada3": {
       "speaker": "big",
@@ -74,7 +79,8 @@
       "text": "Too bad I have no ears. I would plug them.",
       "tagged": "[sighs] Too bad I have no ears. I would plug them.",
       "czSec": 3.89,
-      "note": "Czech: average: a weary sigh"
+      "note": "Czech: average: a weary sigh",
+      "gainDb": 1
     },
     "dir-v-rada4": {
       "speaker": "big",
@@ -122,7 +128,8 @@
       "text": "Sorry to interrupt, but what if you",
       "tagged": "[proclaiming politely, slowly, savoring every word] Sorry to interrupt, but what if you",
       "czSec": 5.6,
-      "note": "Czech: slow, two short pauses: polite | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
+      "note": "Czech: slow, two short pauses: polite | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word.",
+      "gainDb": 1
     },
     "dir-hs-konec0": {
       "speaker": "city-ruler",
@@ -186,7 +193,8 @@
       "text": "think really hard about it.",
       "tagged": "[proclaiming, slowly, savoring every word] think really hard about it.",
       "czSec": 4.19,
-      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word."
+      "note": "Czech: quiet, brisk: untagged: it continues the uvod line's sentence | 2026-12-05: user: \"spoken like speaker that speaks to the crowd in the ancient town without any amplifier\" — orator delivery. | 2026-12-05: user: \"Maybe the voice should slow down and savor every word\" — slowly, savoring every word.",
+      "gainDb": 2
     },
     "dir-hs-konec8": {
       "speaker": "city-ruler",

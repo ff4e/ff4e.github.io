@@ -24,7 +24,8 @@
       "text": "Whose ship was she? Maybe she served under Admiral Nelson... or Captain Hornblower.",
       "tagged": "[dreamily] Whose ship was she? Maybe she served under Admiral Nelson... or Captain Hornblower.",
       "czSec": 7.15,
-      "note": "Czech: high-ish, pauses before each name: dreamy"
+      "note": "Czech: high-ish, pauses before each name: dreamy",
+      "gainDb": 1.5
     },
     "del-v-splet": {
       "speaker": "big",
@@ -40,7 +41,8 @@
       "text": "I have a feeling we're going to need that sword.",
       "tagged": "[thoughtfully] I have a feeling we're going to need that sword.",
       "czSec": 3.66,
-      "note": "Czech: even: a thoughtful hunch"
+      "note": "Czech: even: a thoughtful hunch",
+      "gainDb": 1
     },
     "del-m-tus": {
       "speaker": "small",
@@ -56,7 +58,8 @@
       "text": "That was a little too simple, wasn't it?",
       "tagged": "[suspiciously] That was a little too simple, wasn't it?",
       "czSec": 2.25,
-      "note": "Czech: even: suspicious"
+      "note": "Czech: even: suspicious",
+      "gainDb": 1
     },
     "del-m-jedn1": {
       "speaker": "small",
@@ -64,7 +67,8 @@
       "text": "Could it possibly be so simple?",
       "tagged": "[incredulously] Could it possibly be so simple?",
       "czSec": 2.15,
-      "note": "Czech: high (z +1.7), wide (z +1.6), quick: incredulous"
+      "note": "Czech: high (z +1.7), wide (z +1.6), quick: incredulous",
+      "gainDb": 0.5
     },
     "del-m-jedn2": {
       "speaker": "small",
@@ -72,7 +76,8 @@
       "text": "The authors must have made a mistake.",
       "tagged": "[wryly] The authors must have made a mistake.",
       "czSec": 2.16,
-      "note": "Czech: quick, narrow: wry"
+      "note": "Czech: quick, narrow: wry",
+      "gainDb": 0.5
     }
   },
   "scenes": [

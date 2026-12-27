@@ -24,7 +24,8 @@
       "text": "This way looks blocked.",
       "tagged": "[dryly] This way looks blocked.",
       "czSec": 2.18,
-      "note": "Czech: low (z -1.6), average otherwise: a dry aside"
+      "note": "Czech: low (z -1.6), average otherwise: a dry aside",
+      "gainDb": 1
     },
     "uts-v-sam": {
       "speaker": "big",
@@ -41,7 +42,7 @@
       "tagged": "[annoyed with herself] I probably should have lifted that shell first.",
       "czSec": 3.05,
       "note": "Czech: wide range (27 st, z +1.6), loud (z +1.9): annoyed at her own mistake",
-      "gainDb": 2
+      "gainDb": 3
     },
     "uts-v-poradi": {
       "speaker": "big",
@@ -57,7 +58,8 @@
       "text": "A mattress. The best thing you can get under water.",
       "tagged": "[wryly] A mattress. The best thing you can get under water.",
       "czSec": 4.16,
-      "note": "Czech: low (z -1.2), quiet (z -1.4), wide range, pause after \"Matrace\": a wry advert-style quip"
+      "note": "Czech: low (z -1.2), quiet (z -1.4), wide range, pause after \"Matrace\": a wry advert-style quip",
+      "gainDb": 1
     },
     "uts-m-snek": {
       "speaker": "small",
@@ -74,7 +76,7 @@
       "tagged": "[ruefully] It will be difficult to pick up that snail from there.",
       "czSec": 2.82,
       "note": "Czech: narrow (z -1.1), quiet, fast: a rueful aside",
-      "gainDb": 2
+      "gainDb": 3
     },
     "uts-v-konecne": {
       "speaker": "big",
@@ -82,7 +84,8 @@
       "text": "Finally, it's there.",
       "tagged": "[with relief] Finally, it's there.",
       "czSec": 1.85,
-      "note": "Czech: low, wide range (z +1.8), slowest (rate z -2.2): a drawn-out, relieved \"finally\""
+      "note": "Czech: low, wide range (z +1.8), slowest (rate z -2.2): a drawn-out, relieved \"finally\"",
+      "gainDb": 0.5
     },
     "uts-m-chudak": {
       "speaker": "small",
@@ -91,7 +94,7 @@
       "tagged": "[sympathetically] The poor snail...",
       "czSec": 2.1,
       "note": "Czech: very high (z +2.1), loud, slow (rate z -1.9): pitying",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "uts-v-koraly": {
       "speaker": "big",
@@ -131,7 +134,8 @@
       "text": "Coral turtles, for example.",
       "tagged": "[slyly] Coral turtles, for example.",
       "czSec": 2.29,
-      "note": "Czech: low (z -1.4), slightly quiet: a sly made-up example"
+      "note": "Czech: low (z -1.4), slightly quiet: a sly made-up example",
+      "gainDb": 1.5
     },
     "uts-m-batyskaf": {
       "speaker": "small",
@@ -139,7 +143,8 @@
       "text": "Besides, I have a suspicion there's a microscope in a bathyscaph.",
       "tagged": "[knowingly] Besides, I have a suspicion there's a microscope in a bathyscaph.",
       "czSec": 4.62,
-      "note": "Czech: wide range (z +1.1), a short pause: a knowing hint at a later level"
+      "note": "Czech: wide range (z +1.1), a short pause: a knowing hint at a later level",
+      "gainDb": 0.5
     }
   },
   "scenes": [

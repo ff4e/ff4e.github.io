@@ -9,7 +9,7 @@
       "tagged": "What's that strange-looking ship?",
       "czSec": 1.97,
       "note": "Czech: narrow range (z -1.4), plain question: no tag",
-      "gainDb": 2
+      "gainDb": 3
     },
     "let-v-vrak0": {
       "speaker": "big",
@@ -41,7 +41,8 @@
       "text": "Can you see that eye? The silent witness to the tragedy... Somebody trusted this airplane - and the glass eye is all that's left of him.",
       "tagged": "[solemnly] Can you see that eye? The silent witness to the tragedy... Somebody trusted this airplane - and the glass eye is all that's left of him.",
       "czSec": 9.06,
-      "note": "Czech: low (z -1.2), quiet, narrow range, two pauses: mock-solemn"
+      "note": "Czech: low (z -1.2), quiet, narrow range, two pauses: mock-solemn",
+      "gainDb": 0.5
     },
     "let-m-oko": {
       "speaker": "small",
@@ -49,7 +50,8 @@
       "text": "This is not a glass eye but a gyroscope. At least in this level.",
       "tagged": "[unimpressed] This is not a glass eye but a gyroscope. At least in this level.",
       "czSec": 5.83,
-      "note": "Czech: loud (z +1.4), fast, a long pause before the last sentence: deflating his melodrama"
+      "note": "Czech: loud (z +1.4), fast, a long pause before the last sentence: deflating his melodrama",
+      "gainDb": 0.5
     },
     "let-m-sedadlo": {
       "speaker": "small",
@@ -58,7 +60,7 @@
       "tagged": "[puzzled] Seats. Why are there so many seats here?",
       "czSec": 3.72,
       "note": "Czech: high (z +1.4), quiet, a pause after Sedadla: puzzled",
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "let-v-budrada": {
       "speaker": "big",
@@ -66,7 +68,8 @@
       "text": "Be thankful. How else would you get out?",
       "tagged": "[dryly] Be thankful. How else would you get out?",
       "czSec": 3.84,
-      "note": "Czech: low (z -1.2), quiet, wide range (z +1.6): dry"
+      "note": "Czech: low (z -1.2), quiet, wide range (z +1.6): dry",
+      "gainDb": 0.5
     }
   },
   "scenes": [

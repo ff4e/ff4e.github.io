@@ -8,7 +8,8 @@
       "text": "So this is a level for real old-timers.",
       "tagged": "[wryly] So this is a level for real old-timers.",
       "czSec": 3.53,
-      "note": "Czech: low, wide: wry"
+      "note": "Czech: low, wide: wry",
+      "gainDb": 1
     },
     "zx-v-osmibit": {
       "speaker": "big",
@@ -16,7 +17,8 @@
       "text": "Ah, I can feel the eight-bit breath of history.",
       "tagged": "[nostalgically] Ah, I can feel the eight-bit breath of history.",
       "czSec": 4.06,
-      "note": "Czech: low, narrow (z -1.7): dreamy, nostalgic"
+      "note": "Czech: low, narrow (z -1.7): dreamy, nostalgic",
+      "gainDb": 1.5
     },
     "zx-m-pixel": {
       "speaker": "small",
@@ -25,7 +27,7 @@
       "tagged": "[wistfully] Can you see those pixel graphics all around us? I must confess I feel nostalgic.",
       "czSec": 5.22,
       "note": "Czech: quick (z +1.3), a pause: wistful",
-      "gainDb": 4
+      "gainDb": 5
     },
     "zx-v-hry": {
       "speaker": "big",
@@ -41,7 +43,8 @@
       "text": "What are you thinking about now?",
       "tagged": "[curiously] What are you thinking about now?",
       "czSec": 2.09,
-      "note": "Czech: very wide (z +1.8), quiet (z -1.3), slow (z -1.7): curious"
+      "note": "Czech: very wide (z +1.8), quiet (z -1.3), slow (z -1.7): curious",
+      "gainDb": 1
     },
     "zx-v-pamet": {
       "speaker": "big",
@@ -90,7 +93,7 @@
       "tagged": "[nostalgically] I never thought I'd be putting the jetpack together again.",
       "czSec": 4.48,
       "note": "Czech: even: nostalgic",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "zx-v-roboti": {
       "speaker": "big",
@@ -115,7 +118,7 @@
       "tagged": "[curiously] I wonder what's loading right now.",
       "czSec": 3.54,
       "note": "Czech: high (z +1.5), quick (z +1.5): curious",
-      "gainDb": 1
+      "gainDb": 2
     },
     "zx-m-ocel": {
       "speaker": "small",

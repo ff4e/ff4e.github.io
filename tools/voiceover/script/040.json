@@ -8,7 +8,8 @@
       "text": "It's quite comfortable for a dump.",
       "tagged": "[approvingly] It's quite comfortable for a dump.",
       "czSec": 3.4,
-      "note": "Czech: quiet (z -1.3), a little quick: approving, easy-going"
+      "note": "Czech: quiet (z -1.3), a little quick: approving, easy-going",
+      "gainDb": 0.5
     },
     "br-m-bydli": {
       "speaker": "small",
@@ -16,7 +17,8 @@
       "text": "Do you think anybody lives here?",
       "tagged": "[curious] Do you think anybody lives here?",
       "czSec": 2.08,
-      "note": "Czech: wide (z +1.1), quiet: curious"
+      "note": "Czech: wide (z +1.1), quiet: curious",
+      "gainDb": 1.5
     },
     "br-v-santusak": {
       "speaker": "big",
@@ -41,7 +43,7 @@
       "tagged": "[hesitantly] Did you notice that...",
       "czSec": 1.35,
       "note": "Czech: very quiet (z -2), slow, trails off: hesitant",
-      "gainDb": 4
+      "gainDb": 5.5
     },
     "br-m-vsim1": {
       "speaker": "small",
@@ -50,7 +52,7 @@
       "tagged": "[slyly] Don't you think that...",
       "czSec": 2.29,
       "note": "Czech: wide, slow, trails off: sly, leading up to a joke",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "br-m-vsim2": {
       "speaker": "small",
@@ -59,7 +61,7 @@
       "tagged": "[curiously] Isn't it strange that...",
       "czSec": 2.24,
       "note": "Czech: slow (z -1.3), trails off: curious",
-      "gainDb": 3
+      "gainDb": 4
     },
     "br-v-nerozvadet0": {
       "speaker": "big",
@@ -139,7 +141,8 @@
       "text": "Now this is real treasure.",
       "tagged": "[sarcastically] Now this is real treasure.",
       "czSec": 2.02,
-      "note": "Czech: even: sarcastic"
+      "note": "Czech: even: sarcastic",
+      "gainDb": 0.5
     },
     "br-v-nechat": {
       "speaker": "big",
@@ -148,7 +151,7 @@
       "tagged": "[regretfully] We should have left it where it was.",
       "czSec": 2.58,
       "note": "Czech: very narrow (z -1.3): regretful",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "br-m-nefunguje": {
       "speaker": "small",
@@ -157,7 +160,7 @@
       "tagged": "[glumly] And it doesn't work anyway.",
       "czSec": 1.9,
       "note": "Czech: low (z -1.9), quiet, quick: glum aside",
-      "gainDb": 3
+      "gainDb": 4
     },
     "br-m-ahoj": {
       "speaker": "small",
@@ -181,7 +184,8 @@
       "text": "I would love to try it myself.",
       "tagged": "[wistfully] I would love to try it myself.",
       "czSec": 2.07,
-      "note": "Czech: low for her, quick: wistful"
+      "note": "Czech: low for her, quick: wistful",
+      "gainDb": 1
     },
     "br-m-bavi": {
       "speaker": "small",
@@ -189,7 +193,8 @@
       "text": "He seems to be enjoying himself.",
       "tagged": "[amused] He seems to be enjoying himself.",
       "czSec": 2.6,
-      "note": "Czech: loud (z +1.6): amused"
+      "note": "Czech: loud (z +1.6): amused",
+      "gainDb": 0.5
     }
   },
   "scenes": [

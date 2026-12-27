@@ -9,7 +9,7 @@
       "tagged": "This ship must have sunk a LONG time ago.",
       "czSec": 2.39,
       "note": "Czech: low for her (z -1.1), quiet, narrow range, fast: a quiet first look. No tag, SANK in capitals and a comma after it: the FFT's grammar slip was heard as \"sink\" six times with [quietly] (Whisper follows a prompt either way, so the vowel is ambiguous)",
-      "gainDb": 1
+      "gainDb": 2
     },
     "dr1-v-urcite": {
       "speaker": "big",
@@ -33,7 +33,8 @@
       "text": "Or maybe to the great-uncle of Leif the Skillful.",
       "tagged": "[thoughtfully] Or maybe to the great-uncle of Leif the Skillful.",
       "czSec": 3.25,
-      "note": "Czech: low (z -1.3), slow (z -1.4): musing on"
+      "note": "Czech: low (z -1.3), slow (z -1.4): musing on",
+      "gainDb": 0.5
     },
     "dr1-v-harold": {
       "speaker": "big",
@@ -50,7 +51,7 @@
       "tagged": "[musing] Or possibly to the aunt of Snorr the Courageous.",
       "czSec": 3.41,
       "note": "Czech: wide range (z +1.4): musing",
-      "gainDb": 1
+      "gainDb": 2
     },
     "dr1-v-thorson": {
       "speaker": "big",
@@ -75,7 +76,7 @@
       "tagged": "[sympathetic] Look at that poor dog.",
       "czSec": 2.43,
       "note": "Czech: high (z +1.3), slowish: pitying",
-      "gainDb": 6
+      "gainDb": 7.5
     },
     "dr-m-nedycha": {
       "speaker": "small",
@@ -84,7 +85,7 @@
       "tagged": "[worried] Isn't he breathing kind of strangely?",
       "czSec": 2.14,
       "note": "Czech: wide range (z +1.4), loud: worried",
-      "gainDb": 5
+      "gainDb": 6
     },
     "dr-v-napsa": {
       "speaker": "big",
@@ -153,7 +154,7 @@
       "tagged": "[timidly] Is it over?",
       "czSec": 1.46,
       "note": "Czech: low for him, wide range: timid",
-      "gainDb": 8
+      "gainDb": 9
     },
     "dr-5-srab2": {
       "speaker": "viking-coward",
@@ -223,7 +224,7 @@
       "tagged": "[sheepishly] Can I go relieve myself, sir?",
       "czSec": 3.78,
       "note": "Czech: ~157 Hz, quiet (z -1.5), slow: sheepish",
-      "gainDb": 4
+      "gainDb": 6
     },
     "dr-1-pockej": {
       "speaker": "viking-chief",
@@ -241,7 +242,7 @@
       "tagged": "[doubtfully] Isn't this journey to Valhalla taking a bit too long?",
       "czSec": 4.11,
       "note": "Czech: ~155 Hz, wide range: doubtful",
-      "gainDb": 3
+      "gainDb": 4
     },
     "dr-1-trpelivost": {
       "speaker": "viking-chief",
@@ -295,7 +296,7 @@
       "tagged": "[gloomily] Laughing buffoons, a slobbering dog. I think I'll go drown myself.",
       "czSec": 5.88,
       "note": "Czech: low-ish, quiet: gloomy, the second time",
-      "gainDb": 3
+      "gainDb": 4
     },
     "dr-3-spravny": {
       "speaker": "viking-elder",
@@ -432,7 +433,7 @@
       "czSec": 6.5,
       "unchecked": "humming, no words",
       "note": "Czech: very slow (6.5 s), quietest (z -2): pondering the beard",
-      "gainDb": 8
+      "gainDb": 11
     },
     "dr-4-ne": {
       "speaker": "viking-youngster",

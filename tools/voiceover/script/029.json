@@ -16,7 +16,8 @@
       "text": "Would you believe it!",
       "tagged": "[amazed] Would you believe it!",
       "czSec": 1.82,
-      "note": "Czech: slow (z -2.3), loud: amazed"
+      "note": "Czech: slow (z -2.3), loud: amazed",
+      "gainDb": 0.5
     },
     "sp-v-kdoby": {
       "speaker": "big",
@@ -33,7 +34,7 @@
       "tagged": "[disapproving] Such carelessness.",
       "czSec": 1.9,
       "note": "Czech: high (z +1.8), wide range: tut-tutting",
-      "gainDb": 1
+      "gainDb": 2
     },
     "sp-v-zahynuli": {
       "speaker": "big",
@@ -50,7 +51,7 @@
       "tagged": "[wryly] Unplugged plug.",
       "czSec": 2.08,
       "note": "Czech: very wide range (z +2.2), slow: a wry pun",
-      "gainDb": 2
+      "gainDb": 3
     },
     "sp-v-trapne": {
       "speaker": "big",
@@ -58,7 +59,8 @@
       "text": "Embarrassing blunder.",
       "tagged": "[dryly] Embarrassing blunder.",
       "czSec": 1.96,
-      "note": "Czech: low (z -1.9), quiet: dry understatement"
+      "note": "Czech: low (z -1.9), quiet: dry understatement",
+      "gainDb": 1
     },
     "sp-m-costim": {
       "speaker": "small",
@@ -67,7 +69,7 @@
       "tagged": "[curious] What do we do with it now?",
       "czSec": 2,
       "note": "Czech: neutral: an honest question",
-      "gainDb": 1
+      "gainDb": 2
     },
     "sp-v-vratit0": {
       "speaker": "big",
@@ -75,7 +77,8 @@
       "text": "We can try to put it back in place.",
       "tagged": "[thoughtfully] We can try to put it back in place.",
       "czSec": 2.6,
-      "note": "Czech: a little high and quick: a suggestion"
+      "note": "Czech: a little high and quick: a suggestion",
+      "gainDb": 1
     },
     "sp-m-vratit0": {
       "speaker": "small",
@@ -107,7 +110,8 @@
       "text": "Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
       "tagged": "[skeptically] Besides, is it likely that anybody will ever come here? All that plug will get is cuttlefish droppings.",
       "czSec": 6.69,
-      "note": "Czech: low (z -1.1), narrow (z -1.3): skeptical"
+      "note": "Czech: low (z -1.1), narrow (z -1.3): skeptical",
+      "gainDb": 1
     },
     "sp-v-pocit": {
       "speaker": "big",
@@ -115,7 +119,8 @@
       "text": "We are going to feel good about it.",
       "tagged": "[calmly] We are going to feel good about it.",
       "czSec": 2,
-      "note": "Czech: low (z -1.1), narrow, quiet (z -1.5): calm"
+      "note": "Czech: low (z -1.1), narrow, quiet (z -1.5): calm",
+      "gainDb": 0.5
     },
     "sp-m-potize": {
       "speaker": "small",
@@ -141,7 +146,7 @@
       "tagged": "[relieved] I think so, too.",
       "czSec": 1.52,
       "note": "Czech: quiet (z -1.9), quick: relieved agreement",
-      "gainDb": 3
+      "gainDb": 4
     },
     "sp-v-dotoho": {
       "speaker": "big",
@@ -157,7 +162,8 @@
       "text": "What if we just leave that plug here?",
       "tagged": "[hopefully] What if we just leave that plug here?",
       "czSec": 2.61,
-      "note": "Czech: low (z -1.5), quiet (z -1.9), quick: a tempting idea"
+      "note": "Czech: low (z -1.5), quiet (z -1.9), quick: a tempting idea",
+      "gainDb": 1
     },
     "sp-v-centrala": {
       "speaker": "big",
@@ -173,7 +179,8 @@
       "text": "I'm starting not to care what the boss thinks of me.",
       "tagged": "[wearily] I'm starting not to care what the boss thinks of me.",
       "czSec": 3.53,
-      "note": "Czech: wide range: fed up, weary"
+      "note": "Czech: wide range: fed up, weary",
+      "gainDb": 0.5
     },
     "sp-m-vydrz": {
       "speaker": "small",
@@ -189,7 +196,8 @@
       "text": "That darned plug. What if we just make something up?",
       "tagged": "[irritably] That darned plug. What if we just make something up?",
       "czSec": 4.39,
-      "note": "Czech: low (z -1.2), a pause: irritated, then an idea"
+      "note": "Czech: low (z -1.2), a pause: irritated, then an idea",
+      "gainDb": 0.5
     },
     "sp-v-co": {
       "speaker": "big",
@@ -198,7 +206,7 @@
       "tagged": "[skeptically] Like what, for example?",
       "czSec": 1.83,
       "note": "Czech: high for him (z +1.4), narrow, slow: skeptical",
-      "gainDb": 2
+      "gainDb": 3
     },
     "sp-m-vymluva0": {
       "speaker": "small",
@@ -214,7 +222,8 @@
       "text": "Well, we could say that the city sank because the Arctic ice had melted.",
       "tagged": "[eagerly] Well, we could say that the city sank because the Arctic ice had melted.",
       "czSec": 4.27,
-      "note": "Czech: quick (z +1.1): eager"
+      "note": "Czech: quick (z +1.1): eager",
+      "gainDb": 0.5
     },
     "sp-m-vymluva2": {
       "speaker": "small",

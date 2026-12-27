@@ -8,7 +8,8 @@
       "text": "Somebody from Greenpeace should see this.",
       "tagged": "[dryly] Somebody from Greenpeace should see this.",
       "czSec": 2.46,
-      "note": "Czech: wide, a little loud: dry"
+      "note": "Czech: wide, a little loud: dry",
+      "gainDb": 0.5
     },
     "bar-m-videt1": {
       "speaker": "small",
@@ -17,7 +18,7 @@
       "tagged": "[wryly] Somebody from Three Mile Island should see this.",
       "czSec": 2.46,
       "note": "Czech: very high (z +2.1), very quick (z +2), narrow: a wry topper",
-      "gainDb": 2
+      "gainDb": 3
     },
     "bar-v-co": {
       "speaker": "big",
@@ -25,7 +26,8 @@
       "text": "What are we supposed to do with it?",
       "tagged": "[helplessly] What are we supposed to do with it?",
       "czSec": 1.51,
-      "note": "Czech: low, wide (z +1.7), very quiet (z -2.3), quick: helpless"
+      "note": "Czech: low, wide (z +1.7), very quiet (z -2.3), quick: helpless",
+      "gainDb": 0.5
     },
     "bar-m-pobit": {
       "speaker": "small",
@@ -50,7 +52,7 @@
       "tagged": "[reluctantly] Well, you may be right.",
       "czSec": 2.82,
       "note": "Czech: very quiet (z -2.7), slow (z -1.9), wide, a pause after Well: reluctant",
-      "gainDb": 3
+      "gainDb": 4
     },
     "bar-v-sud": {
       "speaker": "big",
@@ -75,7 +77,7 @@
       "tagged": "[fondly] I think I'm growing to like them.",
       "czSec": 3.11,
       "note": "Czech: high (z +1.2), a little loud: fond",
-      "gainDb": 3
+      "gainDb": 4
     },
     "bar-v-kdyby0": {
       "speaker": "big",
@@ -83,7 +85,8 @@
       "text": "If only they didn't get in our way so much.",
       "tagged": "[grumbling] If only they didn't get in our way so much.",
       "czSec": 2.74,
-      "note": "Czech: very narrow (z -1.6): grumbling"
+      "note": "Czech: very narrow (z -1.6): grumbling",
+      "gainDb": 0.5
     },
     "bar-v-kdyby1": {
       "speaker": "big",
@@ -108,7 +111,7 @@
       "tagged": "[dryly] This won't happen any time soon.",
       "czSec": 2.17,
       "note": "Czech: quiet, narrow: dry",
-      "gainDb": 2
+      "gainDb": 3
     },
     "bar-m-dost1": {
       "speaker": "small",
@@ -148,7 +151,8 @@
       "text": "Sorry, boss. I didn't mean to offend.",
       "tagged": "[flustered] Sorry, boss. I didn't mean to offend.",
       "czSec": 3.13,
-      "note": "Czech: very wide (z +2.4): flustered"
+      "note": "Czech: very wide (z +2.4): flustered",
+      "gainDb": 1.5
     },
     "bar-m-mutanti": {
       "speaker": "small",
@@ -156,7 +160,8 @@
       "text": "You know, I finally realized that even mutants have a soul.",
       "tagged": "[earnestly] You know, I finally realized that even mutants have a soul.",
       "czSec": 4.6,
-      "note": "Czech: quiet (z -1.2): earnest"
+      "note": "Czech: quiet (z -1.2): earnest",
+      "gainDb": 1
     },
     "bar-v-ufouni": {
       "speaker": "big",
@@ -172,7 +177,8 @@
       "text": "I think that this level is going to change us forever.",
       "tagged": "[solemnly] I think that this level is going to change us forever.",
       "czSec": 3.32,
-      "note": "Czech: narrow, slow-ish: solemn"
+      "note": "Czech: narrow, slow-ish: solemn",
+      "gainDb": 1.5
     },
     "bar-m-noha": {
       "speaker": "small",
@@ -188,7 +194,8 @@
       "text": "Look at that pld. It always looks the same, yet it grows more and more repulsive.",
       "tagged": "[disgusted] Look at that pld. It always looks the same, yet it grows more and more repulsive.",
       "czSec": 6.2,
-      "note": "Czech: high (z +1.5), slow, a pause: disgusted"
+      "note": "Czech: high (z +1.5), slow, a pause: disgusted",
+      "gainDb": 0.5
     },
     "bar-m-pudy": {
       "speaker": "small",
@@ -196,7 +203,8 @@
       "text": "But even this one has motherly instincts. Look how it cares for the little one.",
       "tagged": "[touched] But even this one has motherly instincts. Look how it cares for the little one.",
       "czSec": 5.46,
-      "note": "Czech: low (z -1.3), loud, a pause: touched"
+      "note": "Czech: low (z -1.3), loud, a pause: touched",
+      "gainDb": 1.5
     },
     "bar-v-traverza": {
       "speaker": "big",
@@ -213,7 +221,7 @@
       "tagged": "[puzzled] This fish looks familiar to me.",
       "czSec": 2.79,
       "note": "Czech: even: puzzled",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "bar-v-fotka": {
       "speaker": "big",
@@ -229,7 +237,8 @@
       "text": "The poor crab. So many pincers and no head. Although... maybe he is better off than we are.",
       "tagged": "[pityingly] The poor crab. So many pincers and no head. Although... maybe he is better off than we are.",
       "czSec": 7.8,
-      "note": "Czech: very slow (z -1.9), two pauses: pitying, then philosophical"
+      "note": "Czech: very slow (z -1.9), two pauses: pitying, then philosophical",
+      "gainDb": 0.5
     },
     "bar-m-kachna": {
       "speaker": "small",

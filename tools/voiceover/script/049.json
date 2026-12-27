@@ -19,7 +19,7 @@
       "czSec": 2.25,
       "note": "Parrot. Czech: low, quiet (z -1.3): muttered",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": 6
+      "gainDb": 9
     },
     "k1-pap-kruci": {
       "speaker": "silver-parrot",
@@ -29,7 +29,7 @@
       "czSec": 1.16,
       "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": 3
+      "gainDb": 5
     },
     "k1-pap-problem": {
       "speaker": "silver-parrot",
@@ -74,7 +74,7 @@
       "tagged": "[puzzled] Haven't we seen this somewhere before?",
       "czSec": 2.33,
       "note": "Czech: loud (z +1.2), a little wide: puzzled déjà vu",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "ka2-m-kdepak": {
       "speaker": "small",
@@ -98,7 +98,8 @@
       "text": "So what? Just a little skeleton.",
       "tagged": "[unimpressed] So what? Just a little skeleton.",
       "czSec": 2.57,
-      "note": "When she looks at the parrot. Czech: high (z +1.3), loud, narrow: unimpressed"
+      "note": "When she looks at the parrot. Czech: high (z +1.3), loud, narrow: unimpressed",
+      "gainDb": 1.5
     },
     "ka2-m-posledni": {
       "speaker": "small",
@@ -138,7 +139,8 @@
       "text": "This octopus has its tentacles all knotted up. I won't fit between them.",
       "tagged": "[frustrated] This octopus has its tentacles all knotted up. I won't fit between them.",
       "czSec": 4.57,
-      "note": "Czech: loud (z +1.6), wide, quick (z +1.3): frustrated"
+      "note": "Czech: loud (z +1.6), wide, quick (z +1.3): frustrated",
+      "gainDb": -1
     },
     "ka2-v-fik": {
       "speaker": "big",
@@ -154,7 +156,8 @@
       "text": "I'm sorry. It was just an idea.",
       "tagged": "[sheepishly] I'm sorry. It was just an idea.",
       "czSec": 2.43,
-      "note": "After the octopus's angry noise. Czech: low (z -1.6), very quiet (z -1.9): sheepish"
+      "note": "After the octopus's angry noise. Czech: low (z -1.6), very quiet (z -1.9): sheepish",
+      "gainDb": 0.5
     },
     "ka2-m-hej": {
       "speaker": "small",
@@ -162,7 +165,8 @@
       "text": "Hey, little octopus, could you move over a bit, please?",
       "tagged": "[sweetly] Hey, little octopus, could you move over a bit, please?",
       "czSec": 3.78,
-      "note": "Czech: high (z +1.1), wide: sweetly asking"
+      "note": "Czech: high (z +1.1), wide: sweetly asking",
+      "gainDb": 1
     },
     "ka2-m-diky": {
       "speaker": "small",
@@ -171,7 +175,7 @@
       "tagged": "[sarcastically] Hmm... thanks a lot.",
       "czSec": 1.81,
       "note": "30-50 ticks later, the octopus has not moved. Czech: flat (z -1.5), slow (z -1.4): sarcastic",
-      "gainDb": 3
+      "gainDb": 4
     },
     "ka2-v-kostry": {
       "speaker": "big",
@@ -204,7 +208,7 @@
       "tagged": "[doubtfully] Hmm... I don't think so.",
       "czSec": 1.94,
       "note": "Czech: low, quiet (z -1.4), very slow (z -2): doubtful",
-      "gainDb": 4
+      "gainDb": 5
     },
     "ka2-m-svitit": {
       "speaker": "small",
@@ -213,7 +217,7 @@
       "tagged": "[quietly] So, let's shed some light on it.",
       "czSec": 1.74,
       "note": "When the lamp moves. Czech: low (z -2.1), quiet (z -1.3), quick: under her breath",
-      "gainDb": 8
+      "gainDb": 9
     },
     "ka2-v-hrbet": {
       "speaker": "big",
@@ -221,7 +225,8 @@
       "text": "My back aches.",
       "tagged": "[wearily] My back aches.",
       "czSec": 2.04,
-      "note": "Under the hatch. Czech: loud, very slow (z -1.8): weary"
+      "note": "Under the hatch. Czech: loud, very slow (z -1.8): weary",
+      "gainDb": 1
     }
   },
   "scenes": [

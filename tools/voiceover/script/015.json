@@ -9,7 +9,7 @@
       "tagged": "[interested] Looks like a research bathyscaph.",
       "czSec": 2.88,
       "note": "Czech: high (z +1.4), loud, fast: interested",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "bat-m-mikro": {
       "speaker": "small",
@@ -18,7 +18,7 @@
       "tagged": "A nice microscope.",
       "czSec": 1.97,
       "note": "Czech: low, narrow range (z -1.4), slow: plain, no tag",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "bat-v-zved0": {
       "speaker": "big",
@@ -51,7 +51,7 @@
       "tagged": "[with relief] Now for some peace and quiet.",
       "czSec": 1.58,
       "note": "Czech: low (z -1.2), quiet (z -1.6), fast: relieved once the alarm stops",
-      "gainDb": 1
+      "gainDb": 1.5
     },
     "bat-m-sluch": {
       "speaker": "small",
@@ -107,7 +107,8 @@
       "text": "I really don't want to be in the way.",
       "tagged": "[timidly] I really don't want to be in the way.",
       "czSec": 1.92,
-      "note": "Czech: monotone, fastish: timid"
+      "note": "Czech: monotone, fastish: timid",
+      "gainDb": 2
     },
     "bat-s-snek3": {
       "speaker": "snail",
@@ -116,7 +117,7 @@
       "tagged": "[quietly] Just tell me if you want me to move away.",
       "czSec": 2.62,
       "note": "Czech: quietest of his (z -1.8): quiet",
-      "gainDb": 4
+      "gainDb": 7
     },
     "bat-p-0": {
       "speaker": "snail-brother",
@@ -132,7 +133,8 @@
       "text": "Is anybody there?",
       "tagged": "[puzzled] Is anybody there?",
       "czSec": 1.5,
-      "note": "Czech: wide range (z +1.2): puzzled at the silence"
+      "note": "Czech: wide range (z +1.2): puzzled at the silence",
+      "gainDb": 2
     },
     "bat-p-2": {
       "speaker": "snail-brother",
@@ -156,7 +158,8 @@
       "text": "I can't hear you.",
       "tagged": "[puzzled] I can't hear you.",
       "czSec": 1.56,
-      "note": "Czech: high (z +1.4): puzzled by the bad line"
+      "note": "Czech: high (z +1.4): puzzled by the bad line",
+      "gainDb": 2
     },
     "bat-p-5": {
       "speaker": "snail-brother",

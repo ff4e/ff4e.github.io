@@ -8,7 +8,8 @@
       "text": "So this is what the most successful game of all time looked like.",
       "tagged": "[in mock awe] So this is what the most successful game of all time looked like.",
       "czSec": 3.49,
-      "note": "Czech: wide: mock awe"
+      "note": "Czech: wide: mock awe",
+      "gainDb": 1
     },
     "tet-v-ucta": {
       "speaker": "big",
@@ -32,7 +33,8 @@
       "text": "You know what I think?",
       "tagged": "[conspiratorially] You know what I think?",
       "czSec": 1.89,
-      "note": "Czech: high (z +1.3), wide (z +1.3), slow (z -2.1): conspiratorial"
+      "note": "Czech: high (z +1.3), wide (z +1.3), slow (z -2.1): conspiratorial",
+      "gainDb": 1
     },
     "tet-m-ano": {
       "speaker": "small",
@@ -41,7 +43,7 @@
       "tagged": "[warily] Well?",
       "czSec": 1.26,
       "note": "Czech: low (z -1.2), narrow, quiet (z -1.8), slow: wary",
-      "gainDb": 2
+      "gainDb": 3
     },
     "tet-v-lepsi": {
       "speaker": "big",
@@ -57,7 +59,8 @@
       "text": "What do you mean, better?",
       "tagged": "[skeptically] What do you mean, better?",
       "czSec": 1.46,
-      "note": "Czech: very wide (z +2.2), quiet, slow: skeptical"
+      "note": "Czech: very wide (z +2.2), quiet, slow: skeptical",
+      "gainDb": 1
     },
     "tet-v-hybat": {
       "speaker": "big",
@@ -98,7 +101,7 @@
       "tagged": "[nervously] Be careful not to hurt us.",
       "czSec": 3.2,
       "note": "Czech: loud (z +1.2): nervous",
-      "gainDb": 4
+      "gainDb": 5
     },
     "tet-v-hotovo": {
       "speaker": "big",
@@ -114,7 +117,8 @@
       "text": "We'll probably have to stack the pieces more efficiently.",
       "tagged": "[thoughtfully] We'll probably have to stack the pieces more efficiently.",
       "czSec": 3.78,
-      "note": "Czech: narrow (z -1.1): thoughtful"
+      "note": "Czech: narrow (z -1.1): thoughtful",
+      "gainDb": 1.5
     },
     "tet-m-lepe": {
       "speaker": "small",
@@ -123,7 +127,7 @@
       "tagged": "[ruefully] Hmm... I should have arranged it better.",
       "czSec": 3.45,
       "note": "Czech: loud (z +1.2): rueful",
-      "gainDb": 2
+      "gainDb": 3.5
     }
   },
   "scenes": [

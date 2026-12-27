@@ -65,7 +65,7 @@
       "tagged": "[wryly] I feel like I'm in a pottery warehouse.",
       "czSec": 2.69,
       "note": "Czech: narrow (z -1.1), quickish: wry",
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "kni-v-amforstvi": {
       "speaker": "big",
@@ -81,7 +81,8 @@
       "text": "No, it should be amphoraware.",
       "tagged": "[smugly] No, it should be amphoraware.",
       "czSec": 2.67,
-      "note": "Out-correcting him. Czech: quiet (z -1.5), very slow (z -1.9): smug"
+      "note": "Out-correcting him. Czech: quiet (z -1.5), very slow (z -1.9): smug",
+      "gainDb": 0.5
     },
     "kni-m-mise": {
       "speaker": "small",
@@ -90,7 +91,7 @@
       "tagged": "[earnestly] You know what? I think that this mission really helped me.",
       "czSec": 4.6,
       "note": "Czech: narrow, loud: earnest",
-      "gainDb": 2
+      "gainDb": 3
     },
     "kni-v-proc": {
       "speaker": "big",
@@ -98,7 +99,8 @@
       "text": "And why?",
       "tagged": "[curious] And why?",
       "czSec": 1.29,
-      "note": "Czech: quiet (z -1.4), slow (z -1.7): curious"
+      "note": "Czech: quiet (z -1.4), slow (z -1.7): curious",
+      "gainDb": 0.5
     },
     "kni-m-cetky": {
       "speaker": "small",
@@ -106,7 +108,8 @@
       "text": "I grew to understand that jewels and gold are just cheap trinkets.",
       "tagged": "[sincerely] I grew to understand that jewels and gold are just cheap trinkets.",
       "czSec": 3.92,
-      "note": "Czech: high, quick: sincere"
+      "note": "Czech: high, quick: sincere",
+      "gainDb": 1
     },
     "kni-m-kramy": {
       "speaker": "small",

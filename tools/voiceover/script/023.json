@@ -16,7 +16,8 @@
       "text": "It looks magnificent.",
       "tagged": "[in awe] It looks magnificent.",
       "czSec": 2.08,
-      "note": "Czech: low for her (z -1), quiet: awed"
+      "note": "Czech: low for her (z -1), quiet: awed",
+      "gainDb": 1
     },
     "sl-v-vkapse": {
       "speaker": "big",
@@ -32,7 +33,8 @@
       "text": "But it may take us a little while.",
       "tagged": "[doubtfully] But it may take us a little while.",
       "czSec": 2.7,
-      "note": "Czech: high (z +1.9), wide range: a doubtful aside"
+      "note": "Czech: high (z +1.9), wide range: a doubtful aside",
+      "gainDb": 0.5
     },
     "sl-v-nechme": {
       "speaker": "big",
@@ -40,7 +42,8 @@
       "text": "Leave me alone. I'm admiring the classic beauty of this temple.",
       "tagged": "[dreamily] Leave me alone. I'm admiring the classic beauty of this temple.",
       "czSec": 4.88,
-      "note": "Czech: low (z -1.3), quiet, 0.47 s pause: lost in admiration"
+      "note": "Czech: low (z -1.3), quiet, 0.47 s pause: lost in admiration",
+      "gainDb": 1
     },
     "sl-m-sedi": {
       "speaker": "small",
@@ -48,7 +51,8 @@
       "text": "Who is sitting on that chair?",
       "tagged": "[curiously] Who is sitting on that chair?",
       "czSec": 2.13,
-      "note": "Czech: loud (z +1.2): curious"
+      "note": "Czech: loud (z +1.2): curious",
+      "gainDb": 1
     },
     "sl-v-feidios": {
       "speaker": "big",
@@ -64,7 +68,8 @@
       "text": "Hmm. It was another age.",
       "tagged": "[dryly] Hmm. It was another age.",
       "czSec": 2.96,
-      "note": "Czech: narrow (z -1.4), slow, loud: unimpressed"
+      "note": "Czech: narrow (z -1.4), slow, loud: unimpressed",
+      "gainDb": 1
     },
     "sl-v-opatrne": {
       "speaker": "big",
@@ -81,7 +86,7 @@
       "tagged": "[regretfully] Such a waste!",
       "czSec": 1.75,
       "note": "Czech: flat (2 st), short: regretful",
-      "gainDb": 4
+      "gainDb": 6
     },
     "sl-v-pust": {
       "speaker": "big",
@@ -90,7 +95,7 @@
       "tagged": "[quietly] And now ease it down, carefully.",
       "czSec": 1.67,
       "note": "Czech: low (z -1.1), flat (z -1.6), quiet: careful instructions",
-      "gainDb": 3
+      "gainDb": 4
     },
     "sl-v-barbarka": {
       "speaker": "big",
@@ -98,7 +103,8 @@
       "text": "You barbarian! Can't you be a little more careful?!",
       "tagged": "[appalled] You barbarian! Can't you be a little more careful?!",
       "czSec": 3.94,
-      "note": "Czech: 0.37 s pause, average: appalled after the statue falls on her"
+      "note": "Czech: 0.37 s pause, average: appalled after the statue falls on her",
+      "gainDb": -1
     },
     "sl-m-nelibila": {
       "speaker": "small",
@@ -106,7 +112,8 @@
       "text": "I didn't like this sculpture anyway.",
       "tagged": "[sulkily] I didn't like this sculpture anyway.",
       "czSec": 2.17,
-      "note": "Czech: fast (z +1.6), narrow, quiet: sulky"
+      "note": "Czech: fast (z +1.6), narrow, quiet: sulky",
+      "gainDb": 1.5
     },
     "sl-m-jekot": {
       "speaker": "small",
@@ -115,7 +122,8 @@
       "tagged": "[ironical] Oooops!",
       "czSec": 1.1,
       "unchecked": "a drawn-out Oops: the check hears 'Oops!' and fails the spelling",
-      "note": "No subtitle in the FFT: a short scream in Czech; \"Oooops!\" in English at the owner's request (the figure topples over). | 2026-12-26 studio: tags \"[startled] Oooops!\" -> \"[startled, ironical] Oooops!\" | 2026-12-26 studio: tags \"[startled, ironical] Oooops!\" -> \"[ironical] Oooops!\""
+      "note": "No subtitle in the FFT: a short scream in Czech; \"Oooops!\" in English at the owner's request (the figure topples over). | 2026-12-26 studio: tags \"[startled] Oooops!\" -> \"[startled, ironical] Oooops!\" | 2026-12-26 studio: tags \"[startled, ironical] Oooops!\" -> \"[ironical] Oooops!\"",
+      "gainDb": 0.5
     }
   },
   "scenes": [

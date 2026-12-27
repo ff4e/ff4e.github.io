@@ -45,7 +45,7 @@
       "tagged": "[wryly] Fortunately, I can't see much of it.",
       "czSec": 2.32,
       "note": "Czech: narrow (z -1.7), quiet: wry",
-      "gainDb": 5
+      "gainDb": 5.5
     },
     "zd2-m-nevid1": {
       "speaker": "small",
@@ -81,7 +81,7 @@
       "tagged": "[grimly] Another skull. It's worse than a morgue.",
       "czSec": 3.87,
       "note": "Czech: low (z -1.5), loud (z +1.8), a wide range, short pause: grim. The FFT has no article before \"morgue\"; a pause and MORGUE in capitals, which kept the model from adding one in rooms 25 and 27",
-      "gainDb": 6
+      "gainDb": 6.5
     },
     "zd2-v-haml": {
       "speaker": "big",

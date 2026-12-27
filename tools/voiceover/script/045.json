@@ -10,7 +10,7 @@
       "czSec": 4.1,
       "note": "Parrot. Czech: raspy, mostly unvoiced, very wide (~37 st), slow: a croaked chant",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": -2
+      "gainDb": -1
     },
     "k1-pap-karamba": {
       "speaker": "silver-parrot",
@@ -48,7 +48,7 @@
       "czSec": 1.16,
       "note": "Parrot. Czech: unvoiced, slow (z -1.3): grumpy",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": 2
+      "gainDb": 3
     },
     "k1-pap-drahousek": {
       "speaker": "silver-parrot",
@@ -76,7 +76,7 @@
       "czSec": 1.27,
       "note": "Parrot, when the fish looks away again. Czech: quiet (z -1.4): smug",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": 3
+      "gainDb": 5
     },
     "k1-pap-prcice": {
       "speaker": "silver-parrot",
@@ -94,7 +94,8 @@
       "tagged": "[cheekily] I'm going to be in yourrr way herrre.",
       "czSec": 2.8,
       "note": "Parrot, in the fish's way. Czech: low, wide: cheeky",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 1
     },
     "k1-pap-problem": {
       "speaker": "silver-parrot",
@@ -103,7 +104,8 @@
       "tagged": "[mockingly] Trrricky prrroblem, isn't it?",
       "czSec": 2.79,
       "note": "Parrot. Czech: quiet (z -1.3), quick: mocking",
-      "unchecked": "the parrot's rolled Rs, spelled out"
+      "unchecked": "the parrot's rolled Rs, spelled out",
+      "gainDb": 2
     },
     "k1-pap-sakris": {
       "speaker": "silver-parrot",
@@ -111,7 +113,8 @@
       "text": "Dang it!",
       "tagged": "[grumbling] Dang it!",
       "czSec": 1.38,
-      "note": "Parrot. Czech: very narrow (z -1.8), slow (z -1.5): grumbling"
+      "note": "Parrot. Czech: very narrow (z -1.8), slow (z -1.5): grumbling",
+      "gainDb": 2
     },
     "k1-pap-sestlustej": {
       "speaker": "silver-parrot",
@@ -121,7 +124,7 @@
       "czSec": 2.22,
       "note": "Parrot, to the big fish at the gap. Czech: even: snide",
       "unchecked": "the parrot's rolled Rs, spelled out",
-      "gainDb": 1
+      "gainDb": 3
     },
     "k1-pap-sucharek": {
       "speaker": "silver-parrot",
@@ -155,7 +158,8 @@
       "text": "What could be inside?",
       "tagged": "[curious] What could be inside?",
       "czSec": 1.93,
-      "note": "Czech: wide, quick: curious"
+      "note": "Czech: wide, quick: curious",
+      "gainDb": 0.5
     },
     "k1-v-kdovi": {
       "speaker": "big",
@@ -163,7 +167,8 @@
       "text": "Who knows...",
       "tagged": "[mysteriously] Who knows...",
       "czSec": 1.74,
-      "note": "Czech: very wide (z +2.7), loud (z +1.7), very slow: mysterious"
+      "note": "Czech: very wide (z +2.7), loud (z +1.7), very slow: mysterious",
+      "gainDb": 0.5
     },
     "k1-m-myslis": {
       "speaker": "small",
@@ -196,7 +201,7 @@
       "tagged": "[gratefully] Thanks.",
       "czSec": 1.24,
       "note": "Czech: slow, narrow: grateful",
-      "gainDb": 4
+      "gainDb": 5.5
     },
     "k1-v-radose": {
       "speaker": "big",
@@ -212,7 +217,8 @@
       "text": "What are you doing?!",
       "tagged": "[alarmed] What are you doing?!",
       "czSec": 1.84,
-      "note": "Czech: high (z +1.9), loud: alarmed"
+      "note": "Czech: high (z +1.9), loud: alarmed",
+      "gainDb": -2
     },
     "k1-v-promin": {
       "speaker": "big",
@@ -261,7 +267,7 @@
       "tagged": "[wryly] Whoever lived here sure was weird.",
       "czSec": 2.68,
       "note": "Czech: low for her: wry",
-      "gainDb": 1
+      "gainDb": 2
     },
     "k1-v-proc": {
       "speaker": "big",
@@ -277,7 +283,8 @@
       "text": "Look, he had a human skull here!",
       "tagged": "[excitedly] Look, he had a human skull here!",
       "czSec": 2.58,
-      "note": "Czech: wide: excited"
+      "note": "Czech: wide: excited",
+      "gainDb": -2
     },
     "k1-v-jejeho": {
       "speaker": "big",
@@ -294,7 +301,7 @@
       "tagged": "[uneasily] You think so?",
       "czSec": 1.1,
       "note": "Czech: low (z -1.7), very quiet (z -2.8), slow: uneasy",
-      "gainDb": 3
+      "gainDb": 5.5
     },
     "k1-v-citis": {
       "speaker": "big",
@@ -302,7 +309,8 @@
       "text": "Can you sense the oppressive atmosphere? The sunken wreck, the parrot's skeleton, the human skull, and the overturned cradle...",
       "tagged": "[ominously] Can you sense the oppressive atmosphere? The sunken wreck, the parrot's skeleton, the human skull, and the overturned cradle...",
       "czSec": 9.15,
-      "note": "Czech: low (z -1.1), quiet, three pauses between the items: ominous"
+      "note": "Czech: low (z -1.1), quiet, three pauses between the items: ominous",
+      "gainDb": 0.5
     },
     "k1-m-kolebku": {
       "speaker": "small",
@@ -311,7 +319,7 @@
       "tagged": "[puzzled] Where do you see the cradle?",
       "czSec": 1.89,
       "note": "Czech: high (z +1): puzzled",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "k1-v-cit": {
       "speaker": "big",

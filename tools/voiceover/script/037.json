@@ -24,7 +24,8 @@
       "text": "Well, I don't know. Judging from those photos, that could be it.",
       "tagged": "[doubtfully] Well, I don't know. Judging from those photos, that could be it.",
       "czSec": 3.65,
-      "note": "Czech: low, narrow, loud: doubtful"
+      "note": "Czech: low, narrow, loud: doubtful",
+      "gainDb": 1
     },
     "zel-m-fotky1": {
       "speaker": "small",
@@ -32,7 +33,8 @@
       "text": "I am not sure... what about those telepathic powers?",
       "tagged": "[skeptically] I am not sure... what about those telepathic powers?",
       "czSec": 4.18,
-      "note": "Czech: a wide range (z +1.3), quiet (z -1.4), a pause: skeptical"
+      "note": "Czech: a wide range (z +1.3), quiet (z -1.4), a pause: skeptical",
+      "gainDb": 0.5
     },
     "zel-v-zmistnosti0": {
       "speaker": "big",
@@ -65,7 +67,7 @@
       "tagged": "[confused] What have you done?",
       "czSec": 1.9,
       "note": "Czech: high: confused",
-      "gainDb": 1
+      "gainDb": 2
     },
     "zel-m-coto2": {
       "speaker": "small",
@@ -81,7 +83,8 @@
       "text": "Where are you swimming?",
       "tagged": "[puzzled] Where are you swimming?",
       "czSec": 1.49,
-      "note": "Czech: narrow, very slow (z -2.4): puzzled"
+      "note": "Czech: narrow, very slow (z -2.4): puzzled",
+      "gainDb": 1.5
     },
     "zel-v-coto1": {
       "speaker": "big",
@@ -106,7 +109,7 @@
       "tagged": "[bewildered] I don't know...",
       "czSec": 1.54,
       "note": "Czech: a huge range (z +2.7), slow: bewildered",
-      "gainDb": 2
+      "gainDb": 3.5
     },
     "zel-m-nevim1": {
       "speaker": "small",
@@ -114,7 +117,8 @@
       "text": "I don't even know I'm doing it...",
       "tagged": "[confused] I don't even know I'm doing it...",
       "czSec": 2.29,
-      "note": "Czech: loud: confused"
+      "note": "Czech: loud: confused",
+      "gainDb": 0.5
     },
     "zel-v-nevim0": {
       "speaker": "big",
@@ -130,7 +134,8 @@
       "text": "It just happened...",
       "tagged": "[helplessly] It just happened...",
       "czSec": 2.09,
-      "note": "Czech: a wide range (z +2.3), slow: helpless"
+      "note": "Czech: a wide range (z +2.3), slow: helpless",
+      "gainDb": 1.5
     },
     "zel-v-cosedeje": {
       "speaker": "big",
@@ -147,7 +152,7 @@
       "tagged": "[puzzled] What could cause it?",
       "czSec": 2.5,
       "note": "Czech: loud: puzzled",
-      "gainDb": 6
+      "gainDb": 7
     },
     "zel-m-tazelva": {
       "speaker": "small",
@@ -187,7 +192,8 @@
       "text": "That beast!",
       "tagged": "[seething] That beast!",
       "czSec": 1.6,
-      "note": "Czech: low (z -1.2), very quiet (z -2.7), narrow: seething"
+      "note": "Czech: low (z -1.2), very quiet (z -2.7), narrow: seething",
+      "gainDb": -1
     },
     "zel-m-potvora1": {
       "speaker": "small",
@@ -219,7 +225,8 @@
       "text": "So many bizarre shapes can only be found on a coral reef.",
       "tagged": "[admiringly] So many bizarre shapes can only be found on a coral reef.",
       "czSec": 4.34,
-      "note": "Czech: low (z -1.5), loud (z +2): admiring"
+      "note": "Czech: low (z -1.5), loud (z +2): admiring",
+      "gainDb": 0.5
     },
     "zel-m-priroda": {
       "speaker": "small",
@@ -236,7 +243,7 @@
       "tagged": "[musing] Where do so many bizarre shapes come from?",
       "czSec": 3.46,
       "note": "Czech: wide, quiet (z -1.4), slow: musing",
-      "gainDb": 1
+      "gainDb": 2
     },
     "zel-m-jednoduse": {
       "speaker": "small",
@@ -244,7 +251,8 @@
       "text": "It's easy - designers create a tricky problem and leave the drawing to the graphic artists.",
       "tagged": "[wryly] It's easy - designers create a tricky problem and leave the drawing to the graphic artists.",
       "czSec": 5.92,
-      "note": "Czech: quick, a short pause: wry"
+      "note": "Czech: quick, a short pause: wry",
+      "gainDb": 0.5
     },
     "zel-v-ukol": {
       "speaker": "big",

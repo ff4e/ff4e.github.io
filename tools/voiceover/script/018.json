@@ -9,7 +9,7 @@
       "tagged": "[uneasy] That ghostly boat, again.",
       "czSec": 2.89,
       "note": "Czech: high (z +1.3), very slow (z -2), narrow range: uneasy to see it again",
-      "gainDb": 4
+      "gainDb": 5
     },
     "pt2-v-zmena": {
       "speaker": "big",
@@ -34,7 +34,7 @@
       "tagged": "It looks like their picnic is coming to an end.",
       "czSec": 3.88,
       "note": "Czech: low-ish, narrow range: plain, no tag",
-      "gainDb": 1
+      "gainDb": 2
     },
     "pt2-m-piknik1": {
       "speaker": "small",
@@ -43,7 +43,7 @@
       "tagged": "[dryly] The picnic is over.",
       "czSec": 1.93,
       "note": "Czech: low (z -1.2), quiet, wide range (z +1.4): dry",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "pt2-m-piknik2": {
       "speaker": "small",
@@ -59,7 +59,8 @@
       "text": "They had a kind of picnic down at the bottom.",
       "tagged": "They had a kind of picnic down at the bottom.",
       "czSec": 2.57,
-      "note": "Czech: flat (2.6 st, z -1.4): no tag"
+      "note": "Czech: flat (2.6 st, z -1.4): no tag",
+      "gainDb": 1
     },
     "pt2-v-unaveni0": {
       "speaker": "big",
@@ -91,7 +92,8 @@
       "text": "I think they are quite harmless now.",
       "tagged": "[dryly] I think they are quite harmless now.",
       "czSec": 3.33,
-      "note": "Czech: loud, narrow range: dry"
+      "note": "Czech: loud, narrow range: dry",
+      "gainDb": 0.5
     },
     "pt2-v-minule0": {
       "speaker": "big",

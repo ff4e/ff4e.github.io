@@ -8,7 +8,8 @@
       "text": "So that's how it is!",
       "tagged": "[realizing] So that's how it is!",
       "czSec": 2.11,
-      "note": "Czech: wide (z +1.8), quiet (z -1.1), very slow (z -2.2): a slow realization"
+      "note": "Czech: wide (z +1.8), quiet (z -1.1), very slow (z -2.2): a slow realization",
+      "gainDb": 1
     },
     "poh-m-tosnadne": {
       "speaker": "small",
@@ -24,7 +25,8 @@
       "text": "Biological power. We should have thought about it earlier. Everything pointed to it.",
       "tagged": "[thoughtfully] Biological power. We should have thought about it earlier. Everything pointed to it.",
       "czSec": 6.41,
-      "note": "Czech: wide (z +1.3), two long pauses: thinking it through"
+      "note": "Czech: wide (z +1.3), two long pauses: thinking it through",
+      "gainDb": 0.5
     },
     "poh-m-reaktor": {
       "speaker": "small",
@@ -90,7 +92,7 @@
       "tagged": "[carefully] As far as I can see, it is composed of six parts.",
       "czSec": 4.2,
       "note": "Czech: a little wide, a pause: looking carefully",
-      "gainDb": 2
+      "gainDb": 3
     },
     "poh-v-klec": {
       "speaker": "big",
@@ -114,7 +116,8 @@
       "text": "Look, there's some strange life form over there. Shall we try to make contact?",
       "tagged": "[intrigued] Look, there's some strange life form over there. Shall we try to make contact?",
       "czSec": 6.06,
-      "note": "Czech: narrow, quiet, a pause before the question: intrigued"
+      "note": "Czech: narrow, quiet, a pause before the question: intrigued",
+      "gainDb": 1
     },
     "poh-m-princip": {
       "speaker": "small",
@@ -130,7 +133,8 @@
       "text": "All right. But they could at least help us.",
       "tagged": "[grudgingly] All right. But they could at least help us.",
       "czSec": 3.69,
-      "note": "Czech: low (z -1.2), flat (z -1.2), quiet (z -1.2), a long pause: grudging"
+      "note": "Czech: low (z -1.2), flat (z -1.2), quiet (z -1.2), a long pause: grudging",
+      "gainDb": 0.5
     },
     "poh-m-dobryden0": {
       "speaker": "small",
@@ -138,7 +142,8 @@
       "text": "Good afternoon. Excuse me, could you help us strip your engine for parts?",
       "tagged": "[politely] Good afternoon. Excuse me, could you help us strip your engine for parts?",
       "czSec": 5.71,
-      "note": "To the aliens. Czech: narrow, a pause after the greeting: polite"
+      "note": "To the aliens. Czech: narrow, a pause after the greeting: polite",
+      "gainDb": 1.5
     },
     "poh-m-dobryden1": {
       "speaker": "small",
@@ -146,7 +151,8 @@
       "text": "Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
       "tagged": "[awkwardly] Um, good afternoon, sir. Could I ask you to help us smash up your propulsion unit, please?",
       "czSec": 6.94,
-      "note": "Czech: loud (z +1.1), wide, quick, three pauses: awkwardly polite"
+      "note": "Czech: loud (z +1.1), wide, quick, three pauses: awkwardly polite",
+      "gainDb": 1
     },
     "poh-v-ukol": {
       "speaker": "big",
@@ -163,7 +169,7 @@
       "tagged": "[quietly] I have a feeling those two had an argument.",
       "czSec": 3.26,
       "note": "About the two aliens. Czech: low (z -1.2), flat, very quiet (z -1.7): hushed",
-      "gainDb": 8
+      "gainDb": 10
     },
     "poh-v-setkani": {
       "speaker": "big",

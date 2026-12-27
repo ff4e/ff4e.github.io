@@ -32,7 +32,8 @@
       "text": "This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
       "tagged": "[intrigued] This case may be connected to the mystery of the Bermuda Triangle. Find out why so many ships and planes have disappeared in this area over the past several decades.",
       "czSec": 9.75,
-      "note": "Czech: slower (rate z -0.4), louder: lingers on the mystery"
+      "note": "Czech: slower (rate z -0.4), louder: lingers on the mystery",
+      "gainDb": 2
     },
     "KD-silver": {
       "speaker": "fdto-boss",
@@ -56,7 +57,8 @@
       "text": "You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
       "tagged": "[deadpan] You should also find and detain the mysterious coral turtle. It escaped from the FDTO correctional laboratory. It is not armed, but it supposedly has telepathic abilities.",
       "czSec": 13.33,
-      "note": "Czech: higher (z +0.9), wide range, slower, short pauses: absurd detail read with a straight face"
+      "note": "Czech: higher (z +0.9), wide range, slower, short pauses: absurd detail read with a straight face",
+      "gainDb": 2
     },
     "KD-elektr": {
       "speaker": "fdto-boss",
@@ -80,7 +82,8 @@
       "text": "And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
       "tagged": "[dryly] And as usual: If anyone on your team is caught or killed, Altar will deny any knowledge of your existence and the level will be restarted.",
       "czSec": 10.33,
-      "note": "Czech: low (z -0.9), quiet (z -1.7), even pauses: the routine disclaimer, dry"
+      "note": "Czech: low (z -0.9), quiet (z -1.7), even pauses: the routine disclaimer, dry",
+      "gainDb": 1
     },
     "KD-znici": {
       "speaker": "fdto-boss",
@@ -88,7 +91,8 @@
       "text": "This disk will self-destruct in five seconds.",
       "tagged": "[low, ominous] This disk will self-destruct in five seconds.",
       "czSec": 2.94,
-      "note": "Czech: very low (z -2.2), very quiet (z -2.2), slow: the ominous sign-off"
+      "note": "Czech: very low (z -2.2), very quiet (z -2.2), slow: the ominous sign-off",
+      "gainDb": 3
     },
     "kuf-m-je": {
       "speaker": "small",
@@ -97,7 +101,7 @@
       "tagged": "[groans] Oh no, not again...",
       "czSec": 2.6,
       "note": "Czech: very slow (rate z -3.1), narrow range, loud: a drawn-out groan",
-      "gainDb": 3
+      "gainDb": 4
     },
     "kuf-v-noco": {
       "speaker": "big",
@@ -121,7 +125,8 @@
       "text": "Well, let's get to work.",
       "tagged": "[upbeat] Well... let's get to work.",
       "czSec": 2.39,
-      "note": "Czech: higher (z +0.9), pause after the first word: rolling up his sleeves"
+      "note": "Czech: higher (z +0.9), pause after the first word: rolling up his sleeves",
+      "gainDb": 0.5
     },
     "kuf-v-dotoho": {
       "speaker": "big",
@@ -153,7 +158,8 @@
       "text": "Should we watch it again?",
       "tagged": "[casually] Should we watch it again?",
       "czSec": 2.59,
-      "note": "Czech: narrow range (z -1.6), quieter: a casual suggestion"
+      "note": "Czech: narrow range (z -1.6), quieter: a casual suggestion",
+      "gainDb": 0.5
     },
     "kuf-m-disk": {
       "speaker": "small",
@@ -161,7 +167,8 @@
       "text": "How? The disk self-destructed.",
       "tagged": "[sarcastic] How? The disk self-destructed.",
       "czSec": 2.52,
-      "note": "Czech: high (z +1.5), very slow (rate z -2.5), quiet: sarcastic"
+      "note": "Czech: high (z +1.5), very slow (rate z -2.5), quiet: sarcastic",
+      "gainDb": 0.5
     },
     "kuf-v-restart": {
       "speaker": "big",
@@ -169,7 +176,8 @@
       "text": "We could restart the level.",
       "tagged": "[deadpan] We could restart the level.",
       "czSec": 2.75,
-      "note": "Czech: narrow range (z -1.4), slower: deadpan"
+      "note": "Czech: narrow range (z -1.4), slower: deadpan",
+      "gainDb": 1
     },
     "kuf-m-pravda": {
       "speaker": "small",
@@ -178,7 +186,7 @@
       "tagged": "[grudgingly] That's true...",
       "czSec": 1.38,
       "note": "Czech: low for her (z -1.7), quiet: conceding",
-      "gainDb": 3
+      "gainDb": 6
     },
     "kuf-m-dodilny": {
       "speaker": "small",
@@ -202,7 +210,8 @@
       "text": "I can't lift it. Can you give it a try?",
       "tagged": "[straining] I can't lift it. Can you give it a try?",
       "czSec": 2.12,
-      "note": "Czech: loud (z +1.6), narrow range: straining, then asks"
+      "note": "Czech: loud (z +1.6), narrow range: straining, then asks",
+      "gainDb": 1
     },
     "kuf-m-kousek": {
       "speaker": "small",
@@ -210,7 +219,8 @@
       "text": "Just a little bit higher so I can swim underneath you.",
       "tagged": "[coaxing] Just a little bit higher so I can swim underneath you.",
       "czSec": 3.39,
-      "note": "Czech: very high (z +2.9), quiet, narrow: coaxing"
+      "note": "Czech: very high (z +2.9), quiet, narrow: coaxing",
+      "gainDb": 1.5
     },
     "help1": {
       "speaker": "small",
@@ -251,7 +261,7 @@
       "tagged": "[calmly] First of all, we shouldn't drop things on each other.",
       "czSec": 3.49,
       "note": "Czech: quiet, even. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock.",
-      "gainDb": 3
+      "gainDb": 4
     },
     "help6": {
       "speaker": "small",
@@ -259,7 +269,8 @@
       "text": "We also can't swim downwards when carrying an object, because it would fall on us.",
       "tagged": "[explaining] We also can't swim downwards when carrying an object, because it would fall on us.",
       "czSec": 5.41,
-      "note": "Czech: even, a short pause. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+      "note": "Czech: even, a short pause. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock.",
+      "gainDb": 0.5
     },
     "help7": {
       "speaker": "big",
@@ -307,7 +318,8 @@
       "text": "We also can't drop additional objects on a pile that one of us is carrying.",
       "tagged": "[calmly] We also can't drop additional objects on a pile that one of us is carrying.",
       "czSec": 5.09,
-      "note": "Czech: quiet, narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock."
+      "note": "Czech: quiet, narrow. 2026-11-21: rush tag \"[briskly]\" removed — it only served the dropped length lock.",
+      "gainDb": 0.5
     },
     "help13": {
       "speaker": "small",
@@ -315,7 +327,8 @@
       "text": "And unlike my bigger partner, I can't move or even carry steel objects.",
       "tagged": "[explaining] And unlike my bigger partner, I can't move or even carry steel objects.",
       "czSec": 7.22,
-      "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time | 2026-11-22 studio: tags \"[pouting] And unlike my bigger partner, I can't move or even carry steel objects.\" -> \"[explaining] And unlike my bigger partner, I can't move or even carry steel objects.\""
+      "note": "Czech: loud (z +1.5): a little sore about it. Locked; plenty of time | 2026-11-22 studio: tags \"[pouting] And unlike my bigger partner, I can't move or even carry steel objects.\" -> \"[explaining] And unlike my bigger partner, I can't move or even carry steel objects.\"",
+      "gainDb": 0.5
     },
     "help14": {
       "speaker": "big",
@@ -363,7 +376,8 @@
       "text": "We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
       "tagged": "[explaining] We can push one object along the top of another we're holding. But we can't slide the bottom one along our backs.",
       "czSec": 6.29,
-      "note": "Czech: wide range. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock."
+      "note": "Czech: wide range. 2026-11-21: rush tag \"[rapid-fire]\" removed — it only served the dropped length lock.",
+      "gainDb": 0.5
     },
     "help20": {
       "speaker": "big",
@@ -395,7 +409,8 @@
       "text": "In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
       "tagged": "[summing up] In summary, we can only lift objects, let them drop, push them along a solid surface, push them onto a surface, and push them off of each other.",
       "czSec": 11.7,
-      "note": "Czech: even, a pause at each comma. Locked 11.7 s; enough time"
+      "note": "Czech: even, a pause at each comma. Locked 11.7 s; enough time",
+      "gainDb": 0.5
     },
     "help24": {
       "speaker": "big",

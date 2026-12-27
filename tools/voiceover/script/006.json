@@ -9,7 +9,7 @@
       "tagged": "[wistfully] It's been a long time since we've been here...",
       "czSec": 2.14,
       "note": "Czech: high (z +1.5), average otherwise: a slightly wistful look around",
-      "gainDb": 4
+      "gainDb": 4.5
     },
     "kos-m-uklid1": {
       "speaker": "small",
@@ -18,7 +18,7 @@
       "tagged": "[disapprovingly] Nobody has cleaned up in here for a long time.",
       "czSec": 2.51,
       "note": "Czech: wide range (19.5 st, z +1.9), a little quiet: disapproving",
-      "gainDb": 1
+      "gainDb": 2
     },
     "kos-m-uklid2": {
       "speaker": "small",
@@ -26,7 +26,8 @@
       "text": "I knew we'd have to clean this room up.",
       "tagged": "[resigned] I knew we'd have to clean this room up.",
       "czSec": 3.37,
-      "note": "Czech: lowish (z -0.5), even: a resigned told-you-so"
+      "note": "Czech: lowish (z -0.5), even: a resigned told-you-so",
+      "gainDb": 1
     },
     "kos-v-poradek0": {
       "speaker": "big",
@@ -82,7 +83,8 @@
       "text": "I think it'll be fine if you just sweep it all down there.",
       "tagged": "[casually] I think it'll be fine if you just sweep it all down there.",
       "czSec": 3.41,
-      "note": "Czech: quiet (z -1.4), brisk: a casual suggestion"
+      "note": "Czech: quiet (z -1.4), brisk: a casual suggestion",
+      "gainDb": 0.5
     },
     "kos-m-zamet1": {
       "speaker": "small",
@@ -90,7 +92,8 @@
       "text": "It should all fit.",
       "tagged": "[reassuringly] It should all fit.",
       "czSec": 2.04,
-      "note": "Czech: low (z -1), narrow, louder (z +1.4), slowest (rate z -2.2): a deliberate reassurance"
+      "note": "Czech: low (z -1), narrow, louder (z +1.4), slowest (rate z -2.2): a deliberate reassurance",
+      "gainDb": 0.5
     },
     "kos-m-zamet2": {
       "speaker": "small",

@@ -8,7 +8,8 @@
       "text": "We've been crawling through this dump for six levels now.",
       "tagged": "[wearily] We've been crawling through this dump for six levels now.",
       "czSec": 3.25,
-      "note": "Czech: a little loud, even: weary"
+      "note": "Czech: a little loud, even: weary",
+      "gainDb": 1.5
     },
     "sm-v-jine0": {
       "speaker": "big",
@@ -24,7 +25,8 @@
       "text": "But no, I think that there is something strange about it.",
       "tagged": "[thoughtfully] But no, I think that there is something strange about it.",
       "czSec": 3.58,
-      "note": "Czech: slow-ish, even: thoughtful"
+      "note": "Czech: slow-ish, even: thoughtful",
+      "gainDb": 1
     },
     "sm-v-jine2": {
       "speaker": "big",
@@ -57,7 +59,7 @@
       "tagged": "[glumly] This is a pile of garbage.",
       "czSec": 1.89,
       "note": "Czech: low (z -1.8), very narrow: glum",
-      "gainDb": 5
+      "gainDb": 6
     },
     "sm-m-kramy1": {
       "speaker": "small",
@@ -66,7 +68,7 @@
       "tagged": "[wryly] This must be the wreck of a junk shop.",
       "czSec": 2.54,
       "note": "Czech: low, wide (z +1.6): wry",
-      "gainDb": 3
+      "gainDb": 4
     },
     "sm-v-kramy2": {
       "speaker": "big",
@@ -74,7 +76,8 @@
       "text": "It's worse here than in an oil spill.",
       "tagged": "[disgusted] It's worse here than in an oil spill.",
       "czSec": 3.01,
-      "note": "Czech: high (z +2.1), very wide (z +2.2), loud, slow: disgusted"
+      "note": "Czech: high (z +2.1), very wide (z +2.2), loud, slow: disgusted",
+      "gainDb": 1
     },
     "sm-v-kramy3": {
       "speaker": "big",
@@ -83,7 +86,7 @@
       "tagged": "[grumbling] There is so much filth here.",
       "czSec": 1.75,
       "note": "Czech: quick (z +1.4): grumbling",
-      "gainDb": 2
+      "gainDb": 3
     },
     "sm-v-lod": {
       "speaker": "big",
@@ -92,7 +95,7 @@
       "tagged": "[quietly] Can you see that boat?",
       "czSec": 1.52,
       "note": "Czech: very quiet (z -2.1), narrow (z -1.5): quiet",
-      "gainDb": 4
+      "gainDb": 5
     },
     "sm-m-dedek": {
       "speaker": "small",
@@ -100,7 +103,8 @@
       "text": "The one with that old man?",
       "tagged": "[curious] The one with that old man?",
       "czSec": 1.85,
-      "note": "Czech: narrow, slow: curious"
+      "note": "Czech: narrow, slow: curious",
+      "gainDb": 0.5
     },
     "sm-v-charon": {
       "speaker": "big",
@@ -108,7 +112,8 @@
       "text": "It's old Charon, ferryman of the dead.",
       "tagged": "[solemnly] It's old Charon, ferryman of the dead.",
       "czSec": 3.72,
-      "note": "Czech: very slow (z -2.1), narrow, a pause after Charon: solemn"
+      "note": "Czech: very slow (z -2.1), narrow, a pause after Charon: solemn",
+      "gainDb": 0.5
     },
     "sm-m-codela": {
       "speaker": "small",
@@ -116,7 +121,8 @@
       "text": "And what is he doing in a dump?",
       "tagged": "[puzzled] And what is he doing in a dump?",
       "czSec": 2.08,
-      "note": "Czech: wide (z +1.4): puzzled"
+      "note": "Czech: wide (z +1.4): puzzled",
+      "gainDb": 0.5
     },
     "sm-v-duchodce0": {
       "speaker": "big",

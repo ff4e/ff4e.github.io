@@ -8,7 +8,8 @@
       "text": "The toilet is David's favorite place.",
       "tagged": "[dryly] The toilet is David's favorite place.",
       "czSec": 3.53,
-      "note": "Czech: wide range (14.6 st, z +1.7), slightly loud: a dry in-joke"
+      "note": "Czech: wide range (14.6 st, z +1.7), slightly loud: a dry in-joke",
+      "gainDb": 1
     },
     "wc-m-coze": {
       "speaker": "small",
@@ -17,7 +18,7 @@
       "tagged": "[puzzled] What?",
       "czSec": 1.16,
       "note": "Czech: low (z -1.8), very quiet (z -2.2), very slow: a baffled, half-swallowed \"what?\"",
-      "gainDb": 2
+      "gainDb": 3
     },
     "wc-v-neznas": {
       "speaker": "big",
@@ -41,7 +42,8 @@
       "text": "You've got it all wrong.",
       "tagged": "[dryly] You've got it all wrong.",
       "czSec": 2.43,
-      "note": "Czech: slightly high, even: a dry put-down"
+      "note": "Czech: slightly high, even: a dry put-down",
+      "gainDb": 0.5
     },
     "wc-m-prasecinky": {
       "speaker": "small",
@@ -74,7 +76,7 @@
       "tagged": "[uneasy] I feel uneasy here. It's like being in a cemetery.",
       "czSec": 4.32,
       "note": "Czech: brisk, 0.5 s pause between the sentences: uneasy",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "wc-v-coze": {
       "speaker": "big",
@@ -90,7 +92,8 @@
       "text": "Don't you know where so many aquarium fish end their lives?",
       "tagged": "[darkly] Don't you know where so many aquarium fish end their lives?",
       "czSec": 4.01,
-      "note": "Czech: narrow (3 st, z -1), brisk: a flat, grim hint"
+      "note": "Czech: narrow (3 st, z -1), brisk: a flat, grim hint",
+      "gainDb": 1
     }
   },
   "scenes": [

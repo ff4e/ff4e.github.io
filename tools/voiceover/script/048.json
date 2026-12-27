@@ -25,7 +25,7 @@
       "tagged": "[grumbling] Darned kitchen.",
       "czSec": 1.88,
       "note": "Czech: low (z -1.4), very quiet (z -2.1), narrow: grumbling",
-      "gainDb": 9
+      "gainDb": 10.5
     },
     "kuch-m-objev3": {
       "speaker": "small",
@@ -73,7 +73,8 @@
       "text": "I can't understand how these serving tables got here.",
       "tagged": "[puzzled] I can't understand how these serving tables got here.",
       "czSec": 3.72,
-      "note": "Czech: quiet (z -1): puzzled"
+      "note": "Czech: quiet (z -1): puzzled",
+      "gainDb": 0.5
     },
     "kuch-v-stolky1": {
       "speaker": "big",
@@ -90,7 +91,7 @@
       "tagged": "[uneasily] This little chamber gives me the creeps.",
       "czSec": 3.78,
       "note": "Czech: high, loud: uneasy",
-      "gainDb": 2
+      "gainDb": 2.5
     },
     "kuch-v-odsud0": {
       "speaker": "big",
@@ -123,7 +124,7 @@
       "tagged": "[pondering] I am thinking...",
       "czSec": 1.87,
       "note": "Czech: extremely slow (z -3.4), narrow, trailing off: pondering",
-      "gainDb": 4
+      "gainDb": 5
     },
     "kuch-m-premyslim2": {
       "speaker": "small",
@@ -179,7 +180,8 @@
       "text": "What is a chair doing in a kitchen?",
       "tagged": "[puzzled] What is a chair doing in a kitchen?",
       "czSec": 2.79,
-      "note": "Czech: even: puzzled"
+      "note": "Czech: even: puzzled",
+      "gainDb": 1
     },
     "kuch-v-kreslo1": {
       "speaker": "big",
@@ -195,7 +197,8 @@
       "text": "Everybody wants to rest sometimes.",
       "tagged": "[mildly] Everybody wants to rest sometimes.",
       "czSec": 2.45,
-      "note": "Czech: low, very narrow (z -1.4): mild"
+      "note": "Czech: low, very narrow (z -1.4): mild",
+      "gainDb": 1
     },
     "kuch-m-stolky": {
       "speaker": "small",
@@ -204,7 +207,7 @@
       "tagged": "[musing] I've seen these tables somewhere before.",
       "czSec": 2.11,
       "note": "Czech: quick (z +1.5): musing",
-      "gainDb": 6
+      "gainDb": 7
     },
     "kuch-v-serie": {
       "speaker": "big",
@@ -237,7 +240,7 @@
       "tagged": "[wryly] It seems that even this ship has some really tricky problems.",
       "czSec": 5.27,
       "note": "Czech: even: wry (the room script queues it with addv, but it is the small fish's recording)",
-      "gainDb": 2
+      "gainDb": 3
     },
     "kuch-v-mec": {
       "speaker": "big",
@@ -246,7 +249,7 @@
       "tagged": "[suspiciously] Why is that sword here?",
       "czSec": 1.99,
       "note": "Czech: low (z -1.8), narrow (z -1.5), quiet, slow: suspicious",
-      "gainDb": 3
+      "gainDb": 4
     },
     "kuch-m-porcovani": {
       "speaker": "small",
@@ -254,7 +257,8 @@
       "text": "Maybe they used it to cut the meat.",
       "tagged": "[matter-of-fact] Maybe they used it to cut the meat.",
       "czSec": 2.93,
-      "note": "Czech: narrow (z -1.3), loud (z +1.3): matter-of-fact"
+      "note": "Czech: narrow (z -1.3), loud (z +1.3): matter-of-fact",
+      "gainDb": 1
     },
     "kuch-v-nedela": {
       "speaker": "big",
@@ -270,7 +274,8 @@
       "text": "We're lucky the cooks are gone. They might try to cook us.",
       "tagged": "[nervously] We're lucky the cooks are gone. They might try to cook us.",
       "czSec": 4.92,
-      "note": "Czech: a pause between the sentences: nervous"
+      "note": "Czech: a pause between the sentences: nervous",
+      "gainDb": 0.5
     },
     "kuch-v-svitek0": {
       "speaker": "big",
@@ -278,7 +283,8 @@
       "text": "There's some kind of recipe on that parchment.",
       "tagged": "[curious] There's some kind of recipe on that parchment.",
       "czSec": 2.45,
-      "note": "Czech: even: curious"
+      "note": "Czech: even: curious",
+      "gainDb": 1
     },
     "kuch-v-svitek1": {
       "speaker": "big",
@@ -287,7 +293,7 @@
       "tagged": "[intrigued] There must be some culinary secret on that parchment.",
       "czSec": 3.6,
       "note": "Czech: quick (z +1.1): intrigued",
-      "gainDb": 1
+      "gainDb": 2
     },
     "kuch-m-recept": {
       "speaker": "small",
@@ -296,7 +302,7 @@
       "tagged": "[uneasily] Maybe a recipe for cooking fish.",
       "czSec": 2.32,
       "note": "Czech: high (z +1.3), quiet (z -1.6): uneasy",
-      "gainDb": 1
+      "gainDb": 2
     }
   },
   "scenes": [

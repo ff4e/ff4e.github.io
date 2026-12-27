@@ -123,7 +123,7 @@ stale and `generate` remakes it. Example from room 001: `[sighs, resigned, quiet
 By default a take plays at its own loudness. "Match Czech loudness" on the Acoustics page (`matchCzech: true` in
 cast.json, a room's `post` or a line's) matches a character's lines to the speech loudness of their Czech originals
 (`matchDb`, set by `linePost` in lib/build.ts; at most +15 / -10 dB, soft-limited). The vikings and the band have it.
-"Louder / quieter" (`gainDb`) adds to either; viking-grump has +4, viking-chief +2. The studio and `pack` play the same.
+"Louder / quieter" (`gainDb`) adds to either; viking-grump has +4, viking-chief +2, the small fish +2, the big fish +1. The studio and `pack` play the same.
 A single line is tuned on the Lines page (−/+ 1 dB, the line's own `gainDb`, added to its character's); its meter shows
 the measured level of the take in game against the Czech line and the room's median.
 

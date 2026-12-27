@@ -9,7 +9,7 @@
       "tagged": "[intrigued] Now this is a strange room.",
       "czSec": 2.52,
       "note": "Czech: low for her (z -1.1), slow: intrigued",
-      "gainDb": 2
+      "gainDb": 3
     },
     "bl-v-zvlastni1": {
       "speaker": "big",
@@ -17,7 +17,8 @@
       "text": "This is a very unusual room.",
       "tagged": "[thoughtfully] This is a very unusual room.",
       "czSec": 2.35,
-      "note": "Czech: neutral: thoughtful"
+      "note": "Czech: neutral: thoughtful",
+      "gainDb": 1
     },
     "bl-m-funkce": {
       "speaker": "small",
@@ -25,7 +26,8 @@
       "text": "They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
       "tagged": "[confidingly] They invented the job of assistant deputy design coordinator just so the guy who made this level could get his name in the credits.",
       "czSec": 8.45,
-      "note": "Czech: quick (z +2.1), one breath: confiding a bit of studio gossip"
+      "note": "Czech: quick (z +2.1), one breath: confiding a bit of studio gossip",
+      "gainDb": 1
     },
     "bl-v-pozadi": {
       "speaker": "big",
@@ -42,7 +44,7 @@
       "tagged": "[puzzled] This is a very strange coral.",
       "czSec": 2.17,
       "note": "Czech: low (z -1.3), wide: puzzled",
-      "gainDb": 1
+      "gainDb": 2.5
     },
     "bl-v-koral1": {
       "speaker": "big",
@@ -50,7 +52,8 @@
       "text": "This is a very jagged coral.",
       "tagged": "[impressed] This is a very jagged coral.",
       "czSec": 2.33,
-      "note": "Czech: high for him (z +2.4), quiet: impressed"
+      "note": "Czech: high for him (z +2.4), quiet: impressed",
+      "gainDb": 0.5
     },
     "bl-m-visi": {
       "speaker": "small",
@@ -58,7 +61,8 @@
       "text": "And what's it hanging from?",
       "tagged": "[curiously] And what's it hanging from?",
       "czSec": 2.08,
-      "note": "Czech: high (z +2), quiet, slow: curious"
+      "note": "Czech: high (z +2), quiet, slow: curious",
+      "gainDb": 0.5
     },
     "bl-v-nevim0": {
       "speaker": "big",
@@ -74,7 +78,8 @@
       "text": "I don't know. Do we really have to take it down?",
       "tagged": "[hesitantly] I don't know. Do we really have to take it down?",
       "czSec": 3.72,
-      "note": "Czech: low (z -0.9), a pause: hesitant"
+      "note": "Czech: low (z -0.9), a pause: hesitant",
+      "gainDb": 0.5
     },
     "bl-m-tvar": {
       "speaker": "small",
@@ -82,7 +87,8 @@
       "text": "How could that coral acquire such a bizarre shape?",
       "tagged": "[astonished] How could that coral acquire such a bizarre shape?",
       "czSec": 4.41,
-      "note": "Czech: loud (z +2.1), wide: astonished"
+      "note": "Czech: loud (z +2.1), wide: astonished",
+      "gainDb": 0.5
     },
     "bl-v-pestovany": {
       "speaker": "big",
@@ -138,7 +144,8 @@
       "text": "Stop it! It makes my scales itch!",
       "tagged": "[exasperated] Stop it! It makes my scales itch!",
       "czSec": 4.41,
-      "note": "Czech: low (z -1.2), a long pause: exasperated"
+      "note": "Czech: low (z -1.2), a long pause: exasperated",
+      "gainDb": 0.5
     },
     "bl-m-snecku2": {
       "speaker": "small",

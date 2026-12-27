@@ -8,7 +8,8 @@
       "text": "Could this be Captain Silver's ship?",
       "tagged": "[intrigued] Could this be Captain Silver's ship?",
       "czSec": 2.9,
-      "note": "Czech: loud (z +1.5), fastish: intrigued"
+      "note": "Czech: loud (z +1.5), fastish: intrigued",
+      "gainDb": 0.5
     },
     "pot-m-soud": {
       "speaker": "small",
@@ -24,7 +25,8 @@
       "text": "The title of this level.",
       "tagged": "[deadpan] The title of this level.",
       "czSec": 2.18,
-      "note": "Czech: fastish, plain: a deadpan meta joke"
+      "note": "Czech: fastish, plain: a deadpan meta joke",
+      "gainDb": 1
     },
     "pot-v-slus": {
       "speaker": "big",
@@ -32,7 +34,8 @@
       "text": "It really suits you.",
       "tagged": "[dryly] It really suits you.",
       "czSec": 2.39,
-      "note": "Czech: low (z -1.5), slow (z -1.8): a dry compliment on her hat"
+      "note": "Czech: low (z -1.5), slow (z -1.8): a dry compliment on her hat",
+      "gainDb": 1.5
     },
     "pot-m-dik": {
       "speaker": "small",
@@ -40,7 +43,8 @@
       "text": "Thanks, you too.",
       "tagged": "[pleased] Thanks, you too.",
       "czSec": 2.68,
-      "note": "Czech: wide range (z +1.1), slow: pleased"
+      "note": "Czech: wide range (z +1.1), slow: pleased",
+      "gainDb": 0.5
     },
     "pot-v-cepic": {
       "speaker": "big",
@@ -48,7 +52,8 @@
       "text": "A very nice hat.",
       "tagged": "[dryly] A very nice hat.",
       "czSec": 2.62,
-      "note": "Czech: low, quiet, narrow range: dry"
+      "note": "Czech: low, quiet, narrow range: dry",
+      "gainDb": 0.5
     },
     "pot-m-klob": {
       "speaker": "small",
@@ -56,7 +61,8 @@
       "text": "Your stetson isn't bad, either.",
       "tagged": "[cheekily] Your stetson isn't bad, either.",
       "czSec": 2.44,
-      "note": "Czech: high (z +1.2), loud: a cheeky return compliment"
+      "note": "Czech: high (z +1.2), loud: a cheeky return compliment",
+      "gainDb": 0.5
     },
     "pot-v-hlave": {
       "speaker": "big",
@@ -72,7 +78,8 @@
       "text": "My ears were freezing.",
       "tagged": "[a little embarrassed] My ears were freezing.",
       "czSec": 2.01,
-      "note": "Czech: very fast (z +2.3), high, narrow range: a quick excuse"
+      "note": "Czech: very fast (z +2.3), high, narrow range: a quick excuse",
+      "gainDb": 1
     },
     "pot-m-pujc": {
       "speaker": "small",
@@ -96,7 +103,8 @@
       "text": "This sure is a big stetson.",
       "tagged": "[impressed] This sure is a big stetson.",
       "czSec": 2.52,
-      "note": "Czech: wide range (z +1.5), loud: impressed"
+      "note": "Czech: wide range (z +1.5), loud: impressed",
+      "gainDb": 0.5
     },
     "pot-v-kras": {
       "speaker": "big",
@@ -136,7 +144,8 @@
       "text": "It looks like we have to go inside.",
       "tagged": "It looks like we have to go inside.",
       "czSec": 2.4,
-      "note": "Czech: high (z +1.9), fast, otherwise plain: no tag"
+      "note": "Czech: high (z +1.9), fast, otherwise plain: no tag",
+      "gainDb": 1
     },
     "pot-m-zatuch": {
       "speaker": "small",
@@ -145,7 +154,7 @@
       "tagged": "[a little disgusted] It smells musty in here.",
       "czSec": 2.38,
       "note": "Czech: low (z -1.1), fastish: wrinkling her nose",
-      "gainDb": 1
+      "gainDb": 3
     },
     "pot-v-nikdo": {
       "speaker": "big",
@@ -161,7 +170,8 @@
       "text": "I don't like it here.",
       "tagged": "[uneasy] I don't like it here.",
       "czSec": 2.15,
-      "note": "Czech: low (z -1.5), very narrow range, quiet (z -1.6): uneasy"
+      "note": "Czech: low (z -1.5), very narrow range, quiet (z -1.6): uneasy",
+      "gainDb": 1.5
     },
     "pot-v-plav": {
       "speaker": "big",
@@ -178,7 +188,7 @@
       "tagged": "[hushed] Can you sense that atmosphere of doom and decay?",
       "czSec": 4.03,
       "note": "Czech: low, quiet (z -1.8), fast: a hushed, mock-gothic question",
-      "gainDb": 2
+      "gainDb": 3
     },
     "pot-m-hnil": {
       "speaker": "small",

@@ -17,7 +17,7 @@
       "tagged": "[thoughtfully] Getting out of this level would be a tough nut to crack.",
       "czSec": 4.62,
       "note": "Czech: wide: thoughtful",
-      "gainDb": 2
+      "gainDb": 3
     },
     "sc-v-pismena": {
       "speaker": "big",
@@ -34,7 +34,7 @@
       "tagged": "[puzzled] It's hard to say what they are supposed to mean.",
       "czSec": 3.78,
       "note": "Czech: wide: puzzled",
-      "gainDb": 3
+      "gainDb": 4
     },
     "sc-v-poskladat": {
       "speaker": "big",
@@ -42,7 +42,8 @@
       "text": "Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
       "tagged": "[solemnly] Your mission, if you choose to accept it, will be to arrange the letters in a row, side by side, to form an inscription.",
       "czSec": 8.08,
-      "note": "To the player, a mission briefing. Czech: wide (z +1.1): solemn"
+      "note": "To the player, a mission briefing. Czech: wide (z +1.1): solemn",
+      "gainDb": 0.5
     },
     "sc-m-jmeno": {
       "speaker": "small",
@@ -67,7 +68,7 @@
       "tagged": "[slyly] This will be very difficult for the player.",
       "czSec": 2.4,
       "note": "Czech: very low (z -1.9), wide (z +1.1), quiet (z -1.7): sly",
-      "gainDb": 4
+      "gainDb": 5.5
     },
     "sc-v-casopis": {
       "speaker": "big",
@@ -84,7 +85,7 @@
       "tagged": "[hushed] Shhh... You almost gave it away.",
       "czSec": 2.94,
       "note": "Czech: high (z +1.3), narrow (z -1.8), slow (z -1.7), a pause: hushed",
-      "gainDb": 6
+      "gainDb": 7.5
     },
     "sc-m-mezery": {
       "speaker": "small",

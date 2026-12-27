@@ -17,7 +17,7 @@
       "tagged": "[pityingly] Poor crab!",
       "czSec": 2.21,
       "note": "Czech: very high (401 Hz, z +1.4), flat, loud, slow: pity for the dancing crab",
-      "gainDb": 7
+      "gainDb": 7.5
     },
     "ves-v-vyp": {
       "speaker": "big",
@@ -41,7 +41,8 @@
       "text": "And it's over.",
       "tagged": "[relieved] And it's over.",
       "czSec": 1.35,
-      "note": "Czech: quiet (z -1.7), unvoiced: a relieved mutter"
+      "note": "Czech: quiet (z -1.7), unvoiced: a relieved mutter",
+      "gainDb": 0.5
     },
     "ves-m-dik": {
       "speaker": "small",
@@ -50,7 +51,7 @@
       "tagged": "[gratefully] Thank you, player. We couldn't bear it any longer.",
       "czSec": 3.69,
       "note": "Czech: a huge range (26 st), fast: grateful",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "ves-v-stejne": {
       "speaker": "big",
@@ -58,7 +59,8 @@
       "text": "But we have to push it down anyway.",
       "tagged": "[dryly] But we have to push it down anyway.",
       "czSec": 2.6,
-      "note": "Czech: low (z -1.4), fast (z +1.7): dry"
+      "note": "Czech: low (z -1.4), fast (z +1.7): dry",
+      "gainDb": 0.5
     },
     "ves-hs-hrajeme": {
       "speaker": "city-ruler",

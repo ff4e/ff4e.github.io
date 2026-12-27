@@ -48,7 +48,8 @@
       "text": "Turn on the lights yourself, if you're so smart.",
       "tagged": "[sarcastically] Turn on the lights yourself, if you're so smart.",
       "czSec": 2.82,
-      "note": "Czech: low (z -1), wide, quick: sarcastic"
+      "note": "Czech: low (z -1), wide, quick: sarcastic",
+      "gainDb": 0.5
     },
     "ch-v-halo0": {
       "speaker": "big",
@@ -74,7 +75,7 @@
       "tagged": "[worried] Say something.",
       "czSec": 1.95,
       "note": "Czech: high (z +1.6), slow: worried",
-      "gainDb": 5
+      "gainDb": 5.5
     },
     "ch-m-tady0": {
       "speaker": "small",
@@ -83,7 +84,7 @@
       "tagged": "[timidly] Here.",
       "czSec": 1.13,
       "note": "Czech: very high (z +2), quiet (z -1.8), narrow: timid",
-      "gainDb": 4
+      "gainDb": 4.5
     },
     "ch-m-tady1": {
       "speaker": "small",
@@ -91,7 +92,8 @@
       "text": "Here I am.",
       "tagged": "[eagerly] Here I am.",
       "czSec": 1.6,
-      "note": "Czech: high (z +1.5), narrow: eager"
+      "note": "Czech: high (z +1.5), narrow: eager",
+      "gainDb": -2
     },
     "ch-m-tady2": {
       "speaker": "small",
@@ -108,7 +110,7 @@
       "tagged": "[fearfully] Where are you? I'm scared...",
       "czSec": 3.2,
       "note": "Czech: slow (z -1.6), a long pause: fearful",
-      "gainDb": 4
+      "gainDb": 5
     },
     "ch-m-bojim1": {
       "speaker": "small",
@@ -117,7 +119,7 @@
       "tagged": "[trembling] I'm afraid of the dark.",
       "czSec": 1.97,
       "note": "Czech: very wide (z +2.8): a trembling voice",
-      "gainDb": 3
+      "gainDb": 4.5
     },
     "ch-m-bojim2": {
       "speaker": "small",
@@ -126,7 +128,7 @@
       "tagged": "[pleading] Please don't leave. It's so dark in here.",
       "czSec": 3.54,
       "note": "Czech: quiet, slow: pleading",
-      "gainDb": 3
+      "gainDb": 3.5
     },
     "ch-v-neboj0": {
       "speaker": "big",
@@ -135,7 +137,7 @@
       "tagged": "[softly] Don't be afraid. I'm here.",
       "czSec": 2.24,
       "note": "Czech: low (z -1.4), flat (z -1.5), very quiet (z -2.3): soft",
-      "gainDb": 5
+      "gainDb": 5.5
     },
     "ch-v-neboj1": {
       "speaker": "big",
@@ -151,7 +153,8 @@
       "text": "There's nothing to be afraid of.",
       "tagged": "[reassuringly] There's nothing to be afraid of.",
       "czSec": 2,
-      "note": "Czech: high, quick (z +1.1): reassuring"
+      "note": "Czech: high, quick (z +1.1): reassuring",
+      "gainDb": 0.5
     },
     "ch-m-doufam": {
       "speaker": "small",
@@ -160,7 +163,7 @@
       "tagged": "[nervously] I hope it doesn't shock me...",
       "czSec": 2.31,
       "note": "Near a robot dog. Czech: flat (z -1.4), quiet (z -1.2): nervous",
-      "gainDb": 5
+      "gainDb": 5.5
     },
     "ch-m-blik0": {
       "speaker": "small",
@@ -169,7 +172,7 @@
       "tagged": "[complaining] All this flickering is making my eyes hurt.",
       "czSec": 2.65,
       "note": "Czech: wide (z +1.4), very loud (z +2.1), quick (z +1.2): complaining",
-      "gainDb": 3
+      "gainDb": 4
     },
     "ch-m-blik1": {
       "speaker": "small",
@@ -177,7 +180,8 @@
       "text": "I never thought I'd be so glad to see you again.",
       "tagged": "[warmly] I never thought I'd be so glad to see you again.",
       "czSec": 4.42,
-      "note": "The light is back. Czech: even: warm"
+      "note": "The light is back. Czech: even: warm",
+      "gainDb": 0.5
     },
     "ch-m-blik2": {
       "speaker": "small",
@@ -185,7 +189,8 @@
       "text": "Finally, the lights are back on...",
       "tagged": "[relieved] Finally, the lights are back on...",
       "czSec": 1.83,
-      "note": "Czech: even, quick: relieved"
+      "note": "Czech: even, quick: relieved",
+      "gainDb": 0.5
     },
     "ch-v-pozor": {
       "speaker": "big",
@@ -219,7 +224,7 @@
       "tagged": "[knowingly] Well now it all makes sense.",
       "czSec": 3.88,
       "note": "Czech: quiet, quick: knowing",
-      "gainDb": 1
+      "gainDb": 2
     },
     "ch-m-odpoved0": {
       "speaker": "small",
@@ -243,7 +248,8 @@
       "text": "Including the Challenger explosion and the Battle of Bull Run.",
       "tagged": "[conspiratorially] Including the Challenger explosion and the Battle of Bull Run.",
       "czSec": 4.05,
-      "note": "Czech: low (z -1.3), narrow, quick (z +1.2): conspiratorial"
+      "note": "Czech: low (z -1.3), narrow, quick (z +1.2): conspiratorial",
+      "gainDb": 1
     },
     "ch-m-odpoved3": {
       "speaker": "small",
@@ -259,7 +265,8 @@
       "text": "Now I can see the rationale behind this game.",
       "tagged": "[solemnly] Now I can see the rationale behind this game.",
       "czSec": 3.33,
-      "note": "Czech: even: solemn"
+      "note": "Czech: even: solemn",
+      "gainDb": 0.5
     },
     "ch-m-vubec": {
       "speaker": "small",
@@ -268,7 +275,7 @@
       "tagged": "[quietly] And also the meaning of life, the universe and everything.",
       "czSec": 3.32,
       "note": "Czech: very quiet (z -2.3), quick: an aside",
-      "gainDb": 8
+      "gainDb": 10
     },
     "ch-r-nevsimej0": {
       "speaker": "robodog",
