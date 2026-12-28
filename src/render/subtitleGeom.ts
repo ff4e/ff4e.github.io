@@ -144,7 +144,7 @@ export function waveDy(p: number, amp: number): number {
   return ((amp * (WAVE_LEN - p)) / WAVE_LEN) * Math.cos((3.5 * Math.PI * p) / WAVE_LEN);
 }
 
-/** The longest a row takes to appear, in `p` units: 0.8 s, as on a phone (phoneSubtitleWave.ts). */
+/** The longest a row takes to appear, in `p` units: 0.8 s. */
 const REVEAL_LEN = 50;
 
 /**

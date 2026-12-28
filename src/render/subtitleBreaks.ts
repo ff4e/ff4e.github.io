@@ -62,6 +62,48 @@ export function rowStarts({ words, space }: WordWidths, widthAt: (fromBottom: nu
   return null;
 }
 
+/**
+ * `rowStarts`' number of rows, filled the way a reader expects: each takes the words that fit,
+ * and only the last is short. For rows whose lowest ones are narrower, evening them out left
+ * three stubby rows where two full ones and a tail read better.
+ *
+ * The upper rows are kept as narrow as that number allows, so the text is one column rather
+ * than a wide row over a thin one, and the last row is not a single word if it can be helped.
+ */
+export function filledRowStarts(widths: WordWidths, widthAt: (fromBottom: number) => number): number[] | null {
+  const even = rowStarts(widths, widthAt);
+  if (!even || even.length < 2) return even;
+  const { words, space } = widths;
+  const rows = even.length;
+  const rowWidth = (from: number, to: number): number =>
+    words.slice(from, to).reduce((sum, w) => sum + w, space * (to - from - 1));
+  const fill = (column: number): number[] => {
+    const starts = [0];
+    let used = words[0]!;
+    for (let i = 1; i < words.length; i++) {
+      const width = Math.min(column, widthAt(Math.max(0, rows - starts.length)));
+      if (used + space + words[i]! <= width) used += space + words[i]!;
+      else {
+        starts.push(i);
+        used = words[i]!;
+      }
+    }
+    return starts;
+  };
+  const fits = (starts: readonly number[]): boolean => starts.length === rows &&
+    starts.every((from, r) => rowWidth(from, starts[r + 1] ?? words.length) <= widthAt(rows - 1 - r));
+  let starts = even;
+  for (let column = widthAt(0); column <= widthAt(rows - 1); column++) {
+    const filled = fill(column);
+    if (!fits(filled)) continue;
+    starts = filled;
+    break;
+  }
+  const last = starts[rows - 1]!;
+  const moved = [...starts.slice(0, -1), last - 1];
+  return last === words.length - 1 && last - starts[rows - 2]! > 2 && fits(moved) ? moved : starts;
+}
+
 /** `rowStarts` for rows of one width, where a word wider than the row gets a row to itself. */
 export function evenRowStarts(widths: WordWidths, width: number): number[] {
   return rowStarts({ words: widths.words.map((w) => Math.min(w, width)), space: widths.space }, () => width)!;

@@ -46,11 +46,9 @@ import { phoneUi, touchUi } from './touchButtons.js';
 import { safeAreaInset } from './safeArea.js';
 import { BORDER_SCROLL_TICKS, tabletSubtitleBox, tabletSubtitleLineY, tabletSubtitleWaveDy } from './tabletSubtitleLayout.js';
 import {
-  PHONE_MESSAGE_GAP_PX, PHONE_SUBTITLE_FONT_PX, animatePhoneSubtitleRows, breakPhoneMessages, phoneSubtitleMessage,
-  phoneSubtitlePositions, phoneSubtitleStrip, phoneSubtitleWordFlow,
+  PHONE_MESSAGE_GAP_PX, PHONE_SUBTITLE_FONT_PX, PHONE_SUBTITLE_WAVE_PX, animatePhoneSubtitleRows, breakPhoneMessages,
+  phoneSubtitleFoot, phoneSubtitleMessage, phoneSubtitlePositions, phoneSubtitleStrip, phoneSubtitleWordFlow,
 } from './phoneSubtitleLayout.js';
-import { PHONE_SUBTITLE_WAVE_PX, phoneSubtitleFoot, syncPhoneSubtitleWaves, type PhoneSubtitleWave } from './phoneSubtitleWave.js';
-import { retainPhoneSubtitleRows, syncPhoneSubtitleExpiry, type PhoneSubtitleLine } from './phoneSubtitleExpiry.js';
 import { aiSubScale } from './introOverlay.js';
 import { graphics } from './renderSettings.js';
 import type { SubtitleSystem } from '../render/subtitles.js';
@@ -61,7 +59,7 @@ const TICKS_PER_SEC = 12.5;
 const WAVE_KEYFRAMES = 24;
 const WAVE_STEP_MS = 1000 / (VECTOR_GEOM.wavePerTick * TICKS_PER_SEC);
 
-interface DomLine extends PhoneSubtitleLine {
+interface DomLine {
   el: HTMLDivElement;
   /** Last vertical position written, to skip no-op style writes. */
   y: number;
@@ -99,7 +97,6 @@ interface Layer {
    * engine had two rows and the player saw one.
    */
   lines: Map<number, DomLine>;
-  phoneWaves: Map<number, PhoneSubtitleWave>;
   /** Font the measurements below were taken at; a change rebuilds the glyph boxes. */
   lastFont: string;
   /**
@@ -120,7 +117,7 @@ interface Layer {
   boxHeight: number;
 }
 
-const newLayer = (): Layer => ({ host: null, lines: new Map(), phoneWaves: new Map(), lastFont: '', lastFitW: 0, lastXform: '', baselineInset: 0, boxHeight: 0 });
+const newLayer = (): Layer => ({ host: null, lines: new Map(), lastFont: '', lastFitW: 0, lastXform: '', baselineInset: 0, boxHeight: 0 });
 const layers: Record<SubOwner, Layer> = { room: newLayer(), cut: newLayer() };
 /** The element id each layer's host carries, so a probe can find it. */
 const HOST_ID: Record<SubOwner, string> = { room: 'domsubs', cut: 'domsubs-cut' };
@@ -143,7 +140,6 @@ export function clearDomSubtitles(owner?: SubOwner): void {
   if (!L.host && L.lines.size === 0) return;
   for (const l of L.lines.values()) l.el.remove();
   L.lines.clear();
-  L.phoneWaves.clear();
   if (L.host) {
     L.host.remove();
     L.host = null;
@@ -278,7 +274,6 @@ export function syncDomSubtitles(
   const modeChanged = host.classList.contains('phone-subtitles') !== detached ||
     host.classList.contains('tablet-subtitles') !== (tablet !== null);
   const lineHeight = detached && !portrait ? '1.15' : '1.5';
-  const spacingChanged = host.style.getPropertyValue('--phone-subtitle-line-height') !== lineHeight;
   host.style.setProperty('--phone-subtitle-line-height', lineHeight);
   // A glyph's own box is taller than landscape's rows, and would hold them apart.
   host.style.setProperty('--phone-subtitle-tuck', detached && !portrait ? '-2px' : '0');
@@ -320,10 +315,8 @@ export function syncDomSubtitles(
   // The width a row is fitted inside. Not the same thing as the font any more, so it is
   // watched on its own — see `Layer.lastFitW`.
   const fitW = detached || tablet ? fitScreenW(cssW, 1, textScale) : fitScreenW(screenW, boxScale, textScale);
-  const activeRows = sys.debugLines();
-  const lines = detached ? retainPhoneSubtitleRows(activeRows, L.lines.values()) : activeRows;
-  const want = new Set(activeRows.map(row => row.id));
-  let expiryChanged = font !== L.lastFont || fitW !== L.lastFitW || modeChanged || spacingChanged;
+  const lines = sys.debugLines();
+  const want = new Set(lines.map(row => row.id));
   if (font !== L.lastFont || (!detached && fitW !== L.lastFitW) || modeChanged) {
     // The baseline pair depends only on the font, so a budget change does not pay for a
     // second forced layout.
@@ -336,10 +329,7 @@ export function syncDomSubtitles(
   }
   L.lastFitW = fitW;
 
-  // Track offsets even when attached, so switching presentation after a partial
-  // expiry cannot mistake the remaining source row for the start of the message.
-  syncPhoneSubtitleWaves(L.phoneWaves, activeRows, WAVE_STEP_MS);
-  const addingRows = detached && activeRows.some((t) => !L.lines.has(t.id));
+  const addingRows = detached && lines.some((t) => !L.lines.has(t.id));
   const previousRows = addingRows ? phoneSubtitlePositions(host.children) : null;
   // ONE fit per message, not one per row.
   //
@@ -420,7 +410,6 @@ export function syncDomSubtitles(
       const top = `rgb(${r},${g},${b})`;
       const [dr, dg, db] = bevelBottomRgb(r, g, b);
       const bottom = `rgb(${dr},${dg},${db})`;
-      const spans: HTMLSpanElement[] = [];
       // The bevel gradient, placed where the original vector path put it:
       // createLinearGradient(0, gy - fs*0.72, 0, gy + fs*0.1) — a ramp across the
       // glyph's cap height, anchored to ITS OWN baseline, not to the line box. Spreading
@@ -448,9 +437,7 @@ export function syncDomSubtitles(
       // A row on the border is not scrolled in, so every one waves like the first.
       const ampCss = detached ? PHONE_SUBTITLE_WAVE_PX : lineAnchor(onBorder ? 0 : t.ys, screenH).amp * textScale;
       const frames = waveFrames(ampCss, onBorder || (detached && !portrait));
-      const phoneWave = detached ? L.phoneWaves.get(t.block)! : null;
-      const offset = phoneWave ? phoneWave.offsets.get(t.id)! : 0;
-      const stepMs = phoneWave?.stepMs ?? WAVE_STEP_MS * (onBorder ? revealStep([...t.obsah].length) : 1);
+      const stepMs = WAVE_STEP_MS * (onBorder || detached ? revealStep([...t.obsah].length) : 1);
       const durMs = (VECTOR_GEOM.waveLen / VECTOR_GEOM.wavePerTick / TICKS_PER_SEC) * 1000;
       [...vectorSubtitleText(t.obsah)].forEach((ch, i) => {
         // Two layers per glyph so the outline sits behind the fill in every engine.
@@ -476,17 +463,16 @@ export function syncDomSubtitles(
         sp.append(strokeEl, fillEl);
         if (appendPhoneGlyph) appendPhoneGlyph(sp, ch);
         else el.appendChild(sp);
-        spans.push(sp);
         if (ch === ' ') return; // a space inks nothing; PisStringF skips it too
         // Glyph i is due when its phase reaches zero, which `wavePhase` puts at (i+1)
         // steps -- PisStringF counts characters from 1. This used to start at `i`, one
         // step (16ms) early per glyph, which is exactly the kind of drift that having
         // two copies of the rule produces and sharing one removes.
-        sp.animate(frames, { duration: durMs, delay: (offset + i + 1) * stepMs - ageMs, fill: 'forwards', easing: 'linear' });
+        sp.animate(frames, { duration: durMs, delay: (i + 1) * stepMs - ageMs, fill: 'forwards', easing: 'linear' });
       });
       const lineParent = detached ? phoneSubtitleMessage(host, t.block, lineFont) : host;
       lineParent.appendChild(el);
-      line = { el, spans, source: t, expired: false, y, fit };
+      line = { el, y, fit };
       L.lines.set(t.id, line);
     }
     // The scroll: the only thing written per tick, and a transform, so the compositor
@@ -498,17 +484,11 @@ export function syncDomSubtitles(
   }
   for (const [id, l] of L.lines) {
     if (want.has(id)) continue;
-    if (detached && L.phoneWaves.has(l.source.block)) {
-      if (!l.expired) expiryChanged = true;
-      l.expired = true;
-      continue;
-    }
     const parent = l.el.parentElement;
     l.el.remove();
     if (detached && parent?.childElementCount === 0) parent.remove();
     L.lines.delete(id);
   }
-  if (detached && breakPhoneMessages(host, strip, () => measureTextWidth(font, ' '))) expiryChanged = true;
-  if (detached && expiryChanged) syncPhoneSubtitleExpiry(L.lines.values());
+  if (detached) breakPhoneMessages(host, strip, () => measureTextWidth(font, ' '));
   if (previousRows) animatePhoneSubtitleRows(previousRows);
 }

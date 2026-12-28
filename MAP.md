@@ -140,9 +140,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
 | `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
 | `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
-| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's longer messages broken to pass between the corner buttons (one that fits on a row stays on it, above them), stable expiry slots and arrival-only compositor scrolling. |
-| `phoneSubtitleExpiry.ts` | | Retain source text and retire whole displayed phone lines without moving surviving glyphs. |
-| `phoneSubtitleWave.ts` | | Phone message wave: stable reading-order phases across source-row expiry and bounded reveal time. |
+| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's messages broken to stand between the corner buttons, and arrival-only compositor scrolling. |
 | `tabletSubtitleLayout.ts` | | Captions on the game's bottom edge (tablets, and the `ai` tier everywhere but phones): alignment, rows placed at rest, upward-only waves; and tablet width clearance where Undo overlaps the game. |
 | `touchPinch.ts` | | Continuous two-finger scale/centroid samples and gameplay suppression until all fingers lift. |
 | `dom.ts` | 1.3 k | The element handles and their 2D contexts. |

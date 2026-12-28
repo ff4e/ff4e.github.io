@@ -1,9 +1,18 @@
-import { evenRowStarts, rowStarts, type WordWidths } from '../render/subtitleBreaks.js';
+import { evenRowStarts, filledRowStarts, type WordWidths } from '../render/subtitleBreaks.js';
 
 /** Phone captions keep a screen-sized font; words wrap instead of shrinking the glyphs. */
 export const PHONE_SUBTITLE_FONT_PX = 20;
 
-/** Source rows retain their lifetimes, but share one wrapping context and message wave. */
+/** The wave's height: gentler than the room's, whose rows have more space between them. */
+export const PHONE_SUBTITLE_WAVE_PX = 6;
+/**
+ * What the caption area keeps clear below its last row: the outline, and in portrait the
+ * wave's dip. Landscape sits right on the bottom edge and only waves upward; its rows are
+ * lower than a glyph's box, which reaches a pixel below them.
+ */
+export const phoneSubtitleFoot = (portrait: boolean): number => (portrait ? PHONE_SUBTITLE_WAVE_PX + 2 : 3);
+
+/** The block a message flows in: the whole of it, which the engine keeps as one row here (subtitleWrap.ts). */
 export function phoneSubtitleMessage(host: HTMLDivElement, block: number, font: string): HTMLDivElement {
   const existing = host.querySelector<HTMLDivElement>(`[data-subtitle-block="${block}"]`);
   if (existing) return existing;
@@ -23,8 +32,6 @@ export function phoneSubtitleWordFlow(row: HTMLDivElement): (glyph: HTMLSpanElem
   row.style.transition = 'none';
   row.style.transform = '';
   row.style.willChange = '';
-  // Restore the space consumed by the engine's bitmap wrap; leading whitespace collapses.
-  row.append(' ');
   let word: HTMLSpanElement | null = null;
   return (glyph, ch) => {
     if (ch === ' ') {
@@ -101,13 +108,12 @@ export function phoneSubtitleStrip(hostW: number): PhoneSubtitleStrip {
  * The words that start a message's rows, `up` px above the lowest row's bottom, and whether
  * it has to stay above the buttons.
  *
- * A message passes between the buttons only when it has more than one row anyway: one that
- * fits the screen's width on a single row keeps it, above them.
+ * Every message stands between the buttons, so captions are always in one place. Only one
+ * with a word wider than the gap cannot.
  */
 export function phoneMessageRows(widths: WordWidths, strip: PhoneSubtitleStrip, up: number): { starts: number[]; above: boolean } {
-  const starts = rowStarts(widths, (r) => (up + r * ROW_PX < strip.beside ? strip.narrow : strip.full));
-  const full = evenRowStarts(widths, strip.full);
-  return starts && (starts.length === 1 || full.length > 1) ? { starts, above: false } : { starts: full, above: true };
+  const starts = filledRowStarts(widths, (r) => (up + r * ROW_PX < strip.beside ? strip.narrow : strip.full));
+  return starts ? { starts, above: false } : { starts: evenRowStarts(widths, strip.full), above: true };
 }
 
 /**
@@ -115,15 +121,12 @@ export function phoneMessageRows(widths: WordWidths, strip: PhoneSubtitleStrip, 
  *
  * A message is broken once, as it arrives at the bottom. Newer ones push it up, where every
  * row has at least the width it was broken for, so its glyphs only ever move vertically.
- * Returns whether any break moved.
  */
-export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): boolean {
+export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): void {
   const key = strip ? `${strip.full}|${strip.narrow}|${strip.beside}` : '';
-  let changed = false;
   let up = 0;
   for (const message of ([...host.children] as HTMLDivElement[]).reverse()) {
     if (message.dataset.brokenFor !== key) {
-      changed = true;
       message.dataset.brokenFor = key;
       message.style.setProperty('text-wrap', strip ? 'wrap' : 'balance');
       for (const br of message.querySelectorAll('br')) br.remove();
@@ -142,5 +145,4 @@ export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStr
     if (message.style.marginBottom !== margin) message.style.marginBottom = margin;
     if (strip) up += lift + Number(message.dataset.rows) * ROW_PX + PHONE_MESSAGE_GAP_PX;
   }
-  return changed;
 }

@@ -168,7 +168,7 @@ export class SubtitleLayout {
    * Where everything is at `now` — the game's tick count, with the fraction of the tick that
    * has passed (a glyph's wave runs on wall time in the browser, between ticks).
    *
-   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ e607a3a1daed
+   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ b362d0d6b2d3
    * — its desktop `ai` branch: `detached` and `tablet` false, `ai` (and so `onBorder`) true,
    * the layer at the room's box.
    */

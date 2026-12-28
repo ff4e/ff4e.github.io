@@ -10,12 +10,8 @@ describe('a phone message beside the corner buttons', () => {
     expect(phoneMessageRows(widths(100, 100), strip, 0)).toEqual({ starts: [0], above: false });
   });
 
-  it('keeps its one row above them when only the full width holds it', () => {
-    expect(phoneMessageRows(widths(100, 100, 100), strip, 0)).toEqual({ starts: [0], above: true });
-  });
-
-  it('passes between them when it needs several rows anyway', () => {
-    expect(phoneMessageRows(widths(150, 150, 150, 150), strip, 0)).toEqual({ starts: [0, 2, 3], above: false });
+  it('stands between them on more rows when it does not', () => {
+    expect(phoneMessageRows(widths(100, 100, 100), strip, 0)).toEqual({ starts: [0, 2], above: false });
   });
 
   it('stays above them with a word that would not pass between', () => {

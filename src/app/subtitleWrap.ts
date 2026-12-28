@@ -4,8 +4,8 @@
  * The browser's `SubtitleWrapper` (src/render/subtitles.ts): the message is measured in the
  * face, size and box `syncDomSubtitles` is about to draw it with, and broken into the fewest,
  * most even rows (subtitleBreaks.ts). `classic` keeps the original's breaks with its bitmap
- * font, and so do the vector tiers when their font did not load. A phone reflows whole
- * messages itself (phoneSubtitleLayout.ts).
+ * font, and so do the vector tiers when their font did not load. A phone gets each message as
+ * one row, and flows it itself (phoneSubtitleLayout.ts).
  */
 import { vectorSubtitleText } from '../render/subtitleChars.js';
 import { VECTOR_GEOM, subtitleScale, textBudget, tierTextScale } from '../render/subtitleGeom.js';
@@ -36,9 +36,11 @@ export function captionMeasure(
   };
 }
 
+const vectorText = (): boolean => enhancedArtActive() && subFontReady;
+
 /** What `sys`'s next message is drawn in, or null when the original's breaks stand. */
 function measureFor(sys: SubtitleSystem): CaptionMeasure | null {
-  if (!enhancedArtActive() || !subFontReady || phoneUi()) return null;
+  if (!vectorText() || phoneUi()) return null;
   const cut = sys === cutsceneSubs;
   if (!cut && !room) return null;
   const { w, h } = sys.vectorScreen;
@@ -72,13 +74,15 @@ export function captionRows(text: string, { font, width }: CaptionMeasure): stri
 
 /** What each system's rows were broken for; `''` for the original's breaks. */
 const brokenFor = new WeakMap<SubtitleSystem, string>();
-const keyOf = (m: CaptionMeasure | null): string => (m ? `${m.font}|${m.width}` : '');
+const keyOf = (m: CaptionMeasure | null): string =>
+  m ? `${m.font}|${m.width}` : vectorText() && phoneUi() ? 'whole' : '';
 
 export function initSubtitleWrap(): void {
   setSubtitleWrapper((sys, text) => {
     const m = measureFor(sys);
-    brokenFor.set(sys, keyOf(m));
-    return m && captionRows(text, m);
+    const key = keyOf(m);
+    brokenFor.set(sys, key);
+    return m ? captionRows(text, m) : key ? [text] : null;
   });
 }
 
