@@ -15,8 +15,8 @@
  * The TV app is the iOS app's App Store record (a universal purchase): the same bundle id,
  * `io.github.ff4e.fishfillets4ever`. App Store Connect keeps each platform's versions and
  * builds apart, so the tvOS build numbers are their own sequence (from 1), independent of the
- * iOS ones, and so is the version (`--version`, default 1.0). Before the first upload the tvOS
- * platform must be added to the app in App Store Connect (the app's page → "+" beside the
+ * iOS ones. The version is the same everywhere: `package.json`'s (`app-version.mjs`), unless
+ * `--version` says otherwise. Before the first upload the tvOS platform must be added to the app in App Store Connect (the app's page → "+" beside the
  * platforms → tvOS), or the upload is refused.
  *
  * ── tvOS 27 ─────────────────────────────────────────────────────────────────
@@ -45,7 +45,6 @@
  *   npm run release:testflight:tvos -- --build 1                  # archive only (safe)
  *   npm run release:testflight:tvos -- --build next               # one past App Store Connect's latest (key only)
  *   npm run release:testflight:tvos -- --build 1 --upload         # archive AND upload
- *   npm run release:testflight:tvos -- --build 2 --version 1.0.1
  *   FF4E_TEAM=ABCDE12345 npm run release:testflight:tvos -- --build 1
  */
 import { execFileSync } from 'node:child_process';
@@ -56,6 +55,7 @@ import { dirname, join, resolve } from 'node:path';
 import {
   BUNDLE_ID,
   checkArchivedBuildNumber,
+  checkArchivedVersion,
   dieAs,
   exportArchiveLocally,
   findDistributionTeam,
@@ -65,6 +65,7 @@ import {
   uploadArchive,
 } from './testflight-lib.mjs';
 import { DEPLOYMENT_TARGET, buildTvos, checkTvosSdk } from '../native/tvos/build.mjs';
+import { appVersion } from './app-version.mjs';
 import { buildEnglishVoices } from './english-voices.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -78,7 +79,7 @@ const { args, upload, build } = parseArgs(
     'that, and `next` picks it; without, check App Store Connect (TestFlight → tvOS builds) first.',
 );
 const v = args.indexOf('--version');
-const version = v !== -1 ? args[v + 1] : '1.0';
+const version = v !== -1 ? args[v + 1] : appVersion();
 if (!/^\d+(\.\d+){0,2}$/.test(version ?? '')) die(`--version ${version}: want MAJOR[.MINOR[.PATCH]]`);
 
 // Before anything else: without the tvOS SDK the app targets, nothing below can work.
@@ -105,6 +106,7 @@ try {
 if (!existsSync(archivePath)) die(`archive step reported success but ${archivePath} is missing.`);
 console.log(`\narchive created: ${archivePath}`);
 checkArchivedBuildNumber(archivePath, buildNumber, die);
+checkArchivedVersion(archivePath, version, die);
 
 // The archive carries the app's dSYM, for App Store Connect to symbolicate crashes with (build
 // 1 had none: "Upload Symbols Failed"). It must be THIS binary's: the same UUID per slice.

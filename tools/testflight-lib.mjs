@@ -139,25 +139,28 @@ export const accountHint = (auth) =>
     : '"No Accounts" / "Failed to Use Accounts": Xcode\'s account session is missing or expired — sign it in\n' +
       'again (Settings → Accounts), or better, use the API key: set ASC_KEY_ID and ASC_ISSUER_ID.';
 
-/** `CFBundleVersion` of the one app in `archivePath`. */
-export function archivedBuildNumber(archivePath) {
+/** `key` in the Info.plist of the one app in `archivePath`. */
+function archivedInfo(archivePath, key) {
   const apps = join(archivePath, 'Products', 'Applications');
   const app = readdirSync(apps).find((f) => f.endsWith('.app'));
   if (!app) throw new Error(`no .app in ${apps}`);
-  return execFileSync('plutil', ['-extract', 'CFBundleVersion', 'raw', '-o', '-', join(apps, app, 'Info.plist')], { encoding: 'utf8' }).trim();
+  return execFileSync('plutil', ['-extract', key, 'raw', '-o', '-', join(apps, app, 'Info.plist')], { encoding: 'utf8' }).trim();
 }
 
-/** Die unless the archive's app carries `expected` as its `CFBundleVersion`. */
-export function checkArchivedBuildNumber(archivePath, expected, die) {
+const checkArchived = (key) => (archivePath, expected, die) => {
   let got = '';
   try {
-    got = archivedBuildNumber(archivePath);
+    got = archivedInfo(archivePath, key);
   } catch (e) {
-    die(`could not read the archived app's CFBundleVersion: ${e.message}`);
+    die(`could not read the archived app's ${key}: ${e.message}`);
   }
-  if (got !== expected) die(`the archived app's CFBundleVersion is ${got}, not ${expected}.`);
-  console.log(`archived CFBundleVersion: ${got}`);
-}
+  if (got !== expected) die(`the archived app's ${key} is ${got}, not ${expected}.`);
+  console.log(`archived ${key}: ${got}`);
+};
+
+/** Die unless the archive's app carries `expected` as its build number, or as its version. */
+export const checkArchivedBuildNumber = checkArchived('CFBundleVersion');
+export const checkArchivedVersion = checkArchived('CFBundleShortVersionString');
 
 /** `CFBundleVersion` of the app inside an exported `.ipa`. */
 export function ipaBuildNumber(ipaPath) {

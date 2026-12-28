@@ -2,6 +2,9 @@
  * Release the web build: tag + push, watch the `deploy.yml` run, then verify the
  * live version string on ff4e.github.io.
  *
+ * The version it sets in `package.json` is every platform's (`app-version.mjs`): release the
+ * web first, then the app lanes from the tagged commit.
+ *
  * GitHub builds the site; nothing is built locally. `deploy.yml` triggers on a
  * `v*` tag. This wraps the manual sequence documented in the `fish_fillets_hub`
  * task briefing so it runs as one command instead of being re-derived by hand.
@@ -28,6 +31,7 @@
 import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
+import { versionInBundle } from './app-version.mjs';
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -53,7 +57,7 @@ function verifyLive() {
   const mainPath = mainScript.startsWith('/') ? mainScript : `/${mainScript.replace(/^\.?\//, '')}`;
 
   const mainJs = sh(`curl -fsSL "https://ff4e.github.io${mainPath}"`);
-  const version = mainJs.match(/version:"?(1\.0\.\d+)"?/)?.[1] ?? mainJs.match(/v(1\.0\.\d+)/)?.[1];
+  const version = versionInBundle(mainJs);
   if (!version) die(`found ${mainPath} but no version string inside it.`);
   return version;
 }

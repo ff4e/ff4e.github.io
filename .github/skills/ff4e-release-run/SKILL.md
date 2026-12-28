@@ -26,6 +26,13 @@ local cache) and reports both the newest pushed `v*` tag and the live deployed
 version, flagging a mismatch (a deploy in progress, or stuck). This is the number
 to check before picking the next release's `MAJOR.MINOR.PATCH`.
 
+**One version for every platform**, `package.json`'s (`tools/app-version.mjs`): web `1.2.0` is
+`1.2` in the App Store, on Apple TV and on Google Play, and `1.2.1` is `1.2.1` in all of them.
+`release:web` sets it, so **release the web first, then the app lanes from that tag**; nothing
+else needs editing. A version the App Store has released is closed to new builds: another app
+build then needs a new version, which means a web release too. Build numbers stay each
+platform's own.
+
 ## 1. Run the web build locally in a browser
 
 ```bash
@@ -111,7 +118,6 @@ a change before asking whether to actually ship it.
 export ASC_KEY_ID=<key id> ASC_ISSUER_ID=<issuer id>          # the API key, as in §3
 npm run release:testflight:tvos -- --build N                 # archive only — safe, local
 npm run release:testflight:tvos -- --build next              # N = one past the latest tvOS build
-npm run release:testflight:tvos -- --build N --version 1.0.1  # tvOS has its own version
 npm run release:testflight:tvos -- --build N --upload         # archive AND ship to TestFlight
 ```
 
