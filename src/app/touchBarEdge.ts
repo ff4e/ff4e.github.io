@@ -243,6 +243,17 @@ export function preferredTouchBarEdge(
 const BUTTON_BREATHING = 6;
 
 /**
+ * How far from the screen's edge the buttons stand where nothing is in the way: what the
+ * pinned Undo keeps from its corner (`max(16px, inset + 8px)`, src/styles/tabletUndo.css).
+ *
+ * At the footprint's own 3px they were "too close to the edge" on an iPad (Martin,
+ * 2026-12-28). It is taken only from space the room leaves free, and is no part of the
+ * footprint, so it never moves the buttons to the other edge or onto a room they clear.
+ */
+export const TOUCHBAR_MARGIN = 16;
+const standOff = (inset: number): number => Math.max(TOUCHBAR_MARGIN, inset + 8);
+
+/**
  * How much of the room the buttons on each edge cover, in CSS px deep.
  *
  * The room is drawn for the WHOLE viewport — the buttons reserve nothing — and centred on
@@ -289,10 +300,11 @@ export function buttonOverlap(
  * top or vice versa"). An edge that covers nothing always beats one that covers something,
  * and when both cover, the shallower footprint wins — the top's 54px over the left's 61.
  *
- * `inset`: 0 when the buttons fit beside the room. When they do not, it is the gap between
- * the screen edge and the room, rounded up, so the buttons start ON the room rather than
- * straddling its edge — TRUHLA on a 13" iPad left ~40px each side, and the left buttons sat
- * half on it. A gap under a pixel is no gap.
+ * `inset`: what brings the buttons to `TOUCHBAR_MARGIN` from the screen's edge, or as much
+ * of it as the gap beside the room has to give. When they do not fit there, it is at least
+ * that gap, rounded up, so the buttons start ON the room rather than straddling its edge —
+ * TRUHLA on a 13" iPad left ~40px each side, and the left buttons sat half on it. A gap
+ * under a pixel is no gap.
  *
  * Measured on iPads, room centred: portrait covers nothing (VRAK's buttons go left); in
  * landscape 32-40 of the 72 rooms have no edge the buttons fit beside, and those now get the
@@ -316,7 +328,13 @@ export function touchBarPlacement(
   const o = buttonOverlap(roomW, roomH, viewportW, viewportH, mode, dpr, insetTop, clearLeft);
   const edge = o[other] < o[usual] ? other : usual;
   const gap = edge === 'top' ? o.gapTop : o.gapLeft;
-  return { edge, inset: o[edge] > 0 && gap >= 1 ? Math.ceil(gap) : 0 };
+  // The row is centred in its footprint, half the breathing room in; the column starts at `clearLeft`.
+  const [start, footprint] = edge === 'top'
+    ? [insetTop + BUTTON_BREATHING / 2, TOUCHBAR_H + insetTop]
+    : [clearLeft, TOUCHBAR_W + clearLeft];
+  const margin = standOff(edge === 'top' ? insetTop : clearLeft) - start;
+  if (o[edge] > 0) return { edge, inset: Math.max(margin, gap >= 1 ? Math.ceil(gap) : 0) };
+  return { edge, inset: Math.min(margin, Math.max(0, Math.floor(gap - footprint))) };
 }
 
 /** Just the edge of `touchBarPlacement` — what the probes and unit tests compare. */

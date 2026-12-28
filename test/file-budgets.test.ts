@@ -176,7 +176,9 @@ const BUDGETS: ReadonlyArray<readonly [path: string, maxLines: number]> = [
   // 570 -> 260: the two drivers (the story's and showmode's) left for `cutscenePlay.ts`,
   // which touches no page, so the native host can run them as they are. What stays is the
   // page's: the frame, the DOM captions and the AI frame cache.
-  ['src/app/cutscene.ts', 260],
+  // 260 -> 261: `drawCutscene` asks `subtitleWrap.ts` to re-break a caption whose tier or
+  // size changed under it; how a caption is broken is that module's.
+  ['src/app/cutscene.ts', 261],
   // 1 549. The `window.__ff` surface. Grows naturally as probes need new hooks, which is
   // fine — but it is worth noticing when it does. 1 620 -> 1 644 for three of them that
   // review asked for: `blockedMoves` (so the probe can see a key that REACHED the engine

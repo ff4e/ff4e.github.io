@@ -17,12 +17,22 @@ export function tabletSubtitleBox(
   return { left: (contentW - width) / 2, width };
 }
 
+/**
+ * How long a row on the border takes to move up for a newer one, in logic ticks.
+ *
+ * Rows there are drawn where they will REST (`cilys`), not where PosunTitulky has scrolled
+ * them (`ys`). That scroll brings rows in from under the bottom edge at two pixels a tick, a
+ * second a row: harmless while the text stood a row above the edge, but on it a line said
+ * nothing for half a second and a three-row one took three to come in, behind the voice.
+ */
+export const BORDER_SCROLL_TICKS = 2;
+
 /** A bottom-aligned caption can wave upward, but cannot dip through the clipping edge. */
 export function tabletSubtitleWaveDy(phase: number, amplitude: number): number {
   return Math.min(0, waveDy(phase, amplitude));
 }
 
-/** The lowest settled row ends at the host's bottom, including its outline. */
+/** The lowest row (at rest: `ys` is its `cilys`) ends at the host's bottom, including its outline. */
 export function tabletSubtitleLineY(
   height: number,
   ys: number,

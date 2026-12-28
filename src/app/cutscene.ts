@@ -23,6 +23,7 @@ import { perfPaint, setPerfPaint } from './framePacing.js';
 import { count, cutscene, cutsceneSubs } from './gameState.js';
 import { glCompositor, glFailed, markGlFailed } from './glPlumbing.js';
 import { clearDomSubtitles, syncDomSubtitles } from './subtitleDom.js';
+import { syncSubtitleWrap } from './subtitleWrap.js';
 import { enhancedArtActive, graphics, renderer } from './renderSettings.js';
 import { ui } from './screenState.js';
 import { contentScaleFor, scalingFilterFor } from './stageGeometry.js';
@@ -146,6 +147,7 @@ export function disposeAiKufr(): void {
 export function drawCutscene(): void {
   if (!cutscene) return;
   ui.mapSig = null; // cutscene paints #screen — invalidate the map cache
+  syncSubtitleWrap(cutsceneSubs);
   const w = cutscene.width;
   const h = cutscene.height;
   const cs = contentScaleFor(w, h); // scaled + centered in the stage like the room it plays over (KUFRIK)

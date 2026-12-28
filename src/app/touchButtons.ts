@@ -104,8 +104,8 @@ let up = false;
  */
 let edge: TouchBarEdge | null = null;
 
-/** Last `--bar-inset` written, in CSS px; 0 is also what the stylesheet assumes unset. */
-let barInset = 0;
+/** Last `--bar-inset` written, in CSS px; until then the stylesheet has its own. */
+let barInset: number | null = null;
 
 /**
  * Put the buttons on the edge where they cover the least of the current room, and say
@@ -121,8 +121,8 @@ let barInset = 0;
  * room the top buttons would cover and the left ones would not — VRAK on an iPad — now
  * moves them to the left there too (`touchBarPlacement`).
  *
- * The INSET beside it moves the buttons in from the screen edge to the room's edge when
- * they cannot fit beside the room, so they sit wholly on it rather than half on it. It is
+ * The INSET beside it keeps the buttons off the screen's edge, and moves them in to the
+ * room's edge when they cannot fit beside the room, so they sit wholly on it rather than half on it. It is
  * a custom property on the bar, not layout: the room does not move for it.
  */
 function syncEdge(): boolean {

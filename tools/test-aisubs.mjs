@@ -25,10 +25,10 @@
  *
  * It also pins the `ai` tier's SMALLER subtitle (`aiSubScale`): subtitles are laid out in
  * native game pixels in every tier, which sizes the text for 1998 bitmap art and reads
- * far too heavy over the AI upscale. That is a pure presentation transform — the engine's
- * line positions are shared with the faithful bitmap path and must not move — so it is
- * checked on the RENDERED TEXT rather than on any internal number, against the same
- * renderer in the other tier so that only `aiSubScale` differs between the two.
+ * far too heavy over the AI upscale. The engine's line positions are shared with the
+ * faithful bitmap path and must not move, so the size is checked on the RENDERED TEXT
+ * rather than on any internal number, against the same renderer in the other tier so that
+ * only `aiSubScale` differs between the two.
  */
 import { withApp } from './ui-lib.mjs';
 
@@ -189,24 +189,27 @@ await withApp(async ({ p, expect }) => {
   // of the trade, and the reason the suppression that used to live here was removed.
   expect(r1.n - r0.n >= 8, `[ai] the room keeps animating under a subtitle (${r1.n - r0.n} repaints)`);
 
-  // ── the ai tier draws the SAME line smaller, anchored to the same bottom edge ──
+  // ── the ai tier draws the SAME line smaller, on the room's bottom border ──
   //
-  // The `ai` tier's smaller subtitle is one `scale()` on the container, about its bottom
-  // edge, so glyphs, row pitch and wave amplitude shrink together. That is easy to get
-  // subtly wrong (scaling the font alone leaves the row pitch and the wave at full size),
-  // so it is measured on the rendered text rather than on the scale constant: a transform
-  // about the wrong origin scales correctly and puts the line in the wrong place, which a
-  // check on the number could not see.
+  // Measured on the rendered text rather than on the scale constant, which would not see a
+  // line of the right size in the wrong place.
   //
   // The oracle is the same renderer in the OTHER tier, so the only difference between the
   // two measurements is aiSubScale itself. Both are read in CSS pixels against the room's
   // own box.
+  // Scripted lines stop here, so a room that talks cannot push the measured ones up;
+  // `pushSubtitle` hands its line to the subtitle system directly.
+  await p.evaluate(() => window.__ff.setLang('off'));
   const domInk = async (tier) => {
     await p.evaluate((t) => window.__ff.setGraphics(t), tier);
     await p.waitForFunction((t) => (window.__ff.paintedRoomSig() || '').includes(`|${t}|`), tier);
-    await p.waitForFunction(() => window.__ff.subsActive());
-    await p.waitForFunction(() => (document.getElementById('domsubs')?.children.length ?? 0) > 0);
-    await p.waitForTimeout(2200); // let the wave settle, so the box is the resting line
+    // One short line, which neither tier breaks.
+    await p.evaluate(() => {
+      window.__ff.clearSubtitles();
+      window.__ff.pushSubtitle('Careful, fish!', 'M');
+    });
+    await p.waitForFunction(() => window.__ff.subsActive() && !window.__ff.subsAnimating());
+    await p.waitForTimeout(200); // the last tick's 80ms scroll transition
     return p.evaluate(() => {
       const frame = document.getElementById('screen').getBoundingClientRect();
       let x0 = 1e9, y0 = 1e9, x1 = -1, y1 = -1;
@@ -234,20 +237,60 @@ await withApp(async ({ p, expect }) => {
     `[ai/dom] the DOM subtitle is drawn at ~${want} of the faithful size (width ratio ${domRatio.toFixed(2)}, ` +
       `${aiDom.w.toFixed(1)}px vs ${enhDom.w.toFixed(1)}px)`,
   );
-  // The row pitch and the wave ride on the same transform, so a scale applied about the
-  // wrong origin shows up here as the line drifting off its bottom edge. The target is
-  // NOT equality: scaling about the container's bottom edge pulls the line's gap to that
-  // edge in by the same factor. Equality with a whole-line-height tolerance, which is
-  // what stood here first, would also have admitted a transform-origin of 50% 90%.
   expect(
-    Math.abs(aiDom.bottom - want * enhDom.bottom) < 0.35 * enhDom.h,
-    `[ai/dom] the DOM subtitle is anchored to the container's bottom edge ` +
-      `(${aiDom.bottom.toFixed(1)}px from the bottom, want ~${(want * enhDom.bottom).toFixed(1)}px)`,
+    aiDom.bottom >= 0 && aiDom.bottom <= 4 && enhDom.bottom > 10,
+    `[ai/dom] the DOM subtitle sits on the room's bottom border (${aiDom.bottom.toFixed(1)}px from it, ` +
+      `enhanced keeps the original's ${enhDom.bottom.toFixed(1)}px)`,
   );
   expect(
     Math.abs(aiDom.cx / aiDom.frameW - enhDom.cx / enhDom.frameW) < 0.04,
     `[ai/dom] the DOM subtitle is still centred (centre ${(aiDom.cx / aiDom.frameW).toFixed(3)} vs ${(enhDom.cx / enhDom.frameW).toFixed(3)} of the room)`,
   );
+
+  // ── a long line spreads over the room ──
+  //
+  // The engine wraps against the bitmap font, which used to leave a third of the width
+  // unused in `ai`. Its rows are broken in the drawn face now, and only there: the same line
+  // switched under the player's eyes goes back to the original's rows.
+  const spread = async (tier) => {
+    await p.evaluate((t) => window.__ff.setGraphics(t), tier);
+    await p.waitForFunction((t) => (window.__ff.paintedRoomSig() || '').includes(`|${t}|`), tier);
+    await p.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+    return p.evaluate(() => {
+      const room = document.getElementById('screen').getBoundingClientRect();
+      const rows = [...document.getElementById('domsubs').children].map((line) => {
+        const r = [...line.querySelectorAll('.subtitle-glyph')].map((g) => g.getBoundingClientRect());
+        return { l: Math.min(...r.map((x) => x.left)) - room.left, r: room.right - Math.max(...r.map((x) => x.right)) };
+      });
+      return { rows: rows.length, used: Math.max(...rows.map((x) => 1 - (x.l + x.r) / room.width)),
+        inside: rows.every((x) => x.l >= 0 && x.r >= 0) };
+    });
+  };
+  const long = 'Sea amphibious tank? Just imagine: On the moonless night, the uncomprehending defenders ' +
+    'bewilderedly watch the forest of snorkels emerging from the surf.';
+  await p.evaluate((t) => {
+    window.lastRow = document.getElementById('domsubs')?.lastElementChild;
+    window.__ff.clearSubtitles();
+    window.__ff.pushSubtitle(t, 'M');
+  }, long);
+  // Every row is where it rests from its first frame. The engine brings them in from under the
+  // bottom edge, a second a row, and drawn there the text ran seconds behind the voice.
+  const arrival = await p.evaluate(() => new Promise((done) => {
+    const look = () => {
+      const rows = [...(document.getElementById('domsubs')?.children ?? [])];
+      if (!rows.length || rows.includes(window.lastRow)) return requestAnimationFrame(look);
+      const room = document.getElementById('screen').getBoundingClientRect();
+      done({ rows: rows.length, under: rows.filter((r) => r.getBoundingClientRect().bottom > room.bottom).length });
+    };
+    look();
+  }));
+  expect(arrival.rows > 1 && arrival.under === 0, `[ai] no row starts under the room's edge (${JSON.stringify(arrival)})`);
+  const aiLong = await spread('ai');
+  const enhLong = await spread('enhanced');
+  const aiAgain = await spread('ai');
+  expect(aiLong.inside && aiLong.used > 0.75, `[ai] a long line uses the room's width (${(aiLong.used * 100).toFixed(0)}%)`);
+  expect(aiLong.rows < enhLong.rows, `[ai] and takes fewer rows than the original's (${aiLong.rows} vs ${enhLong.rows})`);
+  expect(aiAgain.rows === aiLong.rows && aiAgain.inside, `[ai] a tier switch re-breaks the line on screen (${aiAgain.rows} rows)`);
   // NOTE for anyone adding to this block: the width ratio is already asserted against
   // `want` at the top of it. A second `Math.abs(domRatio - want)` check is not a second
   // oracle — it is the same one, printing a second green line. An error common to EVERY

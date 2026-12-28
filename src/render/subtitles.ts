@@ -55,6 +55,20 @@ interface TitleLine {
   /** The voice priority the line is spoken on, if any — port bookkeeping, so an undo can
    *  keep the subtitles of the lines it carries and drop those of the ones it cut. */
   prior?: number;
+  /** The whole message this row is part of, for `rewrap` — port bookkeeping. */
+  text: string;
+}
+
+/**
+ * Breaks a message into rows for a tier that draws it in another face than the bitmap
+ * font's, or null to keep the original's breaks. One per host (the browser's is
+ * subtitleWrap.ts), handed in because measuring that face needs the host.
+ */
+export type SubtitleWrapper = (sys: SubtitleSystem, text: string) => string[] | null;
+let vectorWrapper: SubtitleWrapper | null = null;
+
+export function setSubtitleWrapper(wrapper: SubtitleWrapper | null): void {
+  vectorWrapper = wrapper;
 }
 
 /** najdi_barvu (URoom.pas:1087): nearest palette index by weighted RGB distance. */
@@ -126,7 +140,11 @@ export class SubtitleSystem {
 
   /** NovyTitulek (URoom.pas:592): word-wrap `text` to the room width, add lines.
    *  Faithful to the original: shrink the current line word-by-word (re-checking the
-   *  width each time) until it fits, add it, then recurse on the remainder. */
+   *  width each time) until it fits, add it, then recurse on the remainder.
+   *
+   *  A host's `SubtitleWrapper` may replace the ROWS, but not the time the message is up:
+   *  that still comes from the original's rows (a longer row lives longer, and the wait
+   *  before a won room closes watches these lines). */
   newSubtitle(text: string, color: string, count: number, prior?: number): void {
     const maxW = this.screenW - BORDERTITLE * 2;
     let obsah = text;
@@ -134,6 +152,7 @@ export class SubtitleSystem {
     // Every line this call emits is one sentence, however many rows it wraps to. Only
     // the port needs to know that; see `TitleLine.block`.
     const block = ++this.blockSeq;
+    const rows: string[] = [];
     for (;;) {
       let s = obsah;
       let i = s.length;
@@ -145,39 +164,70 @@ export class SubtitleSystem {
         s = s.slice(0, i - 1); // delete(s, i, ..) -> s[1..i-1]
       }
       if (this.silentFilm) this.addSilentLine(s, color, prvni);
-      else this.addLine(s, color, count, block, prior);
+      else rows.push(s);
       prvni = false;
-      if (s.length >= obsah.length) return; // whole string fit on this line
+      if (s.length >= obsah.length) break; // whole string fit on this line
       obsah = obsah.slice(i); // delete(obsah, 1, i) -> obsah[i+1..], dropping the break space
     }
+    if (this.silentFilm) return;
+    const wrapped = vectorWrapper?.(this, text);
+    if (!wrapped) {
+      for (const s of rows) this.addLine(s, color, count, block, text, prior);
+      return;
+    }
+    const ys = this.entryY();
+    const killcount = Math.max(...rows.map((s, i) => this.killcountFor(s, ys + i * ROWTITLE, count)));
+    for (const s of wrapped) this.addLine(s, color, count, block, text, prior).killcount = killcount;
+  }
+
+  /**
+   * Break the messages on screen again, after what `SubtitleWrapper` measures against
+   * changed under them (a tier switch, a resize): rows broken for one face are too wide,
+   * or too narrow, for the other. They keep their age, so nothing waves in again.
+   */
+  rewrap(): void {
+    if (this.silentFilm) return;
+    const old = this.titles.splice(0);
+    const ends = new Map<number, TitleLine>();
+    for (const t of old) ends.set(t.block, t);
+    for (const t of ends.values()) {
+      const from = this.titles.length;
+      this.newSubtitle(t.text, t.barva, t.startcount, t.prior);
+      for (const row of this.titles.slice(from)) row.killcount = t.killcount;
+    }
+    for (const t of this.titles) t.ys = t.cilys;
+  }
+
+  /** Where the next row comes in: below the last one, or at the bottom edge. */
+  private entryY(): number {
+    const last = this.titles[this.titles.length - 1];
+    return Math.max(BASETITLE, (last ? last.ys : -1000) + ROWTITLE);
+  }
+
+  private killcountFor(s: string, ys: number, count: number): number {
+    const killcount = count + Math.max(MINTIMETITLE, s.length * TIMEPERCHARTITLE);
+    return ys > 0 ? killcount + Math.floor(ys / SPEEDTITLE) : killcount;
   }
 
   /** NovyRadekTitulku (URoom.pas:520): add a title line, pushing existing ones up. */
-  private addLine(s: string, c: string, count: number, block: number, prior?: number): void {
-    let lasty: number;
-    if (this.titles.length === 0) {
-      lasty = -1000;
-    } else {
-      for (const t of this.titles) t.cilys -= ROWTITLE;
-      lasty = this.titles[this.titles.length - 1]!.ys;
-    }
-    let ys = lasty + 26;
-    if (ys < BASETITLE) ys = BASETITLE;
-    const len = s.length;
-    let killcount = count + (len * TIMEPERCHARTITLE < MINTIMETITLE ? MINTIMETITLE : len * TIMEPERCHARTITLE);
-    if (ys > 0) killcount += Math.floor(ys / SPEEDTITLE);
-    this.titles.push({
+  private addLine(s: string, c: string, count: number, block: number, text: string, prior?: number): TitleLine {
+    const ys = this.entryY();
+    for (const t of this.titles) t.cilys -= ROWTITLE;
+    const line: TitleLine = {
       obsah: s,
       barva: c,
       xs: Math.floor((this.screenW - this.font.textWidth(s)) / 2),
       ys,
       cilys: BASETITLE - ROWTITLE,
       startcount: count,
-      killcount,
+      killcount: this.killcountFor(s, ys, count),
       id: ++this.rowSeq,
       block,
+      text,
       ...(prior === undefined ? {} : { prior }),
-    });
+    };
+    this.titles.push(line);
+    return line;
   }
 
   /** PosunTitulky (URoom.pas:563): scroll lines toward their target, expire the oldest. */

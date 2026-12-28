@@ -17,7 +17,7 @@
  *     `drawIndexedRegion` — on a 2D canvas at the art's scale. Restated, not called:
  *     `drawCutscene` paints the page's own `#screen` (dom.ts) and reads the booted page's
  *     tier, renderer, font and stage state, none of which this reference page has.
- *     restates src/app/cutscene.ts `export function drawCutscene(` @ b7f86f365c2e
+ *     restates src/app/cutscene.ts `export function drawCutscene(` @ 832f50f086dc
  */
 import { AiCredits, loadAiCredits } from '../../src/render/creditsAi.js';
 import { KufrDemo } from '../../src/intro/kufrDemo.js';

@@ -101,13 +101,17 @@
            controls — and on a tablet the column is centred on a tall edge, nowhere near a
            corner, so the lead is now 3px: the same distance the top row keeps from its
            edge (54 = 3 + 48 + 3), and 11px less of the room covered (Martin, 2026-09-29:
-           "when the buttons are on the side they could be closer to the edge"). The one
-           thing that does sit in a corner, the fish indicator, keeps the old 14px as
-           `--corner-lead` (src/styles/activeFishIndicator.css).
+           "when the buttons are on the side they could be closer to the edge"). That is the
+           LEAST they keep: where the room leaves space, `--bar-inset` brings them to the
+           16px Undo stands at (`TOUCHBAR_MARGIN`, app/touchBarEdge.ts). The one thing that
+           does sit in a corner, the fish indicator, keeps those 16px as `--corner-lead`
+           (src/styles/activeFishIndicator.css).
 
            Either way it is spent INSIDE `--bar-w`, so the bar's footprint never moves. */
         --bar-lead: 3px;
-        --corner-lead: 14px;
+        --corner-lead: 16px;
+        /* `--bar-inset` until the first room is laid out: the lead and this make those 16px. */
+        --bar-inset: 13px;
       }
       html, body { height: 100%; }
       /* No double-tap zoom. It is reachable on any touch device, and it is close to
@@ -691,12 +695,12 @@
          centre of what the bar left over. The buttons float now, so the room has the whole
          viewport and `.stage`'s own centring is already the screen's. The room is never
          moved off the buttons (Martin, 2026-09-29): when they would cover it, they change
-         EDGE instead, and when no edge has room beside it they move in by `--bar-inset` to
-         sit wholly ON the room, never half on it (`app/touchBarEdge.ts`). Only their
+         EDGE instead, and when no edge has room beside it they move in by `--bar-inset`
+         (which otherwise only keeps them off the screen's edge) to sit wholly ON the room, never half on it (`app/touchBarEdge.ts`). Only their
          placement is here. */
       @media (orientation: landscape) {
         html:not([data-touchbar-edge='top']) #touchbar {
-          top: 0; left: var(--bar-inset, 0px); bottom: 0; width: var(--bar-w); flex-direction: column;
+          top: 0; left: var(--bar-inset); bottom: 0; width: var(--bar-w); flex-direction: column;
           /* Left-aligned, not centred: the lead below is the whole distance from the screen
              edge to the buttons, so centring would silently add half the leftover on top of
              it and undo the `max()`. The slack sits on the RIGHT instead, between the
@@ -720,7 +724,7 @@
            The body of this branch is the PORTRAIT rule, verbatim: same edge, same 54px.
            Keeping them identical is the point — the two top bars cannot drift apart. */
         html[data-touchbar-edge='top'] #touchbar {
-          top: var(--bar-inset, 0px); left: 0; right: 0; bottom: auto;
+          top: var(--bar-inset); left: 0; right: 0; bottom: auto;
           width: auto; height: var(--bar-h); padding-top: var(--sa-top); flex-direction: row;
         }
       }
@@ -729,9 +733,9 @@
          with the landscape left rule's body verbatim. `left` is the only value that moves
          them here; an absent or stale 'top' attribute leaves the default. */
       @media (orientation: portrait) {
-        html:not([data-touchbar-edge='left']) #touchbar { left: 0; right: 0; top: var(--bar-inset, 0px); height: var(--bar-h); padding-top: var(--sa-top); flex-direction: row; }
+        html:not([data-touchbar-edge='left']) #touchbar { left: 0; right: 0; top: var(--bar-inset); height: var(--bar-h); padding-top: var(--sa-top); flex-direction: row; }
         html[data-touchbar-edge='left'] #touchbar {
-          top: 0; left: var(--bar-inset, 0px); bottom: 0; width: var(--bar-w); flex-direction: column;
+          top: 0; left: var(--bar-inset); bottom: 0; width: var(--bar-w); flex-direction: column;
           align-items: flex-start;
           padding-left: max(var(--sa-left), var(--bar-lead)); padding-bottom: var(--sa-bottom);
         }

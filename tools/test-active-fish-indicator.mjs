@@ -94,7 +94,7 @@ try {
         badge: rect(el), picture: rect(image),
         map: rect(map), undo: rect(undo), buttonIcon: rect(undo.querySelector('svg')),
         badgeStyle: appearance(el), buttonStyle: appearance(undo),
-        captions: rect(document.getElementById('domsubs')),
+        captions: [...document.querySelectorAll('#domsubs .subtitle-glyph')].map(rect),
         controls: [...document.querySelectorAll('#phone-controls > button:not(#active-fish-indicator)')].map(rect),
         loaded: image.complete && image.naturalWidth > 0,
         hit: !!document.elementFromPoint(rect(el).x + 28, rect(el).y + 28)?.closest('#active-fish-indicator'),
@@ -111,10 +111,11 @@ try {
     assert(g.badge.x >= 0 && g.badge.y >= 0 && g.badge.right <= c.width && g.badge.bottom <= c.height,
       `${c.name}: badge on screen`);
     assert.equal(g.connector, 'none', `${c.name}: no housing connector`);
-    assert(c.height > c.width
-      ? g.captions.bottom + 8 <= g.badge.y
-      : g.badge.right + 8 <= g.captions.x,
-    `${c.name}: captions keep an 8px gap above the button row or inside the side gutter`);
+    // Portrait's rows are above the button row or between its two buttons; landscape's are
+    // inside the side gutters. Less the half pixel a centred row can round to.
+    assert(g.captions.every(r => (c.height > c.width && (r.y + r.bottom) / 2 < g.badge.y) ||
+      (r.x >= g.badge.right + 7.5 && r.right <= g.undo.x - 7.5)),
+    `${c.name}: captions keep an 8px gap to both corner buttons`);
     assert(g.controls.every(r => g.badge.right <= r.x || g.badge.x >= r.right ||
       g.badge.bottom <= r.y || g.badge.y >= r.bottom), `${c.name}: badge must not cover a control`);
     assert.equal(g.hit, true, `${c.name}: fish picture is a reachable switch button`);

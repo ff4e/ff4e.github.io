@@ -10,7 +10,7 @@
  * (`presentRect`), with the text sized from the stage as the browser sizes it.
  */
 import { FontData } from '../../src/render/font.js';
-import { SubtitleSystem } from '../../src/render/subtitles.js';
+import { SubtitleSystem, setSubtitleWrapper } from '../../src/render/subtitles.js';
 import { subtitleScale } from '../../src/render/subtitleGeom.js';
 import { parseFfr } from '../../src/data/ffr.js';
 import { parseFft, type FftEntry } from '../../src/data/fft.js';
@@ -45,7 +45,7 @@ export const SUB_CASES: readonly SubCase[] = [
     room: 1, lang: 'cz', say: [[1, '1st-m-cotobylo'], [8, '1st-v-netusim'], [16, '1st-m-pockej']], count: 34, win: TV, density: 1,
   },
   {
-    name: 'wrapped', what: 'a room as big as the stage: long lines wrapped, stacked, each message fitted smaller; a digit-coded speaker',
+    name: 'wrapped', what: 'a room as big as the stage: long lines broken in the drawn face and stacked; a digit-coded speaker',
     room: 42, lang: 'cz', say: [[1, 'dr1-v-urcite', 17], [30, 'dr-4-magazin', 17]], count: 60, win: TV, density: 1,
   },
   {
@@ -78,7 +78,6 @@ export interface SubScene {
   readonly devW: number;
   readonly devH: number;
   readonly density: number;
-  readonly face: string | null;
 }
 
 /**
@@ -95,7 +94,10 @@ export function roomBox(w: number, h: number, win: readonly [number, number], de
   return { box: { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier }, devW, devH };
 }
 
-export async function buildSubScene(c: SubCase, bytes: (url: string) => Promise<Uint8Array>): Promise<SubScene> {
+/** `rowsIn` is the side's own `SubtitleWrapper`: a message's rows in a box, measured in its face. */
+export async function buildSubScene(
+  c: SubCase, bytes: (url: string) => Promise<Uint8Array>, rowsIn: (text: string, box: SubtitleBox) => string[],
+): Promise<SubScene> {
   const nnn = (n: number): string => String(n).padStart(3, '0');
   const [chars, chartab, charcol, ffrBytes] = await Promise.all([
     bytes('/data/Intro/Chars.dat'), bytes('/data/Intro/Chartab.dat'), bytes('/data/Intro/Charcol.dat'),
@@ -106,6 +108,8 @@ export async function buildSubScene(c: SubCase, bytes: (url: string) => Promise<
   const room = new Room(ffr);
   const wall = room.bitmaps[room.wallItem.bmp]!;
   const sys = new SubtitleSystem(font, ffr.palette, ffr.width, wall.w, wall.h);
+  const { box, devW, devH } = roomBox(wall.w, wall.h, c.win, c.density, AI_SUB_SCALE);
+  setSubtitleWrapper((_, text) => rowsIn(text, box));
   const fft = new Map<number, FftEntry[]>();
   for (const [, , from = c.room] of c.say) if (!fft.has(from)) fft.set(from, parseFft(await bytes(`/data/Title/${nnn(from)}.fft`)));
   for (let tick = 0; tick <= c.count; tick++) {
@@ -118,6 +122,5 @@ export async function buildSubScene(c: SubCase, bytes: (url: string) => Promise<
     }
     sys.tick(tick);
   }
-  const { box, devW, devH } = roomBox(wall.w, wall.h, c.win, c.density, AI_SUB_SCALE);
-  return { sys, count: c.count, box, devW, devH, density: c.density, face: c.face ?? null };
+  return { sys, count: c.count, box, devW, devH, density: c.density };
 }

@@ -202,8 +202,8 @@ function measure(ref, nat, density) {
  * The tolerance, measured (native/README.md has the table): BOX in CSS px — a glyph edge
  * landing on the neighbouring device pixel; LOCAL the worst window's mean blurred difference
  * (0–255), over 2·WINDOW_PX+1 CSS px, about a glyph's stem-and-counter; COLOUR the fill's
- * mean, per channel. Measured worst on correct frames: box 1, local 29.6 (retina), colour
- * 5.2. Measured least among the self-test's wrong frames: local 47.1 (one letter changed),
+ * mean, per channel. Measured worst on correct frames: box 1, local 32.1 (retina), colour
+ * 5.7. Measured least among the self-test's wrong frames: local 47.1 (one letter changed),
  * colour 35.3 (channels swapped), box 2 (moved two pixels; also local 57.2).
  */
 const WINDOW_PX = 3;

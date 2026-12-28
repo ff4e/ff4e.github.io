@@ -66,7 +66,7 @@ import { runMenuSmoke } from './menuSmoke.js';
 import { runSmoke } from './smoke.js';
 import { runMapSmoke } from './mapSmoke.js';
 import { SUB_CASES, buildSubScene } from './subtitleScene.js';
-import { SubtitleLayout } from './subtitleLayout.js';
+import { SubtitleLayout, wrapForBox } from './subtitleLayout.js';
 import { loadFace } from './subtitleFonts.js';
 import { GlyphAtlas, drawSubtitles } from './subtitleDraw.js';
 import { loadSubtitleAssets } from './roomSubtitles.js';
@@ -232,15 +232,15 @@ async function renderMapCase(name: string): Promise<void> {
 async function renderSubsCase(name: string): Promise<void> {
   const c = SUB_CASES.find((x) => x.name === name);
   if (!c) throw new Error(`no subtitle case ${name}`);
-  const scene = await buildSubScene(c, readBytes);
-  const face = await loadFace(scene.face, readBytes);
+  const face = await loadFace(c.face ?? null, readBytes);
+  const scene = await buildSubScene(c, readBytes, (text, box) => wrapForBox(face, text, box));
   const mutate = arg('--mutate');
   const rows = scene.sys.debugLines().map((t, i) => mutateRow(t, i, mutate));
   const box = mutate === 'size' ? { ...scene.box, textScale: scene.box.textScale * 1.06 } : scene.box;
   const now = mutate === 'late' ? scene.count - 1 : scene.count;
   const source = { debugLines: () => rows, vectorScreen: scene.sys.vectorScreen };
   let frame = new SubtitleLayout(face).layout(source, now, box, face.name);
-  if (mutate === 'shift') frame = { ...frame, lines: frame.lines.map((l) => ({ ...l, baseline: l.baseline + 2 / scene.density / frame.tier })) };
+  if (mutate === 'shift') frame = { ...frame, lines: frame.lines.map((l) => ({ ...l, baseline: l.baseline + 2 / scene.density })) };
   if (mutate === 'outline') frame = { ...frame, lines: frame.lines.map((l) => ({ ...l, strokeW: 0 })) };
   const screen = new NativeSurface(scene.devW, scene.devH);
   drawSubtitles(screen, frame, face, new GlyphAtlas(), scene.density);

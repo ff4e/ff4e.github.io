@@ -3,37 +3,37 @@
  * numbers a GPU can draw (native/js/subtitleDraw.ts).
  *
  * What a subtitle SAYS and where its rows sit is not decided here. It is the game's own,
- * shared with the browser: `SubtitleSystem` (src/render/subtitles.ts) wraps the text
- * against the original bitmap font, stacks and scrolls the rows, times them out and
- * resolves the speaker colour, and `subtitleGeom.ts` holds every rule the vector renderer
- * measures from (size, readable band, fit-to-room, baseline, wave, stroke, bevel). Both
+ * shared with the browser: `SubtitleSystem` (src/render/subtitles.ts) stacks and scrolls the
+ * rows, times them out and resolves the speaker colour, `subtitleBreaks.ts` breaks a message
+ * into rows from the widths `wrapForBox` measures, and `subtitleGeom.ts` holds every rule the
+ * vector renderer measures from (size, readable band, fit-to-room, wave, stroke, bevel). All
  * are DOM-free and imported, not restated.
  *
  * What IS restated is the part of `syncDomSubtitles` that composes those rules — the
  * desktop branch (no phone word flow, no tablet layout: a TV is neither) — because it is
  * welded to DOM mechanics there: the fit is measured with a hidden span, the glyphs are
- * inline-blocks centred by `text-align`, the wave is Web Animations keyframes and the `ai`
- * tier's shrink is a CSS transform on the layer. Sharing it would mean restructuring the web
+ * inline-blocks centred by `text-align` and the wave is Web Animations keyframes. Sharing it would mean restructuring the web
  * renderer for a host the web does not ship, so the copy is pinned instead: any change to
  * that function fails `npm run test` until this file has been re-read against it.
  *
  * Coordinates are CSS px in the room's on-screen box, with (0, 0) at its top-left — the
- * box `#screen` and the subtitle layer share. Everything is before the tier's shrink, which
- * is returned separately (`origin`, `tier`) because it is a transform of the whole layer.
+ * box `#screen` and the subtitle layer share.
  */
 import {
   VECTOR_GEOM,
   bevelBottomRgb,
   bevelSpan,
-  clampTextScale,
   fitBlockFontPx,
   fitScreenW,
   lineAnchor,
-  lineOffset,
+  revealStep,
   strokeWidth,
-  waveDy,
+  textBudget,
+  tierTextScale,
 } from '../../src/render/subtitleGeom.js';
 import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
+import { wrapEvenly } from '../../src/render/subtitleBreaks.js';
+import { BORDER_SCROLL_TICKS, tabletSubtitleLineY, tabletSubtitleWaveDy } from '../../src/app/tabletSubtitleLayout.js';
 import type { SubtitleSystem } from '../../src/render/subtitles.js';
 
 /** One row as the subtitle system hands it to a vector renderer. */
@@ -56,7 +56,7 @@ export interface SubtitleBox {
   readonly boxScale: number;
   /** The text's scale before the readable band (`subtitleScale(stage.scale, boxScale)`). */
   readonly textScale: number;
-  /** The `ai` tier's shrink of the whole layer (`aiSubScale`), about its bottom centre. */
+  /** The `ai` tier's shrink of the text (`aiSubScale`). */
   readonly tier: number;
 }
 
@@ -90,13 +90,9 @@ export interface LaidLine {
 
 export interface SubtitleFrame {
   readonly lines: readonly LaidLine[];
-  /** The tier's shrink, and the point it is about (the layer's bottom centre). */
-  readonly tier: number;
-  readonly originX: number;
-  readonly originY: number;
 }
 
-/** The `ai` tier's shrink of the subtitle layer. restates src/app/introOverlay.ts `export let aiSubScale =` @ a11052ca99b4 */
+/** The `ai` tier's shrink of the subtitle text. restates src/app/introOverlay.ts `export let aiSubScale =` @ a11052ca99b4 */
 export const AI_SUB_SCALE = 0.75;
 
 /** The outline colour: `-webkit-text-stroke`'s `rgb(5,5,12)` (subtitleDom.ts). */
@@ -110,28 +106,49 @@ const layoutUnit = (v: number): number => Math.round(v * 64) / 64;
 
 /**
  * The wave's offset at phase `p`, as the compositor runs it: `waveFrames`' keyframes —
- * `waveDy` sampled 25 times, each written `toFixed(2)` — interpolated linearly, held at the
- * last one once the wave is over. Not `waveDy` itself: that is the curve the keyframes
- * approximate, and the browser shows the approximation.
+ * the wave of a line on the room's border, which only ever rises, sampled 25 times, each
+ * written `toFixed(2)` — interpolated linearly, held at the last one once the wave is over.
+ * Not the curve itself: the browser shows the approximation.
  * restates src/app/subtitleDom.ts `function waveFrames(` @ a692c320ad5b
  */
 export function sampledWaveDy(p: number, amp: number): number {
-  const at = (k: number): number => Number(waveDy((k / WAVE_KEYFRAMES) * VECTOR_GEOM.waveLen, amp).toFixed(2));
+  const at = (k: number): number => Number(tabletSubtitleWaveDy((k / WAVE_KEYFRAMES) * VECTOR_GEOM.waveLen, amp).toFixed(2));
   const q = Math.max(0, Math.min(1, p / VECTOR_GEOM.waveLen)) * WAVE_KEYFRAMES;
   const k = Math.min(WAVE_KEYFRAMES - 1, Math.floor(q));
   return at(k) + (at(k + 1) - at(k)) * (q - k);
 }
 
+/**
+ * `text` as the rows it is drawn in inside `box` (the browser's subtitleWrap.ts, whose
+ * measurement this restates: words unkerned, at the size the text is drawn at).
+ * restates src/app/subtitleWrap.ts `export function captionMeasure(` @ a8d5c7b8a957
+ * restates src/app/subtitleWrap.ts `function measureWords(` @ c48075dc8a50
+ */
+export function wrapForBox(face: SubtitleFace, text: string, box: SubtitleBox): string[] {
+  const textScale = tierTextScale(box.textScale, box.boxScale, box.tier);
+  const fontPx = Number((VECTOR_GEOM.fontPx * textScale).toFixed(2));
+  const width = (word: string): number =>
+    face.advances([...vectorSubtitleText(word)], fontPx).reduce((s, a) => s + a, 0);
+  return wrapEvenly(text, (words) => ({ words: words.map(width), space: width(' ') }),
+    Math.floor(textBudget(box.cssW, textScale)));
+}
+
 interface Built {
   /** The message's fit, decided once when the row was built (`DomLine.fit`). */
   readonly fit: number;
-  /** The wave's amplitude, from the row's position when it was built. */
-  readonly amp: number;
+  /** The row's place, and the move to it from the last one, started at tick `at`. */
+  from: number;
+  to: number;
+  at: number;
 }
+
+/** Where a row is at `now`: the browser's linear `transition` between its places. */
+const placeAt = (b: Built, now: number): number =>
+  b.from + (b.to - b.from) * Math.max(0, Math.min(1, (now - b.at) / BORDER_SCROLL_TICKS));
 
 /**
  * The layout of one subtitle system's rows, kept across frames as `syncDomSubtitles` keeps its
- * layer: a row's fit and wave amplitude are decided when it first appears and kept while it
+ * layer: a row's fit is decided when it first appears and kept while it
  * lives, and a change of font or fit budget rebuilds them all.
  */
 export class SubtitleLayout {
@@ -151,15 +168,16 @@ export class SubtitleLayout {
    * Where everything is at `now` — the game's tick count, with the fraction of the tick that
    * has passed (a glyph's wave runs on wall time in the browser, between ticks).
    *
-   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ 637f141f0c4d
-   * — its desktop branch: `detached` and `tablet` false, the layer at the room's box.
+   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ d1c7d84ff2b4
+   * — its desktop `ai` branch: `detached` and `tablet` false, `ai` (and so `onBorder`) true,
+   * the layer at the room's box.
    */
   layout(source: SubtitleSource, now: number, box: SubtitleBox, fontKey = ''): SubtitleFrame {
     if (source !== this.source) this.reset();
     this.source = source;
     const rows = source.debugLines();
     const { w: screenW, h: screenH } = source.vectorScreen;
-    const textScale = clampTextScale(box.textScale, box.boxScale);
+    const textScale = tierTextScale(box.textScale, box.boxScale, box.tier);
     const fontPx = VECTOR_GEOM.fontPx * textScale;
     const fontCss = Number(fontPx.toFixed(2));
     const font = `${fontKey} ${fontCss}`;
@@ -193,23 +211,32 @@ export class SubtitleLayout {
     }
 
     const lines: LaidLine[] = [];
+    const amp = lineAnchor(0, screenH).amp * textScale;
     for (const t of rows) {
       let b = this.built.get(t.id);
+      const fit = b?.fit ?? blockFit.get(t.block)!;
+      const fs = fontPx * fit;
+      const lineCss = fit === 1 ? fontCss : Number(fs.toFixed(2));
+      const { inset, boxH } = this.lineBox(lineCss);
+      const y = tabletSubtitleLineY(box.cssH, t.cilys, textScale, boxH, strokeWidth(fs));
       if (!b) {
-        b = { fit: blockFit.get(t.block)!, amp: lineAnchor(t.ys, screenH).amp * textScale };
+        b = { fit, from: y, to: y, at: now };
         this.built.set(t.id, b);
+      } else if (y !== b.to) {
+        b.from = placeAt(b, now);
+        b.to = y;
+        b.at = now;
       }
-      const fs = fontPx * b.fit;
-      const lineCss = b.fit === 1 ? fontCss : Number(fs.toFixed(2));
-      const baseline = screenH * box.boxScale + lineOffset(t.ys) * textScale;
+      const baseline = placeAt(b, now) + inset;
       const chars = [...vectorSubtitleText(t.obsah)];
       const adv = this.face.advances(chars, lineCss).map((a) => Math.ceil(a * 64) / 64);
       let x = layoutUnit((box.cssW - adv.reduce((s, a) => s + a, 0)) / 2);
       const cas = now - t.startcount;
+      const step = revealStep(chars.length);
       const glyphs: LaidGlyph[] = [];
       chars.forEach((ch, i) => {
-        const p = cas * VECTOR_GEOM.wavePerTick - (i + 1);
-        if (ch !== ' ' && p >= 0) glyphs.push({ ch, x, dy: sampledWaveDy(p, b.amp) });
+        const p = cas * VECTOR_GEOM.wavePerTick - (i + 1) * step;
+        if (ch !== ' ' && p >= 0) glyphs.push({ ch, x, dy: sampledWaveDy(p, amp) });
         x += adv[i]!;
       });
       const [r, g, bl] = t.rgb;
@@ -219,9 +246,7 @@ export class SubtitleLayout {
         top: [r, g, bl], bottom: bevelBottomRgb(r, g, bl), bevelTop: top, bevelBottom: bottom, glyphs,
       });
     }
-    // The layer's border box is the room's box plus a 1px border, and the shrink is about its
-    // bottom centre — one pixel below the room's bottom edge.
-    return { lines, tier: box.tier, originX: box.cssW / 2, originY: box.cssH + 1 };
+    return { lines };
   }
 
   /**
@@ -244,18 +269,24 @@ export class SubtitleLayout {
   }
 
   /**
+   * `measureBaseline`, from the face's metrics: half the line gap above the ascent, as CSS
+   * splits it, each metric a whole pixel as Chromium rounds them. The lowest row stands on
+   * the room's border by its descent, so a fraction kept here would lift it off the browser's.
+   * restates src/app/subtitleDom.ts `function measureBaseline(` @ 6bffafa1dbd0
+   */
+  private lineBox(fontCss: number): { asc: number; desc: number; inset: number; boxH: number } {
+    const [asc, desc, gap] = this.face.metrics(fontCss).map(Math.round) as [number, number, number];
+    return { asc, desc, inset: gap / 2 + asc, boxH: asc + desc + gap };
+  }
+
+  /**
    * The bevel's ends relative to the baseline, as the browser places them. The ramp is
    * `bevelSpan`, written as percentages of the line box the baseline was measured in, and
    * applied to the fill span — an inline box, whose background is its content area (ascent
    * + descent, no line gap). The two agree for a face with no line gap; FreeSans has one.
-   * The inset and box height are `measureBaseline`'s, from the face's metrics (half the line
-   * gap above the ascent, as CSS splits it).
-   * restates src/app/subtitleDom.ts `function measureBaseline(` @ 6bffafa1dbd0
    */
   private bevel(fs: number, fontCss: number): { top: number; bottom: number } {
-    const [asc, desc, gap] = this.face.metrics(fontCss);
-    const inset = gap / 2 + asc;
-    const boxH = asc + desc + gap;
+    const { asc, desc, inset, boxH } = this.lineBox(fontCss);
     const ramp = bevelSpan(fs);
     const at = (v: number): number => -asc + (Number((((inset + v) / boxH) * 100).toFixed(2)) / 100) * (asc + desc);
     return { top: at(ramp.top), bottom: at(ramp.bottom) };

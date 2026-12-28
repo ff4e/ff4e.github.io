@@ -4,8 +4,8 @@
  * old port only stripped ONE trailing word without re-checking, so multi-word lines in
  * narrow rooms stayed too wide and ran off the left edge — this is the regression guard.
  */
-import { describe, it, expect } from 'vitest';
-import { SubtitleSystem } from '../src/render/subtitles.js';
+import { afterEach, describe, it, expect } from 'vitest';
+import { SubtitleSystem, setSubtitleWrapper } from '../src/render/subtitles.js';
 import type { FontData } from '../src/render/font.js';
 import type { FfrPaletteEntry } from '../src/data/ffr.js';
 
@@ -135,6 +135,51 @@ describe('block: which lines are one message', () => {
     const ls = sub.debugLines();
     expect(ls).toHaveLength(2);
     expect(ls[0]!.block).not.toBe(ls[1]!.block);
+  });
+});
+
+describe('a host that breaks the rows itself', () => {
+  afterEach(() => setSubtitleWrapper(null));
+
+  const TEXT = 'aaaa bbbb cccc dddd eeee ffff gggg';
+  /** How many ticks `sub` still shows anything. */
+  const life = (sub: SubtitleSystem): number => {
+    let c = 0;
+    while (sub.active && c < 1000) sub.tick(++c);
+    return c;
+  };
+  const narrow = (): SubtitleSystem => new SubtitleSystem(fakeFont, palette, 9, 140, 100);
+
+  it('shows its rows as one message, for as long as the original would have', () => {
+    const original = narrow();
+    original.newSubtitle(TEXT, 'M', 0);
+    expect(original.debugLines().length).toBeGreaterThan(2);
+    setSubtitleWrapper(() => [TEXT]);
+    const sub = narrow();
+    sub.newSubtitle(TEXT, 'M', 0);
+    expect(sub.debugLines().map((l) => l.obsah)).toEqual([TEXT]);
+    // Rows leave one a tick, so the last of several is a few ticks behind a single one.
+    expect(Math.abs(life(sub) - life(original))).toBeLessThan(5);
+  });
+
+  it('breaks the lines on screen again, at the same age and with the same time left', () => {
+    let rows: string[] | null = [TEXT];
+    setSubtitleWrapper(() => rows);
+    const sub = narrow();
+    sub.newSubtitle(TEXT, 'M', 0);
+    sub.newSubtitle('last', 'V', 5, 132);
+    for (let c = 6; c <= 20; c++) sub.tick(c);
+    rows = null; // e.g. switched to the bitmap font
+    sub.rewrap();
+    const ls = lines(sub);
+    expect(ls.map((l) => l.obsah).join(' ')).toBe(`${TEXT} last`);
+    expect(ls.every((l) => l.xs >= 0)).toBe(true);
+    const shown = sub.debugLines();
+    expect(new Set(shown.map((l) => l.block)).size).toBe(2);
+    expect([shown[0]!.startcount, shown.at(-1)!.startcount]).toEqual([0, 5]);
+    expect(shown.map((l) => l.ys)).toEqual(shown.map((_, i) => -26 * (shown.length - i)));
+    sub.retain((prior) => prior === 1);
+    expect(sub.debugLines().some((l) => l.obsah === 'last')).toBe(false); // kept its voice
   });
 });
 
