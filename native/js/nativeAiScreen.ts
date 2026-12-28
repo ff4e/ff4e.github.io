@@ -5,7 +5,7 @@
  * WebGL backend calls, so the only thing the native side owns is the shader that
  * consumes those numbers. That is what keeps the two backends comparable.
  */
-import { RIPPLE_GPU_SLOTS, activeRipples, aiImagePatch, aiImageRevision, wobblePhase } from '../../src/render/aiTarget.js';
+import { RIPPLE, RIPPLE_GPU_SLOTS, activeRipples, aiImagePatch, aiImageRevision, wobblePhase } from '../../src/render/aiTarget.js';
 import type { AiImage, AiTarget, AiWobble } from '../../src/render/aiTarget.js';
 import type { NativeTexture } from './nativeApi.js';
 import { NativeCanvas } from './nativeCanvas.js';
@@ -128,7 +128,7 @@ export class NativeAiScreen implements AiTarget {
     }
     __native.background(
       b.id, this.texOf(wall).id, scale, b.width, wobble !== null,
-      wobble ? wobble.wamp / 2 : 0, wobble ? wobble.wper : 1, wobble ? wobblePhase(wobble) : 0,
+      wobble ? (wobble.wamp / 2) * RIPPLE.swell : 0, wobble ? wobble.wper : 1, wobble ? wobblePhase(wobble) : 0,
       Math.min(rips.length, RIPPLE_GPU_SLOTS), this.rip, this.ripPh, zx,
     );
   }

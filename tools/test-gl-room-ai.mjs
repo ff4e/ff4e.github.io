@@ -348,6 +348,14 @@ try {
  */
 const NEAREST_UPSCALED = new Set([72]);
 
+/**
+ * Share of native bands that must vary within themselves. The score follows the size of the
+ * swell, so it has to be re-measured when `RIPPLE.swell` is retuned. At 0.55, over three
+ * runs, the 12 rooms score 0.21..0.51; the same rooms with BG_FS put back to the 1998
+ * sampling score 0..0.056 (and exactRows = 1).
+ */
+const MIN_BANDS_VARYING = 0.12;
+
 async function wobbleAt(num) {
   await enter(num);
   // A room with no staged AI art has no ×S background to score. (Room 72 was that case
@@ -387,7 +395,7 @@ for (const num of ROOM_LIST) {
     // (b) …and it is emphatically NOT the banded one.
     if (!(r.bandedMax >= 8)) fail(`still matches the BANDED expectation (max=${r.bandedMax}) — regressed to per-native-row?`);
     if (!(r.exactRows < 0.6)) fail(`${(r.exactRows * 100).toFixed(0)}% of rows are exact integer translations — the shift is not fractional`);
-    if (!(r.bandsVarying > 0.25)) fail(`only ${(r.bandsVarying * 100).toFixed(0)}% of native bands vary within themselves — still banded`);
+    if (!(r.bandsVarying > MIN_BANDS_VARYING)) fail(`only ${(r.bandsVarying * 100).toFixed(0)}% of native bands vary within themselves — still banded`);
   } catch (e) {
     ok = false;
     console.log(`  FAIL wobble room ${num}: ${String(e).slice(0, 100)}`);
@@ -418,7 +426,7 @@ try {
     // (c) measured on the pixels alone.
     if (!(smooth.scoredRows > 300)) fail(`too few scorable rows (${smooth.scoredRows})`);
     if (!(smooth.exactRows < 0.6)) fail(`${(smooth.exactRows * 100).toFixed(0)}% of rows are exact integer translations — the shift is not fractional`);
-    if (!(smooth.bandsVarying > 0.25)) fail(`only ${(smooth.bandsVarying * 100).toFixed(0)}% of native bands vary within themselves — still banded`);
+    if (!(smooth.bandsVarying > MIN_BANDS_VARYING)) fail(`only ${(smooth.bandsVarying * 100).toFixed(0)}% of native bands vary within themselves — still banded`);
     console.log(
       `  wobble room 3 (wamp=${smooth.wamp} wper=${smooth.wper} wspd=${smooth.wspd}): ` +
         `oracleMax=${smooth.oracleMax.toFixed(2)} rmse=${smooth.oracleRmse.toFixed(3)} bandedMax=${smooth.bandedMax} ` +

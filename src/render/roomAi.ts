@@ -23,12 +23,13 @@
  *    1998 sampling of the wobble — the tier's one backend-dependent difference,
  *    documented on `AiTarget.background`.
  *
- * 2. AN ADDITION, i.e. a LIBERTY. The ripple trains (`activeRipples`, aiTarget.ts) are
- *    motion the original never had at all: a fine wave that rises through the water
- *    every few seconds. No amount of resolution derives that from the 1998 engine, and
- *    calling it a resampling would be dishonest. It is here because it was asked for and
- *    it looks right, it is confined to this tier and this backend, and it is switchable
- *    (`RIPPLE.amp = 0` restores the pure resampled wobble exactly).
+ * 2. A LIBERTY. The ripple trains (`activeRipples`, aiTarget.ts) are motion the original
+ *    never had at all: fine waves that keep rising through the water. The base swell is
+ *    also drawn smaller than the room's own `wamp` (`RIPPLE.swell`). No amount of
+ *    resolution derives either from the 1998 engine, and calling them a resampling would
+ *    be dishonest. They are here because they were asked for and look right, they are
+ *    confined to this tier and this backend, and they are switchable (`RIPPLE.amp = 0`
+ *    with `RIPPLE.swell = 1` restores the pure resampled wobble exactly).
  *
  * Game state, timing and logic are untouched by all of it: nothing above moves an item,
  * changes a tick, or is read by anything the simulation can see.
