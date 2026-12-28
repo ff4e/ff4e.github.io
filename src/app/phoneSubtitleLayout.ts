@@ -1,4 +1,4 @@
-import { evenRowStarts, filledRowStarts, type WordWidths } from '../render/subtitleBreaks.js';
+import { shapedRowStarts } from '../render/subtitleBreaks.js';
 
 /** Phone captions keep a screen-sized font; words wrap instead of shrinking the glyphs. */
 export const PHONE_SUBTITLE_FONT_PX = 20;
@@ -105,22 +105,15 @@ export function phoneSubtitleStrip(hostW: number): PhoneSubtitleStrip {
 }
 
 /**
- * The words that start a message's rows, `up` px above the lowest row's bottom, and whether
- * it has to stay above the buttons.
+ * Break each message to stand between the corner buttons; without a strip, CSS wraps them.
  *
- * Every message stands between the buttons, so captions are always in one place. Only one
- * with a word wider than the gap cannot.
- */
-export function phoneMessageRows(widths: WordWidths, strip: PhoneSubtitleStrip, up: number): { starts: number[]; above: boolean } {
-  const starts = filledRowStarts(widths, (r) => (up + r * ROW_PX < strip.beside ? strip.narrow : strip.full));
-  return starts ? { starts, above: false } : { starts: evenRowStarts(widths, strip.full), above: true };
-}
-
-/**
- * Break each message to pass between the corner buttons; without a strip, CSS wraps them.
+ * A message is a box in the shape of the space there: full-width rows over the narrow ones
+ * between the buttons, as many as its text needs. It is shaped once, as it arrives, and keeps
+ * its shape while newer ones push it up, so its glyphs only ever move vertically.
  *
- * A message is broken once, as it arrives at the bottom. Newer ones push it up, where every
- * row has at least the width it was broken for, so its glyphs only ever move vertically.
+ * The box ends with its text. One that leaves narrow rows unused stands that much higher
+ * while it is the lowest, for its wide rows to clear the buttons, and has no gap under it
+ * once a newer message is there.
  */
 export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): void {
   const key = strip ? `${strip.full}|${strip.narrow}|${strip.beside}` : '';
@@ -132,17 +125,18 @@ export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStr
       for (const br of message.querySelectorAll('br')) br.remove();
       if (strip) {
         const words = [...message.querySelectorAll('.subtitle-word')];
-        const { starts, above } = phoneMessageRows(
-          { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() }, strip, up);
+        const { starts, narrowRows } = shapedRowStarts(
+          { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() },
+          strip.full, strip.narrow, Math.ceil(strip.beside / ROW_PX));
         for (const i of starts.slice(1)) words[i]!.before(document.createElement('br'));
         message.dataset.rows = String(starts.length);
-        message.dataset.above = above ? '1' : '';
+        message.dataset.narrowRows = String(narrowRows);
       }
     }
-    // Whatever has arrived below it, a full-width row stays clear of the buttons.
-    const lift = strip && message.dataset.above ? Math.max(0, strip.beside + GAP_PX - up) : 0;
+    const rows = Number(message.dataset.rows), narrowRows = Number(message.dataset.narrowRows);
+    const lift = strip && rows > narrowRows ? Math.max(0, strip.beside - narrowRows * ROW_PX - up) : 0;
     const margin = lift ? `${lift}px` : '';
     if (message.style.marginBottom !== margin) message.style.marginBottom = margin;
-    if (strip) up += lift + Number(message.dataset.rows) * ROW_PX + PHONE_MESSAGE_GAP_PX;
+    if (strip) up += lift + rows * ROW_PX + PHONE_MESSAGE_GAP_PX;
   }
 }

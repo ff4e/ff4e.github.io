@@ -140,7 +140,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
 | `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
 | `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
-| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's messages broken to stand between the corner buttons, and arrival-only compositor scrolling. |
+| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's messages as boxes in the shape of the space around the corner buttons, stacked as they arrive, and arrival-only compositor scrolling. |
 | `tabletSubtitleLayout.ts` | | Captions on the game's bottom edge (tablets, and the `ai` tier everywhere but phones): alignment, rows placed at rest, upward-only waves; and tablet width clearance where Undo overlaps the game. |
 | `touchPinch.ts` | | Continuous two-finger scale/centroid samples and gameplay suppression until all fingers lift. |
 | `dom.ts` | 1.3 k | The element handles and their 2D contexts. |
@@ -276,7 +276,7 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |
 | `subtitleGeom.ts` | 3.8 k | The geometry a vector subtitle line is built from — fit-to-room size (one per message, not per row), wave phase and curve, baseline and amplitude, stroke and bevel, the split that lets the text be scaled from the stage while the room is scaled to fit, and the readable band the font size is held inside. Pure and import-free, so the renderer and the tick logic both measure from it and it is unit-tested. |
-| `subtitleBreaks.ts` | | Where a message breaks into rows when it is measured in the vector face: the fewest rows, evened out, with the lowest ones narrowed where a phone's corner buttons stand. Shared by the browser, the phone layout and the native host. |
+| `subtitleBreaks.ts` | | Where a message breaks into rows when it is measured in the vector face: the fewest rows, evened out; or, on a phone in portrait, flowed into the space around the corner buttons. Shared by the browser, the phone layout and the native host. |
 | `subtitles.ts` | 3.4 k | Colour mapping, glyph rendering, and the scrolling line. |
 | `subtitleChars.ts` | 0.4 k | What a vector font draws for the FFT bytes the bitmap font gives other shapes: `"` is an ellipsis, `` ` `` the closing quote/apostrophe. |
 | `font.ts` | 0.9 k | The bitmap font from the original `Chars.dat`/`Chartab.dat`/`Charcol.dat`. |

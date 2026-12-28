@@ -763,7 +763,8 @@ try {
       viewport: innerHeight,
     };
   });
-  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 30,
+  // On the lowest row, or the one over it when the text leaves that unused.
+  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 60,
     'settled portrait subtitle glyphs are readable, unclipped and level with the corner buttons');
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-portrait.png` });
   const shortCaption = 'Clear captions.';
@@ -815,8 +816,8 @@ try {
   }), 'portrait uses the safe screen width and flows the message as one text');
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-tutorial-captions.png` });
 
-  // Every message stands between the buttons, whatever its length: captions are always in one
-  // place. Its rows fill the gap one after another. (Without the room's own dialogue, which
+  // Each message is a box in the shape of the space around the buttons: wide rows over narrow
+  // ones between them, filled one after another. (Without the room's own dialogue, which
   // would push them up.)
   const lang = await p.evaluate(() => {
     const mode = window.__ff.subtitleMode();
@@ -826,16 +827,31 @@ try {
   const longest = 'Podívej se na ni. Běží stále vpřed a zůstává na místě. ' +
     'Není to snad nejkrásnější příklad toho, o čem jsem mluvil?';
   for (const text of ['Clear captions.', 'Whats that strange-looking ship?', longest]) {
-    const said = await captionMetrics(text);
+    await captionMetrics(text);
     const beside = await betweenButtons();
-    expect(beside.level === Math.min(2, said.visualLines) && beside.clear,
-      `"${text.slice(0, 20)}…" ends between the corner buttons (${said.visualLines} rows, ${JSON.stringify(beside)})`);
+    expect(beside.level > 0 && beside.clear,
+      `"${text.slice(0, 20)}…" ends between the corner buttons, clear of both (${JSON.stringify(beside)})`);
   }
-  await captionMetrics('Stop your screaming and help me get out of here.');
-  const filled = await captionRows();
-  expect(filled.join(' / ') === 'Stop your screaming / and help me get out / of here.',
-    `each row is filled before the next (${filled.join(' / ')})`);
+  const stacked = 'You can move us up, down, left and right, and switch between us whenever you like.';
+  await captionMetrics(stacked);
+  const alone = await captionRows();
+  expect(alone.join(' / ') === 'You can move us up, down, left and / right, and switch between us / whenever you like.',
+    `each row takes the words that fit it (${alone.join(' / ')})`);
+  // A second one pushes the first up in the shape it had, right under it: its box ends with
+  // its text, without the narrow row it left unused.
+  await p.evaluate((t) => window.__ff.pushSubtitle(t, 'V'), stacked);
+  await p.waitForFunction(() => document.getElementById('domsubs')?.children.length === 2 && !window.__ff.subsAnimating());
+  await p.waitForTimeout(200); // the 80ms push
+  const both = await captionRows();
+  const pushed = await p.evaluate(() => {
+    const [older, newer] = [...document.getElementById('domsubs').children].map((m) => m.getBoundingClientRect());
+    return { gap: Math.round(newer.top - older.bottom), sameHeight: Math.abs(older.height - newer.height) < 1 };
+  });
+  expect(both.join('|') === [...alone, ...alone].join('|') && pushed.gap === 4 && pushed.sameHeight,
+    `a pushed message keeps its shape, with no empty row under it (${JSON.stringify(pushed)}, ${both.length} rows)`);
+  expect((await betweenButtons()).clear, 'and the newer one clears both buttons');
   // The engine's 1998 rows play no part: a long message goes away whole, not a piece at a time.
+  await captionMetrics(stacked);
   const wentWhole = await p.evaluate(() => new Promise((done) => {
     const all = document.querySelectorAll('#domsubs .subtitle-glyph').length;
     const look = () => {
@@ -867,7 +883,7 @@ try {
   'phone reflow preserves glyphs and their compositor animations instead of restarting them');
   const narrowTutorial = await captionMetrics(tutorialCaption);
   const narrowBeside = await betweenButtons();
-  expect(narrowBeside.level === 2 && narrowBeside.clear,
+  expect(narrowBeside.level > 0 && narrowBeside.clear,
     `a narrow portrait clears both buttons too (${JSON.stringify(narrowBeside)})`);
   expect(narrowTutorial.complete && narrowTutorial.inside && narrowTutorial.wholeWords &&
     narrowTutorial.fonts[0] === '20px' && narrowTutorial.visualLines <= 5,
