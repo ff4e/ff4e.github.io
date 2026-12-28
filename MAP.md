@@ -165,6 +165,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `undoButton.ts` | | Phone/tablet Undo hold-repeat: preserves taps across death auto-restarts, cancels on pointer/lifecycle changes, and dispatches through the existing panel action. |
 | `roomGates.ts` | 0.5 k | May the room accept a command at all — `idle`, `atRest`, `fishBusy`. |
 | `roomLoad.ts` | 4.2 k | Fetching a room, arming its voices, starting its music — and the order that keeps audio behind art. Owns the two post-art entry holds and their composition, `roomEntryHeld()`. |
+| `entryArt.ts` | 0.5 k | The art an entry's sound waits behind, re-aimed when the graphics tier changes mid-load. |
 | `roomPreload.ts` | 2.4 k | What a room's PLAY can demand beyond its art and sound — KUFRIK's briefcase cutscene, the leg story page — fetched on entering it, and held for. Plus the unheld `niceToHave` warm of ZAVER, which is the rule's one deliberate exception. |
 | `roomLaunch.ts` | 4.0 k | The room-entry parchment and the launch it belongs to. |
 | `keyTables.ts` | 0.6 k | Which key moves which fish, which key swaps them (Space, or a bare Tab outside a focused control), the minigame's key map, which panel region each touch button sends, and two constants the room scripts read. |

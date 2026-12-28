@@ -21,6 +21,7 @@
  * would make `art.ts` and this file a circular pair. One direction is enough.
  */
 import { retargetArtForTier } from './art.js';
+import { noteTierSwitch } from './entryArt.js';
 import { setAiFilterTier } from './aiFilter.js';
 import { graphicsSelect, idleDirtyToggle, rendererSelect } from './dom.js';
 import { setForceRoomRedraw } from './framePacing.js';
@@ -142,6 +143,7 @@ export function setGraphics(level: GraphicsLevel): void {
   localStorage.setItem('ff.graphics', graphics);
   reflectGraphics();
   retargetArtForTier();
+  noteTierSwitch();
   if (graphicsSelect) graphicsSelect.value = graphics;
   setForceRoomRedraw(true);
   ui.mapSig = null; // repaint the map so switching to/from the AI level shows immediately
