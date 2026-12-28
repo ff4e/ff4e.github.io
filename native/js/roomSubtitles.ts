@@ -10,13 +10,15 @@
  * and drawn at one texel per window pixel (subtitleLayout.ts, subtitleDraw.ts).
  */
 import { FontData } from '../../src/render/font.js';
+import { setSubtitleWrapper } from '../../src/render/subtitles.js';
 import { subtitleScale } from '../../src/render/subtitleGeom.js';
 import { computeStageScale } from '../../src/app/layout.js';
 import { count, cutsceneSubs, setFont, subs } from '../../src/app/gameState.js';
-import { AI_SUB_SCALE, SubtitleLayout } from './subtitleLayout.js';
+import { AI_SUB_SCALE, SubtitleLayout, wrapForBox, type SubtitleBox } from './subtitleLayout.js';
 import { GlyphAtlas, drawSubtitles } from './subtitleDraw.js';
 import { loadFace, type NativeFace } from './subtitleFonts.js';
 import { NativeSurface } from './nativeSurface.js';
+import { letterboxRect, roomCapH } from './roomFit.js';
 import { readBytes } from './shims.js';
 
 let face: NativeFace | null = null;
@@ -40,6 +42,36 @@ export async function loadSubtitleAssets(): Promise<void> {
   face = await loadFace(localStorage.getItem('ff.subfont'), readBytes);
   layout = new SubtitleLayout(face);
   cutLayout = new SubtitleLayout(face);
+  const measured = face;
+  // Broken for the window the line is said in: the box the overlays below lay it out for.
+  setSubtitleWrapper((sys, text) => {
+    const [winW, winH, density] = __native.windowSize() ?? HEADLESS;
+    const { w, h } = sys.vectorScreen;
+    const box = sys === cutsceneSubs
+      ? storyBox([...letterboxRect(w, h, winW, winH), density], w)
+      : roomBox([...letterboxRect(w, h, winW, winH, roomCapH(1)), density], w);
+    return wrapForBox(measured, text, box);
+  });
+}
+
+/** The window the smoke gates name for want of one (smoke.ts `drawOnce`). */
+const HEADLESS: readonly [number, number, number] = [1280, 720, 1];
+
+type ShownRect = readonly [number, number, number, number, number];
+
+/** The box of a room `screenW` native px wide shown at `rect`. */
+function roomBox([ox, oy, dw, dh, density]: ShownRect, screenW: number): SubtitleBox {
+  const cssW = dw / density, cssH = dh / density;
+  const boxScale = cssW / screenW;
+  // No panel column and no margins natively: the stage is the whole window.
+  const stage = computeStageScale((dw + 2 * ox) / density, (dh + 2 * oy) / density, false);
+  return { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier: AI_SUB_SCALE };
+}
+
+/** The box of the briefcase story: its text is sized from its own content scale. */
+function storyBox([, , dw, dh, density]: ShownRect, screenW: number): SubtitleBox {
+  const cs = dw / density / screenW;
+  return { cssW: dw / density, cssH: dh / density, boxScale: cs, textScale: cs, tier: AI_SUB_SCALE };
 }
 
 /** The face the subtitles are drawn in, once loaded (the UI text borrows it). */
@@ -65,15 +97,8 @@ export function subtitleOverlay(
     return null;
   }
   if (!rect) return null;
-  const [ox, oy, dw, dh, density] = rect;
-  const { w: screenW, h: screenH } = subs.vectorScreen;
-  const cssW = dw / density, cssH = dh / density;
-  const boxScale = cssW / screenW;
-  // No panel column and no margins natively: the stage is the whole window.
-  const stage = computeStageScale((dw + 2 * ox) / density, (dh + 2 * oy) / density, false);
-  const frame = layout.layout(subs, count + alpha, {
-    cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier: AI_SUB_SCALE,
-  }, face.name);
+  const [, , dw, dh, density] = rect;
+  const frame = layout.layout(subs, count + alpha, roomBox(rect, subs.vectorScreen.w), face.name);
   if (!overlay || overlay.width !== dw || overlay.height !== dh) overlay = new NativeSurface(dw, dh);
   overlay.clear();
   drawSubtitles(overlay, frame, face, atlas, density);
@@ -102,11 +127,7 @@ export function cutsceneCaptionOverlay(
     return null;
   }
   const [ox, oy, dw, dh, density] = rect;
-  const cssW = dw / density, cssH = dh / density;
-  const cs = cssW / cutsceneSubs.vectorScreen.w;
-  const frame = cutLayout.layout(cutsceneSubs, count + alpha, {
-    cssW, cssH, boxScale: cs, textScale: cs, tier: AI_SUB_SCALE,
-  }, face.name);
+  const frame = cutLayout.layout(cutsceneSubs, count + alpha, storyBox(rect, cutsceneSubs.vectorScreen.w), face.name);
   // Drawn into a surface the picture's size, as the room's are, which clips what is laid out
   // past its edges — a new line's rows start below the bottom and scroll up into it, and a
   // glyph's wave starts below its baseline — then put 1:1 into the window-sized layer

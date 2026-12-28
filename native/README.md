@@ -140,19 +140,20 @@ What is said, and where its rows are, is the game's own and shared: the talk hoo
 line into the room's `SubtitleSystem` (`src/render/subtitles.ts`) exactly as the browser's
 `scriptTalk` does — the room's subtitle file first, then the audio engine's global packages
 (`audio.entry`), in the player's language, nothing during a Replay — and `logicTick.step`
-scrolls and expires the rows. That system wraps the text against the original bitmap font
-and resolves the speaker's colour; `src/render/subtitleGeom.ts` holds every rule the vector
-renderer measures from (size, readable band, fit-to-room, baseline, wave, stroke, bevel).
-Both are imported, not restated.
+scrolls and expires the rows. That system resolves the speaker's colour and asks the host to
+break the message into rows (`setSubtitleWrapper`): `wrapForBox` measures it in the subtitle
+face for the box the room is shown in, and `src/render/subtitleBreaks.ts` picks the fewest,
+most even rows, as in the browser. `src/render/subtitleGeom.ts` holds every rule the vector
+renderer measures from (size, readable band, fit-to-room, wave, stroke, bevel). All are
+imported, not restated.
 
 `subtitleLayout.ts` restates the part of `syncDomSubtitles` that composes those rules — its
-desktop branch (a TV is neither a phone nor a tablet): the font size held in the band, one
-fit per message decided when its rows first appear, the glyphs laid out one advance at a time
-and centred, the baseline, the wave as the compositor runs it (`waveDy` sampled into 25
-keyframes and interpolated), the bevel placed as the CSS gradient lands on the fill span, and
-the `ai` tier's shrink about the layer's bottom centre. In the web renderer that arithmetic is
-welded to DOM mechanics (a hidden span measures, `text-align` centres, Web Animations wave,
-a CSS transform shrinks), so it is pinned rather than shared: `test/native-restated.test.ts`
+desktop `ai` branch (a TV is neither a phone nor a tablet): the font size held in the band and
+then shrunk for the tier, one fit per message decided when its rows first appear, the glyphs
+laid out one advance at a time and centred, the lowest row on the room's bottom border, the
+wave as the compositor runs it (sampled into 25 keyframes and interpolated) and the bevel
+placed as the CSS gradient lands on the fill span. In the web renderer that arithmetic is
+welded to DOM mechanics (a hidden span measures, `text-align` centres, Web Animations wave), so it is pinned rather than shared: `test/native-restated.test.ts`
 fails on any change to `syncDomSubtitles` until the copy is re-read. A unit test
 (`test/native-subtitle-layout.test.ts`) holds the copy to `subtitleGeom`.
 
@@ -1561,13 +1562,13 @@ tick late — and fails unless every one is rejected. Measured on an M-series Ma
 
 | case | what it covers | box | local Δ | colour Δ |
 | --- | --- | --- | --- | --- |
-| two-speakers | Czech diacritics, both fish's colours | 0 | 17.8 | 3.7 |
-| wrapped | a room as big as the stage: long lines wrapped and stacked, each message fitted smaller; a digit-coded speaker | 1 | 24.8 | 5.2 |
-| quotes | `"` and `` ` `` drawn as … and ’ | 1 | 20.7 | 3.0 |
-| wave | mid-wave, letter by letter | 0 | 14.6 | 3.0 |
-| narrow | the narrowest room (285 px), wrapped to its width | 0 | 19.4 | 4.0 |
-| retina | two speakers at 2 pixels a point | 0.5 | 29.6 | 0.3 |
-| freesans | the original FreeSans Bold (a face with a line gap) | 1 | 21.1 | 4.2 |
+| two-speakers | Czech diacritics, both fish's colours | 1 | 25.4 | 5.7 |
+| wrapped | a room as big as the stage: long lines broken in the drawn face and stacked; a digit-coded speaker | 1 | 27.0 | 0.8 |
+| quotes | `"` and `` ` `` drawn as … and ’ | 1 | 25.2 | 1.3 |
+| wave | mid-wave, letter by letter | 1 | 29.4 | 1.0 |
+| narrow | the narrowest room (285 px), wrapped to its width | 1 | 24.0 | 1.2 |
+| retina | two speakers at 2 pixels a point | 0.5 | 32.1 | 1.2 |
+| freesans | the original FreeSans Bold (a face with a line gap) | 0 | 29.6 | 0.3 |
 
 The wrong frames measure at least local Δ 47.1 (one letter, `o`→`e`), colour Δ 35.3 or box
 2 px: 36 of 36 caught. What it cannot see: a colour wrong by less than ~10/255, and anything

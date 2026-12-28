@@ -10,6 +10,7 @@
  * instant the native side lays out.
  */
 import { clearDomSubtitles, syncDomSubtitles } from '../../src/app/subtitleDom.js';
+import { captionMeasure, captionRows } from '../../src/app/subtitleWrap.js';
 import { wrap } from '../../src/app/dom.js';
 import { SUB_CASES, buildSubScene } from './subtitleScene.js';
 import { SUB_FACES } from './subtitleFonts.js';
@@ -36,8 +37,7 @@ document.body.appendChild(wrap);
 (window as unknown as Record<string, unknown>).__refSubs = async (name: string) => {
   const c = SUB_CASES.find((x) => x.name === name);
   if (!c) throw new Error(`no subtitle case ${name}`);
-  const scene = await buildSubScene(c, readBytes);
-  const faceName = scene.face ?? SUB_FACES[0]!.name;
+  const faceName = c.face ?? SUB_FACES[0]!.name;
   const [family, url, range, css] = FAMILY[faceName]!;
   if (!loaded.has(family)) {
     const face = new FontFace(family, (await readBytes(url)).buffer as ArrayBuffer, { weight: range });
@@ -45,6 +45,8 @@ document.body.appendChild(wrap);
     loaded.add(family);
   }
   const weight = SUB_FACES.find((f) => f.name === faceName)!.weight;
+  const scene = await buildSubScene(c, readBytes, (text, box) =>
+    captionRows(text, captionMeasure(box.cssW, box.boxScale, box.textScale, css, weight)));
   clearDomSubtitles();
   const { cssW, cssH, boxScale, textScale } = scene.box;
   syncDomSubtitles('room', scene.sys, scene.count, cssW, cssH, boxScale, textScale, css, String(weight));

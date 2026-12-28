@@ -140,7 +140,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
 | `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
 | `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
-| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, stable expiry slots and arrival-only compositor scrolling. |
+| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's lowest rows broken to pass between the corner buttons, stable expiry slots and arrival-only compositor scrolling. |
 | `phoneSubtitleExpiry.ts` | | Retain source text and retire whole displayed phone lines without moving surviving glyphs. |
 | `phoneSubtitleWave.ts` | | Phone message wave: stable reading-order phases across source-row expiry and bounded reveal time. |
 | `tabletSubtitleLayout.ts` | | Tablet caption alignment at the game's edge, upward-only waves and width clearance only where Undo overlaps the game. |
@@ -206,6 +206,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `loadingUi.ts` | 2.3 k | The loading overlay, the resize handler, and where an asset failure is turned into a surface — the fatal screen, the note or nothing, chosen by the asset's TIER. The screen is generic (its one action is Reload whichever file broke); the asset's name goes to the log. Only absence BY DESIGN still falls back quietly. |
 | `loadNote.ts` | 1.2 k | The `shouldHave` tier's surface: a non-blocking note in the `#notes` rail with Try again and Dismiss, for a load the game can continue without but the player would otherwise be misled about. |
 | `subtitleDom.ts` | 5.0 k | Subtitles as DOM text, animated by the compositor — the renderer for every tier that does not bake them, one layer each for the room and a cutscene. Its desktop layout is restated, pinned, by the native host (`native/js/subtitleLayout.ts`). |
+| `subtitleWrap.ts` | | Breaks the `ai` tier's subtitles for the room they are drawn in, measured in their own face, and re-breaks them when the tier or the size changes under a line. |
 | **Art, audio and settings** | | |
 | `art.ts` | 5.8 k | Which room's art is loaded, what has been remembered about it, and whether the frame is still holding for it. |
 | `enhancedLoad.ts` | 1.1 k | Fetching and decoding one room's enhanced art. A pure function of a room name — it remembers nothing. |
@@ -277,6 +278,7 @@ Start with `roomWalk.ts` and `artSource.ts`: between them they answer "what is d
 | `credits.ts` | 0.8 k | The scrolling end credits. |
 | `creditsAsset.ts` | 0.9 k | Loads a credits image (lossless WebP, 19.7x smaller than the BMP) and rebuilds its palette indices, so `credits.ts` stays index-exact and unchanged. Throws on a colour outside the palette rather than mis-indexing it. |
 | `subtitleGeom.ts` | 3.8 k | The geometry a vector subtitle line is built from — fit-to-room size (one per message, not per row), wave phase and curve, baseline and amplitude, stroke and bevel, the split that lets the text be scaled from the stage while the room is scaled to fit, and the readable band the font size is held inside. Pure and import-free, so the renderer and the tick logic both measure from it and it is unit-tested. |
+| `subtitleBreaks.ts` | | Where a message breaks into rows when it is measured in the vector face: the fewest rows, evened out, with the lowest ones narrowed where a phone's corner buttons stand. Shared by the browser, the phone layout and the native host. |
 | `subtitles.ts` | 3.4 k | Colour mapping, glyph rendering, and the scrolling line. |
 | `subtitleChars.ts` | 0.4 k | What a vector font draws for the FFT bytes the bitmap font gives other shapes: `"` is an ellipsis, `` ` `` the closing quote/apostrophe. |
 | `font.ts` | 0.9 k | The bitmap font from the original `Chars.dat`/`Chartab.dat`/`Charcol.dat`. |

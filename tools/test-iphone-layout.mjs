@@ -250,6 +250,26 @@ const captionMetrics = async (text) => {
   }, text.replaceAll(' ', ''));
 };
 
+/** How portrait's rows stand to the two corner buttons, by their ink. */
+const betweenButtons = () => p.evaluate(() => {
+  const buttons = ['active-fish-indicator', 'phone-undo'].map((id) => document.getElementById(id).getBoundingClientRect());
+  const rows = new Map();
+  for (const g of document.querySelectorAll('#domsubs .subtitle-glyph')) {
+    const r = g.getBoundingClientRect(), key = Math.round(r.top);
+    const row = rows.get(key) ?? { top: r.top, bottom: r.bottom, left: r.left, right: r.right };
+    row.left = Math.min(row.left, r.left);
+    row.right = Math.max(row.right, r.right);
+    rows.set(key, row);
+  }
+  const width = (all) => Math.round(Math.max(0, ...all.map((r) => r.right - r.left)));
+  const level = [...rows.values()].filter((r) => (r.top + r.bottom) / 2 > buttons[1].top);
+  return {
+    level: level.length,
+    clear: level.every((r) => r.left >= buttons[0].right + 7 && r.right <= buttons[1].left - 7),
+    narrow: width(level), wide: width([...rows.values()].filter((r) => !level.includes(r))),
+  };
+});
+
 try {
   await p.goto(`${base}?graphics=enhanced`, { waitUntil: 'domcontentloaded' });
   await p.waitForFunction(() => window.__ff);
@@ -733,8 +753,8 @@ try {
       viewport: innerHeight,
     };
   });
-  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 120,
-    'settled portrait subtitle glyphs are readable and unclipped above the Undo row');
+  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 30,
+    'settled portrait subtitle glyphs are readable, unclipped and level with the corner buttons');
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-portrait.png` });
   const shortCaption = 'Clear captions.';
   const aiShort = await captionMetrics(shortCaption);
@@ -779,11 +799,13 @@ try {
   expect(await p.evaluate(() => {
     const host = document.getElementById('domsubs');
     const box = host.getBoundingClientRect();
-    const undo = document.getElementById('phone-undo').getBoundingClientRect();
     const message = host.firstElementChild;
-    return box.left === 16 && box.width === innerWidth - 32 && box.bottom <= undo.top - 8 &&
+    return box.left === 16 && box.width === innerWidth - 32 &&
       host.children.length === 1 && message.children.length > 1;
-  }), 'portrait uses the safe screen width above Undo and flows source rows inside one message');
+  }), 'portrait uses the safe screen width and flows source rows inside one message');
+  const beside = await betweenButtons();
+  expect(beside.level === 2 && beside.clear && beside.wide > beside.narrow,
+    `portrait's lowest rows pass between the corner buttons, wider ones above (${JSON.stringify(beside)})`);
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-tutorial-captions.png` });
 
   // Other room dialogue can push the whole message up while we wait. Its internal
@@ -831,8 +853,11 @@ try {
     g.isConnected && g.getAnimations()[0] === window.captionWaves[i])),
   'phone reflow preserves glyphs and their compositor animations instead of restarting them');
   const narrowTutorial = await captionMetrics(tutorialCaption);
+  const narrowBeside = await betweenButtons();
+  expect(narrowBeside.level === 2 && narrowBeside.clear,
+    `a narrow portrait clears both buttons too (${JSON.stringify(narrowBeside)})`);
   expect(narrowTutorial.complete && narrowTutorial.inside && narrowTutorial.wholeWords &&
-    narrowTutorial.fonts[0] === '20px' && narrowTutorial.visualLines <= 4,
+    narrowTutorial.fonts[0] === '20px' && narrowTutorial.visualLines <= 5,
   'a narrow portrait keeps all words readable without inheriting the bitmap row breaks');
   await p.evaluate(() => window.__ff.setGraphics('ai'));
   await p.waitForFunction(() => (window.__ff.paintedRoomSig() || '').includes('|ai|'));
@@ -846,7 +871,8 @@ try {
     await p.waitForFunction(({ lineHeight, gap, height }) => {
       const host = document.getElementById('domsubs');
       const row = host?.querySelector('[data-subtitle-block] > div');
-      const bottom = height === 393 ? height : height - 106;
+      const undo = document.getElementById('phone-undo').getBoundingClientRect();
+      const bottom = height === 393 ? height : undo.bottom + 12;
       return row && getComputedStyle(row).lineHeight === lineHeight && getComputedStyle(host).rowGap === gap &&
         Math.abs(host.getBoundingClientRect().bottom - bottom) < 1;
     }, { lineHeight, gap, height });

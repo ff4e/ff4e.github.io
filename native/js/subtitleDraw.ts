@@ -7,8 +7,8 @@
  * in the speaker's bevel, glyph after glyph in reading order (each is its own layer there,
  * so a glyph's outline covers the fill of the one before it, as it does here).
  *
- * Everything is placed in DEVICE pixels: the tier's shrink and the display density are
- * applied to the pen, and the glyph is rasterised at the size it is shown at — as a browser
+ * Everything is placed in DEVICE pixels: the display density is applied to the pen, and the
+ * glyph is rasterised at the size it is shown at — as a browser
  * rasterises text at its device scale rather than scaling a bitmap. The pen's fraction is
  * kept to a quarter pixel each way (the masks are cached per quarter), so every mask lands
  * on whole pixels through a nearest sampler and the bevel can be coloured row by row: a
@@ -148,13 +148,12 @@ function quarter(v: number): [number, number] {
  * which holds `density` pixels per CSS px. `s` is drawn in its own pixels (identity transform).
  */
 export function drawSubtitles(s: Surface2D, frame: SubtitleFrame, face: NativeFace, atlas: GlyphAtlas, density: number): void {
-  const k = frame.tier * density;
-  const devX = (x: number): number => (frame.originX + (x - frame.originX) * frame.tier) * density;
-  const devY = (y: number): number => (frame.originY + (y - frame.originY) * frame.tier) * density;
+  const devX = (x: number): number => x * density;
+  const devY = (y: number): number => y * density;
   s.setSmoothing(false);
   for (const line of frame.lines) {
-    const px = line.fontPx * k;
-    const r = (line.strokeW / 2) * k;
+    const px = line.fontPx * density;
+    const r = (line.strokeW / 2) * density;
     const top = rgbOf(line.top);
     const [tr, tg, tb] = line.top;
     const [br, bg, bb] = line.bottom;

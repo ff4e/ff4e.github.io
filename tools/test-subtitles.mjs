@@ -94,7 +94,7 @@ await withApp(async ({ p, expect }) => {
   // written per row still fails.
   await p.evaluate(() => window.__ff.clearSubtitles());
   await p.evaluate(() =>
-    window.__ff.pushSubtitle('Nyní začínáme znovu - můžeme však nahrát uloženou pozici klávesou F3.', 'M'),
+    window.__ff.pushSubtitle('Nyní začínáme znovu - můžeme však nahrát uloženou pozici klávesou F3, nebo si nechat celou místnost ukázat od začátku až do konce.', 'M'),
   );
   await tickSleep(p, 5);
   const rowPx = await p.evaluate(() =>
@@ -114,34 +114,36 @@ await withApp(async ({ p, expect }) => {
 
   // A tier switch mid-line. The renderer does not change, so "the text is still there"
   // is nearly free and proves little on its own — what actually has to happen is that the
-  // layer follows the new tier: it must still cover the room's box, and it must pick up
-  // the tier's own scale (`ai` shrinks its subtitles about the bottom edge, `enhanced`
-  // does not). Both are read off the live element, so a layer left at the previous tier's
-  // geometry fails here rather than passing as "a line is present".
+  // layer follows the new tier: it must still cover the room's box, and its text must pick
+  // up the tier's own size (`ai` shrinks its subtitles, `enhanced` does not). Both are read
+  // off the live element, so a layer left at the previous tier's geometry fails here rather
+  // than passing as "a line is present".
   const layerBox = () =>
     p.evaluate(() => {
       const s = document.getElementById('domsubs');
       const room = document.getElementById('screen');
       if (!s || !room) return null;
-      return { w: s.style.width, roomW: room.style.width, transform: s.style.transform };
+      const glyph = s.querySelector('.subtitle-glyph');
+      return { w: s.style.width, roomW: room.style.width, px: glyph ? parseFloat(getComputedStyle(glyph).fontSize) : 0 };
     });
 
   const inAi = await layerBox();
   expect(inAi !== null && inAi.w === inAi.roomW, `[ai] the layer covers the room box (layer ${inAi?.w}, room ${inAi?.roomW})`);
-  expect(/scale\(/.test(inAi?.transform ?? ''), `[ai] the layer carries the tier's shrink (transform "${inAi?.transform}")`);
 
   await p.evaluate(() => window.__ff.setGraphics('enhanced'));
   await tickSleep(p, 5);
   const inEnh = await layerBox();
   expect((await domLines(p)) > 0, 'the line survives a tier switch mid-line');
   expect(inEnh !== null && inEnh.w === inEnh.roomW, `[enhanced] the layer follows the new room box (layer ${inEnh?.w}, room ${inEnh?.roomW})`);
-  expect(!/scale\(/.test(inEnh?.transform ?? ''), `[enhanced] the ai shrink is dropped on the way back (transform "${inEnh?.transform}")`);
+  const shrink = await p.evaluate(() => window.__ff.subScale());
+  expect(inEnh.px > 0 && Math.abs(inAi.px / inEnh.px - shrink) < 0.01,
+    `[ai] the text carries the tier's shrink, and enhanced drops it (${inAi.px}px vs ${inEnh.px}px)`);
 
   await p.evaluate(() => window.__ff.setGraphics('ai'));
   await tickSleep(p, 5);
   const backInAi = await layerBox();
   expect((await domLines(p)) > 0, 'and survives switching back');
-  expect(/scale\(/.test(backInAi?.transform ?? ''), `[ai] the shrink comes back with the tier (transform "${backInAi?.transform}")`);
+  expect(backInAi.px === inAi.px, `[ai] the shrink comes back with the tier (${backInAi.px}px)`);
 
   // ── the same sentence is the same size in a small room and a large one ──
   //
@@ -284,10 +286,9 @@ await withApp(async ({ p, expect }) => {
   // checked here on purpose: it is capped by the room (see `clampTextScale`), so what it
   // lands on depends on the room, and that composition is a unit test.
   //
-  // Read on the FONT size, not on what the ai tier finally paints: the tier's shrink is a
-  // transform on the layer and has to stay a constant factor on top of the band rather
-  // than be flattened into it (test-aisubs owns that ratio, and reads 1.00 instead of
-  // 0.75 when a clamp is applied past the shrink).
+  // The band holds the faithful size, and the tier's shrink stays a constant factor on top
+  // of it rather than being flattened into it, so `ai` text stops at that much of the
+  // ceiling.
   const [, maxPx] = await p.evaluate(() => window.__ff.subPxBand());
   await p.evaluate(() => window.__ff.setGraphics('ai'));
   await p.setViewportSize({ width: 3840, height: 2030 });
@@ -309,9 +310,10 @@ await withApp(async ({ p, expect }) => {
     band.wanted * 27.6 > maxPx * 1.5,
     `[4K] the room is asking for a much bigger line than the ceiling (room scale ${band.wanted.toFixed(2)})`,
   );
+  const ceiling = maxPx * shrink;
   expect(
-    band.px !== null && Math.abs(band.px - maxPx) < 0.01,
-    `[4K] the subtitle is held at the ${maxPx}px ceiling (${band.px === null ? 'no line' : band.px.toFixed(1) + 'px'})`,
+    band.px !== null && Math.abs(band.px - ceiling) < 0.01,
+    `[4K] the subtitle is held at the ${ceiling}px ceiling (${band.px === null ? 'no line' : band.px.toFixed(1) + 'px'})`,
   );
   await p.evaluate(() => window.__ff.setGraphics('enhanced'));
   await p.evaluate(() => window.__ff.clearSubtitles());
@@ -383,6 +385,7 @@ await withApp(async ({ p, expect }) => {
     ['ai', 744, 1133, 0, 7, 'Careful, fish!'],
     ['enhanced', 568, 768, 20, 7, 'Keep these longer captions readable and clear of the Undo button, even when the tablet uses a narrow window.'],
     ['enhanced', 1024, 500, 20, 7, 'Careful, fish!', true],
+    ['ai', 1024, 500, 20, 7, 'Keep these longer captions readable and clear of the Undo button, even when it stands on the room and the text needs several rows to be said in full.', true],
   ]) {
     await p.setViewportSize({ width, height });
     await p.evaluate((inset) => {

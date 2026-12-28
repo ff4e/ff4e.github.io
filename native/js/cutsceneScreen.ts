@@ -129,7 +129,7 @@ export function disposeKufrArt(): void {
 
 /**
  * The story's picture this frame — the surface to present — or null with no story playing.
- * restates src/app/cutscene.ts `export function drawCutscene(` @ b7f86f365c2e
+ * restates src/app/cutscene.ts `export function drawCutscene(` @ 832f50f086dc
  */
 export function cutsceneFrame(): NativeSurface | null {
   if (!cutscene) return null;

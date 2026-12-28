@@ -245,7 +245,7 @@ export function setSubPxBand(min: number, max: number): void {
 /**
  * `textScale`, held so the font size lands inside the band.
  *
- * Applied to the FAITHFUL size — the font, before the `ai` tier's container shrink — and
+ * Applied to the FAITHFUL size — the font, before the `ai` tier's shrink — and
  * deliberately not to the size the player ends up seeing. Clamping the rendered size was
  * tried first, on the reasoning that a readability band should be about what is on the
  * screen, and it is wrong: the shrink is what makes the `ai` tier's subtitle smaller than
@@ -294,6 +294,22 @@ export function clampTextScale(textScale: number, maxScale: number): number {
 export function fitScreenW(screenW: number, boxScale: number, textScale: number): number {
   if (!(textScale > 0)) return screenW;
   return (screenW * boxScale) / textScale;
+}
+
+/**
+ * The scale a tier's text is drawn at: `clampTextScale`, then the tier's own shrink on top
+ * (`aiSubScale`; 1 for a tier without one), so the band never flattens the shrink away.
+ *
+ * The shrink used to be a `scale()` on the whole subtitle layer. That shrank the layer's
+ * WIDTH too, and its clipping box with it, so a line could never reach the room's sides.
+ */
+export function tierTextScale(textScale: number, boxScale: number, tier: number): number {
+  return clampTextScale(textScale, boxScale) * tier;
+}
+
+/** The width a row may fill in a `cssW` wide box: `fitFontPx`'s budget, in CSS px. */
+export function textBudget(cssW: number, textScale: number): number {
+  return cssW - BORDERTITLE * 2 * textScale;
 }
 
 /** Outline width for a glyph at `fs`: strokeText's lineWidth, centred on the path. */

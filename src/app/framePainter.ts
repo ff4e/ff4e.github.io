@@ -20,6 +20,7 @@ import { aiRoom, aiRoomRenderActive, ensureEnhancedFallback, roomArtPending } fr
 import { alpha, activeScript, count, engine, room, screenShoveX, subs } from './gameState.js';
 import { applyFrameEffects, frameEffectsActive } from './cheats.js';
 import { clearDomSubtitles, syncDomSubtitles } from './subtitleDom.js';
+import { initSubtitleWrap, syncSubtitleWrap } from './subtitleWrap.js';
 import { canvas, ctx, glCanvas } from './dom.js';
 import { classicArtFor, drawAiGpu, drawGpu, enhancedArtFor, glAiFailed, glFailed } from './glPlumbing.js';
 import { enhancedArtActive, renderer } from './renderSettings.js';
@@ -48,6 +49,7 @@ let host!: FramePainterHost;
 /** Hand this module its view of the game. Called once, from `main.ts`, during boot. */
 export function initFramePainter(h: FramePainterHost): void {
   host = h;
+  initSubtitleWrap();
 }
 
 export function draw(): void {
@@ -58,6 +60,7 @@ export function draw(): void {
   // lands, or the enhanced look before the AI upscale does. Cleared as soon as the
   // art resolves (or is known missing), so a room with no masters still falls back.
   if (roomArtPending()) return;
+  syncSubtitleWrap(subs);
   const phase = engine?.phase ?? 'idle';
   const animFrame = engine?.animFrame ?? 0;
   const exitFrames = engine?.exitFrames ?? 8;
