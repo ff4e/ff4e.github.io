@@ -8,6 +8,7 @@ import { describe, it, expect } from 'vitest';
 import { generateKeyPairSync, verify } from 'node:crypto';
 import { resolve } from 'node:path';
 import { ascCheckFailure, exportOptionsPlist, parseBuildArgs, pickBuildNumber } from '../tools/testflight-lib.mjs';
+import { appVersion, storeVersion, versionInBundle } from '../tools/app-version.mjs';
 import { ascJwt, buildNumberOf, resolveAscAuth, xcodeAuthArgs } from '../tools/asc-api.mjs';
 
 describe('parseBuildArgs', () => {
@@ -20,6 +21,22 @@ describe('parseBuildArgs', () => {
     for (const argv of [[], ['--build'], ['--build', '0'], ['--build', '014'], ['--build', '1.2'], ['--build', '--upload']]) {
       expect(parseBuildArgs(argv)).toBeNull();
     }
+  });
+});
+
+describe('the version every platform carries', () => {
+  it("is package.json's, without a zero patch", () => {
+    expect(storeVersion('1.2.0')).toBe('1.2');
+    expect(storeVersion('1.2.10')).toBe('1.2.10');
+    expect(storeVersion('2.0.0')).toBe('2.0');
+    expect(() => storeVersion('1.2')).toThrow(/MAJOR\.MINOR\.PATCH/);
+    expect(appVersion()).toMatch(/^\d+\.\d+(\.\d+)?$/);
+  });
+
+  it('is read from the live site whatever its major and minor are', () => {
+    expect(versionInBundle('x={version:"1.2.0",hash:"a"}')).toBe('1.2.0');
+    expect(versionInBundle('console.info("Fish Fillets 4ever v1.0.64 (")')).toBe('1.0.64');
+    expect(versionInBundle('no version')).toBeNull();
   });
 });
 

@@ -1189,8 +1189,11 @@ Xcode's signed-in account (Settings → Accounts), whose session expires — the
 with *"No Accounts"* or *"Failed to Use Accounts"*, as several tvOS uploads did. The lane prints
 which one it uses.
 
+**Version.** `package.json`'s, as on the web and iOS (`tools/app-version.mjs`); `--version`
+overrides it.
+
 **Build numbers.** tvOS builds are numbered on their own, from 1: App Store Connect keeps each
-platform's versions and builds apart. With the key the lane asks App Store Connect for the
+platform's builds apart. With the key the lane asks App Store Connect for the
 latest tvOS build before it builds anything and refuses a `--build` that is not higher;
 `--build next` takes the one after it. The export keeps the number as archived
 (`manageAppVersionAndBuildNumber` off — on, Apple's default, it silently bumped a taken number:

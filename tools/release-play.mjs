@@ -29,7 +29,8 @@
  * ── The build number ────────────────────────────────────────────────────────
  * `--build N`: the phone bundle's version code (an integer Play has not seen). With `--upload`
  * the lane asks Play for every version code it has and refuses one already used; `--build next`
- * takes one past the highest. `--version X.Y.Z` is the name players see (default: package.json's).
+ * takes one past the highest. `--version X.Y.Z` is the name players see (default: package.json's,
+ * `app-version.mjs`).
  *
  * ── Usage ───────────────────────────────────────────────────────────────────
  *   npm run release:play -- --create-key                       # once: the upload key
@@ -42,10 +43,11 @@
  */
 import { execFileSync, execSync } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, statSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { appVersion } from './app-version.mjs';
 import { buildEnglishVoices } from './english-voices.mjs';
 import {
   bundleVersionCodes, commitEdit, deleteEdit, moduleSizes, nextVersionCode, openEdit, PACKAGE, playToken,
@@ -121,7 +123,7 @@ if (!requested) die('usage: npm run release:play -- --build <N|next> [--upload] 
 if (requested !== 'next' && !/^[1-9]\d*$/.test(requested)) die(`--build takes a positive integer or next, not ${requested}`);
 if (requested !== 'next' && Number(requested) >= TV_VERSION_OFFSET) die(`--build must stay under ${TV_VERSION_OFFSET}: the TV's codes are offset by it`);
 if (requested === 'next' && !upload) die('--build next asks Play for the last version code, which needs --upload (and the service account)');
-const versionName = flag('--version') ?? JSON.parse(readFileSync(join(REPO, 'package.json'), 'utf8')).version;
+const versionName = flag('--version') ?? appVersion();
 
 // Statistics live in the website build only (src/platform/stats.ts and webAnalytics.ts, by
 // build-time settings): the privacy policy says the apps send none, and this keeps that true.

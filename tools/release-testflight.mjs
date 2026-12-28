@@ -37,6 +37,9 @@
  * for the latest iOS build and refuses a `--build` that is not higher (`--build next` takes
  * the one after it); the export keeps the number as archived (`testflight-lib.mjs`).
  *
+ * The version is `package.json`'s (`app-version.mjs`), given to `xcodebuild` over the project's
+ * own `MARKETING_VERSION`, which only local builds use.
+ *
  * ── Usage ───────────────────────────────────────────────────────────────────
  *   npm run release:testflight -- --build 11              # archive only (safe)
  *   npm run release:testflight -- --build next            # one past App Store Connect's latest (key only)
@@ -48,12 +51,14 @@ import { existsSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
+import { appVersion } from './app-version.mjs';
 import { xcodeAuthArgs } from './asc-api.mjs';
 import { buildEnglishVoices } from './english-voices.mjs';
 import {
   accountHint,
   BUNDLE_ID,
   checkArchivedBuildNumber,
+  checkArchivedVersion,
   dieAs,
   findDistributionTeam,
   parseArgs,
@@ -83,7 +88,8 @@ console.log('building web assets…');
 execSync('npm run build:ios', { cwd: REPO, stdio: 'inherit' });
 
 const team = findDistributionTeam(die);
-console.log(`signing as distribution team ${team}, build number ${buildNumber}`);
+const version = appVersion();
+console.log(`signing as distribution team ${team}, version ${version} build ${buildNumber}`);
 
 const archiveDir = mkdtempSync(join(tmpdir(), 'ff4e-archive-'));
 const archivePath = join(archiveDir, `FishFillets-${buildNumber}.xcarchive`);
@@ -102,6 +108,7 @@ try {
       ...xcodeAuthArgs(auth).map((a) => `"${a}"`),
       `DEVELOPMENT_TEAM=${team}`,
       `PRODUCT_BUNDLE_IDENTIFIER=${BUNDLE_ID}`,
+      `MARKETING_VERSION=${version}`,
       `CURRENT_PROJECT_VERSION=${buildNumber}`,
       'CODE_SIGN_STYLE=Automatic',
       'archive',
@@ -120,6 +127,7 @@ try {
 if (!existsSync(archivePath)) die(`archive step reported success but ${archivePath} is missing.`);
 console.log(`\narchive created: ${archivePath}`);
 checkArchivedBuildNumber(archivePath, buildNumber, die);
+checkArchivedVersion(archivePath, version, die);
 
 if (!upload) {
   console.log(
@@ -138,4 +146,4 @@ uploadArchive({
   die,
 });
 
-console.log(`\n✅ build ${buildNumber} uploaded. Archive kept at: ${archivePath}\n`);
+console.log(`\n✅ ${version} build ${buildNumber} uploaded. Archive kept at: ${archivePath}\n`);

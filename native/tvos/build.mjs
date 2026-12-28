@@ -16,6 +16,7 @@ import { existsSync, lstatSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { appVersion } from '../../tools/app-version.mjs';
 import { stage } from './stage.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -148,6 +149,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     archive: opt('--archive'),
     team: opt('--team'),
     build: opt('--build') ?? '1',
-    version: opt('--version') ?? '1.0',
+    version: opt('--version') ?? appVersion(),
   });
 }
