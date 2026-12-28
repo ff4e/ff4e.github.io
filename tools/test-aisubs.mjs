@@ -269,9 +269,22 @@ await withApp(async ({ p, expect }) => {
   const long = 'Sea amphibious tank? Just imagine: On the moonless night, the uncomprehending defenders ' +
     'bewilderedly watch the forest of snorkels emerging from the surf.';
   await p.evaluate((t) => {
+    window.lastRow = document.getElementById('domsubs')?.lastElementChild;
     window.__ff.clearSubtitles();
     window.__ff.pushSubtitle(t, 'M');
   }, long);
+  // Every row is where it rests from its first frame. The engine brings them in from under the
+  // bottom edge, a second a row, and drawn there the text ran seconds behind the voice.
+  const arrival = await p.evaluate(() => new Promise((done) => {
+    const look = () => {
+      const rows = [...(document.getElementById('domsubs')?.children ?? [])];
+      if (!rows.length || rows.includes(window.lastRow)) return requestAnimationFrame(look);
+      const room = document.getElementById('screen').getBoundingClientRect();
+      done({ rows: rows.length, under: rows.filter((r) => r.getBoundingClientRect().bottom > room.bottom).length });
+    };
+    look();
+  }));
+  expect(arrival.rows > 1 && arrival.under === 0, `[ai] no row starts under the room's edge (${JSON.stringify(arrival)})`);
   const aiLong = await spread('ai');
   const enhLong = await spread('enhanced');
   const aiAgain = await spread('ai');

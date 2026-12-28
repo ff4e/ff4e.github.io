@@ -445,9 +445,9 @@ try {
   await waitZoom(1);
   const landscapeCaption = await captionMetrics(longCaption);
   expect(landscapeCaption.complete && landscapeCaption.inside && landscapeCaption.waveInside &&
-    landscapeCaption.linePitches.length > 0 && landscapeCaption.linePitches.every((pitch) => near(pitch, 26)) &&
-    landscapeCaption.outlinedBottomGap >= 6 && landscapeCaption.outlinedBottomGap <= 9 && landscapeCaption.messageGap === 2,
-  `landscape captions use 26px lines near the physical bottom (${landscapeCaption.outlinedBottomGap}px outlined gap)`);
+    landscapeCaption.linePitches.length > 0 && landscapeCaption.linePitches.every((pitch) => near(pitch, 23)) &&
+    landscapeCaption.outlinedBottomGap >= 0 && landscapeCaption.outlinedBottomGap <= 2 && landscapeCaption.messageGap === 2,
+  `landscape captions use 23px lines on the physical bottom (${landscapeCaption.outlinedBottomGap}px outlined gap)`);
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-landscape-captions.png` });
 
   for (const [left, right] of [[62, 0], [0, 62]]) {
@@ -468,7 +468,7 @@ try {
     for (const name of ['left', 'right', 'top', 'bottom']) document.documentElement.style.removeProperty(`--sa-${name}`);
   });
   const edgeCaption = await captionMetrics('A fresh caption for the safe-area layout check.');
-  expect(edgeCaption.outlinedBottomGap >= 6 && edgeCaption.outlinedBottomGap <= 9 && edgeCaption.waveInside,
+  expect(edgeCaption.outlinedBottomGap >= 0 && edgeCaption.outlinedBottomGap <= 2 && edgeCaption.waveInside,
     `zero-inset landscape keeps the full wave and outline inside the screen (${edgeCaption.outlinedBottomGap}px outlined gap)`);
   await p.waitForFunction(() => {
     const host = document.getElementById('domsubs');
@@ -866,7 +866,7 @@ try {
     window.captionGlyphs = [...document.querySelectorAll('#domsubs .subtitle-glyph')];
     window.captionWaves = window.captionGlyphs.map((g) => g.getAnimations()[0]);
   });
-  for (const [width, height, lineHeight, gap] of [[852, 393, '26px', '2px'], [320, 568, '30px', '4px']]) {
+  for (const [width, height, lineHeight, gap] of [[852, 393, '23px', '2px'], [320, 568, '30px', '4px']]) {
     await p.setViewportSize({ width, height });
     await p.waitForFunction(({ lineHeight, gap, height }) => {
       const host = document.getElementById('domsubs');

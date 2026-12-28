@@ -26,13 +26,14 @@ import {
   fitBlockFontPx,
   fitScreenW,
   lineAnchor,
+  revealStep,
   strokeWidth,
   textBudget,
   tierTextScale,
 } from '../../src/render/subtitleGeom.js';
 import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
 import { wrapEvenly } from '../../src/render/subtitleBreaks.js';
-import { tabletSubtitleLineY, tabletSubtitleWaveDy } from '../../src/app/tabletSubtitleLayout.js';
+import { BORDER_SCROLL_TICKS, tabletSubtitleLineY, tabletSubtitleWaveDy } from '../../src/app/tabletSubtitleLayout.js';
 import type { SubtitleSystem } from '../../src/render/subtitles.js';
 
 /** One row as the subtitle system hands it to a vector renderer. */
@@ -135,13 +136,19 @@ export function wrapForBox(face: SubtitleFace, text: string, box: SubtitleBox): 
 interface Built {
   /** The message's fit, decided once when the row was built (`DomLine.fit`). */
   readonly fit: number;
-  /** The wave's amplitude, from the row's position when it was built. */
-  readonly amp: number;
+  /** The row's place, and the move to it from the last one, started at tick `at`. */
+  from: number;
+  to: number;
+  at: number;
 }
+
+/** Where a row is at `now`: the browser's linear `transition` between its places. */
+const placeAt = (b: Built, now: number): number =>
+  b.from + (b.to - b.from) * Math.max(0, Math.min(1, (now - b.at) / BORDER_SCROLL_TICKS));
 
 /**
  * The layout of one subtitle system's rows, kept across frames as `syncDomSubtitles` keeps its
- * layer: a row's fit and wave amplitude are decided when it first appears and kept while it
+ * layer: a row's fit is decided when it first appears and kept while it
  * lives, and a change of font or fit budget rebuilds them all.
  */
 export class SubtitleLayout {
@@ -161,7 +168,7 @@ export class SubtitleLayout {
    * Where everything is at `now` — the game's tick count, with the fraction of the tick that
    * has passed (a glyph's wave runs on wall time in the browser, between ticks).
    *
-   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ 3b95373d4b27
+   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ d1c7d84ff2b4
    * — its desktop `ai` branch: `detached` and `tablet` false, `ai` (and so `onBorder`) true,
    * the layer at the room's box.
    */
@@ -204,24 +211,32 @@ export class SubtitleLayout {
     }
 
     const lines: LaidLine[] = [];
+    const amp = lineAnchor(0, screenH).amp * textScale;
     for (const t of rows) {
       let b = this.built.get(t.id);
-      if (!b) {
-        b = { fit: blockFit.get(t.block)!, amp: lineAnchor(t.ys, screenH).amp * textScale };
-        this.built.set(t.id, b);
-      }
-      const fs = fontPx * b.fit;
-      const lineCss = b.fit === 1 ? fontCss : Number(fs.toFixed(2));
+      const fit = b?.fit ?? blockFit.get(t.block)!;
+      const fs = fontPx * fit;
+      const lineCss = fit === 1 ? fontCss : Number(fs.toFixed(2));
       const { inset, boxH } = this.lineBox(lineCss);
-      const baseline = tabletSubtitleLineY(box.cssH, t.ys, textScale, boxH, strokeWidth(fs)) + inset;
+      const y = tabletSubtitleLineY(box.cssH, t.cilys, textScale, boxH, strokeWidth(fs));
+      if (!b) {
+        b = { fit, from: y, to: y, at: now };
+        this.built.set(t.id, b);
+      } else if (y !== b.to) {
+        b.from = placeAt(b, now);
+        b.to = y;
+        b.at = now;
+      }
+      const baseline = placeAt(b, now) + inset;
       const chars = [...vectorSubtitleText(t.obsah)];
       const adv = this.face.advances(chars, lineCss).map((a) => Math.ceil(a * 64) / 64);
       let x = layoutUnit((box.cssW - adv.reduce((s, a) => s + a, 0)) / 2);
       const cas = now - t.startcount;
+      const step = revealStep(chars.length);
       const glyphs: LaidGlyph[] = [];
       chars.forEach((ch, i) => {
-        const p = cas * VECTOR_GEOM.wavePerTick - (i + 1);
-        if (ch !== ' ' && p >= 0) glyphs.push({ ch, x, dy: sampledWaveDy(p, b.amp) });
+        const p = cas * VECTOR_GEOM.wavePerTick - (i + 1) * step;
+        if (ch !== ' ' && p >= 0) glyphs.push({ ch, x, dy: sampledWaveDy(p, amp) });
         x += adv[i]!;
       });
       const [r, g, bl] = t.rgb;

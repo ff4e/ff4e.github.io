@@ -22,7 +22,7 @@ const FULL = Number((VECTOR_GEOM.fontPx * SCALE).toFixed(2));
 
 describe('native subtitle layout', () => {
   it('centres settled lines in the box, the lowest on its bottom border, in the speaker bevel', () => {
-    const t = row('Ahoj', { ys: -52 });
+    const t = row('Ahoj', { cilys: -52 });
     const f = new SubtitleLayout(face).layout(sys(t, row('Ahoj')), 100, box);
     const px = FULL;
     const [line, lowest] = f.lines;
@@ -65,13 +65,38 @@ describe('native subtitle layout', () => {
     // Half a tick in: p = 2.5 - (i + 1), so glyphs 0 and 1 have started.
     const mid = L.layout(sys(t), 10.5, box).lines[0]!.glyphs;
     expect(mid.map((g) => g.ch).join('')).toBe('ab');
-    const amp = (VECTOR_GEOM.under * VECTOR_GEOM.scale - -26 * VECTOR_GEOM.scale) * SCALE;
+    const amp = VECTOR_GEOM.under * VECTOR_GEOM.scale * SCALE;
     // Three ticks in: the first glyph is on its way up (p = 14).
     const up = L.layout(sys(t), 13, box).lines[0]!.glyphs;
     expect(up).toHaveLength(6);
     expect(up[0]!.dy).toBeCloseTo(sampledWaveDy(14, amp), 9);
     expect(up[0]!.dy).toBeLessThan(0);
     expect(L.layout(sys(t), 30, box).lines[0]!.glyphs.every((g) => g.dy === 0)).toBe(true);
+  });
+
+  it('puts a new row where it will rest, and slides it up for a newer one', () => {
+    // Still a row under the border as far as the engine's scroll goes.
+    const rows = [row('Ahoj', { ys: 0 })];
+    const said: SubtitleSource = { debugLines: () => rows, vectorScreen: { w: SCREEN_W, h: SCREEN_H } };
+    const L = new SubtitleLayout(face);
+    const rest = L.layout(said, 0, box).lines[0]!.baseline;
+    expect(rest).toBeLessThan(box.cssH);
+    rows[0] = { ...rows[0]!, cilys: -52 };
+    rows.push(row('Hej', { ys: 26 }));
+    const pitch = VECTOR_GEOM.row * VECTOR_GEOM.scale * SCALE;
+    const older = (now: number): number => rest - L.layout(said, now, box).lines[0]!.baseline;
+    expect(older(5)).toBeCloseTo(0, 9);
+    expect(L.layout(said, 5, box).lines[1]!.baseline).toBeCloseTo(rest, 9);
+    expect(older(6)).toBeCloseTo(pitch / 2, 9);
+    expect(older(7)).toBeCloseTo(pitch, 9);
+    expect(older(20)).toBeCloseTo(pitch, 9);
+  });
+
+  it('has a long row said within 0.8 s, and leaves a short one its letter by letter pace', () => {
+    const shown = (text: string, now: number): number =>
+      new SubtitleLayout(face).layout(sys(row(text)), now, box).lines[0]!.glyphs.length;
+    expect(shown('x'.repeat(90), 10.4)).toBe(90);
+    expect(shown('x'.repeat(20), 2)).toBe(10);
   });
 
   it('samples the wave as the compositor runs it: at each keyframe, straight between, never below the line', () => {

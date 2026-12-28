@@ -150,7 +150,8 @@ imported, not restated.
 `subtitleLayout.ts` restates the part of `syncDomSubtitles` that composes those rules — its
 desktop `ai` branch (a TV is neither a phone nor a tablet): the font size held in the band and
 then shrunk for the tier, one fit per message decided when its rows first appear, the glyphs
-laid out one advance at a time and centred, the lowest row on the room's bottom border, the
+laid out one advance at a time and centred, the lowest row on the room's bottom border (each
+placed where it will rest and slid up for a newer one, not scrolled in from below), the
 wave as the compositor runs it (sampled into 25 keyframes and interpolated) and the bevel
 placed as the CSS gradient lands on the fill span. In the web renderer that arithmetic is
 welded to DOM mechanics (a hidden span measures, `text-align` centres, Web Animations wave), so it is pinned rather than shared: `test/native-restated.test.ts`

@@ -35,6 +35,7 @@ import {
   fitScreenW,
   lineAnchor,
   lineOffset,
+  revealStep,
   strokeWidth,
   tierTextScale,
   waveDy,
@@ -43,12 +44,12 @@ import { vectorSubtitleText } from '../render/subtitleChars.js';
 import { wrap } from './dom.js';
 import { phoneUi, touchUi } from './touchButtons.js';
 import { safeAreaInset } from './safeArea.js';
-import { tabletSubtitleBox, tabletSubtitleLineY, tabletSubtitleWaveDy } from './tabletSubtitleLayout.js';
+import { BORDER_SCROLL_TICKS, tabletSubtitleBox, tabletSubtitleLineY, tabletSubtitleWaveDy } from './tabletSubtitleLayout.js';
 import {
   PHONE_SUBTITLE_FONT_PX, animatePhoneSubtitleRows, breakPhoneMessages, phoneSubtitleMessage,
   phoneSubtitlePositions, phoneSubtitleStrip, phoneSubtitleWordFlow,
 } from './phoneSubtitleLayout.js';
-import { PHONE_SUBTITLE_WAVE_PX, syncPhoneSubtitleWaves, type PhoneSubtitleWave } from './phoneSubtitleWave.js';
+import { PHONE_SUBTITLE_WAVE_PX, phoneSubtitleFoot, syncPhoneSubtitleWaves, type PhoneSubtitleWave } from './phoneSubtitleWave.js';
 import { retainPhoneSubtitleRows, syncPhoneSubtitleExpiry, type PhoneSubtitleLine } from './phoneSubtitleExpiry.js';
 import { aiSubScale } from './introOverlay.js';
 import { graphics } from './renderSettings.js';
@@ -252,7 +253,7 @@ export function syncDomSubtitles(
   // Landscape intentionally uses the home-indicator area; padding below clears the
   // wave/outline. Adding the native bottom inset here lifts settled text another 20px.
   const strip = portrait && owner === 'room' ? phoneSubtitleStrip(window.innerWidth - 2 * gutter) : null;
-  const bottom = strip ? strip.bottom - PHONE_SUBTITLE_WAVE_PX - 2
+  const bottom = strip ? strip.bottom - phoneSubtitleFoot(true)
     : portrait ? Math.max(24, safeAreaInset('--sa-bottom') + 8) + 64 : 0;
   if (detached) {
     cssW = Math.max(1, window.innerWidth - 2 * gutter);
@@ -276,9 +277,11 @@ export function syncDomSubtitles(
   if (host.parentElement !== parent) parent.appendChild(host);
   const modeChanged = host.classList.contains('phone-subtitles') !== detached ||
     host.classList.contains('tablet-subtitles') !== (tablet !== null);
-  const lineHeight = detached && !portrait ? '1.3' : '1.5';
+  const lineHeight = detached && !portrait ? '1.15' : '1.5';
   const spacingChanged = host.style.getPropertyValue('--phone-subtitle-line-height') !== lineHeight;
   host.style.setProperty('--phone-subtitle-line-height', lineHeight);
+  // A glyph's own box is taller than landscape's rows, and would hold them apart.
+  host.style.setProperty('--phone-subtitle-tuck', detached && !portrait ? '-2px' : '0');
   host.classList.toggle('phone-subtitles', detached);
   host.classList.toggle('tablet-subtitles', tablet !== null);
   host.style.position = detached ? 'fixed' : 'absolute';
@@ -289,12 +292,12 @@ export function syncDomSubtitles(
   host.style.width = `${cssW}px`;
   host.style.height = `${cssH}px`;
   host.style.rowGap = detached ? (portrait ? '4px' : '2px') : '';
+  // Clears the outline (and portrait's wave) above the host's edge.
+  host.style.paddingBottom = detached ? `${phoneSubtitleFoot(portrait)}px` : '';
   if (modeChanged) {
     host.style.display = detached ? 'flex' : '';
     host.style.flexDirection = detached ? 'column' : '';
     host.style.justifyContent = detached ? 'flex-end' : '';
-    // Clears the wave/outline above the host edge, including the physical landscape bottom.
-    host.style.paddingBottom = detached ? `${PHONE_SUBTITLE_WAVE_PX + 2}px` : '';
     host.style.boxSizing = detached ? 'border-box' : '';
   }
   // The room shakes (trepat, ±10 native px — fired by the very chatter scripts that put
@@ -406,14 +409,14 @@ export function syncDomSubtitles(
     // (boxScale), while the line's distance up from it is a distance in the TEXT
     // (textScale). While the two were the same number this was one multiplication.
     const y = detached ? 0 : onBorder
-      ? tabletSubtitleLineY(cssH, t.ys, textScale, boxH, strokeWidth(fs))
+      ? tabletSubtitleLineY(cssH, t.cilys, textScale, boxH, strokeWidth(fs))
       : screenH * boxScale + lineOffset(t.ys) * textScale - inset;
     if (!line) {
       const el = document.createElement('div');
       el.style.cssText =
         `position:absolute;left:0;right:0;text-align:center;white-space:pre;font:${lineFont};` +
         `line-height:normal;transform:translateY(${y.toFixed(2)}px);` +
-        `transition:transform 80ms linear;will-change:transform`;
+        `transition:transform ${onBorder ? BORDER_SCROLL_TICKS * 80 : 80}ms linear;will-change:transform`;
       const appendPhoneGlyph = detached ? phoneSubtitleWordFlow(el) : null;
       const [r, g, b] = t.rgb;
       const top = `rgb(${r},${g},${b})`;
@@ -444,11 +447,12 @@ export function syncDomSubtitles(
       // amplitude has to grow and shrink with the glyphs it moves, not with the room.
       // Bitmap rows can begin below the room (negative amplitude). Those coordinates
       // have no meaning in phone word flow and would reverse the wave mid-sentence.
-      const ampCss = detached ? PHONE_SUBTITLE_WAVE_PX : lineAnchor(t.ys, screenH).amp * textScale;
-      const frames = waveFrames(ampCss, onBorder);
+      // A row on the border is not scrolled in, so every one waves like the first.
+      const ampCss = detached ? PHONE_SUBTITLE_WAVE_PX : lineAnchor(onBorder ? 0 : t.ys, screenH).amp * textScale;
+      const frames = waveFrames(ampCss, onBorder || (detached && !portrait));
       const phoneWave = detached ? L.phoneWaves.get(t.block)! : null;
       const offset = phoneWave ? phoneWave.offsets.get(t.id)! : 0;
-      const stepMs = phoneWave?.stepMs ?? WAVE_STEP_MS;
+      const stepMs = phoneWave?.stepMs ?? WAVE_STEP_MS * (onBorder ? revealStep([...t.obsah].length) : 1);
       const durMs = (VECTOR_GEOM.waveLen / VECTOR_GEOM.wavePerTick / TICKS_PER_SEC) * 1000;
       [...vectorSubtitleText(t.obsah)].forEach((ch, i) => {
         // Two layers per glyph so the outline sits behind the fill in every engine.
@@ -457,7 +461,7 @@ export function syncDomSubtitles(
         sp.className = 'subtitle-glyph';
         sp.style.cssText =
           `position:relative;display:inline-block;opacity:0;will-change:transform;` +
-          (detached ? 'line-height:normal;' : '') +
+          (detached ? 'line-height:normal;margin-block:var(--phone-subtitle-tuck,0);' : '') +
           // Per-character advances, as PisStringF lays them out one glyph at a time:
           // kerning and ligatures would shift the letters against that.
           `font-kerning:none;font-variant-ligatures:none;-webkit-font-smoothing:antialiased`;

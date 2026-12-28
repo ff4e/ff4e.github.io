@@ -10,7 +10,7 @@ export function phoneSubtitleMessage(host: HTMLDivElement, block: number, font: 
   const message = document.createElement('div');
   message.dataset.subtitleBlock = String(block);
   message.style.cssText =
-    `flex:0 0 auto;padding:0 2px;box-sizing:border-box;text-align:center;white-space:normal;text-wrap:balance;font:${font}`;
+    `flex:0 0 auto;padding:0 2px;box-sizing:border-box;text-align:center;white-space:normal;text-wrap:balance;font:${font};line-height:var(--phone-subtitle-line-height,1.5)`;
   host.appendChild(message);
   return message;
 }

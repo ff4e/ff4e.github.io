@@ -141,6 +141,18 @@ export function waveDy(p: number, amp: number): number {
   return ((amp * (WAVE_LEN - p)) / WAVE_LEN) * Math.cos((3.5 * Math.PI * p) / WAVE_LEN);
 }
 
+/** The longest a row takes to appear, in `p` units: 0.8 s, as on a phone (phoneSubtitleWave.ts). */
+const REVEAL_LEN = 50;
+
+/**
+ * How far apart, in `p` units, the glyphs of a `length` long row start their wave when the
+ * row is broken wider than the original's could be: one apart as in PisStringF, closer in a
+ * row that would otherwise still be spelling itself out while the voice is past it.
+ */
+export function revealStep(length: number): number {
+  return Math.min(1, REVEAL_LEN / Math.max(1, length - 1));
+}
+
 /**
  * Where a line's baseline sits, and how far its wave swings.
  *

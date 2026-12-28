@@ -1,5 +1,11 @@
 /** A phone message reflows independently of the engine's bitmap rows. */
 export const PHONE_SUBTITLE_WAVE_PX = 6;
+/**
+ * What the caption area keeps clear below its last row: the outline, and in portrait the
+ * wave's dip. Landscape sits right on the bottom edge and only waves upward; its rows are
+ * lower than a glyph's box, which reaches a pixel below them.
+ */
+export const phoneSubtitleFoot = (portrait: boolean): number => (portrait ? PHONE_SUBTITLE_WAVE_PX + 2 : 3);
 const MAX_REVEAL_MS = 800;
 
 interface SourceRow {
