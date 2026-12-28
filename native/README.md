@@ -191,7 +191,7 @@ compositor's.
 The web grades the AI tier with a CSS `filter: contrast() saturate() brightness()` over the
 game's canvases (`src/app/aiFilter.ts`, `index.html`); the native host renders only that
 tier, so it grades always, with the same numbers read the same way: `AI_FILTER_DEFAULT`
-(1.05 / 1.10 / 1.03 today), or a deviation the web's dev bar left in `ff.aiFilter`
+(1.05 / 1.10 / 1 today), or a deviation the web's dev bar left in `ff.aiFilter`
 (`initAiFilter`, imported as it is). It is applied on the GPU, in the pass that presents the
 picture to the window (`css_grade` in `shaders.metal`, after `fs_present`'s box filter):
 each function's Filter Effects matrix, in the shorthand's order, on the sRGB-encoded values,
@@ -572,7 +572,8 @@ What the host does now (`audio_poll`, `audio_notice` in `native/host/audio.c`; t
 side in `platform_tvos.m`):
 
 - every notice the session gives — interruption began/ended, became inactive/active (tvOS 27's
-  `AVAudioSessionDidBecomeInactiveNotification` with its source), resumption recommended, route
+  `AVAudioSessionDidBecomeInactiveNotification` with its source; before it, the interruptions
+  are all there is), resumption recommended, route
   changed, media services lost/reset — and every app lifecycle event is logged and handed to the
   mixer;
 - back in the foreground, at an interruption's end or a route change, the session is reactivated
@@ -696,9 +697,10 @@ The `ai` roll (`src/render/creditsAi.ts`) is two DOM layers in the browser — t
 flipped and translated behind the static frame, moved by the compositor — because a canvas
 could not match the compositor byte for byte (#209). Natively there is no compositor to
 match, so the same picture is painted into a surface the art's size (2560×1920): the frame's
-top-left colour, the strip as ONE flipped quad at the browser's own translation
+top-left colour, the strip flipped at the browser's own translation
 (`creditsTranslate`, imported) sampled bilinearly as the compositor samples a layer at a
-fractional offset, and the static frame over it 1:1. It is presented as the map is.
+fractional offset, and the static frame over it 1:1. The strip is 13140 rows and an Apple TV
+HD's textures at most 8192, so it is drawn in bands (`drawTallImage`). It is presented as the map is.
 
 The timing is `drawCredits`', restated: the roll advances continuously off the wall clock at
 4 native px per 100 ms, settles at `maxScroll`, and closes itself once the original's stepped
@@ -999,8 +1001,8 @@ Other flags:
   the window), and the legend with a TV's edge margin, to see on a Mac where they go on one.
 - `--input-log` prints the input log (below, "Reading the remote's input log") to stderr.
 - `--startup-probe` checks what the game needs at start except the GPU — the store, the
-  assets, the sound — prints one line and quits (`native/js/startupProbe.ts`). It is what runs
-  in the Apple TV Simulator, and a `native:check` step.
+  assets, the sound — prints one line and quits (`native/js/startupProbe.ts`). A
+  `native:check` step.
 - `--read-log FILE` lists every asset the run read (see "Apple TV": the app's asset subset).
 - `--offscreen WxH[@D]` (headless) presents into a W×H texture instead of a window, and
   `--tv-mix` mixes as the Apple TV does: the App Store assets' (see "Apple TV").
@@ -1031,15 +1033,21 @@ automatic signing, the asset catalog, `xcodebuild archive`. A second project wou
 list to keep in step. The dependencies' static libraries are marked `SKIP_INSTALL`, so an
 archive holds the app alone.
 
-**tvOS 27 and up: the Apple TV 4K 2nd generation (A12) and newer**, the A19 model included.
-SDL 3.4's Metal GPU driver needs an A9 GPU or newer on tvOS (`MTLGPUFamilyApple3`, no
-opt-out), and the Apple TV HD (A8) runs up to tvOS 26; tvOS has no device capability that
-tells an A8 from an A9+, so the OS version is the floor. tvOS 27 also leaves out the 4K 1st
-generation (A10X), which SDL could drive — the price of keeping the HD out. The number lives
-once, in `native/CMakeLists.txt` (`FF4E_TVOS_DEPLOYMENT_TARGET`; Xcode makes it the app's
-`MinimumOSVersion`), which refuses a lower target. **It needs an Xcode with the tvOS 27 SDK:**
-`build.mjs`, the release lane and CMake itself stop at once, saying so, when the installed
-SDK is older. The no-GPU alert (below) stays, as a defence.
+**tvOS 17 and up: every Apple TV from the HD (A8, 2015) on.** Two models stop at tvOS 26, the
+HD and the 4K 1st generation (A10X), and until 2026-12-26 the app needed tvOS 27 and left both
+out, because SDL's Metal GPU driver refuses a GPU below an A9 and the OS version is all that can
+keep the HD from installing an app (tvOS has no device capability that tells an A8 from an A9+).
+The game needs nothing the A8 lacks, so the tvOS build now patches SDL
+(`native/tvos/sdl-a8.cmake`, which lists what and why; the other platforms build the release
+as it is). The number lives once, in `native/CMakeLists.txt` (`FF4E_TVOS_DEPLOYMENT_TARGET`;
+Xcode makes it the app's `MinimumOSVersion`), which refuses a lower target. **Building needs an Xcode with the tvOS 27
+SDK**, whose audio notices `platform_tvos.m` names: `build.mjs` and the release lane stop at
+once without one. Two rules keep the older Apple TVs working:
+
+- **A newer API only behind `@available`.** Unguarded, it is null on an older tvOS: the audio
+  session's tvOS 27 notices crashed the app at launch on 26.5. It is a build error in the host.
+- **No texture over 8192 px**, the A8's limit. `make_texture` holds every platform to it, so
+  `native:check` finds one on a Mac. (The credits' strip was one: `drawTallImage`.)
 
 **The app** (`native/tvos/`): `Info.plist` — the remote alone is enough
 (`GCSupportsControllerUserInteraction`; the micro and extended gamepad profiles supported,
@@ -1143,25 +1151,29 @@ the hold closes again) to show its last 14 lines over the top right of the scree
 (`native/js/inputOverlay.ts`, newest at the bottom, highlighted); the same hold hides it.
 It is off at every launch. On a Mac, `--input-log` prints the log to stderr, and with
 `--remote-keys` the hold is a held `P`.
-- *No GPU*: SDL GPU (Metal) does not start in the Apple TV Simulator ("Device does not meet
-  the hardware requirements"), nor on an A8 Apple TV — which tvOS 27 keeps from installing
-  the app. The host then says so in an alert and quits, rather than crash; with
-  `--startup-probe` it carries on without one.
+- *No GPU*: should SDL GPU not start, the host says so in an alert and quits, rather than
+  crash; with `--startup-probe` it carries on without one.
 
-**What has run without a device.** In the Apple TV Simulator (tvOS 26.5, `Apple TV 4K (3rd
-generation)`): the app installs and launches, the alert above appears, and the startup probe
-passes — the bundle evaluated in ~40 ms, `__native.tv` true, the store written under
-`Library/Caches`, a device audio output opened, the menu music decoded by Audio Toolbox:
+**The Apple TV Simulator is the A8's stand-in.** Its GPU is the A8's family
+(`MTLGPUFamilyApple2`), so the game runs there only because of the SDL patch, and Metal's
+validation refuses there what an A8 has not got. After a new SDL, or anything new asked of the
+GPU, run the game and the headless smokes in it with validation on:
 
-    xcrun simctl launch --console-pty <udid> io.github.ff4e.fishfillets4ever --startup-probe
+    npm run native:tvos -- --simulator
+    xcrun simctl install <udid> native/build/tvos/xcode-sim/Release-appletvsimulator/FishFillets.app
+    SIMCTL_CHILD_MTL_DEBUG_LAYER=1 xcrun simctl launch --console-pty <udid> \
+      io.github.ff4e.fishfillets4ever --room 1        # or --headless --smoke all --store <a file in the app's data container>
 
-With a temporary, uncommitted override of the target to 26.5 (this Mac has Xcode 26.6, tvOS
-26.5 SDK), the device build compiles, links (arm64) and archives with signing off, and the
-Simulator build runs the probe above; with the committed 27.0 the configured project's
-`TVOS_DEPLOYMENT_TARGET` is 27.0, and the build stops at the SDK check. Everything
-drawn, the remote, the lifecycle and the safe area wait for a device — and so does how the
-remote is told from a pad: by a name with "Remote" in it (`is_remote`); the Simulator's
-stand-in reports itself as "Gamepad".
+The app does not exit when a smoke ends (SDL keeps a tvOS app running): read its verdict and stop
+it. Two smokes stop at a check only a Mac passes: the menus' (Esc leaves the game) and KUFRIK's
+(it writes beside the repo).
+
+**What has run there** (2026-12-26, validation on, no violation): on the HD (tvOS 26.5) all 70
+rooms with a solution won headless, the map's and the movies' smokes with the credits, KUFRIK's
+story, and a windowed `--demo`; a room at 3840×2160 on a 4K (3rd generation, 26.5) and on tvOS
+27.2. The room smoke still ends in failures there: it looks for its saves in the `--store` file, and
+tvOS keeps them in NSUserDefaults. **Not known:** how fast a real HD is (the Simulator runs on
+the Mac's processor), and tvOS 17 to 26.4, which only the compiler has checked.
 
 **Signing.** The archive is built unsigned, its entitlements (iCloud key-value storage) are
 stamped on with a local signature, and the export signs it for the App Store with automatic
@@ -1722,8 +1734,8 @@ iCloud refuse. 16 checks, ~7 s; the DIR is wiped first. In `native:check` and th
 
 - **The faithful side panel** is not drawn: a TV plays from the legend and the top bar.
 - **Run on an Apple TV.** The tvOS app builds, archives (unsigned; signed once the account
-  allows: see "Apple TV") and starts in the Simulator up to the GPU, but nothing has run on a
-  device: the remote's SDL mapping, Back at the map's root going to the system, the absolute
+  allows: see "Apple TV") and runs in the Simulator, but these have not been checked on a
+  device here: the remote's SDL mapping, Back at the map's root going to the system, the absolute
   d-pad, the audio session, the lifecycle, the safe area, the store's tvOS side
   (NSUserDefaults, iCloud: `store.c`, `store_apple.m`) and the frame rate at 4K are all
   written from documentation and source.

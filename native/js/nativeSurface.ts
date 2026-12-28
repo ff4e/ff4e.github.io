@@ -39,6 +39,39 @@ export function decodeImage(buf: ArrayBuffer): NativeImage {
   return { ...__native.decodeImage(buf), premultiplied: true };
 }
 
+/** An image of any height: the textures it is cut into, top to bottom (`__native.decodeImageBands`). */
+export interface TallImage {
+  readonly width: number;
+  readonly height: number;
+  readonly bands: readonly { readonly image: NativeImage; readonly top: number }[];
+}
+
+export function decodeTallImage(buf: ArrayBuffer): TallImage {
+  const { width, height, bands } = __native.decodeImageBands(buf);
+  return {
+    width, height,
+    bands: bands.map((b) => ({ image: { id: b.id, width, height: b.height, premultiplied: true }, top: b.top })),
+  };
+}
+
+export function releaseTallImage(img: TallImage): void {
+  for (const b of img.bands) __native.releaseTexture(b.image.id);
+}
+
+/**
+ * `drawImage(img, dx, dy, dw, dh)` for a tall image. The seams lie in the middle of the two
+ * rows neighbouring bands share, so filtering beside one reads the same texels as the whole
+ * image would.
+ */
+export function drawTallImage(s: Surface2D, img: TallImage, dx: number, dy: number, dw: number, dh: number): void {
+  const k = dh / img.height;
+  img.bands.forEach(({ image, top }, i) => {
+    const from = i === 0 ? 0 : top + 1;
+    const to = i === img.bands.length - 1 ? img.height : top + image.height - 1;
+    s.drawImageRect(image, 0, from - top, img.width, to - from, dx, dy + from * k, dw, (to - from) * k);
+  });
+}
+
 function texOf(img: Image2D): number {
   if (img instanceof NativeSurface) return img.id;
   const t = img as Partial<NativeImage>;

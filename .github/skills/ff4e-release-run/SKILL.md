@@ -130,9 +130,8 @@ purchase), same team, same two stages, same `--upload` rule as §3.
 - **Build numbers are tvOS's own** — App Store Connect keeps each platform's versions and
   builds apart, so `N` starts at 1 and follows the last *tvOS* build, whatever iOS is at (the
   key's check asks for the tvOS builds alone).
-- **The app requires tvOS 27** (Apple TV 4K 2nd gen and newer; `native/CMakeLists.txt` says
-  why), so it needs an **Xcode with the tvOS 27 SDK**. Every tvOS command stops at once,
-  naming what to install, when the selected Xcode's tvOS SDK is older.
+- **The app runs on tvOS 17 and up** (every Apple TV from the HD on; `native/CMakeLists.txt`
+  says how), but building it needs an **Xcode with the tvOS 27 SDK**.
 - **What the user must do in App Store Connect / the developer account first** (an agent
   cannot): install that Xcode; give the lane the API key (§3, "The account") — or, without
   it, sign Xcode in to the developer account (Xcode → Settings → Accounts; the local export
@@ -213,19 +212,21 @@ Verified working end-to-end (2026-09-28): build, install, launch all succeeded a
 
 ### The Apple TV Simulator
 
-SDL GPU (Metal) does not start there: the app shows an alert saying so. What can run is the
-startup probe — the bundle, the store, the assets and the sound, no GPU:
+The whole game runs there, on a GPU of the Apple TV HD's family, so it is also the check that
+the oldest Apple TVs can run it. Use the plain `Apple TV` device (the HD; `xcrun simctl list
+devices` has the ids) and Metal's validation:
 
 ```bash
 npm run native:tvos -- --simulator
-xcrun simctl boot "Apple TV 4K (3rd generation)"
-xcrun simctl install "Apple TV 4K (3rd generation)" native/build/tvos/xcode-sim/Release-appletvsimulator/FishFillets.app
-xcrun simctl launch --console-pty "Apple TV 4K (3rd generation)" io.github.ff4e.fishfillets4ever --startup-probe
+xcrun simctl boot <udid>
+xcrun simctl install <udid> native/build/tvos/xcode-sim/Release-appletvsimulator/FishFillets.app
+SIMCTL_CHILD_MTL_DEBUG_LAYER=1 xcrun simctl launch --console-pty <udid> io.github.ff4e.fishfillets4ever --room 1
 ```
 
-It ends with `startup probe: ok — …`. (Needs the tvOS 27 Simulator SDK and runtime, as above.) Needs the tvOS Simulator runtime
-(`xcodebuild -downloadPlatform tvOS`, ~3.8 GB) — which every tvOS build needs anyway: actool
-will not compile the asset catalog for tvOS without it.
+`native/README.md`, "Apple TV", has the smokes. It needs the tvOS Simulator runtime
+(`xcodebuild -downloadPlatform tvOS`, ~3.8 GB), as every tvOS build does: actool will not
+compile the asset catalog for tvOS without it. It runs on the Mac's processor, so its frame rate
+says nothing about a real Apple TV's.
 
 ## 4b. Run on an Android emulator or device
 

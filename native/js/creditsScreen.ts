@@ -6,7 +6,7 @@
  * flipped and translated, and the static frame over it with its transparent window — because
  * a canvas could not match the compositor byte for byte (#209). Natively there is no
  * compositor to match, so the same picture is painted: the frame's top-left colour, then the
- * strip as ONE flipped quad at the translation the browser computes (`creditsTranslate`,
+ * strip flipped at the translation the browser computes (`creditsTranslate`,
  * imported, with the strip sampled bilinearly as the compositor samples a layer at a
  * fractional offset), then the static frame over it 1:1. The surface is the art's own size
  * (2560×1920) and is presented as the map is, fitted to the window.
@@ -21,13 +21,16 @@ import { ui } from '../../src/app/screenState.js';
 import { AI_CREDITS_SCALE, creditsTranslate } from '../../src/render/creditsAi.js';
 import { CLOSE_EXTRA, CREDIT_SPEED, CREDIT_TICK_MS, PRESAH } from '../../src/render/credits.js';
 import type { Surface2D } from '../../src/render/surface2d.js';
-import { NativeSurface, decodeImage, type NativeImage } from './nativeSurface.js';
+import {
+  NativeSurface, decodeImage, decodeTallImage, drawTallImage, releaseTallImage, type NativeImage, type TallImage,
+} from './nativeSurface.js';
 import { readBytes } from './shims.js';
 
 /** The roll's art: the static frame, the strip, and what shows where neither has ink. */
 export interface CreditsArt {
   readonly stat: NativeImage;
-  readonly mov: NativeImage;
+  /** In bands: at 13140 rows it is taller than an Apple TV HD's textures may be. */
+  readonly mov: TallImage;
   readonly scale: number;
   /** The static frame's top-left pixel (`sampleTopLeft`), as 0xRRGGBB. */
   readonly bg: number;
@@ -47,7 +50,7 @@ export async function loadCreditsArt(bytes: (url: string) => Promise<Uint8Array>
   const scale = Number(man.scale) || AI_CREDITS_SCALE;
   const statBytes = (await bytes(`${dir}stat.webp`)).slice().buffer;
   const stat = decodeImage(statBytes);
-  const mov = decodeImage((await bytes(`${dir}mov.webp`)).slice().buffer);
+  const mov = decodeTallImage((await bytes(`${dir}mov.webp`)).slice().buffer);
   const px = new Uint8Array(__native.decodeWebpRgba(statBytes), 0, 4);
   return {
     stat, mov, scale,
@@ -60,7 +63,7 @@ export async function loadCreditsArt(bytes: (url: string) => Promise<Uint8Array>
 
 export function releaseCreditsArt(a: CreditsArt): void {
   __native.releaseTexture(a.stat.id);
-  __native.releaseTexture(a.mov.id);
+  releaseTallImage(a.mov);
 }
 
 /** `AiCredits.closeAt`: the offset past which the roll closes itself (UMain.pas:868). */
@@ -83,7 +86,7 @@ export function paintCredits(s: Surface2D, a: CreditsArt, posun: number): void {
   s.setSmoothing(true);
   s.translate(0, t + mh);
   s.scale(1, -1);
-  s.drawImage(a.mov, 0, 0, W, mh);
+  drawTallImage(s, a.mov, 0, 0, W, mh);
   s.restore();
   s.setSmoothing(W !== a.stat.width);
   s.drawImage(a.stat, 0, 0, W, H);

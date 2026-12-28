@@ -93,18 +93,19 @@ export const AI_FILTER_RANGES: Readonly<Record<AiFilterKey, { min: number; max: 
 export const AI_FILTER_NEUTRAL: AiFilterValues = { contrast: 1, saturate: 1, brightness: 1 };
 
 /**
- * What the game SHIPS with on the AI tier — the tuned look, chosen 2026-09-03.
+ * What the game SHIPS with on the AI tier — the tuned look, chosen 2026-09-03, its
+ * brightness taken from 1.03 down to 1 on 2026-12-26 (Martin: a bit too bright).
  *
  * Distinct from `AI_FILTER_NEUTRAL`, and the two are not interchangeable: neutral is what
  * "the filter does nothing" means and is still what a dev drags to when comparing, while
  * this is the default a player gets. Anything stored in `ff.aiFilter` is a deviation from
  * THIS, not from identity.
  *
- * Measured rather than picked by eye. Across eight rooms it lifts luminance spread
- * 53.2 -> 56.6 and mean chroma 0.744 -> 0.781, loses NO shadow detail, and touches 1.17%
- * of highlights. Mean luminance is unchanged (73.6 -> 73.7): the brightness lift is sized
- * to pay back exactly what the contrast takes out of the midtones, so the grade adds
- * depth and colour without making the game darker.
+ * Contrast and saturation were measured rather than picked by eye. With brightness at 1.03,
+ * across eight rooms, the grade lifted luminance spread 53.2 -> 56.6 and mean chroma
+ * 0.744 -> 0.781, lost NO shadow detail, and touched 1.17% of highlights. That 1.03 was sized
+ * to pay back exactly what the contrast takes out of the midtones (mean luminance 73.6 ->
+ * 73.7). Without it the picture is about 3% darker than that, which is the point.
  *
  * The two limits worth knowing before retuning. Saturation plateaus: chroma reaches
  * ~0.786 by `saturate(1.12)` and does not move for 1.20 or 1.35, because the art is
@@ -113,7 +114,7 @@ export const AI_FILTER_NEUTRAL: AiFilterValues = { contrast: 1, saturate: 1, bri
  * have room because the upscale's black point is already true (1st percentile ~1 against
  * the 1998 art's ~11).
  */
-export const AI_FILTER_DEFAULT: AiFilterValues = { contrast: 1.05, saturate: 1.1, brightness: 1.03 };
+export const AI_FILTER_DEFAULT: AiFilterValues = { contrast: 1.05, saturate: 1.1, brightness: 1 };
 
 /** The one persisted key. Read only after `migrateSaves()`, like every other `ff.*` (see persist.ts). */
 const STORAGE_KEY = 'ff.aiFilter';

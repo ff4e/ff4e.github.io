@@ -1,21 +1,22 @@
 cmake_minimum_required(VERSION 3.28)
 
-# The Apple TV app needs tvOS 27, which leaves out the two Apple TVs SDL GPU cannot drive.
-# SDL 3.4's Metal driver requires an A9 GPU or newer on tvOS (MTLGPUFamilyApple3, with no
-# way round it), and the Apple TV HD (A8) runs up to tvOS 26: it would install from the Store
-# and stop at launch with the no-GPU alert. tvOS 27 runs on the Apple TV 4K 2nd generation
-# (A12) and newer only — which also leaves out the 4K 1st generation (A10X), a GPU SDL could
-# drive. tvOS has no device capability that separates the A8 from the A9+, so the OS is the
-# floor. The one place this number lives: native/tvos/build.mjs reads it from here, and checks
-# the installed tvOS SDK is new enough before building anything. Set before project(): it is
-# the toolchain's deployment target, and Xcode turns it into the app's MinimumOSVersion.
-set(FF4E_TVOS_DEPLOYMENT_TARGET 27.0)
+# The Apple TV app needs tvOS 17, so every Apple TV with an App Store since 2015 can run it:
+# the two that stop at tvOS 26 — the Apple TV HD (A8) and the 4K 1st generation (A10X) — too.
+# The HD's GPU is one SDL's Metal driver refuses (it asks for an A9), so the tvOS build patches
+# SDL to take it: native/tvos/sdl-a8.cmake says what an A8 lacks and why the game never needs
+# it. No Apple TV can be left out but by the OS version (tvOS has no device capability that
+# separates them), so a floor of 26 or lower always lets the HD install the app: do not drop
+# the patch without raising this. The one place this number lives: native/tvos/build.mjs reads
+# it from here, and checks the installed tvOS SDK is new enough before building anything. Set
+# before project(): it is the toolchain's deployment target, and Xcode turns it into the app's
+# MinimumOSVersion.
+set(FF4E_TVOS_DEPLOYMENT_TARGET 17.0)
 if(CMAKE_SYSTEM_NAME STREQUAL "tvOS")
   if(NOT CMAKE_OSX_DEPLOYMENT_TARGET)
     set(CMAKE_OSX_DEPLOYMENT_TARGET ${FF4E_TVOS_DEPLOYMENT_TARGET} CACHE STRING "" FORCE)
   elseif(CMAKE_OSX_DEPLOYMENT_TARGET VERSION_LESS FF4E_TVOS_DEPLOYMENT_TARGET)
     message(FATAL_ERROR "tvOS ${CMAKE_OSX_DEPLOYMENT_TARGET} is below the app's floor, tvOS "
-      "${FF4E_TVOS_DEPLOYMENT_TARGET}: older Apple TVs would install it and fail at launch (see above).")
+      "${FF4E_TVOS_DEPLOYMENT_TARGET} (see above).")
   endif()
 endif()
 
@@ -72,9 +73,17 @@ set(SDL_STATIC ON CACHE BOOL "" FORCE)
 set(SDL_TEST_LIBRARY OFF CACHE BOOL "" FORCE)
 set(SDL_TESTS OFF CACHE BOOL "" FORCE)
 set(SDL_EXAMPLES OFF CACHE BOOL "" FORCE)
+# tvOS alone builds SDL patched, for the Apple TV HD; every other platform the release as it is.
+set(SDL_PATCH "")
+if(CMAKE_SYSTEM_NAME STREQUAL "tvOS")
+  # The script's hash is there so that a changed script runs again: CMake compares the command only.
+  file(SHA256 ${CMAKE_CURRENT_SOURCE_DIR}/tvos/sdl-a8.cmake SDL_PATCH_HASH)
+  set(SDL_PATCH PATCH_COMMAND ${CMAKE_COMMAND} -D REVISION=${SDL_PATCH_HASH} -P ${CMAKE_CURRENT_SOURCE_DIR}/tvos/sdl-a8.cmake)
+endif()
 FetchContent_Declare(SDL3
   URL https://github.com/libsdl-org/SDL/releases/download/release-3.4.20/SDL3-3.4.20.tar.gz
   URL_HASH SHA256=f3bb06f55bed9557227a700af2ea62e49497ebdf58037732a731a5fb3ef8581f
+  ${SDL_PATCH}
   DOWNLOAD_EXTRACT_TIMESTAMP TRUE
   EXCLUDE_FROM_ALL)
 
@@ -97,6 +106,12 @@ FetchContent_MakeAvailable(SDL3 libwebp)
 foreach(opt ZLIB BZIP2 PNG HARFBUZZ BROTLI)
   set(FT_DISABLE_${opt} ON CACHE BOOL "" FORCE)
 endforeach()
+# And on tvOS without Apple's HVF fonts, which none of ours is: FreeType asks its HVF driver
+# about every face first, and its check that the system has HVF (tvOS 18.4) names macOS and
+# iOS only, so on an older tvOS it would take the missing functions to be there.
+if(CMAKE_SYSTEM_NAME STREQUAL "tvOS")
+  set(FT_DISABLE_HVF ON CACHE BOOL "" FORCE)
+endif()
 FetchContent_Declare(freetype
   # The project's two release sites, tried in turn; the hash is the same file's.
   URL https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz
@@ -191,6 +206,9 @@ if(CMAKE_SYSTEM_NAME STREQUAL "tvOS")
   target_sources(ff4e-native PRIVATE host/platform_tvos.m ${TVOS_ASSETS})
   set_source_files_properties(host/platform_tvos.m PROPERTIES COMPILE_OPTIONS "-fobjc-arc")
   set_source_files_properties(${TVOS_ASSETS} PROPERTIES MACOSX_PACKAGE_LOCATION Resources)
+  # Something newer than the deployment target, used without `@available`, is null on an older
+  # Apple TV and crashes there, at launch as like as not: an error, not a warning.
+  target_compile_options(ff4e-native PRIVATE -Werror=unguarded-availability-new)
   target_link_libraries(ff4e-native PRIVATE "-framework GameController" "-framework UIKit")
   set_target_properties(ff4e-native PROPERTIES
     MACOSX_BUNDLE TRUE

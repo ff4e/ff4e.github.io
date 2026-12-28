@@ -118,6 +118,11 @@ export interface NativeApi {
   // ── Surface2D (native/js/nativeSurface.ts). Surfaces and their images are PREMULTIPLIED. ──
   /** Decode a WebP or PNG to a premultiplied texture, as a canvas holds an image it draws. */
   decodeImage(buf: ArrayBuffer): NativeTexture;
+  /**
+   * `decodeImage` for a WebP taller than a texture may be (8192 px, an Apple TV HD's limit), as
+   * bands: `height` rows of the image from row `top`, neighbours sharing two rows.
+   */
+  decodeImageBands(buf: ArrayBuffer): { width: number; height: number; bands: { id: number; top: number; height: number }[] };
   /** A new transparent `w`×`h` render target; returns its texture id. */
   surfCreate(w: number, h: number): number;
   /**

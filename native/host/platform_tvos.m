@@ -208,8 +208,8 @@ void tvos_audio_init(void) {
   /* queue nil: run on the posting thread, which may be any; audio_notice only logs and sets flags. */
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Wdeprecated-declarations"
-  /* Deprecated in tvOS 27 for the two below, but what SDL itself still listens to, so its
-     every delivery is logged beside them. */
+  /* All there is before tvOS 27; there, deprecated for the ones below, but what SDL itself
+     still listens to, so its every delivery is logged beside them. */
   [c addObserverForName:AVAudioSessionInterruptionNotification object:session queue:nil usingBlock:^(NSNotification *n) {
     NSUInteger type = [n.userInfo[AVAudioSessionInterruptionTypeKey] unsignedIntegerValue];
     NSUInteger opts = [n.userInfo[AVAudioSessionInterruptionOptionKey] unsignedIntegerValue];
@@ -217,20 +217,22 @@ void tvos_audio_init(void) {
     else notice(AUDIO_BACK, [NSString stringWithFormat:@"interruption ended, should resume %d", (opts & AVAudioSessionInterruptionOptionShouldResume) != 0]);
   }];
 #pragma clang diagnostic pop
-  [c addObserverForName:AVAudioSessionDidBecomeInactiveNotification object:session queue:nil usingBlock:^(NSNotification *n) {
-    AVAudioSessionDeactivationContext *ctx = n.userInfo[AVAudioSessionDeactivationContextKey];
-    BOOL system = ctx.source == AVAudioSessionDeactivationSourceSystem;
-    NSString *why = ctx.interruptionContext ? [NSString stringWithFormat:@", interrupted (reason %lu)", (unsigned long)ctx.interruptionContext.reason] : @"";
-    notice(system ? AUDIO_LOST : AUDIO_INFO, [NSString stringWithFormat:@"the session became inactive (by the %@%@)", system ? @"system" : @"app", why]);
-  }];
-  [c addObserverForName:AVAudioSessionDidBecomeActiveNotification object:session queue:nil usingBlock:^(NSNotification *n) {
-    notice(AUDIO_INFO, @"the session became active");
-  }];
-  [c addObserverForName:AVAudioSessionResumptionRecommendationNotification object:session queue:nil usingBlock:^(NSNotification *n) {
-    AVAudioSessionResumptionContext *ctx = n.userInfo[AVAudioSessionResumptionContextKey];
-    /* Resumed either way: the game is on the screen, and its sound is the game. */
-    notice(AUDIO_BACK, [NSString stringWithFormat:@"resumption %@", ctx.recommendation == AVAudioSessionResumptionRecommendationShouldResume ? @"recommended" : @"not recommended"]);
-  }];
+  if (@available(tvOS 27, *)) {
+    [c addObserverForName:AVAudioSessionDidBecomeInactiveNotification object:session queue:nil usingBlock:^(NSNotification *n) {
+      AVAudioSessionDeactivationContext *ctx = n.userInfo[AVAudioSessionDeactivationContextKey];
+      BOOL system = ctx.source == AVAudioSessionDeactivationSourceSystem;
+      NSString *why = ctx.interruptionContext ? [NSString stringWithFormat:@", interrupted (reason %lu)", (unsigned long)ctx.interruptionContext.reason] : @"";
+      notice(system ? AUDIO_LOST : AUDIO_INFO, [NSString stringWithFormat:@"the session became inactive (by the %@%@)", system ? @"system" : @"app", why]);
+    }];
+    [c addObserverForName:AVAudioSessionDidBecomeActiveNotification object:session queue:nil usingBlock:^(NSNotification *n) {
+      notice(AUDIO_INFO, @"the session became active");
+    }];
+    [c addObserverForName:AVAudioSessionResumptionRecommendationNotification object:session queue:nil usingBlock:^(NSNotification *n) {
+      AVAudioSessionResumptionContext *ctx = n.userInfo[AVAudioSessionResumptionContextKey];
+      /* Resumed either way: the game is on the screen, and its sound is the game. */
+      notice(AUDIO_BACK, [NSString stringWithFormat:@"resumption %@", ctx.recommendation == AVAudioSessionResumptionRecommendationShouldResume ? @"recommended" : @"not recommended"]);
+    }];
+  }
   [c addObserverForName:AVAudioSessionRouteChangeNotification object:session queue:nil usingBlock:^(NSNotification *n) {
     NSUInteger reason = [n.userInfo[AVAudioSessionRouteChangeReasonKey] unsignedIntegerValue];
     AVAudioSessionRouteDescription *before = n.userInfo[AVAudioSessionRouteChangePreviousRouteKey];

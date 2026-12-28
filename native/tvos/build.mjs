@@ -22,14 +22,17 @@ import { stage } from './stage.mjs';
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, '..', '..');
 /**
- * The tvOS the app needs: 27, so the Apple TV 4K 2nd generation (A12) and newer. Read from
- * native/CMakeLists.txt (`FF4E_TVOS_DEPLOYMENT_TARGET`), which says why: SDL GPU needs an A9,
- * and the A8 Apple TV HD runs up to tvOS 26.
+ * The tvOS the app needs: 17, so every Apple TV from the HD (A8) on. Read from
+ * native/CMakeLists.txt (`FF4E_TVOS_DEPLOYMENT_TARGET`), which says why, and what lets SDL GPU
+ * run on the HD.
  */
 export const DEPLOYMENT_TARGET = /set\(FF4E_TVOS_DEPLOYMENT_TARGET ([\d.]+)\)/.exec(
   readFileSync(join(repo, 'native', 'CMakeLists.txt'), 'utf8'),
 )?.[1];
 if (!DEPLOYMENT_TARGET) throw new Error('native/CMakeLists.txt sets no FF4E_TVOS_DEPLOYMENT_TARGET');
+
+/** The SDK it builds with: platform_tvos.m names tvOS 27's audio notices (behind `@available`). */
+const SDK_NEEDED = '27.0';
 
 const newer = (a, b) => {
   const x = a.split('.').map(Number), y = b.split('.').map(Number);
@@ -38,8 +41,8 @@ const newer = (a, b) => {
 };
 
 /**
- * Stop before anything is built when the installed tvOS SDK cannot build for the deployment
- * target (CMake checks again when it configures). Returns the SDK's version.
+ * Stop before anything is built when the installed tvOS SDK cannot build the app. Returns the
+ * SDK's version.
  */
 export function checkTvosSdk(simulator = false) {
   const sdk = simulator ? 'appletvsimulator' : 'appletvos';
@@ -47,11 +50,11 @@ export function checkTvosSdk(simulator = false) {
   try {
     version = execFileSync('xcrun', ['--sdk', sdk, '--show-sdk-version'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
   } catch { /* no such SDK */ }
-  if (!version || !newer(version, DEPLOYMENT_TARGET)) {
+  if (!version || !newer(version, SDK_NEEDED)) {
     throw new Error(
-      `the installed tvOS SDK (${sdk}: ${version || 'none'}) is older than the app's deployment target, tvOS ${DEPLOYMENT_TARGET}.\n` +
-        `Install an Xcode with the tvOS ${DEPLOYMENT_TARGET} SDK, select it (xcode-select -s), and its tvOS Simulator ` +
-        'runtime (xcodebuild -downloadPlatform tvOS). Why tvOS ' + `${DEPLOYMENT_TARGET}: native/CMakeLists.txt.`,
+      `the installed tvOS SDK (${sdk}: ${version || 'none'}) is older than the one the app builds with, tvOS ${SDK_NEEDED}.\n` +
+        `Install an Xcode with the tvOS ${SDK_NEEDED} SDK, select it (xcode-select -s), and its tvOS Simulator ` +
+        'runtime (xcodebuild -downloadPlatform tvOS).',
     );
   }
   return version;
@@ -105,6 +108,8 @@ export function buildTvos({ simulator = false, archive = null, team = null, buil
     '-DCMAKE_SYSTEM_NAME=tvOS',
     `-DCMAKE_OSX_SYSROOT=${simulator ? 'appletvsimulator' : 'appletvos'}`,
     '-DCMAKE_OSX_ARCHITECTURES=arm64',
+    // Said each time: a build tree configured before the target changed keeps the old one in its cache.
+    `-DCMAKE_OSX_DEPLOYMENT_TARGET=${DEPLOYMENT_TARGET}`,
     `-DFF4E_BUILD=${build}`,
     `-DFF4E_VERSION=${version}`,
     ...(team ? [`-DCMAKE_XCODE_ATTRIBUTE_DEVELOPMENT_TEAM=${team}`] : []),
