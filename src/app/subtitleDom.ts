@@ -46,7 +46,7 @@ import { phoneUi, touchUi } from './touchButtons.js';
 import { safeAreaInset } from './safeArea.js';
 import { BORDER_SCROLL_TICKS, tabletSubtitleBox, tabletSubtitleLineY, tabletSubtitleWaveDy } from './tabletSubtitleLayout.js';
 import {
-  PHONE_SUBTITLE_FONT_PX, animatePhoneSubtitleRows, breakPhoneMessages, phoneSubtitleMessage,
+  PHONE_MESSAGE_GAP_PX, PHONE_SUBTITLE_FONT_PX, animatePhoneSubtitleRows, breakPhoneMessages, phoneSubtitleMessage,
   phoneSubtitlePositions, phoneSubtitleStrip, phoneSubtitleWordFlow,
 } from './phoneSubtitleLayout.js';
 import { PHONE_SUBTITLE_WAVE_PX, phoneSubtitleFoot, syncPhoneSubtitleWaves, type PhoneSubtitleWave } from './phoneSubtitleWave.js';
@@ -291,7 +291,7 @@ export function syncDomSubtitles(
   host.style.borderWidth = detached ? '0' : '1px';
   host.style.width = `${cssW}px`;
   host.style.height = `${cssH}px`;
-  host.style.rowGap = detached ? (portrait ? '4px' : '2px') : '';
+  host.style.rowGap = detached ? (portrait ? `${PHONE_MESSAGE_GAP_PX}px` : '2px') : '';
   // Clears the outline (and portrait's wave) above the host's edge.
   host.style.paddingBottom = detached ? `${phoneSubtitleFoot(portrait)}px` : '';
   if (modeChanged) {
@@ -344,11 +344,9 @@ export function syncDomSubtitles(
   // ONE fit per message, not one per row.
   //
   // Fitting means shrinking the font rather than wrapping or overflowing: a row that
-  // overflowed here was clipped by the host's bounds and lost its last word. It is
-  // needed even though `newSubtitle` already wrapped the text, because that wraps
-  // against the ORIGINAL BITMAP font's metrics (NovyTitulek, URoom.pas:592, deliberately
-  // faithful) while this draws a different face 20% larger (SUB_SCALE), so a faithfully
-  // wrapped row can still measure too wide.
+  // overflowed here was clipped by the host's bounds and lost its last word. The rows are
+  // already broken for this face and box (subtitleWrap.ts), so what is left to shrink is a
+  // single word wider than the room.
   //
   // Applied per row, that shrank the long first row of a sentence and left its short
   // remainder at full size — two sizes in one spoken line. So the fits of a message's

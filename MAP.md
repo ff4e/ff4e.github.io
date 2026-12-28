@@ -140,7 +140,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `buttonHaptics.ts` | | Which presses tick on the native iPhone: one delegated listener for every HTML button; the canvas map buttons call `hapticTap` from `main.ts`. |
 | `backgroundAudio.ts` | | Android only: holds the help overlay's audio pause while the app is in the background, since a WebView's Web Audio plays on after Home. |
 | `systemBack.ts` | | Android's system Back as Escape through the keyboard router, except at the map's root and before boot, where it leaves the app. |
-| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's lowest rows broken to pass between the corner buttons, stable expiry slots and arrival-only compositor scrolling. |
+| `phoneSubtitleLayout.ts` | | Fixed-size phone captions: message-level word wrapping, portrait's longer messages broken to pass between the corner buttons (one that fits on a row stays on it, above them), stable expiry slots and arrival-only compositor scrolling. |
 | `phoneSubtitleExpiry.ts` | | Retain source text and retire whole displayed phone lines without moving surviving glyphs. |
 | `phoneSubtitleWave.ts` | | Phone message wave: stable reading-order phases across source-row expiry and bounded reveal time. |
 | `tabletSubtitleLayout.ts` | | Captions on the game's bottom edge (tablets, and the `ai` tier everywhere but phones): alignment, rows placed at rest, upward-only waves; and tablet width clearance where Undo overlaps the game. |
@@ -206,7 +206,7 @@ Sizes are characters / 4, the same rough token meter the `src/render/` map below
 | `loadingUi.ts` | 2.3 k | The loading overlay, the resize handler, and where an asset failure is turned into a surface — the fatal screen, the note or nothing, chosen by the asset's TIER. The screen is generic (its one action is Reload whichever file broke); the asset's name goes to the log. Only absence BY DESIGN still falls back quietly. |
 | `loadNote.ts` | 1.2 k | The `shouldHave` tier's surface: a non-blocking note in the `#notes` rail with Try again and Dismiss, for a load the game can continue without but the player would otherwise be misled about. |
 | `subtitleDom.ts` | 5.0 k | Subtitles as DOM text, animated by the compositor — the renderer for every tier that does not bake them, one layer each for the room and a cutscene. Its desktop layout is restated, pinned, by the native host (`native/js/subtitleLayout.ts`). |
-| `subtitleWrap.ts` | | Breaks the `ai` tier's subtitles for the room they are drawn in, measured in their own face, and re-breaks them when the tier or the size changes under a line. |
+| `subtitleWrap.ts` | | Breaks the `enhanced` and `ai` subtitles for the room they are drawn in, measured in their own face, and re-breaks them when the tier or the size changes under a line. |
 | **Art, audio and settings** | | |
 | `art.ts` | 5.8 k | Which room's art is loaded, what has been remembered about it, and whether the frame is still holding for it. |
 | `enhancedLoad.ts` | 1.1 k | Fetching and decoding one room's enhanced art. A pure function of a room name — it remembers nothing. |

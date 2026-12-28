@@ -1,10 +1,10 @@
 /**
  * Where a vector subtitle breaks into rows, measured in the face it is drawn in.
  *
- * The original wraps against its own bitmap font (NovyTitulek, URoom.pas:592), and the
- * faithful tiers keep those breaks. The `ai` tier draws a narrower face at 75% of the size,
- * so the same breaks left a third of the room's width unused and made long lines taller
- * than they had to be. Phones reflow as well, around their corner buttons.
+ * The original wraps against its own bitmap font (NovyTitulek, URoom.pas:592), and `classic`
+ * keeps those breaks. The vector tiers draw another face, `ai` at 75% of the size: the same
+ * breaks put lines on two rows that fit on one, and left a third of the room's width unused.
+ * Phones reflow as well, around their corner buttons.
  *
  * Pure and import-free: the browser, the phone layout and the native host each bring their
  * own measurement.

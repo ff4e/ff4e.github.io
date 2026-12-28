@@ -1,4 +1,4 @@
-import { evenRowStarts, rowStarts } from '../render/subtitleBreaks.js';
+import { evenRowStarts, rowStarts, type WordWidths } from '../render/subtitleBreaks.js';
 
 /** Phone captions keep a screen-sized font; words wrap instead of shrinking the glyphs. */
 export const PHONE_SUBTITLE_FONT_PX = 20;
@@ -65,16 +65,16 @@ export interface PhoneSubtitleStrip {
   /** Row widths above the buttons and between them. */
   full: number;
   narrow: number;
-  /** How many rows stand beside the buttons. */
-  rows: number;
   /** The lowest row's bottom edge, from the bottom of the screen. */
   bottom: number;
-  /** What raises a row from there to above the buttons. */
-  lift: number;
+  /** How far up from there the buttons reach. */
+  beside: number;
 }
 
 /** Portrait's line box: the font at `phoneSubtitleWordFlow`'s 1.5 line height. */
 const ROW_PX = PHONE_SUBTITLE_FONT_PX * 1.5;
+/** Portrait's space between two messages. */
+export const PHONE_MESSAGE_GAP_PX = 4;
 /** How far a row's box, which is taller than its ink, reaches below the buttons. */
 const DROP_PX = 4;
 /** Clear space between the text and each button. */
@@ -92,10 +92,22 @@ export function phoneSubtitleStrip(hostW: number): PhoneSubtitleStrip {
   return {
     full: hostW - PADDING_PX,
     narrow: window.innerWidth - 2 * (undo.right + undo.size + GAP_PX),
-    rows: Math.ceil((undo.size + DROP_PX) / ROW_PX),
     bottom: undo.bottom - DROP_PX,
-    lift: undo.size + DROP_PX + GAP_PX,
+    beside: undo.size + DROP_PX,
   };
+}
+
+/**
+ * The words that start a message's rows, `up` px above the lowest row's bottom, and whether
+ * it has to stay above the buttons.
+ *
+ * A message passes between the buttons only when it has more than one row anyway: one that
+ * fits the screen's width on a single row keeps it, above them.
+ */
+export function phoneMessageRows(widths: WordWidths, strip: PhoneSubtitleStrip, up: number): { starts: number[]; above: boolean } {
+  const starts = rowStarts(widths, (r) => (up + r * ROW_PX < strip.beside ? strip.narrow : strip.full));
+  const full = evenRowStarts(widths, strip.full);
+  return starts && (starts.length === 1 || full.length > 1) ? { starts, above: false } : { starts: full, above: true };
 }
 
 /**
@@ -106,9 +118,9 @@ export function phoneSubtitleStrip(hostW: number): PhoneSubtitleStrip {
  * Returns whether any break moved.
  */
 export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): boolean {
-  const key = strip ? `${strip.full}|${strip.narrow}|${strip.rows}` : '';
+  const key = strip ? `${strip.full}|${strip.narrow}|${strip.beside}` : '';
   let changed = false;
-  let below = 0;
+  let up = 0;
   for (const message of ([...host.children] as HTMLDivElement[]).reverse()) {
     if (message.dataset.brokenFor !== key) {
       changed = true;
@@ -117,18 +129,18 @@ export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStr
       for (const br of message.querySelectorAll('br')) br.remove();
       if (strip) {
         const words = [...message.querySelectorAll('.subtitle-word')];
-        const widths = { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() };
-        const between = rowStarts(widths, (r) => (below + r < strip.rows ? strip.narrow : strip.full));
-        const starts = between ?? evenRowStarts(widths, strip.full);
+        const { starts, above } = phoneMessageRows(
+          { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() }, strip, up);
         for (const i of starts.slice(1)) words[i]!.before(document.createElement('br'));
         message.dataset.rows = String(starts.length);
-        // A word too long to pass between the buttons keeps its message above them.
-        message.dataset.lifted = between ? '' : '1';
+        message.dataset.above = above ? '1' : '';
       }
     }
-    const lift = strip && below === 0 && message.dataset.lifted ? `${strip.lift}px` : '';
-    if (message.style.marginBottom !== lift) message.style.marginBottom = lift;
-    if (strip) below += Number(message.dataset.rows);
+    // Whatever has arrived below it, a full-width row stays clear of the buttons.
+    const lift = strip && message.dataset.above ? Math.max(0, strip.beside + GAP_PX - up) : 0;
+    const margin = lift ? `${lift}px` : '';
+    if (message.style.marginBottom !== margin) message.style.marginBottom = margin;
+    if (strip) up += lift + Number(message.dataset.rows) * ROW_PX + PHONE_MESSAGE_GAP_PX;
   }
   return changed;
 }

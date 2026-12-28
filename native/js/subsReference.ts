@@ -46,7 +46,7 @@ document.body.appendChild(wrap);
   }
   const weight = SUB_FACES.find((f) => f.name === faceName)!.weight;
   const scene = await buildSubScene(c, readBytes, (text, box) =>
-    captionRows(text, captionMeasure(box.cssW, box.boxScale, box.textScale, css, weight)));
+    captionRows(text, captionMeasure(box.cssW, box.boxScale, box.textScale, box.tier, css, weight)));
   clearDomSubtitles();
   const { cssW, cssH, boxScale, textScale } = scene.box;
   syncDomSubtitles('room', scene.sys, scene.count, cssW, cssH, boxScale, textScale, css, String(weight));

@@ -38,6 +38,13 @@ export const BORDERTITLE = 20;
  * shared tick logic uses to place both.
  */
 export const SUB_SCALE = 1.2;
+/**
+ * What a vector row keeps clear on each side of its box, before the text's own scale.
+ *
+ * The outline and a little air. It was BORDERTITLE, the 20 px the bitmap wrap keeps, which
+ * put lines that fit the room onto two rows for the sake of an empty margin.
+ */
+export const VECTOR_MARGIN = 6;
 /** Native-pixel font size for the vector face. */
 export const SUB_FONT_PX = 23 * SUB_SCALE;
 /** Nudges the vector baseline to sit where the bitmap line sat. */
@@ -68,16 +75,14 @@ export const VECTOR_GEOM = Object.freeze({
   wavePerTick: WAVE_PER_TICK,
   /** Wave length in `p` units. */
   waveLen: WAVE_LEN,
-  /** Side margin a line is fitted inside (BORDERTITLE), before SUB_SCALE. */
-  border: BORDERTITLE,
 });
 
 /**
  * Font size for a line, after fitting it to the room.
  *
  * The renderer shrinks the font rather than wrapping or overflowing — the wrap already
- * happened in `newSubtitle`, and what reaches here is a line that still measures too wide
- * (a single long word, or a face wider than the bitmap metrics the wrap used).
+ * happened (`SubtitleWrapper`), and what reaches here is a line that still measures too wide:
+ * a single long word.
  *
  * The 8px floor comes from the original vector path and is kept: without it a pathological
  * line collapses to an unreadable size, and shrinking past 8px would not make it fit
@@ -87,7 +92,7 @@ export const VECTOR_GEOM = Object.freeze({
  * @param screenW  the subtitle system's native screen width
  */
 export function fitFontPx(naturalW: number, screenW: number): number {
-  const maxW = screenW - BORDERTITLE * 2;
+  const maxW = screenW - VECTOR_MARGIN * 2;
   // `>` and not `>=`: a line that fits to the pixel must not be shrunk by a rounding
   // hair. This also covers an unmeasurable line (0 or negative), which cannot exceed a
   // positive budget and so keeps the full size rather than dividing by it.
@@ -104,12 +109,10 @@ export function fitFontPx(naturalW: number, screenW: number): number {
  * "…nahrát uloženou pozici" rendered noticeably smaller than "klávesou F3." on the row
  * below it.
  *
- * The overflow itself is not a defect to fix here. `newSubtitle` wraps against the
- * ORIGINAL BITMAP font's metrics (NovyTitulek, URoom.pas:592) and must keep doing so —
- * the wrap points are part of the port's fidelity. The vector face is a different font
- * drawn at SUB_SCALE (+20%), so a faithfully wrapped line can still measure too wide for
- * it, and `fitFontPx` is the compensation. What was wrong was the GRANULARITY of that
- * compensation: it belongs to the message, not to the row.
+ * Those rows were broken against the ORIGINAL BITMAP font's metrics (NovyTitulek,
+ * URoom.pas:592), which the vector tiers no longer use: a host breaks them in the drawn face
+ * (`SubtitleWrapper`). What is left to shrink is a word wider than the room, and the
+ * GRANULARITY of the compensation still matters: it belongs to the message, not to the row.
  *
  * The smallest of the per-line fits, because it is the only one that fits every line.
  */
@@ -321,7 +324,7 @@ export function tierTextScale(textScale: number, boxScale: number, tier: number)
 
 /** The width a row may fill in a `cssW` wide box: `fitFontPx`'s budget, in CSS px. */
 export function textBudget(cssW: number, textScale: number): number {
-  return cssW - BORDERTITLE * 2 * textScale;
+  return cssW - VECTOR_MARGIN * 2 * textScale;
 }
 
 /** Outline width for a glyph at `fs`: strokeText's lineWidth, centred on the path. */

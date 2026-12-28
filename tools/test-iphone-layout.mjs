@@ -842,6 +842,24 @@ try {
     expiryMetrics.sameWaves && expiryMetrics.states.every(state => state === 'finished');
   expect(still, 'whole displayed lines expire together without moving or replaying surviving text');
   if (!still) console.log('expiry metrics:', JSON.stringify(expiryMetrics));
+  // A message that fits the screen on one row is not broken to stand between the buttons:
+  // it stays above them, also when a newer one that does fit there arrives under it.
+  // (Without the room's own dialogue, which would push both up.)
+  const lang = await p.evaluate(() => {
+    const mode = window.__ff.subtitleMode();
+    window.__ff.setLang('off');
+    return mode;
+  });
+  const oneRow = await captionMetrics('Whats that strange-looking ship?');
+  const alone = await betweenButtons();
+  expect(oneRow.visualLines === 1 && alone.level === 0,
+    `a caption that fits on one row stays on it, above the buttons (${oneRow.visualLines} rows, ${alone.level} beside)`);
+  await p.evaluate(() => window.__ff.pushSubtitle('Hm.', 'V'));
+  await p.waitForFunction(() => document.getElementById('domsubs')?.children.length > 1 && !window.__ff.subsAnimating());
+  const joined = await betweenButtons();
+  expect(joined.level === 1 && joined.clear, `and stays clear of them above a newer one (${JSON.stringify(joined)})`);
+  await p.evaluate((mode) => window.__ff.setLang(mode), lang);
+
   await captionMetrics(tutorialCaption);
   await p.evaluate(() => {
     window.captionGlyphs = [...document.querySelectorAll('#domsubs .subtitle-glyph')];
