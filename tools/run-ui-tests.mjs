@@ -102,17 +102,6 @@ const ANGLE_ARGS = ['--use-gl=angle', '--use-angle=metal', ...PLAIN_ARGS];
  * Each entry needs a reason and, where known, who owns the fix.
  */
 const KNOWN_FLAKY = new Map([
-  // "a cached room entry never flashes the loading overlay" — fails on a clean main.
-  // Measured 2026-08-09 with a paired A/B (two preview servers, alternating runs so both
-  // revisions saw the same machine load): base 4/10, unrelated branch 5/10. Owned by the
-  // fish_fillets_cached_entry_flash work; delete this entry when that lands.
-  //
-  // Two retries MITIGATE it and do not fix it: over five filtered runs the outcome was
-  // 1 clean pass, 2 flaky passes, and 2 runs where all three attempts failed. The count
-  // is deliberately not raised further — a probe this unreliable should be able to go
-  // red, because burying it under six attempts teaches everyone to distrust the suite
-  // instead of fixing the bug.
-  ['test-ai-loading.mjs', 2],
   // Temporary retry exception (2026-09-09): the full-pool plaque check saw only
   // two distinct image URLs where three are required. Root cause is unconfirmed;
   // retain failed attempts and remove this once plaque-request readiness is fixed.

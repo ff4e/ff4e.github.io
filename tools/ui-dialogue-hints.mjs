@@ -13,14 +13,18 @@ export async function checkDialogueHints(p, expect) {
   const absent = () => p.waitForFunction(() =>
     !document.getElementById('dialogue-gesture-hint') && !document.querySelector('.dialogue-hint-pulse') &&
     !document.getElementById('dialogue-button-arrow'));
+  // The bar goes up on the frame after the switch; until then its buttons have no box.
+  const touchOn = async () => {
+    await p.selectOption('#touchmode', 'on');
+    await p.waitForFunction(() => document.documentElement.hasAttribute('data-touchbar') &&
+      getComputedStyle(document.getElementById('panelcol')).display === 'none');
+  };
 
   await enter(1);
   await p.selectOption('#touchmode', 'off');
   await speak('1st-v-navod1');
   expect(await p.locator('#dialogue-gesture-hint').count() === 0, 'desktop dialogue has no finger hint');
-  await p.selectOption('#touchmode', 'on');
-  await p.waitForFunction(() => document.documentElement.hasAttribute('data-touchbar') &&
-    getComputedStyle(document.getElementById('panelcol')).display === 'none');
+  await touchOn();
   const gesture = await p.evaluate(() => {
     const before = window.__ff.state();
     const keys = [];
@@ -208,7 +212,7 @@ export async function checkDialogueHints(p, expect) {
   await absent();
   await speak('help7');
   expect(await p.locator('.dialogue-hint-pulse').count() === 0, 'desktop narration has no button pulse');
-  await p.selectOption('#touchmode', 'on');
+  await touchOn();
   // Sampled as it starts, for the same reason as above.
   const undoCue = await p.evaluate(() => {
     window.__ff.speakLine('help26');

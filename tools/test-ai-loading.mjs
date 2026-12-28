@@ -23,7 +23,7 @@
  * post-build reset — which fails deterministically while the hold is working perfectly.
  * That is what sank the equivalent probe in the first attempt at this task.
  */
-import { waitFrames, waitRoom, withApp } from './ui-lib.mjs';
+import { observed, waitFrames, waitRoom, withApp } from './ui-lib.mjs';
 
 await withApp(
   async ({ p, expect }) => {
@@ -207,6 +207,10 @@ await withApp(
     // === The hold is a PREDICATE, not an awaited wait: switching tier mid-load must
     //     release it with no cancellation machinery. ===
     await p.evaluate(() => window.__ff.showMap());
+    // Entered from a map that is ON SCREEN, so this is always the launch route. Without the
+    // wait it was a race: an entry made before the map's first frame takes the stage
+    // directly, and only the launch route shows whether the whole entry lets go.
+    await p.waitForFunction(() => window.__ff.mapPresented());
     let releaseKoste;
     const kosteGate = new Promise((r) => { releaseKoste = r; });
     await p.route('**/enhanced-ai/KOSTE/**', async (route) => { await kosteGate; await route.continue().catch(() => {}); });
@@ -217,15 +221,19 @@ await withApp(
       !(await p.evaluate(() => window.__ff.roomArtPending())),
       'switching tier mid-load releases the hold immediately — no waiter to cancel',
     );
-    await p.waitForFunction(() => !window.__ff.loadingVisible());
-    expect(true, 'the overlay comes down when the switched-to tier is ready');
+    // The AI art is still gated here. The entry's sound used to stay queued behind it, so
+    // the parchment sat over a room whose own art was ready until the unwanted art came.
+    expect(
+      await observed(waitRoom(p, 0)),
+      'the room takes the stage in the switched-to tier without waiting for the AI art',
+    );
+    expect(!(await p.evaluate(() => window.__ff.loadingVisible())), 'and no loading overlay is left over it');
 
     // === Switching an ALREADY-PRESENTED room INTO the ai tier must hold too. ===
     // This is the other half of the rule and it has its own assignment in
     // setGraphics(); entering a room covers only loadRoom()'s. Without it the room
     // would repaint in enhanced art and then pop to AI a moment later — symptom 2,
     // just reached by pressing E instead of by walking through a door.
-    await waitRoom(p, 0);
     const beforeSwitch = await p.evaluate(() => document.getElementById('screen').width);
     expect(beforeSwitch < 1000, `the room is presented in non-AI art before the switch (${beforeSwitch}px)`);
     await p.evaluate(() => {

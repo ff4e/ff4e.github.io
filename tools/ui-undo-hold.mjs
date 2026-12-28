@@ -1,6 +1,11 @@
 /**
  * Hold the `-` key as macOS repeats it (every 30 ms) and require each move taken back to be
  * a picture of its own: the undone moves used to outrun the painting, so the fish jumped.
+ *
+ * The paints are counted just before each key, not from a frame callback. Only a key takes a
+ * move back, so every paint since the last one showed the position that is still current. A
+ * watcher that looked once a frame read the position AFTER the next undo whenever a frame came
+ * late, and reported a move the game had drawn as skipped.
  */
 export async function checkUndoKeyHold(p, expect) {
   const start = await p.evaluate(() => window.__ff.moves());
@@ -10,22 +15,26 @@ export async function checkUndoKeyHold(p, expect) {
   }
   const drawn = await p.evaluate(async (start) => {
     const f = window.__ff, seen = [f.moves()];
-    let paints = f.throttleInfo().roomPaints, watching = true;
-    const watch = () => {
-      const n = f.throttleInfo().roomPaints;
+    const paintCount = () => f.throttleInfo().roomPaints;
+    let paints = paintCount();
+    const note = () => {
+      const n = paintCount();
       if (n !== paints && f.moves() !== seen.at(-1)) seen.push(f.moves());
       paints = n;
-      if (watching) requestAnimationFrame(watch);
     };
-    watch();
-    const key = (repeat) => window.dispatchEvent(new KeyboardEvent('keydown', { key: '-', code: 'Minus', repeat, cancelable: true }));
+    const key = (repeat) => {
+      note();
+      window.dispatchEvent(new KeyboardEvent('keydown', { key: '-', code: 'Minus', repeat, cancelable: true }));
+    };
+    const pause = (ms) => new Promise((r) => setTimeout(r, ms));
     key(false);
     for (let i = 0; i < 100 && f.moves() > start; i++) {
-      await new Promise((r) => setTimeout(r, 30));
+      await pause(30);
       key(true);
     }
-    await new Promise((r) => setTimeout(r, 200));
-    watching = false;
+    // The last position has no key after it to be counted at.
+    for (let i = 0; i < 100 && paintCount() === paints; i++) await pause(30);
+    note();
     return seen;
   }, start);
   expect(drawn.length === 9 && drawn.every((n, i) => n === start + 8 - i),

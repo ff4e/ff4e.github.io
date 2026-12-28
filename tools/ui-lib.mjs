@@ -72,8 +72,19 @@ export async function gotoApp(p) {
   await appReady(p);
 }
 
-/** Reload the app and wait until it has finished booting again. */
+/**
+ * Reload the app and wait until it has finished booting again.
+ *
+ * The art on screen is let in first. `window.__ff` is published while the `ai` map (2.4 MB)
+ * and the room's art are still downloading, and a reload cuts those off: the page being left
+ * logs "asset failed … truncated response" on its way out, after `pagehide`, where no player
+ * can see it. Every probe that collects console errors then failed for having been quick.
+ */
 export async function reloadApp(p) {
+  await p.waitForFunction(() => {
+    const f = window.__ff;
+    return !f || f.fatalShown() || !(f.mapArtPending() || f.roomArtPending());
+  });
   await p.reload({ waitUntil: 'domcontentloaded' });
   await appReady(p);
 }
