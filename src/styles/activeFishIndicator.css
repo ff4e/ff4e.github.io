@@ -10,10 +10,10 @@
   object-fit: contain;
   filter: drop-shadow(0 1px 1px #000c);
 }
-/* With the buttons along the top, the indicator is 3px from the top edge, right in the
-   display's rounded corner, so it keeps `--corner-lead` (14px) from the side. With them
-   down the side it lines up with their column (`--bar-lead`, 3px) and drops to 16px from
-   the top, where an iPad's ~18-21px corner curve is already inside 3px of the edge. */
+/* With the buttons along the top, the indicator shares their row, in the display's rounded
+   corner, so it keeps `--corner-lead` (16px) from the side. With them down the side it
+   lines up with their column and is 16px from the top. Both move in with the bar
+   (`--bar-inset`). */
 #touchbar > #active-fish-indicator {
   position: absolute;
   width: 52px;

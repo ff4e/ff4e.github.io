@@ -23,6 +23,7 @@ import {
   visibleRoomArea,
   TOUCHBAR_H,
   TOUCHBAR_LEAD,
+  TOUCHBAR_MARGIN,
   TOUCHBAR_W,
   touchBarLeftW,
 } from '../src/app/touchBarEdge.js';
@@ -361,6 +362,11 @@ describe('the bar footprint in index.html and the constants here', () => {
     expect(leadPx()).toEqual(TOUCHBAR_LEAD);
   });
 
+  it('starts the bar where a room with space beside it will have it', () => {
+    // Otherwise the buttons jump once the first room is laid out.
+    expect(Number(/--bar-inset:\s*(\d+)px/.exec(root)?.[1])).toEqual(TOUCHBAR_MARGIN - TOUCHBAR_LEAD);
+  });
+
   it('agrees on the top bar in every rule that spends its height', () => {
     expect(varRefs(true).length).toBeGreaterThanOrEqual(1);
     expect(lengthsOf(true)).toEqual([]);
@@ -417,17 +423,33 @@ describe('which edge covers the least of the room', () => {
 
   it('never leaves the buttons half on the room: they move in to its edge', () => {
     // TRUHLA (585x465) on a 13" iPad: ~43px either side, less than the left's 61, and no
-    // height at all. Both edges cover it; the top covers the shallower strip, from the
-    // screen edge, because the room already starts there.
+    // height at all. Both edges cover it; the top covers the shallower strip, from
+    // the usual margin, because the room already starts at the screen's edge.
     const TRUHLA: [number, number] = [39 * 15, 31 * 15];
-    expect(touchBarPlacement(...TRUHLA, 1366, 1024, 'fill')).toEqual({ edge: 'top', inset: 0 });
+    expect(touchBarPlacement(...TRUHLA, 1366, 1024, 'fill')).toEqual({ edge: 'top', inset: 13 });
     // Portrait 320x360 with KOSTE: 33.5px above and below, less than the top's 54, and no
     // width either. Top again, moved in 34px so it starts on the room, not across its edge.
     expect(touchBarPlacement(...KOSTE, 320, 360, 'fill')).toEqual({ edge: 'top', inset: 34 });
   });
 
-  it('keeps the buttons at the screen edge when they fit beside the room', () => {
-    expect(touchBarPlacement(...KOSTE, 1100, 620, 'fill')).toEqual({ edge: 'left', inset: 0 });
+  it("stands the buttons as far from the screen's edge as Undo when they fit beside the room", () => {
+    // 3px of lead, or half the row's breathing room, and 13 more: 16, as Undo keeps.
+    expect(touchBarPlacement(...KOSTE, 1100, 620, 'fill')).toEqual({ edge: 'left', inset: 13 });
+    expect(touchBarPlacement(...KOSTE, ...IPAD11_PORTRAIT, 'fill')).toEqual({ edge: 'top', inset: 13 });
+    // Under a 24px status bar, 8 past it, where the row's own 3 already are.
+    expect(touchBarPlacement(...KOSTE, ...IPAD11_PORTRAIT, 'fill', 1, 24)).toEqual({ edge: 'top', inset: 5 });
+  });
+
+  it('takes that distance only from the gap, never by moving onto a room they clear', () => {
+    for (let w = 676 + 2 * 55; w <= 676 + 2 * 90; w++) {
+      const { gapLeft, left } = buttonOverlap(...KOSTE, w, 620, 'fill');
+      const p = touchBarPlacement(...KOSTE, w, 620, 'fill');
+      if (p.edge !== 'left' || left > 0) continue;
+      const end = p.inset + TOUCHBAR_LEAD + 52;
+      expect(end).toBeLessThanOrEqual(gapLeft + 1e-9);
+      if (gapLeft >= 74) expect(p.inset).toBe(13);
+    }
+    expect.hasAssertions();
   });
 
   it('keeps the usual edge when neither covers the room, or it covers less', () => {

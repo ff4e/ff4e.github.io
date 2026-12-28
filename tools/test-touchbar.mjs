@@ -29,7 +29,7 @@ import { exitProbe, WAIT_BACKSTOP } from './ui-lib.mjs';
 import { checkDialogueHints } from './ui-dialogue-hints.mjs';
 import { checkUndoHold, checkUndoKeyHold } from './ui-undo-hold.mjs';
 import { checkTabletOptions, tapPanel } from './ui-tablet-options.mjs';
-import { touchBarEdgeFor, touchBarLeftW } from '../src/app/touchBarEdge.ts';
+import { touchBarEdgeFor, touchBarLeftW, TOUCHBAR_LEAD, TOUCHBAR_MARGIN } from '../src/app/touchBarEdge.ts';
 
 const BASE = `http://127.0.0.1:${process.env.FF_UI_PORT ?? '5173'}/`;
 
@@ -41,6 +41,9 @@ const expect = (cond, msg) => {
   if (!cond) ok = false;
   console.log(`  ${cond ? 'ok  ' : 'FAIL'} ${msg}`);
 };
+
+/** How far the bar's box stands in when there is room: its buttons start `TOUCHBAR_LEAD` into it. */
+const EDGE_INSET = TOUCHBAR_MARGIN - TOUCHBAR_LEAD;
 
 /** What the bar is doing, and what it is costing the stage. */
 const barState = (p) =>
@@ -380,7 +383,8 @@ try {
     `the bar is a see-through, click-through box and only its buttons take taps (bg ${inRoom.bar?.bg}, bar ${inRoom.bar?.pe}, buttons ${inRoom.bar?.buttonPe})`,
   );
   expect(
-    inRoom.bar !== null && inRoom.bar.left === 0 && inRoom.bar.top === 0 && inRoom.bar.h === inRoom.viewH,
+    // Moved in from the edge by 13, which puts the buttons 16px from it, as Undo is.
+    inRoom.bar !== null && inRoom.bar.left === EDGE_INSET && inRoom.bar.top === 0 && inRoom.bar.h === inRoom.viewH,
     `landscape: the buttons sit down the left edge (${inRoom.bar?.left},${inRoom.bar?.top} ${inRoom.bar?.w}x${inRoom.bar?.h})`,
   );
 
@@ -430,7 +434,7 @@ try {
         barW: Math.round(bar.width),
         footprint,
         reserve,
-        buttonLeft: Math.round(buttonLeft),
+        buttonLeft: Math.round(buttonLeft - bar.left),
         trailing: Math.round(bar.right - buttonRight),
       };
     });
@@ -547,7 +551,7 @@ try {
     `portrait: the bar reserves no height either (margin-top ${portraitBar.marginTop}, margin-left ${portraitBar.marginLeft})`,
   );
   expect(
-    portraitBar.bar !== null && portraitBar.bar.top === 0 && portraitBar.bar.w === portraitBar.viewW,
+    portraitBar.bar !== null && portraitBar.bar.top === EDGE_INSET && portraitBar.bar.w === portraitBar.viewW,
     `portrait: the buttons sit along the top edge (${portraitBar.bar?.left},${portraitBar.bar?.top} ${portraitBar.bar?.w}x${portraitBar.bar?.h})`,
   );
   // ── Six buttons in a portrait ROW, at the narrowest width this game is willing to be
@@ -1034,7 +1038,7 @@ try {
   await settleEdge(player, 'left');
   const flatBar = await barState(player);
   expect(
-    flatBar.bar !== null && flatBar.bar.left === 0 && flatBar.bar.h === flatBar.viewH,
+    flatBar.bar !== null && flatBar.bar.left === EDGE_INSET && flatBar.bar.h === flatBar.viewH,
     `landscape, ordinary room: the buttons stay down the left (${flatBar.bar?.left},${flatBar.bar?.top} ${flatBar.bar?.w}x${flatBar.bar?.h})`,
   );
   const flatRoom = await roomCentre(player);
@@ -1049,7 +1053,7 @@ try {
   expect(wideBar.visualButtons === '14,12,13,15,16,24',
     'landscape top bar: Restart is fourth and Undo is last');
   expect(
-    wideBar.bar !== null && wideBar.bar.top === 0 && wideBar.bar.w === wideBar.viewW,
+    wideBar.bar !== null && wideBar.bar.top === EDGE_INSET && wideBar.bar.w === wideBar.viewW,
     `landscape, very wide room: the SAME viewport puts the buttons on top (${wideBar.bar?.left},${wideBar.bar?.top} ${wideBar.bar?.w}x${wideBar.bar?.h})`,
   );
   const wideRoom = (await centredWithPredictedEdge('landscape top bar')).r;
@@ -1065,7 +1069,7 @@ try {
   await settleEdge(player, 'left');
   const backBar = await barState(player);
   expect(
-    backBar.bar !== null && backBar.bar.left === 0 && backBar.bar.h === backBar.viewH,
+    backBar.bar !== null && backBar.bar.left === EDGE_INSET && backBar.bar.h === backBar.viewH,
     `landscape: leaving the wide room puts the buttons back on the left (${backBar.bar?.left},${backBar.bar?.top} ${backBar.bar?.w}x${backBar.bar?.h})`,
   );
 
