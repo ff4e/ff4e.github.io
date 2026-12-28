@@ -250,6 +250,16 @@ const captionMetrics = async (text) => {
   }, text.replaceAll(' ', ''));
 };
 
+/** The text of each displayed row, top to bottom. */
+const captionRows = () => p.evaluate(() => {
+  const rows = new Map();
+  for (const word of document.querySelectorAll('#domsubs .subtitle-word')) {
+    const key = Math.round(word.getBoundingClientRect().top);
+    rows.set(key, [...(rows.get(key) ?? []), [...word.children].map((g) => g.lastElementChild.textContent).join('')]);
+  }
+  return [...rows.values()].map((words) => words.join(' '));
+});
+
 /** How portrait's rows stand to the two corner buttons, by their ink. */
 const betweenButtons = () => p.evaluate(() => {
   const buttons = ['active-fish-indicator', 'phone-undo'].map((id) => document.getElementById(id).getBoundingClientRect());
@@ -753,7 +763,8 @@ try {
       viewport: innerHeight,
     };
   });
-  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 30,
+  // On the lowest row, or the one over it when the text leaves that unused.
+  expect(glyphs.visible && glyphs.viewport - glyphs.bottom < 60,
     'settled portrait subtitle glyphs are readable, unclipped and level with the corner buttons');
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-portrait.png` });
   const shortCaption = 'Clear captions.';
@@ -801,47 +812,65 @@ try {
     const box = host.getBoundingClientRect();
     const message = host.firstElementChild;
     return box.left === 16 && box.width === innerWidth - 32 &&
-      host.children.length === 1 && message.children.length > 1;
-  }), 'portrait uses the safe screen width and flows source rows inside one message');
-  const beside = await betweenButtons();
-  expect(beside.level === 2 && beside.clear && beside.wide > beside.narrow,
-    `portrait's lowest rows pass between the corner buttons, wider ones above (${JSON.stringify(beside)})`);
+      host.children.length === 1 && message.children.length === 1;
+  }), 'portrait uses the safe screen width and flows the message as one text');
   if (process.env.FF_UI_SHOTS) await p.screenshot({ path: `${process.env.FF_UI_SHOTS}/iphone-tutorial-captions.png` });
 
-  // Other room dialogue can push the whole message up while we wait. Its internal
-  // positions must not change when one of its own source rows expires.
-  await p.evaluate(() => {
-    window.expiringCaption = [...document.querySelectorAll('#domsubs .subtitle-glyph')].map(glyph => {
-      const message = glyph.closest('[data-subtitle-block]');
-      const box = glyph.getBoundingClientRect(), origin = message.getBoundingClientRect();
-      return { glyph, message, x: box.x - origin.x, y: box.y - origin.y, wave: glyph.getAnimations()[0] };
-    });
+  // Each message is a box in the shape of the space around the buttons: wide rows over narrow
+  // ones between them, filled one after another. (Without the room's own dialogue, which
+  // would push them up.)
+  const lang = await p.evaluate(() => {
+    const mode = window.__ff.subtitleMode();
+    window.__ff.setLang('off');
+    return mode;
   });
-  await p.waitForFunction(() => window.expiringCaption.some(({ glyph }) =>
-    !glyph.isConnected || getComputedStyle(glyph).visibility === 'hidden'));
-  const expiryMetrics = await p.evaluate(() => {
-    const visualRows = new Map();
-    for (const { glyph, y } of window.expiringCaption) {
-      const key = Math.round(y), row = visualRows.get(key) ?? [];
-      row.push(glyph.isConnected && getComputedStyle(glyph).visibility !== 'hidden');
-      visualRows.set(key, row);
-    }
-    const survivors = window.expiringCaption.filter(({ glyph }) =>
-      glyph.isConnected && getComputedStyle(glyph).visibility !== 'hidden');
-    const moved = survivors.map(({ glyph, message, x, y }) => {
-      const now = glyph.getBoundingClientRect(), origin = message.getBoundingClientRect();
-      return { text: glyph.lastElementChild.textContent, dx: now.x - origin.x - x, dy: now.y - origin.y - y };
-    }).filter(({ dx, dy }) => Math.abs(dx) >= 0.1 || Math.abs(dy) >= 0.1);
-    return { survivors: survivors.length, moved,
-      wholeRows: [...visualRows.values()].every(row => row.every(Boolean) || row.every(visible => !visible)),
-      sameWaves: survivors.every(({ glyph, wave }) => glyph.getAnimations()[0] === wave),
-      states: survivors.map(({ wave }) => wave.playState),
+  const longest = 'Podívej se na ni. Běží stále vpřed a zůstává na místě. ' +
+    'Není to snad nejkrásnější příklad toho, o čem jsem mluvil?';
+  for (const text of ['Clear captions.', 'Whats that strange-looking ship?', longest]) {
+    await captionMetrics(text);
+    const beside = await betweenButtons();
+    expect(beside.level > 0 && beside.clear,
+      `"${text.slice(0, 20)}…" ends between the corner buttons, clear of both (${JSON.stringify(beside)})`);
+  }
+  const stacked = 'You can move us up, down, left and right, and switch between us whenever you like.';
+  await captionMetrics(stacked);
+  const alone = await captionRows();
+  expect(alone.join(' / ') === 'You can move us up, down, left and / right, and switch between us / whenever you like.',
+    `each row takes the words that fit it (${alone.join(' / ')})`);
+  // A second one pushes the first up in the shape it had, right under it: its box ends with
+  // its text, without the narrow row it left unused.
+  await p.evaluate((t) => window.__ff.pushSubtitle(t, 'V'), stacked);
+  await p.waitForFunction(() => document.getElementById('domsubs')?.children.length === 2 && !window.__ff.subsAnimating());
+  await p.waitForTimeout(200); // the 80ms push
+  const both = await captionRows();
+  const pushed = await p.evaluate(() => {
+    const [older, newer] = [...document.getElementById('domsubs').children].map((m) => m.getBoundingClientRect());
+    return { gap: Math.round(newer.top - older.bottom), sameHeight: Math.abs(older.height - newer.height) < 1 };
+  });
+  expect(both.join('|') === [...alone, ...alone].join('|') && pushed.gap === 4 && pushed.sameHeight,
+    `a pushed message keeps its shape, with no empty row under it (${JSON.stringify(pushed)}, ${both.length} rows)`);
+  expect((await betweenButtons()).clear, 'and the newer one clears both buttons');
+  // The engine's 1998 rows play no part: a long message goes away whole, not a piece at a time.
+  await captionMetrics(stacked);
+  const wentWhole = await p.evaluate(() => new Promise((done) => {
+    const all = document.querySelectorAll('#domsubs .subtitle-glyph').length;
+    const look = () => {
+      const left = [...document.querySelectorAll('#domsubs .subtitle-glyph')].filter((g) => getComputedStyle(g).visibility !== 'hidden').length;
+      if (left === all) requestAnimationFrame(look);
+      else done(left === 0);
     };
-  });
-  const still = expiryMetrics.survivors > 0 && expiryMetrics.wholeRows && expiryMetrics.moved.length === 0 &&
-    expiryMetrics.sameWaves && expiryMetrics.states.every(state => state === 'finished');
-  expect(still, 'whole displayed lines expire together without moving or replaying surviving text');
-  if (!still) console.log('expiry metrics:', JSON.stringify(expiryMetrics));
+    look();
+  }));
+  expect(wentWhole, 'a message of several rows disappears all at once');
+  // A word wider than the gap cannot stand there: that message keeps clear above the buttons,
+  // also when a newer one arrives under it.
+  await captionMetrics('Nukleopartikularnimegadisruptor');
+  await p.evaluate(() => window.__ff.pushSubtitle('Hm.', 'V'));
+  await p.waitForFunction(() => document.getElementById('domsubs')?.children.length > 1 && !window.__ff.subsAnimating());
+  const joined = await betweenButtons();
+  expect(joined.level === 1 && joined.clear, `a word wider than the gap stays clear above the buttons (${JSON.stringify(joined)})`);
+  await p.evaluate((mode) => window.__ff.setLang(mode), lang);
+
   await captionMetrics(tutorialCaption);
   await p.evaluate(() => {
     window.captionGlyphs = [...document.querySelectorAll('#domsubs .subtitle-glyph')];
@@ -854,7 +883,7 @@ try {
   'phone reflow preserves glyphs and their compositor animations instead of restarting them');
   const narrowTutorial = await captionMetrics(tutorialCaption);
   const narrowBeside = await betweenButtons();
-  expect(narrowBeside.level === 2 && narrowBeside.clear,
+  expect(narrowBeside.level > 0 && narrowBeside.clear,
     `a narrow portrait clears both buttons too (${JSON.stringify(narrowBeside)})`);
   expect(narrowTutorial.complete && narrowTutorial.inside && narrowTutorial.wholeWords &&
     narrowTutorial.fonts[0] === '20px' && narrowTutorial.visualLines <= 5,

@@ -1,9 +1,18 @@
-import { evenRowStarts, rowStarts } from '../render/subtitleBreaks.js';
+import { shapedRowStarts } from '../render/subtitleBreaks.js';
 
 /** Phone captions keep a screen-sized font; words wrap instead of shrinking the glyphs. */
 export const PHONE_SUBTITLE_FONT_PX = 20;
 
-/** Source rows retain their lifetimes, but share one wrapping context and message wave. */
+/** The wave's height: gentler than the room's, whose rows have more space between them. */
+export const PHONE_SUBTITLE_WAVE_PX = 6;
+/**
+ * What the caption area keeps clear below its last row: the outline, and in portrait the
+ * wave's dip. Landscape sits right on the bottom edge and only waves upward; its rows are
+ * lower than a glyph's box, which reaches a pixel below them.
+ */
+export const phoneSubtitleFoot = (portrait: boolean): number => (portrait ? PHONE_SUBTITLE_WAVE_PX + 2 : 3);
+
+/** The block a message flows in: the whole of it, which the engine keeps as one row here (subtitleWrap.ts). */
 export function phoneSubtitleMessage(host: HTMLDivElement, block: number, font: string): HTMLDivElement {
   const existing = host.querySelector<HTMLDivElement>(`[data-subtitle-block="${block}"]`);
   if (existing) return existing;
@@ -23,8 +32,6 @@ export function phoneSubtitleWordFlow(row: HTMLDivElement): (glyph: HTMLSpanElem
   row.style.transition = 'none';
   row.style.transform = '';
   row.style.willChange = '';
-  // Restore the space consumed by the engine's bitmap wrap; leading whitespace collapses.
-  row.append(' ');
   let word: HTMLSpanElement | null = null;
   return (glyph, ch) => {
     if (ch === ' ') {
@@ -65,16 +72,16 @@ export interface PhoneSubtitleStrip {
   /** Row widths above the buttons and between them. */
   full: number;
   narrow: number;
-  /** How many rows stand beside the buttons. */
-  rows: number;
   /** The lowest row's bottom edge, from the bottom of the screen. */
   bottom: number;
-  /** What raises a row from there to above the buttons. */
-  lift: number;
+  /** How far up from there the buttons reach. */
+  beside: number;
 }
 
 /** Portrait's line box: the font at `phoneSubtitleWordFlow`'s 1.5 line height. */
 const ROW_PX = PHONE_SUBTITLE_FONT_PX * 1.5;
+/** Portrait's space between two messages. */
+export const PHONE_MESSAGE_GAP_PX = 4;
 /** How far a row's box, which is taller than its ink, reaches below the buttons. */
 const DROP_PX = 4;
 /** Clear space between the text and each button. */
@@ -92,43 +99,44 @@ export function phoneSubtitleStrip(hostW: number): PhoneSubtitleStrip {
   return {
     full: hostW - PADDING_PX,
     narrow: window.innerWidth - 2 * (undo.right + undo.size + GAP_PX),
-    rows: Math.ceil((undo.size + DROP_PX) / ROW_PX),
     bottom: undo.bottom - DROP_PX,
-    lift: undo.size + DROP_PX + GAP_PX,
+    beside: undo.size + DROP_PX,
   };
 }
 
 /**
- * Break each message to pass between the corner buttons; without a strip, CSS wraps them.
+ * Break each message to stand between the corner buttons; without a strip, CSS wraps them.
  *
- * A message is broken once, as it arrives at the bottom. Newer ones push it up, where every
- * row has at least the width it was broken for, so its glyphs only ever move vertically.
- * Returns whether any break moved.
+ * A message is a box in the shape of the space there: full-width rows over the narrow ones
+ * between the buttons, as many as its text needs. It is shaped once, as it arrives, and keeps
+ * its shape while newer ones push it up, so its glyphs only ever move vertically.
+ *
+ * The box ends with its text. One that leaves narrow rows unused stands that much higher
+ * while it is the lowest, for its wide rows to clear the buttons, and has no gap under it
+ * once a newer message is there.
  */
-export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): boolean {
-  const key = strip ? `${strip.full}|${strip.narrow}|${strip.rows}` : '';
-  let changed = false;
-  let below = 0;
+export function breakPhoneMessages(host: HTMLDivElement, strip: PhoneSubtitleStrip | null, measureSpace: () => number): void {
+  const key = strip ? `${strip.full}|${strip.narrow}|${strip.beside}` : '';
+  let up = 0;
   for (const message of ([...host.children] as HTMLDivElement[]).reverse()) {
     if (message.dataset.brokenFor !== key) {
-      changed = true;
       message.dataset.brokenFor = key;
       message.style.setProperty('text-wrap', strip ? 'wrap' : 'balance');
       for (const br of message.querySelectorAll('br')) br.remove();
       if (strip) {
         const words = [...message.querySelectorAll('.subtitle-word')];
-        const widths = { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() };
-        const between = rowStarts(widths, (r) => (below + r < strip.rows ? strip.narrow : strip.full));
-        const starts = between ?? evenRowStarts(widths, strip.full);
+        const { starts, narrowRows } = shapedRowStarts(
+          { words: words.map((w) => w.getBoundingClientRect().width), space: measureSpace() },
+          strip.full, strip.narrow, Math.ceil(strip.beside / ROW_PX));
         for (const i of starts.slice(1)) words[i]!.before(document.createElement('br'));
         message.dataset.rows = String(starts.length);
-        // A word too long to pass between the buttons keeps its message above them.
-        message.dataset.lifted = between ? '' : '1';
+        message.dataset.narrowRows = String(narrowRows);
       }
     }
-    const lift = strip && below === 0 && message.dataset.lifted ? `${strip.lift}px` : '';
-    if (message.style.marginBottom !== lift) message.style.marginBottom = lift;
-    if (strip) below += Number(message.dataset.rows);
+    const rows = Number(message.dataset.rows), narrowRows = Number(message.dataset.narrowRows);
+    const lift = strip && rows > narrowRows ? Math.max(0, strip.beside - narrowRows * ROW_PX - up) : 0;
+    const margin = lift ? `${lift}px` : '';
+    if (message.style.marginBottom !== margin) message.style.marginBottom = margin;
+    if (strip) up += lift + rows * ROW_PX + PHONE_MESSAGE_GAP_PX;
   }
-  return changed;
 }

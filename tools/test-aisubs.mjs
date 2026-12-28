@@ -250,8 +250,8 @@ await withApp(async ({ p, expect }) => {
   // ── a long line spreads over the room ──
   //
   // The engine wraps against the bitmap font, which used to leave a third of the width
-  // unused in `ai`. Its rows are broken in the drawn face now, and only there: the same line
-  // switched under the player's eyes goes back to the original's rows.
+  // unused in `ai`. Both vector tiers break it in the face and size they draw it in, so a
+  // tier switched under the player's eyes breaks it again.
   const spread = async (tier) => {
     await p.evaluate((t) => window.__ff.setGraphics(t), tier);
     await p.waitForFunction((t) => (window.__ff.paintedRoomSig() || '').includes(`|${t}|`), tier);
@@ -289,7 +289,8 @@ await withApp(async ({ p, expect }) => {
   const enhLong = await spread('enhanced');
   const aiAgain = await spread('ai');
   expect(aiLong.inside && aiLong.used > 0.75, `[ai] a long line uses the room's width (${(aiLong.used * 100).toFixed(0)}%)`);
-  expect(aiLong.rows < enhLong.rows, `[ai] and takes fewer rows than the original's (${aiLong.rows} vs ${enhLong.rows})`);
+  expect(enhLong.inside && enhLong.used > 0.75 && aiLong.rows < enhLong.rows,
+    `[enhanced] uses it too (${(enhLong.used * 100).toFixed(0)}%), and ai's smaller text takes fewer rows (${aiLong.rows} vs ${enhLong.rows})`);
   expect(aiAgain.rows === aiLong.rows && aiAgain.inside, `[ai] a tier switch re-breaks the line on screen (${aiAgain.rows} rows)`);
   // NOTE for anyone adding to this block: the width ratio is already asserted against
   // `want` at the top of it. A second `Math.abs(domRatio - want)` check is not a second

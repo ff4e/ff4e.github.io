@@ -12,6 +12,7 @@ import { describe, it, expect, afterEach } from 'vitest';
 import {
   BORDERTITLE,
   SUB_FONT_PX,
+  VECTOR_MARGIN,
   SUB_SCALE,
   UNDERTITLE,
   VECTOR_GEOM,
@@ -36,7 +37,7 @@ import {
 import { STAGE_H, STAGE_W, computeStageLayout, contentScale } from '../src/app/layout.js';
 
 const SCREEN_W = 780; // a wide room
-const maxW = SCREEN_W - BORDERTITLE * 2;
+const maxW = SCREEN_W - VECTOR_MARGIN * 2;
 
 describe('fitFontPx — shrink a long line to the room, never wrap it', () => {
   it('leaves a line that fits at the full size', () => {
@@ -75,7 +76,7 @@ describe('fitFontPx — shrink a long line to the room, never wrap it', () => {
     const wide = fitFontPx(500, 780);
     const tight = fitFontPx(500, narrow);
     expect(tight).toBeLessThan(wide);
-    expect(tight).toBeCloseTo((SUB_FONT_PX * (narrow - BORDERTITLE * 2)) / 500, 10);
+    expect(tight).toBeCloseTo((SUB_FONT_PX * (narrow - VECTOR_MARGIN * 2)) / 500, 10);
   });
 });
 

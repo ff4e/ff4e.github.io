@@ -121,7 +121,7 @@ export function sampledWaveDy(p: number, amp: number): number {
 /**
  * `text` as the rows it is drawn in inside `box` (the browser's subtitleWrap.ts, whose
  * measurement this restates: words unkerned, at the size the text is drawn at).
- * restates src/app/subtitleWrap.ts `export function captionMeasure(` @ a8d5c7b8a957
+ * restates src/app/subtitleWrap.ts `export function captionMeasure(` @ dd48ed118bf8
  * restates src/app/subtitleWrap.ts `function measureWords(` @ c48075dc8a50
  */
 export function wrapForBox(face: SubtitleFace, text: string, box: SubtitleBox): string[] {
@@ -168,7 +168,7 @@ export class SubtitleLayout {
    * Where everything is at `now` — the game's tick count, with the fraction of the tick that
    * has passed (a glyph's wave runs on wall time in the browser, between ticks).
    *
-   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ d1c7d84ff2b4
+   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ b362d0d6b2d3
    * — its desktop `ai` branch: `detached` and `tablet` false, `ai` (and so `onBorder`) true,
    * the layer at the room's box.
    */
