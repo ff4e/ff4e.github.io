@@ -37,11 +37,16 @@ import { observed, waitFrames, withApp } from './ui-lib.mjs';
 const GATED = '**/Menu/*_ai.*';
 
 /**
- * Record, per frame: the #screen backing-store width of every frame that shows lit
- * content (deduplicated to transitions), and every change in the loading overlay's
- * visibility. Installed as an init script so it is running before the app boots — the
- * map's first paint is moments after boot, so a sampler added afterwards has already
- * missed the frame the whole probe is about.
+ * Record the #screen backing-store width of every frame that shows lit content
+ * (deduplicated to transitions), and every change in the loading overlay's visibility.
+ * Installed as an init script so it is running before the app boots — the map's first
+ * paint is moments after boot, so a sampler added afterwards has already missed the frame
+ * the whole probe is about.
+ *
+ * The overlay is watched by its CHANGES, not per frame. Boot takes it down from a task of
+ * its own (boot.ts), and a `classic` boot is a few hundred ms: when the browser delivered no
+ * frame in that time the first sample came after the hide, and a correct boot read as
+ * `[false]`, an overlay that was never up.
  */
 const SAMPLER = () => {
   try {
@@ -50,14 +55,15 @@ const SAMPLER = () => {
     /* storage unavailable */
   }
   window.__map = { widths: [], overlay: [] };
+  new MutationObserver(() => {
+    const el = document.getElementById('loading');
+    if (!el) return;
+    const vis = el.hidden === false;
+    const o = window.__map.overlay;
+    if (!o.length || o[o.length - 1] !== vis) o.push(vis);
+  }).observe(document, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden'] });
   const step = () => {
     requestAnimationFrame(step);
-    const el = document.getElementById('loading');
-    if (el) {
-      const vis = el.hidden === false;
-      const o = window.__map.overlay;
-      if (!o.length || o[o.length - 1] !== vis) o.push(vis);
-    }
     const cv = document.getElementById('screen');
     if (!cv || !cv.width || !cv.height) return;
     if (!window.__g) window.__g = cv.getContext('2d', { willReadFrequently: true });

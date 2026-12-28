@@ -437,14 +437,19 @@ await withApp(async ({ p, expect }) => {
         sizes: [...new Set(glyphs.map((el) => getComputedStyle(el).fontSize))],
         text: glyphs.map((el) => el.lastElementChild.textContent).join(''),
         rows: host.children.length,
+        // For the message only: the check below is several, and failed once with no clue which.
+        seen: { text: [...host.children].map((el) => el.textContent), count: window.__ff.count(),
+          ...Object.fromEntries(Object.entries({ box, undo, first: rects[0], last: rects.at(-1) }).map(([k, r]) =>
+            [k, r && [r.left, r.top, r.right, r.bottom].map((n) => Math.round(n * 10) / 10)])) },
       };
     });
+    const whole = tablet.visible && tablet.sizes.length === 1 && tablet.text === text.replaceAll(' ', '');
     const label = `tablet ${tier} ${width}x${height}`;
     expect(tablet.attached && tablet.centred, `${label}: captions are centred within the game`);
     expect(tablet.bottom >= 0 && tablet.bottom <= 4,
       `${label}: settled glyphs align directly with the game's bottom border (${tablet.bottom.toFixed(1)}px)`);
-    expect(tablet.visible && tablet.sizes.length === 1 && tablet.text === text.replaceAll(' ', ''),
-      `${label}: the complete caption fits and clears Undo at one message font size`);
+    expect(whole, `${label}: the complete caption fits and clears Undo at one message font size${
+      whole ? '' : ` (clear ${tablet.visible}, sizes ${tablet.sizes.join('/')}, ${JSON.stringify(tablet.seen)})`}`);
     expect(tablet.overlapsUndo === overlapsUndo, `${label}: the fixture has the expected Undo overlap`);
     expect(tablet.fullWidth !== overlapsUndo, `${label}: caption width is reserved only when Undo overlaps the game`);
     expect(tablet.waveOverflow <= 0.5, `${label}: the entire wave stays above the clipping edge (${tablet.waveOverflow.toFixed(1)}px overflow)`);

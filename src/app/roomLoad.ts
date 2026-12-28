@@ -15,11 +15,12 @@ import { ROOMS } from '../data/roomTable.js';
 import { applyWinDesktopPalette } from '../data/winPalette.js';
 import { assetBytes, isTransient, requiredAsset, requiredBytes } from '../render/assetFetch.js';
 import { audio } from './audioEngine.js';
-import { beginRoomArt, curNum, ensureAiRoom, ensureEnhancedArt } from './art.js';
+import { beginRoomArt, curNum, ensureEnhancedArt } from './art.js';
 import { booted } from './stageState.js';
 import { count, fftEntries, setFfr, setFftEntries, setPokus, subs, talkIdx } from './gameState.js';
 import { depthOfRoom } from '../data/world.js';
 import { enhancedArtActive, graphics } from './renderSettings.js';
+import { entryArt } from './entryArt.js';
 import { failRoomEntry, mapLaunching } from './roomLaunch.js';
 import { extraMusicOfRoom, musicForCHud, musicUrl } from '../audio/music.js';
 import { voiceUrl } from '../audio/ffs2.js';
@@ -169,8 +170,7 @@ export async function loadRoom(num: number): Promise<void> {
     // apply to it, but that tier's behaviour is not what this change is about and its
     // probes are the oracle for the rest of the change.
     if (graphics === 'classic') void ensureEnhancedArt(num);
-    const art =
-      graphics === 'ai' ? ensureAiRoom(num) : graphics === 'enhanced' ? ensureEnhancedArt(num) : Promise.resolve();
+    const art = entryArt(num); // follows a tier switch made mid-load, as roomArtPending() does
     // Audio is a large part of a room entry's bytes and none of it is needed to DRAW the
     // room: 0.50 MB of voices (1.73 MB worst) plus up to 1.3 MB of music, against
     // ~2.14 MB of room-specific core+art bytes. On a capped link they compete with the
