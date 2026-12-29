@@ -15,7 +15,8 @@
 // `--store-capture JOB` (native/js/storeAssets.ts) plays a room as a player would, typing its
 // recorded solution move by move on a manual clock, and hands back the frames and the mixer's
 // sound for that time. `--tv-mix` gives the mixer the Apple TV's trims (music -3 dB). Every run
-// starts from a throwaway store with English subtitles, so the output is the same every time.
+// starts from a throwaway store with English voices and subtitles, so the output is the same every
+// time. The English voices are not committed: `npm run build:voices-en` first.
 //
 // Screenshots: 3840×2160 PNG, opaque (RGB, no alpha). The preview: 1920×1080 at 30 fps,
 // H.264 High@4.0 at 11 Mbps CBR, AAC-LC 256 kb/s 48 kHz stereo, +faststart, 25–29 s, cut from
@@ -26,6 +27,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { missingEnglishVoices } from '../../tools/english-voices.mjs';
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const HOST = join(repo, 'native/build/cmake/ff4e-native');
@@ -56,18 +58,19 @@ const MAP_SOLVED = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 1
 
 /**
  * The app preview's cuts, in order: `from` ms after the room is playable, for `secs`. The
- * 5 s poster frame falls in the first.
+ * 5 s poster frame falls in the first. Each cut starts and ends between two lines of the
+ * English voice-over, so no sentence is broken off.
  */
 const CLIPS = [
-  { room: R.PRVNI, from: 0, secs: 6.8, what: 'PRVNI: the pipe falls in, "What was that?", the big fish pushes it off the table' },
-  { room: R.KUFRIK, from: 3500, secs: 7.4, what: 'KUFRIK: "Let\'s push it down", and the briefcase falls open' },
-  { room: R.TETRIS, from: 3000, secs: 7.0, what: 'TETRIS: the little fish pushes the arm, the pieces fall' },
-  { room: R.DRAKAR, from: 2000, secs: 6.4, what: 'DRAKAR: the vikings\' ship, "This ship must sank long time ago."' },
+  { room: R.PRVNI, from: 0, secs: 5.6, what: 'PRVNI: the pipe falls in, "What was that?" "I have no idea."' },
+  { room: R.KUFRIK, from: 4450, secs: 6.7, what: 'KUFRIK: "Well, there\'s nothing we can do about it. Let\'s push it down so we can take a look at it."' },
+  { room: R.TETRIS, from: 2750, secs: 9.4, what: 'TETRIS: "So this is what the most successful game of all time looked like." "Only deep respect for its memory…"' },
+  { room: R.DRAKAR, from: 1500, secs: 7.2, what: 'DRAKAR: "This ship must have sunk a long time ago." "Definitely. It\'s one of the earliest drakkars."' },
 ];
 /** A dip to black at each cut, and the sound's fades at the ends, s. */
 const DIP = 0.2;
 const AUDIO_IN = 0.5;
-const AUDIO_OUT = 1.2;
+const AUDIO_OUT = 0.6; // short: the last line runs almost to the end
 /** A player's pace between moves, ms: the solution typed as fast as the game takes it is a blur. */
 const GAP = 220;
 
@@ -83,6 +86,12 @@ for (const [path, how] of [[HOST, 'build the native host (native/README.md)'], [
     console.error(`missing ${path}: ${how}`);
     process.exit(1);
   }
+}
+// Without them the game speaks Czech, and says nothing about it.
+const voices = missingEnglishVoices(repo);
+if (voices.missing.length) {
+  console.error(`missing ${voices.missing.length} English voice files (public/data/Sound/en): npm run build:voices-en`);
+  process.exit(1);
 }
 let encoders = '';
 try {
