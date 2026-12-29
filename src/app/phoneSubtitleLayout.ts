@@ -10,7 +10,7 @@ export const PHONE_SUBTITLE_WAVE_PX = 6;
  * wave's dip. Landscape sits right on the bottom edge and only waves upward; its rows are
  * lower than a glyph's box, which reaches a pixel below them.
  */
-export const phoneSubtitleFoot = (portrait: boolean): number => (portrait ? PHONE_SUBTITLE_WAVE_PX + 2 : 3);
+export const phoneSubtitleFoot = (portrait: boolean): number => (portrait ? PHONE_SUBTITLE_WAVE_PX + 3 : 4);
 
 /** The block a message flows in: the whole of it, which the engine keeps as one row here (subtitleWrap.ts). */
 export function phoneSubtitleMessage(host: HTMLDivElement, block: number, font: string): HTMLDivElement {
@@ -48,6 +48,21 @@ export function phoneSubtitleWordFlow(row: HTMLDivElement): (glyph: HTMLSpanElem
     }
     word.appendChild(glyph);
   };
+}
+
+/**
+ * Every row's place, from the top of the screen, in a host whose bottom edge is at `hostBottom`:
+ * its line box, or in landscape, whose lines are lower than their text, where its text and
+ * outline are. From the layout, so a message still sliding up counts where it will rest.
+ */
+export function phoneSubtitleRows(host: HTMLDivElement, hostBottom: number, portrait: boolean): { top: number; bottom: number }[] {
+  const pitch = PHONE_SUBTITLE_FONT_PX * (portrait ? 1.5 : 1.15);
+  const low = portrait ? 0 : 3;
+  return ([...host.children] as HTMLDivElement[]).flatMap((message) => {
+    const top = hostBottom - host.clientHeight + message.offsetTop + low;
+    return Array.from({ length: Math.round(message.offsetHeight / pitch) }, (_, i) =>
+      ({ top: top + i * pitch, bottom: top + (i + 1) * pitch }));
+  });
 }
 
 export function phoneSubtitlePositions(rows: Iterable<Element>): Map<Element, number> {

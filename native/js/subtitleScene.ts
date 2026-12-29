@@ -17,7 +17,7 @@ import { parseFft, type FftEntry } from '../../src/data/fft.js';
 import { Room } from '../../src/core/room.js';
 import { computeStageScale } from '../../src/app/layout.js';
 import { AI_SUB_SCALE, type SubtitleBox } from './subtitleLayout.js';
-import { letterboxRect, roomCapH } from './roomFit.js';
+import { letterboxRect, roomCapH, spaceUnder } from './roomFit.js';
 
 export interface SubCase {
   readonly name: string;
@@ -61,6 +61,10 @@ export const SUB_CASES: readonly SubCase[] = [
     room: 39, lang: 'en', say: [[1, 'nog-m-uvedom0'], [30, 'nog-v-smetiste1']], count: 56, win: TV, density: 1,
   },
   {
+    name: 'below', what: 'a wide room: rows under it, wholly off its bottom edge, and the rest on its wall',
+    room: 15, lang: 'cz', say: [[1, '1st-m-cotobylo', 1], [8, '1st-v-netusim', 1], [16, '1st-m-pockej', 1]], count: 34, win: TV, density: 1,
+  },
+  {
     name: 'retina', what: 'two speakers at 2 pixels a point',
     room: 1, lang: 'cz', say: [[1, '1st-m-cotobylo'], [8, '1st-v-netusim'], [16, '1st-m-pockej']], count: 34, win: TV, density: 2,
   },
@@ -74,7 +78,7 @@ export interface SubScene {
   readonly sys: SubtitleSystem;
   readonly count: number;
   readonly box: SubtitleBox;
-  /** The room's box in device pixels — the surface the native side draws. */
+  /** The room's box and the space under it, in device pixels — the surface the native side draws. */
   readonly devW: number;
   readonly devH: number;
   readonly density: number;
@@ -83,15 +87,16 @@ export interface SubScene {
 /**
  * Where the native host puts a `w`×`h` room (native pixels) in a `win` window of `density`:
  * as large as fits up to the room's cap, whole device pixels (`letterbox` in
- * native/host/main.c, `letterboxRect`), and the CSS box that is.
+ * native/host/main.c, `letterboxRect`), and the CSS box that is, with the space under it.
  */
 export function roomBox(w: number, h: number, win: readonly [number, number], density: number, tier: number): { box: SubtitleBox; devW: number; devH: number } {
-  const [, , devW, devH] = letterboxRect(w, h, win[0] * density, win[1] * density, roomCapH(1));
-  const cssW = devW / density, cssH = devH / density;
+  const [, oy, devW, roomH] = letterboxRect(w, h, win[0] * density, win[1] * density, roomCapH(1));
+  const cssW = devW / density, cssH = roomH / density;
   const boxScale = cssW / w;
+  const space = spaceUnder(oy, win[1] * density) / density;
   // The native host has no panel column and no margins: the stage is the window.
   const stage = computeStageScale(win[0], win[1], false);
-  return { box: { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier }, devW, devH };
+  return { box: { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier, space }, devW, devH: roomH + oy };
 }
 
 /** `rowsIn` is the side's own `SubtitleWrapper`: a message's rows in a box, measured in its face. */

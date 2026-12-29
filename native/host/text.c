@@ -151,8 +151,8 @@ static JSValue n_fontGlyph(JSContext *ctx, JSValueConst self, int argc, JSValueC
   FT_Outline_Get_CBox(fo, &box);
   FT_Outline *ro = NULL;
   if (r > 0 && !FT_Glyph_Copy(fill, &ring)) {
-    FT_Stroker_Set(stroker, (FT_Fixed)lround(r * 64.0), FT_STROKER_LINECAP_BUTT, FT_STROKER_LINEJOIN_MITER_VARIABLE,
-                   4 * 0x10000); /* Skia's default miter limit, which a text stroke uses */
+    FT_Stroker_Set(stroker, (FT_Fixed)lround(r * 64.0), FT_STROKER_LINECAP_BUTT, FT_STROKER_LINEJOIN_MITER_FIXED,
+                   4 * 0x10000); /* Skia's default miter limit, which a text stroke uses, and its bevel past it */
     if (!FT_Glyph_Stroke(&ring, stroker, 1)) {
       ro = &((FT_OutlineGlyph)ring)->outline;
       FT_BBox rb;

@@ -17,7 +17,7 @@
  * that function fails `npm run test` until this file has been re-read against it.
  *
  * Coordinates are CSS px in the room's on-screen box, with (0, 0) at its top-left — the
- * box `#screen` and the subtitle layer share.
+ * box `#screen` and the subtitle layer share. Rows that stand under the room are past its `cssH`.
  */
 import {
   VECTOR_GEOM,
@@ -34,6 +34,7 @@ import {
 import { vectorSubtitleText } from '../../src/render/subtitleChars.js';
 import { wrapEvenly } from '../../src/render/subtitleBreaks.js';
 import { BORDER_SCROLL_TICKS, tabletSubtitleLineY, tabletSubtitleWaveDy } from '../../src/app/tabletSubtitleLayout.js';
+import { depthBelow, rowsBelow, shiftBelow } from '../../src/app/subtitleBelow.js';
 import type { SubtitleSystem } from '../../src/render/subtitles.js';
 
 /** One row as the subtitle system hands it to a vector renderer. */
@@ -58,6 +59,8 @@ export interface SubtitleBox {
   readonly textScale: number;
   /** The `ai` tier's shrink of the text (`aiSubScale`). */
   readonly tier: number;
+  /** The free height under the room for rows to stand in, CSS px (the browser's `captionSpace`). */
+  readonly space?: number;
 }
 
 /** What the layout reads from a subtitle system: its rows and the native box they centre in. */
@@ -161,6 +164,8 @@ export class SubtitleLayout {
   private source: SubtitleSource | null = null;
   private lastFont = '';
   private lastFitW = 0;
+  /** How many of the rows stand below the room (`Layer.depth`). */
+  private depth = 0;
 
   constructor(private readonly face: SubtitleFace) {}
 
@@ -168,7 +173,7 @@ export class SubtitleLayout {
    * Where everything is at `now` — the game's tick count, with the fraction of the tick that
    * has passed (a glyph's wave runs on wall time in the browser, between ticks).
    *
-   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ b362d0d6b2d3
+   * restates src/app/subtitleDom.ts `export function syncDomSubtitles(` @ af83fda7e9aa
    * — its desktop `ai` branch: `detached` and `tablet` false, `ai` (and so `onBorder`) true,
    * the layer at the room's box.
    */
@@ -210,6 +215,8 @@ export class SubtitleLayout {
       if (cur === undefined || f < cur) blockFit.set(block, f);
     }
 
+    const below = rowsBelow(box.space ?? 0, textScale, this.lineBox(fontCss).boxH);
+    this.depth = depthBelow(this.depth, rows.map((t) => t.cilys), below.fits);
     const lines: LaidLine[] = [];
     const amp = lineAnchor(0, screenH).amp * textScale;
     for (const t of rows) {
@@ -218,7 +225,7 @@ export class SubtitleLayout {
       const fs = fontPx * fit;
       const lineCss = fit === 1 ? fontCss : Number(fs.toFixed(2));
       const { inset, boxH } = this.lineBox(lineCss);
-      const y = tabletSubtitleLineY(box.cssH, t.cilys, textScale, boxH, strokeWidth(fs));
+      const y = tabletSubtitleLineY(box.cssH, t.cilys, textScale, boxH, strokeWidth(fs)) + shiftBelow(t.cilys, this.depth, below);
       if (!b) {
         b = { fit, from: y, to: y, at: now };
         this.built.set(t.id, b);
@@ -258,11 +265,12 @@ export class SubtitleLayout {
     this.source = null;
     this.lastFont = '';
     this.lastFitW = 0;
+    this.depth = 0;
   }
 
   /**
    * `measureTextWidth`: one run of the text, unkerned.
-   * restates src/app/subtitleDom.ts `function measureTextWidth(` @ 88dfd694f3ec
+   * restates src/app/subtitleMeasure.ts `function measureTextWidth(` @ 88dfd694f3ec
    */
   private width(text: string, fontPx: number): number {
     return this.face.advances([...text], fontPx).reduce((s, a) => s + a, 0);
@@ -272,7 +280,7 @@ export class SubtitleLayout {
    * `measureBaseline`, from the face's metrics: half the line gap above the ascent, as CSS
    * splits it, each metric a whole pixel as Chromium rounds them. The lowest row stands on
    * the room's border by its descent, so a fraction kept here would lift it off the browser's.
-   * restates src/app/subtitleDom.ts `function measureBaseline(` @ 6bffafa1dbd0
+   * restates src/app/subtitleMeasure.ts `function measureBaseline(` @ 6bffafa1dbd0
    */
   private lineBox(fontCss: number): { asc: number; desc: number; inset: number; boxH: number } {
     const [asc, desc, gap] = this.face.metrics(fontCss).map(Math.round) as [number, number, number];

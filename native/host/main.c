@@ -739,9 +739,9 @@ static void letterbox(int w, int h, Uint32 sw, Uint32 sh, double cap_h, float *o
 }
 
 /*
- * Box-filter `src` (w×h) into the window, letterboxed, then draw `overlay` (if any) over
- * the same rect at one texel per window pixel, premultiplied — the subtitles, laid out
- * for exactly that rect (`presentRect`) — and submit the frame.
+ * Box-filter `src` (w×h) into the window, letterboxed, then draw `overlay` (if any) from the
+ * same rect's top-left at one texel per window pixel, premultiplied — the subtitles, laid out
+ * for exactly that rect (`presentRect`) and the space under it — and submit the frame.
  */
 /*
  * The present pass's draw, on `rp` with its viewport set to the dw×dh rect at (ox, oy): `src`
@@ -791,6 +791,9 @@ static void present_tex(SDL_GPUTexture *src, int w, int h, double cap_h, int ove
         SDL_GPUViewport whole = {0, 0, (float)sw, (float)sh, 0, 1};
         SDL_SetGPUViewport(rp, &whole);
         ox = oy = 0;
+      } else { /* the overlay's own size: the subtitles reach below the room */
+        SDL_GPUViewport own = {ox, oy, (float)tex_w[overlay], SDL_min((float)tex_h[overlay], (float)sh - oy), 0, 1};
+        SDL_SetGPUViewport(rp, &own);
       }
       SDL_BindGPUGraphicsPipeline(rp, p_overlay);
       OverlayU ou = {{ox, oy}, {tex_w[overlay], tex_h[overlay]}};

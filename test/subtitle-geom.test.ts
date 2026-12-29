@@ -388,8 +388,8 @@ describe('lineOffset and fitScreenW — text drawn at a different scale from the
 });
 
 describe('strokeWidth and bevelSpan — the glyph decoration', () => {
-  it('the outline is 16% of the font size (the original strokeText width)', () => {
-    expect(strokeWidth(30)).toBeCloseTo(4.8, 10);
+  it('the outline is 28% of the font size', () => {
+    expect(strokeWidth(30)).toBeCloseTo(8.4, 10);
   });
 
   // Anchored to the glyph's OWN baseline, not to the line box: spreading the ramp over a
@@ -407,8 +407,8 @@ describe('strokeWidth and bevelSpan — the glyph decoration', () => {
     expect(bevelSpan(15).top * 2).toBeCloseTo(bevelSpan(30).top, 10);
   });
 
-  it('the bevel darkens to 42% of the speaker colour, rounded', () => {
-    expect(bevelBottomRgb(255, 150, 0)).toEqual([107, 63, 0]);
+  it('the bevel darkens to 78% of the speaker colour, rounded', () => {
+    expect(bevelBottomRgb(255, 150, 0)).toEqual([199, 117, 0]);
     expect(bevelBottomRgb(0, 0, 0)).toEqual([0, 0, 0]);
   });
 });

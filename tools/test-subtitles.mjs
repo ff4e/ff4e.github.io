@@ -376,8 +376,9 @@ await withApp(async ({ p, expect }) => {
   await p.evaluate(() => window.__ff.clearSubtitles());
   await tickSleep(p, 2);
 
-  // Tablet captions align with the game's bottom border, not the viewport's bottom.
-  // Keep the desktop typography/engine rows, but never put the text underneath Undo.
+  // Tablet captions stand right under the game where the window has space there, and on its
+  // bottom border where it has not (the last two): never across the edge, never under Undo.
+  // Keep the desktop typography/engine rows.
   await p.selectOption('#touchmode', 'on');
   for (const [tier, width, height, inset, room, text, overlapsUndo = false] of [
     ['enhanced', 1024, 768, 20, 7, 'Careful, fish!'],
@@ -410,7 +411,7 @@ await withApp(async ({ p, expect }) => {
       const undo = document.getElementById('touchbar-undo').getBoundingClientRect();
       const glyphs = [...host.querySelectorAll('.subtitle-glyph')].filter((el) => el.textContent.trim());
       const rects = glyphs.map((el) => el.getBoundingClientRect());
-      const waves = glyphs.flatMap((el) => el.getAnimations());
+      const waves = glyphs.flatMap((el) => el.getAnimations({ subtree: true }));
       let waveOverflow = 0;
       for (let step = 0; step <= 24; step++) {
         for (const animation of waves) {
@@ -419,13 +420,14 @@ await withApp(async ({ p, expect }) => {
           animation.currentTime = timing.delay + timing.duration * step / 24;
         }
         for (const glyph of glyphs) {
-          waveOverflow = Math.max(waveOverflow, glyph.getBoundingClientRect().bottom - box.bottom);
+          waveOverflow = Math.max(waveOverflow, glyph.lastElementChild.getBoundingClientRect().bottom - box.bottom);
         }
       }
       for (const animation of waves) animation.finish();
       return {
         attached: host.parentElement === canvas.parentElement && getComputedStyle(host).position === 'absolute',
         bottom: game.bottom - Math.max(...rects.map((r) => r.bottom)),
+        top: Math.min(...rects.map((r) => r.top)) - game.bottom,
         centred: Math.abs((box.left + box.right - game.left - game.right) / 2) < 1,
         visible: rects.length > 0 && rects.every((r) => r.top >= box.top && r.bottom <= box.bottom + 1 &&
           r.left >= box.left - 1 && r.right <= box.right + 1 &&
@@ -446,8 +448,9 @@ await withApp(async ({ p, expect }) => {
     const whole = tablet.visible && tablet.sizes.length === 1 && tablet.text === text.replaceAll(' ', '');
     const label = `tablet ${tier} ${width}x${height}`;
     expect(tablet.attached && tablet.centred, `${label}: captions are centred within the game`);
-    expect(tablet.bottom >= 0 && tablet.bottom <= 4,
-      `${label}: settled glyphs align directly with the game's bottom border (${tablet.bottom.toFixed(1)}px)`);
+    const gap = overlapsUndo ? tablet.bottom : tablet.top;
+    expect(gap >= 0 && gap <= 6,
+      `${label}: settled glyphs stand ${overlapsUndo ? 'on' : 'right under'} the game's bottom border (${gap.toFixed(1)}px)`);
     expect(whole, `${label}: the complete caption fits and clears Undo at one message font size${
       whole ? '' : ` (clear ${tablet.visible}, sizes ${tablet.sizes.join('/')}, ${JSON.stringify(tablet.seen)})`}`);
     expect(tablet.overlapsUndo === overlapsUndo, `${label}: the fixture has the expected Undo overlap`);
@@ -462,9 +465,9 @@ await withApp(async ({ p, expect }) => {
     const host = document.getElementById('domsubs');
     for (const animation of host.getAnimations({ subtree: true })) animation.finish();
     const game = document.getElementById('screen').getBoundingClientRect();
-    const bottom = Math.max(...[...host.querySelectorAll('.subtitle-glyph')].map((el) => el.getBoundingClientRect().bottom));
-    return game.bottom - bottom >= 0 && game.bottom - bottom <= 4;
-  }), 'tablet captions remain aligned with the game after rotating with a line already up');
+    const top = Math.min(...[...host.querySelectorAll('.subtitle-glyph')].map((el) => el.getBoundingClientRect().top));
+    return top - game.bottom >= 0 && top - game.bottom <= 6;
+  }), 'tablet captions move under the game after rotating with a line already up');
   await p.selectOption('#touchmode', 'off');
   await tickSleep(p, 2);
   expect(await p.evaluate(() => {

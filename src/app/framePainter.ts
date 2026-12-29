@@ -19,7 +19,7 @@ import { FSIZE } from '../render/roomWalk.js';
 import { aiRoom, aiRoomRenderActive, ensureEnhancedFallback, roomArtPending } from './art.js';
 import { alpha, activeScript, count, engine, room, screenShoveX, subs } from './gameState.js';
 import { applyFrameEffects, frameEffectsActive } from './cheats.js';
-import { clearDomSubtitles, syncDomSubtitles } from './subtitleDom.js';
+import { captionSpace, clearDomSubtitles, syncDomSubtitles } from './subtitleDom.js';
 import { initSubtitleWrap, syncSubtitleWrap } from './subtitleWrap.js';
 import { canvas, ctx, glCanvas } from './dom.js';
 import { classicArtFor, drawAiGpu, drawGpu, enhancedArtFor, glAiFailed, glFailed } from './glPlumbing.js';
@@ -240,15 +240,17 @@ export function draw(): void {
  * own zoom — capped at the room's own scale, because the crisp-integer modes can draw a
  * room SMALLER than the stage and stage-sized text would not fit in one (`subtitleScale`
  * has the numbers, and is precise about when the cap actually fires). The layer still
- * covers the room's box and the text is still anchored to the room's bottom edge; only
- * the size is taken from elsewhere. In `fixed` the two numbers are equal by definition,
+ * covers the room's box and the text is still anchored to the room's bottom edge — on the
+ * wall above it, or under it where the stage has space (`captionSpace`); only the size is
+ * taken from elsewhere. In `fixed` the two numbers are equal by definition,
  * so nothing changes there at all.
  */
 export function updateRoomSubtitles(useVecSubs: boolean, xform?: string): void {
   if (useVecSubs && subs?.active && room) {
     const g = roomGeometry(room);
     const textScale = subtitleScale(stage.scale, g.scale);
-    syncDomSubtitles('room', subs, count, g.cssW, g.cssH, g.scale, textScale, subFontFamily, subFontWeight, xform);
+    syncDomSubtitles('room', subs, count, g.cssW, g.cssH, g.scale, textScale, subFontFamily, subFontWeight, xform,
+      captionSpace(g.cssH, stage.stageH));
   } else {
     // Not showing vector subtitles at all: either nothing is being said, or the font
     // never loaded and they are baked into the frame instead.

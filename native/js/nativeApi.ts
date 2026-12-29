@@ -94,8 +94,8 @@ export interface NativeApi {
     k: number, mx: number, my: number, mw: number, mh: number): void;
   /**
    * Show the composite in the window (box-filtered to fit, letterboxed). `overlay` is a
-   * surface drawn over the same rect at one texel per window pixel, premultiplied — the
-   * subtitles, laid out for the rect `presentRect` reports. `ui` is a surface drawn over the
+   * surface drawn from the same rect's top-left at one texel per window pixel, premultiplied
+   * — the subtitles, laid out for the rect `presentRect` reports and the space under it. `ui` is a surface drawn over the
    * whole window at one texel per window pixel (the menus and the button legend, `uiLayer.ts`).
    * The composite is colour-graded (`setGrade`); the overlays are not. `capH` caps the room's
    * size (`roomCapH`, roomFit.ts); absent, it fills the window.
