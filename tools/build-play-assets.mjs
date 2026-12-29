@@ -9,7 +9,7 @@
  * (Play Console help: "Add preview assets to showcase your app"), and what is made for it:
  *
  *   graphics/icon-512.png             512×512, 32-bit PNG — the launcher icon's picture
- *                                     (build-app-icon.mjs), square: Play rounds it itself
+ *                                     (emblem.mjs), square: Play rounds it itself
  *   graphics/feature-1024x500.png     exactly 1024×500, no alpha — the sea, the emblem, the name
  *   graphics/tv-banner-1280x720.png   1280×720 — the Android TV listing's banner, the launcher
  *                                     banner's picture (build-android-icons.mjs) at Play's size
@@ -31,7 +31,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { MARK_DEF, SEA_DEF, emblem } from './build-app-icon.mjs';
+import { ICON_RING, MARK_DEF, SEA_DEF, emblem, sea } from './emblem.mjs';
 import { buildApp, startPreview, stopPreview, urlFor } from './preview-server.mjs';
 import { launchBrowser } from './ui-lib.mjs';
 
@@ -57,17 +57,14 @@ const only = (opt('--only') ?? PARTS.join(',')).split(',');
 for (const p of only) if (!PARTS.includes(p)) throw new Error(`--only: not one of ${PARTS.join(', ')}: ${p}`);
 
 // ── The graphics ──────────────────────────────────────────────────────────────
-// The iOS icon's proportions (build-android-icons.mjs): emblem weight 830 of 1024, the sea's
-// glow reaching 78 % from a centre 34 % down.
-const IOS_WEIGHT = 830 / 1024;
 const mulish = readFileSync(join(ROOT, 'public', 'fonts', 'Mulish.ttf')).toString('base64');
 const FONT = `<style>@font-face { font-family: Mulish; src: url(data:font/ttf;base64,${mulish}); }</style>`;
 
 /** The sea and `body` on a `w`×`h` canvas. */
 const seaDoc = (w, h, body) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">
-     <defs>${MARK_DEF}${SEA_DEF(78, 34)}${FONT}</defs>
-     <rect width="${w}" height="${h}" fill="#03070f"/><rect width="${w}" height="${h}" fill="url(#sea)"/>
+     <defs>${MARK_DEF}${SEA_DEF}${FONT}</defs>
+     ${sea(0, 0, w, h)}
      ${body}
    </svg>`;
 
@@ -76,12 +73,12 @@ const seaDoc = (w, h, body) =>
  * then centres the pair (`#pair`) on its measured box, so no font metric is guessed here.
  */
 const banner = (w, h, mark, size, title) =>
-  seaDoc(w, h, `<g id="pair">${emblem(mark / 1.05, mark / 2, h / 2)}
+  seaDoc(w, h, `<g id="pair">${emblem(mark, mark / 2, h / 2)}
     <text x="${mark * 1.3}" y="${h / 2}" dominant-baseline="central" font-family="Mulish" font-weight="800"
-          font-size="${size}" fill="url(#mark)">${title}</text></g>`);
+          font-size="${size}" fill="url(#gold)">${title}</text></g>`);
 
 const GRAPHICS = [
-  { file: 'icon-512.png', w: 512, h: 512, alpha: true, doc: seaDoc(512, 512, emblem(IOS_WEIGHT * 512, 256, 256)) },
+  { file: 'icon-512.png', w: 512, h: 512, alpha: true, doc: seaDoc(512, 512, emblem(ICON_RING * 512, 256, 256)) },
   { file: 'feature-1024x500.png', w: 1024, h: 500, alpha: false, doc: banner(1024, 500, 230, 76, 'Fish Fillets Forever') },
   { file: 'tv-banner-1280x720.png', w: 1280, h: 720, alpha: false, doc: banner(1280, 720, 300, 96, 'Fish Fillets') },
 ];
