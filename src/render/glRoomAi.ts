@@ -32,7 +32,7 @@ import {
   type PresentWindow,
   type Uni,
 } from './glCommon.js';
-import { RIPPLE_GPU_SLOTS, activeRipples, aiImagePatch, aiImageRevision, wobblePhase } from './aiTarget.js';
+import { RIPPLE, RIPPLE_GPU_SLOTS, activeRipples, aiImagePatch, aiImageRevision, wobblePhase } from './aiTarget.js';
 import type { AiImage, AiTarget, AiWobble } from './aiTarget.js';
 
 /** Opaque colour fill (the darkness room, the elevator rope). */
@@ -72,9 +72,9 @@ void main() { outColor = vec4(uColor, 1.0); }`;
  *
  * RIPPLES (`uRip`/`uRipPh`) are an additive second term and, unlike everything above,
  * they are a genuine LIBERTY rather than a resampling: the 1998 engine had one sine and
- * no more. Every so often a broad Gaussian BAND sweeps across the room carrying a much
- * finer wave (~6× the base frequency) inside it — so the water occasionally gets a train
- * of ripples flowing through, and is plain in between.
+ * no more. Broad Gaussian BANDS keep sweeping across the room, each carrying a much finer
+ * wave (~6× the base frequency) inside it. `uAmp` is part of the same liberty: it is the
+ * room's `wamp/2` scaled by `RIPPLE.swell`, for the reason given there.
  *
  * The band and the crests move at different speeds ON PURPOSE — `uRip[i].x` is the band's
  * centre, `uRipPh[i]` the carrier's own phase. Driving the crests from the band's
@@ -654,7 +654,7 @@ export class GlAiScreen implements AiTarget {
     // argument. Uploaded even when the room does not wobble: a uniform left at whatever
     // the previous room set is exactly the sort of state that survives a `uWobble` guard
     // being edited later.
-    gl.uniform1f(u.uAmp!, wobble ? wobble.wamp / 2 : 0);
+    gl.uniform1f(u.uAmp!, wobble ? (wobble.wamp / 2) * RIPPLE.swell : 0);
     gl.uniform1f(u.uPer!, wobble ? wobble.wper : 1);
     gl.uniform1f(u.uPhase!, wobble ? wobblePhase(wobble) : 0);
     const rips = wobble ? activeRipples(wobble, Math.max(1, Math.round(bg.height / scale))) : [];

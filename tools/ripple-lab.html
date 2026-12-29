@@ -100,7 +100,7 @@
       <h2>Trains</h2>
       <div class="btns">
         <button id="now">Start a train now</button>
-        <button id="off">Ripples off (PR&nbsp;#17)</button>
+        <button id="off">Plain 1998 curve</button>
       </div>
       <div class="btns">
         <button id="reset">Reset defaults</button>
@@ -123,6 +123,7 @@
         [3, 3], [15, 3], [46, 0],
       ];
       const SLIDERS = [
+        ['swell', 0, 1.5, 0.05, 'size of the big base wave, as a fraction of the room’s own wamp/2'],
         ['amp', 0, 1.5, 0.01, 'peak height, as a fraction of the room’s own wamp/2'],
         ['freq', 1, 14, 0.5, 'ripple frequency, as a multiple of the base 1/wper'],
         ['carrier', 0, 4, 0.05, 'how fast the crests flow, rad/tick (crest Hz = carrier/2π × 12.5)'],
@@ -187,7 +188,7 @@
       let DEFAULTS = null;
       let DEFAULT_WATER_MS = null;
       document.getElementById('now').onclick = () => ff?.startTrainNow();
-      document.getElementById('off').onclick = () => { if (ff) { ff.rippleTuning().amp = 0; sync(); } };
+      document.getElementById('off').onclick = () => { if (ff) { Object.assign(ff.rippleTuning(), { amp: 0, swell: 1 }); sync(); } };
       document.getElementById('reset').onclick = () => {
         if (ff && DEFAULTS) { Object.assign(ff.rippleTuning(), DEFAULTS, { offsetTicks: 0 }); sync(); }
         if (ff) ff.waterAnimMs(DEFAULT_WATER_MS);

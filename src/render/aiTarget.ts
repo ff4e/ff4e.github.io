@@ -78,8 +78,14 @@ export interface Ripple {
   readonly phase: number;
 }
 
-/** Dev-tunable shape of the ripple effect; the shipped values are the defaults here. */
+/** Dev-tunable shape of the `ai` tier's water; the shipped values are the defaults here. */
 export interface RippleTuning {
+  /**
+   * Size of the base swell, as a fraction of the room's own `wamp/2`. 1 is the FFR value.
+   * Applied only where the wave is evaluated continuously (`smoothWobbleShift`, BG_FS and
+   * the native shaders); the faithful sampling never reads it.
+   */
+  swell: number;
   /** MEAN ticks between trains, before `jitter` scatters them. */
   periodTicks: number;
   /**
@@ -112,17 +118,6 @@ export interface RippleTuning {
 }
 
 /**
- * The shipped ripple tuning. Mutable so a capture/dev probe can sweep it without a
- * rebuild — nothing in the game writes to it.
- *
- * Chosen on screen, in the lab, not derived. What the numbers mean: a train takes
- * `lifeTicks` = 48 ticks (~3.8 s) to rise, and the next is born a mean `periodTicks` = 60
- * ticks (~4.8 s) after the last. Because the mean gap EXCEEDS the lifetime, trains are
- * usually discrete events with calm water between them — `jitter` = 0.5 then spreads the
- * gaps over 30..90 ticks (2.4..7.2 s) so they do not arrive on a metronome, and `max` = 2
- * covers the part of that spread where one train is still leaving as the next arrives.
- */
-/**
  * How many ripple trains the GPU path can carry at once.
  *
  * The single definition of that number: `glRoomAi.ts` sizes its uniform arrays, its
@@ -133,15 +128,35 @@ export interface RippleTuning {
  */
 export const RIPPLE_GPU_SLOTS = 3;
 
+/**
+ * The shipped water tuning. Mutable so a capture/dev probe can sweep it without a
+ * rebuild — nothing in the game writes to it.
+ *
+ * Chosen on screen, side by side with the 1998 sampling, not derived. The aim is water
+ * that reads like the original's: there the swell is quantized to whole native pixels, so
+ * what the eye picks up is a modest sway with fine 1 px steps ALWAYS running through it.
+ * The first tuning here (full swell, one strong train every ~4.8 s) had that backwards —
+ * a big smooth sway, with fine motion at any one spot only ~8 % of the time.
+ *
+ * So the swell is reduced to 55 % and the trains are weak, broad and frequent. A train
+ * takes `lifeTicks` = 48 ticks (~3.8 s) to rise and the next is born a mean `periodTicks`
+ * = 20 ticks (1.6 s) after the last, so two or three are always crossing at once, and
+ * `jitter` = 0.5 spreads the gaps over 10..30 ticks so they do not arrive on a metronome.
+ *
+ * `periodTicks · (max − jitter)` must stay >= `lifeTicks`. Below that a fourth train can
+ * be born while three are alive, and the cap then drops one that is still visible: a pop.
+ * 20 · 2.5 = 50 is just inside, so 20 is the shortest period three slots can carry.
+ */
 export const RIPPLE: RippleTuning = {
-  periodTicks: 60,
+  swell: 0.55,
+  periodTicks: 20,
   jitter: 0.5,
   lifeTicks: 48,
-  halfWidth: 25,
-  amp: 0.8,
+  halfWidth: 40,
+  amp: 0.3,
   freq: 6,
   carrier: 0.4,
-  max: 2,
+  max: 3,
   offsetTicks: 0,
 };
 
@@ -254,12 +269,12 @@ export function activeRipples(w: AiWobble, nativeHeight: number, t: RippleTuning
  * `(y + 0.5)/scale - 0.5` is the scaled row's centre expressed as a NATIVE row
  * coordinate. That centring matters: its mean over the `scale` rows of one native row's
  * band is exactly that native row's index, so the smooth curve is the faithful curve
- * resampled — it does not translate the image. (Using `y/scale` instead would bias the
+ * resampled (at `swell` = 1) — it does not translate the image. (Using `y/scale` instead would bias the
  * whole background up by half a native row.)
  *
  * `phase` is `time/wspd` pre-reduced into [0, 2π) in FP64 by `wobblePhase` below.
- * `ripples` is the additive wave-packet term (see `activeRipples`); pass none for the
- * bare 1998 curve.
+ * `ripples` is the additive wave-packet term (see `activeRipples`) and `swell` the shipped
+ * size of the base wave; pass no ripples and a swell of 1 for the bare 1998 curve.
  */
 export function smoothWobbleShift(
   y: number,
@@ -267,12 +282,13 @@ export function smoothWobbleShift(
   w: AiWobble,
   phase: number,
   ripples: readonly Ripple[] = [],
+  swell: number = RIPPLE.swell,
 ): number {
   const row = (y + 0.5) / scale - 0.5;
   // The base swell is the FAITHFUL rule, imported — not restated. Only the phase
   // differs (pre-reduced, see wobblePhase), which is why framebuffer.ts splits
-  // `waterShiftAtPhase` out of `waterShift`.
-  let sh = waterShiftAtPhase(row, phase, w.wamp, w.wper);
+  // `waterShiftAtPhase` out of `waterShift`, and the size (`swell`, see RIPPLE).
+  let sh = waterShiftAtPhase(row, phase, w.wamp * swell, w.wper);
   for (const r of ripples) {
     const e = (row - r.c) / r.halfW;
     // Band (group) and crests (phase) are separate: the envelope follows `r.c`, the

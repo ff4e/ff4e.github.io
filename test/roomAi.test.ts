@@ -51,6 +51,7 @@ import { AiRoom } from '../src/render/roomAi.js';
 import {
   Canvas2dAiTarget,
   RIPPLE,
+  RIPPLE_GPU_SLOTS,
   activeRipples,
   aiImagePatch,
   aiImageRevision,
@@ -477,6 +478,10 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
   ];
   const wave = (t: [number, number, number], time: number): AiWobble =>
     ({ wamp: t[0], wper: t[1], wspd: t[2], count: Math.floor(time), time });
+  // The bare curve, at the FFR's own size. The shipped `RIPPLE.swell` is a look decision
+  // on top of it, so it is pinned separately below.
+  const resampled = (y: number, scale: number, w: AiWobble, phase: number): number =>
+    smoothWobbleShift(y, scale, w, phase, [], 1);
 
   it('the faithful curve itself matches hand-computed values (an ABSOLUTE pin)', () => {
     // Everything else in this block compares the ai path to the faithful path. Since the
@@ -511,7 +516,7 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
         for (let i = 0; i < 60; i++) {
           const y = i * S + (S - 1) / 2;
           // smoothWobbleShift is in SCALED px; the faithful rule is in NATIVE px.
-          expect(smoothWobbleShift(y, S, w, phase) / S).toBeCloseTo(
+          expect(resampled(y, S, w, phase) / S).toBeCloseTo(
             waterShift(i, count, t[0], t[1], t[2]),
             9,
           );
@@ -530,7 +535,7 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
           const y = i * S + (S - 1) / 2;
           // `+ 0` normalises IEEE -0 (Math.floor(-0) keeps the sign; an Int16Array
           // element is always +0), which is a signed-zero artifact, not a disagreement.
-          expect(delphiRound(smoothWobbleShift(y, S, w, phase) / S) + 0).toBe(faithful[i]);
+          expect(delphiRound(resampled(y, S, w, phase) / S) + 0).toBe(faithful[i]);
         }
       }
     }
@@ -550,7 +555,7 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
         const phase = wobblePhase(w);
         for (let i = 0; i < 20; i++) {
           let sum = 0;
-          for (let r = 0; r < S2; r++) sum += smoothWobbleShift(i * S2 + r, S2, w, phase) / S2;
+          for (let r = 0; r < S2; r++) sum += resampled(i * S2 + r, S2, w, phase) / S2;
           // The band's MEAN displacement is the faithful displacement at that native
           // row (to second order — the curve is smooth over one native row).
           expect(sum / S2).toBeCloseTo(waterShift(i, 40, t[0], t[1], t[2]), 2);
@@ -566,8 +571,8 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
     let smoothPairs = 0;
     for (let i = 0; i < 40; i++) {
       for (let r = 0; r + 1 < S; r++) {
-        const a = smoothWobbleShift(i * S + r, S, w, phase);
-        const b = smoothWobbleShift(i * S + r + 1, S, w, phase);
+        const a = resampled(i * S + r, S, w, phase);
+        const b = resampled(i * S + r + 1, S, w, phase);
         if (a !== b) smoothPairs++;
       }
     }
@@ -613,10 +618,26 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
     }
   });
 
+  it('the shipped swell only resizes the smooth curve, and never reaches the faithful table', () => {
+    const w = wave([5, 10, 5], 40.5);
+    const phase = wobblePhase(w);
+    for (let y = 0; y < 200; y++) {
+      expect(smoothWobbleShift(y, S, w, phase)).toBeCloseTo(RIPPLE.swell * resampled(y, S, w, phase), 9);
+    }
+    const before = [...faithfulWobbleShifts(w, 120)];
+    const shipped = RIPPLE.swell;
+    try {
+      RIPPLE.swell = 0;
+      expect([...faithfulWobbleShifts(w, 120)]).toEqual(before);
+    } finally {
+      RIPPLE.swell = shipped;
+    }
+  });
+
   it('a wamp=0 room has no displacement at all (rooms 46 and 66 — the parity control)', () => {
     const w = wave([0, 12, 7], 40.37);
     const phase = wobblePhase(w);
-    for (let y = 0; y < 40; y++) expect(smoothWobbleShift(y, S, w, phase) + 0).toBe(0);
+    for (let y = 0; y < 40; y++) expect(resampled(y, S, w, phase) + 0).toBe(0);
     expect([...faithfulWobbleShifts(w, 20)]).toEqual(Array(20).fill(0));
   });
 });
@@ -635,6 +656,9 @@ describe('ai-tier smooth wobble vs the faithful rule (aiTarget.ts / framebuffer.
 describe('ripple trains (aiTarget.ts activeRipples)', () => {
   const H = 525; // room 3 / 21's native height
   const w = (time: number, wamp = 5): AiWobble => ({ wamp, wper: 10, wspd: 5, count: Math.floor(time), time });
+
+  // The shipped trains always overlap; the tests that follow ONE train need them apart.
+  const SPARSE: RippleTuning = { ...RIPPLE, periodTicks: 2 * RIPPLE.lifeTicks };
 
   it('is a pure function of game time — the same instant gives the same water', () => {
     // The whole tier depends on this: the JS oracle in aiWobbleCheck reproduces what the
@@ -689,7 +713,15 @@ describe('ripple trains (aiTarget.ts activeRipples)', () => {
       if (prev !== null) maxJump = Math.max(maxJump, Math.abs(tot - prev));
       prev = tot;
     }
-    expect(maxJump).toBeLessThan(0.1); // a pop would be the full amplitude, ~2px
+    expect(maxJump).toBeLessThan(0.1);
+  });
+
+  it('never drops a train the tuning has already started: three slots carry every overlap', () => {
+    // The nearest that `max` + 1 births can fall together is periodTicks·(max − jitter). If
+    // that is shorter than a lifetime the cap evicts a train mid-rise, which is a pop too
+    // small for the bound above to see at the shipped amplitude.
+    const slots = Math.min(RIPPLE.max, RIPPLE_GPU_SLOTS);
+    expect(RIPPLE.periodTicks * (slots - RIPPLE.jitter)).toBeGreaterThanOrEqual(RIPPLE.lifeTicks);
   });
 
   it('rises: the band travels bottom to top and its crests travel with it', () => {
@@ -697,9 +729,11 @@ describe('ripple trains (aiTarget.ts activeRipples)', () => {
     // up and sometimes down reads as a glitch, so the direction is not randomised.
     let checked = 0;
     for (let t = 0; t < 2000; t += 3) {
-      const a = activeRipples(w(t), H)[0];
-      const b = activeRipples(w(t + 2), H)[0];
-      if (!a || !b || activeRipples(w(t), H).length !== 1 || activeRipples(w(t + 2), H).length !== 1) continue;
+      const as = activeRipples(w(t), H, SPARSE);
+      const bs = activeRipples(w(t + 2), H, SPARSE);
+      const a = as[0];
+      const b = bs[0];
+      if (!a || !b || as.length !== 1 || bs.length !== 1) continue;
       if (Math.abs(a.c - b.c) > H) continue; // different trains
       expect(b.c).toBeLessThan(a.c);         // band rises
       expect(b.phase).toBeGreaterThan(a.phase); // crests rise with it
@@ -733,9 +767,9 @@ describe('ripple trains (aiTarget.ts activeRipples)', () => {
     // Pick an instant that actually has a train, rather than assuming one (the gaps are
     // jittered now, so a hard-coded tick can easily land in the calm).
     let at = -1;
-    for (let t = 0; t < 3000 && at < 0; t += 0.5) if (activeRipples(w(t), H).length === 1) at = t;
+    for (let t = 0; t < 3000 && at < 0; t += 0.5) if (activeRipples(w(t), H, SPARSE).length === 1) at = t;
     expect(at).toBeGreaterThanOrEqual(0);
-    const k = (wper: number) => activeRipples({ ...w(at), wper }, H)[0]!.k;
+    const k = (wper: number) => activeRipples({ ...w(at), wper }, H, SPARSE)[0]!.k;
     expect(k(10) / k(20)).toBeCloseTo(2, 6);
   });
 
@@ -769,36 +803,46 @@ describe('ripple trains (aiTarget.ts activeRipples)', () => {
     expect(Math.abs(a1 - a2)).toBeGreaterThan(0.5);
   });
 
-  it('the shipped tuning stays inside what the renderer can actually show, and leaves calm', () => {
+  it('the shipped tuning stays inside what the renderer can actually show, and is often present', () => {
     // Crest passage in Hz = carrier/(2*pi) cycles per tick * 12.5 ticks/s. An idle room
     // repaints at `waterAnimMs` (20 fps today), so anything at or above ~10 Hz aliases.
     // The bound below is deliberately well inside that rather than at Nyquist, so the
     // margin survives the idle rate being retuned again.
     const crestHz = (RIPPLE.carrier / (2 * Math.PI)) * 12.5;
     expect(crestHz).toBeLessThan(7); // half of Nyquist, i.e. real headroom, not a hair
-    // …and the water must not be rippling permanently: the effect is occasional.
+    // …and at any one spot the fine wave must be there often, but still come and go.
     let on = 0, n = 0;
-    for (let t = 0; t < 4000; t += 0.5) { n++; if (activeRipples(w(t), H).length) on++; }
+    for (let t = 0; t < 4000; t += 1) {
+      const rips = activeRipples(w(t), H);
+      for (let row = 0; row < H; row += 25) {
+        n++;
+        const env = rips.reduce((sum, r) => sum + r.amp * Math.exp(-0.5 * ((row - r.c) / r.halfW) ** 2), 0);
+        if (env > 0.25 * RIPPLE.amp * (5 / 2)) on++;
+      }
+    }
     const coverage = on / n;
-    expect(coverage).toBeGreaterThan(0.1);
-    expect(coverage).toBeLessThan(0.95);
+    expect(coverage).toBeGreaterThan(0.25);
+    expect(coverage).toBeLessThan(0.9);
   });
 
   it('adds to the base wave rather than replacing it', () => {
-    const ww = w(200);
+    // One train, mid-room, so there are rows well clear of it (the shipped ones leave none).
+    const lone: RippleTuning = { ...SPARSE, jitter: 0 };
+    const ww = w(2 * lone.periodTicks + 0.4 * lone.lifeTicks);
     const ph = wobblePhase(ww);
-    const rips = activeRipples(ww, H);
-    expect(rips.length).toBeGreaterThan(0);
-    let moved = 0;
+    const rips = activeRipples(ww, H, lone);
+    expect(rips.length).toBe(1);
+    let moved = 0, clear = 0;
     for (let y = 0; y < H * 4; y += 7) {
       const base = smoothWobbleShift(y, 4, ww, ph);
       const withRip = smoothWobbleShift(y, 4, ww, ph, rips);
       // Far from every band the two must agree exactly; near one they must differ.
       const far = rips.every((r) => Math.abs((y + 0.5) / 4 - 0.5 - r.c) > 6 * r.halfW);
-      if (far) expect(withRip).toBeCloseTo(base, 6);
+      if (far) { clear++; expect(withRip).toBeCloseTo(base, 6); }
       else if (Math.abs(withRip - base) > 0.05) moved++;
     }
     expect(moved).toBeGreaterThan(0);
+    expect(clear).toBeGreaterThan(20);
   });
 });
 

@@ -132,8 +132,9 @@ what it was filed as — see Resolved. Two lessons worth keeping:
   the faithful sampling instead.
 - **Side effect worth knowing:** Delphi's `Round` is banker's, so `round(±2.5) = ±2`. The
   quantized peak displacement was 8 scaled px where the data (`wamp/2 = 2.5`) asks for 10.
-  The smooth wobble swings ~25 % wider — that is the FFR value finally being honoured, not
-  an amplitude change; `wamp`/`wper`/`wspd` are untouched game data.
+  The smooth curve at full size would therefore swing ~25 % wider than 1998 did, and
+  without the steps it read as a much bigger sway. It is now drawn at 55 % of the FFR value
+  (`RIPPLE.swell`, see the liberty below); `wamp`/`wper`/`wspd` are untouched game data.
 - **Where to look:** `AiTarget.background` (`src/render/aiTarget.ts`) documents the split;
   `BG_FS` in `src/render/glRoomAi.ts` is the smooth path; `faithfulWobbleShifts` /
   `Canvas2dAiTarget.background` is the faithful one. The rule itself has one definition,
@@ -146,13 +147,14 @@ what it was filed as — see Resolved. Two lessons worth keeping:
   the faithful `waterShift` at every band mid-row.
 - **The UI does not claim otherwise:** the software-renderer notice says the water is drawn
   at the original resolution, and the dev-bar Renderer picker says the same.
-- **Ripple trains are a separate matter, and are a deliberate LIBERTY.** On top of the
-  resampled wobble, the GPU path adds a fine wave that rises through the water every few
-  seconds (`activeRipples`, `src/render/aiTarget.ts`). The 1998 engine had one sine and no
-  more, so unlike everything above this is *not* a resampling of an existing rule — it is
-  new motion, added because it was asked for and it looks right. It is confined to the
-  `ai` tier and the GPU backend, it scales off the room's own `wamp`/`wper` (no game data
-  is edited), and `RIPPLE.amp = 0` restores the pure resampled wobble exactly.
+- **The water's tuning is a separate matter, and is a deliberate LIBERTY.** The GPU path
+  draws the resampled swell at 55 % and adds fine waves that keep rising through the water
+  (`RIPPLE` and `activeRipples`, `src/render/aiTarget.ts`). The 1998 engine had one sine and
+  no more, so unlike everything above this is *not* a resampling of an existing rule. It
+  was tuned on screen next to the 1998 sampling, whose whole-pixel steps look like a modest
+  sway with fine motion always running through it. It is confined to the `ai` tier and the
+  GPU backend, it scales off the room's own `wamp`/`wper` (no game data is edited), and
+  `RIPPLE.amp = 0` with `RIPPLE.swell = 1` restores the pure resampled wobble exactly.
   Tune it live with `tools/ripple-lab.html` on the dev server.
 
 ## Audio: 🟡 two 1998 lines whose recordings do not survive anywhere

@@ -51,6 +51,11 @@ const MUTATIONS = [
     to: '    sh = floor(uAmp * sin(floor(float(y) / float(uScale)) / uPer + uPhase) + 0.5) * float(uScale);',
   },
   {
+    rule: 'the swell is drawn at its tuned size (RIPPLE.swell reaches uAmp)',
+    from: 'wobble ? (wobble.wamp / 2) * RIPPLE.swell : 0);',
+    to: 'wobble ? wobble.wamp / 2 : 0);',
+  },
+  {
     rule: 'the ripple trains reach the shader at all (uRip not ignored)',
     from: '      sh += uRip[i].z * exp(-0.5 * e * e) * sin(row * uRip[i].w + uRipPh[i]);',
     to: '      sh += 0.0 * uRip[i].z * e;',
