@@ -1237,8 +1237,8 @@ that `present` and `presentTexture` draw into with the window's own pass — the
 colour grade, the room's size cap, the subtitles, the UI layer — and that `windowSize`,
 `presentRect` and `grabFrame` answer for. `--tv-mix` gives the mixer the Apple TV's trims
 (the music 3 dB down). `--store-capture JOB` (`storeAssets.ts`) then plays a room as a player
-does, the remote's legend and the title-safe area as on a TV, English subtitles, a throwaway
-store: its recorded solution typed move by move through the keyboard's router at a player's
+does, the remote's legend and the title-safe area as on a TV, English voices (built first with
+`npm run build:voices-en`; the script stops without them) and subtitles, a throwaway store: its recorded solution typed move by move through the keyboard's router at a player's
 pace, on a manual clock (every frame exactly 1000/fps ms of game time), with `Math.random`
 pinned, and hands back each frame's pixels (`grabFrame`, appended to a pipe) and what the
 headless mixer mixed in that time (`SdlAudioBackend.captureTo`). The script picks the rooms
