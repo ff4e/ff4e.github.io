@@ -26,6 +26,9 @@
  * On phones the vector hosts are fixed to the screen, outside the room's camera
  * transform. Portrait uses the safe viewport; landscape anchors to the physical bottom.
  * Tablets keep their typography but align the lowest row directly with the game's edge.
+ *
+ * Where the window leaves space under the room, the rows stand there instead of on its wall,
+ * each of them wholly on one side of the edge (subtitleBelow.ts).
  */
 import {
   VECTOR_GEOM,
@@ -47,8 +50,10 @@ import { safeAreaInset } from './safeArea.js';
 import { BORDER_SCROLL_TICKS, tabletSubtitleBox, tabletSubtitleLineY, tabletSubtitleWaveDy } from './tabletSubtitleLayout.js';
 import {
   PHONE_MESSAGE_GAP_PX, PHONE_SUBTITLE_FONT_PX, PHONE_SUBTITLE_WAVE_PX, animatePhoneSubtitleRows, breakPhoneMessages,
-  phoneSubtitleFoot, phoneSubtitleMessage, phoneSubtitlePositions, phoneSubtitleStrip, phoneSubtitleWordFlow,
+  phoneSubtitleFoot, phoneSubtitleMessage, phoneSubtitlePositions, phoneSubtitleRows, phoneSubtitleStrip, phoneSubtitleWordFlow,
 } from './phoneSubtitleLayout.js';
+import { depthBelow, liftOffEdge, rowsBelow, shiftBelow, spaceOverUndo } from './subtitleBelow.js';
+import { measureBaseline, measureTextWidth } from './subtitleMeasure.js';
 import { aiSubScale } from './introOverlay.js';
 import { graphics } from './renderSettings.js';
 import type { SubtitleSystem } from '../render/subtitles.js';
@@ -115,9 +120,17 @@ interface Layer {
   baselineInset: number;
   /** Height of a glyph's line box, for `lastFont` — the gradient is placed in it. */
   boxHeight: number;
+  /** How many of the rows stand below the room (`depthBelow`). */
+  depth: number;
+  /** How far a phone's captions are raised off the room's edge (`liftOffEdge`). */
+  lift: number;
+  /** The screen that was decided on. */
+  liftFor: string;
 }
 
-const newLayer = (): Layer => ({ host: null, lines: new Map(), lastFont: '', lastFitW: 0, lastXform: '', baselineInset: 0, boxHeight: 0 });
+const newLayer = (): Layer => ({
+  host: null, lines: new Map(), lastFont: '', lastFitW: 0, lastXform: '', baselineInset: 0, boxHeight: 0, depth: 0, lift: 0, liftFor: '',
+});
 const layers: Record<SubOwner, Layer> = { room: newLayer(), cut: newLayer() };
 /** The element id each layer's host carries, so a probe can find it. */
 const HOST_ID: Record<SubOwner, string> = { room: 'domsubs', cut: 'domsubs-cut' };
@@ -147,45 +160,8 @@ export function clearDomSubtitles(owner?: SubOwner): void {
   L.lastFont = '';
   L.lastFitW = 0;
   L.lastXform = '';
-}
-
-/**
- * Where the baseline sits inside a line box, for this font.
- *
- * A zero-size inline-block sits ON the baseline of the line it is in, so its bottom edge
- * measures exactly what CSS will not tell us directly. Measured once per font, because
- * it is a forced layout.
- */
-function measureBaseline(font: string): { inset: number; height: number } {
-  const probe = document.createElement('div');
-  probe.style.cssText = `position:absolute;visibility:hidden;white-space:pre;font:${font}`;
-  probe.textContent = 'Mg';
-  const marker = document.createElement('span');
-  marker.style.cssText = 'display:inline-block;width:0;height:0';
-  probe.appendChild(marker);
-  document.body.appendChild(probe);
-  const box = probe.getBoundingClientRect();
-  const inset = marker.getBoundingClientRect().bottom - box.top;
-  probe.remove();
-  return { inset, height: box.height };
-}
-
-/**
- * Width of a line at a given font, measured glyph by glyph.
- *
- * Kerning and ligatures are off because the glyphs are laid out one at a time (as
- * PisStringF advances them), so a kerned measurement would disagree with the result.
- */
-function measureTextWidth(font: string, text: string): number {
-  const probe = document.createElement('span');
-  probe.style.cssText =
-    `position:absolute;visibility:hidden;white-space:pre;font:${font};` +
-    `font-kerning:none;font-variant-ligatures:none`;
-  probe.textContent = text;
-  document.body.appendChild(probe);
-  const w = probe.getBoundingClientRect().width;
-  probe.remove();
-  return w;
+  L.depth = 0;
+  L.lift = 0;
 }
 
 /** The damped-cosine wave, as keyframes the compositor can run on its own. */
@@ -208,6 +184,21 @@ export function tabletCaptionBox(cssW: number): { left: number; width: number } 
     document.getElementById('touchbar-undo')?.getBoundingClientRect()) : null;
 }
 
+/** Clear space kept between the lowest row and the end of the stage. */
+const STAGE_FOOT_PX = 4;
+
+/**
+ * The free height under a `cssH` tall room, centred in a `stageH` tall stage: what
+ * `syncDomSubtitles` may use as its `space`. A tablet keeps clear of Undo there, which may
+ * stand under the room's corner.
+ */
+export function captionSpace(cssH: number, stageH: number): number {
+  const space = (stageH - cssH) / 2 - 1; // the room's 1px border
+  if (!touchUi()) return space - STAGE_FOOT_PX;
+  return spaceOverUndo(space - Math.max(STAGE_FOOT_PX, safeAreaInset('--sa-bottom')),
+    wrap.getBoundingClientRect(), document.getElementById('touchbar-undo')?.getBoundingClientRect());
+}
+
 /**
  * Reconcile the DOM with the subtitle system's current lines.
  *
@@ -217,7 +208,8 @@ export function tabletCaptionBox(cssW: number): { left: number; width: number } 
  *
  * `boxScale` is the content's own display scale (native px -> css px) and places the
  * bottom edge the text is anchored to. `textScale` sizes the text itself, and is
- * deliberately NOT the same number for a room — see the note on it below.
+ * deliberately NOT the same number for a room — see the note on it below. `space` is the
+ * free height under the box, in css px, for rows to stand in (`captionSpace`).
  */
 export function syncDomSubtitles(
   owner: SubOwner,
@@ -230,6 +222,7 @@ export function syncDomSubtitles(
   family: string,
   weight: string | number,
   xform?: string,
+  space = 0,
 ): void {
   const L = layers[owner];
   const { w: screenW, h: screenH } = sys.vectorScreen;
@@ -237,7 +230,6 @@ export function syncDomSubtitles(
   const tablet = tabletCaptionBox(cssW);
   // The `ai` tier draws its subtitles smaller, and on the room's bottom border.
   const ai = !detached && graphics === 'ai';
-  const onBorder = tablet !== null || ai;
   const parent = detached ? document.body : wrap;
   // Portrait runs the full width and lets a room's lowest rows down between the corner
   // buttons (`strip`); a cutscene has none, and keeps its captions above where they were.
@@ -257,6 +249,12 @@ export function syncDomSubtitles(
     boxScale = 1;
   } else if (tablet) {
     cssW = tablet.width;
+  }
+  // A lift belongs to the screen it was found on: another one starts from its own bottom.
+  const screen = detached ? `${cssW}x${cssH}` : '';
+  if (screen !== L.liftFor) {
+    L.liftFor = screen;
+    L.lift = 0;
   }
   let host = L.host;
   if (!host) {
@@ -282,10 +280,9 @@ export function syncDomSubtitles(
   host.style.position = detached ? 'fixed' : 'absolute';
   host.style.left = `${tablet?.left ?? gutter}px`;
   host.style.top = detached ? 'auto' : '0';
-  host.style.bottom = detached ? `${bottom}px` : '';
+  host.style.bottom = detached ? `${bottom + L.lift}px` : '';
   host.style.borderWidth = detached ? '0' : '1px';
   host.style.width = `${cssW}px`;
-  host.style.height = `${cssH}px`;
   host.style.rowGap = detached ? (portrait ? `${PHONE_MESSAGE_GAP_PX}px` : '2px') : '';
   // Clears the outline (and portrait's wave) above the host's edge.
   host.style.paddingBottom = detached ? `${phoneSubtitleFoot(portrait)}px` : '';
@@ -328,6 +325,11 @@ export function syncDomSubtitles(
     L.lines.clear();
   }
   L.lastFitW = fitW;
+  const below = rowsBelow(detached ? 0 : space, textScale, L.boxHeight);
+  L.depth = depthBelow(L.depth, lines.map((t) => t.cilys), below.fits);
+  // Rows with space under the room stand as the `ai` tier's do on its border, in any tier.
+  const onBorder = tablet !== null || ai || below.fits > 0;
+  host.style.height = `${detached ? cssH - L.lift : cssH + below.height}px`;
 
   const addingRows = detached && lines.some((t) => !L.lines.has(t.id));
   const previousRows = addingRows ? phoneSubtitlePositions(host.children) : null;
@@ -397,7 +399,7 @@ export function syncDomSubtitles(
     // (boxScale), while the line's distance up from it is a distance in the TEXT
     // (textScale). While the two were the same number this was one multiplication.
     const y = detached ? 0 : onBorder
-      ? tabletSubtitleLineY(cssH, t.cilys, textScale, boxH, strokeWidth(fs))
+      ? tabletSubtitleLineY(cssH, t.cilys, textScale, boxH, strokeWidth(fs)) + shiftBelow(t.cilys, L.depth, below)
       : screenH * boxScale + lineOffset(t.ys) * textScale - inset;
     if (!line) {
       const el = document.createElement('div');
@@ -422,10 +424,9 @@ export function syncDomSubtitles(
       const bevel =
         `linear-gradient(to bottom,${top} 0%,${top} ${gTop.toFixed(2)}%,` +
         `${bottom} ${gBottom.toFixed(2)}%,${bottom} 100%)`;
-      // The outline is strokeText's: lineWidth = fs*0.16, centred on the
-      // path, so it reaches fs*0.08 outwards. -webkit-text-stroke is the same thing —
-      // but it paints OVER the fill in Chromium (which honours no paint-order on HTML
-      // text), so the stroke goes on its own layer BEHIND the fill instead.
+      // -webkit-text-stroke is strokeText's outline, centred on the path — but it paints
+      // OVER the fill in Chromium (which honours no paint-order on HTML text), so the
+      // stroke goes on its own layer BEHIND the fill instead.
       const strokeW = strokeWidth(fs);
       // The line's own age, so a line already part-way through its wave starts there
       // rather than replaying it from the beginning.
@@ -440,12 +441,15 @@ export function syncDomSubtitles(
       const stepMs = WAVE_STEP_MS * (onBorder || detached ? revealStep([...t.obsah].length) : 1);
       const durMs = (VECTOR_GEOM.waveLen / VECTOR_GEOM.wavePerTick / TICKS_PER_SEC) * 1000;
       [...vectorSubtitleText(t.obsah)].forEach((ch, i) => {
-        // Two layers per glyph so the outline sits behind the fill in every engine.
-        // The outer span is what the wave animates, so both move as one.
+        // Two layers per glyph so the outline sits behind the fill in every engine — and
+        // behind EVERY fill: it is wide enough to reach the letters beside it, and would
+        // cut into the one before. So the glyph's span must not be a stacking context
+        // (no transform, opacity or will-change on it); the wave animates both layers, and
+        // their z-indexes sort across the whole line.
         const sp = document.createElement('span');
         sp.className = 'subtitle-glyph';
         sp.style.cssText =
-          `position:relative;display:inline-block;opacity:0;will-change:transform;` +
+          `position:relative;display:inline-block;` +
           (detached ? 'line-height:normal;margin-block:var(--phone-subtitle-tuck,0);' : '') +
           // Per-character advances, as PisStringF lays them out one glyph at a time:
           // kerning and ligatures would shift the letters against that.
@@ -453,12 +457,13 @@ export function syncDomSubtitles(
         const strokeEl = document.createElement('span');
         strokeEl.textContent = ch;
         strokeEl.style.cssText =
-          `position:absolute;left:0;top:0;color:rgb(5,5,12);` +
+          `position:absolute;left:0;top:0;z-index:0;opacity:0;will-change:transform;color:rgb(5,5,12);` +
           `-webkit-text-stroke:${strokeW.toFixed(2)}px rgb(5,5,12)`;
         const fillEl = document.createElement('span');
         fillEl.textContent = ch;
         fillEl.style.cssText =
-          `position:relative;background-image:${bevel};-webkit-background-clip:text;` +
+          `position:relative;z-index:1;display:inline-block;opacity:0;will-change:transform;` +
+          `background-image:${bevel};-webkit-background-clip:text;` +
           `background-clip:text;color:transparent`;
         sp.append(strokeEl, fillEl);
         if (appendPhoneGlyph) appendPhoneGlyph(sp, ch);
@@ -468,7 +473,8 @@ export function syncDomSubtitles(
         // steps -- PisStringF counts characters from 1. This used to start at `i`, one
         // step (16ms) early per glyph, which is exactly the kind of drift that having
         // two copies of the rule produces and sharing one removes.
-        sp.animate(frames, { duration: durMs, delay: (i + 1) * stepMs - ageMs, fill: 'forwards', easing: 'linear' });
+        const timing: KeyframeAnimationOptions = { duration: durMs, delay: (i + 1) * stepMs - ageMs, fill: 'forwards', easing: 'linear' };
+        for (const layer of [strokeEl, fillEl]) layer.animate(frames, timing);
       });
       const lineParent = detached ? phoneSubtitleMessage(host, t.block, lineFont) : host;
       lineParent.appendChild(el);
@@ -489,6 +495,17 @@ export function syncDomSubtitles(
     if (detached && parent?.childElementCount === 0) parent.remove();
     L.lines.delete(id);
   }
-  if (detached) breakPhoneMessages(host, strip, () => measureTextWidth(font, ' '));
+  if (detached) {
+    breakPhoneMessages(host, strip, () => measureTextWidth(font, ' '));
+    // The room moves under these captions as it is zoomed and panned, so this is looked at
+    // every time; it writes only when a row has come to lie across the room's edge.
+    const lift = liftOffEdge(phoneSubtitleRows(host, window.innerHeight - bottom, portrait),
+      wrap.getBoundingClientRect().bottom, L.lift);
+    if (lift !== L.lift) {
+      L.lift = lift;
+      host.style.bottom = `${bottom + lift}px`;
+      host.style.height = `${cssH - lift}px`;
+    }
+  }
   if (previousRows) animatePhoneSubtitleRows(previousRows);
 }

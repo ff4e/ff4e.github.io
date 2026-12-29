@@ -327,9 +327,16 @@ export function textBudget(cssW: number, textScale: number): number {
   return cssW - VECTOR_MARGIN * 2 * textScale;
 }
 
-/** Outline width for a glyph at `fs`: strokeText's lineWidth, centred on the path. */
+/**
+ * Outline width for a glyph at `fs`, centred on the path: half of it is outside the glyph.
+ *
+ * It was 0.16, which is lost on the busy walls the text mostly stands on: over the 72 rooms,
+ * the wall behind a line was under 3:1 from the middle of the letters in 51 (Martin, 2026-12-29).
+ * This wide it reaches into the next letter, so a renderer draws every outline of a line
+ * before any of its letters.
+ */
 export function strokeWidth(fs: number): number {
-  return fs * 0.16;
+  return fs * 0.28;
 }
 
 /**
@@ -344,7 +351,11 @@ export function bevelSpan(fs: number): { top: number; bottom: number } {
   return { top: -fs * 0.72, bottom: fs * 0.1 };
 }
 
-/** The darker end of a speaker's bevel, from its top colour. */
+/**
+ * The darker end of a speaker's bevel, from its top colour.
+ *
+ * It was 0.42, which took the little fish's orange down to the brown of the rock behind it.
+ */
 export function bevelBottomRgb(r: number, g: number, b: number): [number, number, number] {
-  return [Math.round(r * 0.42), Math.round(g * 0.42), Math.round(b * 0.42)];
+  return [Math.round(r * 0.78), Math.round(g * 0.78), Math.round(b * 0.78)];
 }

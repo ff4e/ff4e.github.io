@@ -7,7 +7,8 @@
  * hook and ticked by `logicTick.step`, exactly as in the browser. Each frame they are laid
  * out for the rect the window shows the room in (`presentRect`) — the room's on-screen box,
  * with the text sized from the stage as the browser sizes it, and the `ai` tier's shrink —
- * and drawn at one texel per window pixel (subtitleLayout.ts, subtitleDraw.ts).
+ * and drawn at one texel per window pixel (subtitleLayout.ts, subtitleDraw.ts). The surface
+ * reaches past the room's bottom edge, to the window's: rows stand there where they fit.
  */
 import { FontData } from '../../src/render/font.js';
 import { setSubtitleWrapper } from '../../src/render/subtitles.js';
@@ -18,7 +19,7 @@ import { AI_SUB_SCALE, SubtitleLayout, wrapForBox, type SubtitleBox } from './su
 import { GlyphAtlas, drawSubtitles } from './subtitleDraw.js';
 import { loadFace, type NativeFace } from './subtitleFonts.js';
 import { NativeSurface } from './nativeSurface.js';
-import { letterboxRect, roomCapH } from './roomFit.js';
+import { letterboxRect, roomCapH, spaceUnder } from './roomFit.js';
 import { readBytes } from './shims.js';
 
 let face: NativeFace | null = null;
@@ -65,7 +66,7 @@ function roomBox([ox, oy, dw, dh, density]: ShownRect, screenW: number): Subtitl
   const boxScale = cssW / screenW;
   // No panel column and no margins natively: the stage is the whole window.
   const stage = computeStageScale((dw + 2 * ox) / density, (dh + 2 * oy) / density, false);
-  return { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier: AI_SUB_SCALE };
+  return { cssW, cssH, boxScale, textScale: subtitleScale(stage, boxScale), tier: AI_SUB_SCALE, space: spaceUnder(oy, dh + 2 * oy) / density };
 }
 
 /** The box of the briefcase story: its text is sized from its own content scale. */
@@ -97,9 +98,9 @@ export function subtitleOverlay(
     return null;
   }
   if (!rect) return null;
-  const [, , dw, dh, density] = rect;
+  const [, oy, dw, dh, density] = rect;
   const frame = layout.layout(subs, count + alpha, roomBox(rect, subs.vectorScreen.w), face.name);
-  if (!overlay || overlay.width !== dw || overlay.height !== dh) overlay = new NativeSurface(dw, dh);
+  if (!overlay || overlay.width !== dw || overlay.height !== dh + oy) overlay = new NativeSurface(dw, dh + oy);
   overlay.clear();
   drawSubtitles(overlay, frame, face, atlas, density);
   return overlay;

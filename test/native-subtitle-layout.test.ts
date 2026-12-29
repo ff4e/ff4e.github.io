@@ -40,6 +40,18 @@ describe('native subtitle layout', () => {
     expect(line!.bevelBottom).toBeCloseTo(bevelSpan(fs).bottom, 1);
   });
 
+  it('stands rows under the room where there is space, the rest whole on its wall', () => {
+    const rows = [row('a', { cilys: -78 }), row('b', { cilys: -52 }), row('c')];
+    const px = Math.round(FULL * 0.8), desc = Math.round(FULL * 0.2);
+    const half = strokeWidth(VECTOR_GEOM.fontPx * SCALE) / 2;
+    const pitch = VECTOR_GEOM.row * VECTOR_GEOM.scale * SCALE;
+    const f = new SubtitleLayout(face).layout(sys(...rows), 100, { ...box, space: 2.5 * pitch });
+    const [a, b, c] = f.lines.map((l) => ({ top: l.baseline - px - half, bottom: l.baseline + desc + half }));
+    expect(a!.bottom).toBeCloseTo(box.cssH, 9);
+    expect(b!.top).toBeGreaterThanOrEqual(box.cssH - 1e-6);
+    expect(c!.bottom).toBeLessThanOrEqual(box.cssH + 2.5 * pitch);
+  });
+
   it('breaks a message for the box: the tier shrinks the text, not the width it may fill', () => {
     const text = Array.from({ length: 28 }, () => 'xxxx').join(' ');
     const rows = wrapForBox(face, text, box);

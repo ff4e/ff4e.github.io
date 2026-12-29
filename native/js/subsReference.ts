@@ -48,14 +48,14 @@ document.body.appendChild(wrap);
   const scene = await buildSubScene(c, readBytes, (text, box) =>
     captionRows(text, captionMeasure(box.cssW, box.boxScale, box.textScale, box.tier, css, weight)));
   clearDomSubtitles();
-  const { cssW, cssH, boxScale, textScale } = scene.box;
-  syncDomSubtitles('room', scene.sys, scene.count, cssW, cssH, boxScale, textScale, css, String(weight));
+  const { cssW, cssH, boxScale, textScale, space } = scene.box;
+  syncDomSubtitles('room', scene.sys, scene.count, cssW, cssH, boxScale, textScale, css, String(weight), undefined, space);
   for (const a of document.getAnimations()) {
     a.pause();
     a.currentTime = 0;
   }
-  // The room's box: inside the layer's 1px border, where #screen's content is.
-  return { x: 1, y: 1, w: cssW, h: cssH, devW: scene.devW, devH: scene.devH, density: scene.density };
+  // The room's box and the space under it: inside the layer's 1px border, where #screen's content is.
+  return { x: 1, y: 1, w: cssW, h: scene.devH / scene.density, devW: scene.devW, devH: scene.devH, density: scene.density };
 };
 
 /** Decode a screenshot (PNG bytes, base64) to RGBA, base64 — the page has the decoder. */

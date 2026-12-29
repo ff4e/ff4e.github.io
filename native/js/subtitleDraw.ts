@@ -3,9 +3,8 @@
  *
  * Each glyph is two coverage masks from the host's FreeType (native/host/text.c) — the glyph,
  * and the glyph with its outline — kept in an atlas and drawn with `fillMask`, the way
- * subtitleDom.ts builds a glyph: the outline layer in `rgb(5,5,12)` first, the fill over it
- * in the speaker's bevel, glyph after glyph in reading order (each is its own layer there,
- * so a glyph's outline covers the fill of the one before it, as it does here).
+ * subtitleDom.ts layers a line: every glyph's outline in `rgb(5,5,12)` first, then the fills
+ * over them in the speaker's bevel, so that no outline cuts into the letter beside it.
  *
  * Everything is placed in DEVICE pixels: the display density is applied to the pen, and the
  * glyph is rasterised at the size it is shown at — as a browser
@@ -16,7 +15,7 @@
  * quad.
  */
 import type { Image2D, Surface2D } from '../../src/render/surface2d.js';
-import { STROKE_RGB, type SubtitleFrame } from './subtitleLayout.js';
+import { STROKE_RGB, type LaidGlyph, type SubtitleFrame } from './subtitleLayout.js';
 import type { NativeFace } from './subtitleFonts.js';
 import { costed } from './uiCost.js';
 
@@ -157,14 +156,20 @@ export function drawSubtitles(s: Surface2D, frame: SubtitleFrame, face: NativeFa
     const top = rgbOf(line.top);
     const [tr, tg, tb] = line.top;
     const [br, bg, bb] = line.bottom;
-    for (const gl of line.glyphs) {
+    const place = (gl: LaidGlyph) => {
       const base = line.baseline + gl.dy;
       const [x0, qx] = quarter(devX(gl.x));
       const [y0, qy] = quarter(devY(base));
       const a = atlas.get(face, gl.ch, px, r, qx, qy);
+      return { a, base, dx: x0 + a.x, dy: y0 + a.y };
+    };
+    for (const gl of line.glyphs) {
+      const { a, dx, dy } = place(gl);
+      if (a.page) s.fillMask(a.page, a.sx + a.w + 1, a.sy, a.w, a.h, dx, dy, a.w, a.h, STROKE_RGB);
+    }
+    for (const gl of line.glyphs) {
+      const { a, base, dx, dy } = place(gl);
       if (!a.page) continue;
-      const dx = x0 + a.x, dy = y0 + a.y;
-      s.fillMask(a.page, a.sx + a.w + 1, a.sy, a.w, a.h, dx, dy, a.w, a.h, STROKE_RGB);
       // The bevel, one colour per device row: the gradient at the row's centre, back in the
       // line's own CSS px, relative to the (waving) baseline.
       const yTop = devY(base + line.bevelTop), yBottom = devY(base + line.bevelBottom);

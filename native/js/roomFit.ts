@@ -40,6 +40,14 @@ export function roomCapH(scale: number): number {
 /** A rect in window pixels: left, top, width, height. */
 export type Rect = [number, number, number, number];
 
+/** Kept clear at the bottom of the window, px per `ROOM_CELL_LINES` lines: the legend's margin on a TV. */
+const FOOT_PX = 20;
+
+/** The window pixels under a room shown `oy` from the top of a `sh` tall window that its subtitles may use. */
+export function spaceUnder(oy: number, sh: number): number {
+  return Math.max(0, oy - Math.ceil((FOOT_PX * sh) / ROOM_CELL_LINES));
+}
+
 const f = Math.fround;
 
 /**

@@ -151,7 +151,8 @@ imported, not restated.
 desktop `ai` branch (a TV is neither a phone nor a tablet): the font size held in the band and
 then shrunk for the tier, one fit per message decided when its rows first appear, the glyphs
 laid out one advance at a time and centred, the lowest row on the room's bottom border (each
-placed where it will rest and slid up for a newer one, not scrolled in from below), the
+placed where it will rest and slid up for a newer one, not scrolled in from below) or, where
+the window has space under the room, there (`src/app/subtitleBelow.ts`, shared), the
 wave as the compositor runs it (sampled into 25 keyframes and interpolated) and the bevel
 placed as the CSS gradient lands on the fill span. In the web renderer that arithmetic is
 welded to DOM mechanics (a hidden span measures, `text-align` centres, Web Animations wave), so it is pinned rather than shared: `test/native-restated.test.ts`
@@ -163,8 +164,8 @@ premultiplied white × coverage, filled with a colour — the one operation adde
 two coverage masks from **FreeType** (`native/host/text.c`): the glyph, and the glyph with the
 outline `-webkit-text-stroke` paints under it (its stroker, centred, Skia's miter limit). They
 are rasterised at the size they are shown at, the pen kept to a quarter pixel, and cached in an
-atlas; the outline goes down in `rgb(5,5,12)`, then the fill one colour per device row (the
-bevel is a vertical gradient), glyph by glyph as the browser layers them. FreeType rather than
+atlas; a line's outlines go down in `rgb(5,5,12)`, then its fills one colour per device row (the
+bevel is a vertical gradient), as the browser layers them. FreeType rather than
 stb_truetype because the faces are variable fonts drawn at weight 500 and stb_truetype draws
 only a font's default instance (Mulish's is a hairline 200); FreeType 2.15.0 is fetched and
 pinned by SHA-256 like the other dependencies, built without its optional libraries.
@@ -172,7 +173,7 @@ pinned by SHA-256 like the other dependencies, built without its optional librar
 In the game the layer is laid out for the rect the window shows the room in (`presentRect`):
 the room's on-screen box, the text sized from a stage that is the whole window (no panel, no
 margins: `computeStageScale`), at one texel per window pixel, and `present(overlay)` draws it
-over the room. The subtitle language and on/off are the browser's `ff.options` from the store.
+over the room and the black under it, down to 20 px off the window's edge at 1080 lines. The subtitle language and on/off are the browser's `ff.options` from the store.
 With none stored, the native host follows the **system language** — Czech on a Czech system
 (`locale`), else English. That is a deliberate difference from the browser, which gives a
 desktop English whatever its locale (#149): a TV or a console has no browser language picker,
@@ -1553,7 +1554,7 @@ not compared separately.
     node --import tsx native/compare-subs.mjs                  # or --cases wave,retina
     node --import tsx native/compare-subs.mjs --self-test      # the gate must catch wrong frames
 
-Seven subtitle states (`native/js/subtitleScene.ts`): a room's palette and screen, lines from
+Eight subtitle states (`native/js/subtitleScene.ts`): a room's palette and screen, lines from
 the game's subtitle files said at given ticks, shown at a given tick in a 1280×720 window. Each is
 built by the game's `SubtitleSystem` and drawn twice — by the browser's real renderer,
 `syncDomSubtitles`, in its real layer (`native/subs-reference.html`, screenshotted, every
@@ -1568,7 +1569,7 @@ built to fail on the wrong text, place or colour rather than on two scalers disa
   1.5 CSS px of the browser's on every edge (extent, centring, baseline, size, how far a wave
   has got);
 - **shape**: both blurred by a CSS pixel, the difference averaged over a 7×7-CSS-px window, the
-  worst window at most 38 of 255. Two scalers spread their disagreement thinly along every edge;
+  worst window at most 48 of 255. Two scalers spread their disagreement thinly along every edge;
   a wrong letter, a missing outline or a misplaced glyph concentrates it;
 - **colour**: each band's mean fill colour within 10 of 255 per channel.
 
@@ -1578,16 +1579,17 @@ tick late — and fails unless every one is rejected. Measured on an M-series Ma
 
 | case | what it covers | box | local Δ | colour Δ |
 | --- | --- | --- | --- | --- |
-| two-speakers | Czech diacritics, both fish's colours | 1 | 25.4 | 5.7 |
-| wrapped | a room as big as the stage: long lines broken in the drawn face and stacked; a digit-coded speaker | 1 | 27.0 | 0.8 |
-| quotes | `"` and `` ` `` drawn as … and ’ | 1 | 25.2 | 1.3 |
-| wave | mid-wave, letter by letter | 1 | 29.4 | 1.0 |
-| narrow | the narrowest room (285 px), wrapped to its width | 1 | 24.0 | 1.2 |
-| retina | two speakers at 2 pixels a point | 0.5 | 32.1 | 1.2 |
-| freesans | the original FreeSans Bold (a face with a line gap) | 0 | 29.6 | 0.3 |
+| two-speakers | Czech diacritics, both fish's colours | 1 | 37.6 | 2.7 |
+| wrapped | a room as big as the stage: long lines broken in the drawn face and stacked; a digit-coded speaker | 0 | 38.0 | 1.9 |
+| quotes | `"` and `` ` `` drawn as … and ’ | 1 | 31.2 | 2.7 |
+| wave | mid-wave, letter by letter | 1 | 34.2 | 1.8 |
+| narrow | the narrowest room (285 px), wrapped to its width | 1 | 44.2 | 3.1 |
+| below | a wide room: rows under it, and the rest on its wall | 1 | 37.7 | 2.2 |
+| retina | two speakers at 2 pixels a point | 1.5 | 37.8 | 0.2 |
+| freesans | the original FreeSans Bold (a face with a line gap) | 1 | 40.2 | 1.0 |
 
-The wrong frames measure at least local Δ 47.1 (one letter, `o`→`e`), colour Δ 35.3 or box
-2 px: 36 of 36 caught. What it cannot see: a colour wrong by less than ~10/255, and anything
+The wrong frames measure at least local Δ 53.0 (one letter, `o`→`e`), colour Δ 21.6 or box
+2 px: 41 of 41 caught. What it cannot see: a colour wrong by less than ~10/255, and anything
 the two rasterisers would both draw (it is not a check of the fonts themselves). CI runs it,
 with the self-test, after the map comparison.
 

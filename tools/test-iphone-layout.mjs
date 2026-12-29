@@ -231,7 +231,7 @@ const captionMetrics = async (text) => {
         r.top >= box.top && r.bottom <= box.bottom),
       waveInside: glyphs.every((g, i) => {
         const stroke = parseFloat(getComputedStyle(g.firstElementChild).webkitTextStrokeWidth) / 2;
-        return g.getAnimations()[0].effect.getKeyframes().every((frame) => {
+        return g.lastElementChild.getAnimations()[0].effect.getKeyframes().every((frame) => {
           const dy = new DOMMatrix(frame.transform).m42;
           return rects[i].top + dy - stroke >= box.top && rects[i].bottom + dy + stroke <= box.bottom;
         });
@@ -241,8 +241,8 @@ const captionMetrics = async (text) => {
       visualLines: new Set(rects.map((r) => Math.round(r.top))).size,
       wordsPerLine: [...wordsPerLine.values()],
       waveStarts: [...new Set(glyphs.map((g) =>
-        new DOMMatrix(g.getAnimations()[0].effect.getKeyframes()[0].transform).m42))],
-      waveDelays: glyphs.map((g) => g.getAnimations()[0]?.effect.getTiming().delay),
+        new DOMMatrix(g.lastElementChild.getAnimations()[0].effect.getKeyframes()[0].transform).m42))],
+      waveDelays: glyphs.map((g) => g.lastElementChild.getAnimations()[0]?.effect.getTiming().delay),
       separateRows: rows.every((r, i) => !i || r.top >= rows[i - 1].bottom),
       wholeWords: [...host.querySelectorAll('.subtitle-word')].every((word) =>
         new Set([...word.children].map((g) => Math.round(g.getBoundingClientRect().top))).size === 1),
@@ -874,12 +874,12 @@ try {
   await captionMetrics(tutorialCaption);
   await p.evaluate(() => {
     window.captionGlyphs = [...document.querySelectorAll('#domsubs .subtitle-glyph')];
-    window.captionWaves = window.captionGlyphs.map((g) => g.getAnimations()[0]);
+    window.captionWaves = window.captionGlyphs.map((g) => g.lastElementChild.getAnimations()[0]);
   });
   await p.setViewportSize({ width: 320, height: 568 });
   await p.waitForFunction(() => parseFloat(document.getElementById('domsubs')?.style.width) <= 288);
   expect(await p.evaluate(() => window.captionGlyphs.every((g, i) =>
-    g.isConnected && g.getAnimations()[0] === window.captionWaves[i])),
+    g.isConnected && g.lastElementChild.getAnimations()[0] === window.captionWaves[i])),
   'phone reflow preserves glyphs and their compositor animations instead of restarting them');
   const narrowTutorial = await captionMetrics(tutorialCaption);
   const narrowBeside = await betweenButtons();
@@ -893,7 +893,7 @@ try {
   await captionMetrics(tutorialCaption);
   await p.evaluate(() => {
     window.captionGlyphs = [...document.querySelectorAll('#domsubs .subtitle-glyph')];
-    window.captionWaves = window.captionGlyphs.map((g) => g.getAnimations()[0]);
+    window.captionWaves = window.captionGlyphs.map((g) => g.lastElementChild.getAnimations()[0]);
   });
   for (const [width, height, lineHeight, gap] of [[852, 393, '23px', '2px'], [320, 568, '30px', '4px']]) {
     await p.setViewportSize({ width, height });
@@ -903,10 +903,23 @@ try {
       const undo = document.getElementById('phone-undo').getBoundingClientRect();
       const bottom = height === 393 ? height : undo.bottom + 12;
       return row && getComputedStyle(row).lineHeight === lineHeight && getComputedStyle(host).rowGap === gap &&
-        Math.abs(host.getBoundingClientRect().bottom - bottom) < 1;
+        Math.abs(host.getBoundingClientRect().bottom + lift() - bottom) < 1;
+      // Raised, by less than a row, only for one not to lie across the room's bottom edge.
+      function lift() {
+        const by = bottom - host.getBoundingClientRect().bottom;
+        return by > 0 && by < parseFloat(lineHeight) && !across() ? by : 0;
+      }
+      function across() {
+        const edge = document.getElementById('screen').getBoundingClientRect().bottom;
+        const low = parseFloat(lineHeight) < 25 ? 3 : 0;
+        return [...host.querySelectorAll('.subtitle-word')].some((w) => {
+          const top = w.getBoundingClientRect().top + low;
+          return top < edge - 2 && top + parseFloat(lineHeight) > edge + 2;
+        });
+      }
     }, { lineHeight, gap, height });
     expect(await p.evaluate(() => window.captionGlyphs.every((g, i) =>
-      g.isConnected && g.getAnimations()[0] === window.captionWaves[i])),
+      g.isConnected && g.lastElementChild.getAnimations()[0] === window.captionWaves[i])),
     `AI rotation to ${width}x${height} updates spacing and bottom anchoring without rebuilding glyphs or waves`);
   }
   await p.evaluate(() => {
