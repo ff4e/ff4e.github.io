@@ -156,6 +156,22 @@ describe('iOS app identity', () => {
     expect(regions.split(',').map((region) => region.trim()).filter(Boolean)).toEqual(['cs', 'en', 'Base']);
   });
 
+  // The App Store listed the game as Czech only up to build 37, though the plist above named both:
+  // with a Base.lproj in the app, Apple takes the languages from the .lproj folders instead.
+  it('ships a cs.lproj and an en.lproj, which is what the App Store lists as its languages', () => {
+    const project = readFileSync(new URL('../ios/App/App.xcodeproj/project.pbxproj', import.meta.url), 'utf8');
+    const group = /(\w+) \/\* InfoPlist\.strings \*\/ = \{\s*isa = PBXVariantGroup;\s*children = \(([\s\S]*?)\);/.exec(project);
+    expect([...(group?.[2] ?? '').matchAll(/\/\* (\S+) \*\//g)].map((match) => match[1])).toEqual(['cs', 'en']);
+    const buildFile = new RegExp(`(\\w+) /\\* InfoPlist\\.strings in Resources \\*/ = \\{isa = PBXBuildFile; fileRef = ${group?.[1]} `)
+      .exec(project)?.[1];
+    const resources = /isa = PBXResourcesBuildPhase;[\s\S]*?files = \(([\s\S]*?)\);/.exec(project)?.[1] ?? '';
+    expect(buildFile && resources.includes(buildFile)).toBe(true);
+    for (const language of ['cs', 'en']) {
+      expect(readFileSync(new URL(`../ios/App/App/${language}.lproj/InfoPlist.strings`, import.meta.url), 'utf8'))
+        .toContain('"CFBundleDisplayName" = "Fish Fillets";');
+    }
+  });
+
   it('keeps the Home Screen name recognizable and the policy consistent', () => {
     const plist = readFileSync(new URL('../ios/App/App/Info.plist', import.meta.url), 'utf8');
     const name = /<key>CFBundleDisplayName<\/key>\s*<string>([^<]+)<\/string>/.exec(plist)?.[1];

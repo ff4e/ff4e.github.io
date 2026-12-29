@@ -1,0 +1,3 @@
+/* Its presence is what lists this language in the App Store: with Base.lproj in the app, Apple
+   reads the languages from the .lproj folders and ignores Info.plist's CFBundleLocalizations. */
+"CFBundleDisplayName" = "Fish Fillets";
