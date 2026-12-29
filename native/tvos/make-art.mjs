@@ -1,6 +1,6 @@
 // The Apple TV artwork in native/tvos/Assets.xcassets: the layered App Icon and the Top Shelf,
-// all of it the game's gold emblem on black — the iOS icon's mark (`tools/build-app-icon.mjs`,
-// whose vector reconstruction is imported, not copied) without its blue sea, which on a TV's
+// all of it the game's gold emblem on black — the iOS icon's mark (`tools/emblem.mjs`,
+// imported, not copied) without its blue sea, which on a TV's
 // home row read as a blue rounded rectangle (TestFlight build 4).
 //
 //   node native/tvos/make-art.mjs
@@ -18,7 +18,7 @@ import { chromium } from 'playwright';
 import { writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { GROW, MARK_DEF, emblem } from '../../tools/build-app-icon.mjs';
+import { MARK_DEF, emblem } from '../../tools/emblem.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..', '..');
@@ -29,7 +29,7 @@ const doc = (w, h, back, ring) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">
      <defs>${MARK_DEF}</defs>
      ${back ? `<rect width="${w}" height="${h}" fill="${back}"/>` : ''}
-     ${ring ? emblem((ring * h) / GROW, w / 2, h / 2) : ''}
+     ${ring ? emblem(ring * h, w / 2, h / 2) : ''}
    </svg>`;
 
 const ICON_RING = 0.86, SHELF_RING = 0.7;

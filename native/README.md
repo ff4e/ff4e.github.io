@@ -1058,7 +1058,7 @@ iCloud key-value storage only (its use is the saves' work, #222); `Assets.xcasse
 layered App Icon and the Top Shelf images: the game's gold emblem on black (TestFlight build
 4 found the first icon, the iOS icon's sea-blue tile, read as a blue rounded rectangle on the
 home row). `make-art.mjs` draws them with Playwright from the iOS icon's vector emblem
-(`tools/build-app-icon.mjs`, imported): the icon's Back layer pure black, its Front layer the
+(`tools/emblem.mjs`, imported): the icon's Back layer pure black, its Front layer the
 emblem alone over transparency, so the focus parallax lifts the mark off the black, its ring
 86 % of the height across, leaving a margin because tvOS crops a focused icon's edges (62 % read
 as too small on a TV); the Top Shelf the same mark on black, its ring 70 % of the height.
